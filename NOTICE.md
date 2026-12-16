@@ -15,6 +15,14 @@ terms govern the adapted instructional material wherever it appears.
 
 ## Bluebonnet Learning secondary mathematics
 
+The Grades 6–8 compiler indexes the six Edition 1 student volumes locally.
+The equation pilot links selected objectives to newly generated integer
+equations, explanations, rubrics and prerequisite gates. Its instructional
+content carries the same credit and license below. Source openings include
+[Grade 6, Volume 2](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_SE_Vol_2.pdf#page=165),
+[Grade 7, Volume 1](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G7_SE_Vol_1.pdf#page=509)
+and [Grade 8, Volume 2](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf#page=205).
+
 The Grade 6 equivalent-ratios pilot adapts the four-model exercise from
 Module 2, Topic 1, Lesson 6. Primrose changes the exercises, examples,
 sequence, grading criteria and branching rules. The following credit

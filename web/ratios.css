@@ -40,3 +40,6 @@ summary{cursor:pointer}
 #credits{margin:18px 0;color:#475950;font-size:13px;overflow-wrap:anywhere}
 #credits span{font:inherit;color:inherit;margin:0}
 @media print{#credits{font-size:9pt;line-height:1.3}}
+.direction{font:bold 2.25cqw/1.4 system-ui;margin:2cqw 7cqw}
+section:has(.direction) li.task{font:3.4cqw Georgia}
+@media print{#terms{display:block;white-space:nowrap}}

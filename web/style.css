@@ -19,3 +19,12 @@ article { display: none; }
   section { width: 7in; margin: auto; }
   article { display: block; break-before: page; }
 }
+header a, .preview a { color:#18594b; text-underline-offset:3px }
+header a.map-link { font:600 15px system-ui; margin-right:0 }
+.preview { display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding:12px 16px; font-size:14px; background:#fff1d4; color:#68400d }
+.preview a { font-weight:bold }
+@media print { .preview { display:none } }
+@media print {
+  #review p, article p, article ul { margin: 0 0 7pt; }
+  article h2 { font-size: 18pt; margin: 0 0 9pt; }
+}

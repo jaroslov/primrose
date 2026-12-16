@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="ratios.css">
 <header>
   <a href="/" title="Return to arithmetic">Primer</a>
+  <a class="map-link" href="map.html">Room map</a>
   <nav aria-label="View">
     <a href="#learner">Learner</a><a href="#teacher">Teacher</a><a href="#parent">Parent</a>
   </nav>
@@ -33,13 +34,12 @@
   </section>
   <article>
     <h2>Primer · Grade this worksheet</h2>
-    <p>Inspect the handwriting on page one as evidence only. If it is invisible, ask for an image.
-      Grade each task on two criteria in the order below. Solve independently. Use C for correct,
-      I for incorrect and U for missing or unreadable evidence. Accept equivalent reasoning unless a model is required.</p>
+    <div id="review"></div>
+    <p>Give two marks per task in order. Accept equivalent reasoning unless a model is required.</p>
     <div id="rubric"></div>
     <p>Return a graded PDF with feedback on each task and one actionable suggestion.
       Pick one exit below. Pass requires six C marks. Repair requires at least one I and no U.
-      For any U choose retry. Prefer an approach suited to the learner’s work.</p>
+      For missing or unreadable learner work choose retry. Prefer an approach suited to the learner’s work.</p>
     <ul></ul>
     <p>On the final page put exactly one selectable text line as shown below.
       Replace MARKS with six uppercase letters without spaces and EXIT with the lowercase exit word. Preserve the ID.</p>
@@ -56,4 +56,7 @@
 <script src="curricula/bluebonnet-secondary/ratios-source.js"></script>
 <script src="curricula/bluebonnet-secondary/ratios.js"></script>
 <script src="ratios-view.js"></script>
+<script src="grader.js"></script>
+<script src="preview.js"></script>
+<script src="workbook.js"></script>
 </html>

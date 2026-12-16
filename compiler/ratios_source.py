@@ -5,6 +5,7 @@ import subprocess
 from pathlib import Path
 
 from curriculum import ROOT, clean
+from credits import CREDIT, LICENSE
 
 BASE = 'https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_'
 
@@ -40,11 +41,8 @@ def main():
         title = re.match(r'\d+ (.+?) OBJECTIVES', student[s])[1]
         lessons.append(dict(title=title, student=s, teacher=t))
     target = 'In Goes the Kitchen Sink'
-    data = dict(base=BASE, license="https://creativecommons.org/licenses/by-nc/4.0/",
-                credit=("This work is based on original works of the Texas Education Agency and "
-                        "Carnegie Learning, Inc. This work is made available under a Creative "
-                        "Commons Attribution-Non-Commercial-4.0 International License. This does "
-                        "not in any way imply endorsement by those authors of this work."), lessons=lessons, student=locate(student, target),
+    data = dict(base=BASE, license=LICENSE,
+                credit=CREDIT, lessons=lessons, student=locate(student, target),
                 teacher=locate(teacher, target, 'Sample answers'),
                 family=locate(family, 'Family Guide MODULE 2', 'TOPIC 1 Ratios and Rates'))
     output = Path(__file__).resolve().parents[1] / 'web/curricula/bluebonnet-secondary/ratios-source.js'

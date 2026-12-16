@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primrose · Room map</title>
+<link rel="stylesheet" href="map.css">
+<header>
+  <strong>Primrose</strong>
+  <nav aria-label="Perspective">
+    <a href="#learner">Learner</a>
+    <a href="#teacher">Teacher</a>
+    <a href="#parent">Parent</a>
+  </nav>
+  <button id="overview">Collapse all</button>
+</header>
+<main>
+  <div class="root">
+    <small>Room map</small>
+    <h1>Mathematics</h1>
+    <div id="count"></div>
+  </div>
+  <div id="branches"></div>
+  <p id="help"></p>
+  <footer>Progress is local to this browser. Previewing a worksheet leaves your record unchanged.
+    <details><summary>Source credits</summary>
+      Bluebonnet Learning © 2024 Texas Education Agency, portions © 2021 Carnegie Learning, Inc.
+      Adapted with new explanations, exercises and paths.
+      <span id="credit"></span> <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>
+    </details>
+  </footer>
+</main>
+<script src="addition-rooms.js"></script>
+<script src="curricula/bluebonnet-secondary/ratios-source.js"></script>
+<script src="curricula/bluebonnet-secondary/ratios.js"></script>
+<script src="curricula/bluebonnet-secondary/equations-data.js"></script>
+<script src="map.js"></script>
+</html>

@@ -52,7 +52,7 @@ function sheet({room, pair: [a,b]}) {
 // The exact options printed for the grader also validate the returned choice.
 function routes(state) {
   const {room, passed} = state;
-  const options = {retry: 'any'};
+  const options = {retry: 'any', defect: 'invalid'};
   if (room !== 'start') options.start = 'repair';
   if (room === 'compare') options.finish = 'pass';
   else if (methods.includes(room) && !passed.includes('transfer')) options.transfer = 'pass';
@@ -70,6 +70,10 @@ function routes(state) {
 }
 function advance(state, marks, exit) {
   const gate = routes(state)[exit];
+  if (gate === 'invalid' && marks === 'UUUUUU') {
+    // A different numeric pair cannot repair a broken layout. Hold the original work.
+    return {room:state.room, passed:state.passed, hold:true};
+  }
   const pass = marks === 'CCCCCC';
   if (!/^[CIU]{6}$/.test(marks) || !Object.hasOwn(routes(state),exit) ||
       (gate !== 'any' && (marks.includes('U') || (gate !== 'either' && gate !== (pass ? 'pass' : 'repair'))))) {

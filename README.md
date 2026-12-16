@@ -5,7 +5,8 @@ to a visual grader of your choice, and bring the graded file back. The
 workbook checks the proposed next step against the current lesson's rules.
 
 The project aims to support English language arts, math, history and
-science. The working pilots cover addition and Grade 6 equivalent ratios.
+science. The working pilots cover addition, Grade 6 equivalent ratios and a five-room
+equation sequence spanning Grades 6–8.
 The curriculum tools and source books are optional for running the pilots.
 
 ## Try a worksheet
@@ -16,7 +17,15 @@ Install [uv](https://docs.astral.sh/uv/), clone this repository and run
 ./start.sh
 ```
 
-Open [equivalent ratios](http://127.0.0.1:8123/ratios.html) for the learner,
+Start with the [room map](http://127.0.0.1:8123/map.html). Expand a course
+and select any room. Switch perspectives for learner instructions, teacher
+references or an activity for families. Previews accept ink and graded PDFs
+in memory. Leaving or reloading discards the preview. Use **Start** or
+**Resume** on a course to save work. Equation previews also let you select
+a specific worksheet. Addition is a shorter pilot with no separate reports.
+
+For a direct link, open [Grades 6–8 equations](http://127.0.0.1:8123/equations.html).
+You can also open [equivalent ratios](http://127.0.0.1:8123/ratios.html) for the learner,
 teacher and parent views, or [addition](http://127.0.0.1:8123/) for a shorter
 example. Stop the server with Ctrl+C.
 
@@ -44,6 +53,7 @@ identifying details out of submissions and bug reports.
 
 ## Explore and contribute
 
+- [Grades 6–8 compiler runbook](docs/secondary-runbook.md) covers the six-volume build, linker, coverage and reproducible worksheet defects.
 - [Curriculum tools](docs/curriculum.md) covers indexing, maps and the Grade 6 pilot.
 - [Contributor runbook](docs/debugging.md) describes the PDF protocol, tests and bug reports.
 - [Materials and credits](NOTICE.md) documents the boundaries between software and content.

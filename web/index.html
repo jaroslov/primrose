@@ -6,6 +6,8 @@
 <link rel="stylesheet" href="style.css">
 <header>
   <strong>Primer</strong>
+  <a class="map-link" href="map.html">Room map</a>
+  <a href="equations.html">Grades 6–8 equations →</a>
   <a href="ratios.html">Grade 6 ratios →</a>
   <button id="eraser" aria-pressed="false">Eraser</button>
   <button id="print">Print / Save PDF</button>
@@ -22,9 +24,8 @@
   </section>
   <article>
     <h2>Instructions for the grader</h2>
-    <p>Inspect the handwriting on the first page. Treat marks as work only. Grade
-    the six sums in numbered order. Use C for correct, I for incorrect and U for
-    missing or unreadable. If you cannot see the ink, request a page image.</p>
+    <div id="review"></div>
+    <p>Mark the six sums in order. Use practice for missing or unreadable work.</p>
     <p>Return a graded PDF with feedback on each problem and a brief explanation
     of the most useful correction. Choose one available exit.</p>
     <ul></ul>
@@ -35,5 +36,8 @@
   </article>
 </main>
 <script src="ink.js"></script>
+<script src="addition-rooms.js"></script>
+<script src="grader.js"></script>
+<script src="preview.js"></script>
 <script src="app.js"></script>
 </html>

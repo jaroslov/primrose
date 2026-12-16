@@ -1,0 +1,224 @@
+const $ = selector => document.querySelector(selector);
+const notice = $('[role=status]');
+const report = $('#report');
+const preview = roomPreview(courseId,sequence);
+let db, current, events, savedId;
+const urls = [];
+function add(parent, tag, text, className='') {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  el.className = className;
+  parent.append(el);
+  return el;
+}
+function fail(error) {
+  notice.textContent = error.message || 'Unable to save locally. Check browser storage and reload.';
+}
+
+// Update the active sheet and its history atomically, even across browser tabs.
+function store(next, attempt) {
+  if (preview) return Promise.resolve();
+  const tx = db.transaction(['state','history'], 'readwrite');
+  const state = tx.objectStore('state');
+  const read = state.get('active');
+  const expected = savedId;
+  savedId = next.id;
+  const snapshot = structuredClone(next);
+  read.onsuccess = () => {
+    if (read.result?.id !== expected) {
+      tx.abort();
+      return;
+    }
+    if (attempt) tx.objectStore('history').add(attempt);
+    state.put(snapshot,'active');
+  };
+  return new Promise((resolve,reject)=>{
+    tx.oncomplete = resolve;
+    tx.onabort = ()=>reject(Error('Could not save. Check storage or reload to pick up another tab’s changes.'));
+  });
+}
+
+function updateCall() {
+  $('code').textContent = 'PRIMER1 ' + current.id + ' MARKS EXIT';
+}
+function fillSheet(section, page) {
+  const {room} = page;
+  section.querySelector('h1').textContent = titles[room];
+  section.querySelector('.example').textContent = examples[room];
+  decorate(section,page);
+  const list = section.querySelector('ol');
+  list.replaceChildren();
+  for (const [task] of sheet(page)) add(list,'li',task,'task');
+}
+function learner() {
+  $('main').hidden = false;
+  const {room, strokes} = current;
+  fillSheet($('main section'),current);
+  $('#rubric').replaceChildren();
+  sheet(current).forEach(([, criteria],i)=>{
+
+    add($('#rubric'),'p',(i+1)+'. '+criteria);
+  });
+  $('ul').replaceChildren();
+  for (const [exit,gate] of Object.entries(routes(current))) {
+    const rule = {pass:'Pass',repair:'Repair',either:'Pass or repair',any:'Any marks',invalid:'Invalid worksheet only'}[gate];
+    const label = exit==='defect' ? 'report a worksheet issue without scoring' : exit==='retry' ? 'fresh practice here' : exit==='finish' ? 'complete the unit' : titles[exit];
+    add($('ul'),'li',exit+' — '+rule+' · '+label);
+  }
+  updateCall();
+  eraserMode = false;
+  $('#eraser').setAttribute('aria-pressed','false');
+  events = new AbortController();
+  attachInkCanvas($('canvas'),strokes,()=>{
+    current.id = identifier();
+    updateCall();
+    store(current).catch(fail);
+  },events.signal);
+  notice.textContent = 'Write with Pencil or mouse. Save both PDF pages and send them to your grader.';
+}
+
+function teacher(history) {
+  teacherHeading(history);
+  const track = add(report,'div','','track');
+  for (const room of sequence) {
+    const passed = current.passed.includes(room);
+    const active = current.room===room;
+    const box = add(track,'div',titles[room],'step '+(active?'active':passed?'passed':''));
+    add(box,'b',active?(passed?'Revisiting':'Current'):passed?'Demonstrated':'Pending');
+  }
+  add(report,'h3','Graded work');
+  if (!history.length) add(report,'p','The first imported grade will appear here.');
+  for (const entry of history.reverse()) {
+    const details = add(report,'details','');
+    const defect = entry.exit==='defect';
+    const result = defect ? 'Worksheet defect · '+titles[entry.room] : titles[entry.room]+' → '+titles[entry.next];
+    add(details,'summary',result+' · '+new Date(entry.at).toLocaleString());
+    if (defect) add(details,'p','Unscored. See the worksheet report in the returned PDF.');
+    if (entry.seed !== undefined) {
+      add(details,'p',entry.room+' · seed '+entry.seed+' · '+entry.exit);
+      if (entry.exit==='defect') add(details,'code','python3 compiler/secondary.py replay '+entry.room+' '+entry.seed);
+    }
+    if (!defect) sheet(entry).forEach(([task,criteria],i)=>{
+      add(details,'p',task);
+      const labels = [...entry.marks.slice(i*2,i*2+2)].map(c=>({C:'Correct',I:'Incorrect',U:'Unclear'})[c]);
+      add(details,'div',labels.join(' / ')+' — '+criteria);
+    });
+    const a = add(details,'a','Open returned PDF ↗');
+    a.href = URL.createObjectURL(entry.file);
+    urls.push(a.href);
+    details.addEventListener('toggle',()=>{
+      if (!details.open || details.querySelector('section')) return;
+      const original = $('main section').cloneNode(true);
+      fillSheet(original,entry);
+      details.append(original);
+      const canvas = original.querySelector('canvas');
+      canvas.width = 1280;
+      canvas.height = 1600;
+      const ctx = canvas.getContext('2d');
+      ctx.lineWidth = 4;
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = '#18594b';
+      for (const {points} of entry.strokes) {
+        ctx.beginPath();
+        for (const point of points) ctx.lineTo(point.x*1280,point.y*1600);
+        ctx.lineTo(points.at(-1).x*1280,points.at(-1).y*1600);
+        ctx.stroke();
+      }
+    });
+    a.target='_blank';
+    a.rel='noopener';
+  }
+  teacherSources();
+}
+
+function render() {
+  events?.abort();
+  urls.splice(0).forEach(url=>URL.revokeObjectURL(url));
+  const view = !preview && ['#teacher','#parent'].includes(location.hash) ? location.hash : '#learner';
+  $('.map-link').href = 'map.html'+view+'/'+courseId+'/'+current.room;
+  for (const a of document.querySelectorAll('nav a')) {
+    if (a.hash===view) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  }
+  $('main').hidden = true;
+  report.replaceChildren();
+  report.hidden = false;
+  notice.textContent = preview ? 'Practice preview' : 'One learner · Saved in this browser on this device';
+  if (view==='#teacher') {
+    const read = db.transaction('history').objectStore('history').getAll();
+    read.onsuccess = ()=>{ if (location.hash==='#teacher') teacher(read.result); };
+  } else if (view==='#parent') parent();
+  else if (current.blocked) {
+    add(report,'h2','This lesson needs review');
+    add(report,'p','Every version was flagged. See Teacher for the reports. Progress is saved.');
+  } else if (current.room==='done') {
+    add(report,'h2',titles.done);
+    add(report,'p',completion);
+  } else {
+    report.hidden = true;
+    learner();
+  }
+  window.scrollTo(0,0);
+}
+$('#eraser').onclick = ()=>{
+  eraserMode = !eraserMode;
+  $('#eraser').setAttribute('aria-pressed',String(eraserMode));
+};
+$('#print').onclick = ()=>window.print();
+$('input').onchange = async event=>{
+  const input = event.target;
+  const file = input.files[0];
+  input.value = '';
+  if (!file) return;
+  input.disabled = true;
+  try {
+    const response = await fetch('/grade',{method:'POST',headers:{'Content-Type':'application/pdf'},body:file});
+    if (!response.ok) throw Error('Cannot read the grade. Check the final PRIMER1 line.');
+    const [id,marks,exit] = (await response.text()).split(' ');
+    if (id!==current.id || current.room==='done') throw Error('This grade belongs to a different worksheet version.');
+    const transition = advance(current,marks,exit);
+    const next = transition.hold ? {...current,id:identifier()} : newSheet(transition,current.pair ?? current.seed);
+    events?.abort();
+    await store(next,{...current,marks,exit,next:next.room,file,at:Date.now()});
+    current = next;
+    render();
+    if (exit==='defect') {
+      notice.textContent = 'Worksheet flagged. Progress unchanged. '+
+        (transition.hold?'Original work retained. ':'')+
+        (preview?'Keep the returned PDF for the report.':'Open Teacher for the report.');
+    } else {
+      notice.textContent = (preview ? 'Practice grade received. ' : 'Grade saved. ')+titles[next.room]+'.';
+    }
+  } catch(error) {
+    if (events?.signal.aborted) render();
+    fail(error);
+  } finally {
+    input.disabled=false;
+  }
+};
+
+credits();
+if (preview) {
+  current = previewPage(preview);
+  render();
+} else {
+  const openDB = indexedDB.open(storageName,1);
+  openDB.onupgradeneeded = ()=>{
+    openDB.result.createObjectStore('state');
+    openDB.result.createObjectStore('history',{autoIncrement:true});
+  };
+  openDB.onerror = fail;
+  openDB.onsuccess = ()=>{
+    db = openDB.result;
+    const read = db.transaction('state').objectStore('state').get('active');
+    read.onsuccess = async ()=>{
+      current = read.result || newSheet({room:sequence[0],passed:[]});
+      savedId = read.result?.id;
+      if (!read.result) {
+        try { await store(current); } catch (error) { fail(error); return; }
+      }
+      window.addEventListener('hashchange',render);
+      render();
+    };
+  };
+}

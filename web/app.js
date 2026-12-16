@@ -1,26 +1,6 @@
-const rooms = {
-  small: {
-    title: 'Add within five',
-    example: 'Start at 2. Count two steps to 3, then 4. Now try these.',
-    accepts: (a, b) => a + b <= 5,
-    next: 'ten',
-  },
-  ten: {
-    title: 'Add within ten',
-    example: 'Start at 5. Count on 3 more → 6, 7, 8. Write each sum.',
-    accepts: (a, b) => a + b >= 6 && a + b <= 10,
-    back: 'small', next: 'bridge',
-  },
-  bridge: {
-    title: 'Make ten to add',
-    example: '8 + 5 = 8 + 2 + 3 = 13. Show how you make ten.',
-    accepts: (a, b) => a + b > 10,
-    back: 'ten',
-  },
-};
-
 function exits(room) {
   const choices = { practice: 'Try fresh sums here. Use for any unreadable work.' };
+  choices.defect = 'Worksheet prevents assessment. Use only with UUUUUU.';
   if (room.back) choices.review = 'Return to easier sums if a prerequisite is missing and at least one answer is incorrect.';
   choices[room.next ? 'advance' : 'finish'] = 'Requires all six correct.';
   return choices;
@@ -28,6 +8,7 @@ function exits(room) {
 
 function destination(room, marks, exit) {
   if (!/^[CIU]{6}$/.test(marks) || !Object.hasOwn(exits(room), exit)) return;
+  if (exit === 'defect') return marks === 'UUUUUU' ? room : undefined;
   if (exit === 'practice') return room;
   if (exit === 'review') return !marks.includes('U') && marks.includes('I') ? rooms[room.back] : undefined;
   if (marks === 'CCCCCC') return room.next ? rooms[room.next] : null;
@@ -48,7 +29,8 @@ const select = selector => document.querySelector(selector);
 const statusLine = select('[role=status]');
 const eraser = select('#eraser');
 const storageKey = 'primer.arithmetic.v1';
-let page = JSON.parse(localStorage.getItem(storageKey)) || makePage(rooms.ten);
+const preview = roomPreview('addition', Object.keys(rooms));
+let page = preview ? makePage(rooms[preview]) : JSON.parse(localStorage.getItem(storageKey)) || makePage(rooms.ten);
 let events;
 
 function save() {
@@ -56,7 +38,7 @@ function save() {
   page.id = Array.from(crypto.getRandomValues(new Uint8Array(8)),
     byte => byte.toString(16).padStart(2, '0')).join('');
   select('code').textContent = 'PRIMER1 ' + page.id + ' MARKS EXIT';
-  localStorage.setItem(storageKey, JSON.stringify(page));
+  if (!preview) localStorage.setItem(storageKey, JSON.stringify(page));
 }
 
 function render() {
@@ -69,13 +51,20 @@ function render() {
     const restart = document.createElement('button');
     restart.textContent = 'Practice again';
     restart.onclick = () => {
-      localStorage.removeItem(storageKey);
+      if (!preview) localStorage.removeItem(storageKey);
       location.reload();
     };
     statusLine.append(' ', restart);
+    if (!preview) {
+      const map = document.createElement('a');
+      map.href = 'map.html#learner/addition';
+      map.textContent = 'Room map';
+      statusLine.append(' ', map);
+    }
     return;
   }
   const room = rooms[page.room];
+  graderReview('Addition v1 · room '+page.room+' · '+page.sums.map(pair=>pair.join('+')).join(', ')+'.', room.title+'.');
   select('h1').textContent = room.title;
   select('#example').textContent = room.example;
   select('ol').innerHTML = page.sums.map(([a, b], i) =>
@@ -109,10 +98,16 @@ select('input').onchange = async event => {
     if (page.complete || id !== page.id) throw Error('This grade belongs to a different version of the worksheet.');
     const next = destination(rooms[page.room], marks, exit);
     if (next === undefined) throw Error('That exit is unavailable for these marks.');
-    localStorage.setItem('primer.trace.' + id, JSON.stringify({...page, marks, exit, gradedAt: Date.now()}));
+    if (!preview) localStorage.setItem('primer.trace.' + id, JSON.stringify({...page, marks, exit, gradedAt: Date.now()}));
+    if (exit === 'defect') {
+      page.previous = id;
+      save();
+      statusLine.textContent = 'Worksheet flagged. Progress unchanged. Keep the returned PDF for the report.';
+      return;
+    }
     if (!next) {
       page = {complete: true, previous: id};
-      localStorage.setItem(storageKey, JSON.stringify(page));
+      if (!preview) localStorage.setItem(storageKey, JSON.stringify(page));
       render();
       return;
     }

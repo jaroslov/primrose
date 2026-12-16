@@ -36,3 +36,15 @@ test('every first model leads to transfer and every remaining model is required'
     visit(pass(first,'transfer'));
   }
 });
+
+test('a compromised worksheet holds the room without scoring learner work',()=>{
+  const graph = pass(initial,'graph');
+  assert.equal(routes(graph).defect,'invalid');
+  for (const marks of ['CCCCCC','ICCCCC','UUUUIU']) {
+    assert.throws(()=>advance(graph,marks,'defect'));
+  }
+  const result = advance(graph,'UUUUUU','defect');
+  assert(result.hold);
+  assert.equal(result.room,graph.room);
+  assert.deepEqual(result.passed,graph.passed);
+});

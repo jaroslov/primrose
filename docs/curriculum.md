@@ -1,6 +1,8 @@
 # Curriculum tools
 
-The compiler directory contains two source-specific extractors. Run the
+For the full middle-school index and playable equation sequence, follow
+the [Grades 6–8 compiler runbook](secondary-runbook.md). The two tools below
+are separate pilots. Run the
 commands from the repository root with Python 3.9+, SQLite FTS5, curl and
 Poppler's `pdftotext`. Both tools keep source PDFs in `.runtime/bluebonnet/`.
 Consult [the source notices](../NOTICE.md) before sharing derived material.
