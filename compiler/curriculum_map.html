@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primer · Curriculum map</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173e38;--line:#91aaa1;--muted:#506862;--paper:#fafbf6}
+body{margin:0;color:var(--ink);background:radial-gradient(#dce5db .8px,transparent .9px) 0 0/18px 18px,var(--paper);font:15px/1.45 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 4%;border-bottom:1px solid #d9e2da;background:var(--paper)}
+strong{font: bold 26px Georgia}
+header span{border-left:1px solid #b8c9bf;padding-left:14px}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #b9ccc2;background:white;padding:8px 13px;border-radius:8px}
+select{margin-left:auto;max-width:100%}
+button:hover,select:hover{border-color:var(--ink)}
+main{max-width:1660px;margin:auto;padding:36px 3% 100px}
+details,summary,.branch{position:relative}
+summary{display:block;cursor:pointer;list-style:none;border:1px solid #cfdbd4;border-radius:12px;background:white;box-shadow:0 3px 5px #153e3410;padding:16px}
+summary::-webkit-details-marker{display:none}
+summary:hover,details[open]>summary{border-color:var(--tone,var(--ink))}
+summary:after{content:'+';position:absolute;right:13px;top:12px;font:20px/24px system-ui;text-align:center;width:24px;border-radius:50%;color:var(--tone,var(--ink));background:var(--wash,#eff4f1)}
+details[open]>summary:after{content:'−'}
+small{display:block;font: bold 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--tone);padding-right:24px}
+#root>summary{background:var(--ink);color:white;max-width:560px;margin:auto;padding:22px 32px;text-align:center}
+#root small.head{color:#b9dfcd;padding:0}
+h1{font:clamp(23px,2.2vw,32px)/1.14 Georgia;margin:10px 0 14px}
+#stats{font-size:14px;color:#d9ede4}
+#topics{display:flex;padding-top:27px;position:relative}
+#topics:before,.branch:after{content:'';position:absolute;left:50%;height:28px;border-left:1.5px solid var(--line);top:0}
+.branch{flex:1 1 0;min-width:0;padding:28px 9px 0;transition:flex-grow .32s}
+.branch:has(>details[open]){flex-grow:1.55}
+.branch:before{content:'';border-top:1.5px solid var(--line);position:absolute;left:0;right:0;top:0}
+.branch:first-child:before{left:50%}
+.branch:last-child:before{right:50%}
+.topic>summary{border-top:4px solid var(--tone);padding:18px}
+.topic>summary b{display:block;font:21px/1.23 Georgia;margin:14px 0 18px;overflow-wrap:anywhere}
+.topic[open]>summary{background:var(--wash)}
+footer{font-size:13px;color:var(--muted)}
+.children{padding-left:22px}
+.children>details{padding-top:12px}
+.children>details:before{content:'';position:absolute;left:-12px;top:0;bottom:0;border-left:1.5px solid var(--tone)}
+.children>details:last-child:before{bottom:auto;height:37px}
+.children>details:after{content:'';position:absolute;left:-12px;top:36px;width:12px;border-top:1.5px solid var(--tone)}
+.lesson summary{padding:14px}
+.lesson small{margin-bottom:6px}
+.lesson[open]>summary{background:var(--wash)}
+.materials{margin:0 5px;background:white;padding:8px 12px 12px;border:1px solid #d4ded7;border-radius:0 0 10px 10px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;padding:8px 0;border-bottom:1px solid #e5ebe6;font-size:14px}
+.row span:first-letter{text-transform:uppercase}
+a,.jump{color:var(--tone,var(--ink));text-underline-offset:3px}
+.row a{padding:3px;font-variant-numeric:tabular-nums}
+.jump{margin-top:10px;width:100%;font-size:13px}
+#hint{text-align:center;color:var(--muted);margin:32px auto;font-size:14px}
+@media(max-width:960px){
+ #topics{display:block;padding:0 0 0 22px}
+ #topics:before,.branch:after{display:none}
+ .branch{padding:15px 0 0}
+ .branch:before,.branch:first-child:before,.branch:last-child:before{left:-13px;top:0;right:auto;height:100%;border-left:1px solid var(--line);border-top:0}
+ .branch:last-child:before{height:46px}
+ .branch:after{display:block;height:0;width:13px;top:46px;left:-13px;border-top:1px solid var(--line)}
+ #root>summary{max-width:none}
+ main{padding-top:20px}
+ header{gap:8px}
+}
+@media(max-width:600px){header span{flex:1}select{margin:0;flex:1}strong{font-size:22px}header span{min-width:60%}}
+@media(prefers-reduced-motion:reduce){.branch{transition:none}}
+</style>
+<header><strong>Primer</strong><span>Curriculum map</span>
+<select aria-label="Go to lesson"><option value="">Go to lesson…</option></select>
+<button id="reset">Overview</button></header>
+<main>
+<details id="root" open><summary><small class="head"></small><h1></h1><div id="stats"></div></summary>
+<div id="topics"></div></details>
+<p id="hint">Open a topic, then a lesson. Page numbers link to the teacher edition.</p>
+<footer id="credit"></footer>
+</main>
+<script>
+const data = /*DATA*/;
+const credit = document.querySelector('#credit');
+credit.textContent = 'Local study map · Extracted objectives and references. Check the source edition before sharing.';
+if(data.edition==='1'){
+  credit.textContent += ' Adapted from Texas Education Agency K–5 Math © 2024, based on Great Minds’ Eureka Math® K–5 PDF Files. ';
+  const terms = document.createElement('a');
+  terms.href = 'https://tea.texas.gov/curriculum-and-instruction/instructional-materials/tea-available-materials/k-5-math-open-education-resources-oer-license';
+  terms.textContent = 'TEA license information';
+  credit.append(terms);
+}
+const lessons = data.topics.flatMap(t=>t.lessons);
+const colors = [['#166c59','#e5f4e9'],['#325c99','#e9f1fc'],['#9c4c21','#fff1df'],['#75529b','#f2ecfa']];
+const root = document.querySelector('#root');
+const picker = document.querySelector('select');
+const make = (parent,tag,text,cls)=>{
+  const node=document.createElement(tag);
+  if(cls) node.className=cls;
+  if(text) node.textContent=text;
+  parent.append(node);
+  return node;
+};
+function link(parent,page,label){
+  const a=make(parent,'a',label);
+  a.href=data.pdf+'#page='+page;
+  a.target='_blank';
+  a.rel='noopener';
+  a.title='Teacher edition · PDF page '+page;
+}
+function reveal(number){
+  const target=document.getElementById('lesson-'+number);
+  root.open=true;
+  target.closest('.topic').open=true;
+  target.open=true;
+  target.firstChild.focus({preventScroll:true});
+  requestAnimationFrame(()=>target.scrollIntoView({block:'center'}));
+  picker.value='';
+}
+picker.onchange=()=>{if(picker.value) reveal(picker.value)};
+document.querySelector('#reset').onclick=()=>{
+  root.open=true;
+  root.querySelectorAll('details').forEach(d=>d.open=false);
+  window.scrollTo(0,0);
+};
+document.querySelector('.head').textContent='Bluebonnet  /  Grade '+data.grade+'  /  Module '+data.module;
+document.querySelector('h1').textContent=data.title;
+document.querySelector('#stats').textContent=data.topics.length+' topics   ·   '+lessons.length+' lessons   ·   '+data.pages+' pages';
+data.topics.forEach((t,i)=>{
+  const branch=make(document.querySelector('#topics'),'div','','branch');
+  const [tone,wash]=colors[i%colors.length];
+  branch.style.setProperty('--tone',tone);
+  branch.style.setProperty('--wash',wash);
+  const topic=make(branch,'details','','topic');
+  const summary=make(topic,'summary');
+  make(summary,'small','Topic '+t.id);
+  make(summary,'b',t.title || 'Topic '+t.id);
+  make(summary,'footer','Lessons '+t.lessons[0].number+'–'+t.lessons.at(-1).number+'  ·  '+t.lessons.length+' lessons');
+  const children=make(topic,'div','','children');
+  const standards=make(children,'details');
+  make(standards,'summary','Topic standards');
+  const info=make(standards,'div',t.standards.join(' · '),'materials');
+  if(t.page) link(make(info,'div'),t.page,'Topic overview ↗');
+  for(const lesson of t.lessons){
+    const n=lesson.number;
+    picker.add(new Option('Topic '+t.id+' · Lesson '+n,n));
+    const node=make(children,'details','','lesson');
+    node.id='lesson-'+n;
+    const label=make(node,'summary');
+    make(label,'small','Lesson '+n);
+    make(label,'div',lesson.objective);
+    const materials=make(node,'div','','materials');
+    make(materials,'small','PDF pages');
+    for(const [kind,pages] of Object.entries(lesson.materials)){
+      const row=make(materials,'div','','row');
+      make(row,'span',kind==='unresolved'?'Unclear header':kind);
+      const links=make(row,'div');
+      pages.forEach(p=>link(links,p,String(p)));
+    }
+    for(const peer of lessons.filter(l=>l.number!==n && l.objective===lesson.objective)){
+      make(materials,'button','Same objective · Lesson '+peer.number+' →','jump').onclick=()=>reveal(peer.number);
+    }
+  }
+});
+</script>
+</html>

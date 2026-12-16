@@ -1,0 +1,12 @@
+.runtime/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+
+# Local research and learner artifacts
+*.pdf
+*.epub
+*.sqlite*
+*.jsonl

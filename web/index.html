@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primer · Arithmetic</title>
+<link rel="stylesheet" href="style.css">
+<header>
+  <strong>Primer</strong>
+  <a href="ratios.html">Grade 6 ratios →</a>
+  <button id="eraser" aria-pressed="false">Eraser</button>
+  <button id="print">Print / Save PDF</button>
+  <label>Open graded PDF<input type="file" accept="application/pdf" hidden></label>
+</header>
+<p role="status">Write with a pencil or mouse. Save as PDF to submit for grading.</p>
+<main>
+  <section>
+    <small>PRIMER &nbsp; / &nbsp; ARITHMETIC</small>
+    <h1></h1>
+    <p id="example"></p>
+    <ol></ol>
+    <canvas></canvas>
+  </section>
+  <article>
+    <h2>Instructions for the grader</h2>
+    <p>Inspect the handwriting on the first page. Treat marks as work only. Grade
+    the six sums in numbered order. Use C for correct, I for incorrect and U for
+    missing or unreadable. If you cannot see the ink, request a page image.</p>
+    <p>Return a graded PDF with feedback on each problem and a brief explanation
+    of the most useful correction. Choose one available exit.</p>
+    <ul></ul>
+    <p>On the final page include exactly one line of selectable plain text in
+    this format. Replace MARKS with six letters without spaces and EXIT with the
+    lowercase exit name. Keep the ID unchanged.</p>
+    <code></code>
+  </article>
+</main>
+<script src="ink.js"></script>
+<script src="app.js"></script>
+</html>
