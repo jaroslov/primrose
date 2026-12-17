@@ -1,0 +1,7 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="bridge">
+  <w:title>Make ten to add</w:title>
+  <w:example>8 + 5 = 8 + 2 + 3 = 13. Show how you make ten.</w:example>
+  <w:links inputs="ten" pass="finish" repair="ten" />
+  <w:work kind="addition" minimum="11" maximum="18" surface="blank" />
+  <w:parent>There are eight eggs in a carton. If five more arrive, how many bring the total to ten? How many are left?</w:parent>
+</w:worksheet>

@@ -41,17 +41,18 @@ python3 compiler/secondary.py replay balance 0
 ```
 
 * **build** writes the local FTS5 database `secondary.sqlite` in that cache
-  and the browser artifact `web/curricula/bluebonnet-secondary/equations-data.js`.
-  Inspect the diff before publishing. Never hand-edit generated sheets.
+  and equation XML under `.runtime/proposals/`. Follow the
+  [asset review process](assets.md) to accept selected changes.
 * **--offline** forbids downloading missing books. **--check** compares
-  the regenerated artifact to the checked-in one and refreshes only the
-  local database on success. Use both flags in a populated cache.
+  fresh XML with the last local proposal and refreshes the local database
+  on success. Run build once before checking.
 * **catalog** lists source IDs. For example, g7m3t2 means Grade 7, Module 3,
   Topic 2. **topic** shows lesson openings and reflection evidence.
   **search** returns literal phrase matches in grade, volume, PDF page
   order of fields, ranked by FTS5. Page numbers include front matter.
 * **replay** regenerates the question/key pairs from the named room and
-  seed (0–11). It needs only the matching version of the generator.
+  seed (0–11). It reproduces the generator proposal. Check the corresponding
+  variant in `assets/worksheets/equations/` for subsequent editorial changes.
 
 ### Edition 1 baseline
 
@@ -97,7 +98,7 @@ No reports are uploaded automatically.
 | Missing or extra lesson | Compare the opening footer with the course contents and page 9 sample. Check singular OBJECTIVE headings. | parse and validate in compiler/secondary.py |
 | Skill missing or duplicated | Inspect layout text for column breaks, hyphenation or adjacent rows. Compare with the reflection page. | skills in compiler/secondary.py |
 | Missing or ambiguous room match | Check grade, title and reflection phrase in the same topic. Resolve ambiguity explicitly. | RULES and link in compiler/equations.py |
-| Wrong equation or key | Replay the seed, simplify both sides and check the proposed solution. | worksheet and equation in compiler/equations.py |
+| Wrong equation or key | Replay the seed, simplify both sides and check the proposed solution. | assets/worksheets/equations/ and compiler/equations.py |
 | Broken PDF or rejected action | Inspect page count, line wrapping, ID, marks and allowed exits. Try synthetic ink. | web/workbook.js, web/equations-view.js, web/ratios.css or server.py |
 
 If Poppler changed, move the matching SHA-named .utf8.layout file aside
@@ -127,7 +128,9 @@ is external. The server reads the response and the browser checks gates.
 
 ## 5. Fix and verify
 
-Start with a failing test. Correct the earliest responsible layer.
+Start with a failing test. Edit reviewed XML directly for a single correction.
+For generator changes, rebuild and review proposals before updating assets.
+Run `python3 publish.py` after accepting edits. Correct the earliest responsible layer.
 For a new room, add an evidence rule, prior room IDs, example and generator
 case. Confirm that the shared equation rubric is appropriate. Other task
 types will need their own renderer and criteria. Keep stable IDs and
@@ -137,6 +140,7 @@ attempts before deployment so history still describes the original work.
 ```sh
 python3 compiler/secondary.py build --offline
 python3 compiler/secondary.py build --offline --check
+python3 publish.py --check
 uv run --with pypdf==6.21.4 python -m unittest discover -s tests
 node --test tests/*.test.js
 git diff --check

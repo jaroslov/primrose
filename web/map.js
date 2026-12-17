@@ -1,28 +1,10 @@
 // Catalog entries come from the same definitions as the printable workbooks.
-const ratioRooms = Object.keys(titles).filter(key=>key!=='done');
 const courses = {
-  addition:{name:'Addition',level:'Foundations',url:'index.html',start:'ten',nodes:rooms},
-  ratios:{name:'Equivalent ratios',level:'Grade 6',url:'ratios.html',start:'start',db:'primer.ratios.v1',
-    nodes:Object.fromEntries(ratioRooms.map(key=>[key,{title:titles[key],example:examples[key]}]))},
-  equations:{name:'Equations',level:'Grades 6–8',url:'equations.html',start:'add',
+  addition:{name:'Addition',level:'Foundations',url:'index.html',start:additionBook.entry,nodes:rooms},
+  ratios:{name:'Equivalent ratios',level:'Grade 6',url:'ratios.html',start:ratioBook.entry,db:'primer.ratios.v1',
+    nodes:ratioBook.rooms},
+  equations:{name:'Equations',level:'Grades 6–8',url:'equations.html',start:compiled.entry,
     db:'primer.equations.v'+compiled.version,nodes:compiled.rooms}
-};
-const prompts = {
-  small:'Put three coins on the table. Add two more. Ask your learner to count on from three.',
-  ten:'Hold up six fingers, then add three. What number comes after six? Count the three steps together.',
-  bridge:'There are eight eggs in a carton. If five more arrive, how many bring the total to ten? How many are left?',
-  start:'Mix two spoons of juice with three of water. How would you double the recipe without changing the taste?',
-  scale:'Ask what happens to both amounts if you halve a recipe. What stays the same?',
-  table:'Make a table for one, two and three batches of a favorite recipe. Which numbers change together?',
-  lines:'Draw two rows of equally spaced marks. Count by twos above and threes below. Which numbers line up?',
-  graph:'Plot two red beads for every three blue ones. Ask why all the points line up with zero.',
-  transfer:'Ask how much water goes with six cups of juice if two cups of juice need five of water. Listen for the same multiplier.',
-  compare:'Ask for two ways to show the same mix. Which makes it easiest to double a batch? Why?',
-  add:'A box and five loose pencils make twelve pencils. How many are hidden? Ask how to check.',
-  multiply:'Four equal bags hold twenty apples. How many are in one bag? Ask for a multiplication check.',
-  twostep:'Three identical tickets plus a $2 fee cost $17. Which cost should you remove first?',
-  balance:'Imagine equal weights on both sides of a scale. Why can we take the same amount off each side?',
-  classify:'Ask whether adding 3 to a number could ever equal adding 4 to that same number. What if both sides add 3?'
 };
 function add(parent,tag,text='',cls=''){
   const el=document.createElement(tag);
@@ -83,7 +65,7 @@ function describe(el,id,key){
   const seed=Number(el.dataset.seed || 0);
   if(role==='parent'){
     add(body,'small','Try together');
-    add(body,'p',prompts[key]);
+    add(body,'p',node.parent);
   }else{
     add(body,'small',role==='teacher'?'Instruction':'How it works');
     add(body,'p',node.example);
@@ -106,7 +88,7 @@ function describe(el,id,key){
   if(role!=='teacher') return;
   const info=add(body,'div','','info');
   if(node.sheets){
-    const names=node.requires.map(k=>course.nodes[k].title);
+    const names=node.prerequisites.map(k=>course.nodes[k].title);
     add(info,'p','Prerequisites · '+(names.join(', ') || 'Entry room'));
     add(info,'small','Questions and key');
     for(const [task,answer] of node.sheets[seed]) add(info,'div',task+' → '+answer);
@@ -114,10 +96,7 @@ function describe(el,id,key){
     link(refs,node.lesson+' ↗',node.url+'#page='+node.page);
     link(refs,'Skill reference ↗',node.url+'#page='+node.reflection);
   }else if(id==='ratios'){
-    const pass = key==='start' ? 'Choose a first model.' : methods.includes(key) ?
-      'Check transfer after the first model, then cover the remaining models.' :
-      key==='transfer' ? 'Return to the remaining models.' : 'Demonstrate all four models to finish.';
-    add(info,'p',pass);
+    add(info,'p',node.teacher);
     link(info,'Bluebonnet target ↗',source.base+'SE_Vol_1.pdf#page='+source.student);
   }else{
     add(info,'p',node.next?'Advance to '+rooms[node.next].title+'.':'Finish the course.');
@@ -164,7 +143,7 @@ async function refresh(){
       const active=key===state?.room;
       el.classList.toggle('current',active);
       const status=active?(state.blocked?'Needs review':'Current'):passed.includes(key)?'✓ Demonstrated':
-        !state && !failed && key===course.start?'Start here':id==='addition'&&key==='small'?'Review':'';
+        !state && !failed && key===course.start?'Start here':id==='addition'&&course.nodes[course.start].back===key?'Review':'';
       el.querySelector('.status').textContent=[course.nodes[key].grade?'Grade '+course.nodes[key].grade:'',status].filter(Boolean).join(' · ');
     }
   }

@@ -1,0 +1,14 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="scale">
+  <w:title>Scale both amounts</w:title>
+  <w:example>Multiply or divide both numbers by the same factor. For 4 red to 6 blue, halving gives 2 to 3. Doubling gives 8 to 12.</w:example>
+  <w:objective>Apply the same multiplicative factor to both quantities.</w:objective>
+  <w:drawing>2 : 3   ← ÷2 —   4 : 6   — ×2 →   8 : 12</w:drawing>
+  <w:links inputs="start table lines graph transfer compare" pass="transfer table lines graph compare" repair="start table lines graph" />
+  <w:work kind="ratios" factor="1" model="yes" surface="blank" preview="start">
+    <w:item id="1" rubric="Correct pairs; requested model accurately constructed.">One batch has {a} red to {b} blue. Write both multiplications for one and two batches.</w:item>
+    <w:item id="2" rubric="All pairs correct; accurate labeled model or explicit scaling.">Use the same model for 1, 2 and 3 batches of {aPlusOne} red to {bPlusOne} blue.</w:item>
+    <w:item id="3" rubric="Correct smaller and larger pairs; requested model shows both.">A mix has {aDouble} red to {bDouble} blue. Use this method to show half and double the mix.</w:item>
+  </w:work>
+  <w:parent>Ask what happens to both amounts if you halve a recipe. What stays the same?</w:parent>
+  <w:teacher>Check transfer after the first model, then cover the remaining models.</w:teacher>
+</w:worksheet>

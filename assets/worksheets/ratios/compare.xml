@@ -1,0 +1,13 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="compare">
+  <w:title>One ratio, four models</w:title>
+  <w:example>Work independently. Use the same smaller and larger pairs in all four models. Label the quantities.</w:example>
+  <w:objective>Connect four representations and justify a choice. Constructing graph paper is outside the target.</w:objective>
+  <w:links inputs="start scale table lines graph transfer" pass="finish" repair="start scale table lines graph" />
+  <w:work kind="ratios" factor="2" model="no" surface="blank" preview="start scale table lines graph transfer">
+    <w:item id="1" rubric="Correct factors and pairs; table with all three pairs.">Start with {a} red to {b} blue. Show a smaller and larger equivalent pair by scaling, then in a table.</w:item>
+    <w:item id="2" rubric="Aligned proportional ticks; correctly labeled and scaled graph with all three points.">Show the three pairs on a double number line and a coordinate graph.</w:item>
+    <w:item id="3" rubric="Defensible method choice; correct result with work.">Which model would you use to find the blue count for {aFive} red? Explain why and solve.</w:item>
+  </w:work>
+  <w:parent>Ask for two ways to show the same mix. Which makes it easiest to double a batch? Why?</w:parent>
+  <w:teacher>Demonstrate all four models to finish.</w:teacher>
+</w:worksheet>

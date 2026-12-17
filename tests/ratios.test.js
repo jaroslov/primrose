@@ -2,8 +2,9 @@ const {test} = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const {advance, routes, methods} = vm.runInNewContext(
-  fs.readFileSync(require.resolve('../web/curricula/bluebonnet-secondary/ratios.js'), 'utf8')+'\n({advance,routes,methods})');
+const {advance, routes, methods, newSheet} = vm.runInNewContext(
+  ['ratios-source.js','ratios.js'].map(file=>
+    fs.readFileSync(require.resolve('../web/curricula/bluebonnet-secondary/'+file),'utf8')).join('\n')+'\n({advance,routes,methods,newSheet})',{crypto:require('node:crypto').webcrypto});
 const initial = {room:'start',passed:[]};
 const pass = (state,exit)=>advance(state,'CCCCCC',exit);
 
@@ -24,7 +25,7 @@ test('every first model leads to transfer and every remaining model is required'
     if (!pending.length) {
       const compare = pass(state,'compare');
       assert.throws(()=>advance(compare,'CCCCCI','finish'));
-      assert.equal(pass(compare,'finish').room,'done');
+      assert.equal(newSheet(pass(compare,'finish')).room,'done');
     } else {
       assert.throws(()=>pass(state,'compare'));
       for (const method of pending) visit(pass(state,method));

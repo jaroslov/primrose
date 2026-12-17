@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="multiply">
+  <w:title>Undo multiplication</w:title>
+  <w:example>Divide both sides by the coefficient of x. For 4x = 20, divide by 4 to get x = 5. Check with 4 × 5 = 20.</w:example>
+  <s:student grade="6" lesson="g6m4t2l3" page="181" reflection="241" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_SE_Vol_2.pdf" sha256="ed66b992eedf4bd6380a54594969a9c4ee885810b9d079afcebc7266ff0dce7e" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <w:links inputs="add twostep" pass="twostep" repair="add" prerequisites="add" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="x = 13">4x = 52</w:item>
+      <w:item id="2" answer="x = 12">6x = 72</w:item>
+      <w:item id="3" answer="x = 11">5x = 55</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="x = 11">4x = 44</w:item>
+      <w:item id="2" answer="x = 12">7x = 84</w:item>
+      <w:item id="3" answer="x = 9">3x = 27</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x = 5">7x = 35</w:item>
+      <w:item id="2" answer="x = 6">6x = 36</w:item>
+      <w:item id="3" answer="x = 12">3x = 36</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x = 2">4x = 8</w:item>
+      <w:item id="2" answer="x = 11">6x = 66</w:item>
+      <w:item id="3" answer="x = 8">6x = 48</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x = 3">6x = 18</w:item>
+      <w:item id="2" answer="x = 7">4x = 28</w:item>
+      <w:item id="3" answer="x = 10">6x = 60</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="x = 8">8x = 64</w:item>
+      <w:item id="2" answer="x = 4">2x = 8</w:item>
+      <w:item id="3" answer="x = 12">7x = 84</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x = 12">7x = 84</w:item>
+      <w:item id="2" answer="x = 6">6x = 36</w:item>
+      <w:item id="3" answer="x = 10">7x = 70</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x = 5">7x = 35</w:item>
+      <w:item id="2" answer="x = 7">6x = 42</w:item>
+      <w:item id="3" answer="x = 10">8x = 80</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x = 4">4x = 16</w:item>
+      <w:item id="2" answer="x = 2">7x = 14</w:item>
+      <w:item id="3" answer="x = 7">5x = 35</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x = 3">5x = 15</w:item>
+      <w:item id="2" answer="x = 6">8x = 48</w:item>
+      <w:item id="3" answer="x = 10">3x = 30</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x = 9">8x = 72</w:item>
+      <w:item id="2" answer="x = 5">3x = 15</w:item>
+      <w:item id="3" answer="x = 12">2x = 24</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x = 2">2x = 4</w:item>
+      <w:item id="2" answer="x = 6">3x = 18</w:item>
+      <w:item id="3" answer="x = 8">4x = 32</w:item>
+    </w:variant>
+  </w:work>
+  <w:parent>Four equal bags hold twenty apples. How many are in one bag? Ask for a multiplication check.</w:parent>
+  <w:direction>Solve each equation for x. Show the steps that keep both sides equal.</w:direction>
+  <w:rubric>Correct result ({answer}); valid transformations or substitution check.</w:rubric>
+</w:worksheet>

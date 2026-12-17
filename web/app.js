@@ -1,3 +1,4 @@
+const guidance = additionBook.guidance;
 function exits(room) {
   const choices = { practice: 'Try fresh sums here. Use for any unreadable work.' };
   choices.defect = 'Worksheet prevents assessment. Use only with UUUUUU.';
@@ -18,7 +19,7 @@ function makePage(room) {
   const pool = [];
   for (let a = 1; a <= 9; a++) {
     for (let b = 1; b <= 9; b++) {
-      if (room.accepts(a, b)) pool.push([a, b]);
+      if (a + b >= room.minimum && a + b <= room.maximum) pool.push([a, b]);
     }
   }
   const sums = Array.from({length: 6}, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
@@ -30,7 +31,7 @@ const statusLine = select('[role=status]');
 const eraser = select('#eraser');
 const storageKey = 'primer.arithmetic.v1';
 const preview = roomPreview('addition', Object.keys(rooms));
-let page = preview ? makePage(rooms[preview]) : JSON.parse(localStorage.getItem(storageKey)) || makePage(rooms.ten);
+let page = preview ? makePage(rooms[preview]) : JSON.parse(localStorage.getItem(storageKey)) || makePage(rooms[additionBook.entry]);
 let events;
 
 function save() {
@@ -47,7 +48,7 @@ function render() {
   if (page.complete) {
     select('main').hidden = true;
     select('header').hidden = true;
-    statusLine.textContent = 'Addition complete. Well done!';
+    statusLine.textContent = guidance.completion;
     const restart = document.createElement('button');
     restart.textContent = 'Practice again';
     restart.onclick = () => {
@@ -65,6 +66,7 @@ function render() {
   }
   const room = rooms[page.room];
   graderReview('Addition v1 · room '+page.room+' · '+page.sums.map(pair=>pair.join('+')).join(', ')+'.', room.title+'.');
+  select('#grading').textContent = guidance.grading;
   select('h1').textContent = room.title;
   select('#example').textContent = room.example;
   select('ol').innerHTML = page.sums.map(([a, b], i) =>

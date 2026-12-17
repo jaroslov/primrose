@@ -53,6 +53,12 @@ identifying details out of submissions and bug reports.
 
 ## Explore and contribute
 
+Edit [worksheet and curriculum XML](docs/assets.md) in `assets/`.
+Run `python3 publish.py` to refresh browser data and `python3 publish.py --check`
+to verify it. Bluebonnet importers write separate proposals for review.
+Use the [three-way XML merger](docs/assets.md#merge-three-editions) to
+combine compiler, human and agent edits in a separate review directory.
+
 - [Grades 6–8 compiler runbook](docs/secondary-runbook.md) covers the six-volume build, linker, coverage and reproducible worksheet defects.
 - [Curriculum tools](docs/curriculum.md) covers indexing, maps and the Grade 6 pilot.
 - [Contributor runbook](docs/debugging.md) describes the PDF protocol, tests and bug reports.

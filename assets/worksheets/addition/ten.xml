@@ -1,0 +1,7 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="ten">
+  <w:title>Add within ten</w:title>
+  <w:example>Start at 5. Count on 3 more → 6, 7, 8. Write each sum.</w:example>
+  <w:links inputs="small bridge" pass="bridge" repair="small" />
+  <w:work kind="addition" minimum="6" maximum="10" surface="blank" />
+  <w:parent>Hold up six fingers, then add three. What number comes after six? Count the three steps together.</w:parent>
+</w:worksheet>

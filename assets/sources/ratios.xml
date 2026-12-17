@@ -1,0 +1,12 @@
+<s:references xmlns:s="urn:primrose:source:1" id="ratios" base="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_" license="https://creativecommons.org/licenses/by-nc/4.0/">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <s:student page="352" />
+  <s:teacher page="602" />
+  <s:family page="39" />
+  <s:lesson id="1" student="253" teacher="457">Introduction to Ratio and Ratio Reasoning</s:lesson>
+  <s:lesson id="2" student="271" teacher="483">Comparing Ratios and Rates to Solve Problems</s:lesson>
+  <s:lesson id="3" student="283" teacher="507">Determining Equivalent Ratios and Rates</s:lesson>
+  <s:lesson id="4" student="305" teacher="537">Using Tables to Represent Equivalent Ratios and Rates</s:lesson>
+  <s:lesson id="5" student="321" teacher="561">Graphs of Ratios and Rates</s:lesson>
+  <s:lesson id="6" student="341" teacher="591">Using and Comparing Ratio and Rate Representations</s:lesson>
+</s:references>

@@ -1,0 +1,17 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="equations" entry="add" version="1">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:room id="add" pass="multiply twostep" repair="" />
+  <c:room id="multiply" pass="twostep" repair="add" />
+  <c:room id="twostep" pass="balance" repair="add multiply" />
+  <c:room id="balance" pass="classify" repair="twostep" />
+  <c:room id="classify" pass="finish" repair="balance" />
+  <c:guidance>
+    <c:completion>You solved equations across three grades and classified their solutions. Open Teacher to review the evidence.</c:completion>
+    <c:teacher>Primrose requires six correct marks before moving ahead. A repair returns to a prerequisite. A reported defect replaces the sheet without changing progress.</c:teacher>
+    <c:parent>Keeping equations in balance</c:parent>
+    <c:goal>The goal is to find which values make both sides equal and explain why each step works.</c:goal>
+    <c:activity>Two identical bags of apples and three loose apples weigh 13 pounds in total. The loose apples weigh 1 pound each. What does each bag weigh?</c:activity>
+    <c:hint>Subtract 3 pounds to leave 10. Split that equally between the bags, then check that 5 + 5 + 3 = 13.</c:hint>
+  </c:guidance>
+  <c:mastery required="add multiply twostep balance classify" />
+</c:curriculum>

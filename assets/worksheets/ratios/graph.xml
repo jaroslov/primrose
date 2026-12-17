@@ -1,0 +1,13 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="graph">
+  <w:title>Plot equivalent ratios</w:title>
+  <w:example>Use red for x and blue for y. Each batch adds 2 across and 3 up. The points line up with the origin.</w:example>
+  <w:objective>Plot equivalent ratios as ordered pairs and label the quantities. Constructing a coordinate grid from scratch is outside the target. Check whether each response area supports verifiable plotting.</w:objective>
+  <w:links inputs="start scale table lines transfer compare" pass="transfer scale table lines compare" repair="start scale table lines" />
+  <w:work kind="ratios" factor="1" model="yes" surface="blank" preview="start" illustration="ratioPlot">
+    <w:item id="1" rubric="Correct pairs; requested model accurately constructed.">One batch has {a} red to {b} blue. Plot the pairs on labeled axes from zero for one and two batches.</w:item>
+    <w:item id="2" rubric="All pairs correct; accurate labeled model or explicit scaling.">Use the same model for 1, 2 and 3 batches of {aPlusOne} red to {bPlusOne} blue.</w:item>
+    <w:item id="3" rubric="Correct smaller and larger pairs; requested model shows both.">A mix has {aDouble} red to {bDouble} blue. Use this method to show half and double the mix.</w:item>
+  </w:work>
+  <w:parent>Plot two red beads for every three blue ones. Ask why all the points line up with zero.</w:parent>
+  <w:teacher>Check transfer after the first model, then cover the remaining models.</w:teacher>
+</w:worksheet>

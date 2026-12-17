@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="classify">
+  <w:title>How many solutions?</w:title>
+  <w:example>Simplify both sides. If x cancels, a true statement like 4 = 4 means all real numbers work. A false statement means none work. Otherwise solve for x.</w:example>
+  <s:student grade="8" lesson="g8m4t1l2" page="221" reflection="247" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf" sha256="6cf513f5e479e4c85cd708bd05cb24f81ece4ff5f5f2bd8b41a470059e42f67f" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <w:links inputs="balance" pass="finish" repair="balance" prerequisites="balance" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="no solution">2(4x − 12) = 8x − 23</w:item>
+      <w:item id="2" answer="x = -10">7x + 7 = 5x − 13</w:item>
+      <w:item id="3" answer="all real numbers">3(6x + 3) = 18x + 9</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="all real numbers">5(6x + 12) = 30x + 60</w:item>
+      <w:item id="2" answer="x = -3">13x + 8 = 5x − 16</w:item>
+      <w:item id="3" answer="no solution">2(7x − 8) = 14x − 15</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x = -10">12x + 9 = 4x − 71</w:item>
+      <w:item id="2" answer="all real numbers">5(9x + 5) = 45x + 25</w:item>
+      <w:item id="3" answer="no solution">5(8x − 6) = 40x − 29</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x = -9">8x + 2 = 2x − 52</w:item>
+      <w:item id="2" answer="all real numbers">5(6x + 12) = 30x + 60</w:item>
+      <w:item id="3" answer="no solution">4(7x − 6) = 28x − 23</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x = -9">5x + 12 = 2x − 15</w:item>
+      <w:item id="2" answer="all real numbers">5(11x + 11) = 55x + 55</w:item>
+      <w:item id="3" answer="no solution">4(8x − 7) = 32x − 27</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="all real numbers">4(8x + 12) = 32x + 48</w:item>
+      <w:item id="2" answer="no solution">2(7x − 3) = 14x − 5</w:item>
+      <w:item id="3" answer="x = -11">9x + 12 = 5x − 32</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x = -4">9x + 7 = 5x − 9</w:item>
+      <w:item id="2" answer="all real numbers">5(7x + 12) = 35x + 60</w:item>
+      <w:item id="3" answer="no solution">2(9x − 6) = 18x − 11</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x = -11">8x + 3 = 4x − 41</w:item>
+      <w:item id="2" answer="no solution">5(7x − 3) = 35x − 14</w:item>
+      <w:item id="3" answer="all real numbers">3(6x + 9) = 18x + 27</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x = -4">12x + 11 = 4x − 21</w:item>
+      <w:item id="2" answer="no solution">3(12x − 11) = 36x − 32</w:item>
+      <w:item id="3" answer="all real numbers">2(9x + 5) = 18x + 10</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="no solution">3(6x − 4) = 18x − 11</w:item>
+      <w:item id="2" answer="x = -4">5x + 6 = 3x − 2</w:item>
+      <w:item id="3" answer="all real numbers">2(9x + 6) = 18x + 12</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="all real numbers">4(3x + 5) = 12x + 20</w:item>
+      <w:item id="2" answer="x = -11">4x + 7 = x − 26</w:item>
+      <w:item id="3" answer="no solution">3(3x − 4) = 9x − 11</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x = -8">7x + 6 = x − 42</w:item>
+      <w:item id="2" answer="all real numbers">2(9x + 11) = 18x + 22</w:item>
+      <w:item id="3" answer="no solution">5(11x − 4) = 55x − 19</w:item>
+    </w:variant>
+  </w:work>
+  <w:parent>Ask whether adding 3 to a number could ever equal adding 4 to that same number. What if both sides add 3?</w:parent>
+  <w:direction>State whether each has one, no or infinitely many real solutions. Solve when unique. Show why.</w:direction>
+  <w:rubric>Correct result ({answer}); valid transformations or substitution check.</w:rubric>
+</w:worksheet>

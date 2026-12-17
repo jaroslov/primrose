@@ -1,0 +1,13 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="start">
+  <w:title>Keep the same mix</w:title>
+  <w:example>A ratio compares amounts in order. For every 2 red beads there are 3 blue. Two batches give 4 red and 6 blue. Adding 2 to each would give 4 and 5, a different mix.</w:example>
+  <w:objective>Compare ordered quantities and distinguish scaling from adding a constant.</w:objective>
+  <w:links inputs="scale table lines graph transfer compare" pass="scale table lines graph compare" repair="" />
+  <w:work kind="ratios" factor="1" model="no" surface="blank" preview="">
+    <w:item id="1" rubric="Correct red-first ratio; correct reverse ratio.">One batch has {a} red to {b} blue. Write red : blue, then blue : red.</w:item>
+    <w:item id="2" rubric="Both totals; evidence of multiplying both by three.">How many of each color in three batches? Show your multiplication.</w:item>
+    <w:item id="3" rubric="Correct decision; valid comparison of proportions.">Sam adds 2 beads of each color to one batch. Is it still the same mix? Explain.</w:item>
+  </w:work>
+  <w:parent>Mix two spoons of juice with three of water. How would you double the recipe without changing the taste?</w:parent>
+  <w:teacher>Choose a first model.</w:teacher>
+</w:worksheet>

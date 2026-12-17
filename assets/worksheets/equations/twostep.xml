@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="twostep">
+  <w:title>Solve in two steps</w:title>
+  <w:example>Undo addition or subtraction first. For 3x + 2 = 17, subtract 2 to get 3x = 15. Divide by 3 to get x = 5.</w:example>
+  <s:student grade="7" lesson="g7m3t2l4" page="509" reflection="547" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G7_SE_Vol_1.pdf" sha256="64321cfcf7ffc2e1d393208dcdf59d22b468c88a2202208bbe3c2d839041e8a1" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <w:links inputs="add multiply balance" pass="balance" repair="add multiply" prerequisites="add multiply" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="x = 6">8x + 6 = 54</w:item>
+      <w:item id="2" answer="x = 12">7x − 8 = 76</w:item>
+      <w:item id="3" answer="x = -2">3x + 12 = 6</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="x = 10">4x + 4 = 44</w:item>
+      <w:item id="2" answer="x = 12">4x − 3 = 45</w:item>
+      <w:item id="3" answer="x = -4">7x + 11 = -17</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x = 13">3x + 4 = 43</w:item>
+      <w:item id="2" answer="x = 12">6x − 5 = 67</w:item>
+      <w:item id="3" answer="x = -5">3x + 10 = -5</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x = 7">3x + 2 = 23</w:item>
+      <w:item id="2" answer="x = 13">6x − 8 = 70</w:item>
+      <w:item id="3" answer="x = -10">6x + 6 = -54</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x = 5">6x + 6 = 36</w:item>
+      <w:item id="2" answer="x = 7">2x − 12 = 2</w:item>
+      <w:item id="3" answer="x = -13">7x + 12 = -79</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="x = 9">6x + 2 = 56</w:item>
+      <w:item id="2" answer="x = 8">8x − 4 = 60</w:item>
+      <w:item id="3" answer="x = -3">7x + 2 = -19</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x = 10">6x + 2 = 62</w:item>
+      <w:item id="2" answer="x = 11">6x − 2 = 64</w:item>
+      <w:item id="3" answer="x = -4">4x + 7 = -9</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x = 12">5x + 2 = 62</w:item>
+      <w:item id="2" answer="x = 6">7x − 12 = 30</w:item>
+      <w:item id="3" answer="x = -7">2x + 4 = -10</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x = 4">4x + 8 = 24</w:item>
+      <w:item id="2" answer="x = 7">8x − 8 = 48</w:item>
+      <w:item id="3" answer="x = -2">8x + 10 = -6</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x = 7">2x + 5 = 19</w:item>
+      <w:item id="2" answer="x = 11">6x − 2 = 64</w:item>
+      <w:item id="3" answer="x = -4">5x + 9 = -11</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x = 10">8x + 12 = 92</w:item>
+      <w:item id="2" answer="x = 6">5x − 8 = 22</w:item>
+      <w:item id="3" answer="x = -5">4x + 8 = -12</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x = 12">5x + 8 = 68</w:item>
+      <w:item id="2" answer="x = 2">7x − 2 = 12</w:item>
+      <w:item id="3" answer="x = -4">8x + 5 = -27</w:item>
+    </w:variant>
+  </w:work>
+  <w:parent>Three identical tickets plus a $2 fee cost $17. Which cost should you remove first?</w:parent>
+  <w:direction>Solve each equation for x. Show the steps that keep both sides equal.</w:direction>
+  <w:rubric>Correct result ({answer}); valid transformations or substitution check.</w:rubric>
+</w:worksheet>

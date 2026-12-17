@@ -48,7 +48,39 @@ function fillSheet(section, page) {
   decorate(section,page);
   const list = section.querySelector('ol');
   list.replaceChildren();
-  for (const [task] of sheet(page)) add(list,'li',task,'task');
+  for (const [task] of sheet(page)) {
+    const item = add(list,'li',task,'task');
+    const spec = worksheetRooms[room];
+    if (spec.surface !== 'blank') answerSurface(item,spec);
+  }
+}
+
+// Draw in the worksheet layer so ink, print and teacher replay share coordinates.
+function answerSurface(item,{surface,columns,rows}) {
+  const grid = surface==='grid';
+  const width = grid ? columns*10 : 240;
+  const height = grid ? rows*10 : 100;
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox',[-18,-6,width+26,height+20].join(' '));
+  svg.setAttribute('aria-label',grid?'Numbered coordinate grid':'Blank table');
+  svg.classList.add('response');
+  item.append(svg);
+  function draw(tag,attrs) {
+    const el = document.createElementNS(svg.namespaceURI,tag);
+    for (const [key,value] of Object.entries(attrs)) el.setAttribute(key,value);
+    svg.append(el);
+    return el;
+  }
+  for (let i=0;i<=columns;i++) {
+    const x = width*i/columns;
+    draw('line',{x1:x,x2:x,y1:0,y2:height,stroke:i?'#94a8a4':'black'});
+    if (grid) draw('text',{x,y:height+10,'text-anchor':'middle','font-size':7}).textContent=i;
+  }
+  for (let i=0;i<=rows;i++) {
+    const y = height-height*i/rows;
+    draw('line',{x1:0,x2:width,y1:y,y2:y,stroke:i?'#94a8a4':'black'});
+    if (grid && i) draw('text',{x:-3,y:y+2,'text-anchor':'end','font-size':7}).textContent=i;
+  }
 }
 function learner() {
   $('main').hidden = false;

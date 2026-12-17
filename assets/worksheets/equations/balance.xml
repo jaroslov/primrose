@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="balance">
+  <w:title>Collect the variables</w:title>
+  <w:example>Subtract the smaller x term from both sides. For 5x + 3 = 2x + 15, this gives 3x + 3 = 15, so x = 4.</w:example>
+  <s:student grade="8" lesson="g8m4t1l1" page="205" reflection="247" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf" sha256="6cf513f5e479e4c85cd708bd05cb24f81ece4ff5f5f2bd8b41a470059e42f67f" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <w:links inputs="twostep classify" pass="classify" repair="twostep" prerequisites="twostep" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="x = 7">8x + 4 = 5x + 25</w:item>
+      <w:item id="2" answer="x = 11">4x − 7 = x + 26</w:item>
+      <w:item id="3" answer="x = -5">9x + 4 = 4x − 21</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="x = 3">6x + 12 = 4x + 18</w:item>
+      <w:item id="2" answer="x = 6">9x − 3 = 3x + 33</w:item>
+      <w:item id="3" answer="x = -9">7x + 6 = x − 48</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x = 3">4x + 6 = 2x + 12</w:item>
+      <w:item id="2" answer="x = 7">5x − 11 = 2x + 10</w:item>
+      <w:item id="3" answer="x = -2">12x + 2 = 4x − 14</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x = 8">13x + 9 = 5x + 73</w:item>
+      <w:item id="2" answer="x = 13">7x − 12 = 3x + 40</w:item>
+      <w:item id="3" answer="x = -9">7x + 6 = x − 48</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x = 9">11x + 5 = 3x + 77</w:item>
+      <w:item id="2" answer="x = 3">12x − 6 = 4x + 18</w:item>
+      <w:item id="3" answer="x = -7">12x + 9 = 5x − 40</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="x = 5">8x + 4 = 5x + 19</w:item>
+      <w:item id="2" answer="x = 7">6x − 7 = 3x + 14</w:item>
+      <w:item id="3" answer="x = -13">10x + 6 = 2x − 98</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x = 3">10x + 10 = 4x + 28</w:item>
+      <w:item id="2" answer="x = 5">7x − 2 = 2x + 23</w:item>
+      <w:item id="3" answer="x = -10">7x + 5 = 5x − 15</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x = 6">10x + 10 = 5x + 40</w:item>
+      <w:item id="2" answer="x = 5">5x − 6 = 3x + 4</w:item>
+      <w:item id="3" answer="x = -9">3x + 3 = x − 15</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x = 3">12x + 7 = 4x + 31</w:item>
+      <w:item id="2" answer="x = 13">12x − 10 = 4x + 94</w:item>
+      <w:item id="3" answer="x = -9">12x + 12 = 4x − 60</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x = 5">6x + 9 = x + 34</w:item>
+      <w:item id="2" answer="x = 10">8x − 2 = 3x + 48</w:item>
+      <w:item id="3" answer="x = -2">8x + 2 = 5x − 4</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x = 4">9x + 8 = 4x + 28</w:item>
+      <w:item id="2" answer="x = 9">10x − 6 = 4x + 48</w:item>
+      <w:item id="3" answer="x = -2">7x + 10 = 5x + 6</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x = 3">8x + 8 = 3x + 23</w:item>
+      <w:item id="2" answer="x = 10">6x − 11 = 4x + 9</w:item>
+      <w:item id="3" answer="x = -8">9x + 2 = 5x − 30</w:item>
+    </w:variant>
+  </w:work>
+  <w:parent>Imagine equal weights on both sides of a scale. Why can we take the same amount off each side?</w:parent>
+  <w:direction>Solve each equation for x. Show the steps that keep both sides equal.</w:direction>
+  <w:rubric>Correct result ({answer}); valid transformations or substitution check.</w:rubric>
+</w:worksheet>

@@ -1,3 +1,5 @@
+const worksheetRooms = compiled.rooms;
+const guidance = compiled.guidance;
 const courseId = 'equations';
 function previewPage(room) {
   const page = newSheet({room,passed:sequence.slice(0,sequence.indexOf(room))});
@@ -10,7 +12,7 @@ const rooms = compiled.rooms;
 const sequence = Object.keys(rooms);
 const titles = {done:'Equation practice complete'};
 const examples = {};
-const completion = 'You solved equations across three grades and classified their solutions. Open Teacher to review the evidence.';
+const completion = guidance.completion;
 for (const [key,room] of Object.entries(rooms)) {
   titles[key] = room.title;
   examples[key] = room.example;
@@ -30,16 +32,17 @@ function newSheet(frontier, previous) {
 }
 function sheet({room,seed}) {
   return rooms[room].sheets[seed].map(([problem,answer])=>[
-    problem, 'Correct result ('+answer+'); valid transformations or substitution check.'
+    problem, rooms[room].rubric.replace('{answer}',()=>answer)
   ]);
 }
 function routes({room,passed}) {
   const choices = {retry:'any',defect:'invalid'};
   for (const dep of rooms[room].requires) choices[dep]='repair';
   const known = new Set([...passed, room]);
-  const next = sequence.find(key=>!known.has(key) && rooms[key].requires.every(dep=>known.has(dep)));
+  const next = rooms[room].pass.find(key=>key!=='finish' && !known.has(key) &&
+    rooms[key].prerequisites.every(dep=>known.has(dep)));
   if (next) choices[next]='pass';
-  else if (sequence.every(key=>known.has(key))) choices.finish='pass';
+  else if (rooms[room].pass.includes('finish') && compiled.required.every(key=>known.has(key))) choices.finish='pass';
   return choices;
 }
 function advance(state,marks,exit) {
@@ -66,9 +69,7 @@ function credits() {
 function decorate(section,{room,seed}) {
   const node = rooms[room];
   section.querySelector('small').textContent = 'GRADE '+node.grade+'  /  EQUATIONS';
-  section.querySelector('.direction').textContent = room==='classify'
-    ? 'State whether each has one, no or infinitely many real solutions. Solve when unique. Show why.'
-    : 'Solve each equation for x. Show the steps that keep both sides equal.';
+  section.querySelector('.direction').textContent = node.direction;
   if (section.closest('main')) {
     graderReview('Equations v'+compiled.version+' · '+node.lesson+' · PDF p. '+node.page+' · room '+room+' · seed '+seed+'.', node.title+'.');
     $('#original').href = node.url+'#page='+node.page;
@@ -78,7 +79,7 @@ function teacherHeading(history) {
   add(report,'h2','Equations · Grades 6–8');
   const defects = history.filter(h=>h.exit==='defect').length;
   add(report,'p',(history.length-defects)+' graded attempts · '+defects+' reported worksheet defect'+(defects===1?'':'s'));
-  add(report,'p','Primrose requires six correct marks before moving ahead. A repair returns to a prerequisite. A reported defect replaces the sheet without changing progress.');
+  add(report,'p',guidance.teacher);
 }
 function teacherSources() {
   add(report,'h3','Lesson and skill references');
@@ -94,15 +95,15 @@ function teacherSources() {
   }
 }
 function parent() {
-  add(report,'h2','Keeping equations in balance');
-  add(report,'p','The goal is to find which values make both sides equal and explain why each step works.');
+  add(report,'h2',guidance.parent);
+  add(report,'p',guidance.goal);
   add(report,'h3','Demonstrated so far');
   add(report,'p',current.passed.map(k=>titles[k]).join(' · ') || 'Waiting for the first successful page.');
   add(report,'h3',current.room==='done'?'Completed':'Working on now');
   add(report,'p',titles[current.room]);
   add(report,'h3','Try this together');
-  add(report,'p','Two identical bags of apples and three loose apples weigh 13 pounds in total. The loose apples weigh 1 pound each. What does each bag weigh?');
+  add(report,'p',guidance.activity);
   const hint = add(report,'details','');
   add(hint,'summary','What to listen for');
-  add(hint,'p','Subtract 3 pounds to leave 10. Split that equally between the bags, then check that 5 + 5 + 3 = 13.');
+  add(hint,'p',guidance.hint);
 }

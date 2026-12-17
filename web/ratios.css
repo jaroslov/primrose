@@ -43,3 +43,4 @@ summary{cursor:pointer}
 .direction{font:bold 2.25cqw/1.4 system-ui;margin:2cqw 7cqw}
 section:has(.direction) li.task{font:3.4cqw Georgia}
 @media print{#terms{display:block;white-space:nowrap}}
+li.task svg.response{width:54cqw;height:20cqw;margin:0 auto}

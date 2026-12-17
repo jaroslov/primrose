@@ -1,0 +1,30 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="ratios" entry="start" version="1">
+  <s:references ref="ratios" />
+  <c:pair a="2" b="3" />
+  <c:pair a="3" b="5" />
+  <c:pair a="4" b="3" />
+  <c:pair a="3" b="2" />
+  <c:pair a="2" b="5" />
+  <c:pair a="5" b="4" />
+  <c:pair a="4" b="5" />
+  <c:pair a="5" b="3" />
+  <c:room id="start" pass="scale table lines graph compare" repair="" />
+  <c:room id="scale" pass="transfer table lines graph compare" repair="start table lines graph" />
+  <c:room id="table" pass="transfer scale lines graph compare" repair="start scale lines graph" />
+  <c:room id="lines" pass="transfer scale table graph compare" repair="start scale table graph" />
+  <c:room id="graph" pass="transfer scale table lines compare" repair="start scale table lines" />
+  <c:room id="transfer" pass="scale table lines graph compare" repair="start scale table lines graph" />
+  <c:room id="compare" pass="finish" repair="start scale table lines graph" />
+  <c:guidance>
+    <c:completion>You showed four ways to represent a ratio and explained your choice. See your graded work in Teacher.</c:completion>
+    <c:teacher>Primer checks transfer after one method. The other models stay open until demonstrated. These gates are a pilot design.</c:teacher>
+    <c:parent>Keeping a ratio the same</c:parent>
+    <c:goal>The goal is to change the size of a batch while keeping the same mix. We’re still looking for evidence of independent use.</c:goal>
+    <c:activity>A drink uses 2 cups of juice for every 5 cups of water. If we use 6 cups of juice, how much water keeps the taste the same? Ask how they know.</c:activity>
+    <c:hint>Both amounts triple. Look for 15 cups of water and an explanation of why adding four to each amount changes the taste.</c:hint>
+    <c:scope>The full topic also covers rates. This pilot targets the four-model task in Lesson 6.</c:scope>
+    <c:transfer>Your learner has solved unfamiliar problems involving equivalent ratios on a graded worksheet.</c:transfer>
+    <c:foundation>The learner can identify ratios and scale a batch.</c:foundation>
+  </c:guidance>
+  <c:mastery checkpoint="transfer" />
+</c:curriculum>

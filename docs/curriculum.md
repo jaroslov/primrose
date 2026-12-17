@@ -37,7 +37,8 @@ python3 compiler/ratios_source.py
 
 This downloads the teacher edition, student edition and family guide
 as needed and regenerates the source references and credits in
-`web/curricula/bluebonnet-secondary/ratios-source.js`. The checked-in
+`.runtime/proposals/sources/ratios.xml`. Review changes against
+`assets/sources/ratios.xml` and [publish accepted edits](assets.md). The checked-in
 references are sufficient to run the pilot. Confirm the page numbers,
 license and attribution against the source edition before changing inputs.
 

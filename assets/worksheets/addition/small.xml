@@ -1,0 +1,7 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="small">
+  <w:title>Add within five</w:title>
+  <w:example>Start at 2. Count two steps to 3, then 4. Now try these.</w:example>
+  <w:links inputs="ten" pass="ten" repair="" />
+  <w:work kind="addition" minimum="2" maximum="5" surface="blank" />
+  <w:parent>Put three coins on the table. Add two more. Ask your learner to count on from three.</w:parent>
+</w:worksheet>
