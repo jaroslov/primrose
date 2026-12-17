@@ -64,6 +64,7 @@ to verify it. Bluebonnet importers write separate proposals for review.
 Use the [three-way XML merger](docs/assets.md#merge-three-editions) to
 combine compiler, human and agent edits in a separate review directory.
 
+- [Bulk math import](docs/math-import.md) covers English K–8, Algebra I, Geometry and Algebra II source downloads, search and compiler coverage.
 - [Grades 6–8 compiler runbook](docs/secondary-runbook.md) covers the six-volume build, linker, coverage and reproducible worksheet defects.
 - [Curriculum tools](docs/curriculum.md) covers indexing, maps and the Grade 6 pilot.
 - [Contributor runbook](docs/debugging.md) describes the PDF protocol, tests and bug reports.

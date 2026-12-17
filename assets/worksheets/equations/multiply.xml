@@ -1,7 +1,7 @@
 <w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="multiply">
   <w:title>Undo multiplication</w:title>
   <w:example>Divide both sides by the coefficient of x. For 4x = 20, divide by 4 to get x = 5. Check with 4 × 5 = 20.</w:example>
-  <s:student grade="6" lesson="g6m4t2l3" page="181" reflection="241" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_SE_Vol_2.pdf" sha256="ed66b992eedf4bd6380a54594969a9c4ee885810b9d079afcebc7266ff0dce7e" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <s:student grade="6" lesson="g6m4t2l3" page="182" reflection="242" url="https://tealearn.instructure.com/files/21754626/download" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" license="https://creativecommons.org/licenses/by-nc/4.0/" />
   <w:links inputs="add twostep" pass="twostep" repair="add" prerequisites="add" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

@@ -32,11 +32,11 @@ const compiled = {
       "rubric": "Correct result ({answer}); valid transformations or substitution check.",
       "prerequisites": [],
       "grade": 6,
-      "page": 165,
-      "reflection": 241,
+      "page": 166,
+      "reflection": 242,
       "lesson": "g6m4t2l2",
-      "url": "https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_SE_Vol_2.pdf",
-      "sha256": "ed66b992eedf4bd6380a54594969a9c4ee885810b9d079afcebc7266ff0dce7e",
+      "url": "https://tealearn.instructure.com/files/21754626/download",
+      "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
       "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "requires": [],
       "sheets": [
@@ -224,11 +224,11 @@ const compiled = {
         "add"
       ],
       "grade": 6,
-      "page": 181,
-      "reflection": 241,
+      "page": 182,
+      "reflection": 242,
       "lesson": "g6m4t2l3",
-      "url": "https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_SE_Vol_2.pdf",
-      "sha256": "ed66b992eedf4bd6380a54594969a9c4ee885810b9d079afcebc7266ff0dce7e",
+      "url": "https://tealearn.instructure.com/files/21754626/download",
+      "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
       "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "requires": [
         "add"
@@ -419,11 +419,11 @@ const compiled = {
         "multiply"
       ],
       "grade": 7,
-      "page": 509,
-      "reflection": 547,
+      "page": 510,
+      "reflection": 548,
       "lesson": "g7m3t2l4",
-      "url": "https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G7_SE_Vol_1.pdf",
-      "sha256": "64321cfcf7ffc2e1d393208dcdf59d22b468c88a2202208bbe3c2d839041e8a1",
+      "url": "https://tealearn.instructure.com/files/21754730/download",
+      "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
       "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "requires": [
         "add",
@@ -614,11 +614,11 @@ const compiled = {
         "twostep"
       ],
       "grade": 8,
-      "page": 205,
-      "reflection": 247,
+      "page": 206,
+      "reflection": 248,
       "lesson": "g8m4t1l1",
-      "url": "https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf",
-      "sha256": "6cf513f5e479e4c85cd708bd05cb24f81ece4ff5f5f2bd8b41a470059e42f67f",
+      "url": "https://tealearn.instructure.com/files/21754882/download",
+      "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
       "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "requires": [
         "twostep"
@@ -808,11 +808,11 @@ const compiled = {
         "balance"
       ],
       "grade": 8,
-      "page": 221,
-      "reflection": 247,
+      "page": 222,
+      "reflection": 248,
       "lesson": "g8m4t1l2",
-      "url": "https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf",
-      "sha256": "6cf513f5e479e4c85cd708bd05cb24f81ece4ff5f5f2bd8b41a470059e42f67f",
+      "url": "https://tealearn.instructure.com/files/21754882/download",
+      "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
       "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "requires": [
         "balance"

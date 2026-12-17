@@ -32,3 +32,39 @@ Use the [merge and publication protocol](protocols.md) to combine proposed
 XML with the reviewed edition. Verify the candidate, record findings,
 publish accepted assets and retain the proposal as the next merge base.
 The importer does not overwrite reviewed assets or published browser data.
+
+## Initial English import
+
+The first complete portal import indexed 443 PDFs and 71,614 pages from
+twelve courses. The lesson scan used 52 primary books and found 1,176
+lesson openings. It generated five equation room proposals and flagged
+1,171 openings with no generator. The lesson counts are extraction
+candidates and have not been checked against every source table of contents.
+
+| Course | Detected lessons |
+|---|---|
+| K | 142 |
+| 1 | 145 |
+| 2 | 146 |
+| 3 | 146 |
+| 4 | 141 |
+| 5 | 141 |
+| 6 | 59 |
+| 7 | 52 |
+| 8 | 50 |
+| Algebra I | 46 |
+| Geometry | 58 |
+| Algebra II | 50 |
+
+Other findings were eleven blank or image-only pages, two missing
+lesson openings, five changed source bindings and one source count
+warning. Reports stay in the local cache. The five proposals merged
+using the previous compiler output as base. Editorial guidance survived.
+Updated equation references now point to the portal PDFs and their
+actual page numbers.
+
+Candidate verification passed addition and equations and reported the
+existing ratios path that bypasses transfer mastery. Publication proceeded
+with that finding recorded. Curriculum defects were not debugged during
+this import. The live workbook still has fifteen rooms. Bulk extraction
+has not supplied generators for the remaining lessons.

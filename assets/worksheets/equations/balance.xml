@@ -1,7 +1,7 @@
 <w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="balance">
   <w:title>Collect the variables</w:title>
   <w:example>Subtract the smaller x term from both sides. For 5x + 3 = 2x + 15, this gives 3x + 3 = 15, so x = 4.</w:example>
-  <s:student grade="8" lesson="g8m4t1l1" page="205" reflection="247" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf" sha256="6cf513f5e479e4c85cd708bd05cb24f81ece4ff5f5f2bd8b41a470059e42f67f" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <s:student grade="8" lesson="g8m4t1l1" page="206" reflection="248" url="https://tealearn.instructure.com/files/21754882/download" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" license="https://creativecommons.org/licenses/by-nc/4.0/" />
   <w:links inputs="twostep classify" pass="classify" repair="twostep" prerequisites="twostep" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

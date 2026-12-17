@@ -1,7 +1,7 @@
 <w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="twostep">
   <w:title>Solve in two steps</w:title>
   <w:example>Undo addition or subtraction first. For 3x + 2 = 17, subtract 2 to get 3x = 15. Divide by 3 to get x = 5.</w:example>
-  <s:student grade="7" lesson="g7m3t2l4" page="509" reflection="547" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G7_SE_Vol_1.pdf" sha256="64321cfcf7ffc2e1d393208dcdf59d22b468c88a2202208bbe3c2d839041e8a1" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <s:student grade="7" lesson="g7m3t2l4" page="510" reflection="548" url="https://tealearn.instructure.com/files/21754730/download" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" license="https://creativecommons.org/licenses/by-nc/4.0/" />
   <w:links inputs="add multiply balance" pass="balance" repair="add multiply" prerequisites="add multiply" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

@@ -1,7 +1,7 @@
 <w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="classify">
   <w:title>How many solutions?</w:title>
   <w:example>Simplify both sides. If x cancels, a true statement like 4 = 4 means all real numbers work. A false statement means none work. Otherwise solve for x.</w:example>
-  <s:student grade="8" lesson="g8m4t1l2" page="221" reflection="247" url="https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf" sha256="6cf513f5e479e4c85cd708bd05cb24f81ece4ff5f5f2bd8b41a470059e42f67f" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <s:student grade="8" lesson="g8m4t1l2" page="222" reflection="248" url="https://tealearn.instructure.com/files/21754882/download" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" license="https://creativecommons.org/licenses/by-nc/4.0/" />
   <w:links inputs="balance" pass="finish" repair="balance" prerequisites="balance" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
