@@ -68,3 +68,28 @@ existing ratios path that bypasses transfer mastery. Publication proceeded
 with that finding recorded. Curriculum defects were not debugged during
 this import. The live workbook still has fifteen rooms. Bulk extraction
 has not supplied generators for the remaining lessons.
+
+
+## Published source catalog
+
+The full imported catalog lives in `assets/catalogs/math.xml` using
+`urn:primrose:catalog:1`. It records all 443 source books, 1,176 detected
+lesson openings, source digests, compiler status and import findings.
+Stable IDs identify courses, books, lessons and findings for XML merges.
+
+A build exports a proposal at
+`.runtime/bluebonnet/math/catalog-proposal/catalogs/math.xml`.
+Run `python3 compiler/math_import.py export` to regenerate it from the
+existing index. Merge that proposal against the previous accepted catalog
+using the normal three-way process. For a first import, the incoming file
+is an addition. Run the verifier and record findings before publication.
+
+`python3 publish.py` generates `web/math-catalog.js` from the accepted
+XML. The browsable page is `web/curriculum.html`, also linked from the
+room map. Search works locally. Source links open the original public
+TEA PDFs. Pending lessons expose their source instruction and exercises.
+Only the five supported equation lessons link to generated practice.
+Published source order is not a claim of extracted mastery gates.
+
+Source PDFs and the text index remain in the ignored local cache.
+Publishing the static files does not start a network listener.

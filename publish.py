@@ -216,11 +216,17 @@ def script(name, value):
 
 def artifacts(base):
     source, ratio_book = ratios(base)
-    return {
+    outputs = {
         'addition-rooms.js':script('additionBook',addition(base))+'const rooms = additionBook.rooms;\n',
         SECONDARY/'ratios-source.js':script('source',source)+script('ratioBook',ratio_book),
         SECONDARY/'equations-data.js':script('compiled',equations(base)),
     }
+
+    path = base/'catalogs/math.xml'
+    if path.exists():
+        import catalog
+        outputs['math-catalog.js'] = script('mathCatalog',catalog.read(path))
+    return outputs
 
 
 def publish(base, web, check):

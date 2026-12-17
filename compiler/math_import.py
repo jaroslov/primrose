@@ -289,9 +289,37 @@ def report(db):
     print('See',CACHE/'issue.csv')
 
 
+
+def export(db):
+    """Export a complete source catalog proposal without changing reviewed assets."""
+    import xml.etree.ElementTree as ET
+    N = '{urn:primrose:catalog:1}'
+    ET.register_namespace('i',N[1:-1])
+    root = ET.Element(N+'catalog',version='1')
+    for course in COURSES:
+        node = ET.SubElement(root,N+'course',id=course,
+                             title='Grade '+course if course in 'K 1 2 3 4 5 6 7 8'.split()
+                             else {'AlgI':'Algebra I','AlgII':'Algebra II'}.get(course,course))
+        for key,name,digest,pages,spine in db.execute(
+                'SELECT id,name,sha256,pages,spine FROM book WHERE course=? ORDER BY name',(course,)):
+            book = ET.SubElement(node,N+'book',id=str(key),name=name,sha256=digest,
+                                 pages=str(pages),primary=str(spine),url=f'{HOST}/files/{key}/download')
+            for page,topic,number,title,status in db.execute(
+                    'SELECT pdf,topic,number,title,status FROM lesson WHERE book=? ORDER BY pdf',(key,)):
+                ET.SubElement(book,N+'lesson',id=str(page),page=str(page),topic=topic,number=number,
+                              status=status).text=title
+    for book,page,code,detail in db.execute("SELECT * FROM issue WHERE code!='no-generator' ORDER BY code,book,pdf"):
+        ET.SubElement(root,N+'finding',id=hashlib.sha256(repr((book,page,code,detail)).encode()).hexdigest()[:20],book=str(book or ''),page=str(page or ''),code=code,detail=detail)
+    ET.indent(root)
+    target=CACHE/'catalog-proposal/catalogs/math.xml'
+    target.parent.mkdir(parents=True,exist_ok=True)
+    target.write_text(ET.tostring(root,encoding='unicode')+'\n')
+    print(target)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=['inventory','fetch','build','report','search'])
+    parser.add_argument('action',choices=['inventory','fetch','build','report','search','export'])
     parser.add_argument('query',nargs='?')
     args = parser.parse_args()
     if args.action == 'inventory':
@@ -302,8 +330,12 @@ if __name__ == '__main__':
         db = database()
         if args.action == 'build':
             index(db)
-            if not audit(db):
+            complete = audit(db)
+            export(db)
+            if not complete:
                 raise SystemExit('Incomplete import. Inspect issue.csv.')
+        if args.action == 'export':
+            export(db)
         if args.action == 'report':
             report(db)
         if args.action == 'search':

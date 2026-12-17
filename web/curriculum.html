@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primrose · Full mathematics curriculum</title>
+<style>
+body{max-width:1050px;margin:auto;padding:30px 20px;font:17px/1.5 system-ui;background:#f3f5ef;color:#1e3932}
+a{color:#156453}header{display:flex;justify-content:space-between;gap:20px}h1{font:40px Georgia}
+input{box-sizing:border-box;width:100%;padding:15px;margin:12px 0 25px;border:1px solid #9aafa5;border-radius:8px;font:inherit}
+details{border:1px solid #bdcec3;border-radius:8px;padding:15px;margin:12px 0;background:white}
+details details{background:#fafbf8}summary{cursor:pointer;font-weight:600}li{padding:12px 0;border-bottom:1px solid #e4eae3}
+small{display:block;color:#52675f}nav a{margin-right:15px}[hidden]{display:none!important}
+</style>
+<header><strong>Primrose</strong><a href="map.html">Practice room map</a></header>
+<h1>Full mathematics curriculum</h1>
+<p id="count"></p>
+<p>Explore the imported English Bluebonnet materials by course and book. Lesson titles and objectives were extracted automatically. Follow source links for the original instruction and exercises. Generated practice is linked where available.</p>
+<label for="search">Search lesson titles and book names</label>
+<input type="search" id="search" placeholder="Try fractions, geometry, or quadratic">
+<main id="courses"></main>
+<details><summary>Import findings</summary><ul id="findings"></ul></details>
+<script src="math-catalog.js"></script>
+<script src="curriculum.js"></script>
+</html>

@@ -17,7 +17,8 @@ Install [uv](https://docs.astral.sh/uv/), clone this repository and run
 ./start.sh
 ```
 
-Start with the [room map](http://127.0.0.1:8123/map.html). Expand a course
+Browse the [full imported mathematics curriculum](http://127.0.0.1:8123/curriculum.html)
+or start with the [room map](http://127.0.0.1:8123/map.html). Expand a course
 and select any room. Switch perspectives for learner instructions, teacher
 references or an activity for families. Previews accept ink and graded PDFs
 in memory. Leaving or reloading discards the preview. Use **Start** or

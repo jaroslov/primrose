@@ -134,6 +134,14 @@ def verify(base, report=None):
     for name in readers:
         expected.add(Path('curricula') / f'{name}.xml')
         expected.update(path.relative_to(base) for path in (base/'worksheets'/name).glob('*.xml'))
+    path = base/'catalogs/math.xml'
+    if path.exists():
+        expected.add(Path('catalogs/math.xml'))
+        try:
+            import catalog
+            catalog.read(path)
+        except (ValueError, KeyError, ET.ParseError, OSError) as error:
+            errors.append(f'math catalog: {error}')
     extra = sorted(str(path.relative_to(base)) for path in base.rglob('*.xml')
                    if path.relative_to(base) not in expected)
     if extra:
