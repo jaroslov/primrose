@@ -53,6 +53,11 @@ identifying details out of submissions and bug reports.
 
 ## Explore and contribute
 
+Start with the [Primrose protocols](docs/protocols.md) for asset ownership,
+bulk proposals, merge review, learner state and the PRIMER1 grading and
+worksheet audit exchange. Run `python3 verify.py` for a read-only check
+of the current edition or pass a candidate asset directory.
+
 Edit [worksheet and curriculum XML](docs/assets.md) in `assets/`.
 Run `python3 publish.py` to refresh browser data and `python3 publish.py --check`
 to verify it. Bluebonnet importers write separate proposals for review.

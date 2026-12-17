@@ -15,9 +15,12 @@ For compiled equations use the [Grades 6–8 runbook](secondary-runbook.md) for 
 
 ## PDF protocol
 
+See the [protocol guide](protocols.md) for the full exchange, exit
+conditions, storage and correction workflow.
+
 The final page needs exactly one selectable line such as
-`PRIMER1 0123456789abcdef CICCIC review`. The ID matches one worksheet
-revision. Each of six positions can be correct (C), incorrect (I) or
+`PRIMER1 0123456789abcdef CICCIC review`. The ID matches the active submission
+including its ink. Each of six positions can be correct (C), incorrect (I) or
 unreadable/missing (U). The exit is a lowercase room action. The server
 extracts the line. The browser validates the ID and allowed transition.
 Marks are self-reported. The identifier is no proof of authenticity.

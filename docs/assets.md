@@ -10,7 +10,9 @@ The browser reads checked-in JavaScript built from those files.
 1. Edit the XML in `assets/worksheets/<course>/<room>.xml`. For example,
    change the worked example in `addition/ten.xml`. Preserve room IDs,
    variant seeds, item IDs and their meanings for saved work and PDFs.
-2. Run `python3 publish.py` from the repository root. It uses only the
+2. Run `python3 verify.py` and investigate any route failures using
+   the [review protocol](protocols.md#review-and-release). Once verified,
+   run `python3 publish.py` from the repository root. It uses only the
    standard library and validates all three courses before writing.
 3. Run `python3 publish.py --check` to detect stale browser data. Preview
    the room and its PDF, then review and commit the XML and generated
@@ -88,6 +90,7 @@ snapshot paths are new.
 test ! -e .runtime/import-01 && cp -R .runtime/proposals .runtime/import-01
 python3 compiler/secondary.py build --offline
 python3 merge.py .runtime/import-01 assets .runtime/proposals .runtime/review-02
+python3 verify.py .runtime/review-02
 diff -ru assets .runtime/review-02
 ```
 
@@ -107,7 +110,7 @@ and edits against deletions stop the merge. Resolve the reported fields
 in a working copy and rerun. XML formatting and comments are outside
 the model and may disappear on rewritten files.
 
-A successful merge validates the combined edition and creates a fresh
+A successful merge checks the combined XML structure and creates a fresh
 review directory. It leaves all three inputs and the live site alone.
 Review the diff, check that changed prompts still agree with their keys,
 and copy accepted files into `assets/`. Review deletions separately.

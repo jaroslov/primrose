@@ -140,6 +140,7 @@ attempts before deployment so history still describes the original work.
 ```sh
 python3 compiler/secondary.py build --offline
 python3 compiler/secondary.py build --offline --check
+python3 verify.py
 python3 publish.py --check
 uv run --with pypdf==6.21.4 python -m unittest discover -s tests
 node --test tests/*.test.js
