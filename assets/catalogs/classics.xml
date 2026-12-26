@@ -1,4 +1,4 @@
-<s:catalog xmlns:s="urn:primrose:source:1">
+<s:catalog xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1">
   <s:book id="thompson" title="Calculus Made Easy" author="Silvanus P. Thompson" path="thompson/33283-t.tex" sha256="44a279c5a93407301c2d5220bd14a6c1dce3b7def2fb0334c24d6016441e7f13" unit="chapter">
     <s:reading id="1" rooms="calculus/symbols" title="To deliver you from the Preliminary Terrors" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I" exercises="0">
       <s:segment rooms="calculus/symbols" id="symbols" chapter="1" first="1118" last="1165" endpage="3" page="1" title="Differentials and the integral sign" skill="" />
@@ -361,11 +361,15 @@
     <s:reading id="4" rooms="grammar/sentences" title="Recognizing sentences" start="555" end="600" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%204." />
     <s:reading id="5" rooms="grammar/reviewwords" title="Review questions" start="601" end="621" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%205." />
     <s:reading id="6" rooms="grammar/analysis" title="Analysis" start="622" end="685" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%206." />
-    <s:reading id="7" rooms="grammar/diagram" title="Analysis and the diagram" start="686" end="747" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207." />
+    <s:reading id="7" rooms="grammar/diagram" title="Analysis and the diagram" start="686" end="747" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207.">
+      <w:diagram subject="Planets" predicate="revolve" />
+    </s:reading>
     <s:reading id="8" rooms="grammar/subjects" title="Sentence-building" start="748" end="815" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%208." />
     <s:reading id="9" rooms="grammar/predicates" title="Sentence-building — continued" start="816" end="868" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%209." />
     <s:reading id="10" rooms="grammar/recap" title="Review questions" start="869" end="895" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2010." />
-    <s:reading id="11" rooms="grammar/helpers" title="Analysis" start="896" end="942" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011." />
+    <s:reading id="11" rooms="grammar/helpers" title="Analysis" start="896" end="942" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011.">
+      <w:diagram subject="Socrates" predicate="was poisoned" />
+    </s:reading>
     <s:reading id="12" rooms="grammar/agreement" title="Sentence-building" start="943" end="970" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2012." />
     <s:reading id="13" rooms="" title="Subjects and predicates" start="971" end="991" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2013." />
     <s:reading id="14" rooms="" title="Classes of words" start="992" end="1070" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2014." />
@@ -374,11 +378,15 @@
     <s:reading id="17" rooms="" title="Finding verbs" start="1192" end="1199" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2017." />
     <s:reading id="18" rooms="" title="Sentence-building" start="1200" end="1218" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2018." />
     <s:reading id="19" rooms="" title="Pronouns" start="1219" end="1290" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2019." />
-    <s:reading id="20" rooms="" title="Modified subject" start="1291" end="1399" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2020." />
+    <s:reading id="20" rooms="diagrams/subject" title="Modified subject" start="1291" end="1399" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2020.">
+      <w:diagram subject="days" subjectModifiers="The genial summer" predicate="have come" />
+    </s:reading>
     <s:reading id="21" rooms="" title="Sentence-building" start="1400" end="1457" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2021." />
     <s:reading id="22" rooms="" title="Adjectives" start="1458" end="1528" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2022." />
     <s:reading id="23" rooms="" title="Sentence-building" start="1529" end="1580" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2023." />
-    <s:reading id="24" rooms="" title="Modified predicates" start="1581" end="1660" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2024." />
+    <s:reading id="24" rooms="diagrams/predicate" title="Modified predicates" start="1581" end="1660" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2024.">
+      <w:diagram subject="letters" subjectModifiers="The" predicate="were carved" predicateModifiers="rudely" />
+    </s:reading>
     <s:reading id="25" rooms="" title="Analysis and parsing" start="1661" end="1716" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2025." />
     <s:reading id="26" rooms="" title="Building sentences with modifiers" start="1717" end="1731" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2026." />
     <s:reading id="27" rooms="" title="Adverbs" start="1732" end="1797" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2027." />
@@ -460,7 +468,9 @@
     <s:reading id="1" rooms="" title="A talk on language" start="310" end="377" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%201." />
     <s:reading id="2" rooms="" title="A talk on thoughts and sentences" start="378" end="433" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%202." />
     <s:reading id="3" rooms="" title="A talk on sounds and letters" start="434" end="559" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%203." />
-    <s:reading id="4" rooms="" title="Analysis and the diagram" start="560" end="653" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%204." />
+    <s:reading id="4" rooms="" title="Analysis and the diagram" start="560" end="653" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%204.">
+      <w:diagram subject="Love" predicate="conquers" />
+    </s:reading>
     <s:reading id="5" rooms="" title="Composition — subject and predicate" start="654" end="719" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%205." />
     <s:reading id="6" rooms="" title="Analysis" start="720" end="762" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%206." />
     <s:reading id="7" rooms="" title="Composition — subject and predicate" start="763" end="797" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%207." />
@@ -468,7 +478,9 @@
     <s:reading id="9" rooms="" title="Capital letters" start="890" end="1010" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%209." />
     <s:reading id="10" rooms="" title="Abbreviations" start="1011" end="1110" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2010." />
     <s:reading id="11" rooms="" title="Verbs" start="1111" end="1211" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2011." />
-    <s:reading id="12" rooms="" title="Modified subject" start="1212" end="1333" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2012." />
+    <s:reading id="12" rooms="" title="Modified subject" start="1212" end="1333" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2012.">
+      <w:diagram subject="rain" subjectModifiers="The cold November" predicate="is falling" />
+    </s:reading>
     <s:reading id="13" rooms="" title="Composition — adjectives" start="1334" end="1406" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2013." />
     <s:reading id="14" rooms="" title="Modified predicate" start="1407" end="1473" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2014." />
     <s:reading id="15" rooms="" title="Composition — adverbs" start="1474" end="1518" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2015." />

@@ -27,7 +27,9 @@ async function run(browser){
   await page.pdf({path:'.runtime/overview.pdf',format:'Letter'});
   await page.selectOption('#grade','Grade 6');
   assert.equal(await page.locator('.room:visible').count(),66);
-  assert.equal(await page.locator('.room').count(),325+calculus+12);
+  const english = await page.locator('#language .room').count();
+  assert.equal(await page.locator('#language #diagrams .room').count(),2);
+  assert.equal(await page.locator('.room').count(),325+calculus+english);
   await page.selectOption('#grade','Grade 8');
   assert.equal(await page.locator('.level:visible .module').count(),5);
   assert.equal(await page.locator('.room:visible').count(),50);

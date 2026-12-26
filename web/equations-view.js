@@ -35,8 +35,8 @@ function newSheet(frontier, previous) {
 function sheet({room,seed,native}) {
   if (rooms[room].legacy && !native) return rooms[room].legacy.sheets[seed];
   if (rooms[room].image) return rooms[room].sheets[seed];
-  return rooms[room].sheets[seed].map(([problem,answer,planes])=>[
-    problem, rooms[room].rubric.replace('{answer}',()=>answer), ...(planes?[planes]:[])
+  return rooms[room].sheets[seed].map(([problem,answer,...visuals])=>[
+    problem, rooms[room].rubric.replace('{answer}',()=>answer), ...visuals
   ]);
 }
 function routes({room,passed}) {
@@ -107,12 +107,8 @@ function decorate(section,{room,seed,native}) {
   }
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   section.querySelector('.direction').textContent = node.direction;
-  if(node.diagram){
-    const example=section.querySelector('.example');
-    const diagram=add(example,'span','','sentence');
-    diagram.setAttribute('aria-label','Subject and predicate');
-    for(const word of node.diagram) add(diagram,'span',word);
-  }
+  section.classList.toggle('diagram-model', Boolean(node.diagram));
+  if(node.diagram) sentenceImage(section.querySelector('.example'),node.diagram);
   if (section.closest('main')) {
     const reading=compiled.textbook ? node.lesson : node.lesson+' · PDF p. '+node.page;
     graderReview(courseTitle+' v'+compiled.version+' · '+reading+' · room '+room+' · seed '+seed+'.', node.title+'.');

@@ -68,8 +68,9 @@ function fillSheet(section, page) {
   decorate(section,page);
   const list = section.querySelector('ol');
   list.replaceChildren();
-  for (const [task,,planes] of sheet(page)) {
+  for (const [task,,planes,diagram] of sheet(page)) {
     const item = add(list,'li',task,'task');
+    if(diagram) sentenceImage(item,diagram);
     if(planes?.length){
       const strip=add(item,'div','','planes');
       for(const plane of planes) cartesian(strip,plane);
@@ -77,6 +78,14 @@ function fillSheet(section, page) {
     const spec = worksheetRooms[room];
     if (spec.surface !== 'blank') answerSurface(item,spec);
   }
+}
+
+function sentenceImage(parent,diagram) {
+  const image = document.createElement('img');
+  image.className='sentence';
+  image.alt=diagram.label;
+  image.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(diagram.svg);
+  parent.append(image);
 }
 
 // Draw in the worksheet layer so ink, print and teacher replay share coordinates.

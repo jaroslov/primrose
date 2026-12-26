@@ -19,9 +19,11 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     const rooms = await page.evaluate(()=>Object.values(practiceBooks)
       .filter(book=>book.textbook)
       .flatMap(book=>Object.keys(book.rooms).map(key=>[book.id,key])));
-    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['calculus','execute','grammar','integration','punctuation','setup','strategy']);
+    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['calculus','diagrams','execute','grammar','integration','punctuation','setup','strategy']);
     await page.goto(origin+'/readings.html');
     assert.equal(await page.locator('li').count(),290);
+    assert.equal(await page.locator('.model svg').count(),6);
+    assert.equal(await page.locator('#graded-20 svg g').count(),3);
     assert.equal(await page.locator('li span a').count(),rooms.length);
     await page.goto(origin+'/thompson.html#XIX-9');
     await page.locator('#XIX-9 a[href$="setup/fractions"]').click();
@@ -36,11 +38,16 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
       await page.goto(origin+'/map.html#learner/'+target);
       const room = page.locator('#'+course+' [data-key="'+key+'"]');
       const reading = await room.locator('a.reading').getAttribute('href');
+      if(course==='diagrams') assert.match(reading,/^readings\.html#graded-(20|24)$/);
       await room.locator('.cta').click();
       await page.waitForSelector('section.generated canvas');
       assert.equal(await page.locator('#extra-practice').getAttribute('href'),reading);
       assert.equal(await page.locator('#original').getAttribute('href'),reading);
-      if(key==='diagram') assert.equal(await page.locator('.sentence span').count(),2);
+      if(key==='diagram' || course==='diagrams'){
+        const pictures = page.locator('main img.sentence');
+        assert.equal(await pictures.count(),course==='diagrams'?2:1);
+        await pictures.evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+      }
       assert(!/Bluebonnet|undefined/.test(await page.locator('body').innerText()));
       for(const width of [390,1120]){
         await page.setViewportSize({width,height:960});

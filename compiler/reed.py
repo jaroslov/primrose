@@ -66,7 +66,7 @@ PRACTICE = [
     ('helpers', 'Multiword predicates', 'Keep all the helping verbs with the main verb on the right.'),
     ('agreement', 'Choosing helping verbs', 'One sparrow is singing. Two sparrows are singing.'),
 ]
-MODELS = {7:['Planets', 'revolve'], 10:['Stars', 'twinkle'], 11:['Snow', 'is falling']}
+
 WORDS = 'cat pen fin pot sun hat bed pig log cup fan net'.split()
 SCENES = [
     ('Buds','swell','swelling'), ('Leaves','fall','falling'), ('Flowers','bloom','blooming'),
@@ -172,11 +172,86 @@ def rooms():
     lines = _lines('graded')
     entries = index_book('graded', lines)
     data = {n:_examples(lines, entries, n, count) for n,count in [(6,24),(7,24),(8,24),(9,37),(11,24)]}
+    models = {r['lesson']:r['diagram'] for r in diagram_records()
+              if r['book']=='graded' and 'diagram' in r}
+    # Lesson 10 is a review without a printed diagram.
+    models[10] = dict(subject='Stars', predicate='twinkle')
     result = []
     for n,(key,title,example) in enumerate(PRACTICE, 1):
         room = dict(key=key, title=title, example=example, lesson=n, source=entries[n-1]['source'],
                     sheets=[_sheet(n, seed, data) for seed in range(12)])
-        if n in MODELS:
-            room['diagram'] = MODELS[n].copy()
+        if n in (7,10,11):
+            room['diagram'] = models[n]
         result.append(room)
     return result
+
+
+def diagram_records():
+    from compiler.sentence import scan
+    for book, entries in inventory().items():
+        for record in scan(_lines(book), entries):
+            yield dict(book=book, **record)
+
+
+# Reviewed subject heads and predicate modifiers by exercise number. An empty
+# adverb means all words after the subject belong on the predicate baseline.
+ANALYSES = {
+    20: ('wind leaves clouds elm men bellows silence Arthur oak violet statue '
+         'torrent shepherds lightning vases').split(),
+    24: ('He/eloquently She/incessantly They/everywhere I/presently bobolink/joyously '
+         'crowd/heartily victory/finally clouds/slowly waves/angrily questions/peaceably '
+         'soldier/bravely ranks/quickly wind/softly Times/surely hour/on').split(),
+}
+
+
+def analyze(text, annotation):
+    head, _, adverb = annotation.partition('/')
+    words = text.split()
+    if words.count(head) != 1:
+        raise ValueError('Review subject in '+text)
+    index = words.index(head)
+    verbs = words[index+1:]
+    model = dict(subject=head)
+    if index:
+        model['subjectModifiers'] = ' '.join(words[:index])
+    if adverb:
+        if verbs.count(adverb) != 1:
+            raise ValueError('Review predicate in '+text)
+        verbs.remove(adverb)
+        model['predicateModifiers'] = adverb
+    if not verbs:
+        raise ValueError('Missing predicate in '+text)
+    model['predicate'] = ' '.join(verbs)
+    return model
+
+
+def diagram_rooms():
+    from compiler.sentence import describe
+    entries = inventory()['graded']
+    models = {r['lesson']:r['diagram'] for r in diagram_records()
+              if r['book']=='graded' and 'diagram' in r}
+    for n, key, title, example in [
+        (20,'subject','Modifiers of the subject','The genial summer days have come.'),
+        (24,'predicate','Modifiers of the predicate','The letters were rudely carved.'),
+    ]:
+        examples = _examples(_lines('graded'), entries, n, len(ANALYSES[n]))
+        pairs = [(text+'.', analyze(text, tag)) for text,tag in zip(examples, ANALYSES[n])]
+        sheets, visuals = [], {}
+        for seed in range(12):
+            (text, forward), (original, reverse), (_, frame) = [pairs[(seed+k)%len(pairs)] for k in (0,5,10)]
+            visuals[seed, 2] = reverse
+            word = frame['predicateModifiers'] if n==24 else frame['subjectModifiers'].split()[-1]
+            target = frame['predicate' if n==24 else 'subject']
+            sheets.append([
+                (f'Diagram “{text}”', describe(forward), 'Places both heads and any helpers on the baseline.',
+                 'Attaches each modifier below the right part.'),
+                ('Write the sentence shown in this diagram.', original+' Accept equivalent word order.',
+                 'Uses every word with its shown role.', 'Writes a grammatical sentence with a capital and end mark.'),
+                (f'Write and diagram a new sentence in which “{word}” modifies “{target}”.',
+                 'Accept any sensible sentence with the requested relationship.',
+                 'Uses the requested modifier and head together.', 'Diagram matches the sentence and attachment.'),
+            ])
+        yield dict(key=key, lesson=n, title=title, source=entries[n-1]['source'], example=example,
+                   diagram=models[n], visuals=visuals, sheets=sheets,
+                   direction='Put modifiers on sloping lines below the words they describe.',
+                   parent='Read the example without its modifiers. Add them back one at a time. What changes?')

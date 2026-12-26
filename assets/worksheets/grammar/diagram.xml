@@ -5,7 +5,7 @@
   <w:direction>Write or diagram each answer as requested.</w:direction>
   <w:parent>Try the example together. Put the subject on the left. Draw the divider through the baseline.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Lesson 7" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207." />
+  <s:reading lesson="Lesson 7" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207." model="graded-7" />
   <w:gate competency="grammar" level="diagram" after="analysis" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

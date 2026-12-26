@@ -1,0 +1,108 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="subject">
+  <w:title>Modifiers of the subject</w:title>
+  <w:example>The genial summer days have come.</w:example>
+  <w:diagram subject="days" subjectModifiers="The genial summer" predicate="have come" />
+  <w:direction>Put modifiers on sloping lines below the words they describe.</w:direction>
+  <w:parent>Read the example without its modifiers. Add them back one at a time. What changes?</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 20" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2020." model="graded-20" />
+  <w:gate competency="diagrams" level="subject" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Subject wind modified by The angry. Predicate is howling. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The angry wind is howling.”</w:item>
+      <w:item id="2" answer="The lusty bellows roared. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="bellows" subjectModifiers="The lusty" predicate="roared" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “marble” modifies “statue”.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Subject leaves modified by The dead. Predicate fall. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The dead leaves fall.”</w:item>
+      <w:item id="2" answer="A boding silence reigned. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="silence" subjectModifiers="A boding" predicate="reigned" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “turbid” modifies “torrent”.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Subject clouds modified by The dark. Predicate lower. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The dark clouds lower.”</w:item>
+      <w:item id="2" answer="Little Arthur was murdered. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="Arthur" subjectModifiers="Little" predicate="was murdered" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “affrighted” modifies “shepherds”.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Subject elm modified by The tall. Predicate bends. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The tall elm bends.”</w:item>
+      <w:item id="2" answer="The mighty oak was uprooted. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="oak" subjectModifiers="The mighty" predicate="was uprooted" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “vivid” modifies “lightning”.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Subject men modified by All. Predicate must die. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “All men must die.”</w:item>
+      <w:item id="2" answer="The fragile violet was crushed. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="violet" subjectModifiers="The fragile" predicate="was crushed" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “Etruscan” modifies “vases”.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Subject bellows modified by The lusty. Predicate roared. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The lusty bellows roared.”</w:item>
+      <w:item id="2" answer="The beautiful marble statue was carved. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="statue" subjectModifiers="The beautiful marble" predicate="was carved" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “angry” modifies “wind”.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Subject silence modified by A boding. Predicate reigned. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “A boding silence reigned.”</w:item>
+      <w:item id="2" answer="The turbid torrent roared. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="torrent" subjectModifiers="The turbid" predicate="roared" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “dead” modifies “leaves”.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Subject Arthur modified by Little. Predicate was murdered. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “Little Arthur was murdered.”</w:item>
+      <w:item id="2" answer="The affrighted shepherds fled. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="shepherds" subjectModifiers="The affrighted" predicate="fled" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “dark” modifies “clouds”.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Subject oak modified by The mighty. Predicate was uprooted. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The mighty oak was uprooted.”</w:item>
+      <w:item id="2" answer="The vivid lightning flashes. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="lightning" subjectModifiers="The vivid" predicate="flashes" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “tall” modifies “elm”.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Subject violet modified by The fragile. Predicate was crushed. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The fragile violet was crushed.”</w:item>
+      <w:item id="2" answer="Those elegant Etruscan vases are broken. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="vases" subjectModifiers="Those elegant Etruscan" predicate="are broken" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “All” modifies “men”.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Subject statue modified by The beautiful marble. Predicate was carved. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The beautiful marble statue was carved.”</w:item>
+      <w:item id="2" answer="The angry wind is howling. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="wind" subjectModifiers="The angry" predicate="is howling" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “lusty” modifies “bellows”.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Subject torrent modified by The turbid. Predicate roared. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The turbid torrent roared.”</w:item>
+      <w:item id="2" answer="The dead leaves fall. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="leaves" subjectModifiers="The dead" predicate="fall" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “boding” modifies “silence”.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

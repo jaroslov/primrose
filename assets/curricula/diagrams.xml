@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="diagrams" version="1" kind="equations" title="Sentence diagrams" level="Grammar" textbook="Graded Lessons in English" subject="Language Arts">
+  <s:credit>Alonzo Reed and Brainerd Kellogg · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed sentence diagrams.</c:completion>
+    <c:teacher>Check the attachments. Accept grammatical alternatives that preserve the diagram.</c:teacher>
+    <c:parent>Sentence diagrams</c:parent>
+    <c:goal>Read and build sentences from relationships between words.</c:goal>
+    <c:activity>Which words could you leave out without losing the central statement?</c:activity>
+    <c:hint>Read the baseline first. Follow each sloping line back to its parent.</c:hint>
+  </c:guidance>
+  <c:mastery required="subject predicate" />
+</c:curriculum>

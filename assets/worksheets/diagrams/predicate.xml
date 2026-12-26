@@ -1,0 +1,108 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="predicate">
+  <w:title>Modifiers of the predicate</w:title>
+  <w:example>The letters were rudely carved.</w:example>
+  <w:diagram subject="letters" subjectModifiers="The" predicate="were carved" predicateModifiers="rudely" />
+  <w:direction>Put modifiers on sloping lines below the words they describe.</w:direction>
+  <w:parent>Read the example without its modifiers. Add them back one at a time. What changes?</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 24" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2024." model="graded-24" />
+  <w:gate competency="diagrams" level="predicate" after="subject" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Subject He. Predicate spoke modified by eloquently. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “He spoke eloquently.”</w:item>
+      <w:item id="2" answer="The crowd cheered heartily. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="crowd" subjectModifiers="The" predicateModifiers="heartily" predicate="cheered" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “bravely” modifies “fought”.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Subject She. Predicate chattered modified by incessantly. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “She chattered incessantly.”</w:item>
+      <w:item id="2" answer="A great victory was finally won. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="victory" subjectModifiers="A great" predicateModifiers="finally" predicate="was won" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “quickly” modifies “were broken”.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Subject They. Predicate searched modified by everywhere. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “They searched everywhere.”</w:item>
+      <w:item id="2" answer="Threatening clouds are moving slowly. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="clouds" subjectModifiers="Threatening" predicateModifiers="slowly" predicate="are moving" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “softly” modifies “blows”.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Subject I. Predicate shall know modified by presently. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “I shall know presently.”</w:item>
+      <w:item id="2" answer="The deafening waves dash angrily. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="waves" subjectModifiers="The deafening" predicateModifiers="angrily" predicate="dash" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “surely” modifies “will change”.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Subject bobolink modified by The. Predicate sings modified by joyously. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The bobolink sings joyously.”</w:item>
+      <w:item id="2" answer="These questions may be settled peaceably. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="questions" subjectModifiers="These" predicateModifiers="peaceably" predicate="may be settled" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “on” modifies “stole”.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Subject crowd modified by The. Predicate cheered modified by heartily. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The crowd cheered heartily.”</w:item>
+      <w:item id="2" answer="The wounded soldier fought bravely. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="soldier" subjectModifiers="The wounded" predicateModifiers="bravely" predicate="fought" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “eloquently” modifies “spoke”.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Subject victory modified by A great. Predicate was won modified by finally. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “A great victory was finally won.”</w:item>
+      <w:item id="2" answer="The ranks were quickly broken. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="ranks" subjectModifiers="The" predicateModifiers="quickly" predicate="were broken" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “incessantly” modifies “chattered”.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Subject clouds modified by Threatening. Predicate are moving modified by slowly. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “Threatening clouds are moving slowly.”</w:item>
+      <w:item id="2" answer="The south wind blows softly. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="wind" subjectModifiers="The south" predicateModifiers="softly" predicate="blows" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “everywhere” modifies “searched”.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Subject waves modified by The deafening. Predicate dash modified by angrily. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The deafening waves dash angrily.”</w:item>
+      <w:item id="2" answer="Times will surely change. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="Times" predicateModifiers="surely" predicate="will change" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “presently” modifies “shall know”.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Subject questions modified by These. Predicate may be settled modified by peaceably. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “These questions may be settled peaceably.”</w:item>
+      <w:item id="2" answer="An hour stole on. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="hour" subjectModifiers="An" predicateModifiers="on" predicate="stole" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “joyously” modifies “sings”.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Subject soldier modified by The wounded. Predicate fought modified by bravely. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The wounded soldier fought bravely.”</w:item>
+      <w:item id="2" answer="He spoke eloquently. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="He" predicateModifiers="eloquently" predicate="spoke" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “heartily” modifies “cheered”.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Subject ranks modified by The. Predicate were broken modified by quickly. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part.">Diagram “The ranks were quickly broken.”</w:item>
+      <w:item id="2" answer="She chattered incessantly. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.">
+        <w:prompt>Write the sentence shown in this diagram.</w:prompt>
+        <w:diagram subject="She" predicateModifiers="incessantly" predicate="chattered" />
+      </w:item>
+      <w:item id="3" answer="Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment.">Write and diagram a new sentence in which “finally” modifies “was won”.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -66,7 +66,9 @@ section.generated li.task{font:2.35cqw/1.35 system-ui;white-space:pre-line;posit
 .generated .planes:has(svg:nth-child(3)){top:6cqw;left:0;justify-content:space-evenly}
 .generated .planes:has(svg:nth-child(3)) svg{width:23cqw;height:23cqw}
 @media print{main:has(.generated) article{font-size:10pt;line-height:1.21}}
-.sentence{display:inline-flex;vertical-align:middle;margin:0 2cqw 1cqw;border-bottom:.22cqw solid currentColor;font:2.35cqw Georgia}
-.sentence span{padding:.3cqw 1.6cqw}
-.sentence span+span{position:relative}
-.sentence span+span:before{content:"";position:absolute;left:0;top:0;bottom:-1.2cqw;border-left:.22cqw solid currentColor}
+img.sentence{display:block;width:36cqw;height:16cqw;object-fit:contain}
+.diagram-model .example{margin-right:46cqw}
+.diagram-model .example .sentence{position:absolute;right:6cqw;top:3cqw}
+.diagram-model h1{max-width:52cqw;font-size:3.45cqw}
+.diagram-model .direction{margin-right:46cqw}
+.diagram-model .task .sentence{width:45cqw;height:20cqw;margin:0 auto}

@@ -135405,13 +135405,17 @@ const practiceBooks = {
         "prerequisites": [
           "analysis"
         ],
-        "diagram": [
-          "Planets",
-          "revolve"
-        ],
+        "diagram": {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 204 43\" role=\"img\" aria-label=\"Subject Planets. Predicate revolve.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H200\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">Planets</text><text x=\"150.0\" y=\"21\" text-anchor=\"middle\">revolve</text></svg>",
+          "label": "Subject Planets. Predicate revolve."
+        },
         "generated": true,
         "lesson": "Lesson 7",
         "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207.",
+        "reading": {
+          "title": "Lesson 7 diagram",
+          "url": "readings.html#graded-7"
+        },
         "requires": [
           "analysis"
         ],
@@ -135979,10 +135983,10 @@ const practiceBooks = {
         "prerequisites": [
           "predicates"
         ],
-        "diagram": [
-          "Stars",
-          "twinkle"
-        ],
+        "diagram": {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 204 43\" role=\"img\" aria-label=\"Subject Stars. Predicate twinkle.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H200\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">Stars</text><text x=\"150.0\" y=\"21\" text-anchor=\"middle\">twinkle</text></svg>",
+          "label": "Subject Stars. Predicate twinkle."
+        },
         "generated": true,
         "lesson": "Lesson 10",
         "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2010.",
@@ -136173,13 +136177,17 @@ const practiceBooks = {
         "prerequisites": [
           "recap"
         ],
-        "diagram": [
-          "Snow",
-          "is falling"
-        ],
+        "diagram": {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 260 43\" role=\"img\" aria-label=\"Subject Socrates. Predicate was poisoned.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H256\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M108 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"54.0\" y=\"21\" text-anchor=\"middle\">Socrates</text><text x=\"182.0\" y=\"21\" text-anchor=\"middle\">was poisoned</text></svg>",
+          "label": "Subject Socrates. Predicate was poisoned."
+        },
         "generated": true,
         "lesson": "Lesson 11",
         "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011.",
+        "reading": {
+          "title": "Lesson 11 diagram",
+          "url": "readings.html#graded-11"
+        },
         "requires": [
           "recap"
         ],
@@ -136550,6 +136558,542 @@ const practiceBooks = {
     "id": "grammar",
     "level": "Grammar",
     "title": "Grammar and sentence analysis"
+  },
+  "diagrams": {
+    "entry": "subject",
+    "guidance": {
+      "completion": "You completed sentence diagrams.",
+      "teacher": "Check the attachments. Accept grammatical alternatives that preserve the diagram.",
+      "parent": "Sentence diagrams",
+      "goal": "Read and build sentences from relationships between words.",
+      "activity": "Which words could you leave out without losing the central statement?",
+      "hint": "Read the baseline first. Follow each sloping line back to its parent."
+    },
+    "required": [
+      "subject",
+      "predicate"
+    ],
+    "version": 1,
+    "credit": "Alonzo Reed and Brainerd Kellogg · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "subject": {
+        "title": "Modifiers of the subject",
+        "example": "The genial summer days have come.",
+        "pass": [
+          "predicate"
+        ],
+        "parent": "Read the example without its modifiers. Add them back one at a time. What changes?",
+        "surface": "blank",
+        "direction": "Put modifiers on sloping lines below the words they describe.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "diagram": {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 289 95\" role=\"img\" aria-label=\"Subject days modified by The genial summer. Predicate have come.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H285\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M167 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"83.5\" y=\"21\" text-anchor=\"middle\">days</text><g transform=\"translate(27.833333333333332 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(83.5 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">genial</text></g><g transform=\"translate(139.16666666666666 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">summer</text></g><text x=\"226.0\" y=\"21\" text-anchor=\"middle\">have come</text></svg>",
+          "label": "Subject days modified by The genial summer. Predicate have come."
+        },
+        "generated": true,
+        "lesson": "Lesson 20",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2020.",
+        "reading": {
+          "title": "Lesson 20 diagram",
+          "url": "readings.html#graded-20"
+        },
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Diagram “The angry wind is howling.”",
+              "Subject wind modified by The angry. Predicate is howling. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The lusty bellows roared. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 226 87\" role=\"img\" aria-label=\"Subject bellows modified by The lusty. Predicate roared.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H222\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">bellows</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H54\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">lusty</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">roared</text></svg>",
+                "label": "Subject bellows modified by The lusty. Predicate roared."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “marble” modifies “statue”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The dead leaves fall.”",
+              "Subject leaves modified by The dead. Predicate fall. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "A boding silence reigned. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 226 95\" role=\"img\" aria-label=\"Subject silence modified by A boding. Predicate reigned.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H222\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">silence</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H22\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">A</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">boding</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">reigned</text></svg>",
+                "label": "Subject silence modified by A boding. Predicate reigned."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “turbid” modifies “torrent”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The dark clouds lower.”",
+              "Subject clouds modified by The dark. Predicate lower. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "Little Arthur was murdered. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 252 95\" role=\"img\" aria-label=\"Subject Arthur modified by Little. Predicate was murdered.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H248\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">Arthur</text><g transform=\"translate(50.0 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">Little</text></g><text x=\"174.0\" y=\"21\" text-anchor=\"middle\">was murdered</text></svg>",
+                "label": "Subject Arthur modified by Little. Predicate was murdered."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “affrighted” modifies “shepherds”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The tall elm bends.”",
+              "Subject elm modified by The tall. Predicate bends. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The mighty oak was uprooted. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 274 95\" role=\"img\" aria-label=\"Subject oak modified by The mighty. Predicate was uprooted.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H270\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">oak</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">mighty</text></g><text x=\"196.0\" y=\"21\" text-anchor=\"middle\">was uprooted</text></svg>",
+                "label": "Subject oak modified by The mighty. Predicate was uprooted."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “vivid” modifies “lightning”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “All men must die.”",
+              "Subject men modified by All. Predicate must die. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The fragile violet was crushed. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 264 103\" role=\"img\" aria-label=\"Subject violet modified by The fragile. Predicate was crushed.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H260\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">violet</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H70\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">fragile</text></g><text x=\"191.0\" y=\"21\" text-anchor=\"middle\">was crushed</text></svg>",
+                "label": "Subject violet modified by The fragile. Predicate was crushed."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “Etruscan” modifies “vases”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The lusty bellows roared.”",
+              "Subject bellows modified by The lusty. Predicate roared. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The beautiful marble statue was carved. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 299 119\" role=\"img\" aria-label=\"Subject statue modified by The beautiful marble. Predicate was carved.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H295\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M167 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"83.5\" y=\"21\" text-anchor=\"middle\">statue</text><g transform=\"translate(27.833333333333332 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(83.5 29) rotate(60)\"><path d=\"M0 0H86\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">beautiful</text></g><g transform=\"translate(139.16666666666666 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">marble</text></g><text x=\"231.0\" y=\"21\" text-anchor=\"middle\">was carved</text></svg>",
+                "label": "Subject statue modified by The beautiful marble. Predicate was carved."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “angry” modifies “wind”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “A boding silence reigned.”",
+              "Subject silence modified by A boding. Predicate reigned. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The turbid torrent roared. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 226 95\" role=\"img\" aria-label=\"Subject torrent modified by The turbid. Predicate roared.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H222\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">torrent</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">turbid</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">roared</text></svg>",
+                "label": "Subject torrent modified by The turbid. Predicate roared."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “dead” modifies “leaves”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “Little Arthur was murdered.”",
+              "Subject Arthur modified by Little. Predicate was murdered. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The affrighted shepherds fled. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 226 127\" role=\"img\" aria-label=\"Subject shepherds modified by The affrighted. Predicate fled.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H222\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">shepherds</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H94\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">affrighted</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">fled</text></svg>",
+                "label": "Subject shepherds modified by The affrighted. Predicate fled."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “dark” modifies “clouds”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The mighty oak was uprooted.”",
+              "Subject oak modified by The mighty. Predicate was uprooted. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The vivid lightning flashes. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 226 87\" role=\"img\" aria-label=\"Subject lightning modified by The vivid. Predicate flashes.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H222\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">lightning</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H54\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">vivid</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">flashes</text></svg>",
+                "label": "Subject lightning modified by The vivid. Predicate flashes."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “tall” modifies “elm”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The fragile violet was crushed.”",
+              "Subject violet modified by The fragile. Predicate was crushed. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "Those elegant Etruscan vases are broken. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 299 111\" role=\"img\" aria-label=\"Subject vases modified by Those elegant Etruscan. Predicate are broken.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H295\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M167 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"83.5\" y=\"21\" text-anchor=\"middle\">vases</text><g transform=\"translate(27.833333333333332 29) rotate(60)\"><path d=\"M0 0H54\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">Those</text></g><g transform=\"translate(83.5 29) rotate(60)\"><path d=\"M0 0H70\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">elegant</text></g><g transform=\"translate(139.16666666666666 29) rotate(60)\"><path d=\"M0 0H78\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">Etruscan</text></g><text x=\"231.0\" y=\"21\" text-anchor=\"middle\">are broken</text></svg>",
+                "label": "Subject vases modified by Those elegant Etruscan. Predicate are broken."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “All” modifies “men”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The beautiful marble statue was carved.”",
+              "Subject statue modified by The beautiful marble. Predicate was carved. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The angry wind is howling. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 254 87\" role=\"img\" aria-label=\"Subject wind modified by The angry. Predicate is howling.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H250\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">wind</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H54\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">angry</text></g><text x=\"186.0\" y=\"21\" text-anchor=\"middle\">is howling</text></svg>",
+                "label": "Subject wind modified by The angry. Predicate is howling."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “lusty” modifies “bellows”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The turbid torrent roared.”",
+              "Subject torrent modified by The turbid. Predicate roared. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The dead leaves fall. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 226 79\" role=\"img\" aria-label=\"Subject leaves modified by The dead. Predicate fall.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H222\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">leaves</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H46\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">dead</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">fall</text></svg>",
+                "label": "Subject leaves modified by The dead. Predicate fall."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “boding” modifies “silence”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ]
+        ]
+      },
+      "predicate": {
+        "title": "Modifiers of the predicate",
+        "example": "The letters were rudely carved.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Read the example without its modifiers. Add them back one at a time. What changes?",
+        "surface": "blank",
+        "direction": "Put modifiers on sloping lines below the words they describe.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "subject"
+        ],
+        "diagram": {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 274 95\" role=\"img\" aria-label=\"Subject letters modified by The. Predicate were carved modified by rudely.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H270\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">letters</text><g transform=\"translate(50.0 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><text x=\"169.0\" y=\"21\" text-anchor=\"middle\">were carved</text><g transform=\"translate(169.0 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">rudely</text></g></svg>",
+          "label": "Subject letters modified by The. Predicate were carved modified by rudely."
+        },
+        "generated": true,
+        "lesson": "Lesson 24",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2024.",
+        "reading": {
+          "title": "Lesson 24 diagram",
+          "url": "readings.html#graded-24"
+        },
+        "requires": [
+          "subject"
+        ],
+        "sheets": [
+          [
+            [
+              "Diagram “He spoke eloquently.”",
+              "Subject He. Predicate spoke modified by eloquently. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The crowd cheered heartily. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 236 111\" role=\"img\" aria-label=\"Subject crowd modified by The. Predicate cheered modified by heartily.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H232\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">crowd</text><g transform=\"translate(50.0 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><text x=\"150.0\" y=\"21\" text-anchor=\"middle\">cheered</text><g transform=\"translate(150.0 29) rotate(60)\"><path d=\"M0 0H78\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">heartily</text></g></svg>",
+                "label": "Subject crowd modified by The. Predicate cheered modified by heartily."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “bravely” modifies “fought”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “She chattered incessantly.”",
+              "Subject She. Predicate chattered modified by incessantly. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "A great victory was finally won. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 258 103\" role=\"img\" aria-label=\"Subject victory modified by A great. Predicate was won modified by finally.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H254\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">victory</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H22\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">A</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H54\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">great</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">was won</text><g transform=\"translate(172.0 29) rotate(60)\"><path d=\"M0 0H70\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">finally</text></g></svg>",
+                "label": "Subject victory modified by A great. Predicate was won modified by finally."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “quickly” modifies “were broken”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “They searched everywhere.”",
+              "Subject They. Predicate searched modified by everywhere. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "Threatening clouds are moving slowly. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 264 135\" role=\"img\" aria-label=\"Subject clouds modified by Threatening. Predicate are moving modified by slowly.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H260\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">clouds</text><g transform=\"translate(50.0 29) rotate(60)\"><path d=\"M0 0H102\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">Threatening</text></g><text x=\"164.0\" y=\"21\" text-anchor=\"middle\">are moving</text><g transform=\"translate(164.0 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">slowly</text></g></svg>",
+                "label": "Subject clouds modified by Threatening. Predicate are moving modified by slowly."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “softly” modifies “blows”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “I shall know presently.”",
+              "Subject I. Predicate shall know modified by presently. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The deafening waves dash angrily. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 258 119\" role=\"img\" aria-label=\"Subject waves modified by The deafening. Predicate dash modified by angrily.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H254\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">waves</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H86\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">deafening</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">dash</text><g transform=\"translate(172.0 29) rotate(60)\"><path d=\"M0 0H70\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">angrily</text></g></svg>",
+                "label": "Subject waves modified by The deafening. Predicate dash modified by angrily."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “surely” modifies “will change”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The bobolink sings joyously.”",
+              "Subject bobolink modified by The. Predicate sings modified by joyously. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "These questions may be settled peaceably. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 322 119\" role=\"img\" aria-label=\"Subject questions modified by These. Predicate may be settled modified by peaceably.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H318\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M118 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"59.0\" y=\"21\" text-anchor=\"middle\">questions</text><g transform=\"translate(59.0 29) rotate(60)\"><path d=\"M0 0H54\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">These</text></g><text x=\"202.0\" y=\"21\" text-anchor=\"middle\">may be settled</text><g transform=\"translate(202.0 29) rotate(60)\"><path d=\"M0 0H86\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">peaceably</text></g></svg>",
+                "label": "Subject questions modified by These. Predicate may be settled modified by peaceably."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “on” modifies “stole”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The crowd cheered heartily.”",
+              "Subject crowd modified by The. Predicate cheered modified by heartily. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The wounded soldier fought bravely. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 258 103\" role=\"img\" aria-label=\"Subject soldier modified by The wounded. Predicate fought modified by bravely.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H254\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">soldier</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H70\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">wounded</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">fought</text><g transform=\"translate(172.0 29) rotate(60)\"><path d=\"M0 0H70\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">bravely</text></g></svg>",
+                "label": "Subject soldier modified by The wounded. Predicate fought modified by bravely."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “eloquently” modifies “spoke”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “A great victory was finally won.”",
+              "Subject victory modified by A great. Predicate was won modified by finally. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The ranks were quickly broken. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 274 103\" role=\"img\" aria-label=\"Subject ranks modified by The. Predicate were broken modified by quickly.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H270\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">ranks</text><g transform=\"translate(50.0 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><text x=\"169.0\" y=\"21\" text-anchor=\"middle\">were broken</text><g transform=\"translate(169.0 29) rotate(60)\"><path d=\"M0 0H70\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">quickly</text></g></svg>",
+                "label": "Subject ranks modified by The. Predicate were broken modified by quickly."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “incessantly” modifies “chattered”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “Threatening clouds are moving slowly.”",
+              "Subject clouds modified by Threatening. Predicate are moving modified by slowly. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "The south wind blows softly. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 258 95\" role=\"img\" aria-label=\"Subject wind modified by The south. Predicate blows modified by softly.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H254\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M122 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"61.0\" y=\"21\" text-anchor=\"middle\">wind</text><g transform=\"translate(30.5 29) rotate(60)\"><path d=\"M0 0H38\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">The</text></g><g transform=\"translate(91.5 29) rotate(60)\"><path d=\"M0 0H54\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">south</text></g><text x=\"172.0\" y=\"21\" text-anchor=\"middle\">blows</text><g transform=\"translate(172.0 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">softly</text></g></svg>",
+                "label": "Subject wind modified by The south. Predicate blows modified by softly."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “everywhere” modifies “searched”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The deafening waves dash angrily.”",
+              "Subject waves modified by The deafening. Predicate dash modified by angrily. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "Times will surely change. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 274 95\" role=\"img\" aria-label=\"Subject Times. Predicate will change modified by surely.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H270\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">Times</text><text x=\"169.0\" y=\"21\" text-anchor=\"middle\">will change</text><g transform=\"translate(169.0 29) rotate(60)\"><path d=\"M0 0H62\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">surely</text></g></svg>",
+                "label": "Subject Times. Predicate will change modified by surely."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “presently” modifies “shall know”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “These questions may be settled peaceably.”",
+              "Subject questions modified by These. Predicate may be settled modified by peaceably. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "An hour stole on. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 236 63\" role=\"img\" aria-label=\"Subject hour modified by An. Predicate stole modified by on.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H232\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">hour</text><g transform=\"translate(50.0 29) rotate(60)\"><path d=\"M0 0H30\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">An</text></g><text x=\"150.0\" y=\"21\" text-anchor=\"middle\">stole</text><g transform=\"translate(150.0 29) rotate(60)\"><path d=\"M0 0H30\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">on</text></g></svg>",
+                "label": "Subject hour modified by An. Predicate stole modified by on."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “joyously” modifies “sings”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The wounded soldier fought bravely.”",
+              "Subject soldier modified by The wounded. Predicate fought modified by bravely. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "He spoke eloquently. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 236 127\" role=\"img\" aria-label=\"Subject He. Predicate spoke modified by eloquently.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H232\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">He</text><text x=\"150.0\" y=\"21\" text-anchor=\"middle\">spoke</text><g transform=\"translate(150.0 29) rotate(60)\"><path d=\"M0 0H94\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">eloquently</text></g></svg>",
+                "label": "Subject He. Predicate spoke modified by eloquently."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “heartily” modifies “cheered”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ],
+          [
+            [
+              "Diagram “The ranks were quickly broken.”",
+              "Subject ranks modified by The. Predicate were broken modified by quickly. · 1) Places both heads and any helpers on the baseline. 2) Attaches each modifier below the right part."
+            ],
+            [
+              "Write the sentence shown in this diagram.",
+              "She chattered incessantly. Accept equivalent word order. · 1) Uses every word with its shown role. 2) Writes a grammatical sentence with a capital and end mark.",
+              null,
+              {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 254 135\" role=\"img\" aria-label=\"Subject She. Predicate chattered modified by incessantly.\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\"><path d=\"M0 29H250\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 8V40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50.0\" y=\"21\" text-anchor=\"middle\">She</text><text x=\"159.0\" y=\"21\" text-anchor=\"middle\">chattered</text><g transform=\"translate(159.0 29) rotate(60)\"><path d=\"M0 0H102\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"7\" y=\"-3\" font-size=\"15\">incessantly</text></g></svg>",
+                "label": "Subject She. Predicate chattered modified by incessantly."
+              }
+            ],
+            [
+              "Write and diagram a new sentence in which “finally” modifies “was won”.",
+              "Accept any sensible sentence with the requested relationship. · 1) Uses the requested modifier and head together. 2) Diagram matches the sentence and attachment."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Graded Lessons in English",
+    "subject": "Language Arts",
+    "id": "diagrams",
+    "level": "Grammar",
+    "title": "Sentence diagrams"
   },
   "punctuation": {
     "entry": "splice",

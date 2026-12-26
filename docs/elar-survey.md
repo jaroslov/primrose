@@ -85,3 +85,39 @@ printing, Gutenberg 30294, lines 1475–1534. The compiler extracts all five num
 exercises, using reviewed clause boundaries. It adapts them for construction and
 mixes the parallel series with Primrose contrast cases. Twelve combinations reuse
 these materials. §19A, later essay tracking and automated C* referrals remain proposed.
+
+## Sentence diagram pilot
+
+[Subject modifiers](http://ha-mbp.local/primrose/map.html#learner/diagrams/subject)
+and [predicate modifiers](http://ha-mbp.local/primrose/map.html#learner/diagrams/predicate)
+form a separate path under Grammar. Each worksheet asks the learner to draw a
+diagram, reconstruct a sentence from a diagram, then create and diagram a new
+sentence with a specified relationship. These last two tasks are adaptations.
+
+Run `python3 scripts/classics.py --diagram-report` for lesson numbers, inclusive
+source lines and reasons for review. The same regeneration and publication
+commands as the comma-splice room apply. No network or scan is needed to build.
+
+The [extractor and SVG renderer](../compiler/sentence.py) screen paragraphs
+containing three consecutive equals signs in the indexed lessons of both
+Reed & Kellogg texts. Each paragraph counts once even when it contains
+several baselines. The six supported models are Graded 7, 11, 20 and 24 and
+Higher 4 and 12. Review flags include empty frames, nested modifiers, objects
+and compound structures. The counts measure candidate blocks in those lessons,
+not every figure in the printed editions. Lesson 10 uses a Primrose review
+model. The published reading index retains links to the original transcriptions.
+
+In the XML, `subject` and `predicate` hold the baseline words. Optional
+`subjectModifiers` and `predicateModifiers` hold ordered, space-separated
+single words attached directly to their respective sides. A diagram directly
+under the worksheet is a model. A diagram inside a question is learner input.
+Supported models use a heavy baseline, a crossing divider and lighter sloping
+branches. Compare the [scanned edition](https://archive.org/details/gradedlessonsine00reed)
+on printed pages 17, 34 and 45. This is a visual check against a later
+printing. The local Gutenberg files remain the compiler inputs.
+
+The 30 exercise sentences in Graded 20 and 24 have no corresponding printed
+answer diagrams in those lessons. The [compiler](../compiler/reed.py) uses
+reviewed head and adverb annotations by exercise number to derive them.
+Check those annotations when changing editions. The grader uses word roles
+and accepts equivalent grammatical word orders.

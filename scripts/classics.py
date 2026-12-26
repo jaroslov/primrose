@@ -19,6 +19,11 @@ BOOKS = {
     'century': ('The Century Handbook of Writing', 'Garland Greever and Easley S. Jones', century.PATH),
 }
 GUIDES = {
+    'diagrams': (
+        'Sentence diagrams', 'Read and build sentences from relationships between words.',
+        'Which words could you leave out without losing the central statement?',
+        'Read the baseline first. Follow each sloping line back to its parent.',
+        'Check the attachments. Accept grammatical alternatives that preserve the diagram.'),
     'punctuation': (
         'Sentence boundaries', 'Decide how two thoughts belong together.',
         'The winters were long and cold, nothing could live without shelter. Can each side stand alone?',
@@ -53,7 +58,7 @@ GUIDES = {
 
 def workbook(name, rows, book):
     title, goal, activity, hint, teacher = GUIDES[name]
-    grammar = name in ('grammar', 'punctuation')
+    grammar = name in ('grammar', 'punctuation', 'diagrams')
     level = 'Grammar' if grammar else 'Calculus'
     keys = [r['key'] for r in rows]
     if not keys or len(set(keys)) != len(keys) or not all(re.fullmatch('[a-z]+', k) for k in keys):
@@ -74,8 +79,7 @@ def workbook(name, rows, book):
         ET.SubElement(node,W+'title').text = row['title']
         ET.SubElement(node,W+'example').text = row['example']
         if 'diagram' in row:
-            subject, predicate = row['diagram']
-            ET.SubElement(node,W+'diagram',subject=subject,predicate=predicate)
+            ET.SubElement(node,W+'diagram',**row['diagram'])
         ET.SubElement(node,W+'direction').text = row.get('direction',
             'Write or diagram each answer as requested.' if grammar else 'Show your reasoning. Give exact answers.')
         ET.SubElement(node,W+'parent').text = row.get('parent', 'Try the example together. '+row['example'])
@@ -84,6 +88,8 @@ def workbook(name, rows, book):
         number = row[unit]
         label = f'{unit.title()} {number}'
         reading = ET.SubElement(node,S+'reading', lesson=label, url=row['source'])
+        if 'model' in row:
+            reading.set('model',row['model'])
         if 'segments' in row:
             reading.set('segments',' '.join(row['segments']))
             reading.set('focus',thompson_reader.focus(row))
@@ -101,7 +107,13 @@ def workbook(name, rows, book):
                 if not all(s.strip() for s in (prompt,answer,first,second)):
                     raise ValueError(f'{name}/{key}: incomplete question')
                 rubric = f'{answer} · 1) {first} 2) {second}'
-                ET.SubElement(variant,W+'item',id=str(i),answer=rubric).text = prompt
+                item = ET.SubElement(variant,W+'item',id=str(i),answer=rubric)
+                visual = row.get('visuals',{}).get((seed,i))
+                if visual:
+                    ET.SubElement(item,W+'prompt').text = prompt
+                    ET.SubElement(item,W+'diagram',**visual)
+                else:
+                    item.text = prompt
         if len(variants)!=12 or len(row['sheets'])!=12:
             raise ValueError(f'{name}/{key}: expected 12 distinct sets, got {len(variants)}')
         yield f'worksheets/{name}/{key}.xml', xml(node)
@@ -119,12 +131,14 @@ def compile_books():
         if not numbers or numbers != sorted(set(numbers)):
             raise ValueError(f'{title}: check {unit} order')
         catalog[key] = dict(title=title,author=author,path=path,sha256=digest,unit=unit,entries=entries)
+    models = {(r['book'],r['lesson']): r for r in reed.diagram_records() if 'diagram' in r}
     math = thompson.rooms()
     sections = thompson_index.outline()
     targets = {key:[] for key in sections}
     for name, rows, key in [('calculus',[r for r in math if r['chapter']<17],'thompson'),
                             ('integration',[r for r in math if r['chapter']>=17],'thompson'),
                             ('grammar',reed.rooms(),'graded'),
+                            ('diagrams',list(reed.diagram_rooms()),'graded'),
                             ('punctuation',century.rooms(),'century'),
                             *((stage,list(integration.rooms(inventory['thompson'],stage)),'thompson')
                               for stage in integration.STAGES)]:
@@ -135,6 +149,8 @@ def compile_books():
             raise ValueError(f'{name}: worksheets must follow the book')
         for row in rows:
             entry = entries[row[unit]]
+            if (key,row[unit]) in models:
+                row['model'] = f'{key}-{row[unit]}'
             if entry['source'] != row['source']:
                 raise ValueError(f'{name}: check reading link for {row["key"]}')
             target = name+'/'+row['key']
@@ -151,6 +167,9 @@ def compile_books():
             attrs = {k:str(v) for k,v in entry.items() if k not in ('rooms',book['unit'])}
             reading = ET.SubElement(volume,S+'reading',id=str(entry[book['unit']]),
                           rooms=' '.join(entry.get('rooms',[])),**attrs)
+            model = models.get((key, entry[book['unit']]))
+            if model:
+                ET.SubElement(reading,W+'diagram',**model['diagram'])
             if key=='thompson':
                 for ref,section in sections.items():
                     if int(section['chapter'])==entry['chapter']:
@@ -172,7 +191,18 @@ def main():
     mode.add_argument('--write',action='store_true',help='replace generated textbook assets')
     mode.add_argument('--check',action='store_true',help='check compiled assets for drift')
     parser.add_argument('--output',type=Path,default=ROOT/'.runtime/classics')
+    mode.add_argument('--diagram-report',action='store_true',help='report extracted and unsupported Reed diagram blocks')
     args = parser.parse_args()
+    if args.diagram_report:
+        from compiler import reed, sentence
+        records = list(reed.diagram_records())
+        for record in records:
+            message = ('REVIEW '+record['review'] if 'review' in record
+                       else 'OK '+sentence.describe(record['diagram']))
+            print(f"{record['book']} lesson {record['lesson']} L{record['start']}-{record['end']}  {message}")
+        good = sum('diagram' in r for r in records)
+        print(f'{good} rendered, {len(records)-good} need review')
+        return
     catalog, files = compile_books()
     dest = ROOT/'assets' if args.write or args.check else args.output
     if args.check:

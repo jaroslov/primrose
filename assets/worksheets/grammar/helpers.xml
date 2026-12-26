@@ -1,11 +1,11 @@
 <w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="helpers">
   <w:title>Multiword predicates</w:title>
   <w:example>Keep all the helping verbs with the main verb on the right.</w:example>
-  <w:diagram subject="Snow" predicate="is falling" />
+  <w:diagram subject="Socrates" predicate="was poisoned" />
   <w:direction>Write or diagram each answer as requested.</w:direction>
   <w:parent>Try the example together. Keep all the helping verbs with the main verb on the right.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Lesson 11" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011." />
+  <s:reading lesson="Lesson 11" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011." model="graded-11" />
   <w:gate competency="grammar" level="helpers" after="recap" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
