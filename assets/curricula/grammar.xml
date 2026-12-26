@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="grammar" version="1" kind="equations" title="Grammar and sentence analysis" level="Grammar" textbook="Graded Lessons in English" subject="Language Arts">
+  <s:credit>Alonzo Reed and Brainerd Kellogg · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed grammar and sentence analysis.</c:completion>
+    <c:teacher>Accept other sensible examples. Separate the grammatical skill from spelling and handwriting.</c:teacher>
+    <c:parent>Grammar and sentence analysis</c:parent>
+    <c:goal>Explain how words work together to express a thought.</c:goal>
+    <c:activity>Say “Birds fly.” Change just one word. What changed in the picture you imagined?</c:activity>
+    <c:hint>Try “Birds sing” and “Bees fly.” Listen for who or what the sentence describes and what it says.</c:hint>
+  </c:guidance>
+  <c:mastery required="words sounds thoughts sentences reviewwords analysis diagram subjects predicates recap helpers agreement" />
+</c:curriculum>

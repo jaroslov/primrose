@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="motion">
+  <w:title>When time varies</w:title>
+  <w:example>If position is s = 2t² metres at t seconds, velocity is 4t m/s and acceleration is 4 m/s².</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. If position is s = 2t² metres at t seconds, velocity is 4t m/s and acceleration is 4 m/s².</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 8" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII" />
+  <w:gate competency="calculus" level="motion" after="successive" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="6 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 2t² + 2t metres, t in seconds. Find velocity at 1 s.</w:item>
+      <w:item id="2" answer="24 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 2t³ − 2 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="2 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 4t − t² metres for 0 ≤ t ≤ 4 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="31 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 3t² + 7t metres, t in seconds. Find velocity at 4 s.</w:item>
+      <w:item id="2" answer="36 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 3t³ − 7 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="3 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 6t − t² metres for 0 ≤ t ≤ 6 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="21 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 4t² + 5t metres, t in seconds. Find velocity at 2 s.</w:item>
+      <w:item id="2" answer="48 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 4t³ − 5 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="4 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 8t − t² metres for 0 ≤ t ≤ 8 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="53 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 5t² + 3t metres, t in seconds. Find velocity at 5 s.</w:item>
+      <w:item id="2" answer="60 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 5t³ − 3 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="5 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 10t − t² metres for 0 ≤ t ≤ 10 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="44 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 6t² + 8t metres, t in seconds. Find velocity at 3 s.</w:item>
+      <w:item id="2" answer="72 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 6t³ − 8 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="6 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 12t − t² metres for 0 ≤ t ≤ 12 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="20 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 7t² + 6t metres, t in seconds. Find velocity at 1 s.</w:item>
+      <w:item id="2" answer="84 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 7t³ − 6 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="7 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 14t − t² metres for 0 ≤ t ≤ 14 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="68 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 8t² + 4t metres, t in seconds. Find velocity at 4 s.</w:item>
+      <w:item id="2" answer="96 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 8t³ − 4 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="8 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 16t − t² metres for 0 ≤ t ≤ 16 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="38 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 9t² + 2t metres, t in seconds. Find velocity at 2 s.</w:item>
+      <w:item id="2" answer="108 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 9t³ − 2 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="9 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 18t − t² metres for 0 ≤ t ≤ 18 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="107 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 10t² + 7t metres, t in seconds. Find velocity at 5 s.</w:item>
+      <w:item id="2" answer="120 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 10t³ − 7 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="10 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 20t − t² metres for 0 ≤ t ≤ 20 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="71 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 11t² + 5t metres, t in seconds. Find velocity at 3 s.</w:item>
+      <w:item id="2" answer="132 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 11t³ − 5 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="11 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 22t − t² metres for 0 ≤ t ≤ 22 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="27 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 12t² + 3t metres, t in seconds. Find velocity at 1 s.</w:item>
+      <w:item id="2" answer="144 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 12t³ − 3 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="12 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 24t − t² metres for 0 ≤ t ≤ 24 seconds. When does the object turn around?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="112 m/s. · 1) Differentiates position. 2) Evaluates with velocity units.">Position is s(t) = 13t² + 8t metres, t in seconds. Find velocity at 4 s.</w:item>
+      <w:item id="2" answer="156 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units.">Velocity is v(t) = 13t³ − 8 m/s, t in seconds. Find acceleration at 2 s.</w:item>
+      <w:item id="3" answer="13 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change.">Height is h(t) = 26t − t² metres for 0 ≤ t ≤ 26 seconds. When does the object turn around?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

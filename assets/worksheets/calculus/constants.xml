@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="constants">
+  <w:title>Constants and powers</w:title>
+  <w:example>For y = 3x² + 7, the 7 stays fixed. The slope is 3(2x) = 6x.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For y = 3x² + 7, the 7 stays fixed. The slope is 3(2x) = 6x.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 5" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V" />
+  <w:gate competency="calculus" level="constants" after="powers" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="6x². The constant 2. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 2x³ + 2. Which term disappears?</w:item>
+      <w:item id="2" answer="−4. · 1) Keeps the minus sign. 2) Evaluates −4x at the point.">Find the slope of y = 2 − 2x² at x = 1.</w:item>
+      <w:item id="3" answer="−2/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 2/x + 1.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="9x². The constant 7. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 3x³ + 7. Which term disappears?</w:item>
+      <w:item id="2" answer="−24. · 1) Keeps the minus sign. 2) Evaluates −6x at the point.">Find the slope of y = 7 − 3x² at x = 4.</w:item>
+      <w:item id="3" answer="−3/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 3/x + 4.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="12x². The constant 5. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 4x³ + 5. Which term disappears?</w:item>
+      <w:item id="2" answer="−16. · 1) Keeps the minus sign. 2) Evaluates −8x at the point.">Find the slope of y = 5 − 4x² at x = 2.</w:item>
+      <w:item id="3" answer="−4/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 4/x + 2.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="15x². The constant 3. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 5x³ + 3. Which term disappears?</w:item>
+      <w:item id="2" answer="−50. · 1) Keeps the minus sign. 2) Evaluates −10x at the point.">Find the slope of y = 3 − 5x² at x = 5.</w:item>
+      <w:item id="3" answer="−5/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 5/x + 5.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="18x². The constant 8. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 6x³ + 8. Which term disappears?</w:item>
+      <w:item id="2" answer="−36. · 1) Keeps the minus sign. 2) Evaluates −12x at the point.">Find the slope of y = 8 − 6x² at x = 3.</w:item>
+      <w:item id="3" answer="−6/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 6/x + 3.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="21x². The constant 6. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 7x³ + 6. Which term disappears?</w:item>
+      <w:item id="2" answer="−14. · 1) Keeps the minus sign. 2) Evaluates −14x at the point.">Find the slope of y = 6 − 7x² at x = 1.</w:item>
+      <w:item id="3" answer="−7/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 7/x + 1.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="24x². The constant 4. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 8x³ + 4. Which term disappears?</w:item>
+      <w:item id="2" answer="−64. · 1) Keeps the minus sign. 2) Evaluates −16x at the point.">Find the slope of y = 4 − 8x² at x = 4.</w:item>
+      <w:item id="3" answer="−8/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 8/x + 4.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="27x². The constant 2. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 9x³ + 2. Which term disappears?</w:item>
+      <w:item id="2" answer="−36. · 1) Keeps the minus sign. 2) Evaluates −18x at the point.">Find the slope of y = 2 − 9x² at x = 2.</w:item>
+      <w:item id="3" answer="−9/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 9/x + 2.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="30x². The constant 7. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 10x³ + 7. Which term disappears?</w:item>
+      <w:item id="2" answer="−100. · 1) Keeps the minus sign. 2) Evaluates −20x at the point.">Find the slope of y = 7 − 10x² at x = 5.</w:item>
+      <w:item id="3" answer="−10/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 10/x + 5.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="33x². The constant 5. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 11x³ + 5. Which term disappears?</w:item>
+      <w:item id="2" answer="−66. · 1) Keeps the minus sign. 2) Evaluates −22x at the point.">Find the slope of y = 5 − 11x² at x = 3.</w:item>
+      <w:item id="3" answer="−11/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 11/x + 3.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="36x². The constant 3. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 12x³ + 3. Which term disappears?</w:item>
+      <w:item id="2" answer="−24. · 1) Keeps the minus sign. 2) Evaluates −24x at the point.">Find the slope of y = 3 − 12x² at x = 1.</w:item>
+      <w:item id="3" answer="−12/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 12/x + 1.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="39x². The constant 8. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 13x³ + 8. Which term disappears?</w:item>
+      <w:item id="2" answer="−104. · 1) Keeps the minus sign. 2) Evaluates −26x at the point.">Find the slope of y = 8 − 13x² at x = 4.</w:item>
+      <w:item id="3" answer="−13/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power.">For x ≠ 0, differentiate 13/x + 4.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

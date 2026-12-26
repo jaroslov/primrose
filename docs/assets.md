@@ -415,3 +415,35 @@ or assignment pages without a matching room use or documented exclusion.
 available only as resource links. Status 1 indicates gaps. Status 2
 indicates an input or configuration error. Scan results use the suffix
 `.scan.json` so ordinary lookups preserve the last scan.
+
+## Calculus and Language Arts
+
+Run `./scripts/classics.py` to build a proposed edition in `.runtime/classics/`.
+Use `./scripts/classics.py --write` to replace the generated textbook XML in
+`assets/` and `./scripts/classics.py --check` to compare it to the source models.
+Run `python3 publish.py` to regenerate the map, worksheets and reading index.
+Use `./scripts/update.py` to refresh the local site. Publication reads the
+reviewed XML, so a manual edit there survives publication but can be overwritten
+by an explicit compiler write.
+
+The compiler reads the checked-in Gutenberg sources in `assets/sources/thompson/`
+and `assets/sources/reed/`. The source files include their distribution terms.
+The reading inventory in `assets/catalogs/classics.xml` records their hashes,
+Thompson's numbered exercise counts and the line spans of the numbered English
+lessons. Appendices are outside those spans. The reading links open Gutenberg
+online. English links use browser text fragments, so browsers without fragment
+support may open at the beginning of the book.
+
+`compiler/thompson.py` and `compiler/differentiation.py` supply chapter practice.
+Chapters I–XVI and XVII–XXI are separate workbooks with independent progress.
+One room per chapter samples the material. An exercise counted in the inventory
+does not imply an equivalent practice question. `compiler/reed.py` indexes both
+English books and supplies the first twelve Graded lessons. It extracts some
+sentence lists and uses authored patterns for the other tasks. A worksheet
+diagram records a subject and predicate for the example. The learner draws
+answers on the normal ink surface and the PDF grader checks them.
+
+For each new worksheet, include a reading reference and a competency gate.
+The publisher checks both directions between the reading inventory and the
+worksheets. A reading with no published practice appears as Reading only.
+The Bluebonnet PDF page checker remains separate.

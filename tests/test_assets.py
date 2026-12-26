@@ -30,7 +30,9 @@ class AssetTests(unittest.TestCase):
 
         publish.publish(self.base, self.web, False)
         page = (self.web/'map.html').read_text()
-        self.assertEqual(page.count('class="room"'), 325)
+        textbooks = sum(len(publish.equations(self.base,name=name)['rooms'])
+                        for name in ('calculus','integration','grammar'))
+        self.assertEqual(page.count('class="room"'), 325 + textbooks)
         self.assertIn('Ten &amp; &lt;more&gt;', page)
         self.assertNotIn('data-key="extra"', page)
         self.assertNotIn('"extra"', (self.web/'addition-rooms.js').read_text())

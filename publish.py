@@ -34,6 +34,7 @@ TRANCHES = (
     'AlgII-m3t3', 'AlgII-m4t1', 'AlgII-m4t2', 'AlgII-m4t3', 'AlgII-m5t1', 'AlgII-m5t2',
 )
 ROOM_ALLOWLIST = {
+    'calculus': None, 'integration': None, 'grammar': None,
     'addition': {'small', 'ten', 'bridge'},
     'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
     'equations': {'add', 'multiply', 'twostep', 'balance', 'classify'},
@@ -190,14 +191,21 @@ def equations(base, allowed=None, name='equations'):
         require(room['rubric'].count('{answer}') == 1, f'{key}: expected one answer placeholder')
         room['prerequisites'] = routes[key]['prerequisites']
         require(key not in room['prerequisites'], f'{key}: self prerequisite')
-        source = one(node,S+'student').attrib
-        for attr in ('grade','page','reflection'):
-            if name == 'equations' or attr == 'page' or attr in source:
-                room[attr] = int(source[attr])
-        for attr in ('lesson','url','sha256','license'):
-            room[attr] = source[attr]
-        require(room['url'].startswith('https://') and room['license'].startswith('https://'),
-                f'{key}: invalid source URL')
+        source = one(node,S+('reading' if course.get('textbook') else 'student')).attrib
+        if course.get('textbook'):
+            diagram = node.find(W+'diagram')
+            if diagram is not None:
+                room['diagram'] = [diagram.attrib['subject'], diagram.attrib['predicate']]
+            room.update(generated=True, lesson=source['lesson'], url=source['url'])
+            require(room['url'].startswith('https://www.gutenberg.org/'), f'{key}: invalid reading link')
+        else:
+            for attr in ('grade','page','reflection'):
+                if name == 'equations' or attr == 'page' or attr in source:
+                    room[attr] = int(source[attr])
+            for attr in ('lesson','url','sha256','license'):
+                room[attr] = source[attr]
+            require(room['url'].startswith('https://') and room['license'].startswith('https://'),
+                    f'{key}: invalid source URL')
         room['requires'] = room.pop('repair')
         variants = series(one(node,W+'work'), W+'variant','seed',0,12)
         room['sheets'] = [[[text(item),item.attrib['answer']]
@@ -207,9 +215,20 @@ def equations(base, allowed=None, name='equations'):
     book = dict(entry=course.attrib['entry'],guidance=guidance(course),required=required,
                 version=int(course.attrib['version']),credit=text(one(course,S+'credit')),rooms=rooms)
 
+    if course.get('textbook'):
+        book.update(textbook=course.attrib['textbook'], subject=course.attrib['subject'])
     if name != 'equations':
         book.update(id=name, level=course.attrib['level'], title=course.attrib['title'])
     return book
+
+
+def practice_page(name, book):
+    if book.get('textbook'):
+        footer = f'  <a id="original">{escape(book["textbook"])}</a> · {escape(book["credit"])}\n'
+    else:
+        footer = (ROOT/'templates/bluebonnet-credit.html').read_text()
+    return Template((ROOT/'templates/practice.html').read_text()).substitute(
+        course=name, title=escape(book['title']), level=escape(book['level']), footer=footer)
 
 
 def practice_courses(base):
@@ -303,7 +322,7 @@ def placeholder(base, name, allowed=None):
         expected = {anchor for anchor, (_, _, topic) in lessons.items() if topic == tranche}
         # A topic may already have native rooms in a cross-grade workbook.
         for workbook, keys in ROOM_ALLOWLIST.items():
-            for room_id in keys:
+            for room_id in keys or ():
                 ref = ET.parse(base/'worksheets'/workbook/(room_id+'.xml')).find(S+'student')
                 if ref is None:
                     continue
@@ -312,8 +331,7 @@ def placeholder(base, name, allowed=None):
                         require(anchor not in anchors, f'Duplicate lesson {anchor}')
                         anchors.add(anchor)
         require(anchors == expected, f'{tranche}: missing lesson openings {sorted(expected-anchors)}')
-    page = Template((ROOT/'templates/practice.html').read_text()).substitute(
-        course=name, title=escape(course.attrib['title']), level=escape(course.attrib['level']))
+    page = practice_page(name,course.attrib)
     if len(rooms) == 1 and course.find(C+'guidance') is None:
         notes = dict(completion='Source worksheet complete.', teacher=room['example'],
                      parent=title, goal=room['example'], activity=room['parent'],
@@ -408,6 +426,7 @@ def room_map(books):
     levels = {name: {} for name in ('Foundations', 'Grade 6', 'Grade 7', 'Grade 8',
                                     'Algebra 1', 'Geometry', 'Algebra 2')}
     counts = {}
+    subjects = {}
     for name, book in books.items():
         if name in COURSE_PAGES:
             level, title, url = COURSE_PAGES[name]
@@ -421,6 +440,9 @@ def room_map(books):
             grade = 'Grade '+str(room['grade']) if room.get('grade') else level
             groups.setdefault(grade, []).append((key, room))
         for grade, rooms in groups.items():
+            subject = book.get('subject', 'Math')
+            require(subject in ('Math', 'Language Arts') and subjects.setdefault(grade,subject)==subject,
+                    f'Invalid or inconsistent subject for {grade}')
             counts[grade] = counts.get(grade, 0) + len(rooms)
             module = ''
             heading = level
@@ -439,13 +461,18 @@ def room_map(books):
         <summary>{escape(room['title'])}<span class="status"></span></summary>
         <div class="content"></div>
       </details>''' for key, room in rooms)
+            index = ''
+            if book.get('textbook'):
+                anchor = 'graded' if subject=='Language Arts' else 'thompson'
+                index = f'<a href="readings.html#{anchor}">Reading index</a>'
             branches.append((title, f'''    <details class="branch" id="{ident}" data-course="{name}"{database}>
       <summary><small>{escape(heading)}</small><b>{escape(title)}</b><div class="progress">{len(rooms)} rooms</div></summary>
-      <div class="line"><a class="resume" href="{url}">Start course</a><a class="reports" href="{url}"></a></div>
+      <div class="line"><a class="resume" href="{url}">Start course</a><a class="reports" href="{url}"></a>{index}</div>
 {children}
     </details>'''))
-    branches = []
+    math, language = [], []
     for level, modules in levels.items():
+        branches = language if subjects.get(level)=='Language Arts' else math
         attrs = f'class="level" data-level="{escape(level)}"'
         if not modules:
             branches.append(f'<div {attrs}>{escape(level)} <span>Planned</span></div>')
@@ -464,7 +491,7 @@ def room_map(books):
         branches.append(f'<details {attrs}><summary>{escape(level)} <span>{detail}</span></summary>'
                         + '\n'.join(sections) + '</details>')
     return template.substitute(count=f'{sum(counts.values())} rooms',
-                               branches='\n'.join(branches))
+                               branches='\n'.join(math), language='\n'.join(language))
 
 
 def edition(base, allowlist=None, images=None):
@@ -496,9 +523,7 @@ def edition(base, allowlist=None, images=None):
         if tranche:
             book['tranche'] = tranche
         books[name] = practice[name] = book
-        template = Template((ROOT/'templates/practice.html').read_text())
-        pages[name+'.html'] = template.substitute(course=name, title=escape(book['title']),
-                                                  level=escape(book['level']))
+        pages[name+'.html'] = practice_page(name,book)
     from compiler.source_index import assignment_runs
     for target,source_book,opening,numbers,exclusions in assignment_runs(base):
         course, key = target.split('/')
@@ -513,6 +538,43 @@ def edition(base, allowlist=None, images=None):
         if images is not None:
             images.update(Path(item['image']) for item in room['assignment'])
     return source, books, practice, pages
+
+
+def readings(base, practice):
+    catalog = ET.parse(base/'catalogs/classics.xml').getroot()
+    links, books, seen = [], [], set()
+    expected = {name+'/'+key for name,book in practice.items() if book.get('textbook')
+                for key in book['rooms']}
+    for volume in catalog.findall(S+'book'):
+        book = volume.attrib
+        key = book['id']
+        require(re.fullmatch('[a-z]+',key), 'Invalid reading index ID')
+        title = escape(book['title'])
+        links.append(f'<a href="#{key}">{title}</a>')
+        rows = []
+        for entry in volume.findall(S+'reading'):
+            item = entry.attrib
+            unit = book['unit']
+            number = item['id']
+            label = f'{unit.title()} {number}'
+            url = item['source']
+            require(url.startswith('https://www.gutenberg.org/'), f'Invalid reading link for {label}')
+            actions = []
+            for target in item['rooms'].split():
+                require(target in expected and target not in seen, f'Unexpected practice link {target}')
+                name,room = target.split('/')
+                node = practice[name]['rooms'][room]
+                require(practice[name]['textbook']==book['title'] and node['url']==url and node['lesson']==label,
+                        f'Reading mismatch for {target}')
+                seen.add(target)
+                actions.append(f'<a href="map.html#learner/{target}">Practice · {escape(node["title"])}</a>')
+            reading = f'<a href="{escape(url)}">{label} · {escape(item["title"])}</a>'
+            rows.append(f'<li id="{key}-{int(number)}">{reading}<span>{" · ".join(actions) or "Reading only"}</span></li>')
+        books.append(f'<article id="{key}"><h2>{title}</h2><p>{escape(book["author"])}</p><ul>'
+                     + '\n'.join(rows) + '</ul></article>')
+    require(expected==seen, f'Unindexed practice rooms {sorted(expected-seen)}')
+    return Template((ROOT/'templates/readings.html').read_text()).substitute(
+        books='\n'.join(books),links='\n'.join(links))
 
 
 def artifacts(base, allowlist=None, images=None):
@@ -536,9 +598,13 @@ def artifacts(base, allowlist=None, images=None):
               "practiceBooks[document.currentScript?.dataset.course] || equationBook;\n",
     }
 
+    if any(book.get('textbook') for book in practice.values()):
+        outputs['readings.html'] = readings(base, practice)
     if path.exists():
         links = {}
         for name, book in {**practice, 'equations': books['equations']}.items():
+            if book.get('textbook'):
+                continue
             for key, room in book['rooms'].items():
                 target = (room['url'], room.get('opening', room['page']))
                 if room.get('placeholder'):

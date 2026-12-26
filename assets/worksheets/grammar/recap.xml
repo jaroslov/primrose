@@ -1,0 +1,72 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="recap">
+  <w:title>Building and diagramming</w:title>
+  <w:example>Check the sense, capital letter and period. Then diagram the sentence.</w:example>
+  <w:diagram subject="Stars" predicate="twinkle" />
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. Check the sense, capital letter and period. Then diagram the sentence.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 10" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2010." />
+  <w:gate competency="grammar" level="recap" after="predicates" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Buds swell. Diagram: Buds | swell · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “buds swell” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Serpents hiss. Diagram: Serpents | hiss · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “serpents hiss” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Frogs leap. Diagram: Frogs | leap · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “frogs leap” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Leaves fall. Diagram: Leaves | fall · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “leaves fall” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Birds chirp. Diagram: Birds | chirp · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “birds chirp” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Lambs play. Diagram: Lambs | play · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “lambs play” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Flowers bloom. Diagram: Flowers | bloom · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “flowers bloom” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Bees work. Diagram: Bees | work · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “bees work” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Buds swell. Diagram: Buds | swell · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “buds swell” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Brooks babble. Diagram: Brooks | babble · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “brooks babble” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Cows graze. Diagram: Cows | graze · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “cows graze” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Leaves fall. Diagram: Leaves | fall · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “leaves fall” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Eagles soar. Diagram: Eagles | soar · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “eagles soar” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Wolves howl. Diagram: Wolves | howl · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “wolves howl” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Flowers bloom. Diagram: Flowers | bloom · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “flowers bloom” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Serpents hiss. Diagram: Serpents | hiss · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “serpents hiss” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Frogs leap. Diagram: Frogs | leap · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “frogs leap” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Brooks babble. Diagram: Brooks | babble · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “brooks babble” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Birds chirp. Diagram: Birds | chirp · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “birds chirp” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Lambs play. Diagram: Lambs | play · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “lambs play” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Eagles soar. Diagram: Eagles | soar · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “eagles soar” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Bees work. Diagram: Bees | work · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “bees work” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Buds swell. Diagram: Buds | swell · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “buds swell” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Serpents hiss. Diagram: Serpents | hiss · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “serpents hiss” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Cows graze. Diagram: Cows | graze · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “cows graze” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Leaves fall. Diagram: Leaves | fall · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “leaves fall” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Birds chirp. Diagram: Birds | chirp · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “birds chirp” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Wolves howl. Diagram: Wolves | howl · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “wolves howl” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Flowers bloom. Diagram: Flowers | bloom · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “flowers bloom” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Bees work. Diagram: Bees | work · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “bees work” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Frogs leap. Diagram: Frogs | leap · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “frogs leap” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Brooks babble. Diagram: Brooks | babble · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “brooks babble” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Cows graze. Diagram: Cows | graze · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “cows graze” and diagram your sentence.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Lambs play. Diagram: Lambs | play · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “lambs play” and diagram your sentence.</w:item>
+      <w:item id="2" answer="Eagles soar. Diagram: Eagles | soar · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “eagles soar” and diagram your sentence.</w:item>
+      <w:item id="3" answer="Wolves howl. Diagram: Wolves | howl · 1) Uses a capital and a period. 2) Separates subject and predicate correctly.">Correct “wolves howl” and diagram your sentence.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

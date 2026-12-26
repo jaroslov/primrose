@@ -34,13 +34,16 @@ async function run(browser){
   await open('map.html');
   await page.waitForSelector('.room',{state:'attached'});
   assert.deepEqual(await page.locator('#math .level').evaluateAll(nodes=>nodes.map(n=>n.dataset.level)),
-    ['Foundations','Grade 6','Grade 7','Grade 8','Algebra 1','Geometry','Algebra 2']);
+    ['Foundations','Grade 6','Grade 7','Grade 8','Algebra 1','Geometry','Algebra 2','Calculus']);
   assert.equal(await page.locator('#branches > .subject').count(),2);
-  assert.equal(await page.locator('#math .level .room').count(),325);
+  const calculus = await page.locator('#math [data-level="Calculus"].level .room').count();
+  assert(calculus>0);
+  assert.equal(await page.locator('#math .level .room').count(),325+calculus);
+  assert.equal(await page.locator('#language #grammar .room').count(),12);
   await page.pdf({path:'.runtime/overview.pdf',format:'Letter'});
   await page.selectOption('#grade','Grade 6');
   assert.equal(await page.locator('.room:visible').count(),66);
-  assert.equal(await page.locator('.room').count(),325);
+  assert.equal(await page.locator('.room').count(),325+calculus+12);
   await page.selectOption('#grade','Grade 8');
   assert.equal(await page.locator('.level:visible .module').count(),5);
   assert.equal(await page.locator('.room:visible').count(),50);

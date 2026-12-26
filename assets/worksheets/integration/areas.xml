@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="areas">
+  <w:title>Finding areas by integration</w:title>
+  <w:example>Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" />
+  <w:gate competency="integration" level="areas" after="reverse" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 4x from x = 0 to x = 4.</w:item>
+      <w:item id="2" answer="126. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 6x² from x = 1 to x = 4.</w:item>
+      <w:item id="3" answer="12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 4x + 4 and y = 2x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="75 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 6x from x = 0 to x = 5.</w:item>
+      <w:item id="2" answer="372. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 9x² from x = 1 to x = 5.</w:item>
+      <w:item id="3" answer="16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 6x + 5 and y = 3x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="16 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 8x from x = 0 to x = 2.</w:item>
+      <w:item id="2" answer="28. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 12x² from x = 1 to x = 2.</w:item>
+      <w:item id="3" answer="12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 8x + 2 and y = 4x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="45 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 10x from x = 0 to x = 3.</w:item>
+      <w:item id="2" answer="130. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 15x² from x = 1 to x = 3.</w:item>
+      <w:item id="3" answer="16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 10x + 3 and y = 5x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="96 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 12x from x = 0 to x = 4.</w:item>
+      <w:item id="2" answer="378. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 18x² from x = 1 to x = 4.</w:item>
+      <w:item id="3" answer="20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 12x + 4 and y = 6x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="175 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 14x from x = 0 to x = 5.</w:item>
+      <w:item id="2" answer="868. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 21x² from x = 1 to x = 5.</w:item>
+      <w:item id="3" answer="24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 14x + 5 and y = 7x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 16x from x = 0 to x = 2.</w:item>
+      <w:item id="2" answer="56. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 24x² from x = 1 to x = 2.</w:item>
+      <w:item id="3" answer="20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 16x + 2 and y = 8x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="81 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 18x from x = 0 to x = 3.</w:item>
+      <w:item id="2" answer="234. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 27x² from x = 1 to x = 3.</w:item>
+      <w:item id="3" answer="24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 18x + 3 and y = 9x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="160 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 20x from x = 0 to x = 4.</w:item>
+      <w:item id="2" answer="630. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 30x² from x = 1 to x = 4.</w:item>
+      <w:item id="3" answer="28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 20x + 4 and y = 10x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="275 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 22x from x = 0 to x = 5.</w:item>
+      <w:item id="2" answer="1364. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 33x² from x = 1 to x = 5.</w:item>
+      <w:item id="3" answer="32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 22x + 5 and y = 11x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="48 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 24x from x = 0 to x = 2.</w:item>
+      <w:item id="2" answer="84. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 36x² from x = 1 to x = 2.</w:item>
+      <w:item id="3" answer="28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 24x + 2 and y = 12x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="117 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 26x from x = 0 to x = 3.</w:item>
+      <w:item id="2" answer="338. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value.">Integrate y = 39x² from x = 1 to x = 3.</w:item>
+      <w:item id="3" answer="32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval.">Find the area between y = 26x + 3 and y = 13x on 0 ≤ x ≤ 2.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

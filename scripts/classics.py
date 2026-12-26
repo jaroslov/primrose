@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Compile the Gutenberg editions into ordered reading inventories and practice assets."""
+import argparse
+import hashlib
+from pathlib import Path
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from compiler.proposals import C, S, W, xml
+
+BOOKS = {
+    'thompson': ('Calculus Made Easy', 'Silvanus P. Thompson', 'thompson/33283-t.tex'),
+    'graded': ('Graded Lessons in English', 'Alonzo Reed and Brainerd Kellogg', 'reed/pg7010.txt'),
+    'higher': ('Higher Lessons in English', 'Alonzo Reed and Brainerd Kellogg', 'reed/pg7188.txt'),
+}
+GUIDES = {
+    'calculus': (
+        'Differentiation', 'Explain how a change in one quantity affects another.',
+        'A square has side x. What new pieces appear if each side grows by h?',
+        'Two strips of area xh and one corner of area h². Divide the change by h to get 2x + h.',
+        'Ask what changes, what stays fixed and which units describe the rate.'),
+    'integration': (
+        'Integration', 'Recover a family of functions from a rate of change.',
+        'What two different functions have derivative 2x?',
+        'Try x² and x² + 7. A constant disappears when you differentiate.',
+        'Check the result by differentiating. Look for the constant of integration in indefinite integrals.'),
+    'grammar': (
+        'Grammar and sentence analysis', 'Explain how words work together to express a thought.',
+        'Say “Birds fly.” Change just one word. What changed in the picture you imagined?',
+        'Try “Birds sing” and “Bees fly.” Listen for who or what the sentence describes and what it says.',
+        'Accept other sensible examples. Separate the grammatical skill from spelling and handwriting.'),
+}
+
+
+def workbook(name, rows, book):
+    title, goal, activity, hint, teacher = GUIDES[name]
+    grammar = name == 'grammar'
+    level = 'Grammar' if grammar else 'Calculus'
+    keys = [r['key'] for r in rows]
+    if not keys or len(set(keys)) != len(keys) or not all(re.fullmatch('[a-z]+', k) for k in keys):
+        raise ValueError(f'Invalid keys in {name}: {keys}')
+    course = ET.Element(C+'curriculum', id=name, version='1', kind='equations', title=title,
+                        level=level, textbook=book['title'], subject='Language Arts' if grammar else 'Math')
+    ET.SubElement(course,S+'credit').text = book['author'] + ' · Project Gutenberg. Practice by Primrose.'
+    guidance = ET.SubElement(course,C+'guidance')
+    for field, value in dict(completion=f'You completed {title.lower()}.', teacher=teacher,
+                             parent=title, goal=goal, activity=activity, hint=hint).items():
+        ET.SubElement(guidance,C+field).text = value
+    ET.SubElement(course,C+'mastery',required=' '.join(keys))
+    yield f'curricula/{name}.xml', xml(course)
+    previous = ''
+    for row in rows:
+        key = row['key']
+        node = ET.Element(W+'worksheet', id=key)
+        ET.SubElement(node,W+'title').text = row['title']
+        ET.SubElement(node,W+'example').text = row['example']
+        if 'diagram' in row:
+            subject, predicate = row['diagram']
+            ET.SubElement(node,W+'diagram',subject=subject,predicate=predicate)
+        ET.SubElement(node,W+'direction').text = row.get('direction',
+            'Write or diagram each answer as requested.' if grammar else 'Show your reasoning. Give exact answers.')
+        ET.SubElement(node,W+'parent').text = row.get('parent', 'Try the example together. '+row['example'])
+        ET.SubElement(node,W+'rubric').text = '{answer}'
+        unit = book['unit']
+        number = row[unit]
+        label = f'{unit.title()} {number}'
+        ET.SubElement(node,S+'reading', lesson=label, url=row['source'])
+        ET.SubElement(node,W+'gate', competency=name, level=key, after=previous,
+                      **({} if previous else {'entry':'yes'}))
+        previous = key
+        work = ET.SubElement(node,W+'work',kind='equations',surface='blank')
+        variants = set()
+        for seed, tasks in enumerate(row['sheets']):
+            if len(tasks)!=3:
+                raise ValueError(f'{name}/{key}: expected three questions')
+            variants.add(tuple(sorted(task[0] for task in tasks)))
+            variant = ET.SubElement(work,W+'variant',seed=str(seed))
+            for i,(prompt,answer,first,second) in enumerate(tasks,1):
+                if not all(s.strip() for s in (prompt,answer,first,second)):
+                    raise ValueError(f'{name}/{key}: incomplete question')
+                rubric = f'{answer} · 1) {first} 2) {second}'
+                ET.SubElement(variant,W+'item',id=str(i),answer=rubric).text = prompt
+        if len(variants)!=12 or len(row['sheets'])!=12:
+            raise ValueError(f'{name}/{key}: expected 12 distinct sets, got {len(variants)}')
+        yield f'worksheets/{name}/{key}.xml', xml(node)
+
+
+def compile_books():
+    from compiler import reed, thompson
+    inventory = {'thompson': thompson.inventory(), **reed.inventory()}
+    catalog, files = {}, {}
+    for key, (title,author,path) in BOOKS.items():
+        unit = 'chapter' if key=='thompson' else 'lesson'
+        digest = hashlib.sha256((ROOT/'assets/sources'/path).read_bytes()).hexdigest()
+        entries = inventory[key]
+        numbers = [entry[unit] for entry in entries]
+        if not numbers or numbers != sorted(set(numbers)):
+            raise ValueError(f'{title}: check {unit} order')
+        catalog[key] = dict(title=title,author=author,path=path,sha256=digest,unit=unit,entries=entries)
+    math = thompson.rooms()
+    for name, rows, key in [('calculus',[r for r in math if r['chapter']<17],'thompson'),
+                            ('integration',[r for r in math if r['chapter']>=17],'thompson'),
+                            ('grammar',reed.rooms(),'graded')]:
+        book = catalog[key]
+        unit = book['unit']
+        entries = {e[unit]:e for e in book['entries']}
+        if [r[unit] for r in rows] != sorted(r[unit] for r in rows):
+            raise ValueError(f'{name}: worksheets must follow the book')
+        for row in rows:
+            entry = entries[row[unit]]
+            if entry['source'] != row['source']:
+                raise ValueError(f'{name}: check reading link for {row["key"]}')
+            entry.setdefault('rooms',[]).append(name+'/'+row['key'])
+        files.update(workbook(name,rows,book))
+    root = ET.Element(S+'catalog')
+    for key,book in catalog.items():
+        volume = ET.SubElement(root,S+'book',id=key,**{k:v for k,v in book.items() if k!='entries'})
+        for entry in book['entries']:
+            attrs = {k:str(v) for k,v in entry.items() if k not in ('rooms',book['unit'])}
+            ET.SubElement(volume,S+'reading',id=str(entry[book['unit']]),
+                          rooms=' '.join(entry.get('rooms',[])),**attrs)
+    files['catalogs/classics.xml'] = xml(root)
+    return catalog,files
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--write',action='store_true',help='replace generated textbook assets')
+    mode.add_argument('--check',action='store_true',help='check compiled assets for drift')
+    parser.add_argument('--output',type=Path,default=ROOT/'.runtime/classics')
+    args = parser.parse_args()
+    catalog, files = compile_books()
+    dest = ROOT/'assets' if args.write or args.check else args.output
+    if args.check:
+        stale = [name for name,data in files.items() if not (dest/name).exists() or (dest/name).read_text()!=data]
+        stale += [str(p.relative_to(dest)) for name in GUIDES for p in (dest/'worksheets'/name).glob('*.xml')
+                  if str(p.relative_to(dest)) not in files]
+        if stale:
+            raise SystemExit('Unexpected or stale assets: '+', '.join(stale))
+    else:
+        for name,data in files.items():
+            (dest/name).parent.mkdir(parents=True,exist_ok=True)
+            (dest/name).write_text(data)
+    for book in catalog.values():
+        entries = book['entries']
+        covered = sum(bool(e.get('rooms')) for e in entries)
+        print(f"{book['title']} · {covered}/{len(entries)} {book['unit']}s with native practice")
+
+
+if __name__=='__main__':
+    main()

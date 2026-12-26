@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="powers">
+  <w:title>Differentiating powers</w:title>
+  <w:example>For y = x³, bring down 3 and lower the exponent to get 3x².</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For y = x³, bring down 3 and lower the exponent to get 3x².</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 4" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" />
+  <w:gate competency="calculus" level="powers" after="rates" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2x. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x².</w:item>
+      <w:item id="2" answer="−2/x³. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x² and x &gt; 0.</w:item>
+      <w:item id="3" answer="32. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x⁴, find dy/dx at x = 2.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3x². · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x³.</w:item>
+      <w:item id="2" answer="−3/x⁴. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x³ and x &gt; 0.</w:item>
+      <w:item id="3" answer="405. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x⁵, find dy/dx at x = 3.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4x³. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x⁴.</w:item>
+      <w:item id="2" answer="−4/x⁵. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x⁴ and x &gt; 0.</w:item>
+      <w:item id="3" answer="8. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x², find dy/dx at x = 4.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5x⁴. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x⁵.</w:item>
+      <w:item id="2" answer="−5/x⁶. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x⁵ and x &gt; 0.</w:item>
+      <w:item id="3" answer="75. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x³, find dy/dx at x = 5.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6x⁵. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x⁶.</w:item>
+      <w:item id="2" answer="−6/x⁷. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x⁶ and x &gt; 0.</w:item>
+      <w:item id="3" answer="864. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x⁴, find dy/dx at x = 6.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7x⁶. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x⁷.</w:item>
+      <w:item id="2" answer="−7/x⁸. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x⁷ and x &gt; 0.</w:item>
+      <w:item id="3" answer="12005. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x⁵, find dy/dx at x = 7.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8x⁷. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x⁸.</w:item>
+      <w:item id="2" answer="−8/x⁹. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x⁸ and x &gt; 0.</w:item>
+      <w:item id="3" answer="16. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x², find dy/dx at x = 8.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9x⁸. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x⁹.</w:item>
+      <w:item id="2" answer="−9/x¹⁰. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x⁹ and x &gt; 0.</w:item>
+      <w:item id="3" answer="243. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x³, find dy/dx at x = 9.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10x⁹. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x¹⁰.</w:item>
+      <w:item id="2" answer="−10/x¹¹. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x¹⁰ and x &gt; 0.</w:item>
+      <w:item id="3" answer="4000. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x⁴, find dy/dx at x = 10.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11x¹⁰. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x¹¹.</w:item>
+      <w:item id="2" answer="−11/x¹². · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x¹¹ and x &gt; 0.</w:item>
+      <w:item id="3" answer="73205. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x⁵, find dy/dx at x = 11.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12x¹¹. · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x¹².</w:item>
+      <w:item id="2" answer="−12/x¹³. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x¹² and x &gt; 0.</w:item>
+      <w:item id="3" answer="24. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x², find dy/dx at x = 12.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13x¹². · 1) Brings down the exponent. 2) Reduces it by one.">Differentiate y = x¹³.</w:item>
+      <w:item id="2" answer="−13/x¹⁴. · 1) Uses a negative exponent. 2) Subtracts one from the exponent.">Find dy/dx if y = 1/x¹³ and x &gt; 0.</w:item>
+      <w:item id="3" answer="507. · 1) Differentiates before substitution. 2) Evaluates at the given x.">If y = x³, find dy/dx at x = 13.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

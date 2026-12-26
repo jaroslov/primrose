@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="smallness">
+  <w:title>Degrees of smallness</w:title>
+  <w:example>If h = 0.01, then h² = 0.0001, just one hundredth of h.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. If h = 0.01, then h² = 0.0001, just one hundredth of h.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 2" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II" />
+  <w:gate competency="calculus" level="smallness" after="symbols" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="4h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 2 grows to side 2 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/20. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/20, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="4. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (4h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="6h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 3 grows to side 3 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/30. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/30, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="6. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (6h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="8h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 4 grows to side 4 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/40. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/40, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="8. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (8h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="10h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 5 grows to side 5 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/50. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/50, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="10. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (10h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="12h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 6 grows to side 6 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/60. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/60, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="12. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (12h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="14h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 7 grows to side 7 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/70. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/70, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="14. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (14h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="16h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 8 grows to side 8 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/80. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/80, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="16. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (16h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="18h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 9 grows to side 9 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/90. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/90, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="18. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (18h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="20h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 10 grows to side 10 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/100. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/100, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="20. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (20h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="22h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 11 grows to side 11 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/110. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/110, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="22. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (22h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="24h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 12 grows to side 12 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/120. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/120, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="24. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (24h + h²)/h approach?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="26h + h². · 1) Expands both sides of the product. 2) Subtracts the old area.">A square of side 13 grows to side 13 + h. Find the exact increase in area.</w:item>
+      <w:item id="2" answer="1/130. · 1) Divides h² by h. 2) Substitutes h.">If h = 1/130, what fraction of h is h²?</w:item>
+      <w:item id="3" answer="26. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero.">As h approaches zero through positive values, what does (26h + h²)/h approach?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

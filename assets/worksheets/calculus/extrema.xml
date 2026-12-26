@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="extrema">
+  <w:title>Maxima and minima</w:title>
+  <w:example>For f(x) = x² − 6x, the slope 2x − 6 changes from negative to positive at x = 3. The minimum is −9.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For f(x) = x² − 6x, the slope 2x − 6 changes from negative to positive at x = 3. The minimum is −9.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 11" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI" />
+  <w:gate competency="calculus" level="extrema" after="tangents" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 at x = 2. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 4x + 6 and where it occurs.</w:item>
+      <w:item id="2" answer="4 at x = 2. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 4x − x² on [0, 4].</w:item>
+      <w:item id="3" answer="2 cm by 2 cm. · 1) Uses area x(4 − x). 2) Justifies maximum.">A rectangle has perimeter 8 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="7 at x = 3. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 6x + 16 and where it occurs.</w:item>
+      <w:item id="2" answer="9 at x = 3. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 6x − x² on [0, 6].</w:item>
+      <w:item id="3" answer="3 cm by 3 cm. · 1) Uses area x(6 − x). 2) Justifies maximum.">A rectangle has perimeter 12 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="5 at x = 4. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 8x + 21 and where it occurs.</w:item>
+      <w:item id="2" answer="16 at x = 4. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 8x − x² on [0, 8].</w:item>
+      <w:item id="3" answer="4 cm by 4 cm. · 1) Uses area x(8 − x). 2) Justifies maximum.">A rectangle has perimeter 16 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="3 at x = 5. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 10x + 28 and where it occurs.</w:item>
+      <w:item id="2" answer="25 at x = 5. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 10x − x² on [0, 10].</w:item>
+      <w:item id="3" answer="5 cm by 5 cm. · 1) Uses area x(10 − x). 2) Justifies maximum.">A rectangle has perimeter 20 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="8 at x = 6. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 12x + 44 and where it occurs.</w:item>
+      <w:item id="2" answer="36 at x = 6. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 12x − x² on [0, 12].</w:item>
+      <w:item id="3" answer="6 cm by 6 cm. · 1) Uses area x(12 − x). 2) Justifies maximum.">A rectangle has perimeter 24 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="6 at x = 7. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 14x + 55 and where it occurs.</w:item>
+      <w:item id="2" answer="49 at x = 7. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 14x − x² on [0, 14].</w:item>
+      <w:item id="3" answer="7 cm by 7 cm. · 1) Uses area x(14 − x). 2) Justifies maximum.">A rectangle has perimeter 28 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="4 at x = 8. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 16x + 68 and where it occurs.</w:item>
+      <w:item id="2" answer="64 at x = 8. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 16x − x² on [0, 16].</w:item>
+      <w:item id="3" answer="8 cm by 8 cm. · 1) Uses area x(16 − x). 2) Justifies maximum.">A rectangle has perimeter 32 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="2 at x = 9. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 18x + 83 and where it occurs.</w:item>
+      <w:item id="2" answer="81 at x = 9. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 18x − x² on [0, 18].</w:item>
+      <w:item id="3" answer="9 cm by 9 cm. · 1) Uses area x(18 − x). 2) Justifies maximum.">A rectangle has perimeter 36 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="7 at x = 10. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 20x + 107 and where it occurs.</w:item>
+      <w:item id="2" answer="100 at x = 10. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 20x − x² on [0, 20].</w:item>
+      <w:item id="3" answer="10 cm by 10 cm. · 1) Uses area x(20 − x). 2) Justifies maximum.">A rectangle has perimeter 40 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="5 at x = 11. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 22x + 126 and where it occurs.</w:item>
+      <w:item id="2" answer="121 at x = 11. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 22x − x² on [0, 22].</w:item>
+      <w:item id="3" answer="11 cm by 11 cm. · 1) Uses area x(22 − x). 2) Justifies maximum.">A rectangle has perimeter 44 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="3 at x = 12. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 24x + 147 and where it occurs.</w:item>
+      <w:item id="2" answer="144 at x = 12. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 24x − x² on [0, 24].</w:item>
+      <w:item id="3" answer="12 cm by 12 cm. · 1) Uses area x(24 − x). 2) Justifies maximum.">A rectangle has perimeter 48 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="8 at x = 13. · 1) Finds the vertex. 2) Justifies minimum.">Find the minimum value of x² − 26x + 177 and where it occurs.</w:item>
+      <w:item id="2" answer="169 at x = 13. · 1) Finds critical point. 2) Checks boundary or concavity.">Find the maximum of 26x − x² on [0, 26].</w:item>
+      <w:item id="3" answer="13 cm by 13 cm. · 1) Uses area x(26 − x). 2) Justifies maximum.">A rectangle has perimeter 52 cm. Which dimensions maximize its area?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

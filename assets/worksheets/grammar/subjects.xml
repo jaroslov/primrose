@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="subjects">
+  <w:title>Supplying a subject</w:title>
+  <w:example>“___ shine.” becomes “Stars shine.” Start with a capital and end with a period.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. “___ shine.” becomes “Stars shine.” Start with a capital and end with a period.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 8" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%208." />
+  <w:gate competency="grammar" level="subjects" after="diagram" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Ducks swim. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ swim.”</w:item>
+      <w:item id="2" answer="People walk. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ walk.”</w:item>
+      <w:item id="3" answer="Gases expand. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ expand.”</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Iron sinks. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ sinks.”</w:item>
+      <w:item id="2" answer="Horses snort. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ snort.”</w:item>
+      <w:item id="3" answer="Rabbits jump. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ jump.”</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Wolves hunt. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ hunt.”</w:item>
+      <w:item id="2" answer="Donkeys kick. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ kick.”</w:item>
+      <w:item id="3" answer="Frogs hop. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ hop.”</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Children skate. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ skate.”</w:item>
+      <w:item id="2" answer="Lightning flashes. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ flashes.”</w:item>
+      <w:item id="3" answer="Bulls bellow. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ bellow.”</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Bells jingle. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ jingle.”</w:item>
+      <w:item id="2" answer="Silk flutters. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ flutters.”</w:item>
+      <w:item id="3" answer="Wood burns. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ burns.”</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Leaves decay. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ decay.”</w:item>
+      <w:item id="2" answer="Canoeists paddle. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ paddle.”</w:item>
+      <w:item id="3" answer="Water evaporates. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ evaporates.”</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Monkeys climb. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ climb.”</w:item>
+      <w:item id="2" answer="Workers toil. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ toil.”</w:item>
+      <w:item id="3" answer="Ducks swim. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ swim.”</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Vines creep. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ creep.”</w:item>
+      <w:item id="2" answer="Thunder terrifies. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ terrifies.”</w:item>
+      <w:item id="3" answer="Iron sinks. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ sinks.”</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Runners run. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ run.”</w:item>
+      <w:item id="2" answer="Fire rages. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ rages.”</w:item>
+      <w:item id="3" answer="Wolves hunt. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ hunt.”</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="People walk. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ walk.”</w:item>
+      <w:item id="2" answer="Gases expand. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ expand.”</w:item>
+      <w:item id="3" answer="Children skate. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ skate.”</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Horses snort. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ snort.”</w:item>
+      <w:item id="2" answer="Rabbits jump. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ jump.”</w:item>
+      <w:item id="3" answer="Bells jingle. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ jingle.”</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Donkeys kick. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ kick.”</w:item>
+      <w:item id="2" answer="Frogs hop. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ hop.”</w:item>
+      <w:item id="3" answer="Leaves decay. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period.">Supply a subject and write the complete sentence. “___ decay.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

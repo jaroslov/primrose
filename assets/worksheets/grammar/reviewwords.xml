@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reviewwords">
+  <w:title>From words to statements</w:title>
+  <w:example>“Bird” names an idea. “Birds sing.” expresses a thought.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. “Bird” names an idea. “Birds sing.” expresses a thought.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 5" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%205." />
+  <w:gate competency="grammar" level="reviewwords" after="sentences" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="c-a-t. Vowel a. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “cat” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “hat” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Frogs leap. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “leaping frogs”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="p-e-n. Vowel e. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “pen” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “bed” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Lambs play. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “playing lambs”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="f-i-n. Vowel i. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “fin” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “pig” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Buds swell. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “swelling buds”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="p-o-t. Vowel o. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “pot” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “log” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Leaves fall. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “falling leaves”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="s-u-n. Vowel u. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “sun” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “cup” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Flowers bloom. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “blooming flowers”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="h-a-t. Vowel a. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “hat” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “fan” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Brooks babble. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “babbling brooks”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="b-e-d. Vowel e. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “bed” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “net” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Eagles soar. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “soaring eagles”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="p-i-g. Vowel i. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “pig” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “cat” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Serpents hiss. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “hissing serpents”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="l-o-g. Vowel o. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “log” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “pen” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Birds chirp. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “chirping birds”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="c-u-p. Vowel u. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “cup” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “fin” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Bees work. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “working bees”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="f-a-n. Vowel a. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “fan” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “pot” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Cows graze. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “grazing cows”. Explain what you added or changed.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="n-e-t. Vowel e. · 1) Spells the word. 2) Identifies the vowel.">List the letters of “net” and identify the vowel.</w:item>
+      <w:item id="2" answer="Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea.">Explain how the written word “sun” and its spoken form can express one idea.</w:item>
+      <w:item id="3" answer="Wolves howl. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion.">Make a statement about “howling wolves”. Explain what you added or changed.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

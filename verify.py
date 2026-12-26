@@ -145,6 +145,13 @@ def verify(base, report=None):
     for name in readers:
         expected.add(Path('curricula') / f'{name}.xml')
         expected.update(path.relative_to(base) for path in (base/'worksheets'/name).glob('*.xml'))
+    if (base/'catalogs/classics.xml').exists():
+        expected.add(Path('catalogs/classics.xml'))
+        try:
+            publish.readings(base, {name:read(base) for name,read in readers.items()
+                                    if name in ('grammar','calculus','integration')})
+        except (ValueError, KeyError, ET.ParseError, OSError) as error:
+            errors.append(f'reading index: {error}')
     path = base/'catalogs/math.xml'
     if path.exists():
         expected.add(Path('catalogs/math.xml'))

@@ -66,14 +66,22 @@ function advance(state,marks,exit) {
     passed:[...passed], excluded};
 }
 function credits() {
+  $('#original').href = rooms[sequence[0]].url;
+  if(compiled.textbook) return;
   $('#credit').textContent = compiled.credit;
   $('#terms').href = $('#terms').textContent = rooms[sequence[0]].license;
-  $('#original').href = rooms[sequence[0]].url;
 }
 function decorate(section,{room,seed,native}) {
   const node = rooms[room];
   if(section.closest('main')){
     document.getElementById('extra-practice')?.remove();
+    if(compiled.textbook){
+      const reading=add($('#tools'),'a','Read '+node.lesson+' ↗');
+      reading.id='extra-practice';
+      reading.href=node.url;
+      reading.target='_blank';
+      reading.rel='noopener';
+    }
     if(node.assignment){
       const extra=add($('#tools'),'a','Bluebonnet assignment');
       extra.id='extra-practice';
@@ -94,9 +102,16 @@ function decorate(section,{room,seed,native}) {
   }
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   section.querySelector('.direction').textContent = node.direction;
+  if(node.diagram){
+    const example=section.querySelector('.example');
+    const diagram=add(example,'span','','sentence');
+    diagram.setAttribute('aria-label','Subject and predicate');
+    for(const word of node.diagram) add(diagram,'span',word);
+  }
   if (section.closest('main')) {
-    graderReview(courseTitle+' v'+compiled.version+' · '+node.lesson+' · PDF p. '+node.page+' · room '+room+' · seed '+seed+'.', node.title+'.');
-    $('#original').href = node.url+'#page='+node.page;
+    const reading=compiled.textbook ? node.lesson : node.lesson+' · PDF p. '+node.page;
+    graderReview(courseTitle+' v'+compiled.version+' · '+reading+' · room '+room+' · seed '+seed+'.', node.title+'.');
+    $('#original').href = compiled.textbook ? node.url : node.url+'#page='+node.page;
   }
 }
 function teacherHeading(history) {
@@ -109,6 +124,10 @@ function teacherSources() {
   add(report,'h3','Lesson and skill references');
   for (const node of Object.values(rooms)) {
     const line = add(report,'p',(node.grade ? 'Grade '+node.grade : courseLevel)+' · '+node.title+' · ');
+    if(compiled.textbook){
+      add(line,'a',node.lesson+' ↗').href=node.url;
+      continue;
+    }
     for (const [label,page] of [['Lesson',node.page],['Self-reflection',node.reflection]]) {
       if (!page) continue;
       const link = add(line,'a',label+' ↗');

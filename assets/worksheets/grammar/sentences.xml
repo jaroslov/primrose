@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sentences">
+  <w:title>Recognizing sentences</w:title>
+  <w:example>“Gentle cows” names a group. “Cows graze.” tells what they do.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. “Gentle cows” names a group. “Cows graze.” tells what they do.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 4" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%204." />
+  <w:gate competency="grammar" level="sentences" after="thoughts" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Yes. Buds swell. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Buds swell” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Serpents hiss. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Hissing serpents” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Frogs leap. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Frogs leaping” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Yes. Leaves fall. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Leaves fall” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Birds chirp. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Chirping birds” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Lambs play. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Lambs playing” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Yes. Flowers bloom. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Flowers bloom” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Bees work. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Working bees” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Buds swell. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Buds swelling” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="No. Brooks babble. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Babbling brooks” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Cows graze. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Cows grazing” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="Yes. Leaves fall. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Leaves fall” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="No. Eagles soar. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Soaring eagles” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Wolves howl. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Wolves howling” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="Yes. Flowers bloom. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Flowers bloom” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="No. Serpents hiss. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Hissing serpents” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Frogs leap. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Frogs leaping” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="Yes. Brooks babble. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Brooks babble” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="No. Birds chirp. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Birds chirping” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="Yes. Lambs play. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Lambs play” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Eagles soar. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Soaring eagles” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="No. Bees work. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Bees working” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="Yes. Buds swell. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Buds swell” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Serpents hiss. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Hissing serpents” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="No. Cows graze. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Cows grazing” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="Yes. Leaves fall. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Leaves fall” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Birds chirp. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Chirping birds” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Yes. Wolves howl. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Wolves howl” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Flowers bloom. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Blooming flowers” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Bees work. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Bees working” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Yes. Frogs leap. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Frogs leap” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Brooks babble. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Babbling brooks” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Cows graze. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Cows grazing” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Yes. Lambs play. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Lambs play” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="2" answer="No. Eagles soar. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Soaring eagles” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+      <w:item id="3" answer="No. Wolves howl. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence.">Does “Wolves howling” make a statement on its own? Explain. Rewrite any fragment.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

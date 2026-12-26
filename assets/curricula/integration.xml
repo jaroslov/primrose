@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="integration" version="1" kind="equations" title="Integration" level="Calculus" textbook="Calculus Made Easy" subject="Math">
+  <s:credit>Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed integration.</c:completion>
+    <c:teacher>Check the result by differentiating. Look for the constant of integration in indefinite integrals.</c:teacher>
+    <c:parent>Integration</c:parent>
+    <c:goal>Recover a family of functions from a rate of change.</c:goal>
+    <c:activity>What two different functions have derivative 2x?</c:activity>
+    <c:hint>Try x² and x² + 7. A constant disappears when you differentiate.</c:hint>
+  </c:guidance>
+  <c:mastery required="accumulation reverse areas parts solutions" />
+</c:curriculum>

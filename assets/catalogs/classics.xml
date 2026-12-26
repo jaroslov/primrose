@@ -1,0 +1,297 @@
+<s:catalog xmlns:s="urn:primrose:source:1">
+  <s:book id="thompson" title="Calculus Made Easy" author="Silvanus P. Thompson" path="thompson/33283-t.tex" sha256="44a279c5a93407301c2d5220bd14a6c1dce3b7def2fb0334c24d6016441e7f13" unit="chapter">
+    <s:reading id="1" rooms="calculus/symbols" title="To deliver you from the Preliminary Terrors" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I" exercises="0" />
+    <s:reading id="2" rooms="calculus/smallness" title="On Different Degrees of Smallness" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II" exercises="0" />
+    <s:reading id="3" rooms="calculus/rates" title="On Relative Growings" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III" exercises="0" />
+    <s:reading id="4" rooms="calculus/powers" title="Simplest Cases" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" exercises="10" />
+    <s:reading id="5" rooms="calculus/constants" title="Next Stage. What to do with Constants" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V" exercises="12" />
+    <s:reading id="6" rooms="calculus/products" title="Sums, Differences, Products and Quotients" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" exercises="14" />
+    <s:reading id="7" rooms="calculus/successive" title="Successive Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII" exercises="4" />
+    <s:reading id="8" rooms="calculus/motion" title="When Time Varies" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII" exercises="10" />
+    <s:reading id="9" rooms="calculus/chain" title="Introducing a Useful Dodge" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX" exercises="12" />
+    <s:reading id="10" rooms="calculus/tangents" title="Geometrical Meaning of Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X" exercises="10" />
+    <s:reading id="11" rooms="calculus/extrema" title="Maxima and Minima" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI" exercises="12" />
+    <s:reading id="12" rooms="calculus/concavity" title="Curvature of Curves" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII" exercises="12" />
+    <s:reading id="13" rooms="calculus/inverse" title="Other Useful Dodges" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" exercises="18" />
+    <s:reading id="14" rooms="calculus/growth" title="On true Compound Interest and the Law of Organic Growth" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" exercises="29" />
+    <s:reading id="15" rooms="calculus/trigonometric" title="How to deal with Sines and Cosines" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV" exercises="15" />
+    <s:reading id="16" rooms="calculus/partial" title="Partial Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" exercises="12" />
+    <s:reading id="17" rooms="integration/accumulation" title="Integration" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" exercises="5" />
+    <s:reading id="18" rooms="integration/reverse" title="Integrating as the Reverse of Differentiating" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" exercises="18" />
+    <s:reading id="19" rooms="integration/areas" title="On Finding Areas by Integrating" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" exercises="16" />
+    <s:reading id="20" rooms="integration/parts" title="Dodges, Pitfalls, and Triumphs" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" exercises="14" />
+    <s:reading id="21" rooms="integration/solutions" title="Finding some Solutions" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" exercises="0" />
+  </s:book>
+  <s:book id="graded" title="Graded Lessons in English" author="Alonzo Reed and Brainerd Kellogg" path="reed/pg7010.txt" sha256="c5a624874c0bff0b63a7e3ced4a4014213e2f262cadc671a33eeff7a29fbc6ff" unit="lesson">
+    <s:reading id="1" rooms="grammar/words" title="Words and ideas" start="360" end="426" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%201." />
+    <s:reading id="2" rooms="grammar/sounds" title="Vowels and consonants" start="427" end="491" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%202." />
+    <s:reading id="3" rooms="grammar/thoughts" title="Expressing a thought" start="492" end="554" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%203" />
+    <s:reading id="4" rooms="grammar/sentences" title="Recognizing sentences" start="555" end="600" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%204." />
+    <s:reading id="5" rooms="grammar/reviewwords" title="Review questions" start="601" end="621" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%205." />
+    <s:reading id="6" rooms="grammar/analysis" title="Analysis" start="622" end="685" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%206." />
+    <s:reading id="7" rooms="grammar/diagram" title="Analysis and the diagram" start="686" end="747" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207." />
+    <s:reading id="8" rooms="grammar/subjects" title="Sentence-building" start="748" end="815" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%208." />
+    <s:reading id="9" rooms="grammar/predicates" title="Sentence-building — continued" start="816" end="868" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%209." />
+    <s:reading id="10" rooms="grammar/recap" title="Review questions" start="869" end="895" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2010." />
+    <s:reading id="11" rooms="grammar/helpers" title="Analysis" start="896" end="942" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011." />
+    <s:reading id="12" rooms="grammar/agreement" title="Sentence-building" start="943" end="970" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2012." />
+    <s:reading id="13" rooms="" title="Subjects and predicates" start="971" end="991" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2013." />
+    <s:reading id="14" rooms="" title="Classes of words" start="992" end="1070" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2014." />
+    <s:reading id="15" rooms="" title="Finding nouns" start="1071" end="1094" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2015." />
+    <s:reading id="16" rooms="" title="Verbs" start="1095" end="1191" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2016." />
+    <s:reading id="17" rooms="" title="Finding verbs" start="1192" end="1199" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2017." />
+    <s:reading id="18" rooms="" title="Sentence-building" start="1200" end="1218" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2018." />
+    <s:reading id="19" rooms="" title="Pronouns" start="1219" end="1290" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2019." />
+    <s:reading id="20" rooms="" title="Modified subject" start="1291" end="1399" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2020." />
+    <s:reading id="21" rooms="" title="Sentence-building" start="1400" end="1457" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2021." />
+    <s:reading id="22" rooms="" title="Adjectives" start="1458" end="1528" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2022." />
+    <s:reading id="23" rooms="" title="Sentence-building" start="1529" end="1580" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2023." />
+    <s:reading id="24" rooms="" title="Modified predicates" start="1581" end="1660" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2024." />
+    <s:reading id="25" rooms="" title="Analysis and parsing" start="1661" end="1716" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2025." />
+    <s:reading id="26" rooms="" title="Building sentences with modifiers" start="1717" end="1731" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2026." />
+    <s:reading id="27" rooms="" title="Adverbs" start="1732" end="1797" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2027." />
+    <s:reading id="28" rooms="" title="Analysis and parsing" start="1798" end="1822" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2028." />
+    <s:reading id="29" rooms="" title="Sentence-building" start="1823" end="1862" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2029." />
+    <s:reading id="30" rooms="" title="Errors for correction" start="1863" end="1928" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2030." />
+    <s:reading id="31" rooms="" title="Phrases introduced by prepositions" start="1929" end="2031" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2031." />
+    <s:reading id="32" rooms="" title="Sentence-building" start="2032" end="2067" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2032." />
+    <s:reading id="33" rooms="" title="Sentence-building" start="2068" end="2104" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2033." />
+    <s:reading id="34" rooms="" title="Prepositions" start="2105" end="2175" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2034." />
+    <s:reading id="35" rooms="" title="Compound subject and compound predicate" start="2176" end="2246" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2035." />
+    <s:reading id="36" rooms="" title="Conjunctions and interjections" start="2247" end="2337" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2036." />
+    <s:reading id="37" rooms="" title="Punctuation and capital letters" start="2338" end="2394" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2037." />
+    <s:reading id="38" rooms="" title="Sentence-building" start="2395" end="2436" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2038." />
+    <s:reading id="39" rooms="" title="Complements" start="2437" end="2541" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2039." />
+    <s:reading id="40" rooms="" title="Errors in the use of modifiers" start="2542" end="2610" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2040." />
+    <s:reading id="41" rooms="" title="Errors in the position and use of modifiers" start="2611" end="2669" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2041." />
+    <s:reading id="42" rooms="" title="Analysis and parsing" start="2670" end="2700" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2042." />
+    <s:reading id="43" rooms="" title="Sentence-building" start="2701" end="2739" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2043." />
+    <s:reading id="44" rooms="" title="Analysis and parsing" start="2740" end="2789" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2044." />
+    <s:reading id="45" rooms="" title="Analysis and parsing" start="2790" end="2839" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2045." />
+    <s:reading id="46" rooms="" title="Analysis and parsing" start="2840" end="2887" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2046." />
+    <s:reading id="47" rooms="" title="Sentence-building" start="2888" end="2926" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2047." />
+    <s:reading id="48" rooms="" title="Subject or complement modified by a participle" start="2927" end="3017" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2048." />
+    <s:reading id="49" rooms="" title="The infinitive phrase" start="3018" end="3105" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2049." />
+    <s:reading id="50" rooms="" title="Position and punctuation of the participial phrase" start="3106" end="3144" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2050." />
+    <s:reading id="51" rooms="" title="Review" start="3145" end="3203" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2051." />
+    <s:reading id="52" rooms="" title="Sentence-building" start="3204" end="3234" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2052." />
+    <s:reading id="53" rooms="" title="Nouns and pronouns as modifiers" start="3235" end="3305" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2053." />
+    <s:reading id="54" rooms="" title="Sentence-building" start="3306" end="3351" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2054." />
+    <s:reading id="55" rooms="" title="Analysis and parsing" start="3352" end="3376" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2055." />
+    <s:reading id="56" rooms="" title="Analysis and parsing" start="3377" end="3403" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2056." />
+    <s:reading id="57" rooms="" title="Complex sentences" start="3404" end="3520" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2057." />
+    <s:reading id="58" rooms="" title="Sentence-building" start="3521" end="3574" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2058." />
+    <s:reading id="59" rooms="" title="Complex sentences" start="3575" end="3646" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2059." />
+    <s:reading id="60" rooms="" title="Sentence-building" start="3647" end="3687" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2060." />
+    <s:reading id="61" rooms="" title="The noun clause" start="3688" end="3759" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2061." />
+    <s:reading id="62" rooms="" title="Compound sentences" start="3760" end="3810" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2062." />
+    <s:reading id="63" rooms="" title="Sentences classified with respect to their meaning" start="3811" end="3882" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2063." />
+    <s:reading id="64" rooms="" title="Analysis and parsing" start="3883" end="3909" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2064." />
+    <s:reading id="65" rooms="" title="Analysis and parsing" start="3910" end="3936" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2065." />
+    <s:reading id="66" rooms="" title="Miscellaneous errors in review" start="3937" end="3961" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2066." />
+    <s:reading id="67" rooms="" title="Sentence-building" start="3962" end="4012" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2067." />
+    <s:reading id="68" rooms="" title="Sentence-building" start="4013" end="4062" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2068." />
+    <s:reading id="69" rooms="" title="General review" start="4063" end="4086" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2069." />
+    <s:reading id="70" rooms="" title="General review" start="4087" end="4128" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2070." />
+    <s:reading id="71" rooms="" title="Classes of nouns" start="4129" end="4211" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2071." />
+    <s:reading id="72" rooms="" title="Sentence-building" start="4212" end="4246" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2072." />
+    <s:reading id="73" rooms="" title="Classes of adjectives" start="4247" end="4309" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2073." />
+    <s:reading id="74" rooms="" title="Classes of verbs" start="4310" end="4401" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2074." />
+    <s:reading id="75" rooms="" title="Classes of adverbs" start="4402" end="4464" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2075." />
+    <s:reading id="76" rooms="" title="Classes of conjunctions" start="4465" end="4515" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2076." />
+    <s:reading id="77" rooms="" title="Review questions" start="4516" end="4557" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2077." />
+    <s:reading id="78" rooms="" title="Nouns and pronouns" start="4558" end="4638" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2078." />
+    <s:reading id="79" rooms="" title="Number" start="4639" end="4670" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2079." />
+    <s:reading id="80" rooms="" title="Nouns and pronouns. — gender" start="4671" end="4730" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2080." />
+    <s:reading id="81" rooms="" title="Nouns and pronouns. — person and case" start="4731" end="4804" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2081." />
+    <s:reading id="82" rooms="" title="Nouns and pronouns. — person and case" start="4805" end="4843" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2082." />
+    <s:reading id="83" rooms="" title="Nouns and pronouns. — declension" start="4844" end="4961" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2083." />
+    <s:reading id="84" rooms="" title="Possessive forms" start="4962" end="5025" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2084." />
+    <s:reading id="85" rooms="" title="Forms of the pronoun" start="5026" end="5087" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2085." />
+    <s:reading id="86" rooms="" title="Nouns and pronouns — parsing" start="5088" end="5140" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2086." />
+    <s:reading id="87" rooms="" title="Comparison of adjectives" start="5141" end="5192" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2087." />
+    <s:reading id="88" rooms="" title="Comparison of adjectives and adverbs" start="5193" end="5273" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2088." />
+    <s:reading id="89" rooms="" title="Modification of verbs" start="5274" end="5321" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2089." />
+    <s:reading id="90" rooms="" title="Mode, tense, number, and person" start="5322" end="5436" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2090." />
+    <s:reading id="91" rooms="" title="Conjugation of the verb" start="5437" end="5515" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2091." />
+    <s:reading id="92" rooms="" title="Conjugation of the verb +see+ in the simple form" start="5516" end="5657" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2092." />
+    <s:reading id="93" rooms="" title="Conjugation of the verb — simple form" start="5658" end="5778" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2093." />
+    <s:reading id="94" rooms="" title="Conjugation of the verb be" start="5779" end="5916" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2094." />
+    <s:reading id="95" rooms="" title="Agreement of the verb" start="5917" end="5996" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2095." />
+    <s:reading id="96" rooms="" title="Errors in the form of the verb" start="5997" end="6050" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2096." />
+    <s:reading id="97" rooms="" title="Review questions" start="6051" end="6089" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2097." />
+    <s:reading id="98" rooms="" title="Sentence-building" start="6090" end="6167" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2098." />
+    <s:reading id="99" rooms="" title="Miscellaneous errors" start="6168" end="6231" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2099." />
+    <s:reading id="100" rooms="" title="Analysis and parsing" start="6232" end="6269" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%20100." />
+  </s:book>
+  <s:book id="higher" title="Higher Lessons in English" author="Alonzo Reed and Brainerd Kellogg" path="reed/pg7188.txt" sha256="2d054964aa258981000c7305d29dd603925fdb5b21dcdf9da5e448c4a499b00e" unit="lesson">
+    <s:reading id="1" rooms="" title="A talk on language" start="310" end="377" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%201." />
+    <s:reading id="2" rooms="" title="A talk on thoughts and sentences" start="378" end="433" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%202." />
+    <s:reading id="3" rooms="" title="A talk on sounds and letters" start="434" end="559" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%203." />
+    <s:reading id="4" rooms="" title="Analysis and the diagram" start="560" end="653" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%204." />
+    <s:reading id="5" rooms="" title="Composition — subject and predicate" start="654" end="719" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%205." />
+    <s:reading id="6" rooms="" title="Analysis" start="720" end="762" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%206." />
+    <s:reading id="7" rooms="" title="Composition — subject and predicate" start="763" end="797" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%207." />
+    <s:reading id="8" rooms="" title="Classes of words" start="798" end="889" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%208." />
+    <s:reading id="9" rooms="" title="Capital letters" start="890" end="1010" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%209." />
+    <s:reading id="10" rooms="" title="Abbreviations" start="1011" end="1110" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2010." />
+    <s:reading id="11" rooms="" title="Verbs" start="1111" end="1211" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2011." />
+    <s:reading id="12" rooms="" title="Modified subject" start="1212" end="1333" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2012." />
+    <s:reading id="13" rooms="" title="Composition — adjectives" start="1334" end="1406" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2013." />
+    <s:reading id="14" rooms="" title="Modified predicate" start="1407" end="1473" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2014." />
+    <s:reading id="15" rooms="" title="Composition — adverbs" start="1474" end="1518" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2015." />
+    <s:reading id="16" rooms="" title="Review" start="1519" end="1564" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2016." />
+    <s:reading id="17" rooms="" title="Prepositional phrases and prepositions" start="1565" end="1680" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2017." />
+    <s:reading id="18" rooms="" title="Composition-prepositional phrases" start="1681" end="1757" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2018." />
+    <s:reading id="19" rooms="" title="Composition — prepositional phrases" start="1758" end="1802" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2019." />
+    <s:reading id="20" rooms="" title="Compound subject and compound predicate" start="1803" end="1956" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2020." />
+    <s:reading id="21" rooms="" title="Composition — -connected terms and interjections" start="1957" end="2047" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2021." />
+    <s:reading id="22" rooms="" title="Analysis and parsing" start="2048" end="2075" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2022." />
+    <s:reading id="23" rooms="" title="Composition — connected terms" start="2076" end="2117" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2023." />
+    <s:reading id="24" rooms="" title="Review" start="2118" end="2173" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2024." />
+    <s:reading id="25" rooms="" title="Miscellaneous exercises in review" start="2174" end="2219" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2025." />
+    <s:reading id="26" rooms="" title="Written parsing" start="2220" end="2265" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2026." />
+    <s:reading id="27" rooms="" title="Review" start="2266" end="2289" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2027." />
+    <s:reading id="28" rooms="" title="Nouns as object complements" start="2290" end="2368" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2028." />
+    <s:reading id="29" rooms="" title="Nouns and adjectives as attribute complements" start="2369" end="2462" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2029." />
+    <s:reading id="30" rooms="" title="Attribute complements — continued" start="2463" end="2512" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2030." />
+    <s:reading id="31" rooms="" title="Objective complements" start="2513" end="2582" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2031." />
+    <s:reading id="32" rooms="" title="Composition — complements" start="2583" end="2662" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2032." />
+    <s:reading id="33" rooms="" title="Nouns as adjective modifiers" start="2663" end="2761" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2033." />
+    <s:reading id="34" rooms="" title="Composition — nouns as adjective modifiers" start="2762" end="2842" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2034." />
+    <s:reading id="35" rooms="" title="Nouns as adverb modifiers" start="2843" end="2911" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2035." />
+    <s:reading id="36" rooms="" title="Review" start="2912" end="2939" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2036." />
+    <s:reading id="37" rooms="" title="Verbs as adjectives and as nouns — participles" start="2940" end="3181" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2037." />
+    <s:reading id="38" rooms="" title="Participles — continued" start="3182" end="3269" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2038." />
+    <s:reading id="39" rooms="" title="Composition — participles" start="3270" end="3325" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2039." />
+    <s:reading id="40" rooms="" title="Verbs as nouns — infinitives" start="3326" end="3443" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2040." />
+    <s:reading id="41" rooms="" title="Infinitives — continued" start="3444" end="3584" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2041." />
+    <s:reading id="42" rooms="" title="Infinitives — continued" start="3585" end="3628" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2042." />
+    <s:reading id="43" rooms="" title="Composition — the infinitive" start="3629" end="3687" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2043." />
+    <s:reading id="44" rooms="" title="Words and phrases used independently" start="3688" end="3775" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2044." />
+    <s:reading id="45" rooms="" title="Composition — independent words and phrases" start="3776" end="3820" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2045." />
+    <s:reading id="46" rooms="" title="Sentences classified with respect to meaning" start="3821" end="3899" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2046." />
+    <s:reading id="47" rooms="" title="Miscellaneous exercises in review" start="3900" end="3943" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2047." />
+    <s:reading id="48" rooms="" title="Miscellaneous exercises in review" start="3944" end="3979" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2048." />
+    <s:reading id="49" rooms="" title="Review of punctuation" start="3980" end="3988" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2049." />
+    <s:reading id="50" rooms="" title="Review" start="3989" end="4006" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2050." />
+    <s:reading id="51" rooms="" title="Arrangement — usual order" start="4007" end="4082" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2051." />
+    <s:reading id="52" rooms="" title="Arrangement — transposed order" start="4083" end="4189" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2052." />
+    <s:reading id="53" rooms="" title="Arrangement — transposed order" start="4190" end="4280" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2053." />
+    <s:reading id="54" rooms="" title="Arrangement — transposed order" start="4281" end="4365" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2054." />
+    <s:reading id="55" rooms="" title="Arrangement — interrogative sentences" start="4366" end="4416" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2055." />
+    <s:reading id="56" rooms="" title="Arrangement — imperative and exclamatory sentences" start="4417" end="4446" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2056." />
+    <s:reading id="57" rooms="" title="Contraction of sentences" start="4447" end="4556" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2057." />
+    <s:reading id="58" rooms="" title="Review" start="4557" end="4578" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2058." />
+    <s:reading id="59" rooms="" title="Complex sentence — adjective clause" start="4579" end="4708" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2059." />
+    <s:reading id="60" rooms="" title="Adjective clauses — continued" start="4709" end="4795" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2060." />
+    <s:reading id="61" rooms="" title="Composition — adjective clause" start="4796" end="4903" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2061." />
+    <s:reading id="62" rooms="" title="Adjective clause exercises" start="4904" end="4917" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2062." />
+    <s:reading id="63" rooms="" title="Complex sentence — adverb clause" start="4918" end="5113" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2063." />
+    <s:reading id="64" rooms="" title="Adverb clause-continued" start="5114" end="5189" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2064." />
+    <s:reading id="65" rooms="" title="Adverb clause-continued" start="5190" end="5267" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2065." />
+    <s:reading id="66" rooms="" title="Composition-adverb clauses" start="5268" end="5316" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2066." />
+    <s:reading id="67" rooms="" title="+composition-adverb classes+" start="5317" end="5333" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2067." />
+    <s:reading id="68" rooms="" title="Composition — adverb clauses" start="5334" end="5441" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2068." />
+    <s:reading id="69" rooms="" title="Analysis" start="5442" end="5454" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2069." />
+    <s:reading id="70" rooms="" title="Review" start="5455" end="5472" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2070." />
+    <s:reading id="71" rooms="" title="The complex sentence-noun clause" start="5473" end="5588" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2071." />
+    <s:reading id="72" rooms="" title="Noun clause — continued" start="5589" end="5671" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2072." />
+    <s:reading id="73" rooms="" title="Composition — noun clause" start="5672" end="5790" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2073." />
+    <s:reading id="74" rooms="" title="Composition — noun clause — continued" start="5791" end="5869" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2074." />
+    <s:reading id="75" rooms="" title="Analysis" start="5870" end="5878" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2075." />
+    <s:reading id="76" rooms="" title="The compound sentence" start="5879" end="6020" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2076." />
+    <s:reading id="77" rooms="" title="Composition — compound sentence" start="6021" end="6142" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2077." />
+    <s:reading id="78" rooms="" title="Complex and compound clauses" start="6143" end="6281" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2078." />
+    <s:reading id="79" rooms="" title="Expansion" start="6282" end="6346" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2079." />
+    <s:reading id="80" rooms="" title="Miscellaneous exercises in review" start="6347" end="6387" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2080." />
+    <s:reading id="81" rooms="" title="Miscellaneous exercises in review" start="6388" end="6428" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2081." />
+    <s:reading id="82" rooms="" title="Review" start="6429" end="6448" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2082." />
+    <s:reading id="83" rooms="" title="Review" start="6449" end="6465" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2083." />
+    <s:reading id="84" rooms="" title="Review" start="6466" end="7327" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2084." />
+    <s:reading id="85" rooms="" title="Classes of nouns and pronouns" start="7328" end="7545" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2085." />
+    <s:reading id="86" rooms="" title="Construction of pronouns" start="7546" end="7648" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2086." />
+    <s:reading id="87" rooms="" title="Construction of pronouns — continued" start="7649" end="7752" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2087." />
+    <s:reading id="88" rooms="" title="Construction of pronouns — continued" start="7753" end="7799" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2088." />
+    <s:reading id="89" rooms="" title="Classes of adjectives" start="7800" end="7866" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2089." />
+    <s:reading id="90" rooms="" title="Construction of adjectives" start="7867" end="7972" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2090." />
+    <s:reading id="91" rooms="" title="Construction of adjectives — continued" start="7973" end="8046" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2091." />
+    <s:reading id="92" rooms="" title="Classes of verbs and adverbs" start="8047" end="8186" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2092." />
+    <s:reading id="93" rooms="" title="Construction of adverbs" start="8187" end="8306" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2093." />
+    <s:reading id="94" rooms="" title="Construction of adverbs-continued" start="8307" end="8347" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2094." />
+    <s:reading id="95" rooms="" title="Prepositions" start="8348" end="8435" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2095." />
+    <s:reading id="96" rooms="" title="Construction of prepositions" start="8436" end="8503" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2096." />
+    <s:reading id="97" rooms="" title="Construction of prepositions — continued" start="8504" end="8520" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2097." />
+    <s:reading id="98" rooms="" title="Construction of prepositions — continued" start="8521" end="8580" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2098." />
+    <s:reading id="99" rooms="" title="Construction of prepositions — continued" start="8581" end="8660" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%2099." />
+    <s:reading id="100" rooms="" title="Classes of conjunctions and other connectives" start="8661" end="8782" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20100." />
+    <s:reading id="101" rooms="" title="Composition — connectives" start="8783" end="8792" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20101." />
+    <s:reading id="102" rooms="" title="Composition — connectives — continued" start="8793" end="8802" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20102." />
+    <s:reading id="103" rooms="" title="Composition — connectives — continued" start="8803" end="8812" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20103." />
+    <s:reading id="104" rooms="" title="Connectives" start="8813" end="8858" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20104." />
+    <s:reading id="105" rooms="" title="Connectives — continued" start="8859" end="8906" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20105." />
+    <s:reading id="106" rooms="" title="Connectives — continued" start="8907" end="8948" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20106." />
+    <s:reading id="107" rooms="" title="Construction of connectives" start="8949" end="9049" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20107." />
+    <s:reading id="108" rooms="" title="Miscellaneous errors" start="9050" end="9107" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20108." />
+    <s:reading id="109" rooms="" title="Various uses of what, that, and but" start="9108" end="9169" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20109." />
+    <s:reading id="110" rooms="" title="Review questions" start="9170" end="9209" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20110." />
+    <s:reading id="111" rooms="" title="Review questions — continued" start="9210" end="9263" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20111." />
+    <s:reading id="112" rooms="" title="Inflections" start="9264" end="9415" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20112." />
+    <s:reading id="113" rooms="" title="Number forms — continued" start="9416" end="9501" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20113." />
+    <s:reading id="114" rooms="" title="Number forms — continued" start="9502" end="9625" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20114." />
+    <s:reading id="115" rooms="" title="Review in number" start="9626" end="9655" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20115." />
+    <s:reading id="116" rooms="" title="Number forms in construction" start="9656" end="9692" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20116." />
+    <s:reading id="117" rooms="" title="Nouns and pronouns — gender" start="9693" end="9820" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20117." />
+    <s:reading id="118" rooms="" title="Gender forms in construction" start="9821" end="9915" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20118." />
+    <s:reading id="119" rooms="" title="Nouns and pronouns — person and case" start="9916" end="10098" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20119." />
+    <s:reading id="120" rooms="" title="Analysis and parsing" start="10099" end="10147" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20120." />
+    <s:reading id="121" rooms="" title="Parsing" start="10148" end="10193" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20121." />
+    <s:reading id="122" rooms="" title="Case forms — nouns" start="10194" end="10292" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20122." />
+    <s:reading id="123" rooms="" title="Construction of possessive forms" start="10293" end="10419" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20123." />
+    <s:reading id="124" rooms="" title="Number and case forms" start="10420" end="10653" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20124." />
+    <s:reading id="125" rooms="" title="Case forms — pronouns" start="10654" end="10750" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20125." />
+    <s:reading id="126" rooms="" title="Construction of case forms" start="10751" end="10878" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20126." />
+    <s:reading id="127" rooms="" title="Comparison" start="10879" end="11089" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20127." />
+    <s:reading id="128" rooms="" title="Construction of comparatives and superlatives" start="11090" end="11282" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20128." />
+    <s:reading id="129" rooms="" title="Modifications of the verb" start="11283" end="11347" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20129." />
+    <s:reading id="130" rooms="" title="Composition — voice" start="11348" end="11479" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20130." />
+    <s:reading id="131" rooms="" title="Modifications of the verb — continued" start="11480" end="11579" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20131." />
+    <s:reading id="132" rooms="" title="Forms of the verb" start="11580" end="11782" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20132." />
+    <s:reading id="133" rooms="" title="List of irregular verbs — continued" start="11783" end="11981" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20133." />
+    <s:reading id="134" rooms="" title="Forms of the verb — continued" start="11982" end="12195" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20134." />
+    <s:reading id="135" rooms="" title="Forms of the verb-continued" start="12196" end="12324" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20135." />
+    <s:reading id="136" rooms="" title="Forms of the verb — continued" start="12325" end="12393" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20136." />
+    <s:reading id="137" rooms="" title="Conjugation — continued" start="12394" end="12428" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20137." />
+    <s:reading id="138" rooms="" title="Mode and tense forms" start="12429" end="12650" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20138." />
+    <s:reading id="139" rooms="" title="Parsing" start="12651" end="12682" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20139" />
+    <s:reading id="140" rooms="" title="Construction of mode and tense forms" start="12683" end="12834" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20140." />
+    <s:reading id="141" rooms="" title="Construction of mode and tense forms — continued" start="12835" end="13008" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20141." />
+    <s:reading id="142" rooms="" title="Construction of number and person forms" start="13009" end="13258" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20142." />
+    <s:reading id="143" rooms="" title="Review questions" start="13259" end="13304" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20143." />
+    <s:reading id="144" rooms="" title="Review questions" start="13305" end="13349" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20144." />
+    <s:reading id="145" rooms="" title="Review questions" start="13350" end="13766" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20145." />
+    <s:reading id="146" rooms="" title="Summary of rules for capital letters and punctuation" start="13767" end="13853" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20146." />
+    <s:reading id="147" rooms="" title="Summary of rules — continued" start="13854" end="13924" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20147." />
+    <s:reading id="148" rooms="" title="Summary of rules — continued" start="13925" end="14012" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20148." />
+    <s:reading id="149" rooms="" title="Capital letters and punctuation — review" start="14013" end="14064" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20149." />
+    <s:reading id="150" rooms="" title="Qualities of style" start="14065" end="14191" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20150." />
+    <s:reading id="151" rooms="" title="Perspicuity — criticism" start="14192" end="14267" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20151." />
+    <s:reading id="152" rooms="" title="Perspicuity — criticism" start="14268" end="14325" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20152." />
+    <s:reading id="153" rooms="" title="Energy — criticism" start="14326" end="14405" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20153." />
+    <s:reading id="154" rooms="" title="Figures of speech — criticism" start="14406" end="14507" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20154." />
+    <s:reading id="155" rooms="" title="Variety in expression" start="14508" end="14557" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20155." />
+    <s:reading id="156" rooms="" title="The paragraph" start="14558" end="14624" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20156." />
+    <s:reading id="157" rooms="" title="The paragraph" start="14625" end="14661" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20157." />
+    <s:reading id="158" rooms="" title="Paragraphs and the theme" start="14662" end="14718" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20158." />
+    <s:reading id="159" rooms="" title="Paragraphs and the theme" start="14719" end="14768" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20159." />
+    <s:reading id="160" rooms="" title="Paragraphs and the theme" start="14769" end="14812" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20160." />
+    <s:reading id="161" rooms="" title="Analysis of the subject of the theme" start="14813" end="14858" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20161." />
+    <s:reading id="162" rooms="" title="Analysis of subjects" start="14859" end="14871" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20162." />
+    <s:reading id="163" rooms="" title="Analysis of subjects" start="14872" end="14884" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20163." />
+    <s:reading id="164" rooms="" title="Analysis of subjects" start="14885" end="14897" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20164." />
+    <s:reading id="165" rooms="" title="How to write a theme" start="14898" end="15053" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20165." />
+    <s:reading id="166" rooms="" title="Letter-writing" start="15054" end="15186" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20166." />
+    <s:reading id="167" rooms="" title="Letter-writing — continued" start="15187" end="15264" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20167." />
+    <s:reading id="168" rooms="" title="Letter-writing — continued" start="15265" end="15350" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20168." />
+  </s:book>
+</s:catalog>

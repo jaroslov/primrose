@@ -125761,6 +125761,6375 @@ const practiceBooks = {
     },
     "credit": "This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.",
     "tranche": "AlgII-m5t2"
+  },
+  "calculus": {
+    "entry": "symbols",
+    "guidance": {
+      "completion": "You completed differentiation.",
+      "teacher": "Ask what changes, what stays fixed and which units describe the rate.",
+      "parent": "Differentiation",
+      "goal": "Explain how a change in one quantity affects another.",
+      "activity": "A square has side x. What new pieces appear if each side grows by h?",
+      "hint": "Two strips of area xh and one corner of area h². Divide the change by h to get 2x + h."
+    },
+    "required": [
+      "symbols",
+      "smallness",
+      "rates",
+      "powers",
+      "constants",
+      "products",
+      "successive",
+      "motion",
+      "chain",
+      "tangents",
+      "extrema",
+      "concavity",
+      "inverse",
+      "growth",
+      "trigonometric",
+      "partial"
+    ],
+    "version": 1,
+    "credit": "Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "symbols": {
+        "title": "Small changes and sums",
+        "example": "At 3 L/s, each short interval dt contributes 3 dt litres.",
+        "pass": [
+          "smallness"
+        ],
+        "parent": "Try the example together. At 3 L/s, each short interval dt contributes 3 dt litres.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Chapter 1",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I",
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "At 2 m/s, what distance does a cart cover in dt seconds?",
+              "2 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 3 cm tall and dx cm wide. Give its area.",
+              "3 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 2 L/min. Explain ∫ 2 dt from t = 0 to t = 4 and evaluate it.",
+              "Total water delivered, 8 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 3 m/s, what distance does a cart cover in dt seconds?",
+              "3 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 4 cm tall and dx cm wide. Give its area.",
+              "4 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 3 L/min. Explain ∫ 3 dt from t = 0 to t = 5 and evaluate it.",
+              "Total water delivered, 15 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 4 m/s, what distance does a cart cover in dt seconds?",
+              "4 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 5 cm tall and dx cm wide. Give its area.",
+              "5 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 4 L/min. Explain ∫ 4 dt from t = 0 to t = 2 and evaluate it.",
+              "Total water delivered, 8 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 5 m/s, what distance does a cart cover in dt seconds?",
+              "5 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 6 cm tall and dx cm wide. Give its area.",
+              "6 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 5 L/min. Explain ∫ 5 dt from t = 0 to t = 3 and evaluate it.",
+              "Total water delivered, 15 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 6 m/s, what distance does a cart cover in dt seconds?",
+              "6 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 7 cm tall and dx cm wide. Give its area.",
+              "7 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 6 L/min. Explain ∫ 6 dt from t = 0 to t = 4 and evaluate it.",
+              "Total water delivered, 24 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 7 m/s, what distance does a cart cover in dt seconds?",
+              "7 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 8 cm tall and dx cm wide. Give its area.",
+              "8 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 7 L/min. Explain ∫ 7 dt from t = 0 to t = 5 and evaluate it.",
+              "Total water delivered, 35 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 8 m/s, what distance does a cart cover in dt seconds?",
+              "8 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 9 cm tall and dx cm wide. Give its area.",
+              "9 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 8 L/min. Explain ∫ 8 dt from t = 0 to t = 2 and evaluate it.",
+              "Total water delivered, 16 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 9 m/s, what distance does a cart cover in dt seconds?",
+              "9 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 10 cm tall and dx cm wide. Give its area.",
+              "10 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 9 L/min. Explain ∫ 9 dt from t = 0 to t = 3 and evaluate it.",
+              "Total water delivered, 27 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 10 m/s, what distance does a cart cover in dt seconds?",
+              "10 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 11 cm tall and dx cm wide. Give its area.",
+              "11 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 10 L/min. Explain ∫ 10 dt from t = 0 to t = 4 and evaluate it.",
+              "Total water delivered, 40 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 11 m/s, what distance does a cart cover in dt seconds?",
+              "11 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 12 cm tall and dx cm wide. Give its area.",
+              "12 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 11 L/min. Explain ∫ 11 dt from t = 0 to t = 5 and evaluate it.",
+              "Total water delivered, 55 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 12 m/s, what distance does a cart cover in dt seconds?",
+              "12 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 13 cm tall and dx cm wide. Give its area.",
+              "13 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 12 L/min. Explain ∫ 12 dt from t = 0 to t = 2 and evaluate it.",
+              "Total water delivered, 24 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ],
+          [
+            [
+              "At 13 m/s, what distance does a cart cover in dt seconds?",
+              "13 dt metres. · 1) Multiplies speed by time. 2) Uses distance units."
+            ],
+            [
+              "A strip is 14 cm tall and dx cm wide. Give its area.",
+              "14 dx cm². · 1) Multiplies dimensions. 2) Uses square units."
+            ],
+            [
+              "Water flows at 13 L/min. Explain ∫ 13 dt from t = 0 to t = 3 and evaluate it.",
+              "Total water delivered, 39 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
+            ]
+          ]
+        ]
+      },
+      "smallness": {
+        "title": "Degrees of smallness",
+        "example": "If h = 0.01, then h² = 0.0001, just one hundredth of h.",
+        "pass": [
+          "rates"
+        ],
+        "parent": "Try the example together. If h = 0.01, then h² = 0.0001, just one hundredth of h.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "symbols"
+        ],
+        "generated": true,
+        "lesson": "Chapter 2",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II",
+        "requires": [
+          "symbols"
+        ],
+        "sheets": [
+          [
+            [
+              "A square of side 2 grows to side 2 + h. Find the exact increase in area.",
+              "4h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/20, what fraction of h is h²?",
+              "1/20. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (4h + h²)/h approach?",
+              "4. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 3 grows to side 3 + h. Find the exact increase in area.",
+              "6h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/30, what fraction of h is h²?",
+              "1/30. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (6h + h²)/h approach?",
+              "6. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 4 grows to side 4 + h. Find the exact increase in area.",
+              "8h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/40, what fraction of h is h²?",
+              "1/40. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (8h + h²)/h approach?",
+              "8. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 5 grows to side 5 + h. Find the exact increase in area.",
+              "10h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/50, what fraction of h is h²?",
+              "1/50. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (10h + h²)/h approach?",
+              "10. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 6 grows to side 6 + h. Find the exact increase in area.",
+              "12h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/60, what fraction of h is h²?",
+              "1/60. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (12h + h²)/h approach?",
+              "12. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 7 grows to side 7 + h. Find the exact increase in area.",
+              "14h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/70, what fraction of h is h²?",
+              "1/70. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (14h + h²)/h approach?",
+              "14. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 8 grows to side 8 + h. Find the exact increase in area.",
+              "16h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/80, what fraction of h is h²?",
+              "1/80. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (16h + h²)/h approach?",
+              "16. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 9 grows to side 9 + h. Find the exact increase in area.",
+              "18h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/90, what fraction of h is h²?",
+              "1/90. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (18h + h²)/h approach?",
+              "18. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 10 grows to side 10 + h. Find the exact increase in area.",
+              "20h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/100, what fraction of h is h²?",
+              "1/100. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (20h + h²)/h approach?",
+              "20. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 11 grows to side 11 + h. Find the exact increase in area.",
+              "22h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/110, what fraction of h is h²?",
+              "1/110. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (22h + h²)/h approach?",
+              "22. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 12 grows to side 12 + h. Find the exact increase in area.",
+              "24h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/120, what fraction of h is h²?",
+              "1/120. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (24h + h²)/h approach?",
+              "24. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ],
+          [
+            [
+              "A square of side 13 grows to side 13 + h. Find the exact increase in area.",
+              "26h + h². · 1) Expands both sides of the product. 2) Subtracts the old area."
+            ],
+            [
+              "If h = 1/130, what fraction of h is h²?",
+              "1/130. · 1) Divides h² by h. 2) Substitutes h."
+            ],
+            [
+              "As h approaches zero through positive values, what does (26h + h²)/h approach?",
+              "26. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
+            ]
+          ]
+        ]
+      },
+      "rates": {
+        "title": "Relative change",
+        "example": "When x grows by 2 and y grows by 8, the average rate is 8/2 = 4.",
+        "pass": [
+          "powers"
+        ],
+        "parent": "Try the example together. When x grows by 2 and y grows by 8, the average rate is 8/2 = 4.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "smallness"
+        ],
+        "generated": true,
+        "lesson": "Chapter 3",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III",
+        "requires": [
+          "smallness"
+        ],
+        "sheets": [
+          [
+            [
+              "A cyclist travels 8 km in 4 h. What is the average speed?",
+              "2 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 2. Give the rate of y with respect to x.",
+              "−2. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 2 to x = 6.",
+              "8. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 15 km in 5 h. What is the average speed?",
+              "3 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 3. Give the rate of y with respect to x.",
+              "−3. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 3 to x = 8.",
+              "11. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 8 km in 2 h. What is the average speed?",
+              "4 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 4. Give the rate of y with respect to x.",
+              "−4. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 4 to x = 6.",
+              "10. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 15 km in 3 h. What is the average speed?",
+              "5 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 5. Give the rate of y with respect to x.",
+              "−5. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 5 to x = 8.",
+              "13. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 24 km in 4 h. What is the average speed?",
+              "6 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 6. Give the rate of y with respect to x.",
+              "−6. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 6 to x = 10.",
+              "16. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 35 km in 5 h. What is the average speed?",
+              "7 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 7. Give the rate of y with respect to x.",
+              "−7. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 7 to x = 12.",
+              "19. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 16 km in 2 h. What is the average speed?",
+              "8 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 8. Give the rate of y with respect to x.",
+              "−8. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 8 to x = 10.",
+              "18. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 27 km in 3 h. What is the average speed?",
+              "9 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 9. Give the rate of y with respect to x.",
+              "−9. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 9 to x = 12.",
+              "21. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 40 km in 4 h. What is the average speed?",
+              "10 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 10. Give the rate of y with respect to x.",
+              "−10. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 10 to x = 14.",
+              "24. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 55 km in 5 h. What is the average speed?",
+              "11 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 11. Give the rate of y with respect to x.",
+              "−11. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 11 to x = 16.",
+              "27. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 24 km in 2 h. What is the average speed?",
+              "12 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 12. Give the rate of y with respect to x.",
+              "−12. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 12 to x = 14.",
+              "26. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ],
+          [
+            [
+              "A cyclist travels 39 km in 3 h. What is the average speed?",
+              "13 km/h. · 1) Divides distance by time. 2) Gives correct units."
+            ],
+            [
+              "Each unit increase in x lowers y by 13. Give the rate of y with respect to x.",
+              "−13. · 1) Reports change per unit x. 2) Keeps the negative sign."
+            ],
+            [
+              "For y = x², find the average rate of change from x = 13 to x = 16.",
+              "29. · 1) Subtracts endpoint values. 2) Divides by interval length."
+            ]
+          ]
+        ]
+      },
+      "powers": {
+        "title": "Differentiating powers",
+        "example": "For y = x³, bring down 3 and lower the exponent to get 3x².",
+        "pass": [
+          "constants"
+        ],
+        "parent": "Try the example together. For y = x³, bring down 3 and lower the exponent to get 3x².",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "rates"
+        ],
+        "generated": true,
+        "lesson": "Chapter 4",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV",
+        "requires": [
+          "rates"
+        ],
+        "sheets": [
+          [
+            [
+              "Differentiate y = x².",
+              "2x. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x² and x > 0.",
+              "−2/x³. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x⁴, find dy/dx at x = 2.",
+              "32. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x³.",
+              "3x². · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x³ and x > 0.",
+              "−3/x⁴. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x⁵, find dy/dx at x = 3.",
+              "405. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x⁴.",
+              "4x³. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x⁴ and x > 0.",
+              "−4/x⁵. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x², find dy/dx at x = 4.",
+              "8. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x⁵.",
+              "5x⁴. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x⁵ and x > 0.",
+              "−5/x⁶. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x³, find dy/dx at x = 5.",
+              "75. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x⁶.",
+              "6x⁵. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x⁶ and x > 0.",
+              "−6/x⁷. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x⁴, find dy/dx at x = 6.",
+              "864. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x⁷.",
+              "7x⁶. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x⁷ and x > 0.",
+              "−7/x⁸. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x⁵, find dy/dx at x = 7.",
+              "12005. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x⁸.",
+              "8x⁷. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x⁸ and x > 0.",
+              "−8/x⁹. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x², find dy/dx at x = 8.",
+              "16. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x⁹.",
+              "9x⁸. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x⁹ and x > 0.",
+              "−9/x¹⁰. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x³, find dy/dx at x = 9.",
+              "243. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x¹⁰.",
+              "10x⁹. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x¹⁰ and x > 0.",
+              "−10/x¹¹. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x⁴, find dy/dx at x = 10.",
+              "4000. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x¹¹.",
+              "11x¹⁰. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x¹¹ and x > 0.",
+              "−11/x¹². · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x⁵, find dy/dx at x = 11.",
+              "73205. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x¹².",
+              "12x¹¹. · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x¹² and x > 0.",
+              "−12/x¹³. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x², find dy/dx at x = 12.",
+              "24. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ],
+          [
+            [
+              "Differentiate y = x¹³.",
+              "13x¹². · 1) Brings down the exponent. 2) Reduces it by one."
+            ],
+            [
+              "Find dy/dx if y = 1/x¹³ and x > 0.",
+              "−13/x¹⁴. · 1) Uses a negative exponent. 2) Subtracts one from the exponent."
+            ],
+            [
+              "If y = x³, find dy/dx at x = 13.",
+              "507. · 1) Differentiates before substitution. 2) Evaluates at the given x."
+            ]
+          ]
+        ]
+      },
+      "constants": {
+        "title": "Constants and powers",
+        "example": "For y = 3x² + 7, the 7 stays fixed. The slope is 3(2x) = 6x.",
+        "pass": [
+          "products"
+        ],
+        "parent": "Try the example together. For y = 3x² + 7, the 7 stays fixed. The slope is 3(2x) = 6x.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "powers"
+        ],
+        "generated": true,
+        "lesson": "Chapter 5",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V",
+        "requires": [
+          "powers"
+        ],
+        "sheets": [
+          [
+            [
+              "Find dy/dx for y = 2x³ + 2. Which term disappears?",
+              "6x². The constant 2. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 2 − 2x² at x = 1.",
+              "−4. · 1) Keeps the minus sign. 2) Evaluates −4x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 2/x + 1.",
+              "−2/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 3x³ + 7. Which term disappears?",
+              "9x². The constant 7. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 7 − 3x² at x = 4.",
+              "−24. · 1) Keeps the minus sign. 2) Evaluates −6x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 3/x + 4.",
+              "−3/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 4x³ + 5. Which term disappears?",
+              "12x². The constant 5. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 5 − 4x² at x = 2.",
+              "−16. · 1) Keeps the minus sign. 2) Evaluates −8x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 4/x + 2.",
+              "−4/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 5x³ + 3. Which term disappears?",
+              "15x². The constant 3. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 3 − 5x² at x = 5.",
+              "−50. · 1) Keeps the minus sign. 2) Evaluates −10x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 5/x + 5.",
+              "−5/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 6x³ + 8. Which term disappears?",
+              "18x². The constant 8. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 8 − 6x² at x = 3.",
+              "−36. · 1) Keeps the minus sign. 2) Evaluates −12x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 6/x + 3.",
+              "−6/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 7x³ + 6. Which term disappears?",
+              "21x². The constant 6. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 6 − 7x² at x = 1.",
+              "−14. · 1) Keeps the minus sign. 2) Evaluates −14x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 7/x + 1.",
+              "−7/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 8x³ + 4. Which term disappears?",
+              "24x². The constant 4. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 4 − 8x² at x = 4.",
+              "−64. · 1) Keeps the minus sign. 2) Evaluates −16x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 8/x + 4.",
+              "−8/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 9x³ + 2. Which term disappears?",
+              "27x². The constant 2. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 2 − 9x² at x = 2.",
+              "−36. · 1) Keeps the minus sign. 2) Evaluates −18x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 9/x + 2.",
+              "−9/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 10x³ + 7. Which term disappears?",
+              "30x². The constant 7. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 7 − 10x² at x = 5.",
+              "−100. · 1) Keeps the minus sign. 2) Evaluates −20x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 10/x + 5.",
+              "−10/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 11x³ + 5. Which term disappears?",
+              "33x². The constant 5. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 5 − 11x² at x = 3.",
+              "−66. · 1) Keeps the minus sign. 2) Evaluates −22x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 11/x + 3.",
+              "−11/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 12x³ + 3. Which term disappears?",
+              "36x². The constant 3. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 3 − 12x² at x = 1.",
+              "−24. · 1) Keeps the minus sign. 2) Evaluates −24x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 12/x + 1.",
+              "−12/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ],
+          [
+            [
+              "Find dy/dx for y = 13x³ + 8. Which term disappears?",
+              "39x². The constant 8. · 1) Multiplies by 3. 2) Drops the constant."
+            ],
+            [
+              "Find the slope of y = 8 − 13x² at x = 4.",
+              "−104. · 1) Keeps the minus sign. 2) Evaluates −26x at the point."
+            ],
+            [
+              "For x ≠ 0, differentiate 13/x + 4.",
+              "−13/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
+            ]
+          ]
+        ]
+      },
+      "products": {
+        "title": "Sums, products and quotients",
+        "example": "For y = x(x + 2), both factors vary. The slope is (x + 2) + x = 2x + 2.",
+        "pass": [
+          "successive"
+        ],
+        "parent": "Try the example together. For y = x(x + 2), both factors vary. The slope is (x + 2) + x = 2x + 2.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "constants"
+        ],
+        "generated": true,
+        "lesson": "Chapter 6",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI",
+        "requires": [
+          "constants"
+        ],
+        "sheets": [
+          [
+            [
+              "Differentiate 2x³ − 2x + 1.",
+              "6x² − 2. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 2)(x² + 2).",
+              "x² + 2 + 2x(x + 2). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 2)/(x + 2) where defined.",
+              "4/(x + 2)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 3x³ − 7x + 4.",
+              "9x² − 7. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 3)(x² + 7).",
+              "x² + 7 + 2x(x + 3). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 3)/(x + 7) where defined.",
+              "10/(x + 7)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 4x³ − 5x + 2.",
+              "12x² − 5. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 4)(x² + 5).",
+              "x² + 5 + 2x(x + 4). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 4)/(x + 5) where defined.",
+              "9/(x + 5)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 5x³ − 3x + 5.",
+              "15x² − 3. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 5)(x² + 3).",
+              "x² + 3 + 2x(x + 5). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 5)/(x + 3) where defined.",
+              "8/(x + 3)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 6x³ − 8x + 3.",
+              "18x² − 8. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 6)(x² + 8).",
+              "x² + 8 + 2x(x + 6). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 6)/(x + 8) where defined.",
+              "14/(x + 8)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 7x³ − 6x + 1.",
+              "21x² − 6. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 7)(x² + 6).",
+              "x² + 6 + 2x(x + 7). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 7)/(x + 6) where defined.",
+              "13/(x + 6)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 8x³ − 4x + 4.",
+              "24x² − 4. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 8)(x² + 4).",
+              "x² + 4 + 2x(x + 8). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 8)/(x + 4) where defined.",
+              "12/(x + 4)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 9x³ − 2x + 2.",
+              "27x² − 2. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 9)(x² + 2).",
+              "x² + 2 + 2x(x + 9). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 9)/(x + 2) where defined.",
+              "11/(x + 2)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 10x³ − 7x + 5.",
+              "30x² − 7. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 10)(x² + 7).",
+              "x² + 7 + 2x(x + 10). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 10)/(x + 7) where defined.",
+              "17/(x + 7)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 11x³ − 5x + 3.",
+              "33x² − 5. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 11)(x² + 5).",
+              "x² + 5 + 2x(x + 11). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 11)/(x + 5) where defined.",
+              "16/(x + 5)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 12x³ − 3x + 1.",
+              "36x² − 3. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 12)(x² + 3).",
+              "x² + 3 + 2x(x + 12). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 12)/(x + 3) where defined.",
+              "15/(x + 3)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate 13x³ − 8x + 4.",
+              "39x² − 8. · 1) Differentiates termwise. 2) Handles both signs and the constant."
+            ],
+            [
+              "Differentiate (x + 13)(x² + 8).",
+              "x² + 8 + 2x(x + 13). · 1) Includes both changes or expands. 2) Correct derivative."
+            ],
+            [
+              "Differentiate (x − 13)/(x + 8) where defined.",
+              "21/(x + 8)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
+            ]
+          ]
+        ]
+      },
+      "successive": {
+        "title": "Successive derivatives",
+        "example": "Differentiate x³ once to get 3x², twice to get 6x, and three times to get 6.",
+        "pass": [
+          "motion"
+        ],
+        "parent": "Try the example together. Differentiate x³ once to get 3x², twice to get 6x, and three times to get 6.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "products"
+        ],
+        "generated": true,
+        "lesson": "Chapter 7",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII",
+        "requires": [
+          "products"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the first two derivatives of 2x³ − 2x.",
+              "6x² − 2, then 12x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 2x⁴ + 1x².",
+              "48x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 2/x, compute the second derivative at x = 1.",
+              "4. · 1) Finds −2/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 3x³ − 7x.",
+              "9x² − 7, then 18x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 3x⁴ + 4x².",
+              "72x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 3/x, compute the second derivative at x = 1.",
+              "6. · 1) Finds −3/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 4x³ − 5x.",
+              "12x² − 5, then 24x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 4x⁴ + 2x².",
+              "96x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 4/x, compute the second derivative at x = 1.",
+              "8. · 1) Finds −4/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 5x³ − 3x.",
+              "15x² − 3, then 30x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 5x⁴ + 5x².",
+              "120x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 5/x, compute the second derivative at x = 1.",
+              "10. · 1) Finds −5/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 6x³ − 8x.",
+              "18x² − 8, then 36x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 6x⁴ + 3x².",
+              "144x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 6/x, compute the second derivative at x = 1.",
+              "12. · 1) Finds −6/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 7x³ − 6x.",
+              "21x² − 6, then 42x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 7x⁴ + 1x².",
+              "168x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 7/x, compute the second derivative at x = 1.",
+              "14. · 1) Finds −7/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 8x³ − 4x.",
+              "24x² − 4, then 48x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 8x⁴ + 4x².",
+              "192x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 8/x, compute the second derivative at x = 1.",
+              "16. · 1) Finds −8/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 9x³ − 2x.",
+              "27x² − 2, then 54x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 9x⁴ + 2x².",
+              "216x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 9/x, compute the second derivative at x = 1.",
+              "18. · 1) Finds −9/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 10x³ − 7x.",
+              "30x² − 7, then 60x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 10x⁴ + 5x².",
+              "240x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 10/x, compute the second derivative at x = 1.",
+              "20. · 1) Finds −10/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 11x³ − 5x.",
+              "33x² − 5, then 66x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 11x⁴ + 3x².",
+              "264x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 11/x, compute the second derivative at x = 1.",
+              "22. · 1) Finds −11/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 12x³ − 3x.",
+              "36x² − 3, then 72x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 12x⁴ + 1x².",
+              "288x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 12/x, compute the second derivative at x = 1.",
+              "24. · 1) Finds −12/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ],
+          [
+            [
+              "Find the first two derivatives of 13x³ − 8x.",
+              "39x² − 8, then 78x. · 1) Correct first derivative. 2) Differentiates again."
+            ],
+            [
+              "Find the third derivative of 13x⁴ + 4x².",
+              "312x. · 1) Uses three successive powers. 2) Drops quadratic after three steps."
+            ],
+            [
+              "If y = 13/x, compute the second derivative at x = 1.",
+              "26. · 1) Finds −13/x² first. 2) Gets positive second derivative at 1."
+            ]
+          ]
+        ]
+      },
+      "motion": {
+        "title": "When time varies",
+        "example": "If position is s = 2t² metres at t seconds, velocity is 4t m/s and acceleration is 4 m/s².",
+        "pass": [
+          "chain"
+        ],
+        "parent": "Try the example together. If position is s = 2t² metres at t seconds, velocity is 4t m/s and acceleration is 4 m/s².",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "successive"
+        ],
+        "generated": true,
+        "lesson": "Chapter 8",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII",
+        "requires": [
+          "successive"
+        ],
+        "sheets": [
+          [
+            [
+              "Position is s(t) = 2t² + 2t metres, t in seconds. Find velocity at 1 s.",
+              "6 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 2t³ − 2 m/s, t in seconds. Find acceleration at 2 s.",
+              "24 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 4t − t² metres for 0 ≤ t ≤ 4 seconds. When does the object turn around?",
+              "2 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 3t² + 7t metres, t in seconds. Find velocity at 4 s.",
+              "31 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 3t³ − 7 m/s, t in seconds. Find acceleration at 2 s.",
+              "36 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 6t − t² metres for 0 ≤ t ≤ 6 seconds. When does the object turn around?",
+              "3 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 4t² + 5t metres, t in seconds. Find velocity at 2 s.",
+              "21 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 4t³ − 5 m/s, t in seconds. Find acceleration at 2 s.",
+              "48 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 8t − t² metres for 0 ≤ t ≤ 8 seconds. When does the object turn around?",
+              "4 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 5t² + 3t metres, t in seconds. Find velocity at 5 s.",
+              "53 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 5t³ − 3 m/s, t in seconds. Find acceleration at 2 s.",
+              "60 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 10t − t² metres for 0 ≤ t ≤ 10 seconds. When does the object turn around?",
+              "5 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 6t² + 8t metres, t in seconds. Find velocity at 3 s.",
+              "44 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 6t³ − 8 m/s, t in seconds. Find acceleration at 2 s.",
+              "72 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 12t − t² metres for 0 ≤ t ≤ 12 seconds. When does the object turn around?",
+              "6 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 7t² + 6t metres, t in seconds. Find velocity at 1 s.",
+              "20 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 7t³ − 6 m/s, t in seconds. Find acceleration at 2 s.",
+              "84 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 14t − t² metres for 0 ≤ t ≤ 14 seconds. When does the object turn around?",
+              "7 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 8t² + 4t metres, t in seconds. Find velocity at 4 s.",
+              "68 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 8t³ − 4 m/s, t in seconds. Find acceleration at 2 s.",
+              "96 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 16t − t² metres for 0 ≤ t ≤ 16 seconds. When does the object turn around?",
+              "8 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 9t² + 2t metres, t in seconds. Find velocity at 2 s.",
+              "38 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 9t³ − 2 m/s, t in seconds. Find acceleration at 2 s.",
+              "108 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 18t − t² metres for 0 ≤ t ≤ 18 seconds. When does the object turn around?",
+              "9 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 10t² + 7t metres, t in seconds. Find velocity at 5 s.",
+              "107 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 10t³ − 7 m/s, t in seconds. Find acceleration at 2 s.",
+              "120 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 20t − t² metres for 0 ≤ t ≤ 20 seconds. When does the object turn around?",
+              "10 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 11t² + 5t metres, t in seconds. Find velocity at 3 s.",
+              "71 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 11t³ − 5 m/s, t in seconds. Find acceleration at 2 s.",
+              "132 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 22t − t² metres for 0 ≤ t ≤ 22 seconds. When does the object turn around?",
+              "11 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 12t² + 3t metres, t in seconds. Find velocity at 1 s.",
+              "27 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 12t³ − 3 m/s, t in seconds. Find acceleration at 2 s.",
+              "144 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 24t − t² metres for 0 ≤ t ≤ 24 seconds. When does the object turn around?",
+              "12 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ],
+          [
+            [
+              "Position is s(t) = 13t² + 8t metres, t in seconds. Find velocity at 4 s.",
+              "112 m/s. · 1) Differentiates position. 2) Evaluates with velocity units."
+            ],
+            [
+              "Velocity is v(t) = 13t³ − 8 m/s, t in seconds. Find acceleration at 2 s.",
+              "156 m/s². · 1) Uses dv/dt. 2) Evaluates with acceleration units."
+            ],
+            [
+              "Height is h(t) = 26t − t² metres for 0 ≤ t ≤ 26 seconds. When does the object turn around?",
+              "13 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
+            ]
+          ]
+        ]
+      },
+      "chain": {
+        "title": "The chain rule",
+        "example": "For y = (2x + 1)³ set u = 2x + 1. Multiply 3u² by du/dx = 2 to get 6(2x + 1)².",
+        "pass": [
+          "tangents"
+        ],
+        "parent": "Try the example together. For y = (2x + 1)³ set u = 2x + 1. Multiply 3u² by du/dx = 2 to get 6(2x + 1)².",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "motion"
+        ],
+        "generated": true,
+        "lesson": "Chapter 9",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX",
+        "requires": [
+          "motion"
+        ],
+        "sheets": [
+          [
+            [
+              "Differentiate (2x + 2)³.",
+              "6(2x + 2)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 2).",
+              "−2x/(x² + 2)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(2x + 1) at x = 0.",
+              "2/2. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (3x + 7)³.",
+              "9(3x + 7)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 3).",
+              "−2x/(x² + 3)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(3x + 16) at x = 0.",
+              "3/8. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (4x + 5)³.",
+              "12(4x + 5)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 4).",
+              "−2x/(x² + 4)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(4x + 4) at x = 0.",
+              "4/4. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (5x + 3)³.",
+              "15(5x + 3)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 5).",
+              "−2x/(x² + 5)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(5x + 25) at x = 0.",
+              "5/10. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (6x + 8)³.",
+              "18(6x + 8)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 6).",
+              "−2x/(x² + 6)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(6x + 9) at x = 0.",
+              "6/6. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (7x + 6)³.",
+              "21(7x + 6)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 7).",
+              "−2x/(x² + 7)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(7x + 1) at x = 0.",
+              "7/2. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (8x + 4)³.",
+              "24(8x + 4)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 8).",
+              "−2x/(x² + 8)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(8x + 16) at x = 0.",
+              "8/8. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (9x + 2)³.",
+              "27(9x + 2)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 9).",
+              "−2x/(x² + 9)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(9x + 4) at x = 0.",
+              "9/4. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (10x + 7)³.",
+              "30(10x + 7)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 10).",
+              "−2x/(x² + 10)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(10x + 25) at x = 0.",
+              "10/10. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (11x + 5)³.",
+              "33(11x + 5)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 11).",
+              "−2x/(x² + 11)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(11x + 9) at x = 0.",
+              "11/6. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (12x + 3)³.",
+              "36(12x + 3)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 12).",
+              "−2x/(x² + 12)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(12x + 1) at x = 0.",
+              "12/2. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ],
+          [
+            [
+              "Differentiate (13x + 8)³.",
+              "39(13x + 8)². · 1) Differentiates outer cube. 2) Includes inner factor."
+            ],
+            [
+              "Find dy/dx if y = 1/(x² + 13).",
+              "−2x/(x² + 13)². · 1) Differentiates reciprocal. 2) Includes 2x."
+            ],
+            [
+              "Find the slope of y = √(13x + 16) at x = 0.",
+              "13/8. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
+            ]
+          ]
+        ]
+      },
+      "tangents": {
+        "title": "Tangent and normal lines",
+        "example": "At x = 2 on y = x², the point is (2, 4) and the slope is 4. The tangent is y − 4 = 4(x − 2).",
+        "pass": [
+          "extrema"
+        ],
+        "parent": "Try the example together. At x = 2 on y = x², the point is (2, 4) and the slope is 4. The tangent is y − 4 = 4(x − 2).",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "chain"
+        ],
+        "generated": true,
+        "lesson": "Chapter 10",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X",
+        "requires": [
+          "chain"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the tangent to y = x² at x = 2.",
+              "y − 4 = 4(x − 2). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 2x² at x = 1.",
+              "y − 2 = −(x − 1)/4. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 2 is the tangent parallel to y = 4x?",
+              "(2, 6). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 3.",
+              "y − 9 = 6(x − 3). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 3x² at x = 1.",
+              "y − 3 = −(x − 1)/6. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 7 is the tangent parallel to y = 6x?",
+              "(3, 16). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 4.",
+              "y − 16 = 8(x − 4). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 4x² at x = 1.",
+              "y − 4 = −(x − 1)/8. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 5 is the tangent parallel to y = 8x?",
+              "(4, 21). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 5.",
+              "y − 25 = 10(x − 5). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 5x² at x = 1.",
+              "y − 5 = −(x − 1)/10. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 3 is the tangent parallel to y = 10x?",
+              "(5, 28). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 6.",
+              "y − 36 = 12(x − 6). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 6x² at x = 1.",
+              "y − 6 = −(x − 1)/12. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 8 is the tangent parallel to y = 12x?",
+              "(6, 44). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 7.",
+              "y − 49 = 14(x − 7). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 7x² at x = 1.",
+              "y − 7 = −(x − 1)/14. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 6 is the tangent parallel to y = 14x?",
+              "(7, 55). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 8.",
+              "y − 64 = 16(x − 8). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 8x² at x = 1.",
+              "y − 8 = −(x − 1)/16. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 4 is the tangent parallel to y = 16x?",
+              "(8, 68). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 9.",
+              "y − 81 = 18(x − 9). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 9x² at x = 1.",
+              "y − 9 = −(x − 1)/18. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 2 is the tangent parallel to y = 18x?",
+              "(9, 83). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 10.",
+              "y − 100 = 20(x − 10). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 10x² at x = 1.",
+              "y − 10 = −(x − 1)/20. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 7 is the tangent parallel to y = 20x?",
+              "(10, 107). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 11.",
+              "y − 121 = 22(x − 11). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 11x² at x = 1.",
+              "y − 11 = −(x − 1)/22. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 5 is the tangent parallel to y = 22x?",
+              "(11, 126). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 12.",
+              "y − 144 = 24(x − 12). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 12x² at x = 1.",
+              "y − 12 = −(x − 1)/24. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 3 is the tangent parallel to y = 24x?",
+              "(12, 147). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ],
+          [
+            [
+              "Find the tangent to y = x² at x = 13.",
+              "y − 169 = 26(x − 13). · 1) Finds point and slope. 2) Writes a line through the point."
+            ],
+            [
+              "Find the normal to y = 13x² at x = 1.",
+              "y − 13 = −(x − 1)/26. · 1) Uses negative reciprocal slope. 2) Passes through the point."
+            ],
+            [
+              "Where on y = x² + 8 is the tangent parallel to y = 26x?",
+              "(13, 177). · 1) Equates slopes. 2) Finds both coordinates."
+            ]
+          ]
+        ]
+      },
+      "extrema": {
+        "title": "Maxima and minima",
+        "example": "For f(x) = x² − 6x, the slope 2x − 6 changes from negative to positive at x = 3. The minimum is −9.",
+        "pass": [
+          "concavity"
+        ],
+        "parent": "Try the example together. For f(x) = x² − 6x, the slope 2x − 6 changes from negative to positive at x = 3. The minimum is −9.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "tangents"
+        ],
+        "generated": true,
+        "lesson": "Chapter 11",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI",
+        "requires": [
+          "tangents"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the minimum value of x² − 4x + 6 and where it occurs.",
+              "2 at x = 2. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 4x − x² on [0, 4].",
+              "4 at x = 2. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 8 cm. Which dimensions maximize its area?",
+              "2 cm by 2 cm. · 1) Uses area x(4 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 6x + 16 and where it occurs.",
+              "7 at x = 3. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 6x − x² on [0, 6].",
+              "9 at x = 3. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 12 cm. Which dimensions maximize its area?",
+              "3 cm by 3 cm. · 1) Uses area x(6 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 8x + 21 and where it occurs.",
+              "5 at x = 4. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 8x − x² on [0, 8].",
+              "16 at x = 4. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 16 cm. Which dimensions maximize its area?",
+              "4 cm by 4 cm. · 1) Uses area x(8 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 10x + 28 and where it occurs.",
+              "3 at x = 5. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 10x − x² on [0, 10].",
+              "25 at x = 5. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 20 cm. Which dimensions maximize its area?",
+              "5 cm by 5 cm. · 1) Uses area x(10 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 12x + 44 and where it occurs.",
+              "8 at x = 6. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 12x − x² on [0, 12].",
+              "36 at x = 6. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 24 cm. Which dimensions maximize its area?",
+              "6 cm by 6 cm. · 1) Uses area x(12 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 14x + 55 and where it occurs.",
+              "6 at x = 7. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 14x − x² on [0, 14].",
+              "49 at x = 7. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 28 cm. Which dimensions maximize its area?",
+              "7 cm by 7 cm. · 1) Uses area x(14 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 16x + 68 and where it occurs.",
+              "4 at x = 8. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 16x − x² on [0, 16].",
+              "64 at x = 8. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 32 cm. Which dimensions maximize its area?",
+              "8 cm by 8 cm. · 1) Uses area x(16 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 18x + 83 and where it occurs.",
+              "2 at x = 9. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 18x − x² on [0, 18].",
+              "81 at x = 9. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 36 cm. Which dimensions maximize its area?",
+              "9 cm by 9 cm. · 1) Uses area x(18 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 20x + 107 and where it occurs.",
+              "7 at x = 10. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 20x − x² on [0, 20].",
+              "100 at x = 10. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 40 cm. Which dimensions maximize its area?",
+              "10 cm by 10 cm. · 1) Uses area x(20 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 22x + 126 and where it occurs.",
+              "5 at x = 11. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 22x − x² on [0, 22].",
+              "121 at x = 11. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 44 cm. Which dimensions maximize its area?",
+              "11 cm by 11 cm. · 1) Uses area x(22 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 24x + 147 and where it occurs.",
+              "3 at x = 12. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 24x − x² on [0, 24].",
+              "144 at x = 12. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 48 cm. Which dimensions maximize its area?",
+              "12 cm by 12 cm. · 1) Uses area x(24 − x). 2) Justifies maximum."
+            ]
+          ],
+          [
+            [
+              "Find the minimum value of x² − 26x + 177 and where it occurs.",
+              "8 at x = 13. · 1) Finds the vertex. 2) Justifies minimum."
+            ],
+            [
+              "Find the maximum of 26x − x² on [0, 26].",
+              "169 at x = 13. · 1) Finds critical point. 2) Checks boundary or concavity."
+            ],
+            [
+              "A rectangle has perimeter 52 cm. Which dimensions maximize its area?",
+              "13 cm by 13 cm. · 1) Uses area x(26 − x). 2) Justifies maximum."
+            ]
+          ]
+        ]
+      },
+      "concavity": {
+        "title": "How the slope changes",
+        "example": "For y = x³, the second derivative 6x changes sign at 0. The curve changes concavity there.",
+        "pass": [
+          "inverse"
+        ],
+        "parent": "Try the example together. For y = x³, the second derivative 6x changes sign at 0. The curve changes concavity there.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "extrema"
+        ],
+        "generated": true,
+        "lesson": "Chapter 12",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII",
+        "requires": [
+          "extrema"
+        ],
+        "sheets": [
+          [
+            [
+              "For y = 2x² − 2x, find the second derivative and describe the concavity.",
+              "4, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 2)³ change concavity? Explain.",
+              "(2, 0). · 1) Finds second derivative 6(x − 2). 2) Checks both signs."
+            ],
+            [
+              "Is x = 2 an inflection point of y = (x − 2)⁴? Justify.",
+              "No. Second derivative 12(x − 2)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 3x² − 7x, find the second derivative and describe the concavity.",
+              "6, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 3)³ change concavity? Explain.",
+              "(3, 0). · 1) Finds second derivative 6(x − 3). 2) Checks both signs."
+            ],
+            [
+              "Is x = 3 an inflection point of y = (x − 3)⁴? Justify.",
+              "No. Second derivative 12(x − 3)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 4x² − 5x, find the second derivative and describe the concavity.",
+              "8, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 4)³ change concavity? Explain.",
+              "(4, 0). · 1) Finds second derivative 6(x − 4). 2) Checks both signs."
+            ],
+            [
+              "Is x = 4 an inflection point of y = (x − 4)⁴? Justify.",
+              "No. Second derivative 12(x − 4)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 5x² − 3x, find the second derivative and describe the concavity.",
+              "10, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 5)³ change concavity? Explain.",
+              "(5, 0). · 1) Finds second derivative 6(x − 5). 2) Checks both signs."
+            ],
+            [
+              "Is x = 5 an inflection point of y = (x − 5)⁴? Justify.",
+              "No. Second derivative 12(x − 5)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 6x² − 8x, find the second derivative and describe the concavity.",
+              "12, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 6)³ change concavity? Explain.",
+              "(6, 0). · 1) Finds second derivative 6(x − 6). 2) Checks both signs."
+            ],
+            [
+              "Is x = 6 an inflection point of y = (x − 6)⁴? Justify.",
+              "No. Second derivative 12(x − 6)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 7x² − 6x, find the second derivative and describe the concavity.",
+              "14, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 7)³ change concavity? Explain.",
+              "(7, 0). · 1) Finds second derivative 6(x − 7). 2) Checks both signs."
+            ],
+            [
+              "Is x = 7 an inflection point of y = (x − 7)⁴? Justify.",
+              "No. Second derivative 12(x − 7)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 8x² − 4x, find the second derivative and describe the concavity.",
+              "16, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 8)³ change concavity? Explain.",
+              "(8, 0). · 1) Finds second derivative 6(x − 8). 2) Checks both signs."
+            ],
+            [
+              "Is x = 8 an inflection point of y = (x − 8)⁴? Justify.",
+              "No. Second derivative 12(x − 8)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 9x² − 2x, find the second derivative and describe the concavity.",
+              "18, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 9)³ change concavity? Explain.",
+              "(9, 0). · 1) Finds second derivative 6(x − 9). 2) Checks both signs."
+            ],
+            [
+              "Is x = 9 an inflection point of y = (x − 9)⁴? Justify.",
+              "No. Second derivative 12(x − 9)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 10x² − 7x, find the second derivative and describe the concavity.",
+              "20, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 10)³ change concavity? Explain.",
+              "(10, 0). · 1) Finds second derivative 6(x − 10). 2) Checks both signs."
+            ],
+            [
+              "Is x = 10 an inflection point of y = (x − 10)⁴? Justify.",
+              "No. Second derivative 12(x − 10)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 11x² − 5x, find the second derivative and describe the concavity.",
+              "22, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 11)³ change concavity? Explain.",
+              "(11, 0). · 1) Finds second derivative 6(x − 11). 2) Checks both signs."
+            ],
+            [
+              "Is x = 11 an inflection point of y = (x − 11)⁴? Justify.",
+              "No. Second derivative 12(x − 11)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 12x² − 3x, find the second derivative and describe the concavity.",
+              "24, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 12)³ change concavity? Explain.",
+              "(12, 0). · 1) Finds second derivative 6(x − 12). 2) Checks both signs."
+            ],
+            [
+              "Is x = 12 an inflection point of y = (x − 12)⁴? Justify.",
+              "No. Second derivative 12(x − 12)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ],
+          [
+            [
+              "For y = 13x² − 8x, find the second derivative and describe the concavity.",
+              "26, concave up. · 1) Differentiates twice. 2) Interprets sign."
+            ],
+            [
+              "Where does y = (x − 13)³ change concavity? Explain.",
+              "(13, 0). · 1) Finds second derivative 6(x − 13). 2) Checks both signs."
+            ],
+            [
+              "Is x = 13 an inflection point of y = (x − 13)⁴? Justify.",
+              "No. Second derivative 12(x − 13)². · 1) Finds second derivative. 2) Checks no sign change."
+            ]
+          ]
+        ]
+      },
+      "inverse": {
+        "title": "Partial fractions and inverse functions",
+        "example": "For f(x) = 2x + 1, f(3) = 7. At 7 the inverse has slope 1/2, the reciprocal of the original slope at 3.",
+        "pass": [
+          "growth"
+        ],
+        "parent": "Try the example together. For f(x) = 2x + 1, f(3) = 7. At 7 the inverse has slope 1/2, the reciprocal of the original slope at 3.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "concavity"
+        ],
+        "generated": true,
+        "lesson": "Chapter 13",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII",
+        "requires": [
+          "concavity"
+        ],
+        "sheets": [
+          [
+            [
+              "Split 4/[x(x + 2)] into partial fractions.",
+              "2/x − 2/(x + 2). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 2/x − 2/(x + 2) where defined.",
+              "−2/x² + 2/(x + 2)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 2x² for x > 0. Find the slope of its inverse at input 2.",
+              "1/4. · 1) Locates x = 1 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 21/[x(x + 7)] into partial fractions.",
+              "3/x − 3/(x + 7). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 3/x − 3/(x + 7) where defined.",
+              "−3/x² + 3/(x + 7)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 3x² for x > 0. Find the slope of its inverse at input 48.",
+              "1/24. · 1) Locates x = 4 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 20/[x(x + 5)] into partial fractions.",
+              "4/x − 4/(x + 5). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 4/x − 4/(x + 5) where defined.",
+              "−4/x² + 4/(x + 5)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 4x² for x > 0. Find the slope of its inverse at input 16.",
+              "1/16. · 1) Locates x = 2 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 15/[x(x + 3)] into partial fractions.",
+              "5/x − 5/(x + 3). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 5/x − 5/(x + 3) where defined.",
+              "−5/x² + 5/(x + 3)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 5x² for x > 0. Find the slope of its inverse at input 125.",
+              "1/50. · 1) Locates x = 5 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 48/[x(x + 8)] into partial fractions.",
+              "6/x − 6/(x + 8). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 6/x − 6/(x + 8) where defined.",
+              "−6/x² + 6/(x + 8)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 6x² for x > 0. Find the slope of its inverse at input 54.",
+              "1/36. · 1) Locates x = 3 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 42/[x(x + 6)] into partial fractions.",
+              "7/x − 7/(x + 6). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 7/x − 7/(x + 6) where defined.",
+              "−7/x² + 7/(x + 6)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 7x² for x > 0. Find the slope of its inverse at input 7.",
+              "1/14. · 1) Locates x = 1 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 32/[x(x + 4)] into partial fractions.",
+              "8/x − 8/(x + 4). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 8/x − 8/(x + 4) where defined.",
+              "−8/x² + 8/(x + 4)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 8x² for x > 0. Find the slope of its inverse at input 128.",
+              "1/64. · 1) Locates x = 4 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 18/[x(x + 2)] into partial fractions.",
+              "9/x − 9/(x + 2). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 9/x − 9/(x + 2) where defined.",
+              "−9/x² + 9/(x + 2)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 9x² for x > 0. Find the slope of its inverse at input 36.",
+              "1/36. · 1) Locates x = 2 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 70/[x(x + 7)] into partial fractions.",
+              "10/x − 10/(x + 7). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 10/x − 10/(x + 7) where defined.",
+              "−10/x² + 10/(x + 7)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 10x² for x > 0. Find the slope of its inverse at input 250.",
+              "1/100. · 1) Locates x = 5 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 55/[x(x + 5)] into partial fractions.",
+              "11/x − 11/(x + 5). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 11/x − 11/(x + 5) where defined.",
+              "−11/x² + 11/(x + 5)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 11x² for x > 0. Find the slope of its inverse at input 99.",
+              "1/66. · 1) Locates x = 3 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 36/[x(x + 3)] into partial fractions.",
+              "12/x − 12/(x + 3). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 12/x − 12/(x + 3) where defined.",
+              "−12/x² + 12/(x + 3)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 12x² for x > 0. Find the slope of its inverse at input 12.",
+              "1/24. · 1) Locates x = 1 on f. 2) Uses reciprocal slope."
+            ]
+          ],
+          [
+            [
+              "Split 104/[x(x + 8)] into partial fractions.",
+              "13/x − 13/(x + 8). · 1) Uses both linear factors. 2) Verifies numerators."
+            ],
+            [
+              "Find the derivative of 13/x − 13/(x + 8) where defined.",
+              "−13/x² + 13/(x + 8)². · 1) Handles first reciprocal. 2) Reverses second sign."
+            ],
+            [
+              "Let f(x) = 13x² for x > 0. Find the slope of its inverse at input 208.",
+              "1/104. · 1) Locates x = 4 on f. 2) Uses reciprocal slope."
+            ]
+          ]
+        ]
+      },
+      "growth": {
+        "title": "Growth and decay",
+        "example": "For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.",
+        "pass": [
+          "trigonometric"
+        ],
+        "parent": "Try the example together. For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "inverse"
+        ],
+        "generated": true,
+        "lesson": "Chapter 14",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV",
+        "requires": [
+          "inverse"
+        ],
+        "sheets": [
+          [
+            [
+              "A culture has mass 2e^(2t) grams at t hours. Find the initial growth rate.",
+              "4 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 2e^(−2t), express dy/dt in terms of y.",
+              "−2y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 2).",
+              "2x/(x² + 2). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 3e^(2t) grams at t hours. Find the initial growth rate.",
+              "6 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 3e^(−7t), express dy/dt in terms of y.",
+              "−7y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 3).",
+              "2x/(x² + 3). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 4e^(2t) grams at t hours. Find the initial growth rate.",
+              "8 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 4e^(−5t), express dy/dt in terms of y.",
+              "−5y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 4).",
+              "2x/(x² + 4). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 5e^(2t) grams at t hours. Find the initial growth rate.",
+              "10 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 5e^(−3t), express dy/dt in terms of y.",
+              "−3y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 5).",
+              "2x/(x² + 5). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 6e^(2t) grams at t hours. Find the initial growth rate.",
+              "12 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 6e^(−8t), express dy/dt in terms of y.",
+              "−8y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 6).",
+              "2x/(x² + 6). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 7e^(2t) grams at t hours. Find the initial growth rate.",
+              "14 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 7e^(−6t), express dy/dt in terms of y.",
+              "−6y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 7).",
+              "2x/(x² + 7). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 8e^(2t) grams at t hours. Find the initial growth rate.",
+              "16 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 8e^(−4t), express dy/dt in terms of y.",
+              "−4y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 8).",
+              "2x/(x² + 8). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 9e^(2t) grams at t hours. Find the initial growth rate.",
+              "18 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 9e^(−2t), express dy/dt in terms of y.",
+              "−2y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 9).",
+              "2x/(x² + 9). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 10e^(2t) grams at t hours. Find the initial growth rate.",
+              "20 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 10e^(−7t), express dy/dt in terms of y.",
+              "−7y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 10).",
+              "2x/(x² + 10). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 11e^(2t) grams at t hours. Find the initial growth rate.",
+              "22 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 11e^(−5t), express dy/dt in terms of y.",
+              "−5y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 11).",
+              "2x/(x² + 11). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 12e^(2t) grams at t hours. Find the initial growth rate.",
+              "24 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 12e^(−3t), express dy/dt in terms of y.",
+              "−3y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 12).",
+              "2x/(x² + 12). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ],
+          [
+            [
+              "A culture has mass 13e^(2t) grams at t hours. Find the initial growth rate.",
+              "26 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units."
+            ],
+            [
+              "For y = 13e^(−8t), express dy/dt in terms of y.",
+              "−8y. · 1) Includes negative rate. 2) Expresses result using y."
+            ],
+            [
+              "Differentiate ln(x² + 13).",
+              "2x/(x² + 13). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
+            ]
+          ]
+        ]
+      },
+      "trigonometric": {
+        "title": "Sines and cosines",
+        "example": "Use radians. The derivative of sin(3x) is 3 cos(3x). The derivative of cos(3x) is −3 sin(3x).",
+        "pass": [
+          "partial"
+        ],
+        "parent": "Try the example together. Use radians. The derivative of sin(3x) is 3 cos(3x). The derivative of cos(3x) is −3 sin(3x).",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "growth"
+        ],
+        "generated": true,
+        "lesson": "Chapter 15",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV",
+        "requires": [
+          "growth"
+        ],
+        "sheets": [
+          [
+            [
+              "Differentiate sin(2x) with x in radians.",
+              "2 cos(2x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 2 cos(x) at x = π/2 radians.",
+              "−2. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(2x), in radians. Express it in terms of y.",
+              "−4y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(3x) with x in radians.",
+              "3 cos(3x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 3 cos(x) at x = π/2 radians.",
+              "−3. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(3x), in radians. Express it in terms of y.",
+              "−9y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(4x) with x in radians.",
+              "4 cos(4x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 4 cos(x) at x = π/2 radians.",
+              "−4. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(4x), in radians. Express it in terms of y.",
+              "−16y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(5x) with x in radians.",
+              "5 cos(5x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 5 cos(x) at x = π/2 radians.",
+              "−5. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(5x), in radians. Express it in terms of y.",
+              "−25y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(6x) with x in radians.",
+              "6 cos(6x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 6 cos(x) at x = π/2 radians.",
+              "−6. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(6x), in radians. Express it in terms of y.",
+              "−36y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(7x) with x in radians.",
+              "7 cos(7x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 7 cos(x) at x = π/2 radians.",
+              "−7. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(7x), in radians. Express it in terms of y.",
+              "−49y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(8x) with x in radians.",
+              "8 cos(8x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 8 cos(x) at x = π/2 radians.",
+              "−8. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(8x), in radians. Express it in terms of y.",
+              "−64y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(9x) with x in radians.",
+              "9 cos(9x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 9 cos(x) at x = π/2 radians.",
+              "−9. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(9x), in radians. Express it in terms of y.",
+              "−81y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(10x) with x in radians.",
+              "10 cos(10x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 10 cos(x) at x = π/2 radians.",
+              "−10. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(10x), in radians. Express it in terms of y.",
+              "−100y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(11x) with x in radians.",
+              "11 cos(11x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 11 cos(x) at x = π/2 radians.",
+              "−11. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(11x), in radians. Express it in terms of y.",
+              "−121y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(12x) with x in radians.",
+              "12 cos(12x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 12 cos(x) at x = π/2 radians.",
+              "−12. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(12x), in radians. Express it in terms of y.",
+              "−144y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ],
+          [
+            [
+              "Differentiate sin(13x) with x in radians.",
+              "13 cos(13x). · 1) Uses cosine. 2) Includes inner rate."
+            ],
+            [
+              "Find the slope of y = 13 cos(x) at x = π/2 radians.",
+              "−13. · 1) Uses negative sine. 2) Evaluates at π/2."
+            ],
+            [
+              "Find the second derivative of y = sin(13x), in radians. Express it in terms of y.",
+              "−169y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
+            ]
+          ]
+        ]
+      },
+      "partial": {
+        "title": "Partial derivatives",
+        "example": "For z = x²y, varying x alone gives 2xy. Varying y alone gives x².",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Try the example together. For z = x²y, varying x alone gives 2xy. Varying y alone gives x².",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "trigonometric"
+        ],
+        "generated": true,
+        "lesson": "Chapter 16",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI",
+        "requires": [
+          "trigonometric"
+        ],
+        "sheets": [
+          [
+            [
+              "Find ∂z/∂x for z = 2x²y + 2y².",
+              "4xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 2x²y + 2y².",
+              "2x² + 4y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 2xy², find the rate with respect to x alone at (1, 1).",
+              "2. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 3x²y + 7y².",
+              "6xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 3x²y + 7y².",
+              "3x² + 14y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 3xy², find the rate with respect to x alone at (1, 4).",
+              "48. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 4x²y + 5y².",
+              "8xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 4x²y + 5y².",
+              "4x² + 10y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 4xy², find the rate with respect to x alone at (1, 2).",
+              "16. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 5x²y + 3y².",
+              "10xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 5x²y + 3y².",
+              "5x² + 6y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 5xy², find the rate with respect to x alone at (1, 5).",
+              "125. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 6x²y + 8y².",
+              "12xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 6x²y + 8y².",
+              "6x² + 16y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 6xy², find the rate with respect to x alone at (1, 3).",
+              "54. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 7x²y + 6y².",
+              "14xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 7x²y + 6y².",
+              "7x² + 12y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 7xy², find the rate with respect to x alone at (1, 1).",
+              "7. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 8x²y + 4y².",
+              "16xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 8x²y + 4y².",
+              "8x² + 8y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 8xy², find the rate with respect to x alone at (1, 4).",
+              "128. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 9x²y + 2y².",
+              "18xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 9x²y + 2y².",
+              "9x² + 4y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 9xy², find the rate with respect to x alone at (1, 2).",
+              "36. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 10x²y + 7y².",
+              "20xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 10x²y + 7y².",
+              "10x² + 14y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 10xy², find the rate with respect to x alone at (1, 5).",
+              "250. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 11x²y + 5y².",
+              "22xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 11x²y + 5y².",
+              "11x² + 10y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 11xy², find the rate with respect to x alone at (1, 3).",
+              "99. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 12x²y + 3y².",
+              "24xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 12x²y + 3y².",
+              "12x² + 6y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 12xy², find the rate with respect to x alone at (1, 1).",
+              "12. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ],
+          [
+            [
+              "Find ∂z/∂x for z = 13x²y + 8y².",
+              "26xy. · 1) Holds y constant. 2) Drops the y-only term."
+            ],
+            [
+              "Find ∂z/∂y for z = 13x²y + 8y².",
+              "13x² + 16y. · 1) Holds x constant. 2) Includes both terms."
+            ],
+            [
+              "For z = 13xy², find the rate with respect to x alone at (1, 4).",
+              "208. · 1) Holds y fixed. 2) Evaluates at given point."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Calculus Made Easy",
+    "subject": "Math",
+    "id": "calculus",
+    "level": "Calculus",
+    "title": "Differentiation"
+  },
+  "grammar": {
+    "entry": "words",
+    "guidance": {
+      "completion": "You completed grammar and sentence analysis.",
+      "teacher": "Accept other sensible examples. Separate the grammatical skill from spelling and handwriting.",
+      "parent": "Grammar and sentence analysis",
+      "goal": "Explain how words work together to express a thought.",
+      "activity": "Say “Birds fly.” Change just one word. What changed in the picture you imagined?",
+      "hint": "Try “Birds sing” and “Bees fly.” Listen for who or what the sentence describes and what it says."
+    },
+    "required": [
+      "words",
+      "sounds",
+      "thoughts",
+      "sentences",
+      "reviewwords",
+      "analysis",
+      "diagram",
+      "subjects",
+      "predicates",
+      "recap",
+      "helpers",
+      "agreement"
+    ],
+    "version": 1,
+    "credit": "Alonzo Reed and Brainerd Kellogg · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "words": {
+        "title": "Words and ideas",
+        "example": "A bud grows on a branch. The word “bud” stands for the idea of it.",
+        "pass": [
+          "sounds"
+        ],
+        "parent": "Try the example together. A bud grows on a branch. The word “bud” stands for the idea of it.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Lesson 1",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%201.",
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "You see “cat” in a book. Name the letters in order. What idea do they call up?",
+              "c-a-t. Describe a cat. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “hat”. How does this differ from seeing “hat” on paper?",
+              "Both stand for the same idea of a hat. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a fan. Explain how your idea differs from a real fan.",
+              "The idea is a mental picture. A real fan is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “pen” in a book. Name the letters in order. What idea do they call up?",
+              "p-e-n. Describe a pen. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “bed”. How does this differ from seeing “bed” on paper?",
+              "Both stand for the same idea of a bed. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a net. Explain how your idea differs from a real net.",
+              "The idea is a mental picture. A real net is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “fin” in a book. Name the letters in order. What idea do they call up?",
+              "f-i-n. Describe a fin. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “pig”. How does this differ from seeing “pig” on paper?",
+              "Both stand for the same idea of a pig. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a cat. Explain how your idea differs from a real cat.",
+              "The idea is a mental picture. A real cat is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “pot” in a book. Name the letters in order. What idea do they call up?",
+              "p-o-t. Describe a pot. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “log”. How does this differ from seeing “log” on paper?",
+              "Both stand for the same idea of a log. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a pen. Explain how your idea differs from a real pen.",
+              "The idea is a mental picture. A real pen is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “sun” in a book. Name the letters in order. What idea do they call up?",
+              "s-u-n. Describe a sun. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “cup”. How does this differ from seeing “cup” on paper?",
+              "Both stand for the same idea of a cup. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a fin. Explain how your idea differs from a real fin.",
+              "The idea is a mental picture. A real fin is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “hat” in a book. Name the letters in order. What idea do they call up?",
+              "h-a-t. Describe a hat. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “fan”. How does this differ from seeing “fan” on paper?",
+              "Both stand for the same idea of a fan. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a pot. Explain how your idea differs from a real pot.",
+              "The idea is a mental picture. A real pot is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “bed” in a book. Name the letters in order. What idea do they call up?",
+              "b-e-d. Describe a bed. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “net”. How does this differ from seeing “net” on paper?",
+              "Both stand for the same idea of a net. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a sun. Explain how your idea differs from a real sun.",
+              "The idea is a mental picture. A real sun is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “pig” in a book. Name the letters in order. What idea do they call up?",
+              "p-i-g. Describe a pig. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “cat”. How does this differ from seeing “cat” on paper?",
+              "Both stand for the same idea of a cat. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a hat. Explain how your idea differs from a real hat.",
+              "The idea is a mental picture. A real hat is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “log” in a book. Name the letters in order. What idea do they call up?",
+              "l-o-g. Describe a log. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “pen”. How does this differ from seeing “pen” on paper?",
+              "Both stand for the same idea of a pen. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a bed. Explain how your idea differs from a real bed.",
+              "The idea is a mental picture. A real bed is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “cup” in a book. Name the letters in order. What idea do they call up?",
+              "c-u-p. Describe a cup. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “fin”. How does this differ from seeing “fin” on paper?",
+              "Both stand for the same idea of a fin. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a pig. Explain how your idea differs from a real pig.",
+              "The idea is a mental picture. A real pig is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “fan” in a book. Name the letters in order. What idea do they call up?",
+              "f-a-n. Describe a fan. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “pot”. How does this differ from seeing “pot” on paper?",
+              "Both stand for the same idea of a pot. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a log. Explain how your idea differs from a real log.",
+              "The idea is a mental picture. A real log is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ],
+          [
+            [
+              "You see “net” in a book. Name the letters in order. What idea do they call up?",
+              "n-e-t. Describe a net. · 1) Gives each letter in order. 2) Describes a plausible meaning."
+            ],
+            [
+              "You hear someone say “sun”. How does this differ from seeing “sun” on paper?",
+              "Both stand for the same idea of a sun. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea."
+            ],
+            [
+              "Imagine a cup. Explain how your idea differs from a real cup.",
+              "The idea is a mental picture. A real cup is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object."
+            ]
+          ]
+        ]
+      },
+      "sounds": {
+        "title": "Vowels and consonants",
+        "example": "In “bud”, u is the vowel. The consonants are b and d.",
+        "pass": [
+          "thoughts"
+        ],
+        "parent": "Try the example together. In “bud”, u is the vowel. The consonants are b and d.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "words"
+        ],
+        "generated": true,
+        "lesson": "Lesson 2",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%202.",
+        "requires": [
+          "words"
+        ],
+        "sheets": [
+          [
+            [
+              "In “cat”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants c and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “hat”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants h and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “fan”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “pen”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants p and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “bed”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants b and d. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “net”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants n and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “fin”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel i. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “pig”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel i. Consonants p and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “cat”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants c and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “pot”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel o. Consonants p and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “log”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel o. Consonants l and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “pen”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants p and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “sun”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel u. Consonants s and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “cup”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel u. Consonants c and p. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “fin”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel i. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “hat”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants h and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “fan”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “pot”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel o. Consonants p and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “bed”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants b and d. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “net”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants n and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “sun”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel u. Consonants s and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “pig”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel i. Consonants p and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “cat”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants c and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “hat”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants h and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “log”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel o. Consonants l and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “pen”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants p and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “bed”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants b and d. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “cup”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel u. Consonants c and p. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “fin”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel i. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “pig”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel i. Consonants p and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “fan”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel a. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “pot”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel o. Consonants p and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “log”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel o. Consonants l and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ],
+          [
+            [
+              "In “net”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel e. Consonants n and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “sun”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel u. Consonants s and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ],
+            [
+              "In “cup”, name the vowel and both consonants. Say the sounds aloud.",
+              "Vowel u. Consonants c and p. · 1) Identifies the vowel letter. 2) Identifies both consonant letters."
+            ]
+          ]
+        ]
+      },
+      "thoughts": {
+        "title": "Expressing a thought",
+        "example": "“Leaves falling” names a scene. “Leaves fall.” makes a statement.",
+        "pass": [
+          "sentences"
+        ],
+        "parent": "Try the example together. “Leaves falling” names a scene. “Leaves fall.” makes a statement.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "sounds"
+        ],
+        "generated": true,
+        "lesson": "Lesson 3",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%203",
+        "requires": [
+          "sounds"
+        ],
+        "sheets": [
+          [
+            [
+              "Turn “Buds swelling” into a two-word statement. What does it tell us?",
+              "Buds swell. It tells us what buds do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Serpents hissing” into a two-word statement. What does it tell us?",
+              "Serpents hiss. It tells us what serpents do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Frogs leaping” into a two-word statement. What does it tell us?",
+              "Frogs leap. It tells us what frogs do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Leaves falling” into a two-word statement. What does it tell us?",
+              "Leaves fall. It tells us what leaves do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Birds chirping” into a two-word statement. What does it tell us?",
+              "Birds chirp. It tells us what birds do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Lambs playing” into a two-word statement. What does it tell us?",
+              "Lambs play. It tells us what lambs do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Flowers blooming” into a two-word statement. What does it tell us?",
+              "Flowers bloom. It tells us what flowers do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Bees working” into a two-word statement. What does it tell us?",
+              "Bees work. It tells us what bees do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Buds swelling” into a two-word statement. What does it tell us?",
+              "Buds swell. It tells us what buds do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Brooks babbling” into a two-word statement. What does it tell us?",
+              "Brooks babble. It tells us what brooks do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Cows grazing” into a two-word statement. What does it tell us?",
+              "Cows graze. It tells us what cows do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Leaves falling” into a two-word statement. What does it tell us?",
+              "Leaves fall. It tells us what leaves do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Eagles soaring” into a two-word statement. What does it tell us?",
+              "Eagles soar. It tells us what eagles do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Wolves howling” into a two-word statement. What does it tell us?",
+              "Wolves howl. It tells us what wolves do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Flowers blooming” into a two-word statement. What does it tell us?",
+              "Flowers bloom. It tells us what flowers do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Serpents hissing” into a two-word statement. What does it tell us?",
+              "Serpents hiss. It tells us what serpents do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Frogs leaping” into a two-word statement. What does it tell us?",
+              "Frogs leap. It tells us what frogs do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Brooks babbling” into a two-word statement. What does it tell us?",
+              "Brooks babble. It tells us what brooks do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Birds chirping” into a two-word statement. What does it tell us?",
+              "Birds chirp. It tells us what birds do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Lambs playing” into a two-word statement. What does it tell us?",
+              "Lambs play. It tells us what lambs do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Eagles soaring” into a two-word statement. What does it tell us?",
+              "Eagles soar. It tells us what eagles do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Bees working” into a two-word statement. What does it tell us?",
+              "Bees work. It tells us what bees do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Buds swelling” into a two-word statement. What does it tell us?",
+              "Buds swell. It tells us what buds do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Serpents hissing” into a two-word statement. What does it tell us?",
+              "Serpents hiss. It tells us what serpents do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Cows grazing” into a two-word statement. What does it tell us?",
+              "Cows graze. It tells us what cows do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Leaves falling” into a two-word statement. What does it tell us?",
+              "Leaves fall. It tells us what leaves do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Birds chirping” into a two-word statement. What does it tell us?",
+              "Birds chirp. It tells us what birds do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Wolves howling” into a two-word statement. What does it tell us?",
+              "Wolves howl. It tells us what wolves do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Flowers blooming” into a two-word statement. What does it tell us?",
+              "Flowers bloom. It tells us what flowers do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Bees working” into a two-word statement. What does it tell us?",
+              "Bees work. It tells us what bees do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Frogs leaping” into a two-word statement. What does it tell us?",
+              "Frogs leap. It tells us what frogs do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Brooks babbling” into a two-word statement. What does it tell us?",
+              "Brooks babble. It tells us what brooks do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Cows grazing” into a two-word statement. What does it tell us?",
+              "Cows graze. It tells us what cows do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ],
+          [
+            [
+              "Turn “Lambs playing” into a two-word statement. What does it tell us?",
+              "Lambs play. It tells us what lambs do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Eagles soaring” into a two-word statement. What does it tell us?",
+              "Eagles soar. It tells us what eagles do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ],
+            [
+              "Turn “Wolves howling” into a two-word statement. What does it tell us?",
+              "Wolves howl. It tells us what wolves do. · 1) Expresses a complete thought. 2) Explains the action expressed."
+            ]
+          ]
+        ]
+      },
+      "sentences": {
+        "title": "Recognizing sentences",
+        "example": "“Gentle cows” names a group. “Cows graze.” tells what they do.",
+        "pass": [
+          "reviewwords"
+        ],
+        "parent": "Try the example together. “Gentle cows” names a group. “Cows graze.” tells what they do.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "thoughts"
+        ],
+        "generated": true,
+        "lesson": "Lesson 4",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%204.",
+        "requires": [
+          "thoughts"
+        ],
+        "sheets": [
+          [
+            [
+              "Does “Buds swell” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Buds swell. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Hissing serpents” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Serpents hiss. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Frogs leaping” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Frogs leap. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Leaves fall” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Leaves fall. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Chirping birds” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Birds chirp. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Lambs playing” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Lambs play. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Flowers bloom” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Flowers bloom. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Working bees” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Bees work. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Buds swelling” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Buds swell. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Babbling brooks” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Brooks babble. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Cows grazing” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Cows graze. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Leaves fall” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Leaves fall. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Soaring eagles” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Eagles soar. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Wolves howling” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Wolves howl. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Flowers bloom” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Flowers bloom. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Hissing serpents” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Serpents hiss. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Frogs leaping” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Frogs leap. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Brooks babble” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Brooks babble. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Birds chirping” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Birds chirp. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Lambs play” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Lambs play. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Soaring eagles” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Eagles soar. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Bees working” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Bees work. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Buds swell” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Buds swell. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Hissing serpents” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Serpents hiss. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Cows grazing” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Cows graze. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Leaves fall” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Leaves fall. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Chirping birds” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Birds chirp. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Wolves howl” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Wolves howl. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Blooming flowers” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Flowers bloom. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Bees working” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Bees work. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Frogs leap” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Frogs leap. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Babbling brooks” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Brooks babble. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Cows grazing” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Cows graze. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ],
+          [
+            [
+              "Does “Lambs play” make a statement on its own? Explain. Rewrite any fragment.",
+              "Yes. Lambs play. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Soaring eagles” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Eagles soar. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ],
+            [
+              "Does “Wolves howling” make a statement on its own? Explain. Rewrite any fragment.",
+              "No. Wolves howl. · 1) Distinguishes a statement from a phrase. 2) Explains the action or supplies a complete sentence."
+            ]
+          ]
+        ]
+      },
+      "reviewwords": {
+        "title": "From words to statements",
+        "example": "“Bird” names an idea. “Birds sing.” expresses a thought.",
+        "pass": [
+          "analysis"
+        ],
+        "parent": "Try the example together. “Bird” names an idea. “Birds sing.” expresses a thought.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "sentences"
+        ],
+        "generated": true,
+        "lesson": "Lesson 5",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%205.",
+        "requires": [
+          "sentences"
+        ],
+        "sheets": [
+          [
+            [
+              "List the letters of “cat” and identify the vowel.",
+              "c-a-t. Vowel a. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “hat” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “leaping frogs”. Explain what you added or changed.",
+              "Frogs leap. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “pen” and identify the vowel.",
+              "p-e-n. Vowel e. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “bed” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “playing lambs”. Explain what you added or changed.",
+              "Lambs play. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “fin” and identify the vowel.",
+              "f-i-n. Vowel i. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “pig” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “swelling buds”. Explain what you added or changed.",
+              "Buds swell. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “pot” and identify the vowel.",
+              "p-o-t. Vowel o. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “log” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “falling leaves”. Explain what you added or changed.",
+              "Leaves fall. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “sun” and identify the vowel.",
+              "s-u-n. Vowel u. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “cup” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “blooming flowers”. Explain what you added or changed.",
+              "Flowers bloom. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “hat” and identify the vowel.",
+              "h-a-t. Vowel a. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “fan” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “babbling brooks”. Explain what you added or changed.",
+              "Brooks babble. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “bed” and identify the vowel.",
+              "b-e-d. Vowel e. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “net” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “soaring eagles”. Explain what you added or changed.",
+              "Eagles soar. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “pig” and identify the vowel.",
+              "p-i-g. Vowel i. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “cat” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “hissing serpents”. Explain what you added or changed.",
+              "Serpents hiss. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “log” and identify the vowel.",
+              "l-o-g. Vowel o. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “pen” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “chirping birds”. Explain what you added or changed.",
+              "Birds chirp. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “cup” and identify the vowel.",
+              "c-u-p. Vowel u. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “fin” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “working bees”. Explain what you added or changed.",
+              "Bees work. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “fan” and identify the vowel.",
+              "f-a-n. Vowel a. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “pot” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “grazing cows”. Explain what you added or changed.",
+              "Cows graze. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ],
+          [
+            [
+              "List the letters of “net” and identify the vowel.",
+              "n-e-t. Vowel e. · 1) Spells the word. 2) Identifies the vowel."
+            ],
+            [
+              "Explain how the written word “sun” and its spoken form can express one idea.",
+              "Letters and sounds can refer to the same thing. · 1) Distinguishes writing from speech. 2) Links both to one idea."
+            ],
+            [
+              "Make a statement about “howling wolves”. Explain what you added or changed.",
+              "Wolves howl. The action is now asserted. · 1) Supplies a sentence. 2) Explains the new assertion."
+            ]
+          ]
+        ]
+      },
+      "analysis": {
+        "title": "Subject and predicate",
+        "example": "In “Stars twinkle.” the subject is Stars. The predicate tells what they do.",
+        "pass": [
+          "diagram"
+        ],
+        "parent": "Try the example together. In “Stars twinkle.” the subject is Stars. The predicate tells what they do.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "reviewwords"
+        ],
+        "generated": true,
+        "lesson": "Lesson 6",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%206.",
+        "requires": [
+          "reviewwords"
+        ],
+        "sheets": [
+          [
+            [
+              "Identify the subject and predicate of “Magnets attract.” What does each part do?",
+              "“Magnets” names the subject. “attract” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Sailors climb.” What does each part do?",
+              "“Sailors” names the subject. “climb” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Rowdies fight.” What does each part do?",
+              "“Rowdies” names the subject. “fight” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Horses neigh.” What does each part do?",
+              "“Horses” names the subject. “neigh” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Rabbits burrow.” What does each part do?",
+              "“Rabbits” names the subject. “burrow” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Bread nourishes.” What does each part do?",
+              "“Bread” names the subject. “nourishes” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Frogs leap.” What does each part do?",
+              "“Frogs” names the subject. “leap” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Spring advances.” What does each part do?",
+              "“Spring” names the subject. “advances” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Boats capsize.” What does each part do?",
+              "“Boats” names the subject. “capsize” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Cold contracts.” What does each part do?",
+              "“Cold” names the subject. “contracts” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Plants droop.” What does each part do?",
+              "“Plants” names the subject. “droop” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Water flows.” What does each part do?",
+              "“Water” names the subject. “flows” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Sunbeams dance.” What does each part do?",
+              "“Sunbeams” names the subject. “dance” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Books help.” What does each part do?",
+              "“Books” names the subject. “help” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Students learn.” What does each part do?",
+              "“Students” names the subject. “learn” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Heat expands.” What does each part do?",
+              "“Heat” names the subject. “expands” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Clouds float.” What does each part do?",
+              "“Clouds” names the subject. “float” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Horses gallop.” What does each part do?",
+              "“Horses” names the subject. “gallop” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Sunlight gleams.” What does each part do?",
+              "“Sunlight” names the subject. “gleams” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Exercise strengthens.” What does each part do?",
+              "“Exercise” names the subject. “strengthens” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Magnets attract.” What does each part do?",
+              "“Magnets” names the subject. “attract” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Banners wave.” What does each part do?",
+              "“Banners” names the subject. “wave” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Rain falls.” What does each part do?",
+              "“Rain” names the subject. “falls” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Horses neigh.” What does each part do?",
+              "“Horses” names the subject. “neigh” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Grass withers.” What does each part do?",
+              "“Grass” names the subject. “withers” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Time flies.” What does each part do?",
+              "“Time” names the subject. “flies” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Frogs leap.” What does each part do?",
+              "“Frogs” names the subject. “leap” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Sailors climb.” What does each part do?",
+              "“Sailors” names the subject. “climb” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Rowdies fight.” What does each part do?",
+              "“Rowdies” names the subject. “fight” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Cold contracts.” What does each part do?",
+              "“Cold” names the subject. “contracts” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Rabbits burrow.” What does each part do?",
+              "“Rabbits” names the subject. “burrow” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Bread nourishes.” What does each part do?",
+              "“Bread” names the subject. “nourishes” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Sunbeams dance.” What does each part do?",
+              "“Sunbeams” names the subject. “dance” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ],
+          [
+            [
+              "Identify the subject and predicate of “Spring advances.” What does each part do?",
+              "“Spring” names the subject. “advances” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Boats capsize.” What does each part do?",
+              "“Boats” names the subject. “capsize” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ],
+            [
+              "Identify the subject and predicate of “Heat expands.” What does each part do?",
+              "“Heat” names the subject. “expands” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it."
+            ]
+          ]
+        ]
+      },
+      "diagram": {
+        "title": "Diagramming a sentence",
+        "example": "Put the subject on the left. Draw the divider through the baseline.",
+        "pass": [
+          "subjects"
+        ],
+        "parent": "Try the example together. Put the subject on the left. Draw the divider through the baseline.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "analysis"
+        ],
+        "diagram": [
+          "Planets",
+          "revolve"
+        ],
+        "generated": true,
+        "lesson": "Lesson 7",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207.",
+        "requires": [
+          "analysis"
+        ],
+        "sheets": [
+          [
+            [
+              "Draw a sentence diagram for “Waves dash.”",
+              "Waves | dash · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Larks sing.”",
+              "Larks | sing · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Diamonds sparkle.”",
+              "Diamonds | sparkle · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Kings reign.”",
+              "Kings | reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Water ripples.”",
+              "Water | ripples · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Alexander conquered.”",
+              "Alexander | conquered · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Fruit ripens.”",
+              "Fruit | ripens · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Lambs frisk.”",
+              "Lambs | frisk · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Jupiter thunders.”",
+              "Jupiter | thunders · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Stars shine.”",
+              "Stars | shine · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Lions roar.”",
+              "Lions | roar · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Columbus sailed.”",
+              "Columbus | sailed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Steel tarnishes.”",
+              "Steel | tarnishes · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Tigers growl.”",
+              "Tigers | growl · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Grammarians differ.”",
+              "Grammarians | differ · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Insects buzz.”",
+              "Insects | buzz · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Breezes sigh.”",
+              "Breezes | sigh · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Cornwallis surrendered.”",
+              "Cornwallis | surrendered · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Paul preached.”",
+              "Paul | preached · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Carthage fell.”",
+              "Carthage | fell · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Waves dash.”",
+              "Waves | dash · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Poets sing.”",
+              "Poets | sing · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Morning dawns.”",
+              "Morning | dawns · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Kings reign.”",
+              "Kings | reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Nero fiddled.”",
+              "Nero | fiddled · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Showers descended.”",
+              "Showers | descended · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Fruit ripens.”",
+              "Fruit | ripens · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Larks sing.”",
+              "Larks | sing · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Diamonds sparkle.”",
+              "Diamonds | sparkle · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Stars shine.”",
+              "Stars | shine · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Water ripples.”",
+              "Water | ripples · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Alexander conquered.”",
+              "Alexander | conquered · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Steel tarnishes.”",
+              "Steel | tarnishes · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Lambs frisk.”",
+              "Lambs | frisk · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Jupiter thunders.”",
+              "Jupiter | thunders · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Insects buzz.”",
+              "Insects | buzz · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ]
+        ]
+      },
+      "subjects": {
+        "title": "Supplying a subject",
+        "example": "“___ shine.” becomes “Stars shine.” Start with a capital and end with a period.",
+        "pass": [
+          "predicates"
+        ],
+        "parent": "Try the example together. “___ shine.” becomes “Stars shine.” Start with a capital and end with a period.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "diagram"
+        ],
+        "generated": true,
+        "lesson": "Lesson 8",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%208.",
+        "requires": [
+          "diagram"
+        ],
+        "sheets": [
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ swim.”",
+              "Ducks swim. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ walk.”",
+              "People walk. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ expand.”",
+              "Gases expand. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ sinks.”",
+              "Iron sinks. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ snort.”",
+              "Horses snort. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ jump.”",
+              "Rabbits jump. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ hunt.”",
+              "Wolves hunt. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ kick.”",
+              "Donkeys kick. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ hop.”",
+              "Frogs hop. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ skate.”",
+              "Children skate. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ flashes.”",
+              "Lightning flashes. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ bellow.”",
+              "Bulls bellow. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ jingle.”",
+              "Bells jingle. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ flutters.”",
+              "Silk flutters. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ burns.”",
+              "Wood burns. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ decay.”",
+              "Leaves decay. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ paddle.”",
+              "Canoeists paddle. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ evaporates.”",
+              "Water evaporates. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ climb.”",
+              "Monkeys climb. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ toil.”",
+              "Workers toil. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ swim.”",
+              "Ducks swim. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ creep.”",
+              "Vines creep. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ terrifies.”",
+              "Thunder terrifies. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ sinks.”",
+              "Iron sinks. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ run.”",
+              "Runners run. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ rages.”",
+              "Fire rages. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ hunt.”",
+              "Wolves hunt. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ walk.”",
+              "People walk. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ expand.”",
+              "Gases expand. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ skate.”",
+              "Children skate. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ snort.”",
+              "Horses snort. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ jump.”",
+              "Rabbits jump. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ jingle.”",
+              "Bells jingle. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a subject and write the complete sentence. “___ kick.”",
+              "Donkeys kick. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ hop.”",
+              "Frogs hop. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a subject and write the complete sentence. “___ decay.”",
+              "Leaves decay. Accept other sensible completions. · 1) Supplies a matching subject that makes sense. 2) Uses a capital and final period."
+            ]
+          ]
+        ]
+      },
+      "predicates": {
+        "title": "Supplying a predicate",
+        "example": "“Wolves ___.” becomes “Wolves howl.” The verb agrees with the subject.",
+        "pass": [
+          "recap"
+        ],
+        "parent": "Try the example together. “Wolves ___.” becomes “Wolves howl.” The verb agrees with the subject.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "subjects"
+        ],
+        "generated": true,
+        "lesson": "Lesson 9",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%209.",
+        "requires": [
+          "subjects"
+        ],
+        "sheets": [
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Artists ___.”",
+              "Artists paint. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Powder ___.”",
+              "Powder spills. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Gentlemen ___.”",
+              "Gentlemen converse. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Sailors ___.”",
+              "Sailors sail. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Hail ___.”",
+              "Hail falls. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Swine ___.”",
+              "Swine grunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Tides ___.”",
+              "Tides rise. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Foxes ___.”",
+              "Foxes hunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Clouds ___.”",
+              "Clouds drift. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Whales ___.”",
+              "Whales dive. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Water ___.”",
+              "Water flows. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Girls ___.”",
+              "Girls laugh. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Gentlemen ___.”",
+              "Gentlemen converse. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Frost ___.”",
+              "Frost forms. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Fruit ___.”",
+              "Fruit ripens. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Swine ___.”",
+              "Swine grunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Artists ___.”",
+              "Artists paint. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Powder ___.”",
+              "Powder spills. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Clouds ___.”",
+              "Clouds drift. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Sailors ___.”",
+              "Sailors sail. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Hail ___.”",
+              "Hail falls. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Girls ___.”",
+              "Girls laugh. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Tides ___.”",
+              "Tides rise. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Foxes ___.”",
+              "Foxes hunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Fruit ___.”",
+              "Fruit ripens. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Whales ___.”",
+              "Whales dive. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Water ___.”",
+              "Water flows. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Powder ___.”",
+              "Powder spills. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Gentlemen ___.”",
+              "Gentlemen converse. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Frost ___.”",
+              "Frost forms. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Hail ___.”",
+              "Hail falls. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Swine ___.”",
+              "Swine grunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Artists ___.”",
+              "Artists paint. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ],
+          [
+            [
+              "Supply a predicate and write the complete sentence. “Foxes ___.”",
+              "Foxes hunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Clouds ___.”",
+              "Clouds drift. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ],
+            [
+              "Supply a predicate and write the complete sentence. “Sailors ___.”",
+              "Sailors sail. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period."
+            ]
+          ]
+        ]
+      },
+      "recap": {
+        "title": "Building and diagramming",
+        "example": "Check the sense, capital letter and period. Then diagram the sentence.",
+        "pass": [
+          "helpers"
+        ],
+        "parent": "Try the example together. Check the sense, capital letter and period. Then diagram the sentence.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "predicates"
+        ],
+        "diagram": [
+          "Stars",
+          "twinkle"
+        ],
+        "generated": true,
+        "lesson": "Lesson 10",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2010.",
+        "requires": [
+          "predicates"
+        ],
+        "sheets": [
+          [
+            [
+              "Correct “buds swell” and diagram your sentence.",
+              "Buds swell. Diagram: Buds | swell · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “serpents hiss” and diagram your sentence.",
+              "Serpents hiss. Diagram: Serpents | hiss · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “frogs leap” and diagram your sentence.",
+              "Frogs leap. Diagram: Frogs | leap · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “leaves fall” and diagram your sentence.",
+              "Leaves fall. Diagram: Leaves | fall · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “birds chirp” and diagram your sentence.",
+              "Birds chirp. Diagram: Birds | chirp · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “lambs play” and diagram your sentence.",
+              "Lambs play. Diagram: Lambs | play · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “flowers bloom” and diagram your sentence.",
+              "Flowers bloom. Diagram: Flowers | bloom · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “bees work” and diagram your sentence.",
+              "Bees work. Diagram: Bees | work · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “buds swell” and diagram your sentence.",
+              "Buds swell. Diagram: Buds | swell · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “brooks babble” and diagram your sentence.",
+              "Brooks babble. Diagram: Brooks | babble · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “cows graze” and diagram your sentence.",
+              "Cows graze. Diagram: Cows | graze · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “leaves fall” and diagram your sentence.",
+              "Leaves fall. Diagram: Leaves | fall · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “eagles soar” and diagram your sentence.",
+              "Eagles soar. Diagram: Eagles | soar · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “wolves howl” and diagram your sentence.",
+              "Wolves howl. Diagram: Wolves | howl · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “flowers bloom” and diagram your sentence.",
+              "Flowers bloom. Diagram: Flowers | bloom · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “serpents hiss” and diagram your sentence.",
+              "Serpents hiss. Diagram: Serpents | hiss · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “frogs leap” and diagram your sentence.",
+              "Frogs leap. Diagram: Frogs | leap · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “brooks babble” and diagram your sentence.",
+              "Brooks babble. Diagram: Brooks | babble · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “birds chirp” and diagram your sentence.",
+              "Birds chirp. Diagram: Birds | chirp · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “lambs play” and diagram your sentence.",
+              "Lambs play. Diagram: Lambs | play · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “eagles soar” and diagram your sentence.",
+              "Eagles soar. Diagram: Eagles | soar · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “bees work” and diagram your sentence.",
+              "Bees work. Diagram: Bees | work · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “buds swell” and diagram your sentence.",
+              "Buds swell. Diagram: Buds | swell · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “serpents hiss” and diagram your sentence.",
+              "Serpents hiss. Diagram: Serpents | hiss · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “cows graze” and diagram your sentence.",
+              "Cows graze. Diagram: Cows | graze · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “leaves fall” and diagram your sentence.",
+              "Leaves fall. Diagram: Leaves | fall · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “birds chirp” and diagram your sentence.",
+              "Birds chirp. Diagram: Birds | chirp · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “wolves howl” and diagram your sentence.",
+              "Wolves howl. Diagram: Wolves | howl · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “flowers bloom” and diagram your sentence.",
+              "Flowers bloom. Diagram: Flowers | bloom · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “bees work” and diagram your sentence.",
+              "Bees work. Diagram: Bees | work · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “frogs leap” and diagram your sentence.",
+              "Frogs leap. Diagram: Frogs | leap · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “brooks babble” and diagram your sentence.",
+              "Brooks babble. Diagram: Brooks | babble · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “cows graze” and diagram your sentence.",
+              "Cows graze. Diagram: Cows | graze · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ],
+          [
+            [
+              "Correct “lambs play” and diagram your sentence.",
+              "Lambs play. Diagram: Lambs | play · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “eagles soar” and diagram your sentence.",
+              "Eagles soar. Diagram: Eagles | soar · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ],
+            [
+              "Correct “wolves howl” and diagram your sentence.",
+              "Wolves howl. Diagram: Wolves | howl · 1) Uses a capital and a period. 2) Separates subject and predicate correctly."
+            ]
+          ]
+        ]
+      },
+      "helpers": {
+        "title": "Multiword predicates",
+        "example": "Keep all the helping verbs with the main verb on the right.",
+        "pass": [
+          "agreement"
+        ],
+        "parent": "Try the example together. Keep all the helping verbs with the main verb on the right.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "recap"
+        ],
+        "diagram": [
+          "Snow",
+          "is falling"
+        ],
+        "generated": true,
+        "lesson": "Lesson 11",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011.",
+        "requires": [
+          "recap"
+        ],
+        "sheets": [
+          [
+            [
+              "Draw a sentence diagram for “Napoleon was banished.”",
+              "Napoleon | was banished · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Air may be weighed.”",
+              "Air | may be weighed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Storms may abate.”",
+              "Storms | may abate · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Andre was captured.”",
+              "Andre | was captured · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Jehovah shall reign.”",
+              "Jehovah | shall reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Deception may have been practiced.”",
+              "Deception | may have been practiced · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Money is circulated.”",
+              "Money | is circulated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Corn is planted.”",
+              "Corn | is planted · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Esau was hated.”",
+              "Esau | was hated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Columbus was imprisoned.”",
+              "Columbus | was imprisoned · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Grammarians will differ.”",
+              "Grammarians | will differ · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Treason should have been punished.”",
+              "Treason | should have been punished · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Acorns are sprouting.”",
+              "Acorns | are sprouting · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Snow is falling.”",
+              "Snow | is falling · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Bees are humming.”",
+              "Bees | are humming · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Bells are tolled.”",
+              "Bells | are tolled · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Leaves are rustling.”",
+              "Leaves | are rustling · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Sodom might have been spared.”",
+              "Sodom | might have been spared · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Summer has come.”",
+              "Summer | has come · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Children will prattle.”",
+              "Children | will prattle · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Napoleon was banished.”",
+              "Napoleon | was banished · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Sentences may be analyzed.”",
+              "Sentences | may be analyzed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Crickets are chirping.”",
+              "Crickets | are chirping · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Andre was captured.”",
+              "Andre | was captured · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Clouds are reddening.”",
+              "Clouds | are reddening · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Eclipses have been foretold.”",
+              "Eclipses | have been foretold · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Money is circulated.”",
+              "Money | is circulated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Air may be weighed.”",
+              "Air | may be weighed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Storms may abate.”",
+              "Storms | may abate · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Columbus was imprisoned.”",
+              "Columbus | was imprisoned · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Jehovah shall reign.”",
+              "Jehovah | shall reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Deception may have been practiced.”",
+              "Deception | may have been practiced · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Acorns are sprouting.”",
+              "Acorns | are sprouting · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ],
+          [
+            [
+              "Draw a sentence diagram for “Corn is planted.”",
+              "Corn | is planted · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Esau was hated.”",
+              "Esau | was hated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ],
+            [
+              "Draw a sentence diagram for “Bells are tolled.”",
+              "Bells | are tolled · 1) Places the subject left of the divider. 2) Places the complete predicate on the right."
+            ]
+          ]
+        ]
+      },
+      "agreement": {
+        "title": "Choosing helping verbs",
+        "example": "One sparrow is singing. Two sparrows are singing.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Try the example together. One sparrow is singing. Two sparrows are singing.",
+        "surface": "blank",
+        "direction": "Write or diagram each answer as requested.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "helpers"
+        ],
+        "generated": true,
+        "lesson": "Lesson 12",
+        "url": "https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2012.",
+        "requires": [
+          "helpers"
+        ],
+        "sheets": [
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One sparrow ___ singing.”",
+              "One sparrow is singing. Predicate: is singing. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two children ___ reading.”",
+              "Two children are reading. Predicate: are reading. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One mouse ___ hiding.”",
+              "One mouse is hiding. Predicate: is hiding. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One comet ___ seen.”",
+              "One comet is seen. Predicate: is seen. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two geese ___ flying.”",
+              "Two geese are flying. Predicate: are flying. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One turban ___ worn.”",
+              "One turban has been worn. Predicate: has been worn. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two carpets ___ woven.”",
+              "Two carpets are woven. Predicate: are woven. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One box ___ packed.”",
+              "One box has been packed. Predicate: has been packed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two sparrows ___ singing.”",
+              "Two sparrows are singing. Predicate: are singing. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two towels ___ washed.”",
+              "Two towels are washed. Predicate: are washed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One bell ___ rung.”",
+              "One bell has been rung. Predicate: has been rung. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two comets ___ seen.”",
+              "Two comets have been seen. Predicate: have been seen. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One apple ___ picked.”",
+              "One apple is picked. Predicate: is picked. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two leaves ___ falling.”",
+              "Two leaves are falling. Predicate: are falling. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One carpet ___ woven.”",
+              "One carpet has been woven. Predicate: has been woven. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One child ___ reading.”",
+              "One child is reading. Predicate: is reading. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two mice ___ hiding.”",
+              "Two mice are hiding. Predicate: are hiding. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One towel ___ washed.”",
+              "One towel has been washed. Predicate: has been washed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two geese ___ flying.”",
+              "Two geese are flying. Predicate: are flying. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One turban ___ worn.”",
+              "One turban has been worn. Predicate: has been worn. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two apples ___ picked.”",
+              "Two apples have been picked. Predicate: have been picked. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two boxes ___ packed.”",
+              "Two boxes are packed. Predicate: are packed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One sparrow ___ singing.”",
+              "One sparrow is singing. Predicate: is singing. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two children ___ reading.”",
+              "Two children are reading. Predicate: are reading. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One bell ___ rung.”",
+              "One bell is rung. Predicate: is rung. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two comets ___ seen.”",
+              "Two comets have been seen. Predicate: have been seen. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One goose ___ flying.”",
+              "One goose is flying. Predicate: is flying. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “One leaf ___ falling.”",
+              "One leaf is falling. Predicate: is falling. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two carpets ___ woven.”",
+              "Two carpets have been woven. Predicate: have been woven. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One box ___ packed.”",
+              "One box has been packed. Predicate: has been packed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two mice ___ hiding.”",
+              "Two mice are hiding. Predicate: are hiding. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One towel ___ washed.”",
+              "One towel has been washed. Predicate: has been washed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two bells ___ rung.”",
+              "Two bells have been rung. Predicate: have been rung. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ],
+          [
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two turbans ___ worn.”",
+              "Two turbans are worn. Predicate: are worn. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One apple ___ picked.”",
+              "One apple has been picked. Predicate: has been picked. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ],
+            [
+              "Choose “is” or “are”. Write the sentence and underline its full predicate. “Two leaves ___ falling.”",
+              "Two leaves are falling. Predicate: are falling. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Graded Lessons in English",
+    "subject": "Language Arts",
+    "id": "grammar",
+    "level": "Grammar",
+    "title": "Grammar and sentence analysis"
+  },
+  "integration": {
+    "entry": "accumulation",
+    "guidance": {
+      "completion": "You completed integration.",
+      "teacher": "Check the result by differentiating. Look for the constant of integration in indefinite integrals.",
+      "parent": "Integration",
+      "goal": "Recover a family of functions from a rate of change.",
+      "activity": "What two different functions have derivative 2x?",
+      "hint": "Try x² and x² + 7. A constant disappears when you differentiate."
+    },
+    "required": [
+      "accumulation",
+      "reverse",
+      "areas",
+      "parts",
+      "solutions"
+    ],
+    "version": 1,
+    "credit": "Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "accumulation": {
+        "title": "From sums to integrals",
+        "example": "Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.",
+        "pass": [
+          "reverse"
+        ],
+        "parent": "Try the example together. Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Chapter 17",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII",
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Sum 4 + 2 + 2/2 + 2/4 + … if each term halves forever.",
+              "8. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 4x. Check by differentiating.",
+              "For example, 2x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 4x + 4, find all possible y.",
+              "2x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 6 + 3 + 3/2 + 3/4 + … if each term halves forever.",
+              "12. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 6x. Check by differentiating.",
+              "For example, 3x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 6x + 5, find all possible y.",
+              "3x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 8 + 4 + 4/2 + 4/4 + … if each term halves forever.",
+              "16. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 8x. Check by differentiating.",
+              "For example, 4x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 8x + 2, find all possible y.",
+              "4x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 10 + 5 + 5/2 + 5/4 + … if each term halves forever.",
+              "20. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 10x. Check by differentiating.",
+              "For example, 5x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 10x + 3, find all possible y.",
+              "5x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 12 + 6 + 6/2 + 6/4 + … if each term halves forever.",
+              "24. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 12x. Check by differentiating.",
+              "For example, 6x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 12x + 4, find all possible y.",
+              "6x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 14 + 7 + 7/2 + 7/4 + … if each term halves forever.",
+              "28. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 14x. Check by differentiating.",
+              "For example, 7x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 14x + 5, find all possible y.",
+              "7x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 16 + 8 + 8/2 + 8/4 + … if each term halves forever.",
+              "32. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 16x. Check by differentiating.",
+              "For example, 8x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 16x + 2, find all possible y.",
+              "8x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 18 + 9 + 9/2 + 9/4 + … if each term halves forever.",
+              "36. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 18x. Check by differentiating.",
+              "For example, 9x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 18x + 3, find all possible y.",
+              "9x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 20 + 10 + 10/2 + 10/4 + … if each term halves forever.",
+              "40. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 20x. Check by differentiating.",
+              "For example, 10x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 20x + 4, find all possible y.",
+              "10x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 22 + 11 + 11/2 + 11/4 + … if each term halves forever.",
+              "44. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 22x. Check by differentiating.",
+              "For example, 11x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 22x + 5, find all possible y.",
+              "11x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 24 + 12 + 12/2 + 12/4 + … if each term halves forever.",
+              "48. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 24x. Check by differentiating.",
+              "For example, 12x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 24x + 2, find all possible y.",
+              "12x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 26 + 13 + 13/2 + 13/4 + … if each term halves forever.",
+              "52. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 26x. Check by differentiating.",
+              "For example, 13x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 26x + 3, find all possible y.",
+              "13x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ]
+        ]
+      },
+      "reverse": {
+        "title": "Reversing differentiation",
+        "example": "∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.",
+        "pass": [
+          "areas"
+        ],
+        "parent": "Try the example together. ∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "accumulation"
+        ],
+        "generated": true,
+        "lesson": "Chapter 18",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII",
+        "requires": [
+          "accumulation"
+        ],
+        "sheets": [
+          [
+            [
+              "Find ∫ 8x³ dx.",
+              "2x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (8/x⁵) dx for x > 0.",
+              "−2/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 4x + 4 and F(1) = 9.",
+              "F(x) = 2x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 15x⁴ dx.",
+              "3x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (15/x⁶) dx for x > 0.",
+              "−3/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 6x + 5 and F(1) = 11.",
+              "F(x) = 3x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 8x dx.",
+              "4x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (8/x³) dx for x > 0.",
+              "−4/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 8x + 2 and F(1) = 9.",
+              "F(x) = 4x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 15x² dx.",
+              "5x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (15/x⁴) dx for x > 0.",
+              "−5/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 10x + 3 and F(1) = 11.",
+              "F(x) = 5x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 24x³ dx.",
+              "6x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (24/x⁵) dx for x > 0.",
+              "−6/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 12x + 4 and F(1) = 13.",
+              "F(x) = 6x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 35x⁴ dx.",
+              "7x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (35/x⁶) dx for x > 0.",
+              "−7/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 14x + 5 and F(1) = 15.",
+              "F(x) = 7x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 16x dx.",
+              "8x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (16/x³) dx for x > 0.",
+              "−8/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 16x + 2 and F(1) = 13.",
+              "F(x) = 8x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 27x² dx.",
+              "9x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (27/x⁴) dx for x > 0.",
+              "−9/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 18x + 3 and F(1) = 15.",
+              "F(x) = 9x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 40x³ dx.",
+              "10x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (40/x⁵) dx for x > 0.",
+              "−10/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 20x + 4 and F(1) = 17.",
+              "F(x) = 10x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 55x⁴ dx.",
+              "11x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (55/x⁶) dx for x > 0.",
+              "−11/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 22x + 5 and F(1) = 19.",
+              "F(x) = 11x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 24x dx.",
+              "12x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (24/x³) dx for x > 0.",
+              "−12/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 24x + 2 and F(1) = 17.",
+              "F(x) = 12x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 39x² dx.",
+              "13x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (39/x⁴) dx for x > 0.",
+              "−13/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 26x + 3 and F(1) = 19.",
+              "F(x) = 13x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ]
+        ]
+      },
+      "areas": {
+        "title": "Finding areas by integration",
+        "example": "Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.",
+        "pass": [
+          "parts"
+        ],
+        "parent": "Try the example together. Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "reverse"
+        ],
+        "generated": true,
+        "lesson": "Chapter 19",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX",
+        "requires": [
+          "reverse"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the area under y = 4x from x = 0 to x = 4.",
+              "32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 6x² from x = 1 to x = 4.",
+              "126. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 4x + 4 and y = 2x on 0 ≤ x ≤ 2.",
+              "12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 6x from x = 0 to x = 5.",
+              "75 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 9x² from x = 1 to x = 5.",
+              "372. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 6x + 5 and y = 3x on 0 ≤ x ≤ 2.",
+              "16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 8x from x = 0 to x = 2.",
+              "16 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 12x² from x = 1 to x = 2.",
+              "28. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 8x + 2 and y = 4x on 0 ≤ x ≤ 2.",
+              "12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 10x from x = 0 to x = 3.",
+              "45 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 15x² from x = 1 to x = 3.",
+              "130. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 10x + 3 and y = 5x on 0 ≤ x ≤ 2.",
+              "16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 12x from x = 0 to x = 4.",
+              "96 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 18x² from x = 1 to x = 4.",
+              "378. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 12x + 4 and y = 6x on 0 ≤ x ≤ 2.",
+              "20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 14x from x = 0 to x = 5.",
+              "175 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 21x² from x = 1 to x = 5.",
+              "868. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 14x + 5 and y = 7x on 0 ≤ x ≤ 2.",
+              "24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 16x from x = 0 to x = 2.",
+              "32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 24x² from x = 1 to x = 2.",
+              "56. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 16x + 2 and y = 8x on 0 ≤ x ≤ 2.",
+              "20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 18x from x = 0 to x = 3.",
+              "81 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 27x² from x = 1 to x = 3.",
+              "234. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 18x + 3 and y = 9x on 0 ≤ x ≤ 2.",
+              "24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 20x from x = 0 to x = 4.",
+              "160 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 30x² from x = 1 to x = 4.",
+              "630. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 20x + 4 and y = 10x on 0 ≤ x ≤ 2.",
+              "28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 22x from x = 0 to x = 5.",
+              "275 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 33x² from x = 1 to x = 5.",
+              "1364. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 22x + 5 and y = 11x on 0 ≤ x ≤ 2.",
+              "32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 24x from x = 0 to x = 2.",
+              "48 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 36x² from x = 1 to x = 2.",
+              "84. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 24x + 2 and y = 12x on 0 ≤ x ≤ 2.",
+              "28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 26x from x = 0 to x = 3.",
+              "117 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 39x² from x = 1 to x = 3.",
+              "338. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 26x + 3 and y = 13x on 0 ≤ x ≤ 2.",
+              "32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ]
+        ]
+      },
+      "parts": {
+        "title": "Integration by parts",
+        "example": "Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.",
+        "pass": [
+          "solutions"
+        ],
+        "parent": "Try the example together. Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "areas"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "requires": [
+          "areas"
+        ],
+        "sheets": [
+          [
+            [
+              "Use integration by parts to find ∫ 2x sin x dx.",
+              "2(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 2x ln x dx for x > 0.",
+              "2x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 2x eˣ dx. Check by differentiating.",
+              "2(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 3x sin x dx.",
+              "3(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 3x ln x dx for x > 0.",
+              "3x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 3x eˣ dx. Check by differentiating.",
+              "3(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 4x sin x dx.",
+              "4(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 4x ln x dx for x > 0.",
+              "4x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 4x eˣ dx. Check by differentiating.",
+              "4(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 5x sin x dx.",
+              "5(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 5x ln x dx for x > 0.",
+              "5x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 5x eˣ dx. Check by differentiating.",
+              "5(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 6x sin x dx.",
+              "6(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 6x ln x dx for x > 0.",
+              "6x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 6x eˣ dx. Check by differentiating.",
+              "6(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 7x sin x dx.",
+              "7(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 7x ln x dx for x > 0.",
+              "7x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 7x eˣ dx. Check by differentiating.",
+              "7(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 8x sin x dx.",
+              "8(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 8x ln x dx for x > 0.",
+              "8x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 8x eˣ dx. Check by differentiating.",
+              "8(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 9x sin x dx.",
+              "9(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 9x ln x dx for x > 0.",
+              "9x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 9x eˣ dx. Check by differentiating.",
+              "9(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 10x sin x dx.",
+              "10(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 10x ln x dx for x > 0.",
+              "10x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 10x eˣ dx. Check by differentiating.",
+              "10(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 11x sin x dx.",
+              "11(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 11x ln x dx for x > 0.",
+              "11x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 11x eˣ dx. Check by differentiating.",
+              "11(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 12x sin x dx.",
+              "12(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 12x ln x dx for x > 0.",
+              "12x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 12x eˣ dx. Check by differentiating.",
+              "12(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 13x sin x dx.",
+              "13(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 13x ln x dx for x > 0.",
+              "13x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 13x eˣ dx. Check by differentiating.",
+              "13(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ]
+        ]
+      },
+      "solutions": {
+        "title": "Solving differential equations",
+        "example": "If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Try the example together. If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "parts"
+        ],
+        "generated": true,
+        "lesson": "Chapter 21",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI",
+        "requires": [
+          "parts"
+        ],
+        "sheets": [
+          [
+            [
+              "Check whether y = 2 exp(−4x) solves y′ + 4y = 0.",
+              "Yes, y′ = −8 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −2y with y(0) = 4.",
+              "y = 4 exp(−2x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 200 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
+              "200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 3 exp(−5x) solves y′ + 5y = 0.",
+              "Yes, y′ = −15 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −3y with y(0) = 5.",
+              "y = 5 exp(−3x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 300 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
+              "300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 4 exp(−2x) solves y′ + 2y = 0.",
+              "Yes, y′ = −8 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −4y with y(0) = 2.",
+              "y = 2 exp(−4x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 400 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
+              "400e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 5 exp(−3x) solves y′ + 3y = 0.",
+              "Yes, y′ = −15 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −5y with y(0) = 3.",
+              "y = 3 exp(−5x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 500 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
+              "500e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 6 exp(−4x) solves y′ + 4y = 0.",
+              "Yes, y′ = −24 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −6y with y(0) = 4.",
+              "y = 4 exp(−6x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 600 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
+              "600e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 7 exp(−5x) solves y′ + 5y = 0.",
+              "Yes, y′ = −35 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −7y with y(0) = 5.",
+              "y = 5 exp(−7x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 700 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
+              "700e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 8 exp(−2x) solves y′ + 2y = 0.",
+              "Yes, y′ = −16 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −8y with y(0) = 2.",
+              "y = 2 exp(−8x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 800 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
+              "800e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 9 exp(−3x) solves y′ + 3y = 0.",
+              "Yes, y′ = −27 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −9y with y(0) = 3.",
+              "y = 3 exp(−9x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 900 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
+              "900e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 10 exp(−4x) solves y′ + 4y = 0.",
+              "Yes, y′ = −40 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −10y with y(0) = 4.",
+              "y = 4 exp(−10x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1000 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
+              "1000e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 11 exp(−5x) solves y′ + 5y = 0.",
+              "Yes, y′ = −55 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −11y with y(0) = 5.",
+              "y = 5 exp(−11x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1100 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
+              "1100e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 12 exp(−2x) solves y′ + 2y = 0.",
+              "Yes, y′ = −24 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −12y with y(0) = 2.",
+              "y = 2 exp(−12x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1200 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
+              "1200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 13 exp(−3x) solves y′ + 3y = 0.",
+              "Yes, y′ = −39 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −13y with y(0) = 3.",
+              "y = 3 exp(−13x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1300 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
+              "1300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Calculus Made Easy",
+    "subject": "Math",
+    "id": "integration",
+    "level": "Calculus",
+    "title": "Integration"
   }
 };
 const compiled = typeof document === 'undefined' ? equationBook : practiceBooks[document.currentScript?.dataset.course] || equationBook;

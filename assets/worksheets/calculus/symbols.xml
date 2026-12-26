@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="symbols">
+  <w:title>Small changes and sums</w:title>
+  <w:example>At 3 L/s, each short interval dt contributes 3 dt litres.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. At 3 L/s, each short interval dt contributes 3 dt litres.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 1" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I" />
+  <w:gate competency="calculus" level="symbols" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 2 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="3 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 3 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 8 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 2 L/min. Explain ∫ 2 dt from t = 0 to t = 4 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 3 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="4 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 4 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 15 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 3 L/min. Explain ∫ 3 dt from t = 0 to t = 5 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 4 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="5 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 5 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 8 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 4 L/min. Explain ∫ 4 dt from t = 0 to t = 2 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 5 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="6 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 6 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 15 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 5 L/min. Explain ∫ 5 dt from t = 0 to t = 3 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 6 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="7 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 7 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 24 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 6 L/min. Explain ∫ 6 dt from t = 0 to t = 4 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 7 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="8 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 8 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 35 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 7 L/min. Explain ∫ 7 dt from t = 0 to t = 5 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 8 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="9 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 9 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 16 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 8 L/min. Explain ∫ 8 dt from t = 0 to t = 2 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 9 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="10 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 10 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 27 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 9 L/min. Explain ∫ 9 dt from t = 0 to t = 3 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 10 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="11 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 11 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 40 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 10 L/min. Explain ∫ 10 dt from t = 0 to t = 4 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 11 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="12 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 12 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 55 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 11 L/min. Explain ∫ 11 dt from t = 0 to t = 5 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 12 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="13 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 13 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 24 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 12 L/min. Explain ∫ 12 dt from t = 0 to t = 2 and evaluate it.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13 dt metres. · 1) Multiplies speed by time. 2) Uses distance units.">At 13 m/s, what distance does a cart cover in dt seconds?</w:item>
+      <w:item id="2" answer="14 dx cm². · 1) Multiplies dimensions. 2) Uses square units.">A strip is 14 cm tall and dx cm wide. Give its area.</w:item>
+      <w:item id="3" answer="Total water delivered, 39 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration.">Water flows at 13 L/min. Explain ∫ 13 dt from t = 0 to t = 3 and evaluate it.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

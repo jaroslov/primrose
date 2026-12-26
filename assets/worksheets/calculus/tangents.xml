@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tangents">
+  <w:title>Tangent and normal lines</w:title>
+  <w:example>At x = 2 on y = x², the point is (2, 4) and the slope is 4. The tangent is y − 4 = 4(x − 2).</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. At x = 2 on y = x², the point is (2, 4) and the slope is 4. The tangent is y − 4 = 4(x − 2).</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 10" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X" />
+  <w:gate competency="calculus" level="tangents" after="chain" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="y − 4 = 4(x − 2). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 2.</w:item>
+      <w:item id="2" answer="y − 2 = −(x − 1)/4. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 2x² at x = 1.</w:item>
+      <w:item id="3" answer="(2, 6). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 2 is the tangent parallel to y = 4x?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="y − 9 = 6(x − 3). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 3.</w:item>
+      <w:item id="2" answer="y − 3 = −(x − 1)/6. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 3x² at x = 1.</w:item>
+      <w:item id="3" answer="(3, 16). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 7 is the tangent parallel to y = 6x?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="y − 16 = 8(x − 4). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 4.</w:item>
+      <w:item id="2" answer="y − 4 = −(x − 1)/8. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 4x² at x = 1.</w:item>
+      <w:item id="3" answer="(4, 21). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 5 is the tangent parallel to y = 8x?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="y − 25 = 10(x − 5). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 5.</w:item>
+      <w:item id="2" answer="y − 5 = −(x − 1)/10. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 5x² at x = 1.</w:item>
+      <w:item id="3" answer="(5, 28). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 3 is the tangent parallel to y = 10x?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="y − 36 = 12(x − 6). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 6.</w:item>
+      <w:item id="2" answer="y − 6 = −(x − 1)/12. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 6x² at x = 1.</w:item>
+      <w:item id="3" answer="(6, 44). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 8 is the tangent parallel to y = 12x?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="y − 49 = 14(x − 7). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 7.</w:item>
+      <w:item id="2" answer="y − 7 = −(x − 1)/14. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 7x² at x = 1.</w:item>
+      <w:item id="3" answer="(7, 55). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 6 is the tangent parallel to y = 14x?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="y − 64 = 16(x − 8). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 8.</w:item>
+      <w:item id="2" answer="y − 8 = −(x − 1)/16. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 8x² at x = 1.</w:item>
+      <w:item id="3" answer="(8, 68). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 4 is the tangent parallel to y = 16x?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="y − 81 = 18(x − 9). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 9.</w:item>
+      <w:item id="2" answer="y − 9 = −(x − 1)/18. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 9x² at x = 1.</w:item>
+      <w:item id="3" answer="(9, 83). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 2 is the tangent parallel to y = 18x?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="y − 100 = 20(x − 10). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 10.</w:item>
+      <w:item id="2" answer="y − 10 = −(x − 1)/20. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 10x² at x = 1.</w:item>
+      <w:item id="3" answer="(10, 107). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 7 is the tangent parallel to y = 20x?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="y − 121 = 22(x − 11). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 11.</w:item>
+      <w:item id="2" answer="y − 11 = −(x − 1)/22. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 11x² at x = 1.</w:item>
+      <w:item id="3" answer="(11, 126). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 5 is the tangent parallel to y = 22x?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="y − 144 = 24(x − 12). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 12.</w:item>
+      <w:item id="2" answer="y − 12 = −(x − 1)/24. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 12x² at x = 1.</w:item>
+      <w:item id="3" answer="(12, 147). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 3 is the tangent parallel to y = 24x?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="y − 169 = 26(x − 13). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 13.</w:item>
+      <w:item id="2" answer="y − 13 = −(x − 1)/26. · 1) Uses negative reciprocal slope. 2) Passes through the point.">Find the normal to y = 13x² at x = 1.</w:item>
+      <w:item id="3" answer="(13, 177). · 1) Equates slopes. 2) Finds both coordinates.">Where on y = x² + 8 is the tangent parallel to y = 26x?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

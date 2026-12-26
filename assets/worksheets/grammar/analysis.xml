@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="analysis">
+  <w:title>Subject and predicate</w:title>
+  <w:example>In “Stars twinkle.” the subject is Stars. The predicate tells what they do.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. In “Stars twinkle.” the subject is Stars. The predicate tells what they do.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 6" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%206." />
+  <w:gate competency="grammar" level="analysis" after="reviewwords" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="“Magnets” names the subject. “attract” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Magnets attract.” What does each part do?</w:item>
+      <w:item id="2" answer="“Sailors” names the subject. “climb” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Sailors climb.” What does each part do?</w:item>
+      <w:item id="3" answer="“Rowdies” names the subject. “fight” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Rowdies fight.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="“Horses” names the subject. “neigh” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Horses neigh.” What does each part do?</w:item>
+      <w:item id="2" answer="“Rabbits” names the subject. “burrow” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Rabbits burrow.” What does each part do?</w:item>
+      <w:item id="3" answer="“Bread” names the subject. “nourishes” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Bread nourishes.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="“Frogs” names the subject. “leap” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Frogs leap.” What does each part do?</w:item>
+      <w:item id="2" answer="“Spring” names the subject. “advances” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Spring advances.” What does each part do?</w:item>
+      <w:item id="3" answer="“Boats” names the subject. “capsize” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Boats capsize.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="“Cold” names the subject. “contracts” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Cold contracts.” What does each part do?</w:item>
+      <w:item id="2" answer="“Plants” names the subject. “droop” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Plants droop.” What does each part do?</w:item>
+      <w:item id="3" answer="“Water” names the subject. “flows” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Water flows.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="“Sunbeams” names the subject. “dance” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Sunbeams dance.” What does each part do?</w:item>
+      <w:item id="2" answer="“Books” names the subject. “help” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Books help.” What does each part do?</w:item>
+      <w:item id="3" answer="“Students” names the subject. “learn” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Students learn.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="“Heat” names the subject. “expands” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Heat expands.” What does each part do?</w:item>
+      <w:item id="2" answer="“Clouds” names the subject. “float” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Clouds float.” What does each part do?</w:item>
+      <w:item id="3" answer="“Horses” names the subject. “gallop” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Horses gallop.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="“Sunlight” names the subject. “gleams” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Sunlight gleams.” What does each part do?</w:item>
+      <w:item id="2" answer="“Exercise” names the subject. “strengthens” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Exercise strengthens.” What does each part do?</w:item>
+      <w:item id="3" answer="“Magnets” names the subject. “attract” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Magnets attract.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="“Banners” names the subject. “wave” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Banners wave.” What does each part do?</w:item>
+      <w:item id="2" answer="“Rain” names the subject. “falls” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Rain falls.” What does each part do?</w:item>
+      <w:item id="3" answer="“Horses” names the subject. “neigh” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Horses neigh.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="“Grass” names the subject. “withers” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Grass withers.” What does each part do?</w:item>
+      <w:item id="2" answer="“Time” names the subject. “flies” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Time flies.” What does each part do?</w:item>
+      <w:item id="3" answer="“Frogs” names the subject. “leap” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Frogs leap.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="“Sailors” names the subject. “climb” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Sailors climb.” What does each part do?</w:item>
+      <w:item id="2" answer="“Rowdies” names the subject. “fight” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Rowdies fight.” What does each part do?</w:item>
+      <w:item id="3" answer="“Cold” names the subject. “contracts” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Cold contracts.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="“Rabbits” names the subject. “burrow” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Rabbits burrow.” What does each part do?</w:item>
+      <w:item id="2" answer="“Bread” names the subject. “nourishes” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Bread nourishes.” What does each part do?</w:item>
+      <w:item id="3" answer="“Sunbeams” names the subject. “dance” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Sunbeams dance.” What does each part do?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="“Spring” names the subject. “advances” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Spring advances.” What does each part do?</w:item>
+      <w:item id="2" answer="“Boats” names the subject. “capsize” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Boats capsize.” What does each part do?</w:item>
+      <w:item id="3" answer="“Heat” names the subject. “expands” tells what the subject does. · 1) Identifies what the sentence is about. 2) Identifies what is said about it.">Identify the subject and predicate of “Heat expands.” What does each part do?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

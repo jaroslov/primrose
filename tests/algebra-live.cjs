@@ -36,7 +36,7 @@ const url=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
    await p.waitForSelector('#report details img.source');
  }
  await p.goto(url+'/map.html');
- const courses=await p.evaluate(()=>Object.entries(practiceBooks).filter(([,b])=>['Geometry','Algebra 2','Algebra 1','Grade 8','Grade 7','Grade 6'].includes(b.level)).map(([id,b])=>[id,Object.keys(b.rooms),b.level]));
+ const courses=await p.evaluate(()=>Object.entries(practiceBooks).filter(([,b])=>['Calculus','Grammar','Geometry','Algebra 2','Algebra 1','Grade 8','Grade 7','Grade 6'].includes(b.level)).map(([id,b])=>[id,Object.keys(b.rooms),b.level]));
  let total=0;
  for(const [course,keys,level] of courses){
    await open(course);
@@ -56,7 +56,7 @@ const url=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
    await p.waitForFunction(()=>current?.room==='done');
    assert.deepEqual(await p.evaluate(()=>current.passed),keys);
  }
- assert.equal(total,310);assert.deepEqual(errors,[]);
+ assert.equal(total,343);assert.deepEqual(errors,[]);
  console.log(total,'graded rooms, retries, completion and legacy replay passed');
  }finally{await browser.close()}
 })();

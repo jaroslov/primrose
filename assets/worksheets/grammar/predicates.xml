@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="predicates">
+  <w:title>Supplying a predicate</w:title>
+  <w:example>“Wolves ___.” becomes “Wolves howl.” The verb agrees with the subject.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. “Wolves ___.” becomes “Wolves howl.” The verb agrees with the subject.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 9" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%209." />
+  <w:gate competency="grammar" level="predicates" after="subjects" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Artists paint. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Artists ___.”</w:item>
+      <w:item id="2" answer="Powder spills. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Powder ___.”</w:item>
+      <w:item id="3" answer="Gentlemen converse. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Gentlemen ___.”</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Sailors sail. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Sailors ___.”</w:item>
+      <w:item id="2" answer="Hail falls. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Hail ___.”</w:item>
+      <w:item id="3" answer="Swine grunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Swine ___.”</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Tides rise. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Tides ___.”</w:item>
+      <w:item id="2" answer="Foxes hunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Foxes ___.”</w:item>
+      <w:item id="3" answer="Clouds drift. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Clouds ___.”</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Whales dive. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Whales ___.”</w:item>
+      <w:item id="2" answer="Water flows. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Water ___.”</w:item>
+      <w:item id="3" answer="Girls laugh. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Girls ___.”</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Gentlemen converse. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Gentlemen ___.”</w:item>
+      <w:item id="2" answer="Frost forms. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Frost ___.”</w:item>
+      <w:item id="3" answer="Fruit ripens. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Fruit ___.”</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Swine grunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Swine ___.”</w:item>
+      <w:item id="2" answer="Artists paint. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Artists ___.”</w:item>
+      <w:item id="3" answer="Powder spills. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Powder ___.”</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Clouds drift. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Clouds ___.”</w:item>
+      <w:item id="2" answer="Sailors sail. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Sailors ___.”</w:item>
+      <w:item id="3" answer="Hail falls. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Hail ___.”</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Girls laugh. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Girls ___.”</w:item>
+      <w:item id="2" answer="Tides rise. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Tides ___.”</w:item>
+      <w:item id="3" answer="Foxes hunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Foxes ___.”</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Fruit ripens. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Fruit ___.”</w:item>
+      <w:item id="2" answer="Whales dive. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Whales ___.”</w:item>
+      <w:item id="3" answer="Water flows. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Water ___.”</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Powder spills. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Powder ___.”</w:item>
+      <w:item id="2" answer="Gentlemen converse. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Gentlemen ___.”</w:item>
+      <w:item id="3" answer="Frost forms. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Frost ___.”</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Hail falls. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Hail ___.”</w:item>
+      <w:item id="2" answer="Swine grunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Swine ___.”</w:item>
+      <w:item id="3" answer="Artists paint. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Artists ___.”</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Foxes hunt. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Foxes ___.”</w:item>
+      <w:item id="2" answer="Clouds drift. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Clouds ___.”</w:item>
+      <w:item id="3" answer="Sailors sail. Accept other sensible completions. · 1) Supplies a matching predicate that makes sense. 2) Uses a capital and final period.">Supply a predicate and write the complete sentence. “Sailors ___.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

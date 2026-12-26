@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="successive">
+  <w:title>Successive derivatives</w:title>
+  <w:example>Differentiate x³ once to get 3x², twice to get 6x, and three times to get 6.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Differentiate x³ once to get 3x², twice to get 6x, and three times to get 6.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 7" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII" />
+  <w:gate competency="calculus" level="successive" after="products" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="6x² − 2, then 12x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 2x³ − 2x.</w:item>
+      <w:item id="2" answer="48x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 2x⁴ + 1x².</w:item>
+      <w:item id="3" answer="4. · 1) Finds −2/x² first. 2) Gets positive second derivative at 1.">If y = 2/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="9x² − 7, then 18x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 3x³ − 7x.</w:item>
+      <w:item id="2" answer="72x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 3x⁴ + 4x².</w:item>
+      <w:item id="3" answer="6. · 1) Finds −3/x² first. 2) Gets positive second derivative at 1.">If y = 3/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="12x² − 5, then 24x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 4x³ − 5x.</w:item>
+      <w:item id="2" answer="96x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 4x⁴ + 2x².</w:item>
+      <w:item id="3" answer="8. · 1) Finds −4/x² first. 2) Gets positive second derivative at 1.">If y = 4/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="15x² − 3, then 30x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 5x³ − 3x.</w:item>
+      <w:item id="2" answer="120x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 5x⁴ + 5x².</w:item>
+      <w:item id="3" answer="10. · 1) Finds −5/x² first. 2) Gets positive second derivative at 1.">If y = 5/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="18x² − 8, then 36x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 6x³ − 8x.</w:item>
+      <w:item id="2" answer="144x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 6x⁴ + 3x².</w:item>
+      <w:item id="3" answer="12. · 1) Finds −6/x² first. 2) Gets positive second derivative at 1.">If y = 6/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="21x² − 6, then 42x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 7x³ − 6x.</w:item>
+      <w:item id="2" answer="168x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 7x⁴ + 1x².</w:item>
+      <w:item id="3" answer="14. · 1) Finds −7/x² first. 2) Gets positive second derivative at 1.">If y = 7/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="24x² − 4, then 48x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 8x³ − 4x.</w:item>
+      <w:item id="2" answer="192x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 8x⁴ + 4x².</w:item>
+      <w:item id="3" answer="16. · 1) Finds −8/x² first. 2) Gets positive second derivative at 1.">If y = 8/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="27x² − 2, then 54x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 9x³ − 2x.</w:item>
+      <w:item id="2" answer="216x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 9x⁴ + 2x².</w:item>
+      <w:item id="3" answer="18. · 1) Finds −9/x² first. 2) Gets positive second derivative at 1.">If y = 9/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="30x² − 7, then 60x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 10x³ − 7x.</w:item>
+      <w:item id="2" answer="240x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 10x⁴ + 5x².</w:item>
+      <w:item id="3" answer="20. · 1) Finds −10/x² first. 2) Gets positive second derivative at 1.">If y = 10/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="33x² − 5, then 66x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 11x³ − 5x.</w:item>
+      <w:item id="2" answer="264x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 11x⁴ + 3x².</w:item>
+      <w:item id="3" answer="22. · 1) Finds −11/x² first. 2) Gets positive second derivative at 1.">If y = 11/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="36x² − 3, then 72x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 12x³ − 3x.</w:item>
+      <w:item id="2" answer="288x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 12x⁴ + 1x².</w:item>
+      <w:item id="3" answer="24. · 1) Finds −12/x² first. 2) Gets positive second derivative at 1.">If y = 12/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="39x² − 8, then 78x. · 1) Correct first derivative. 2) Differentiates again.">Find the first two derivatives of 13x³ − 8x.</w:item>
+      <w:item id="2" answer="312x. · 1) Uses three successive powers. 2) Drops quadratic after three steps.">Find the third derivative of 13x⁴ + 4x².</w:item>
+      <w:item id="3" answer="26. · 1) Finds −13/x² first. 2) Gets positive second derivative at 1.">If y = 13/x, compute the second derivative at x = 1.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

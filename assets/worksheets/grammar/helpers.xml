@@ -1,0 +1,72 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="helpers">
+  <w:title>Multiword predicates</w:title>
+  <w:example>Keep all the helping verbs with the main verb on the right.</w:example>
+  <w:diagram subject="Snow" predicate="is falling" />
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. Keep all the helping verbs with the main verb on the right.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 11" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2011." />
+  <w:gate competency="grammar" level="helpers" after="recap" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Napoleon | was banished · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Napoleon was banished.”</w:item>
+      <w:item id="2" answer="Air | may be weighed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Air may be weighed.”</w:item>
+      <w:item id="3" answer="Storms | may abate · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Storms may abate.”</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Andre | was captured · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Andre was captured.”</w:item>
+      <w:item id="2" answer="Jehovah | shall reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Jehovah shall reign.”</w:item>
+      <w:item id="3" answer="Deception | may have been practiced · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Deception may have been practiced.”</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Money | is circulated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Money is circulated.”</w:item>
+      <w:item id="2" answer="Corn | is planted · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Corn is planted.”</w:item>
+      <w:item id="3" answer="Esau | was hated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Esau was hated.”</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Columbus | was imprisoned · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Columbus was imprisoned.”</w:item>
+      <w:item id="2" answer="Grammarians | will differ · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Grammarians will differ.”</w:item>
+      <w:item id="3" answer="Treason | should have been punished · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Treason should have been punished.”</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Acorns | are sprouting · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Acorns are sprouting.”</w:item>
+      <w:item id="2" answer="Snow | is falling · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Snow is falling.”</w:item>
+      <w:item id="3" answer="Bees | are humming · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Bees are humming.”</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Bells | are tolled · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Bells are tolled.”</w:item>
+      <w:item id="2" answer="Leaves | are rustling · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Leaves are rustling.”</w:item>
+      <w:item id="3" answer="Sodom | might have been spared · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Sodom might have been spared.”</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Summer | has come · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Summer has come.”</w:item>
+      <w:item id="2" answer="Children | will prattle · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Children will prattle.”</w:item>
+      <w:item id="3" answer="Napoleon | was banished · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Napoleon was banished.”</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Sentences | may be analyzed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Sentences may be analyzed.”</w:item>
+      <w:item id="2" answer="Crickets | are chirping · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Crickets are chirping.”</w:item>
+      <w:item id="3" answer="Andre | was captured · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Andre was captured.”</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Clouds | are reddening · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Clouds are reddening.”</w:item>
+      <w:item id="2" answer="Eclipses | have been foretold · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Eclipses have been foretold.”</w:item>
+      <w:item id="3" answer="Money | is circulated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Money is circulated.”</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Air | may be weighed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Air may be weighed.”</w:item>
+      <w:item id="2" answer="Storms | may abate · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Storms may abate.”</w:item>
+      <w:item id="3" answer="Columbus | was imprisoned · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Columbus was imprisoned.”</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Jehovah | shall reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Jehovah shall reign.”</w:item>
+      <w:item id="2" answer="Deception | may have been practiced · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Deception may have been practiced.”</w:item>
+      <w:item id="3" answer="Acorns | are sprouting · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Acorns are sprouting.”</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Corn | is planted · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Corn is planted.”</w:item>
+      <w:item id="2" answer="Esau | was hated · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Esau was hated.”</w:item>
+      <w:item id="3" answer="Bells | are tolled · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Bells are tolled.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,72 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="diagram">
+  <w:title>Diagramming a sentence</w:title>
+  <w:example>Put the subject on the left. Draw the divider through the baseline.</w:example>
+  <w:diagram subject="Planets" predicate="revolve" />
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. Put the subject on the left. Draw the divider through the baseline.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 7" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%207." />
+  <w:gate competency="grammar" level="diagram" after="analysis" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Waves | dash · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Waves dash.”</w:item>
+      <w:item id="2" answer="Larks | sing · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Larks sing.”</w:item>
+      <w:item id="3" answer="Diamonds | sparkle · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Diamonds sparkle.”</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Kings | reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Kings reign.”</w:item>
+      <w:item id="2" answer="Water | ripples · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Water ripples.”</w:item>
+      <w:item id="3" answer="Alexander | conquered · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Alexander conquered.”</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Fruit | ripens · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Fruit ripens.”</w:item>
+      <w:item id="2" answer="Lambs | frisk · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Lambs frisk.”</w:item>
+      <w:item id="3" answer="Jupiter | thunders · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Jupiter thunders.”</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Stars | shine · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Stars shine.”</w:item>
+      <w:item id="2" answer="Lions | roar · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Lions roar.”</w:item>
+      <w:item id="3" answer="Columbus | sailed · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Columbus sailed.”</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Steel | tarnishes · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Steel tarnishes.”</w:item>
+      <w:item id="2" answer="Tigers | growl · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Tigers growl.”</w:item>
+      <w:item id="3" answer="Grammarians | differ · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Grammarians differ.”</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Insects | buzz · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Insects buzz.”</w:item>
+      <w:item id="2" answer="Breezes | sigh · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Breezes sigh.”</w:item>
+      <w:item id="3" answer="Cornwallis | surrendered · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Cornwallis surrendered.”</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Paul | preached · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Paul preached.”</w:item>
+      <w:item id="2" answer="Carthage | fell · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Carthage fell.”</w:item>
+      <w:item id="3" answer="Waves | dash · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Waves dash.”</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Poets | sing · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Poets sing.”</w:item>
+      <w:item id="2" answer="Morning | dawns · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Morning dawns.”</w:item>
+      <w:item id="3" answer="Kings | reign · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Kings reign.”</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Nero | fiddled · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Nero fiddled.”</w:item>
+      <w:item id="2" answer="Showers | descended · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Showers descended.”</w:item>
+      <w:item id="3" answer="Fruit | ripens · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Fruit ripens.”</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Larks | sing · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Larks sing.”</w:item>
+      <w:item id="2" answer="Diamonds | sparkle · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Diamonds sparkle.”</w:item>
+      <w:item id="3" answer="Stars | shine · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Stars shine.”</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Water | ripples · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Water ripples.”</w:item>
+      <w:item id="2" answer="Alexander | conquered · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Alexander conquered.”</w:item>
+      <w:item id="3" answer="Steel | tarnishes · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Steel tarnishes.”</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Lambs | frisk · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Lambs frisk.”</w:item>
+      <w:item id="2" answer="Jupiter | thunders · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Jupiter thunders.”</w:item>
+      <w:item id="3" answer="Insects | buzz · 1) Places the subject left of the divider. 2) Places the complete predicate on the right.">Draw a sentence diagram for “Insects buzz.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

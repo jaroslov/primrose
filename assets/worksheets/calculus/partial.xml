@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="partial">
+  <w:title>Partial derivatives</w:title>
+  <w:example>For z = x²y, varying x alone gives 2xy. Varying y alone gives x².</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For z = x²y, varying x alone gives 2xy. Varying y alone gives x².</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 16" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" />
+  <w:gate competency="calculus" level="partial" after="trigonometric" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="4xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 2x²y + 2y².</w:item>
+      <w:item id="2" answer="2x² + 4y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 2x²y + 2y².</w:item>
+      <w:item id="3" answer="2. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 2xy², find the rate with respect to x alone at (1, 1).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="6xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 3x²y + 7y².</w:item>
+      <w:item id="2" answer="3x² + 14y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 3x²y + 7y².</w:item>
+      <w:item id="3" answer="48. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 3xy², find the rate with respect to x alone at (1, 4).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="8xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 4x²y + 5y².</w:item>
+      <w:item id="2" answer="4x² + 10y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 4x²y + 5y².</w:item>
+      <w:item id="3" answer="16. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 4xy², find the rate with respect to x alone at (1, 2).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="10xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 5x²y + 3y².</w:item>
+      <w:item id="2" answer="5x² + 6y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 5x²y + 3y².</w:item>
+      <w:item id="3" answer="125. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 5xy², find the rate with respect to x alone at (1, 5).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="12xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 6x²y + 8y².</w:item>
+      <w:item id="2" answer="6x² + 16y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 6x²y + 8y².</w:item>
+      <w:item id="3" answer="54. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 6xy², find the rate with respect to x alone at (1, 3).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="14xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 7x²y + 6y².</w:item>
+      <w:item id="2" answer="7x² + 12y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 7x²y + 6y².</w:item>
+      <w:item id="3" answer="7. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 7xy², find the rate with respect to x alone at (1, 1).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="16xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 8x²y + 4y².</w:item>
+      <w:item id="2" answer="8x² + 8y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 8x²y + 4y².</w:item>
+      <w:item id="3" answer="128. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 8xy², find the rate with respect to x alone at (1, 4).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="18xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 9x²y + 2y².</w:item>
+      <w:item id="2" answer="9x² + 4y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 9x²y + 2y².</w:item>
+      <w:item id="3" answer="36. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 9xy², find the rate with respect to x alone at (1, 2).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="20xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 10x²y + 7y².</w:item>
+      <w:item id="2" answer="10x² + 14y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 10x²y + 7y².</w:item>
+      <w:item id="3" answer="250. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 10xy², find the rate with respect to x alone at (1, 5).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="22xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 11x²y + 5y².</w:item>
+      <w:item id="2" answer="11x² + 10y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 11x²y + 5y².</w:item>
+      <w:item id="3" answer="99. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 11xy², find the rate with respect to x alone at (1, 3).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="24xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 12x²y + 3y².</w:item>
+      <w:item id="2" answer="12x² + 6y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 12x²y + 3y².</w:item>
+      <w:item id="3" answer="12. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 12xy², find the rate with respect to x alone at (1, 1).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="26xy. · 1) Holds y constant. 2) Drops the y-only term.">Find ∂z/∂x for z = 13x²y + 8y².</w:item>
+      <w:item id="2" answer="13x² + 16y. · 1) Holds x constant. 2) Includes both terms.">Find ∂z/∂y for z = 13x²y + 8y².</w:item>
+      <w:item id="3" answer="208. · 1) Holds y fixed. 2) Evaluates at given point.">For z = 13xy², find the rate with respect to x alone at (1, 4).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

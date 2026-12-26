@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sounds">
+  <w:title>Vowels and consonants</w:title>
+  <w:example>In “bud”, u is the vowel. The consonants are b and d.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. In “bud”, u is the vowel. The consonants are b and d.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 2" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%202." />
+  <w:gate competency="grammar" level="sounds" after="words" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Vowel a. Consonants c and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “cat”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel a. Consonants h and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “hat”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel a. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “fan”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Vowel e. Consonants p and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pen”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel e. Consonants b and d. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “bed”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel e. Consonants n and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “net”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Vowel i. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “fin”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel i. Consonants p and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pig”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel a. Consonants c and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “cat”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Vowel o. Consonants p and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pot”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel o. Consonants l and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “log”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel e. Consonants p and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pen”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Vowel u. Consonants s and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “sun”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel u. Consonants c and p. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “cup”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel i. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “fin”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Vowel a. Consonants h and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “hat”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel a. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “fan”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel o. Consonants p and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pot”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Vowel e. Consonants b and d. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “bed”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel e. Consonants n and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “net”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel u. Consonants s and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “sun”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Vowel i. Consonants p and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pig”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel a. Consonants c and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “cat”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel a. Consonants h and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “hat”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Vowel o. Consonants l and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “log”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel e. Consonants p and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pen”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel e. Consonants b and d. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “bed”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Vowel u. Consonants c and p. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “cup”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel i. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “fin”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel i. Consonants p and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pig”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Vowel a. Consonants f and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “fan”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel o. Consonants p and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “pot”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel o. Consonants l and g. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “log”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Vowel e. Consonants n and t. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “net”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="2" answer="Vowel u. Consonants s and n. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “sun”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+      <w:item id="3" answer="Vowel u. Consonants c and p. · 1) Identifies the vowel letter. 2) Identifies both consonant letters.">In “cup”, name the vowel and both consonants. Say the sounds aloud.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

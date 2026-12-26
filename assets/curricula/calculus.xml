@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="calculus" version="1" kind="equations" title="Differentiation" level="Calculus" textbook="Calculus Made Easy" subject="Math">
+  <s:credit>Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed differentiation.</c:completion>
+    <c:teacher>Ask what changes, what stays fixed and which units describe the rate.</c:teacher>
+    <c:parent>Differentiation</c:parent>
+    <c:goal>Explain how a change in one quantity affects another.</c:goal>
+    <c:activity>A square has side x. What new pieces appear if each side grows by h?</c:activity>
+    <c:hint>Two strips of area xh and one corner of area h². Divide the change by h to get 2x + h.</c:hint>
+  </c:guidance>
+  <c:mastery required="symbols smallness rates powers constants products successive motion chain tangents extrema concavity inverse growth trigonometric partial" />
+</c:curriculum>

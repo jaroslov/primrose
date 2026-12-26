@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="thoughts">
+  <w:title>Expressing a thought</w:title>
+  <w:example>“Leaves falling” names a scene. “Leaves fall.” makes a statement.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. “Leaves falling” names a scene. “Leaves fall.” makes a statement.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 3" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%203" />
+  <w:gate competency="grammar" level="thoughts" after="sounds" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Buds swell. It tells us what buds do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Buds swelling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Serpents hiss. It tells us what serpents do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Serpents hissing” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Frogs leap. It tells us what frogs do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Frogs leaping” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Leaves fall. It tells us what leaves do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Leaves falling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Birds chirp. It tells us what birds do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Birds chirping” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Lambs play. It tells us what lambs do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Lambs playing” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Flowers bloom. It tells us what flowers do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Flowers blooming” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Bees work. It tells us what bees do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Bees working” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Buds swell. It tells us what buds do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Buds swelling” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Brooks babble. It tells us what brooks do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Brooks babbling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Cows graze. It tells us what cows do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Cows grazing” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Leaves fall. It tells us what leaves do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Leaves falling” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Eagles soar. It tells us what eagles do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Eagles soaring” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Wolves howl. It tells us what wolves do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Wolves howling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Flowers bloom. It tells us what flowers do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Flowers blooming” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Serpents hiss. It tells us what serpents do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Serpents hissing” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Frogs leap. It tells us what frogs do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Frogs leaping” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Brooks babble. It tells us what brooks do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Brooks babbling” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Birds chirp. It tells us what birds do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Birds chirping” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Lambs play. It tells us what lambs do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Lambs playing” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Eagles soar. It tells us what eagles do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Eagles soaring” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Bees work. It tells us what bees do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Bees working” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Buds swell. It tells us what buds do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Buds swelling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Serpents hiss. It tells us what serpents do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Serpents hissing” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Cows graze. It tells us what cows do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Cows grazing” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Leaves fall. It tells us what leaves do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Leaves falling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Birds chirp. It tells us what birds do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Birds chirping” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Wolves howl. It tells us what wolves do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Wolves howling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Flowers bloom. It tells us what flowers do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Flowers blooming” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Bees work. It tells us what bees do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Bees working” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Frogs leap. It tells us what frogs do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Frogs leaping” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Brooks babble. It tells us what brooks do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Brooks babbling” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Cows graze. It tells us what cows do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Cows grazing” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Lambs play. It tells us what lambs do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Lambs playing” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="2" answer="Eagles soar. It tells us what eagles do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Eagles soaring” into a two-word statement. What does it tell us?</w:item>
+      <w:item id="3" answer="Wolves howl. It tells us what wolves do. · 1) Expresses a complete thought. 2) Explains the action expressed.">Turn “Wolves howling” into a two-word statement. What does it tell us?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="trigonometric">
+  <w:title>Sines and cosines</w:title>
+  <w:example>Use radians. The derivative of sin(3x) is 3 cos(3x). The derivative of cos(3x) is −3 sin(3x).</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Use radians. The derivative of sin(3x) is 3 cos(3x). The derivative of cos(3x) is −3 sin(3x).</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 15" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV" />
+  <w:gate competency="calculus" level="trigonometric" after="growth" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 cos(2x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(2x) with x in radians.</w:item>
+      <w:item id="2" answer="−2. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 2 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−4y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(2x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3 cos(3x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(3x) with x in radians.</w:item>
+      <w:item id="2" answer="−3. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 3 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−9y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(3x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4 cos(4x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(4x) with x in radians.</w:item>
+      <w:item id="2" answer="−4. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 4 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−16y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(4x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5 cos(5x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(5x) with x in radians.</w:item>
+      <w:item id="2" answer="−5. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 5 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−25y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(5x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 cos(6x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(6x) with x in radians.</w:item>
+      <w:item id="2" answer="−6. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 6 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−36y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(6x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7 cos(7x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(7x) with x in radians.</w:item>
+      <w:item id="2" answer="−7. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 7 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−49y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(7x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8 cos(8x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(8x) with x in radians.</w:item>
+      <w:item id="2" answer="−8. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 8 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−64y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(8x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9 cos(9x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(9x) with x in radians.</w:item>
+      <w:item id="2" answer="−9. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 9 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−81y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(9x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10 cos(10x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(10x) with x in radians.</w:item>
+      <w:item id="2" answer="−10. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 10 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−100y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(10x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11 cos(11x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(11x) with x in radians.</w:item>
+      <w:item id="2" answer="−11. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 11 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−121y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(11x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12 cos(12x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(12x) with x in radians.</w:item>
+      <w:item id="2" answer="−12. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 12 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−144y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(12x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13 cos(13x). · 1) Uses cosine. 2) Includes inner rate.">Differentiate sin(13x) with x in radians.</w:item>
+      <w:item id="2" answer="−13. · 1) Uses negative sine. 2) Evaluates at π/2.">Find the slope of y = 13 cos(x) at x = π/2 radians.</w:item>
+      <w:item id="3" answer="−169y. · 1) Applies chain rule twice. 2) Reports negative multiple of y.">Find the second derivative of y = sin(13x), in radians. Express it in terms of y.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

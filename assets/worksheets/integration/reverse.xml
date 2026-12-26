@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reverse">
+  <w:title>Reversing differentiation</w:title>
+  <w:example>∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. ∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" />
+  <w:gate competency="integration" level="reverse" after="accumulation" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 8x³ dx.</w:item>
+      <w:item id="2" answer="−2/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (8/x⁵) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 2x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 4x + 4 and F(1) = 9.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 15x⁴ dx.</w:item>
+      <w:item id="2" answer="−3/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (15/x⁶) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 3x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 6x + 5 and F(1) = 11.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 8x dx.</w:item>
+      <w:item id="2" answer="−4/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (8/x³) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 4x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 8x + 2 and F(1) = 9.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 15x² dx.</w:item>
+      <w:item id="2" answer="−5/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (15/x⁴) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 5x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 10x + 3 and F(1) = 11.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 24x³ dx.</w:item>
+      <w:item id="2" answer="−6/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (24/x⁵) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 6x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 12x + 4 and F(1) = 13.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 35x⁴ dx.</w:item>
+      <w:item id="2" answer="−7/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (35/x⁶) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 7x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 14x + 5 and F(1) = 15.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 16x dx.</w:item>
+      <w:item id="2" answer="−8/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (16/x³) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 8x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 16x + 2 and F(1) = 13.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 27x² dx.</w:item>
+      <w:item id="2" answer="−9/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (27/x⁴) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 9x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 18x + 3 and F(1) = 15.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 40x³ dx.</w:item>
+      <w:item id="2" answer="−10/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (40/x⁵) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 10x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 20x + 4 and F(1) = 17.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 55x⁴ dx.</w:item>
+      <w:item id="2" answer="−11/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (55/x⁶) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 11x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 22x + 5 and F(1) = 19.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 24x dx.</w:item>
+      <w:item id="2" answer="−12/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (24/x³) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 12x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 24x + 2 and F(1) = 17.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 39x² dx.</w:item>
+      <w:item id="2" answer="−13/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C.">Find ∫ (39/x⁴) dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="F(x) = 13x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant.">Find F if F′(x) = 26x + 3 and F(1) = 19.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

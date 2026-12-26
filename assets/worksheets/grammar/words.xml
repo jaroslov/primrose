@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="words">
+  <w:title>Words and ideas</w:title>
+  <w:example>A bud grows on a branch. The word “bud” stands for the idea of it.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. A bud grows on a branch. The word “bud” stands for the idea of it.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 1" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%201." />
+  <w:gate competency="grammar" level="words" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="c-a-t. Describe a cat. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “cat” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a hat. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “hat”. How does this differ from seeing “hat” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real fan is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a fan. Explain how your idea differs from a real fan.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="p-e-n. Describe a pen. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “pen” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a bed. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “bed”. How does this differ from seeing “bed” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real net is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a net. Explain how your idea differs from a real net.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="f-i-n. Describe a fin. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “fin” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a pig. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “pig”. How does this differ from seeing “pig” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real cat is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a cat. Explain how your idea differs from a real cat.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="p-o-t. Describe a pot. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “pot” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a log. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “log”. How does this differ from seeing “log” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real pen is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a pen. Explain how your idea differs from a real pen.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="s-u-n. Describe a sun. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “sun” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a cup. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “cup”. How does this differ from seeing “cup” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real fin is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a fin. Explain how your idea differs from a real fin.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="h-a-t. Describe a hat. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “hat” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a fan. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “fan”. How does this differ from seeing “fan” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real pot is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a pot. Explain how your idea differs from a real pot.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="b-e-d. Describe a bed. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “bed” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a net. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “net”. How does this differ from seeing “net” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real sun is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a sun. Explain how your idea differs from a real sun.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="p-i-g. Describe a pig. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “pig” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a cat. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “cat”. How does this differ from seeing “cat” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real hat is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a hat. Explain how your idea differs from a real hat.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="l-o-g. Describe a log. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “log” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a pen. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “pen”. How does this differ from seeing “pen” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real bed is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a bed. Explain how your idea differs from a real bed.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="c-u-p. Describe a cup. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “cup” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a fin. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “fin”. How does this differ from seeing “fin” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real pig is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a pig. Explain how your idea differs from a real pig.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="f-a-n. Describe a fan. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “fan” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a pot. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “pot”. How does this differ from seeing “pot” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real log is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a log. Explain how your idea differs from a real log.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="n-e-t. Describe a net. · 1) Gives each letter in order. 2) Describes a plausible meaning.">You see “net” in a book. Name the letters in order. What idea do they call up?</w:item>
+      <w:item id="2" answer="Both stand for the same idea of a sun. One uses sounds, the other letters. · 1) Identifies sound versus print. 2) Connects both forms to one idea.">You hear someone say “sun”. How does this differ from seeing “sun” on paper?</w:item>
+      <w:item id="3" answer="The idea is a mental picture. A real cup is a physical object. · 1) Describes a mental representation. 2) Distinguishes it from the object.">Imagine a cup. Explain how your idea differs from a real cup.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

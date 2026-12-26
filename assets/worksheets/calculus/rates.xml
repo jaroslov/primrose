@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rates">
+  <w:title>Relative change</w:title>
+  <w:example>When x grows by 2 and y grows by 8, the average rate is 8/2 = 4.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. When x grows by 2 and y grows by 8, the average rate is 8/2 = 4.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 3" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III" />
+  <w:gate competency="calculus" level="rates" after="smallness" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 8 km in 4 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−2. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 2. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="8. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 2 to x = 6.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 15 km in 5 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−3. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 3. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="11. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 3 to x = 8.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 8 km in 2 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−4. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 4. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="10. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 4 to x = 6.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 15 km in 3 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−5. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 5. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="13. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 5 to x = 8.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 24 km in 4 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−6. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 6. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="16. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 6 to x = 10.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 35 km in 5 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−7. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 7. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="19. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 7 to x = 12.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 16 km in 2 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−8. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 8. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="18. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 8 to x = 10.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 27 km in 3 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−9. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 9. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="21. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 9 to x = 12.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 40 km in 4 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−10. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 10. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="24. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 10 to x = 14.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 55 km in 5 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−11. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 11. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="27. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 11 to x = 16.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 24 km in 2 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−12. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 12. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="26. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 12 to x = 14.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13 km/h. · 1) Divides distance by time. 2) Gives correct units.">A cyclist travels 39 km in 3 h. What is the average speed?</w:item>
+      <w:item id="2" answer="−13. · 1) Reports change per unit x. 2) Keeps the negative sign.">Each unit increase in x lowers y by 13. Give the rate of y with respect to x.</w:item>
+      <w:item id="3" answer="29. · 1) Subtracts endpoint values. 2) Divides by interval length.">For y = x², find the average rate of change from x = 13 to x = 16.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inverse">
+  <w:title>Partial fractions and inverse functions</w:title>
+  <w:example>For f(x) = 2x + 1, f(3) = 7. At 7 the inverse has slope 1/2, the reciprocal of the original slope at 3.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For f(x) = 2x + 1, f(3) = 7. At 7 the inverse has slope 1/2, the reciprocal of the original slope at 3.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" />
+  <w:gate competency="calculus" level="inverse" after="concavity" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2/x − 2/(x + 2). · 1) Uses both linear factors. 2) Verifies numerators.">Split 4/[x(x + 2)] into partial fractions.</w:item>
+      <w:item id="2" answer="−2/x² + 2/(x + 2)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 2/x − 2/(x + 2) where defined.</w:item>
+      <w:item id="3" answer="1/4. · 1) Locates x = 1 on f. 2) Uses reciprocal slope.">Let f(x) = 2x² for x &gt; 0. Find the slope of its inverse at input 2.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3/x − 3/(x + 7). · 1) Uses both linear factors. 2) Verifies numerators.">Split 21/[x(x + 7)] into partial fractions.</w:item>
+      <w:item id="2" answer="−3/x² + 3/(x + 7)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 3/x − 3/(x + 7) where defined.</w:item>
+      <w:item id="3" answer="1/24. · 1) Locates x = 4 on f. 2) Uses reciprocal slope.">Let f(x) = 3x² for x &gt; 0. Find the slope of its inverse at input 48.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4/x − 4/(x + 5). · 1) Uses both linear factors. 2) Verifies numerators.">Split 20/[x(x + 5)] into partial fractions.</w:item>
+      <w:item id="2" answer="−4/x² + 4/(x + 5)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 4/x − 4/(x + 5) where defined.</w:item>
+      <w:item id="3" answer="1/16. · 1) Locates x = 2 on f. 2) Uses reciprocal slope.">Let f(x) = 4x² for x &gt; 0. Find the slope of its inverse at input 16.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5/x − 5/(x + 3). · 1) Uses both linear factors. 2) Verifies numerators.">Split 15/[x(x + 3)] into partial fractions.</w:item>
+      <w:item id="2" answer="−5/x² + 5/(x + 3)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 5/x − 5/(x + 3) where defined.</w:item>
+      <w:item id="3" answer="1/50. · 1) Locates x = 5 on f. 2) Uses reciprocal slope.">Let f(x) = 5x² for x &gt; 0. Find the slope of its inverse at input 125.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6/x − 6/(x + 8). · 1) Uses both linear factors. 2) Verifies numerators.">Split 48/[x(x + 8)] into partial fractions.</w:item>
+      <w:item id="2" answer="−6/x² + 6/(x + 8)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 6/x − 6/(x + 8) where defined.</w:item>
+      <w:item id="3" answer="1/36. · 1) Locates x = 3 on f. 2) Uses reciprocal slope.">Let f(x) = 6x² for x &gt; 0. Find the slope of its inverse at input 54.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7/x − 7/(x + 6). · 1) Uses both linear factors. 2) Verifies numerators.">Split 42/[x(x + 6)] into partial fractions.</w:item>
+      <w:item id="2" answer="−7/x² + 7/(x + 6)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 7/x − 7/(x + 6) where defined.</w:item>
+      <w:item id="3" answer="1/14. · 1) Locates x = 1 on f. 2) Uses reciprocal slope.">Let f(x) = 7x² for x &gt; 0. Find the slope of its inverse at input 7.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8/x − 8/(x + 4). · 1) Uses both linear factors. 2) Verifies numerators.">Split 32/[x(x + 4)] into partial fractions.</w:item>
+      <w:item id="2" answer="−8/x² + 8/(x + 4)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 8/x − 8/(x + 4) where defined.</w:item>
+      <w:item id="3" answer="1/64. · 1) Locates x = 4 on f. 2) Uses reciprocal slope.">Let f(x) = 8x² for x &gt; 0. Find the slope of its inverse at input 128.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9/x − 9/(x + 2). · 1) Uses both linear factors. 2) Verifies numerators.">Split 18/[x(x + 2)] into partial fractions.</w:item>
+      <w:item id="2" answer="−9/x² + 9/(x + 2)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 9/x − 9/(x + 2) where defined.</w:item>
+      <w:item id="3" answer="1/36. · 1) Locates x = 2 on f. 2) Uses reciprocal slope.">Let f(x) = 9x² for x &gt; 0. Find the slope of its inverse at input 36.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10/x − 10/(x + 7). · 1) Uses both linear factors. 2) Verifies numerators.">Split 70/[x(x + 7)] into partial fractions.</w:item>
+      <w:item id="2" answer="−10/x² + 10/(x + 7)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 10/x − 10/(x + 7) where defined.</w:item>
+      <w:item id="3" answer="1/100. · 1) Locates x = 5 on f. 2) Uses reciprocal slope.">Let f(x) = 10x² for x &gt; 0. Find the slope of its inverse at input 250.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11/x − 11/(x + 5). · 1) Uses both linear factors. 2) Verifies numerators.">Split 55/[x(x + 5)] into partial fractions.</w:item>
+      <w:item id="2" answer="−11/x² + 11/(x + 5)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 11/x − 11/(x + 5) where defined.</w:item>
+      <w:item id="3" answer="1/66. · 1) Locates x = 3 on f. 2) Uses reciprocal slope.">Let f(x) = 11x² for x &gt; 0. Find the slope of its inverse at input 99.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12/x − 12/(x + 3). · 1) Uses both linear factors. 2) Verifies numerators.">Split 36/[x(x + 3)] into partial fractions.</w:item>
+      <w:item id="2" answer="−12/x² + 12/(x + 3)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 12/x − 12/(x + 3) where defined.</w:item>
+      <w:item id="3" answer="1/24. · 1) Locates x = 1 on f. 2) Uses reciprocal slope.">Let f(x) = 12x² for x &gt; 0. Find the slope of its inverse at input 12.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13/x − 13/(x + 8). · 1) Uses both linear factors. 2) Verifies numerators.">Split 104/[x(x + 8)] into partial fractions.</w:item>
+      <w:item id="2" answer="−13/x² + 13/(x + 8)². · 1) Handles first reciprocal. 2) Reverses second sign.">Find the derivative of 13/x − 13/(x + 8) where defined.</w:item>
+      <w:item id="3" answer="1/104. · 1) Locates x = 4 on f. 2) Uses reciprocal slope.">Let f(x) = 13x² for x &gt; 0. Find the slope of its inverse at input 208.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

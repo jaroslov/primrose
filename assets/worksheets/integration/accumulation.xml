@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="accumulation">
+  <w:title>From sums to integrals</w:title>
+  <w:example>Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 17" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" />
+  <w:gate competency="integration" level="accumulation" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="8. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 4 + 2 + 2/2 + 2/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 2x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 4x. Check by differentiating.</w:item>
+      <w:item id="3" answer="2x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 4x + 4, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="12. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 6 + 3 + 3/2 + 3/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 3x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 6x. Check by differentiating.</w:item>
+      <w:item id="3" answer="3x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 6x + 5, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="16. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 8 + 4 + 4/2 + 4/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 4x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 8x. Check by differentiating.</w:item>
+      <w:item id="3" answer="4x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 8x + 2, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="20. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 10 + 5 + 5/2 + 5/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 5x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 10x. Check by differentiating.</w:item>
+      <w:item id="3" answer="5x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 10x + 3, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="24. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 12 + 6 + 6/2 + 6/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 6x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 12x. Check by differentiating.</w:item>
+      <w:item id="3" answer="6x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 12x + 4, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="28. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 14 + 7 + 7/2 + 7/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 7x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 14x. Check by differentiating.</w:item>
+      <w:item id="3" answer="7x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 14x + 5, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="32. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 16 + 8 + 8/2 + 8/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 8x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 16x. Check by differentiating.</w:item>
+      <w:item id="3" answer="8x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 16x + 2, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="36. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 18 + 9 + 9/2 + 9/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 9x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 18x. Check by differentiating.</w:item>
+      <w:item id="3" answer="9x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 18x + 3, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="40. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 20 + 10 + 10/2 + 10/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 10x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 20x. Check by differentiating.</w:item>
+      <w:item id="3" answer="10x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 20x + 4, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="44. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 22 + 11 + 11/2 + 11/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 11x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 22x. Check by differentiating.</w:item>
+      <w:item id="3" answer="11x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 22x + 5, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="48. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 24 + 12 + 12/2 + 12/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 12x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 24x. Check by differentiating.</w:item>
+      <w:item id="3" answer="12x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 24x + 2, find all possible y.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="52. · 1) Recognizes ratio 1/2. 2) Finds the limiting total.">Sum 26 + 13 + 13/2 + 13/4 + … if each term halves forever.</w:item>
+      <w:item id="2" answer="For example, 13x². · 1) Finds a quadratic. 2) Differentiates to recover the rate.">Find one function with derivative 26x. Check by differentiating.</w:item>
+      <w:item id="3" answer="13x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant.">If dy/dx = 26x + 3, find all possible y.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

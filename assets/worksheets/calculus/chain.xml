@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="chain">
+  <w:title>The chain rule</w:title>
+  <w:example>For y = (2x + 1)³ set u = 2x + 1. Multiply 3u² by du/dx = 2 to get 6(2x + 1)².</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For y = (2x + 1)³ set u = 2x + 1. Multiply 3u² by du/dx = 2 to get 6(2x + 1)².</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 9" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX" />
+  <w:gate competency="calculus" level="chain" after="motion" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="6(2x + 2)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (2x + 2)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 2)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 2).</w:item>
+      <w:item id="3" answer="2/2. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(2x + 1) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="9(3x + 7)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (3x + 7)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 3)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 3).</w:item>
+      <w:item id="3" answer="3/8. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(3x + 16) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="12(4x + 5)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (4x + 5)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 4)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 4).</w:item>
+      <w:item id="3" answer="4/4. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(4x + 4) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="15(5x + 3)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (5x + 3)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 5)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 5).</w:item>
+      <w:item id="3" answer="5/10. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(5x + 25) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="18(6x + 8)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (6x + 8)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 6)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 6).</w:item>
+      <w:item id="3" answer="6/6. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(6x + 9) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="21(7x + 6)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (7x + 6)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 7)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 7).</w:item>
+      <w:item id="3" answer="7/2. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(7x + 1) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="24(8x + 4)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (8x + 4)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 8)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 8).</w:item>
+      <w:item id="3" answer="8/8. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(8x + 16) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="27(9x + 2)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (9x + 2)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 9)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 9).</w:item>
+      <w:item id="3" answer="9/4. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(9x + 4) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="30(10x + 7)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (10x + 7)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 10)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 10).</w:item>
+      <w:item id="3" answer="10/10. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(10x + 25) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="33(11x + 5)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (11x + 5)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 11)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 11).</w:item>
+      <w:item id="3" answer="11/6. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(11x + 9) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="36(12x + 3)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (12x + 3)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 12)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 12).</w:item>
+      <w:item id="3" answer="12/2. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(12x + 1) at x = 0.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="39(13x + 8)². · 1) Differentiates outer cube. 2) Includes inner factor.">Differentiate (13x + 8)³.</w:item>
+      <w:item id="2" answer="−2x/(x² + 13)². · 1) Differentiates reciprocal. 2) Includes 2x.">Find dy/dx if y = 1/(x² + 13).</w:item>
+      <w:item id="3" answer="13/8. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates.">Find the slope of y = √(13x + 16) at x = 0.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

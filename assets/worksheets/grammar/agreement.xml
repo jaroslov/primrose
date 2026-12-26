@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="agreement">
+  <w:title>Choosing helping verbs</w:title>
+  <w:example>One sparrow is singing. Two sparrows are singing.</w:example>
+  <w:direction>Write or diagram each answer as requested.</w:direction>
+  <w:parent>Try the example together. One sparrow is singing. Two sparrows are singing.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 12" url="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%2012." />
+  <w:gate competency="grammar" level="agreement" after="helpers" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One sparrow is singing. Predicate: is singing. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One sparrow ___ singing.”</w:item>
+      <w:item id="2" answer="Two children are reading. Predicate: are reading. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two children ___ reading.”</w:item>
+      <w:item id="3" answer="One mouse is hiding. Predicate: is hiding. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One mouse ___ hiding.”</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="One comet is seen. Predicate: is seen. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One comet ___ seen.”</w:item>
+      <w:item id="2" answer="Two geese are flying. Predicate: are flying. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two geese ___ flying.”</w:item>
+      <w:item id="3" answer="One turban has been worn. Predicate: has been worn. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One turban ___ worn.”</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Two carpets are woven. Predicate: are woven. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two carpets ___ woven.”</w:item>
+      <w:item id="2" answer="One box has been packed. Predicate: has been packed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One box ___ packed.”</w:item>
+      <w:item id="3" answer="Two sparrows are singing. Predicate: are singing. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two sparrows ___ singing.”</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Two towels are washed. Predicate: are washed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two towels ___ washed.”</w:item>
+      <w:item id="2" answer="One bell has been rung. Predicate: has been rung. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One bell ___ rung.”</w:item>
+      <w:item id="3" answer="Two comets have been seen. Predicate: have been seen. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two comets ___ seen.”</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="One apple is picked. Predicate: is picked. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One apple ___ picked.”</w:item>
+      <w:item id="2" answer="Two leaves are falling. Predicate: are falling. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two leaves ___ falling.”</w:item>
+      <w:item id="3" answer="One carpet has been woven. Predicate: has been woven. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One carpet ___ woven.”</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="One child is reading. Predicate: is reading. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One child ___ reading.”</w:item>
+      <w:item id="2" answer="Two mice are hiding. Predicate: are hiding. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two mice ___ hiding.”</w:item>
+      <w:item id="3" answer="One towel has been washed. Predicate: has been washed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One towel ___ washed.”</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Two geese are flying. Predicate: are flying. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two geese ___ flying.”</w:item>
+      <w:item id="2" answer="One turban has been worn. Predicate: has been worn. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One turban ___ worn.”</w:item>
+      <w:item id="3" answer="Two apples have been picked. Predicate: have been picked. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two apples ___ picked.”</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Two boxes are packed. Predicate: are packed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two boxes ___ packed.”</w:item>
+      <w:item id="2" answer="One sparrow is singing. Predicate: is singing. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One sparrow ___ singing.”</w:item>
+      <w:item id="3" answer="Two children are reading. Predicate: are reading. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two children ___ reading.”</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="One bell is rung. Predicate: is rung. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One bell ___ rung.”</w:item>
+      <w:item id="2" answer="Two comets have been seen. Predicate: have been seen. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two comets ___ seen.”</w:item>
+      <w:item id="3" answer="One goose is flying. Predicate: is flying. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One goose ___ flying.”</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="One leaf is falling. Predicate: is falling. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “One leaf ___ falling.”</w:item>
+      <w:item id="2" answer="Two carpets have been woven. Predicate: have been woven. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two carpets ___ woven.”</w:item>
+      <w:item id="3" answer="One box has been packed. Predicate: has been packed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One box ___ packed.”</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Two mice are hiding. Predicate: are hiding. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two mice ___ hiding.”</w:item>
+      <w:item id="2" answer="One towel has been washed. Predicate: has been washed. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One towel ___ washed.”</w:item>
+      <w:item id="3" answer="Two bells have been rung. Predicate: have been rung. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “Two bells ___ rung.”</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Two turbans are worn. Predicate: are worn. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two turbans ___ worn.”</w:item>
+      <w:item id="2" answer="One apple has been picked. Predicate: has been picked. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “has been” or “have been”. Write the sentence and underline its full predicate. “One apple ___ picked.”</w:item>
+      <w:item id="3" answer="Two leaves are falling. Predicate: are falling. · 1) Chooses the agreeing helping verb. 2) Underlines the whole predicate.">Choose “is” or “are”. Write the sentence and underline its full predicate. “Two leaves ___ falling.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

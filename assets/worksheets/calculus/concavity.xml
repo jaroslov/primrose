@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="concavity">
+  <w:title>How the slope changes</w:title>
+  <w:example>For y = x³, the second derivative 6x changes sign at 0. The curve changes concavity there.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For y = x³, the second derivative 6x changes sign at 0. The curve changes concavity there.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 12" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII" />
+  <w:gate competency="calculus" level="concavity" after="extrema" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="4, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 2x² − 2x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(2, 0). · 1) Finds second derivative 6(x − 2). 2) Checks both signs.">Where does y = (x − 2)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 2)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 2 an inflection point of y = (x − 2)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="6, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 3x² − 7x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(3, 0). · 1) Finds second derivative 6(x − 3). 2) Checks both signs.">Where does y = (x − 3)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 3)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 3 an inflection point of y = (x − 3)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="8, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 4x² − 5x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(4, 0). · 1) Finds second derivative 6(x − 4). 2) Checks both signs.">Where does y = (x − 4)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 4)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 4 an inflection point of y = (x − 4)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="10, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 5x² − 3x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(5, 0). · 1) Finds second derivative 6(x − 5). 2) Checks both signs.">Where does y = (x − 5)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 5)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 5 an inflection point of y = (x − 5)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="12, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 6x² − 8x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(6, 0). · 1) Finds second derivative 6(x − 6). 2) Checks both signs.">Where does y = (x − 6)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 6)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 6 an inflection point of y = (x − 6)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="14, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 7x² − 6x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(7, 0). · 1) Finds second derivative 6(x − 7). 2) Checks both signs.">Where does y = (x − 7)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 7)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 7 an inflection point of y = (x − 7)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="16, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 8x² − 4x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(8, 0). · 1) Finds second derivative 6(x − 8). 2) Checks both signs.">Where does y = (x − 8)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 8)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 8 an inflection point of y = (x − 8)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="18, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 9x² − 2x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(9, 0). · 1) Finds second derivative 6(x − 9). 2) Checks both signs.">Where does y = (x − 9)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 9)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 9 an inflection point of y = (x − 9)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="20, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 10x² − 7x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(10, 0). · 1) Finds second derivative 6(x − 10). 2) Checks both signs.">Where does y = (x − 10)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 10)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 10 an inflection point of y = (x − 10)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="22, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 11x² − 5x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(11, 0). · 1) Finds second derivative 6(x − 11). 2) Checks both signs.">Where does y = (x − 11)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 11)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 11 an inflection point of y = (x − 11)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="24, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 12x² − 3x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(12, 0). · 1) Finds second derivative 6(x − 12). 2) Checks both signs.">Where does y = (x − 12)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 12)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 12 an inflection point of y = (x − 12)⁴? Justify.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="26, concave up. · 1) Differentiates twice. 2) Interprets sign.">For y = 13x² − 8x, find the second derivative and describe the concavity.</w:item>
+      <w:item id="2" answer="(13, 0). · 1) Finds second derivative 6(x − 13). 2) Checks both signs.">Where does y = (x − 13)³ change concavity? Explain.</w:item>
+      <w:item id="3" answer="No. Second derivative 12(x − 13)². · 1) Finds second derivative. 2) Checks no sign change.">Is x = 13 an inflection point of y = (x − 13)⁴? Justify.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

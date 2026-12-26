@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="growth">
+  <w:title>Growth and decay</w:title>
+  <w:example>For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" />
+  <w:gate competency="calculus" level="growth" after="inverse" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="4 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 2e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−2y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 2e^(−2t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 2). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 2).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="6 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 3e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−7y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 3e^(−7t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 3). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 3).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="8 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 4e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−5y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 4e^(−5t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 4). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 4).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="10 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 5e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−3y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 5e^(−3t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 5). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 5).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="12 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 6e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−8y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 6e^(−8t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 6). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 6).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="14 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 7e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−6y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 7e^(−6t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 7). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 7).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="16 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 8e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−4y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 8e^(−4t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 8). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 8).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="18 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 9e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−2y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 9e^(−2t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 9). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 9).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="20 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 10e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−7y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 10e^(−7t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 10). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 10).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="22 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 11e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−5y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 11e^(−5t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 11). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 11).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="24 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 12e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−3y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 12e^(−3t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 12). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 12).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="26 g/h. · 1) Differentiates exponential. 2) Evaluates at zero with units.">A culture has mass 13e^(2t) grams at t hours. Find the initial growth rate.</w:item>
+      <w:item id="2" answer="−8y. · 1) Includes negative rate. 2) Expresses result using y.">For y = 13e^(−8t), express dy/dt in terms of y.</w:item>
+      <w:item id="3" answer="2x/(x² + 13). · 1) Uses reciprocal of argument. 2) Includes inner derivative.">Differentiate ln(x² + 13).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

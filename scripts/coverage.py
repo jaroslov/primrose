@@ -46,6 +46,8 @@ def report(base, tranche=None, course=None, scan=False):
         uses[bid, page].append(dict(kind=kind, target=target, label=label, audience=audience))
 
     for name, book in workbooks.items():
+        if book.get('textbook'):
+            continue
         for key, room in book['rooms'].items():
             if 'url' not in room:
                 continue

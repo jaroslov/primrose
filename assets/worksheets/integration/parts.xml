@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="parts">
+  <w:title>Integration by parts</w:title>
+  <w:example>Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" />
+  <w:gate competency="integration" level="parts" after="areas" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 2x sin x dx.</w:item>
+      <w:item id="2" answer="2x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 2x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="2(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 2x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 3x sin x dx.</w:item>
+      <w:item id="2" answer="3x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 3x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="3(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 3x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 4x sin x dx.</w:item>
+      <w:item id="2" answer="4x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 4x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="4(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 4x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 5x sin x dx.</w:item>
+      <w:item id="2" answer="5x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 5x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="5(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 5x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 6x sin x dx.</w:item>
+      <w:item id="2" answer="6x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 6x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="6(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 6x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 7x sin x dx.</w:item>
+      <w:item id="2" answer="7x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 7x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="7(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 7x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 8x sin x dx.</w:item>
+      <w:item id="2" answer="8x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 8x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="8(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 8x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 9x sin x dx.</w:item>
+      <w:item id="2" answer="9x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 9x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="9(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 9x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 10x sin x dx.</w:item>
+      <w:item id="2" answer="10x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 10x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="10(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 10x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 11x sin x dx.</w:item>
+      <w:item id="2" answer="11x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 11x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="11(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 11x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 12x sin x dx.</w:item>
+      <w:item id="2" answer="12x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 12x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="12(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 12x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 13x sin x dx.</w:item>
+      <w:item id="2" answer="13x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C.">Find ∫ 13x ln x dx for x &gt; 0.</w:item>
+      <w:item id="3" answer="13(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule.">Find ∫ 13x eˣ dx. Check by differentiating.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

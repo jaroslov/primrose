@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="solutions">
+  <w:title>Solving differential equations</w:title>
+  <w:example>If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" />
+  <w:gate competency="integration" level="solutions" after="parts" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Yes, y′ = −8 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 2 exp(−4x) solves y′ + 4y = 0.</w:item>
+      <w:item id="2" answer="y = 4 exp(−2x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −2y with y(0) = 4.</w:item>
+      <w:item id="3" answer="200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 200 cells and grows by N′ = N/4 per hour. Find N after 4 hours.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Yes, y′ = −15 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 3 exp(−5x) solves y′ + 5y = 0.</w:item>
+      <w:item id="2" answer="y = 5 exp(−3x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −3y with y(0) = 5.</w:item>
+      <w:item id="3" answer="300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 300 cells and grows by N′ = N/5 per hour. Find N after 5 hours.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Yes, y′ = −8 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 4 exp(−2x) solves y′ + 2y = 0.</w:item>
+      <w:item id="2" answer="y = 2 exp(−4x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −4y with y(0) = 2.</w:item>
+      <w:item id="3" answer="400e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 400 cells and grows by N′ = N/2 per hour. Find N after 2 hours.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Yes, y′ = −15 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 5 exp(−3x) solves y′ + 3y = 0.</w:item>
+      <w:item id="2" answer="y = 3 exp(−5x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −5y with y(0) = 3.</w:item>
+      <w:item id="3" answer="500e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 500 cells and grows by N′ = N/3 per hour. Find N after 3 hours.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Yes, y′ = −24 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 6 exp(−4x) solves y′ + 4y = 0.</w:item>
+      <w:item id="2" answer="y = 4 exp(−6x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −6y with y(0) = 4.</w:item>
+      <w:item id="3" answer="600e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 600 cells and grows by N′ = N/4 per hour. Find N after 4 hours.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Yes, y′ = −35 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 7 exp(−5x) solves y′ + 5y = 0.</w:item>
+      <w:item id="2" answer="y = 5 exp(−7x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −7y with y(0) = 5.</w:item>
+      <w:item id="3" answer="700e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 700 cells and grows by N′ = N/5 per hour. Find N after 5 hours.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Yes, y′ = −16 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 8 exp(−2x) solves y′ + 2y = 0.</w:item>
+      <w:item id="2" answer="y = 2 exp(−8x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −8y with y(0) = 2.</w:item>
+      <w:item id="3" answer="800e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 800 cells and grows by N′ = N/2 per hour. Find N after 2 hours.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Yes, y′ = −27 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 9 exp(−3x) solves y′ + 3y = 0.</w:item>
+      <w:item id="2" answer="y = 3 exp(−9x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −9y with y(0) = 3.</w:item>
+      <w:item id="3" answer="900e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 900 cells and grows by N′ = N/3 per hour. Find N after 3 hours.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Yes, y′ = −40 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 10 exp(−4x) solves y′ + 4y = 0.</w:item>
+      <w:item id="2" answer="y = 4 exp(−10x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −10y with y(0) = 4.</w:item>
+      <w:item id="3" answer="1000e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 1000 cells and grows by N′ = N/4 per hour. Find N after 4 hours.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Yes, y′ = −55 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 11 exp(−5x) solves y′ + 5y = 0.</w:item>
+      <w:item id="2" answer="y = 5 exp(−11x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −11y with y(0) = 5.</w:item>
+      <w:item id="3" answer="1100e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 1100 cells and grows by N′ = N/5 per hour. Find N after 5 hours.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Yes, y′ = −24 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 12 exp(−2x) solves y′ + 2y = 0.</w:item>
+      <w:item id="2" answer="y = 2 exp(−12x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −12y with y(0) = 2.</w:item>
+      <w:item id="3" answer="1200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 1200 cells and grows by N′ = N/2 per hour. Find N after 2 hours.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Yes, y′ = −39 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 13 exp(−3x) solves y′ + 3y = 0.</w:item>
+      <w:item id="2" answer="y = 3 exp(−13x). · 1) Finds exponential decay. 2) Matches the initial value.">Solve y′ = −13y with y(0) = 3.</w:item>
+      <w:item id="3" answer="1300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time.">A culture starts with 1300 cells and grows by N′ = N/3 per hour. Find N after 3 hours.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

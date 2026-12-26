@@ -57,7 +57,7 @@ function snapshot(course){
 }
 const root=document.querySelector('#branches');
 const branches=Array.from(root.querySelectorAll('.branch'));
-const levelsOnMap=root.querySelectorAll('.level');
+const levelsOnMap=root.querySelectorAll('#math .level');
 
 const roles=['learner','teacher','parent'];
 const mobile=matchMedia('(max-width:900px)');
@@ -84,6 +84,7 @@ function describe(el,id,key){
   const actions=add(body,'div','','actions');
   const preview=link(actions,role==='learner'?'Try worksheet':'Preview worksheet',
     course.url+'?preview='+key+'&from='+role,'cta');
+  if(books[id].textbook) link(actions,'Read '+node.lesson+' ↗',node.url);
   if(node.assignment) link(actions,'Bluebonnet assignment',
     'assignment.html?course='+id+'&room='+key+'&from='+role);
   if(node.sheets && !node.image){
@@ -118,7 +119,7 @@ function describe(el,id,key){
     add(info,'small',node.image?'Source questions and criteria':'Questions and key');
     for(const [task,answer] of node.sheets[seed]) add(info,'div',task+' → '+answer);
     const refs=add(info,'div','','actions');
-    link(refs,node.lesson+' ↗',node.url+'#page='+node.page);
+    if(!books[id].textbook) link(refs,node.lesson+' ↗',node.url+'#page='+node.page);
     if(node.reflection) link(refs,'Skill reference ↗',node.url+'#page='+node.reflection);
   }else if(id==='ratios'){
     add(info,'p',node.teacher);
@@ -181,7 +182,10 @@ function filterRooms(){
   }
   const shown=branches.filter(b=>!b.closest('.level').hidden);
   const count=shown.reduce((n,b)=>n+b.querySelectorAll('.room').length,0);
-  document.querySelector('#count').textContent=count+(count===1?' room':' rooms');
+  const mathCount=shown.filter(b=>b.closest('#math')).reduce((n,b)=>n+b.querySelectorAll('.room').length,0);
+  document.querySelector('#count').textContent=grade.value
+    ? mathCount+' math rooms · '+(count-mathCount)+' language arts rooms'
+    : count+(count===1?' room':' rooms');
 }
 grade.onchange=()=>{
   history.replaceState(null,'','#'+role);
