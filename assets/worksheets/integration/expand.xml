@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="expand">
+  <w:title>Expand before integrating</w:title>
+  <w:example>Expand (x + 1)² to x² + 2x + 1. Integrate each term separately.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Expand (x + 1)² to x² + 2x + 1. Integrate each term separately.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="expand XVII-9 XVII-10" />
+  <w:gate competency="integration" level="expand" after="reverse" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="x³/3 + 3x²/2 + 2x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 2)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 9x²/2 + 14x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 7)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 15x²/2 + 36x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 12)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="x³/3 + 4x²/2 + 3x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 3)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 10x²/2 + 16x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 8)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 16x²/2 + 39x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 13)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x³/3 + 5x²/2 + 4x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 4)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 11x²/2 + 18x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 9)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 5x²/2 + 6x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 2)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x³/3 + 6x²/2 + 5x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 5)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 12x²/2 + 20x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 10)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 6x²/2 + 9x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 3)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x³/3 + 7x²/2 + 6x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 6)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 13x²/2 + 22x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 11)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 7x²/2 + 12x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 4)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="x³/3 + 8x²/2 + 7x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 7)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 14x²/2 + 24x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 12)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 8x²/2 + 15x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 5)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x³/3 + 9x²/2 + 8x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 8)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 15x²/2 + 26x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 13)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 9x²/2 + 18x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 6)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x³/3 + 10x²/2 + 9x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 9)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 4x²/2 + 4x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 2)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 10x²/2 + 21x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 7)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x³/3 + 11x²/2 + 10x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 10)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 5x²/2 + 6x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 3)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 11x²/2 + 24x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 8)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x³/3 + 12x²/2 + 11x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 11)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 6x²/2 + 8x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 4)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 12x²/2 + 27x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 9)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x³/3 + 13x²/2 + 12x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 12)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 7x²/2 + 10x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 5)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 13x²/2 + 30x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 10)(x + 3) with respect to x.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x³/3 + 14x²/2 + 13x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 13)(x + 1) with respect to x.</w:item>
+      <w:item id="2" answer="x³/3 + 8x²/2 + 12x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 6)(x + 2) with respect to x.</w:item>
+      <w:item id="3" answer="x³/3 + 14x²/2 + 33x + C. · 1) Expands product. 2) Integrates termwise with C.">Integrate (x + 11)(x + 3) with respect to x.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

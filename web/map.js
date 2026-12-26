@@ -85,6 +85,15 @@ function describe(el,id,key){
   const preview=link(actions,role==='learner'?'Try worksheet':'Preview worksheet',
     course.url+'?preview='+key+'&from='+role,'cta');
   if(books[id].textbook) link(actions,'Read '+node.lesson+' ↗',node.url);
+  if(node.segments) link(actions,'Source outline','thompson.html#'+id+'/'+key);
+  if(['strategy','setup','execute'].includes(id)){
+    for(const other of ['strategy','setup','execute']){
+      if(other!==id && books[other]?.rooms[key]){
+        link(actions,books[other].title+' · Set '+(seed+1),
+          other+'.html?preview='+key+'&from='+role+'&seed='+seed);
+      }
+    }
+  }
   if(node.assignment) link(actions,'Bluebonnet assignment',
     'assignment.html?course='+id+'&room='+key+'&from='+role);
   if(node.sheets && !node.image){

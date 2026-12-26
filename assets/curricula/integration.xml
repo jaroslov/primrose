@@ -8,5 +8,5 @@
     <c:activity>What two different functions have derivative 2x?</c:activity>
     <c:hint>Try x² and x² + 7. A constant disappears when you differentiate.</c:hint>
   </c:guidance>
-  <c:mastery required="accumulation reverse areas parts solutions" />
+  <c:mastery required="accumulation initial reverse expand standard areas volume means parts identity repeated substitute fractions trigsub solutions forced" />
 </c:curriculum>

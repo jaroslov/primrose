@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="mixed">
+  <w:title>Mixed integrals</w:title>
+  <w:example>Show the substitution, identity, decomposition or parts formula and account for every factor.</w:example>
+  <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
+  <w:parent>Try the example together. Show the substitution, identity, decomposition or parts formula and account for every factor.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-13 XVII-14 XVII-15 XVII-16 XVII-17 XVII-18 methods parts squares repeated radical substitute integratefractions XIX-1 XIX-2 XIX-3 XIX-4 XIX-5 XIX-6 XIX-7 XIX-8 XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" />
+  <w:gate competency="setup" level="mixed" after="trigsub" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="6∫ x² dx + 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (6x² + 3) dx</w:item>
+      <w:item id="2" answer="u = 2x, dv = eˣ dx → 2x eˣ − 2∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 2x eˣ dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 + cos(8x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(4x) dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 5x² sin x dx</w:item>
+      <w:item id="2" answer="u = eˣ + 4, du = eˣ dx → 3∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 3eˣ/(eˣ + 4) dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 3/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 3x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x = 4 sin θ, |θ| &lt; π/2 → 16∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trig substitution — ∫ √(16 − x²) dx</w:item>
+      <w:item id="2" answer="4∫ dx/x − 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (4/x − 5) dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 4 dx → 4x ln x − 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 4 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="½ ∫ (1 − cos(22x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(11x) dx</w:item>
+      <w:item id="2" answer="u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 12x² eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x + 5, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 5)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="∫ [6/(x − 1) + 1/(x + 7)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (7x + 41)/[(x − 1)(x + 7)] dx</w:item>
+      <w:item id="2" answer="x = 6 tan θ, |θ| &lt; π/2 → (1/6)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trig substitution — ∫ dx/(36 + x²)</w:item>
+      <w:item id="3" answer="6∫ cos x dx + 7∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (6 cos x + 7eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="u = 7x, dv = cos x dx → 7x sin x − 7∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 7x cos x dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 + cos(36x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(18x) dx</w:item>
+      <w:item id="3" answer="u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 19x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="u = x² + 8, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 8) dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 8/x² + 1/(x + 9)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 17x + 72)/[x²(x + 9)] dx</w:item>
+      <w:item id="3" answer="x = 8 sec θ, 0 &lt; θ &lt; π/2 → (1/8)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trig substitution — ∫ dx/[x√(x² − 64)], x &gt; 8</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="27∫ x² dx + 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (27x² + 10) dx</w:item>
+      <w:item id="2" answer="u = 9x, dv = eˣ dx → 9x eˣ − 9∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 9x eˣ dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 − cos(50x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(25x) dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 26x² eˣ dx</w:item>
+      <w:item id="2" answer="u = eˣ + 11, du = eˣ dx → 10∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 10eˣ/(eˣ + 11) dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 10/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 10x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x = 11 sin θ, |θ| &lt; π/2 → 121∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trig substitution — ∫ √(121 − x²) dx</w:item>
+      <w:item id="2" answer="11∫ dx/x − 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (11/x − 12) dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 11 dx → 11x ln x − 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 11 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="½ ∫ (1 + cos(64x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(32x) dx</w:item>
+      <w:item id="2" answer="u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 33x² sin x dx</w:item>
+      <w:item id="3" answer="u = ln x + 12, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 12)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="∫ [13/(x − 1) + 1/(x + 14)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (14x + 181)/[(x − 1)(x + 14)] dx</w:item>
+      <w:item id="2" answer="x = 13 tan θ, |θ| &lt; π/2 → (1/13)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trig substitution — ∫ dx/(169 + x²)</w:item>
+      <w:item id="3" answer="13∫ cos x dx + 14∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (13 cos x + 14eˣ) dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

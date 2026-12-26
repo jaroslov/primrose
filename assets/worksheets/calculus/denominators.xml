@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="denominators">
+  <w:title>Repeated and quadratic factors</w:title>
+  <w:example>Include a term for each power of a repeated factor. Over an irreducible quadratic use a linear numerator.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Include a term for each power of a repeated factor. Over an irreducible quadratic use a linear numerator.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="quadratic repeatedfactor XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18" />
+  <w:gate competency="calculus" level="denominators" after="decompose" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 3). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 3)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 7) + B/(x + 7)² + (Cx + D)/(x² + 8). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 7)²(x² + 8)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 12) + B/(x + 12)² + C/(x + 12)³ + (Dx + E)/(x² + 13). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 12)³(x² + 13)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 4). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 4)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 8) + B/(x + 8)² + (Cx + D)/(x² + 9). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 8)²(x² + 9)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 13) + B/(x + 13)² + C/(x + 13)³ + (Dx + E)/(x² + 14). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 13)³(x² + 14)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 5). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 5)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 9) + B/(x + 9)² + (Cx + D)/(x² + 10). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 9)²(x² + 10)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 2) + B/(x + 2)² + C/(x + 2)³ + (Dx + E)/(x² + 3). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 2)³(x² + 3)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 6). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 6)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 10) + B/(x + 10)² + (Cx + D)/(x² + 11). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 10)²(x² + 11)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 3) + B/(x + 3)² + C/(x + 3)³ + (Dx + E)/(x² + 4). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 3)³(x² + 4)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 7). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 7)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 11) + B/(x + 11)² + (Cx + D)/(x² + 12). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 11)²(x² + 12)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 4) + B/(x + 4)² + C/(x + 4)³ + (Dx + E)/(x² + 5). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 4)³(x² + 5)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 8). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 8)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 12) + B/(x + 12)² + (Cx + D)/(x² + 13). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 12)²(x² + 13)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 5) + B/(x + 5)² + C/(x + 5)³ + (Dx + E)/(x² + 6). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 5)³(x² + 6)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 9). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 9)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 13) + B/(x + 13)² + (Cx + D)/(x² + 14). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 13)²(x² + 14)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 6) + B/(x + 6)² + C/(x + 6)³ + (Dx + E)/(x² + 7). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 6)³(x² + 7)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 10). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 10)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 2) + B/(x + 2)² + (Cx + D)/(x² + 3). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 2)²(x² + 3)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 7) + B/(x + 7)² + C/(x + 7)³ + (Dx + E)/(x² + 8). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 7)³(x² + 8)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 11). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 11)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 3) + B/(x + 3)² + (Cx + D)/(x² + 4). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 3)²(x² + 4)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 8) + B/(x + 8)² + C/(x + 8)³ + (Dx + E)/(x² + 9). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 8)³(x² + 9)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 12). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 12)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 4) + B/(x + 4)² + (Cx + D)/(x² + 5). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 4)²(x² + 5)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 9) + B/(x + 9)² + C/(x + 9)³ + (Dx + E)/(x² + 10). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 9)³(x² + 10)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 13). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 13)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 5) + B/(x + 5)² + (Cx + D)/(x² + 6). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 5)²(x² + 6)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 10) + B/(x + 10)² + C/(x + 10)³ + (Dx + E)/(x² + 11). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 10)³(x² + 11)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="A/x + B/x² + (Cx + D)/(x² + 14). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[x²(x² + 14)]. Leave coefficients unknown.</w:item>
+      <w:item id="2" answer="A/(x + 6) + B/(x + 6)² + (Cx + D)/(x² + 7). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 6)²(x² + 7)]. Leave coefficients unknown.</w:item>
+      <w:item id="3" answer="A/(x + 11) + B/(x + 11)² + C/(x + 11)³ + (Dx + E)/(x² + 12). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic.">Write the partial fraction form for 1/[(x + 11)³(x² + 12)]. Leave coefficients unknown.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

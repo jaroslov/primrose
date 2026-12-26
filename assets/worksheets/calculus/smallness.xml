@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. If h = 0.01, then h² = 0.0001, just one hundredth of h.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 2" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II" />
+  <s:reading lesson="Chapter 2" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II" segments="smallness" />
   <w:gate competency="calculus" level="smallness" after="symbols" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

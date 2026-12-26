@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="stationary">
+  <w:title>Two-variable minima</w:title>
+  <w:example>For z = x² + y² both partial derivatives vanish at (0, 0). The sum of squares proves a minimum.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For z = x² + y² both partial derivatives vanish at (0, 0). The sum of squares proves a minimum.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 16" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" segments="stationary XV-7 XV-8 XV-9 XV-10 XV-11 XV-12" />
+  <w:gate competency="calculus" level="stationary" after="partial" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="At (2, −2), z = −8. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 4x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (7, −3), z = −58. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 14x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (12, −4), z = −160. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 24x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="At (3, −2), z = −13. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 6x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (8, −3), z = −73. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 16x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (13, −4), z = −185. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 26x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="At (4, −2), z = −20. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 8x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (9, −3), z = −90. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 18x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (2, −4), z = −20. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 4x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="At (5, −2), z = −29. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 10x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (10, −3), z = −109. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 20x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (3, −4), z = −25. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 6x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="At (6, −2), z = −40. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 12x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (11, −3), z = −130. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 22x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (4, −4), z = −32. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 8x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="At (7, −2), z = −53. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 14x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (12, −3), z = −153. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 24x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (5, −4), z = −41. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 10x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="At (8, −2), z = −68. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 16x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (13, −3), z = −178. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 26x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (6, −4), z = −52. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 12x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="At (9, −2), z = −85. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 18x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (2, −3), z = −13. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 4x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (7, −4), z = −65. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 14x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="At (10, −2), z = −104. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 20x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (3, −3), z = −18. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 6x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (8, −4), z = −80. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 16x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="At (11, −2), z = −125. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 22x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (4, −3), z = −25. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 8x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (9, −4), z = −97. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 18x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="At (12, −2), z = −148. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 24x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (5, −3), z = −34. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 10x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (10, −4), z = −116. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 20x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="At (13, −2), z = −173. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 26x + y² + 4y. Use partial derivatives and justify.</w:item>
+      <w:item id="2" answer="At (6, −3), z = −45. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 12x + y² + 6y. Use partial derivatives and justify.</w:item>
+      <w:item id="3" answer="At (11, −4), z = −137. · 1) Sets both partials to zero. 2) Proves minimum and evaluates.">Minimize z = x² − 22x + y² + 8y. Use partial derivatives and justify.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

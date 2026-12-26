@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="forced">
+  <w:title>Approaching equilibrium</w:title>
+  <w:example>For y′ = 6 − 2y, the equilibrium is 3. The difference y − 3 decays exponentially.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For y′ = 6 − 2y, the equilibrium is 3. The difference y − 3 decays exponentially.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" segments="forced" />
+  <w:gate competency="integration" level="forced" after="solutions" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="y = 2 + 3 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 4 − 2y, y(0) = 5.</w:item>
+      <w:item id="2" answer="y = 7 + 8 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 21 − 3y, y(0) = 15.</w:item>
+      <w:item id="3" answer="y = 12 + 13 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 48 − 4y, y(0) = 25.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="y = 3 + 4 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 6 − 2y, y(0) = 7.</w:item>
+      <w:item id="2" answer="y = 8 + 9 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 24 − 3y, y(0) = 17.</w:item>
+      <w:item id="3" answer="y = 13 + 14 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 52 − 4y, y(0) = 27.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="y = 4 + 5 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 8 − 2y, y(0) = 9.</w:item>
+      <w:item id="2" answer="y = 9 + 10 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 27 − 3y, y(0) = 19.</w:item>
+      <w:item id="3" answer="y = 2 + 3 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 8 − 4y, y(0) = 5.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="y = 5 + 6 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 10 − 2y, y(0) = 11.</w:item>
+      <w:item id="2" answer="y = 10 + 11 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 30 − 3y, y(0) = 21.</w:item>
+      <w:item id="3" answer="y = 3 + 4 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 12 − 4y, y(0) = 7.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="y = 6 + 7 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 12 − 2y, y(0) = 13.</w:item>
+      <w:item id="2" answer="y = 11 + 12 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 33 − 3y, y(0) = 23.</w:item>
+      <w:item id="3" answer="y = 4 + 5 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 16 − 4y, y(0) = 9.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="y = 7 + 8 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 14 − 2y, y(0) = 15.</w:item>
+      <w:item id="2" answer="y = 12 + 13 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 36 − 3y, y(0) = 25.</w:item>
+      <w:item id="3" answer="y = 5 + 6 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 20 − 4y, y(0) = 11.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="y = 8 + 9 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 16 − 2y, y(0) = 17.</w:item>
+      <w:item id="2" answer="y = 13 + 14 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 39 − 3y, y(0) = 27.</w:item>
+      <w:item id="3" answer="y = 6 + 7 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 24 − 4y, y(0) = 13.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="y = 9 + 10 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 18 − 2y, y(0) = 19.</w:item>
+      <w:item id="2" answer="y = 2 + 3 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 6 − 3y, y(0) = 5.</w:item>
+      <w:item id="3" answer="y = 7 + 8 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 28 − 4y, y(0) = 15.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="y = 10 + 11 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 20 − 2y, y(0) = 21.</w:item>
+      <w:item id="2" answer="y = 3 + 4 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 9 − 3y, y(0) = 7.</w:item>
+      <w:item id="3" answer="y = 8 + 9 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 32 − 4y, y(0) = 17.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="y = 11 + 12 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 22 − 2y, y(0) = 23.</w:item>
+      <w:item id="2" answer="y = 4 + 5 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 12 − 3y, y(0) = 9.</w:item>
+      <w:item id="3" answer="y = 9 + 10 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 36 − 4y, y(0) = 19.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="y = 12 + 13 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 24 − 2y, y(0) = 25.</w:item>
+      <w:item id="2" answer="y = 5 + 6 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 15 − 3y, y(0) = 11.</w:item>
+      <w:item id="3" answer="y = 10 + 11 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 40 − 4y, y(0) = 21.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="y = 13 + 14 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 26 − 2y, y(0) = 27.</w:item>
+      <w:item id="2" answer="y = 6 + 7 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 18 − 3y, y(0) = 13.</w:item>
+      <w:item id="3" answer="y = 11 + 12 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate.">Solve y′ = 44 − 4y, y(0) = 23.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

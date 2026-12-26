@@ -4,8 +4,8 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. ∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" />
-  <w:gate competency="integration" level="reverse" after="accumulation" />
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="powersint sumint constantint XVII-1 XVII-2 XVII-3 XVII-4 XVII-5 XVII-6 XVII-7 XVII-11" />
+  <w:gate competency="integration" level="reverse" after="initial" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="2x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C.">Find ∫ 8x³ dx.</w:item>

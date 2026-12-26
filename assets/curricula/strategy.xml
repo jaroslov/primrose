@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="strategy" version="1" kind="equations" title="Choose a strategy" level="Calculus" textbook="Calculus Made Easy" subject="Math">
+  <s:credit>Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed choose a strategy.</c:completion>
+    <c:teacher>Accept any viable method backed by a specific feature. No setup or evaluation needed.</c:teacher>
+    <c:parent>Choose a strategy</c:parent>
+    <c:goal>Recognize a promising integration method before doing algebra.</c:goal>
+    <c:activity>What would lead you to use parts on x cos x?</c:activity>
+    <c:hint>Differentiating x simplifies the product.</c:hint>
+  </c:guidance>
+  <c:mastery required="mixed" />
+</c:curriculum>

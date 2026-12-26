@@ -4,8 +4,8 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. At x = 2 on y = x², the point is (2, 4) and the slope is 4. The tangent is y − 4 = 4(x − 2).</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 10" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X" />
-  <w:gate competency="calculus" level="tangents" after="chain" />
+  <s:reading lesson="Chapter 10" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X" segments="tangents VIII-1 VIII-2 VIII-3 VIII-4 VIII-5 VIII-6 VIII-7 VIII-9 VIII-10" />
+  <w:gate competency="calculus" level="tangents" after="nested" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="y − 4 = 4(x − 2). · 1) Finds point and slope. 2) Writes a line through the point.">Find the tangent to y = x² at x = 2.</w:item>

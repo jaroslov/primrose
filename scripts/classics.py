@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from compiler.proposals import C, S, W, xml
+from compiler import integration, thompson_index
 
 BOOKS = {
     'thompson': ('Calculus Made Easy', 'Silvanus P. Thompson', 'thompson/33283-t.tex'),
@@ -27,6 +28,15 @@ GUIDES = {
         'What two different functions have derivative 2x?',
         'Try x² and x² + 7. A constant disappears when you differentiate.',
         'Check the result by differentiating. Look for the constant of integration in indefinite integrals.'),
+    'strategy': ('Choose a strategy', 'Recognize a promising integration method before doing algebra.',
+                 'What would lead you to use parts on x cos x?', 'Differentiating x simplifies the product.',
+                 'Accept any viable method backed by a specific feature. No setup or evaluation needed.'),
+    'setup': ('Set up the integral', 'Turn a named method into an equivalent integral.',
+              'How does u = x² change 2x dx?', 'The whole product becomes du.',
+              'Check differentials, factors and signs. Stop before grading execution.'),
+    'execute': ('Finish a supplied setup', 'Carry out a transformation someone else has supplied.',
+                'How can you check an antiderivative?', 'Differentiate it and compare with the integrand.',
+                'Assess the supplied calculation and return to x. Method selection is already given.'),
     'grammar': (
         'Grammar and sentence analysis', 'Explain how words work together to express a thought.',
         'Say “Birds fly.” Change just one word. What changed in the picture you imagined?',
@@ -67,7 +77,9 @@ def workbook(name, rows, book):
         unit = book['unit']
         number = row[unit]
         label = f'{unit.title()} {number}'
-        ET.SubElement(node,S+'reading', lesson=label, url=row['source'])
+        reading = ET.SubElement(node,S+'reading', lesson=label, url=row['source'])
+        if 'segments' in row:
+            reading.set('segments',' '.join(row['segments']))
         ET.SubElement(node,W+'gate', competency=name, level=key, after=previous,
                       **({} if previous else {'entry':'yes'}))
         previous = key
@@ -101,9 +113,13 @@ def compile_books():
             raise ValueError(f'{title}: check {unit} order')
         catalog[key] = dict(title=title,author=author,path=path,sha256=digest,unit=unit,entries=entries)
     math = thompson.rooms()
+    sections = thompson_index.outline()
+    targets = {key:[] for key in sections}
     for name, rows, key in [('calculus',[r for r in math if r['chapter']<17],'thompson'),
                             ('integration',[r for r in math if r['chapter']>=17],'thompson'),
-                            ('grammar',reed.rooms(),'graded')]:
+                            ('grammar',reed.rooms(),'graded'),
+                            *((stage,list(integration.rooms(inventory['thompson'],stage)),'thompson')
+                              for stage in integration.STAGES)]:
         book = catalog[key]
         unit = book['unit']
         entries = {e[unit]:e for e in book['entries']}
@@ -113,17 +129,33 @@ def compile_books():
             entry = entries[row[unit]]
             if entry['source'] != row['source']:
                 raise ValueError(f'{name}: check reading link for {row["key"]}')
-            entry.setdefault('rooms',[]).append(name+'/'+row['key'])
+            target = name+'/'+row['key']
+            entry.setdefault('rooms',[]).append(target)
+            if key=='thompson':
+                row['segments'] = thompson_index.references(row,sections)
+                for ref in row['segments']:
+                    targets[ref].append(target)
         files.update(workbook(name,rows,book))
     root = ET.Element(S+'catalog')
     for key,book in catalog.items():
         volume = ET.SubElement(root,S+'book',id=key,**{k:v for k,v in book.items() if k!='entries'})
         for entry in book['entries']:
             attrs = {k:str(v) for k,v in entry.items() if k not in ('rooms',book['unit'])}
-            ET.SubElement(volume,S+'reading',id=str(entry[book['unit']]),
+            reading = ET.SubElement(volume,S+'reading',id=str(entry[book['unit']]),
                           rooms=' '.join(entry.get('rooms',[])),**attrs)
+            if key=='thompson':
+                for ref,section in sections.items():
+                    if int(section['chapter'])==entry['chapter']:
+                        ET.SubElement(reading,S+'segment',rooms=' '.join(targets[ref]),**section)
     files['catalogs/classics.xml'] = xml(root)
     return catalog,files
+
+
+def sections_for_report(files):
+    catalog = ET.fromstring(files['catalogs/classics.xml'])
+    sections = {s.get('id'):dict(s.attrib,targets=s.get('rooms').split())
+                for s in catalog.iter(S+'segment')}
+    return thompson_index.describe(sections)
 
 
 def main():
@@ -145,6 +177,8 @@ def main():
         for name,data in files.items():
             (dest/name).parent.mkdir(parents=True,exist_ok=True)
             (dest/name).write_text(data)
+    for section in sections_for_report(files):
+        print(section)
     for book in catalog.values():
         entries = book['entries']
         covered = sum(bool(e.get('rooms')) for e in entries)

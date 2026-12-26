@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="identity">
+  <w:title>Trigonometric identities</w:title>
+  <w:example>In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.</w:example>
+  <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
+  <w:parent>Try the example together. In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="XVII-13 XVII-14 XVII-15 squares" />
+  <w:gate competency="setup" level="identity" after="parts" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="½ ∫ (1 + cos(4x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(2x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 − cos(6x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(3x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 + cos(8x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(4x) dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="½ ∫ (1 − cos(10x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(5x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 + cos(12x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(6x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 − cos(14x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(7x) dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="½ ∫ (1 + cos(16x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(8x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 − cos(18x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(9x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 + cos(20x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(10x) dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="½ ∫ (1 − cos(22x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(11x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 + cos(24x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(12x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 − cos(26x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(13x) dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="½ ∫ (1 + cos(28x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(14x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 − cos(30x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(15x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 + cos(32x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(16x) dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="½ ∫ (1 − cos(34x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(17x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 + cos(36x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(18x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 − cos(38x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(19x) dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="½ ∫ (1 + cos(40x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(20x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 − cos(42x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(21x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 + cos(44x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(22x) dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="½ ∫ (1 − cos(46x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(23x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 + cos(48x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(24x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 − cos(50x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(25x) dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="½ ∫ (1 + cos(52x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(26x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 − cos(54x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(27x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 + cos(56x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(28x) dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="½ ∫ (1 − cos(58x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(29x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 + cos(60x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(30x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 − cos(62x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(31x) dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="½ ∫ (1 + cos(64x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(32x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 − cos(66x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(33x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 + cos(68x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(34x) dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="½ ∫ (1 − cos(70x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(35x) dx</w:item>
+      <w:item id="2" answer="½ ∫ (1 + cos(72x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ cos²(36x) dx</w:item>
+      <w:item id="3" answer="½ ∫ (1 − cos(74x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Trigonometric identities — ∫ sin²(37x) dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

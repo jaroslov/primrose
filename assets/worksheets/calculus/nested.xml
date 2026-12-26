@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="nested">
+  <w:title>Nested changes</w:title>
+  <w:example>If y depends on u, u on v and v on x, multiply dy/du, du/dv and dv/dx at the same point.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. If y depends on u, u on v and v on x, multiply dy/du, du/dv and dv/dx at the same point.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 9" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX" segments="nested VII-1 VII-2 VII-3" />
+  <w:gate competency="calculus" level="nested" after="chain" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="16x(4x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 2x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="294x(49x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 7x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="1152x(144x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 12x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="36x(9x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 3x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="384x(64x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 8x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="1352x(169x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 13x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="64x(16x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 4x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="486x(81x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 9x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="32x(4x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 2x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="100x(25x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 5x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="600x(100x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 10x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="72x(9x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 3x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="144x(36x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 6x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="726x(121x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 11x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="128x(16x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 4x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="196x(49x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 7x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="864x(144x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 12x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="200x(25x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 5x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="256x(64x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 8x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="1014x(169x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 13x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="288x(36x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 6x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="324x(81x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 9x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="24x(4x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 2x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="392x(49x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 7x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="400x(100x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 10x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="54x(9x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 3x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="512x(64x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 8x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="484x(121x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 11x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="96x(16x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 4x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="648x(81x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 9x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="576x(144x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 12x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="150x(25x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 5x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="800x(100x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 10x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="676x(169x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 13x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.</w:item>
+      <w:item id="2" answer="216x(36x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 6x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.</w:item>
+      <w:item id="3" answer="968x(121x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables.">Let v = 11x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

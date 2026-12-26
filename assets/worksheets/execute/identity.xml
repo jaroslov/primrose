@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="identity">
+  <w:title>Trigonometric identities</w:title>
+  <w:example>In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.</w:example>
+  <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
+  <w:parent>Try the example together. In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="XVII-13 XVII-14 XVII-15 squares" />
+  <w:gate competency="execute" level="identity" after="parts" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="x/2 + sin(4x)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(4x)) dx</w:item>
+      <w:item id="2" answer="x/2 − sin(6x)/12 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(6x)) dx</w:item>
+      <w:item id="3" answer="x/2 + sin(8x)/16 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(8x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="x/2 − sin(10x)/20 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(10x)) dx</w:item>
+      <w:item id="2" answer="x/2 + sin(12x)/24 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(12x)) dx</w:item>
+      <w:item id="3" answer="x/2 − sin(14x)/28 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(14x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x/2 + sin(16x)/32 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(16x)) dx</w:item>
+      <w:item id="2" answer="x/2 − sin(18x)/36 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(18x)) dx</w:item>
+      <w:item id="3" answer="x/2 + sin(20x)/40 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(20x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x/2 − sin(22x)/44 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(22x)) dx</w:item>
+      <w:item id="2" answer="x/2 + sin(24x)/48 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(24x)) dx</w:item>
+      <w:item id="3" answer="x/2 − sin(26x)/52 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(26x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x/2 + sin(28x)/56 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(28x)) dx</w:item>
+      <w:item id="2" answer="x/2 − sin(30x)/60 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(30x)) dx</w:item>
+      <w:item id="3" answer="x/2 + sin(32x)/64 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(32x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="x/2 − sin(34x)/68 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(34x)) dx</w:item>
+      <w:item id="2" answer="x/2 + sin(36x)/72 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(36x)) dx</w:item>
+      <w:item id="3" answer="x/2 − sin(38x)/76 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(38x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x/2 + sin(40x)/80 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(40x)) dx</w:item>
+      <w:item id="2" answer="x/2 − sin(42x)/84 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(42x)) dx</w:item>
+      <w:item id="3" answer="x/2 + sin(44x)/88 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(44x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x/2 − sin(46x)/92 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(46x)) dx</w:item>
+      <w:item id="2" answer="x/2 + sin(48x)/96 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(48x)) dx</w:item>
+      <w:item id="3" answer="x/2 − sin(50x)/100 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(50x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x/2 + sin(52x)/104 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(52x)) dx</w:item>
+      <w:item id="2" answer="x/2 − sin(54x)/108 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(54x)) dx</w:item>
+      <w:item id="3" answer="x/2 + sin(56x)/112 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(56x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x/2 − sin(58x)/116 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(58x)) dx</w:item>
+      <w:item id="2" answer="x/2 + sin(60x)/120 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(60x)) dx</w:item>
+      <w:item id="3" answer="x/2 − sin(62x)/124 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(62x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x/2 + sin(64x)/128 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(64x)) dx</w:item>
+      <w:item id="2" answer="x/2 − sin(66x)/132 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(66x)) dx</w:item>
+      <w:item id="3" answer="x/2 + sin(68x)/136 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(68x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x/2 − sin(70x)/140 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(70x)) dx</w:item>
+      <w:item id="2" answer="x/2 + sin(72x)/144 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(72x)) dx</w:item>
+      <w:item id="3" answer="x/2 − sin(74x)/148 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(74x)) dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

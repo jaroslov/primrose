@@ -8,5 +8,5 @@
     <c:activity>A square has side x. What new pieces appear if each side grows by h?</c:activity>
     <c:hint>Two strips of area xh and one corner of area h². Divide the change by h to get 2x + h.</c:hint>
   </c:guidance>
-  <c:mastery required="symbols smallness rates powers constants products successive motion chain tangents extrema concavity inverse growth trigonometric partial" />
+  <c:mastery required="symbols smallness rates powers fractional constants products productrule quotient successive motion chain nested tangents extrema concavity inverse decompose denominators growth logarithms decay trigonometric partial stationary" />
 </c:curriculum>

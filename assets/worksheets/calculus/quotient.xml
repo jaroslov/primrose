@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="quotient">
+  <w:title>The quotient rule</w:title>
+  <w:example>For u/v use (u′v − uv′)/v² where v ≠ 0. Keep the subtraction in order.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For u/v use (u′v − uv′)/v² where v ≠ 0. Keep the subtraction in order.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" segments="quotient III-7 III-8 III-9 III-10 XII-11" />
+  <w:gate competency="calculus" level="quotient" after="productrule" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="5/(x + 3)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 2)/(x + 3) where defined.</w:item>
+      <w:item id="2" answer="23/(x + 8)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 7)/(x + 8) where defined.</w:item>
+      <w:item id="3" answer="51/(x + 13)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 12)/(x + 13) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="7/(x + 4)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 3)/(x + 4) where defined.</w:item>
+      <w:item id="2" answer="26/(x + 9)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 8)/(x + 9) where defined.</w:item>
+      <w:item id="3" answer="55/(x + 14)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 13)/(x + 14) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="9/(x + 5)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 4)/(x + 5) where defined.</w:item>
+      <w:item id="2" answer="29/(x + 10)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 9)/(x + 10) where defined.</w:item>
+      <w:item id="3" answer="11/(x + 3)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 2)/(x + 3) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="11/(x + 6)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 5)/(x + 6) where defined.</w:item>
+      <w:item id="2" answer="32/(x + 11)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 10)/(x + 11) where defined.</w:item>
+      <w:item id="3" answer="15/(x + 4)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 3)/(x + 4) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="13/(x + 7)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 6)/(x + 7) where defined.</w:item>
+      <w:item id="2" answer="35/(x + 12)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 11)/(x + 12) where defined.</w:item>
+      <w:item id="3" answer="19/(x + 5)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 4)/(x + 5) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="15/(x + 8)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 7)/(x + 8) where defined.</w:item>
+      <w:item id="2" answer="38/(x + 13)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 12)/(x + 13) where defined.</w:item>
+      <w:item id="3" answer="23/(x + 6)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 5)/(x + 6) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="17/(x + 9)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 8)/(x + 9) where defined.</w:item>
+      <w:item id="2" answer="41/(x + 14)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 13)/(x + 14) where defined.</w:item>
+      <w:item id="3" answer="27/(x + 7)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 6)/(x + 7) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="19/(x + 10)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 9)/(x + 10) where defined.</w:item>
+      <w:item id="2" answer="8/(x + 3)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 2)/(x + 3) where defined.</w:item>
+      <w:item id="3" answer="31/(x + 8)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 7)/(x + 8) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="21/(x + 11)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 10)/(x + 11) where defined.</w:item>
+      <w:item id="2" answer="11/(x + 4)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 3)/(x + 4) where defined.</w:item>
+      <w:item id="3" answer="35/(x + 9)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 8)/(x + 9) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="23/(x + 12)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 11)/(x + 12) where defined.</w:item>
+      <w:item id="2" answer="14/(x + 5)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 4)/(x + 5) where defined.</w:item>
+      <w:item id="3" answer="39/(x + 10)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 9)/(x + 10) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="25/(x + 13)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 12)/(x + 13) where defined.</w:item>
+      <w:item id="2" answer="17/(x + 6)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 5)/(x + 6) where defined.</w:item>
+      <w:item id="3" answer="43/(x + 11)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 10)/(x + 11) where defined.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="27/(x + 14)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (1x − 13)/(x + 14) where defined.</w:item>
+      <w:item id="2" answer="20/(x + 7)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (2x − 6)/(x + 7) where defined.</w:item>
+      <w:item id="3" answer="47/(x + 12)². · 1) Subtracts in order. 2) Squares denominator and simplifies.">Differentiate (3x − 11)/(x + 12) where defined.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

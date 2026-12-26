@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="fractions">
+  <w:title>Partial fractions</w:title>
+  <w:example>Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.</w:example>
+  <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
+  <w:parent>Try the example together. Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 integratefractions XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" />
+  <w:gate competency="setup" level="fractions" after="substitute" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="∫ [2/(x − 1) + 1/(x + 3)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (3x + 5)/[(x − 1)(x + 3)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 2/x² + 1/(x + 3)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 5x + 6)/[x²(x + 3)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 2/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 2x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="∫ [3/(x − 1) + 1/(x + 4)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (4x + 11)/[(x − 1)(x + 4)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 3/x² + 1/(x + 4)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 7x + 12)/[x²(x + 4)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 3/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 3x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="∫ [4/(x − 1) + 1/(x + 5)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (5x + 19)/[(x − 1)(x + 5)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 4/x² + 1/(x + 5)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 9x + 20)/[x²(x + 5)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 4/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 4x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="∫ [5/(x − 1) + 1/(x + 6)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (6x + 29)/[(x − 1)(x + 6)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 5/x² + 1/(x + 6)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 11x + 30)/[x²(x + 6)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 5/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 5x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="∫ [6/(x − 1) + 1/(x + 7)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (7x + 41)/[(x − 1)(x + 7)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 6/x² + 1/(x + 7)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 13x + 42)/[x²(x + 7)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 6/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 6x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="∫ [7/(x − 1) + 1/(x + 8)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (8x + 55)/[(x − 1)(x + 8)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 7/x² + 1/(x + 8)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 15x + 56)/[x²(x + 8)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 7/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 7x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="∫ [8/(x − 1) + 1/(x + 9)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (9x + 71)/[(x − 1)(x + 9)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 8/x² + 1/(x + 9)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 17x + 72)/[x²(x + 9)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 8/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 8x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="∫ [9/(x − 1) + 1/(x + 10)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (10x + 89)/[(x − 1)(x + 10)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 9/x² + 1/(x + 10)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 19x + 90)/[x²(x + 10)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 9/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 9x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="∫ [10/(x − 1) + 1/(x + 11)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (11x + 109)/[(x − 1)(x + 11)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 10/x² + 1/(x + 11)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 21x + 110)/[x²(x + 11)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 10/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 10x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="∫ [11/(x − 1) + 1/(x + 12)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (12x + 131)/[(x − 1)(x + 12)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 11/x² + 1/(x + 12)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 23x + 132)/[x²(x + 12)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 11/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 11x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="∫ [12/(x − 1) + 1/(x + 13)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (13x + 155)/[(x − 1)(x + 13)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 12/x² + 1/(x + 13)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 25x + 156)/[x²(x + 13)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 12/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 12x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="∫ [13/(x − 1) + 1/(x + 14)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (14x + 181)/[(x − 1)(x + 14)] dx</w:item>
+      <w:item id="2" answer="∫ [1/x + 13/x² + 1/(x + 14)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (2x² + 27x + 182)/[x²(x + 14)] dx</w:item>
+      <w:item id="3" answer="∫ [1/x + 13/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Partial fractions — ∫ (x² + 13x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

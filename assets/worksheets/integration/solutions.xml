@@ -4,8 +4,8 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" />
-  <w:gate competency="integration" level="solutions" after="parts" />
+  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" segments="solutions" />
+  <w:gate competency="integration" level="solutions" after="trigsub" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="Yes, y′ = −8 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero.">Check whether y = 2 exp(−4x) solves y′ + 4y = 0.</w:item>

@@ -4,7 +4,7 @@ The chapter headings and numbered exercise counts are extracted. The exercises
 below are authored models of selected ideas, not transcriptions of the problems.
 """
 from pathlib import Path
-from compiler import differentiation
+from compiler import differentiation, integration, thompson_skills
 import re
 
 SOURCE = Path(__file__).resolve().parents[1] / 'assets/sources/thompson/33283-t.tex'
@@ -143,4 +143,4 @@ def rooms():
     practice = [dict(key=key, chapter=n, title=title, example=example, source=chapters[n-1]['source'],
                  sheets=[questions(key,a) for a in range(2,14)])
             for n,key,title,example in TOPICS]
-    return sorted(practice + differentiation.rooms(chapters), key=lambda r:r['chapter'])
+    return sorted(practice + differentiation.rooms(chapters) + list(thompson_skills.rooms(chapters)) + list(integration.combined(chapters)), key=lambda r:r['chapter'])

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="trigsub">
+  <w:title>Trig substitution · supplement</w:title>
+  <w:example>Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.</w:example>
+  <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
+  <w:parent>Try the example together. Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="radical XIX-1" />
+  <w:gate competency="execute" level="trigsub" after="fractions" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="[x√(4 − x²) + 4 arcsin(x/2)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 2 sin θ, |θ| &lt; π/2 → 4∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/2)/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 2 tan θ, |θ| &lt; π/2 → (1/2)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(2/x)/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 2 sec θ, 0 &lt; θ &lt; π/2 → (1/2)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="[x√(9 − x²) + 9 arcsin(x/3)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 3 sin θ, |θ| &lt; π/2 → 9∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/3)/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 3 tan θ, |θ| &lt; π/2 → (1/3)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(3/x)/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 3 sec θ, 0 &lt; θ &lt; π/2 → (1/3)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="[x√(16 − x²) + 16 arcsin(x/4)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 4 sin θ, |θ| &lt; π/2 → 16∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/4)/4 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 4 tan θ, |θ| &lt; π/2 → (1/4)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(4/x)/4 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 4 sec θ, 0 &lt; θ &lt; π/2 → (1/4)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="[x√(25 − x²) + 25 arcsin(x/5)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 5 sin θ, |θ| &lt; π/2 → 25∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/5)/5 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 5 tan θ, |θ| &lt; π/2 → (1/5)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(5/x)/5 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 5 sec θ, 0 &lt; θ &lt; π/2 → (1/5)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="[x√(36 − x²) + 36 arcsin(x/6)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 6 sin θ, |θ| &lt; π/2 → 36∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/6)/6 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 6 tan θ, |θ| &lt; π/2 → (1/6)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(6/x)/6 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 6 sec θ, 0 &lt; θ &lt; π/2 → (1/6)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="[x√(49 − x²) + 49 arcsin(x/7)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 7 sin θ, |θ| &lt; π/2 → 49∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/7)/7 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 7 tan θ, |θ| &lt; π/2 → (1/7)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(7/x)/7 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 7 sec θ, 0 &lt; θ &lt; π/2 → (1/7)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="[x√(64 − x²) + 64 arcsin(x/8)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 8 sin θ, |θ| &lt; π/2 → 64∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/8)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 8 tan θ, |θ| &lt; π/2 → (1/8)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(8/x)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 8 sec θ, 0 &lt; θ &lt; π/2 → (1/8)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="[x√(81 − x²) + 81 arcsin(x/9)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 9 sin θ, |θ| &lt; π/2 → 81∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/9)/9 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 9 tan θ, |θ| &lt; π/2 → (1/9)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(9/x)/9 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 9 sec θ, 0 &lt; θ &lt; π/2 → (1/9)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="[x√(100 − x²) + 100 arcsin(x/10)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 10 sin θ, |θ| &lt; π/2 → 100∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/10)/10 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 10 tan θ, |θ| &lt; π/2 → (1/10)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(10/x)/10 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 10 sec θ, 0 &lt; θ &lt; π/2 → (1/10)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="[x√(121 − x²) + 121 arcsin(x/11)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 11 sin θ, |θ| &lt; π/2 → 121∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/11)/11 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 11 tan θ, |θ| &lt; π/2 → (1/11)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(11/x)/11 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 11 sec θ, 0 &lt; θ &lt; π/2 → (1/11)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="[x√(144 − x²) + 144 arcsin(x/12)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 12 sin θ, |θ| &lt; π/2 → 144∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/12)/12 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 12 tan θ, |θ| &lt; π/2 → (1/12)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(12/x)/12 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 12 sec θ, 0 &lt; θ &lt; π/2 → (1/12)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="[x√(169 − x²) + 169 arcsin(x/13)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 13 sin θ, |θ| &lt; π/2 → 169∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="arctan(x/13)/13 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 13 tan θ, |θ| &lt; π/2 → (1/13)∫ 1 dθ</w:item>
+      <w:item id="3" answer="arccos(13/x)/13 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 13 sec θ, 0 &lt; θ &lt; π/2 → (1/13)∫ 1 dθ</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

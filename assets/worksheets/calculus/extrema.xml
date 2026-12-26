@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For f(x) = x² − 6x, the slope 2x − 6 changes from negative to positive at x = 3. The minimum is −9.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 11" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI" />
+  <s:reading lesson="Chapter 11" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI" segments="extrema optimize IX-1 IX-2 IX-3 IX-4 IX-5 IX-6 IX-7 IX-8 IX-9 IX-10 IX-11 IX-12 X-1 X-2 X-3 X-4 X-5 X-6 X-7 X-8 X-9 X-10 X-11 X-12 XII-14 XIII-11 XIII-12 XIII-13 XIV-15" />
   <w:gate competency="calculus" level="extrema" after="tangents" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

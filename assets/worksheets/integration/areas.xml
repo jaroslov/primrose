@@ -4,8 +4,8 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" />
-  <w:gate competency="integration" level="areas" after="reverse" />
+  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="areas XVIII-1 XVIII-2 XVIII-3 XVIII-4 XVIII-5 XVIII-14" />
+  <w:gate competency="integration" level="areas" after="standard" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area.">Find the area under y = 4x from x = 0 to x = 4.</w:item>

@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For y = x(x + 2), both factors vary. The slope is (x + 2) + x = 2x + 2.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" />
+  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" segments="sums products quotient III-1 III-2 III-3 III-4 III-5 III-6 III-7 III-8 III-9 III-10 XII-8 XII-10 XII-11 XII-12 XIV-8" />
   <w:gate competency="calculus" level="products" after="constants" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

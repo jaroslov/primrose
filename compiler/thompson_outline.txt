@@ -1,0 +1,88 @@
+1118 symbols Differentials and the integral sign
+1166 smallness Orders of smallness
+1350 rates Relative rates
+1576 notation Reading differential notation
+1615 powers Deriving the power rule
+1837 negative Negative powers
+1863 fractional Fractional powers
+1890 exI Exercises I
+1919 constants Adding a constant
+1976 factors Constant multiples
+2184 exII Exercises II
+2270 sums Sums and differences
+2341 products Products
+2433 quotient Quotients
+2741 exIII Exercises III
+2834 successive Higher derivatives
+2913 exIV Exercises IV
+2930 motion Position and velocity
+3046 acceleration Acceleration
+3331 angular Angular motion
+3383 exV Exercises V
+3465 chain Change of variable in differentiation
+3731 exVI Exercises VI
+3756 nested Several successive changes of variable
+3811 exVII Exercises VII
+3826 tangents Interpreting a derivative as slope
+4215 exVIII Exercises VIII
+4273 extrema Stationary points and extrema
+4564 optimize Applied optimization
+4874 exIX Exercises IX
+4936 concavity Change of slope and tests for extrema
+5136 exX Exercises X
+5224 linear Partial fractions with distinct linear factors
+5365 quadratic Irreducible quadratic factors
+5439 repeatedfactor Repeated factors
+5575 exXI Exercises XI
+5618 inverse Derivative of an inverse function
+5709 interest Simple and compound interest
+5881 growth The exponential function
+5986 series Exponential series
+6096 logarithms Natural logarithms
+6200 logequations Exponential and logarithmic equations
+6472 exXII Exercises XII
+6529 logcurve Graph of the logarithm
+6578 decay Exponential decay
+6668 timeconstant Time constants and applications
+6830 exXIII Exercises XIII
+6912 trigonometric Derivatives of sine and cosine
+7090 secondtrig Second derivatives of sine and cosine
+7119 trigchain Compositions and other trigonometric functions
+7219 exXIV Exercises XIV
+7276 partial One variable at a time
+7366 total Total differentials and applications
+7417 stationary Extrema with two variables
+7499 exXV Exercises XV
+7560 accumulation Summation and limiting totals
+7646 initial Recovering curves from slopes
+7773 exXVI Exercises XVI
+7794 powersint Reversing the power rule
+7981 sumint Integrating sums and differences
+8014 constantint Constants and initial values
+8136 expand Expanding products
+8162 standard Logarithmic, exponential and trigonometric forms
+8237 multiple Double and triple integrals
+8306 exXVII Exercises XVII
+8350 areas Definite integrals and areas
+8777 polar Areas in polar coordinates
+8828 volume Volumes by integration
+8883 means Quadratic means
+8942 exXVIII Exercises XVIII
+9011 methods Choosing a transformation
+9021 parts Integration by parts
+9069 squares Squared cosine by parts and identities
+9091 repeated Repeating integration by parts
+9116 radical A radical by parts and inverse sine
+9152 substitute Substitution and standard forms
+9204 integratefractions Integrating partial fractions
+9221 pitfalls Exceptions and indeterminate forms
+9231 triumphs Applications to differential equations
+9295 exXIX Exercises XIX
+9328 solutions Homogeneous first-order equations
+9426 forced Constant forcing and equilibrium
+9491 periodic Sinusoidal forcing
+9625 integratingfactor Exact equations and integrating factors
+9711 oscillator Oscillation
+9759 hyperbolic Second-order exponential solutions
+9814 damping Damped oscillations
+9842 wave The wave equation

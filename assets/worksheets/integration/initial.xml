@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="initial">
+  <w:title>Recovering a curve from a slope</w:title>
+  <w:example>If y′ = 2x, then y = x² + C. Passing through (1, 4) fixes C = 3.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. If y′ = 2x, then y = x² + C. Passing through (1, 4) fixes C = 3.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 17" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" segments="initial XVI-4 XVI-5" />
+  <w:gate competency="integration" level="initial" after="accumulation" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="y = 2x² + 3x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 4x + 3 passing through (1, 6).</w:item>
+      <w:item id="2" answer="y = 7x² + 8x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 14x + 8 passing through (2, 46).</w:item>
+      <w:item id="3" answer="y = 12x² + 13x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 24x + 13 passing through (3, 150).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="y = 3x² + 4x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 6x + 4 passing through (1, 8).</w:item>
+      <w:item id="2" answer="y = 8x² + 9x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 16x + 9 passing through (2, 52).</w:item>
+      <w:item id="3" answer="y = 13x² + 14x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 26x + 14 passing through (3, 162).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="y = 4x² + 5x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 8x + 5 passing through (1, 10).</w:item>
+      <w:item id="2" answer="y = 9x² + 10x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 18x + 10 passing through (2, 58).</w:item>
+      <w:item id="3" answer="y = 2x² + 3x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 4x + 3 passing through (3, 30).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="y = 5x² + 6x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 10x + 6 passing through (1, 12).</w:item>
+      <w:item id="2" answer="y = 10x² + 11x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 20x + 11 passing through (2, 64).</w:item>
+      <w:item id="3" answer="y = 3x² + 4x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 6x + 4 passing through (3, 42).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="y = 6x² + 7x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 12x + 7 passing through (1, 14).</w:item>
+      <w:item id="2" answer="y = 11x² + 12x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 22x + 12 passing through (2, 70).</w:item>
+      <w:item id="3" answer="y = 4x² + 5x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 8x + 5 passing through (3, 54).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="y = 7x² + 8x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 14x + 8 passing through (1, 16).</w:item>
+      <w:item id="2" answer="y = 12x² + 13x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 24x + 13 passing through (2, 76).</w:item>
+      <w:item id="3" answer="y = 5x² + 6x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 10x + 6 passing through (3, 66).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="y = 8x² + 9x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 16x + 9 passing through (1, 18).</w:item>
+      <w:item id="2" answer="y = 13x² + 14x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 26x + 14 passing through (2, 82).</w:item>
+      <w:item id="3" answer="y = 6x² + 7x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 12x + 7 passing through (3, 78).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="y = 9x² + 10x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 18x + 10 passing through (1, 20).</w:item>
+      <w:item id="2" answer="y = 2x² + 3x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 4x + 3 passing through (2, 16).</w:item>
+      <w:item id="3" answer="y = 7x² + 8x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 14x + 8 passing through (3, 90).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="y = 10x² + 11x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 20x + 11 passing through (1, 22).</w:item>
+      <w:item id="2" answer="y = 3x² + 4x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 6x + 4 passing through (2, 22).</w:item>
+      <w:item id="3" answer="y = 8x² + 9x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 16x + 9 passing through (3, 102).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="y = 11x² + 12x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 22x + 12 passing through (1, 24).</w:item>
+      <w:item id="2" answer="y = 4x² + 5x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 8x + 5 passing through (2, 28).</w:item>
+      <w:item id="3" answer="y = 9x² + 10x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 18x + 10 passing through (3, 114).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="y = 12x² + 13x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 24x + 13 passing through (1, 26).</w:item>
+      <w:item id="2" answer="y = 5x² + 6x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 10x + 6 passing through (2, 34).</w:item>
+      <w:item id="3" answer="y = 10x² + 11x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 20x + 11 passing through (3, 126).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="y = 13x² + 14x + 1. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 26x + 14 passing through (1, 28).</w:item>
+      <w:item id="2" answer="y = 6x² + 7x + 2. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 12x + 7 passing through (2, 40).</w:item>
+      <w:item id="3" answer="y = 11x² + 12x + 3. · 1) Recovers both terms. 2) Uses point to fix constant.">Find the curve with dy/dx = 22x + 12 passing through (3, 138).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

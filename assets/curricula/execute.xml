@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="execute" version="1" kind="equations" title="Finish a supplied setup" level="Calculus" textbook="Calculus Made Easy" subject="Math">
+  <s:credit>Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed finish a supplied setup.</c:completion>
+    <c:teacher>Assess the supplied calculation and return to x. Method selection is already given.</c:teacher>
+    <c:parent>Finish a supplied setup</c:parent>
+    <c:goal>Carry out a transformation someone else has supplied.</c:goal>
+    <c:activity>How can you check an antiderivative?</c:activity>
+    <c:hint>Differentiate it and compare with the integrand.</c:hint>
+  </c:guidance>
+  <c:mastery required="direct parts identity repeated substitute fractions trigsub mixed" />
+</c:curriculum>

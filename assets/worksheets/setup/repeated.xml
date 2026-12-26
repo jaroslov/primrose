@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="repeated">
+  <w:title>Repeated integration by parts</w:title>
+  <w:example>Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.</w:example>
+  <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
+  <w:parent>Try the example together. Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="repeated XIX-6" />
+  <w:gate competency="setup" level="repeated" after="identity" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="u = 2x², dv = eˣ dx → 2x² eˣ − 4(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 2x² eˣ dx</w:item>
+      <w:item id="2" answer="u = 3x², dv = sin x dx → −3x² cos x + 6(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 3x² sin x dx</w:item>
+      <w:item id="3" answer="u = 4x², dv = eˣ dx → 4x² eˣ − 8(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 4x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 5x² sin x dx</w:item>
+      <w:item id="2" answer="u = 6x², dv = eˣ dx → 6x² eˣ − 12(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 6x² eˣ dx</w:item>
+      <w:item id="3" answer="u = 7x², dv = sin x dx → −7x² cos x + 14(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 7x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="u = 8x², dv = eˣ dx → 8x² eˣ − 16(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 8x² eˣ dx</w:item>
+      <w:item id="2" answer="u = 9x², dv = sin x dx → −9x² cos x + 18(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 9x² sin x dx</w:item>
+      <w:item id="3" answer="u = 10x², dv = eˣ dx → 10x² eˣ − 20(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 10x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="u = 11x², dv = sin x dx → −11x² cos x + 22(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 11x² sin x dx</w:item>
+      <w:item id="2" answer="u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 12x² eˣ dx</w:item>
+      <w:item id="3" answer="u = 13x², dv = sin x dx → −13x² cos x + 26(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 13x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="u = 14x², dv = eˣ dx → 14x² eˣ − 28(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 14x² eˣ dx</w:item>
+      <w:item id="2" answer="u = 15x², dv = sin x dx → −15x² cos x + 30(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 15x² sin x dx</w:item>
+      <w:item id="3" answer="u = 16x², dv = eˣ dx → 16x² eˣ − 32(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 16x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="u = 17x², dv = sin x dx → −17x² cos x + 34(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 17x² sin x dx</w:item>
+      <w:item id="2" answer="u = 18x², dv = eˣ dx → 18x² eˣ − 36(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 18x² eˣ dx</w:item>
+      <w:item id="3" answer="u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 19x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="u = 20x², dv = eˣ dx → 20x² eˣ − 40(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 20x² eˣ dx</w:item>
+      <w:item id="2" answer="u = 21x², dv = sin x dx → −21x² cos x + 42(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 21x² sin x dx</w:item>
+      <w:item id="3" answer="u = 22x², dv = eˣ dx → 22x² eˣ − 44(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 22x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="u = 23x², dv = sin x dx → −23x² cos x + 46(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 23x² sin x dx</w:item>
+      <w:item id="2" answer="u = 24x², dv = eˣ dx → 24x² eˣ − 48(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 24x² eˣ dx</w:item>
+      <w:item id="3" answer="u = 25x², dv = sin x dx → −25x² cos x + 50(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 25x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 26x² eˣ dx</w:item>
+      <w:item id="2" answer="u = 27x², dv = sin x dx → −27x² cos x + 54(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 27x² sin x dx</w:item>
+      <w:item id="3" answer="u = 28x², dv = eˣ dx → 28x² eˣ − 56(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 28x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="u = 29x², dv = sin x dx → −29x² cos x + 58(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 29x² sin x dx</w:item>
+      <w:item id="2" answer="u = 30x², dv = eˣ dx → 30x² eˣ − 60(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 30x² eˣ dx</w:item>
+      <w:item id="3" answer="u = 31x², dv = sin x dx → −31x² cos x + 62(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 31x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="u = 32x², dv = eˣ dx → 32x² eˣ − 64(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 32x² eˣ dx</w:item>
+      <w:item id="2" answer="u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 33x² sin x dx</w:item>
+      <w:item id="3" answer="u = 34x², dv = eˣ dx → 34x² eˣ − 68(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 34x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="u = 35x², dv = sin x dx → −35x² cos x + 70(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 35x² sin x dx</w:item>
+      <w:item id="2" answer="u = 36x², dv = eˣ dx → 36x² eˣ − 72(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 36x² eˣ dx</w:item>
+      <w:item id="3" answer="u = 37x², dv = sin x dx → −37x² cos x + 74(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Repeated integration by parts — ∫ 37x² sin x dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

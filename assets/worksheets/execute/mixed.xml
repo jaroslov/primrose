@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="mixed">
+  <w:title>Mixed integrals</w:title>
+  <w:example>Use the supplied transformation. Check the result by differentiating with respect to x.</w:example>
+  <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
+  <w:parent>Try the example together. Use the supplied transformation. Check the result by differentiating with respect to x.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-13 XVII-14 XVII-15 XVII-16 XVII-17 XVII-18 methods parts squares repeated radical substitute integratefractions XIX-1 XIX-2 XIX-3 XIX-4 XIX-5 XIX-6 XIX-7 XIX-8 XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" />
+  <w:gate competency="execute" level="mixed" after="trigsub" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2x³ + 3x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">6∫ x² dx + 3∫ 1 dx</w:item>
+      <w:item id="2" answer="2(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 2x, dv = eˣ dx → 2x eˣ − 2∫ eˣ dx</w:item>
+      <w:item id="3" answer="x/2 + sin(8x)/16 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(8x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="5(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="2" answer="3 ln(eˣ + 4) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = eˣ + 4, du = eˣ dx → 3∫ du/u</w:item>
+      <w:item id="3" answer="ln|x| + 3 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 3/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="[x√(16 − x²) + 16 arcsin(x/4)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 4 sin θ, |θ| &lt; π/2 → 16∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="4 ln|x| − 5x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">4∫ dx/x − 5∫ 1 dx</w:item>
+      <w:item id="3" answer="4x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = ln x, dv = 4 dx → 4x ln x − 4∫ 1 dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x/2 − sin(22x)/44 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(22x)) dx</w:item>
+      <w:item id="2" answer="12eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="3" answer="(ln x + 5)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = ln x + 5, du = dx/x → ∫ u² du</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 ln|x − 1| + ln|x + 7| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [6/(x − 1) + 1/(x + 7)] dx</w:item>
+      <w:item id="2" answer="arctan(x/6)/6 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 6 tan θ, |θ| &lt; π/2 → (1/6)∫ 1 dθ</w:item>
+      <w:item id="3" answer="6 sin x + 7eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">6∫ cos x dx + 7∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 7x, dv = cos x dx → 7x sin x − 7∫ sin x dx</w:item>
+      <w:item id="2" answer="x/2 + sin(36x)/72 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(36x)) dx</w:item>
+      <w:item id="3" answer="19(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx)</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="sin(x² + 8) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = x² + 8, du = 2x dx → ∫ cos u du</w:item>
+      <w:item id="2" answer="ln|x| − 8/x + ln|x + 9| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 8/x² + 1/(x + 9)] dx</w:item>
+      <w:item id="3" answer="arccos(8/x)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 8 sec θ, 0 &lt; θ &lt; π/2 → (1/8)∫ 1 dθ</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9x³ + 10x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">27∫ x² dx + 10∫ 1 dx</w:item>
+      <w:item id="2" answer="9(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 9x, dv = eˣ dx → 9x eˣ − 9∫ eˣ dx</w:item>
+      <w:item id="3" answer="x/2 − sin(50x)/100 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 − cos(50x)) dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="26eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="2" answer="10 ln(eˣ + 11) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = eˣ + 11, du = eˣ dx → 10∫ du/u</w:item>
+      <w:item id="3" answer="ln|x| + 10 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 10/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="[x√(121 − x²) + 121 arcsin(x/11)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 11 sin θ, |θ| &lt; π/2 → 121∫ cos² θ dθ</w:item>
+      <w:item id="2" answer="11 ln|x| − 12x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">11∫ dx/x − 12∫ 1 dx</w:item>
+      <w:item id="3" answer="11x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = ln x, dv = 11 dx → 11x ln x − 11∫ 1 dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x/2 + sin(64x)/128 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">½ ∫ (1 + cos(64x)) dx</w:item>
+      <w:item id="2" answer="33(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="3" answer="(ln x + 12)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = ln x + 12, du = dx/x → ∫ u² du</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13 ln|x − 1| + ln|x + 14| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [13/(x − 1) + 1/(x + 14)] dx</w:item>
+      <w:item id="2" answer="arctan(x/13)/13 + C · 1) Correct integration from supplied work. 2) Back in x with + C.">x = 13 tan θ, |θ| &lt; π/2 → (1/13)∫ 1 dθ</w:item>
+      <w:item id="3" answer="13 sin x + 14eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">13∫ cos x dx + 14∫ eˣ dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

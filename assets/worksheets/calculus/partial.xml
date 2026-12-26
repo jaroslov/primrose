@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For z = x²y, varying x alone gives 2xy. Varying y alone gives x².</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 16" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" />
+  <s:reading lesson="Chapter 16" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" segments="partial XV-1 XV-2 XV-3" />
   <w:gate competency="calculus" level="partial" after="trigonometric" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

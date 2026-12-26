@@ -436,8 +436,8 @@ support may open at the beginning of the book.
 
 `compiler/thompson.py` and `compiler/differentiation.py` supply chapter practice.
 Chapters I–XVI and XVII–XXI are separate workbooks with independent progress.
-One room per chapter samples the material. An exercise counted in the inventory
-does not imply an equivalent practice question. `compiler/reed.py` indexes both
+The chapter sequence includes focused practice in `compiler/thompson_skills.py`
+and `compiler/integration.py`. `compiler/reed.py` indexes both
 English books and supplies the first twelve Graded lessons. It extracts some
 sentence lists and uses authored patterns for the other tasks. A worksheet
 diagram records a subject and predicate for the example. The learner draws
@@ -447,3 +447,41 @@ For each new worksheet, include a reading reference and a competency gate.
 The publisher checks both directions between the reading inventory and the
 worksheets. A reading with no published practice appears as Reading only.
 The Bluebonnet PDF page checker remains separate.
+
+### Thompson outline and integration practice
+
+The three additional workbooks are independently startable. Open the same
+numbered **Mixed integrals** set in each to use identical examples. The map
+offers links to the matching previews. Saved attempts draw sets independently.
+
+* **Choose a strategy** asks for a viable method and the feature that suggests it.
+* **Set up the integral** supplies the method and stops at an equivalent integral.
+* **Finish a supplied setup** supplies the transformation and asks for an antiderivative.
+
+The setup and execution workbooks also have focused drills. The chapter
+workbook uses full solutions. Trig substitution is an editorial supplement.
+
+`compiler/thompson_outline.txt` gives the first TeX line, stable ID and label
+of each narrative section or exercise set. The edition hash protects those
+boundaries. The indexer detects individual numbered items, preserving subparts
+together. Its ITEMS table associates each with a related topic or a dash for
+an item without a match. BINDINGS and the worksheet models connect rooms to
+topics. Related practice may cover only a supporting skill. It does not prove
+an original exercise was reproduced or all of its demands were met.
+
+`./scripts/classics.py --write` emits both worksheet references and the reverse
+catalog. The publisher and `./scripts/thompson.py` reject mismatches. The latter
+also accepts `--edition PATH` for a proposed XML directory. Coverage spans the
+numbered chapters, excluding front matter, epilogue, tables and answer keys.
+Use the printed page numbers of the Gutenberg edition.
+
+```sh
+./scripts/thompson.py --room setup/fractions
+./scripts/thompson.py --source XIX-9
+./scripts/thompson.py --page 230
+./scripts/thompson.py --gaps
+./scripts/thompson.py --strict
+```
+
+Strict mode fails while any narrative section or numbered item has no related room.
+The generated `thompson.html` is accessible from the reading index and room map.

@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
-const {execFileSync} = require('node:child_process');
+const printedPages = require('./printed-pages.cjs');
 const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
 
 (async()=>{
@@ -19,10 +19,18 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     const rooms = await page.evaluate(()=>Object.values(practiceBooks)
       .filter(book=>book.textbook)
       .flatMap(book=>Object.keys(book.rooms).map(key=>[book.id,key])));
-    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['calculus','grammar','integration']);
+    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['calculus','execute','grammar','integration','setup','strategy']);
     await page.goto(origin+'/readings.html');
     assert.equal(await page.locator('li').count(),289);
     assert.equal(await page.locator('li span a').count(),rooms.length);
+    await page.goto(origin+'/thompson.html#XIX-9');
+    await page.locator('#XIX-9 a[href$="setup/fractions"]').click();
+    await page.locator('#setup [data-key="fractions"] a[href="thompson.html#setup/fractions"]').click();
+    assert(await page.locator('article[id="setup/fractions"] a[href="#linear"]').count());
+    await page.goto(origin+'/map.html#learner/strategy/mixed/4');
+    await page.locator('#strategy a[href^="execute.html?preview=mixed"]').click();
+    await page.waitForSelector('section.generated canvas');
+    assert.equal(await page.evaluate(()=>current.seed),4);
     for(const [course,key] of rooms){
       const target = course+'/'+key;
       await page.goto(origin+'/map.html#learner/'+target);
@@ -54,7 +62,7 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
         assert.deepEqual(overflow,[],target+' at '+width+'px '+overflow.join());
       }
       const pdf = await page.pdf({preferCSSPageSize:true});
-      const pages=execFileSync('pdftotext',['-','-'],{input:pdf}).toString().split('\f');
+      const pages=printedPages(pdf);
       assert.equal(pages.length,3,target+' overflow');
       assert(!pages[0].includes('PRIMER1'));
       assert(pages[1].includes('PRIMER1') && !pages[1].includes('undefined'),target);

@@ -149,7 +149,7 @@ def verify(base, report=None):
         expected.add(Path('catalogs/classics.xml'))
         try:
             publish.readings(base, {name:read(base) for name,read in readers.items()
-                                    if name in ('grammar','calculus','integration')})
+                                    if name in publish.ROOM_ALLOWLIST and publish.ROOM_ALLOWLIST[name] is None})
         except (ValueError, KeyError, ET.ParseError, OSError) as error:
             errors.append(f'reading index: {error}')
     path = base/'catalogs/math.xml'

@@ -1,26 +1,358 @@
 <s:catalog xmlns:s="urn:primrose:source:1">
   <s:book id="thompson" title="Calculus Made Easy" author="Silvanus P. Thompson" path="thompson/33283-t.tex" sha256="44a279c5a93407301c2d5220bd14a6c1dce3b7def2fb0334c24d6016441e7f13" unit="chapter">
-    <s:reading id="1" rooms="calculus/symbols" title="To deliver you from the Preliminary Terrors" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I" exercises="0" />
-    <s:reading id="2" rooms="calculus/smallness" title="On Different Degrees of Smallness" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II" exercises="0" />
-    <s:reading id="3" rooms="calculus/rates" title="On Relative Growings" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III" exercises="0" />
-    <s:reading id="4" rooms="calculus/powers" title="Simplest Cases" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" exercises="10" />
-    <s:reading id="5" rooms="calculus/constants" title="Next Stage. What to do with Constants" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V" exercises="12" />
-    <s:reading id="6" rooms="calculus/products" title="Sums, Differences, Products and Quotients" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" exercises="14" />
-    <s:reading id="7" rooms="calculus/successive" title="Successive Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII" exercises="4" />
-    <s:reading id="8" rooms="calculus/motion" title="When Time Varies" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII" exercises="10" />
-    <s:reading id="9" rooms="calculus/chain" title="Introducing a Useful Dodge" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX" exercises="12" />
-    <s:reading id="10" rooms="calculus/tangents" title="Geometrical Meaning of Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X" exercises="10" />
-    <s:reading id="11" rooms="calculus/extrema" title="Maxima and Minima" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI" exercises="12" />
-    <s:reading id="12" rooms="calculus/concavity" title="Curvature of Curves" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII" exercises="12" />
-    <s:reading id="13" rooms="calculus/inverse" title="Other Useful Dodges" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" exercises="18" />
-    <s:reading id="14" rooms="calculus/growth" title="On true Compound Interest and the Law of Organic Growth" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" exercises="29" />
-    <s:reading id="15" rooms="calculus/trigonometric" title="How to deal with Sines and Cosines" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV" exercises="15" />
-    <s:reading id="16" rooms="calculus/partial" title="Partial Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" exercises="12" />
-    <s:reading id="17" rooms="integration/accumulation" title="Integration" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" exercises="5" />
-    <s:reading id="18" rooms="integration/reverse" title="Integrating as the Reverse of Differentiating" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" exercises="18" />
-    <s:reading id="19" rooms="integration/areas" title="On Finding Areas by Integrating" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" exercises="16" />
-    <s:reading id="20" rooms="integration/parts" title="Dodges, Pitfalls, and Triumphs" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" exercises="14" />
-    <s:reading id="21" rooms="integration/solutions" title="Finding some Solutions" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" exercises="0" />
+    <s:reading id="1" rooms="calculus/symbols" title="To deliver you from the Preliminary Terrors" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I" exercises="0">
+      <s:segment rooms="calculus/symbols" id="symbols" chapter="1" first="1118" last="1165" endpage="3" page="1" title="Differentials and the integral sign" skill="" />
+    </s:reading>
+    <s:reading id="2" rooms="calculus/smallness" title="On Different Degrees of Smallness" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II" exercises="0">
+      <s:segment rooms="calculus/smallness" id="smallness" chapter="2" first="1166" last="1349" endpage="9" page="3" title="Orders of smallness" skill="" />
+    </s:reading>
+    <s:reading id="3" rooms="calculus/rates" title="On Relative Growings" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III" exercises="0">
+      <s:segment rooms="calculus/rates" id="rates" chapter="3" first="1350" last="1575" endpage="17" page="9" title="Relative rates" skill="" />
+      <s:segment rooms="" id="notation" chapter="3" first="1576" last="1614" endpage="18" page="17" title="Reading differential notation" skill="" />
+    </s:reading>
+    <s:reading id="4" rooms="calculus/powers calculus/fractional" title="Simplest Cases" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" exercises="10">
+      <s:segment rooms="calculus/powers" id="powers" chapter="4" first="1615" last="1836" endpage="23" page="18" title="Deriving the power rule" skill="" />
+      <s:segment rooms="calculus/powers" id="negative" chapter="4" first="1837" last="1862" endpage="24" page="23" title="Negative powers" skill="" />
+      <s:segment rooms="calculus/fractional" id="fractional" chapter="4" first="1863" last="1889" endpage="25" page="24" title="Fractional powers" skill="" />
+      <s:segment rooms="" id="exI" chapter="4" first="1890" last="1893" endpage="25" page="25" title="Exercises I" skill="" />
+      <s:segment rooms="calculus/powers" id="I-1" chapter="4" first="1894" last="1894" endpage="25" page="25" title="I · 1" skill="powers" />
+      <s:segment rooms="calculus/fractional" id="I-2" chapter="4" first="1895" last="1897" endpage="25" page="25" title="I · 2" skill="fractional" />
+      <s:segment rooms="calculus/powers" id="I-3" chapter="4" first="1898" last="1898" endpage="25" page="25" title="I · 3" skill="powers" />
+      <s:segment rooms="calculus/fractional" id="I-4" chapter="4" first="1899" last="1901" endpage="25" page="25" title="I · 4" skill="fractional" />
+      <s:segment rooms="calculus/fractional" id="I-5" chapter="4" first="1902" last="1902" endpage="25" page="25" title="I · 5" skill="fractional" />
+      <s:segment rooms="calculus/fractional" id="I-6" chapter="4" first="1903" last="1905" endpage="25" page="25" title="I · 6" skill="fractional" />
+      <s:segment rooms="calculus/fractional" id="I-7" chapter="4" first="1906" last="1906" endpage="25" page="25" title="I · 7" skill="fractional" />
+      <s:segment rooms="calculus/constants" id="I-8" chapter="4" first="1907" last="1909" endpage="25" page="25" title="I · 8" skill="factors" />
+      <s:segment rooms="calculus/fractional" id="I-9" chapter="4" first="1910" last="1910" endpage="25" page="25" title="I · 9" skill="fractional" />
+      <s:segment rooms="calculus/fractional" id="I-10" chapter="4" first="1911" last="1918" endpage="26" page="25" title="I · 10" skill="fractional" />
+    </s:reading>
+    <s:reading id="5" rooms="calculus/constants" title="Next Stage. What to do with Constants" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V" exercises="12">
+      <s:segment rooms="calculus/constants" id="constants" chapter="5" first="1919" last="1975" endpage="27" page="26" title="Adding a constant" skill="" />
+      <s:segment rooms="calculus/constants" id="factors" chapter="5" first="1976" last="2183" endpage="33" page="27" title="Constant multiples" skill="" />
+      <s:segment rooms="" id="exII" chapter="5" first="2184" last="2187" endpage="33" page="33" title="Exercises II" skill="" />
+      <s:segment rooms="calculus/constants" id="II-1" chapter="5" first="2188" last="2188" endpage="33" page="33" title="II · 1" skill="constants" />
+      <s:segment rooms="calculus/fractional" id="II-2" chapter="5" first="2189" last="2191" endpage="33" page="33" title="II · 2" skill="fractional" />
+      <s:segment rooms="calculus/fractional" id="II-3" chapter="5" first="2192" last="2192" endpage="33" page="33" title="II · 3" skill="fractional" />
+      <s:segment rooms="calculus/fractional" id="II-4" chapter="5" first="2193" last="2195" endpage="33" page="33" title="II · 4" skill="fractional" />
+      <s:segment rooms="calculus/constants" id="II-5" chapter="5" first="2196" last="2196" endpage="33" page="33" title="II · 5" skill="factors" />
+      <s:segment rooms="calculus/constants" id="II-6" chapter="5" first="2197" last="2203" endpage="33" page="33" title="II · 6" skill="factors" />
+      <s:segment rooms="" id="II-7" chapter="5" first="2204" last="2208" endpage="33" page="33" title="II · 7" skill="-" />
+      <s:segment rooms="" id="II-8" chapter="5" first="2209" last="2217" endpage="33" page="33" title="II · 8" skill="-" />
+      <s:segment rooms="" id="II-9" chapter="5" first="2218" last="2229" endpage="34" page="33" title="II · 9" skill="-" />
+      <s:segment rooms="" id="II-10" chapter="5" first="2230" last="2242" endpage="34" page="34" title="II · 10" skill="-" />
+      <s:segment rooms="" id="II-11" chapter="5" first="2243" last="2259" endpage="34" page="34" title="II · 11" skill="-" />
+      <s:segment rooms="" id="II-12" chapter="5" first="2260" last="2269" endpage="35" page="34" title="II · 12" skill="-" />
+    </s:reading>
+    <s:reading id="6" rooms="calculus/products calculus/productrule calculus/quotient" title="Sums, Differences, Products and Quotients" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" exercises="14">
+      <s:segment rooms="calculus/products" id="sums" chapter="6" first="2270" last="2340" endpage="37" page="35" title="Sums and differences" skill="" />
+      <s:segment rooms="calculus/products calculus/productrule" id="products" chapter="6" first="2341" last="2432" endpage="39" page="37" title="Products" skill="" />
+      <s:segment rooms="calculus/products calculus/quotient" id="quotient" chapter="6" first="2433" last="2740" endpage="46" page="39" title="Quotients" skill="" />
+      <s:segment rooms="" id="exIII" chapter="6" first="2741" last="2743" endpage="46" page="46" title="Exercises III" skill="" />
+      <s:segment rooms="calculus/products" id="III-1" chapter="6" first="2744" last="2752" endpage="46" page="46" title="III · 1" skill="sums" />
+      <s:segment rooms="calculus/products" id="III-2" chapter="6" first="2753" last="2754" endpage="46" page="46" title="III · 2" skill="sums" />
+      <s:segment rooms="calculus/products calculus/productrule" id="III-3" chapter="6" first="2755" last="2759" endpage="46" page="46" title="III · 3" skill="products" />
+      <s:segment rooms="calculus/products calculus/productrule" id="III-4" chapter="6" first="2760" last="2764" endpage="46" page="46" title="III · 4" skill="products" />
+      <s:segment rooms="calculus/products calculus/productrule" id="III-5" chapter="6" first="2765" last="2766" endpage="46" page="46" title="III · 5" skill="products" />
+      <s:segment rooms="calculus/products calculus/productrule" id="III-6" chapter="6" first="2767" last="2772" endpage="47" page="46" title="III · 6" skill="products" />
+      <s:segment rooms="calculus/products calculus/quotient" id="III-7" chapter="6" first="2773" last="2773" endpage="47" page="47" title="III · 7" skill="quotient" />
+      <s:segment rooms="calculus/products calculus/quotient" id="III-8" chapter="6" first="2774" last="2776" endpage="47" page="47" title="III · 8" skill="quotient" />
+      <s:segment rooms="calculus/products calculus/quotient" id="III-9" chapter="6" first="2777" last="2777" endpage="47" page="47" title="III · 9" skill="quotient" />
+      <s:segment rooms="calculus/products calculus/quotient" id="III-10" chapter="6" first="2778" last="2780" endpage="47" page="47" title="III · 10" skill="quotient" />
+      <s:segment rooms="" id="III-11" chapter="6" first="2781" last="2790" endpage="47" page="47" title="III · 11" skill="-" />
+      <s:segment rooms="" id="III-12" chapter="6" first="2791" last="2805" endpage="47" page="47" title="III · 12" skill="-" />
+      <s:segment rooms="" id="III-13" chapter="6" first="2806" last="2817" endpage="48" page="47" title="III · 13" skill="-" />
+      <s:segment rooms="" id="III-14" chapter="6" first="2818" last="2833" endpage="49" page="48" title="III · 14" skill="-" />
+    </s:reading>
+    <s:reading id="7" rooms="calculus/successive" title="Successive Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII" exercises="4">
+      <s:segment rooms="calculus/successive" id="successive" chapter="7" first="2834" last="2912" endpage="51" page="49" title="Higher derivatives" skill="" />
+      <s:segment rooms="" id="exIV" chapter="7" first="2913" last="2916" endpage="51" page="51" title="Exercises IV" skill="" />
+      <s:segment rooms="calculus/successive" id="IV-1" chapter="7" first="2917" last="2917" endpage="51" page="51" title="IV · 1" skill="successive" />
+      <s:segment rooms="calculus/successive" id="IV-2" chapter="7" first="2918" last="2920" endpage="51" page="51" title="IV · 2" skill="successive" />
+      <s:segment rooms="calculus/successive" id="IV-3" chapter="7" first="2921" last="2922" endpage="51" page="51" title="IV · 3" skill="successive" />
+      <s:segment rooms="calculus/successive" id="IV-4" chapter="7" first="2923" last="2929" endpage="52" page="51" title="IV · 4" skill="successive" />
+    </s:reading>
+    <s:reading id="8" rooms="calculus/motion" title="When Time Varies" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII" exercises="10">
+      <s:segment rooms="calculus/motion" id="motion" chapter="8" first="2930" last="3045" endpage="55" page="52" title="Position and velocity" skill="" />
+      <s:segment rooms="calculus/motion" id="acceleration" chapter="8" first="3046" last="3330" endpage="63" page="55" title="Acceleration" skill="" />
+      <s:segment rooms="" id="angular" chapter="8" first="3331" last="3382" endpage="64" page="63" title="Angular motion" skill="" />
+      <s:segment rooms="" id="exV" chapter="8" first="3383" last="3385" endpage="64" page="64" title="Exercises V" skill="" />
+      <s:segment rooms="calculus/motion" id="V-1" chapter="8" first="3386" last="3390" endpage="64" page="64" title="V · 1" skill="motion" />
+      <s:segment rooms="calculus/motion" id="V-2" chapter="8" first="3391" last="3397" endpage="64" page="64" title="V · 2" skill="motion" />
+      <s:segment rooms="calculus/motion" id="V-3" chapter="8" first="3398" last="3399" endpage="64" page="64" title="V · 3" skill="motion" />
+      <s:segment rooms="calculus/motion" id="V-4" chapter="8" first="3400" last="3406" endpage="65" page="64" title="V · 4" skill="motion" />
+      <s:segment rooms="calculus/motion" id="V-5" chapter="8" first="3407" last="3410" endpage="65" page="65" title="V · 5" skill="acceleration" />
+      <s:segment rooms="" id="V-6" chapter="8" first="3411" last="3421" endpage="65" page="65" title="V · 6" skill="angular" />
+      <s:segment rooms="calculus/motion" id="V-7" chapter="8" first="3422" last="3432" endpage="65" page="65" title="V · 7" skill="motion" />
+      <s:segment rooms="calculus/motion" id="V-8" chapter="8" first="3433" last="3441" endpage="65" page="65" title="V · 8" skill="motion" />
+      <s:segment rooms="calculus/motion" id="V-9" chapter="8" first="3442" last="3454" endpage="66" page="65" title="V · 9" skill="motion" />
+      <s:segment rooms="calculus/motion" id="V-10" chapter="8" first="3455" last="3464" endpage="67" page="66" title="V · 10" skill="motion" />
+    </s:reading>
+    <s:reading id="9" rooms="calculus/chain calculus/nested" title="Introducing a Useful Dodge" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX" exercises="12">
+      <s:segment rooms="calculus/chain" id="chain" chapter="9" first="3465" last="3730" endpage="73" page="67" title="Change of variable in differentiation" skill="" />
+      <s:segment rooms="" id="exVI" chapter="9" first="3731" last="3735" endpage="73" page="73" title="Exercises VI" skill="" />
+      <s:segment rooms="calculus/chain" id="VI-1" chapter="9" first="3736" last="3736" endpage="73" page="73" title="VI · 1" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-2" chapter="9" first="3737" last="3739" endpage="73" page="73" title="VI · 2" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-3" chapter="9" first="3740" last="3740" endpage="73" page="73" title="VI · 3" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-4" chapter="9" first="3741" last="3743" endpage="73" page="73" title="VI · 4" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-5" chapter="9" first="3744" last="3744" endpage="73" page="73" title="VI · 5" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-6" chapter="9" first="3745" last="3747" endpage="73" page="73" title="VI · 6" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-7" chapter="9" first="3748" last="3750" endpage="74" page="73" title="VI · 7" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-8" chapter="9" first="3751" last="3752" endpage="74" page="74" title="VI · 8" skill="chain" />
+      <s:segment rooms="calculus/chain" id="VI-9" chapter="9" first="3753" last="3755" endpage="74" page="74" title="VI · 9" skill="chain" />
+      <s:segment rooms="calculus/nested" id="nested" chapter="9" first="3756" last="3810" endpage="75" page="74" title="Several successive changes of variable" skill="" />
+      <s:segment rooms="" id="exVII" chapter="9" first="3811" last="3815" endpage="75" page="75" title="Exercises VII" skill="" />
+      <s:segment rooms="calculus/nested" id="VII-1" chapter="9" first="3816" last="3817" endpage="75" page="75" title="VII · 1" skill="nested" />
+      <s:segment rooms="calculus/nested" id="VII-2" chapter="9" first="3818" last="3820" endpage="75" page="75" title="VII · 2" skill="nested" />
+      <s:segment rooms="calculus/nested" id="VII-3" chapter="9" first="3821" last="3825" endpage="76" page="75" title="VII · 3" skill="nested" />
+    </s:reading>
+    <s:reading id="10" rooms="calculus/tangents" title="Geometrical Meaning of Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X" exercises="10">
+      <s:segment rooms="calculus/tangents" id="tangents" chapter="10" first="3826" last="4214" endpage="91" page="76" title="Interpreting a derivative as slope" skill="" />
+      <s:segment rooms="" id="exVIII" chapter="10" first="4215" last="4217" endpage="91" page="91" title="Exercises VIII" skill="" />
+      <s:segment rooms="calculus/tangents" id="VIII-1" chapter="10" first="4218" last="4225" endpage="91" page="91" title="VIII · 1" skill="tangents" />
+      <s:segment rooms="calculus/tangents" id="VIII-2" chapter="10" first="4226" last="4231" endpage="91" page="91" title="VIII · 2" skill="tangents" />
+      <s:segment rooms="calculus/tangents" id="VIII-3" chapter="10" first="4232" last="4235" endpage="91" page="91" title="VIII · 3" skill="tangents" />
+      <s:segment rooms="calculus/tangents" id="VIII-4" chapter="10" first="4236" last="4239" endpage="91" page="91" title="VIII · 4" skill="tangents" />
+      <s:segment rooms="calculus/tangents" id="VIII-5" chapter="10" first="4240" last="4242" endpage="91" page="91" title="VIII · 5" skill="tangents" />
+      <s:segment rooms="calculus/tangents" id="VIII-6" chapter="10" first="4243" last="4247" endpage="91" page="91" title="VIII · 6" skill="tangents" />
+      <s:segment rooms="calculus/tangents" id="VIII-7" chapter="10" first="4248" last="4254" endpage="92" page="91" title="VIII · 7" skill="tangents" />
+      <s:segment rooms="" id="VIII-8" chapter="10" first="4255" last="4260" endpage="92" page="92" title="VIII · 8" skill="-" />
+      <s:segment rooms="calculus/tangents" id="VIII-9" chapter="10" first="4261" last="4265" endpage="92" page="92" title="VIII · 9" skill="tangents" />
+      <s:segment rooms="calculus/tangents" id="VIII-10" chapter="10" first="4266" last="4272" endpage="93" page="92" title="VIII · 10" skill="tangents" />
+    </s:reading>
+    <s:reading id="11" rooms="calculus/extrema" title="Maxima and Minima" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI" exercises="12">
+      <s:segment rooms="calculus/extrema" id="extrema" chapter="11" first="4273" last="4563" endpage="101" page="93" title="Stationary points and extrema" skill="" />
+      <s:segment rooms="calculus/extrema" id="optimize" chapter="11" first="4564" last="4873" endpage="109" page="101" title="Applied optimization" skill="" />
+      <s:segment rooms="" id="exIX" chapter="11" first="4874" last="4876" endpage="109" page="109" title="Exercises IX" skill="" />
+      <s:segment rooms="calculus/extrema" id="IX-1" chapter="11" first="4877" last="4879" endpage="109" page="109" title="IX · 1" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="IX-2" chapter="11" first="4880" last="4883" endpage="110" page="109" title="IX · 2" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="IX-3" chapter="11" first="4884" last="4888" endpage="110" page="110" title="IX · 3" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="IX-4" chapter="11" first="4889" last="4893" endpage="110" page="110" title="IX · 4" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="IX-5" chapter="11" first="4894" last="4901" endpage="110" page="110" title="IX · 5" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="IX-6" chapter="11" first="4902" last="4904" endpage="110" page="110" title="IX · 6" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="IX-7" chapter="11" first="4905" last="4907" endpage="110" page="110" title="IX · 7" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="IX-8" chapter="11" first="4908" last="4913" endpage="110" page="110" title="IX · 8" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="IX-9" chapter="11" first="4914" last="4918" endpage="111" page="110" title="IX · 9" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="IX-10" chapter="11" first="4919" last="4923" endpage="111" page="111" title="IX · 10" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="IX-11" chapter="11" first="4924" last="4926" endpage="111" page="111" title="IX · 11" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="IX-12" chapter="11" first="4927" last="4935" endpage="112" page="111" title="IX · 12" skill="optimize" />
+    </s:reading>
+    <s:reading id="12" rooms="calculus/concavity" title="Curvature of Curves" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII" exercises="12">
+      <s:segment rooms="calculus/concavity" id="concavity" chapter="12" first="4936" last="5135" endpage="118" page="112" title="Change of slope and tests for extrema" skill="" />
+      <s:segment rooms="" id="exX" chapter="12" first="5136" last="5139" endpage="118" page="118" title="Exercises X" skill="" />
+      <s:segment rooms="calculus/extrema" id="X-1" chapter="12" first="5140" last="5144" endpage="118" page="118" title="X · 1" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-2" chapter="12" first="5145" last="5149" endpage="118" page="118" title="X · 2" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-3" chapter="12" first="5150" last="5160" endpage="119" page="118" title="X · 3" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-4" chapter="12" first="5161" last="5165" endpage="119" page="119" title="X · 4" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-5" chapter="12" first="5166" last="5170" endpage="119" page="119" title="X · 5" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-6" chapter="12" first="5171" last="5175" endpage="119" page="119" title="X · 6" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-7" chapter="12" first="5176" last="5180" endpage="119" page="119" title="X · 7" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-8" chapter="12" first="5181" last="5185" endpage="119" page="119" title="X · 8" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="X-9" chapter="12" first="5186" last="5198" endpage="120" page="119" title="X · 9" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="X-10" chapter="12" first="5199" last="5210" endpage="120" page="120" title="X · 10" skill="optimize" />
+      <s:segment rooms="calculus/extrema" id="X-11" chapter="12" first="5211" last="5215" endpage="120" page="120" title="X · 11" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="X-12" chapter="12" first="5216" last="5223" endpage="121" page="120" title="X · 12" skill="extrema" />
+    </s:reading>
+    <s:reading id="13" rooms="calculus/inverse calculus/decompose calculus/denominators" title="Other Useful Dodges" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" exercises="18">
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="linear" chapter="13" first="5224" last="5364" endpage="125" page="121" title="Partial fractions with distinct linear factors" skill="" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="quadratic" chapter="13" first="5365" last="5438" endpage="127" page="125" title="Irreducible quadratic factors" skill="" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="repeatedfactor" chapter="13" first="5439" last="5574" endpage="130" page="127" title="Repeated factors" skill="" />
+      <s:segment rooms="" id="exXI" chapter="13" first="5575" last="5578" endpage="130" page="130" title="Exercises XI" skill="" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-1" chapter="13" first="5579" last="5579" endpage="130" page="130" title="XI · 1" skill="linear" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-2" chapter="13" first="5580" last="5582" endpage="130" page="130" title="XI · 2" skill="linear" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-3" chapter="13" first="5583" last="5583" endpage="130" page="130" title="XI · 3" skill="linear" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-4" chapter="13" first="5584" last="5586" endpage="130" page="130" title="XI · 4" skill="linear" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-5" chapter="13" first="5587" last="5587" endpage="130" page="130" title="XI · 5" skill="linear" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-6" chapter="13" first="5588" last="5591" endpage="131" page="130" title="XI · 6" skill="linear" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-7" chapter="13" first="5592" last="5593" endpage="131" page="131" title="XI · 7" skill="linear" />
+      <s:segment rooms="calculus/inverse calculus/decompose integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-8" chapter="13" first="5594" last="5596" endpage="131" page="131" title="XI · 8" skill="linear" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-9" chapter="13" first="5597" last="5597" endpage="131" page="131" title="XI · 9" skill="quadratic" />
+      <s:segment rooms="" id="XI-10" chapter="13" first="5598" last="5600" endpage="131" page="131" title="XI · 10" skill="-" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-11" chapter="13" first="5601" last="5601" endpage="131" page="131" title="XI · 11" skill="quadratic" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-12" chapter="13" first="5602" last="5604" endpage="131" page="131" title="XI · 12" skill="repeatedfactor" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-13" chapter="13" first="5605" last="5605" endpage="131" page="131" title="XI · 13" skill="repeatedfactor" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-14" chapter="13" first="5606" last="5608" endpage="131" page="131" title="XI · 14" skill="repeatedfactor" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-15" chapter="13" first="5609" last="5609" endpage="131" page="131" title="XI · 15" skill="repeatedfactor" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-16" chapter="13" first="5610" last="5612" endpage="131" page="131" title="XI · 16" skill="repeatedfactor" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-17" chapter="13" first="5613" last="5613" endpage="131" page="131" title="XI · 17" skill="repeatedfactor" />
+      <s:segment rooms="calculus/denominators integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XI-18" chapter="13" first="5614" last="5617" endpage="131" page="131" title="XI · 18" skill="repeatedfactor" />
+      <s:segment rooms="calculus/inverse" id="inverse" chapter="13" first="5618" last="5708" endpage="134" page="131" title="Derivative of an inverse function" skill="" />
+    </s:reading>
+    <s:reading id="14" rooms="calculus/growth calculus/logarithms calculus/decay" title="On true Compound Interest and the Law of Organic Growth" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" exercises="29">
+      <s:segment rooms="" id="interest" chapter="14" first="5709" last="5880" endpage="139" page="134" title="Simple and compound interest" skill="" />
+      <s:segment rooms="calculus/growth" id="growth" chapter="14" first="5881" last="5985" endpage="142" page="139" title="The exponential function" skill="" />
+      <s:segment rooms="" id="series" chapter="14" first="5986" last="6095" endpage="145" page="142" title="Exponential series" skill="" />
+      <s:segment rooms="calculus/growth calculus/logarithms" id="logarithms" chapter="14" first="6096" last="6199" endpage="147" page="145" title="Natural logarithms" skill="" />
+      <s:segment rooms="" id="logequations" chapter="14" first="6200" last="6471" endpage="153" page="147" title="Exponential and logarithmic equations" skill="" />
+      <s:segment rooms="" id="exXII" chapter="14" first="6472" last="6473" endpage="153" page="153" title="Exercises XII" skill="" />
+      <s:segment rooms="calculus/growth" id="XII-1" chapter="14" first="6474" last="6475" endpage="153" page="153" title="XII · 1" skill="growth" />
+      <s:segment rooms="calculus/growth" id="XII-2" chapter="14" first="6476" last="6478" endpage="153" page="153" title="XII · 2" skill="growth" />
+      <s:segment rooms="calculus/growth" id="XII-3" chapter="14" first="6479" last="6480" endpage="153" page="153" title="XII · 3" skill="growth" />
+      <s:segment rooms="calculus/growth" id="XII-4" chapter="14" first="6481" last="6482" endpage="153" page="153" title="XII · 4" skill="growth" />
+      <s:segment rooms="calculus/growth" id="XII-5" chapter="14" first="6483" last="6488" endpage="154" page="153" title="XII · 5" skill="growth" />
+      <s:segment rooms="calculus/growth calculus/logarithms" id="XII-6" chapter="14" first="6489" last="6489" endpage="154" page="154" title="XII · 6" skill="logarithms" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XII-7" chapter="14" first="6490" last="6492" endpage="154" page="154" title="XII · 7" skill="decay" />
+      <s:segment rooms="calculus/products calculus/productrule" id="XII-8" chapter="14" first="6493" last="6493" endpage="154" page="154" title="XII · 8" skill="products" />
+      <s:segment rooms="calculus/growth calculus/logarithms" id="XII-9" chapter="14" first="6494" last="6496" endpage="154" page="154" title="XII · 9" skill="logarithms" />
+      <s:segment rooms="calculus/products calculus/productrule" id="XII-10" chapter="14" first="6497" last="6499" endpage="154" page="154" title="XII · 10" skill="products" />
+      <s:segment rooms="calculus/products calculus/quotient" id="XII-11" chapter="14" first="6500" last="6500" endpage="154" page="154" title="XII · 11" skill="quotient" />
+      <s:segment rooms="calculus/products calculus/productrule" id="XII-12" chapter="14" first="6501" last="6503" endpage="154" page="154" title="XII · 12" skill="products" />
+      <s:segment rooms="" id="XII-13" chapter="14" first="6504" last="6516" endpage="154" page="154" title="XII · 13" skill="-" />
+      <s:segment rooms="calculus/extrema" id="XII-14" chapter="14" first="6517" last="6521" endpage="154" page="154" title="XII · 14" skill="extrema" />
+      <s:segment rooms="calculus/growth calculus/logarithms" id="XII-15" chapter="14" first="6522" last="6523" endpage="154" page="154" title="XII · 15" skill="logarithms" />
+      <s:segment rooms="calculus/growth calculus/logarithms" id="XII-16" chapter="14" first="6524" last="6528" endpage="154" page="154" title="XII · 16" skill="logarithms" />
+      <s:segment rooms="" id="logcurve" chapter="14" first="6529" last="6577" endpage="156" page="154" title="Graph of the logarithm" skill="" />
+      <s:segment rooms="calculus/growth calculus/decay" id="decay" chapter="14" first="6578" last="6667" endpage="158" page="156" title="Exponential decay" skill="" />
+      <s:segment rooms="calculus/decay" id="timeconstant" chapter="14" first="6668" last="6829" endpage="162" page="158" title="Time constants and applications" skill="" />
+      <s:segment rooms="" id="exXIII" chapter="14" first="6830" last="6831" endpage="162" page="162" title="Exercises XIII" skill="" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-1" chapter="14" first="6832" last="6834" endpage="162" page="162" title="XIII · 1" skill="decay" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-2" chapter="14" first="6835" last="6841" endpage="163" page="162" title="XIII · 2" skill="decay" />
+      <s:segment rooms="calculus/growth" id="XIII-3" chapter="14" first="6842" last="6843" endpage="163" page="163" title="XIII · 3" skill="growth" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-4" chapter="14" first="6844" last="6853" endpage="163" page="163" title="XIII · 4" skill="decay" />
+      <s:segment rooms="calculus/growth" id="XIII-5" chapter="14" first="6854" last="6861" endpage="163" page="163" title="XIII · 5" skill="growth" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-6" chapter="14" first="6862" last="6870" endpage="163" page="163" title="XIII · 6" skill="decay" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-7" chapter="14" first="6871" last="6876" endpage="163" page="163" title="XIII · 7" skill="decay" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-8" chapter="14" first="6877" last="6883" endpage="164" page="163" title="XIII · 8" skill="decay" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-9" chapter="14" first="6884" last="6893" endpage="164" page="164" title="XIII · 9" skill="decay" />
+      <s:segment rooms="calculus/growth calculus/decay" id="XIII-10" chapter="14" first="6894" last="6902" endpage="164" page="164" title="XIII · 10" skill="decay" />
+      <s:segment rooms="calculus/extrema" id="XIII-11" chapter="14" first="6903" last="6904" endpage="164" page="164" title="XIII · 11" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="XIII-12" chapter="14" first="6905" last="6906" endpage="164" page="164" title="XIII · 12" skill="extrema" />
+      <s:segment rooms="calculus/extrema" id="XIII-13" chapter="14" first="6907" last="6911" endpage="165" page="164" title="XIII · 13" skill="extrema" />
+    </s:reading>
+    <s:reading id="15" rooms="calculus/trigonometric" title="How to deal with Sines and Cosines" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV" exercises="15">
+      <s:segment rooms="calculus/trigonometric" id="trigonometric" chapter="15" first="6912" last="7089" endpage="170" page="165" title="Derivatives of sine and cosine" skill="" />
+      <s:segment rooms="calculus/trigonometric" id="secondtrig" chapter="15" first="7090" last="7118" endpage="171" page="170" title="Second derivatives of sine and cosine" skill="" />
+      <s:segment rooms="calculus/trigonometric" id="trigchain" chapter="15" first="7119" last="7218" endpage="173" page="171" title="Compositions and other trigonometric functions" skill="" />
+      <s:segment rooms="" id="exXIV" chapter="15" first="7219" last="7220" endpage="173" page="173" title="Exercises XIV" skill="" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-1" chapter="15" first="7221" last="7227" endpage="173" page="173" title="XIV · 1" skill="trigonometric" />
+      <s:segment rooms="" id="XIV-2" chapter="15" first="7228" last="7230" endpage="173" page="173" title="XIV · 2" skill="-" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-3" chapter="15" first="7231" last="7233" endpage="174" page="173" title="XIV · 3" skill="trigchain" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-4" chapter="15" first="7234" last="7235" endpage="174" page="174" title="XIV · 4" skill="trigchain" />
+      <s:segment rooms="calculus/growth calculus/logarithms" id="XIV-5" chapter="15" first="7236" last="7237" endpage="174" page="174" title="XIV · 5" skill="logarithms" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-6" chapter="15" first="7238" last="7239" endpage="174" page="174" title="XIV · 6" skill="trigchain" />
+      <s:segment rooms="" id="XIV-7" chapter="15" first="7240" last="7243" endpage="174" page="174" title="XIV · 7" skill="-" />
+      <s:segment rooms="calculus/products calculus/productrule" id="XIV-8" chapter="15" first="7244" last="7245" endpage="174" page="174" title="XIV · 8" skill="products" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-9" chapter="15" first="7246" last="7248" endpage="174" page="174" title="XIV · 9" skill="trigchain" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-10" chapter="15" first="7249" last="7250" endpage="174" page="174" title="XIV · 10" skill="trigchain" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-11" chapter="15" first="7251" last="7257" endpage="174" page="174" title="XIV · 11" skill="trigchain" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-12" chapter="15" first="7258" last="7266" endpage="174" page="174" title="XIV · 12" skill="trigchain" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-13" chapter="15" first="7267" last="7268" endpage="174" page="174" title="XIV · 13" skill="trigchain" />
+      <s:segment rooms="calculus/trigonometric" id="XIV-14" chapter="15" first="7269" last="7270" endpage="174" page="174" title="XIV · 14" skill="trigchain" />
+      <s:segment rooms="calculus/extrema" id="XIV-15" chapter="15" first="7271" last="7275" endpage="175" page="174" title="XIV · 15" skill="extrema" />
+    </s:reading>
+    <s:reading id="16" rooms="calculus/partial calculus/stationary" title="Partial Differentiation" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" exercises="12">
+      <s:segment rooms="calculus/partial" id="partial" chapter="16" first="7276" last="7365" endpage="177" page="175" title="One variable at a time" skill="" />
+      <s:segment rooms="" id="total" chapter="16" first="7366" last="7416" endpage="178" page="177" title="Total differentials and applications" skill="" />
+      <s:segment rooms="calculus/stationary" id="stationary" chapter="16" first="7417" last="7498" endpage="180" page="178" title="Extrema with two variables" skill="" />
+      <s:segment rooms="" id="exXV" chapter="16" first="7499" last="7500" endpage="180" page="180" title="Exercises XV" skill="" />
+      <s:segment rooms="calculus/partial" id="XV-1" chapter="16" first="7501" last="7503" endpage="180" page="180" title="XV · 1" skill="partial" />
+      <s:segment rooms="calculus/partial" id="XV-2" chapter="16" first="7504" last="7509" endpage="180" page="180" title="XV · 2" skill="partial" />
+      <s:segment rooms="calculus/partial" id="XV-3" chapter="16" first="7510" last="7518" endpage="180" page="180" title="XV · 3" skill="partial" />
+      <s:segment rooms="" id="XV-4" chapter="16" first="7519" last="7521" endpage="181" page="180" title="XV · 4" skill="total" />
+      <s:segment rooms="" id="XV-5" chapter="16" first="7522" last="7524" endpage="181" page="181" title="XV · 5" skill="total" />
+      <s:segment rooms="" id="XV-6" chapter="16" first="7525" last="7528" endpage="181" page="181" title="XV · 6" skill="total" />
+      <s:segment rooms="calculus/stationary" id="XV-7" chapter="16" first="7529" last="7533" endpage="181" page="181" title="XV · 7" skill="stationary" />
+      <s:segment rooms="calculus/stationary" id="XV-8" chapter="16" first="7534" last="7540" endpage="181" page="181" title="XV · 8" skill="stationary" />
+      <s:segment rooms="calculus/stationary" id="XV-9" chapter="16" first="7541" last="7543" endpage="181" page="181" title="XV · 9" skill="stationary" />
+      <s:segment rooms="calculus/stationary" id="XV-10" chapter="16" first="7544" last="7545" endpage="181" page="181" title="XV · 10" skill="stationary" />
+      <s:segment rooms="calculus/stationary" id="XV-11" chapter="16" first="7546" last="7550" endpage="181" page="181" title="XV · 11" skill="stationary" />
+      <s:segment rooms="calculus/stationary" id="XV-12" chapter="16" first="7551" last="7559" endpage="182" page="181" title="XV · 12" skill="stationary" />
+    </s:reading>
+    <s:reading id="17" rooms="integration/accumulation integration/initial" title="Integration" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" exercises="5">
+      <s:segment rooms="integration/accumulation" id="accumulation" chapter="17" first="7560" last="7645" endpage="185" page="182" title="Summation and limiting totals" skill="" />
+      <s:segment rooms="integration/accumulation integration/initial" id="initial" chapter="17" first="7646" last="7772" endpage="190" page="185" title="Recovering curves from slopes" skill="" />
+      <s:segment rooms="" id="exXVI" chapter="17" first="7773" last="7774" endpage="190" page="190" title="Exercises XVI" skill="" />
+      <s:segment rooms="integration/accumulation" id="XVI-1" chapter="17" first="7775" last="7776" endpage="190" page="190" title="XVI · 1" skill="accumulation" />
+      <s:segment rooms="" id="XVI-2" chapter="17" first="7777" last="7779" endpage="190" page="190" title="XVI · 2" skill="-" />
+      <s:segment rooms="" id="XVI-3" chapter="17" first="7780" last="7781" endpage="190" page="190" title="XVI · 3" skill="series" />
+      <s:segment rooms="integration/accumulation integration/initial" id="XVI-4" chapter="17" first="7782" last="7788" endpage="190" page="190" title="XVI · 4" skill="initial" />
+      <s:segment rooms="integration/accumulation integration/initial" id="XVI-5" chapter="17" first="7789" last="7793" endpage="191" page="190" title="XVI · 5" skill="initial" />
+    </s:reading>
+    <s:reading id="18" rooms="integration/reverse integration/expand integration/standard setup/direct execute/direct" title="Integrating as the Reverse of Differentiating" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" exercises="18">
+      <s:segment rooms="integration/reverse strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="powersint" chapter="18" first="7794" last="7980" endpage="196" page="191" title="Reversing the power rule" skill="" />
+      <s:segment rooms="integration/reverse" id="sumint" chapter="18" first="7981" last="8013" endpage="197" page="196" title="Integrating sums and differences" skill="" />
+      <s:segment rooms="integration/reverse" id="constantint" chapter="18" first="8014" last="8135" endpage="200" page="197" title="Constants and initial values" skill="" />
+      <s:segment rooms="integration/expand" id="expand" chapter="18" first="8136" last="8161" endpage="201" page="200" title="Expanding products" skill="" />
+      <s:segment rooms="integration/standard strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="standard" chapter="18" first="8162" last="8236" endpage="203" page="201" title="Logarithmic, exponential and trigonometric forms" skill="" />
+      <s:segment rooms="" id="multiple" chapter="18" first="8237" last="8305" endpage="205" page="203" title="Double and triple integrals" skill="" />
+      <s:segment rooms="" id="exXVII" chapter="18" first="8306" last="8308" endpage="205" page="205" title="Exercises XVII" skill="" />
+      <s:segment rooms="integration/reverse strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-1" chapter="18" first="8309" last="8311" endpage="205" page="205" title="XVII · 1" skill="powersint" />
+      <s:segment rooms="integration/reverse strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-2" chapter="18" first="8312" last="8312" endpage="205" page="205" title="XVII · 2" skill="powersint" />
+      <s:segment rooms="integration/reverse strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-3" chapter="18" first="8313" last="8315" endpage="205" page="205" title="XVII · 3" skill="powersint" />
+      <s:segment rooms="integration/reverse" id="XVII-4" chapter="18" first="8316" last="8316" endpage="205" page="205" title="XVII · 4" skill="sumint" />
+      <s:segment rooms="integration/reverse strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-5" chapter="18" first="8317" last="8319" endpage="205" page="205" title="XVII · 5" skill="powersint" />
+      <s:segment rooms="integration/reverse" id="XVII-6" chapter="18" first="8320" last="8321" endpage="205" page="205" title="XVII · 6" skill="sumint" />
+      <s:segment rooms="integration/reverse" id="XVII-7" chapter="18" first="8322" last="8324" endpage="205" page="205" title="XVII · 7" skill="sumint" />
+      <s:segment rooms="" id="XVII-8" chapter="18" first="8325" last="8325" endpage="205" page="205" title="XVII · 8" skill="-" />
+      <s:segment rooms="integration/expand" id="XVII-9" chapter="18" first="8326" last="8328" endpage="205" page="205" title="XVII · 9" skill="expand" />
+      <s:segment rooms="integration/expand" id="XVII-10" chapter="18" first="8329" last="8330" endpage="205" page="205" title="XVII · 10" skill="expand" />
+      <s:segment rooms="integration/reverse strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-11" chapter="18" first="8331" last="8332" endpage="205" page="205" title="XVII · 11" skill="powersint" />
+      <s:segment rooms="integration/standard strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-12" chapter="18" first="8333" last="8335" endpage="205" page="205" title="XVII · 12" skill="standard" />
+      <s:segment rooms="integration/identity strategy/mixed setup/identity setup/mixed execute/identity execute/mixed" id="XVII-13" chapter="18" first="8336" last="8336" endpage="205" page="205" title="XVII · 13" skill="squares" />
+      <s:segment rooms="integration/identity strategy/mixed setup/identity setup/mixed execute/identity execute/mixed" id="XVII-14" chapter="18" first="8337" last="8339" endpage="205" page="205" title="XVII · 14" skill="squares" />
+      <s:segment rooms="integration/identity strategy/mixed setup/identity setup/mixed execute/identity execute/mixed" id="XVII-15" chapter="18" first="8340" last="8340" endpage="205" page="205" title="XVII · 15" skill="squares" />
+      <s:segment rooms="integration/standard strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-16" chapter="18" first="8341" last="8343" endpage="205" page="205" title="XVII · 16" skill="standard" />
+      <s:segment rooms="integration/standard strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-17" chapter="18" first="8344" last="8344" endpage="205" page="205" title="XVII · 17" skill="standard" />
+      <s:segment rooms="integration/standard strategy/mixed setup/direct setup/mixed execute/direct execute/mixed" id="XVII-18" chapter="18" first="8345" last="8349" endpage="206" page="205" title="XVII · 18" skill="standard" />
+    </s:reading>
+    <s:reading id="19" rooms="integration/areas integration/volume integration/means" title="On Finding Areas by Integrating" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" exercises="16">
+      <s:segment rooms="integration/areas" id="areas" chapter="19" first="8350" last="8776" endpage="219" page="206" title="Definite integrals and areas" skill="" />
+      <s:segment rooms="" id="polar" chapter="19" first="8777" last="8827" endpage="221" page="219" title="Areas in polar coordinates" skill="" />
+      <s:segment rooms="integration/volume" id="volume" chapter="19" first="8828" last="8882" endpage="222" page="221" title="Volumes by integration" skill="" />
+      <s:segment rooms="integration/means" id="means" chapter="19" first="8883" last="8941" endpage="224" page="222" title="Quadratic means" skill="" />
+      <s:segment rooms="" id="exXVIII" chapter="19" first="8942" last="8943" endpage="224" page="224" title="Exercises XVIII" skill="" />
+      <s:segment rooms="integration/areas" id="XVIII-1" chapter="19" first="8944" last="8947" endpage="224" page="224" title="XVIII · 1" skill="areas" />
+      <s:segment rooms="integration/areas" id="XVIII-2" chapter="19" first="8948" last="8951" endpage="224" page="224" title="XVIII · 2" skill="areas" />
+      <s:segment rooms="integration/areas" id="XVIII-3" chapter="19" first="8952" last="8954" endpage="224" page="224" title="XVIII · 3" skill="areas" />
+      <s:segment rooms="integration/areas" id="XVIII-4" chapter="19" first="8955" last="8957" endpage="224" page="224" title="XVIII · 4" skill="areas" />
+      <s:segment rooms="integration/areas" id="XVIII-5" chapter="19" first="8958" last="8962" endpage="224" page="224" title="XVIII · 5" skill="areas" />
+      <s:segment rooms="integration/volume" id="XVIII-6" chapter="19" first="8963" last="8965" endpage="224" page="224" title="XVIII · 6" skill="volume" />
+      <s:segment rooms="" id="XVIII-7" chapter="19" first="8966" last="8968" endpage="224" page="224" title="XVIII · 7" skill="-" />
+      <s:segment rooms="integration/volume" id="XVIII-8" chapter="19" first="8969" last="8973" endpage="225" page="224" title="XVIII · 8" skill="volume" />
+      <s:segment rooms="integration/volume" id="XVIII-9" chapter="19" first="8974" last="8977" endpage="225" page="225" title="XVIII · 9" skill="volume" />
+      <s:segment rooms="integration/means" id="XVIII-10" chapter="19" first="8978" last="8981" endpage="225" page="225" title="XVIII · 10" skill="means" />
+      <s:segment rooms="integration/means" id="XVIII-11" chapter="19" first="8982" last="8987" endpage="225" page="225" title="XVIII · 11" skill="means" />
+      <s:segment rooms="integration/means" id="XVIII-12" chapter="19" first="8988" last="8990" endpage="225" page="225" title="XVIII · 12" skill="means" />
+      <s:segment rooms="integration/means" id="XVIII-13" chapter="19" first="8991" last="8993" endpage="225" page="225" title="XVIII · 13" skill="means" />
+      <s:segment rooms="integration/areas" id="XVIII-14" chapter="19" first="8994" last="8999" endpage="225" page="225" title="XVIII · 14" skill="areas" />
+      <s:segment rooms="" id="XVIII-15" chapter="19" first="9000" last="9004" endpage="225" page="225" title="XVIII · 15" skill="polar" />
+      <s:segment rooms="integration/volume" id="XVIII-16" chapter="19" first="9005" last="9010" endpage="226" page="225" title="XVIII · 16" skill="volume" />
+    </s:reading>
+    <s:reading id="20" rooms="integration/parts integration/identity integration/repeated integration/substitute integration/fractions integration/trigsub strategy/mixed setup/parts setup/identity setup/repeated setup/substitute setup/fractions setup/trigsub setup/mixed execute/parts execute/identity execute/repeated execute/substitute execute/fractions execute/trigsub execute/mixed" title="Dodges, Pitfalls, and Triumphs" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" exercises="14">
+      <s:segment rooms="strategy/mixed setup/mixed execute/mixed" id="methods" chapter="20" first="9011" last="9020" endpage="226" page="226" title="Choosing a transformation" skill="" />
+      <s:segment rooms="integration/parts strategy/mixed setup/parts setup/mixed execute/parts execute/mixed" id="parts" chapter="20" first="9021" last="9068" endpage="227" page="226" title="Integration by parts" skill="" />
+      <s:segment rooms="integration/identity strategy/mixed setup/identity setup/mixed execute/identity execute/mixed" id="squares" chapter="20" first="9069" last="9090" endpage="228" page="227" title="Squared cosine by parts and identities" skill="" />
+      <s:segment rooms="integration/repeated strategy/mixed setup/repeated setup/mixed execute/repeated execute/mixed" id="repeated" chapter="20" first="9091" last="9115" endpage="228" page="228" title="Repeating integration by parts" skill="" />
+      <s:segment rooms="integration/trigsub strategy/mixed setup/trigsub setup/mixed execute/trigsub execute/mixed" id="radical" chapter="20" first="9116" last="9151" endpage="229" page="228" title="A radical by parts and inverse sine" skill="" />
+      <s:segment rooms="integration/substitute strategy/mixed setup/substitute setup/mixed execute/substitute execute/mixed" id="substitute" chapter="20" first="9152" last="9203" endpage="230" page="229" title="Substitution and standard forms" skill="" />
+      <s:segment rooms="integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="integratefractions" chapter="20" first="9204" last="9220" endpage="231" page="230" title="Integrating partial fractions" skill="" />
+      <s:segment rooms="integration/standard" id="pitfalls" chapter="20" first="9221" last="9230" endpage="231" page="231" title="Exceptions and indeterminate forms" skill="" />
+      <s:segment rooms="" id="triumphs" chapter="20" first="9231" last="9294" endpage="233" page="231" title="Applications to differential equations" skill="" />
+      <s:segment rooms="" id="exXIX" chapter="20" first="9295" last="9297" endpage="233" page="233" title="Exercises XIX" skill="" />
+      <s:segment rooms="integration/trigsub strategy/mixed setup/trigsub setup/mixed execute/trigsub execute/mixed" id="XIX-1" chapter="20" first="9298" last="9298" endpage="233" page="233" title="XIX · 1" skill="radical" />
+      <s:segment rooms="integration/parts strategy/mixed setup/parts setup/mixed execute/parts execute/mixed" id="XIX-2" chapter="20" first="9299" last="9301" endpage="233" page="233" title="XIX · 2" skill="parts" />
+      <s:segment rooms="integration/parts strategy/mixed setup/parts setup/mixed execute/parts execute/mixed" id="XIX-3" chapter="20" first="9302" last="9302" endpage="233" page="233" title="XIX · 3" skill="parts" />
+      <s:segment rooms="integration/substitute strategy/mixed setup/substitute setup/mixed execute/substitute execute/mixed" id="XIX-4" chapter="20" first="9303" last="9305" endpage="233" page="233" title="XIX · 4" skill="substitute" />
+      <s:segment rooms="integration/substitute strategy/mixed setup/substitute setup/mixed execute/substitute execute/mixed" id="XIX-5" chapter="20" first="9306" last="9306" endpage="233" page="233" title="XIX · 5" skill="substitute" />
+      <s:segment rooms="integration/repeated strategy/mixed setup/repeated setup/mixed execute/repeated execute/mixed" id="XIX-6" chapter="20" first="9307" last="9309" endpage="233" page="233" title="XIX · 6" skill="repeated" />
+      <s:segment rooms="integration/substitute strategy/mixed setup/substitute setup/mixed execute/substitute execute/mixed" id="XIX-7" chapter="20" first="9310" last="9310" endpage="233" page="233" title="XIX · 7" skill="substitute" />
+      <s:segment rooms="integration/substitute strategy/mixed setup/substitute setup/mixed execute/substitute execute/mixed" id="XIX-8" chapter="20" first="9311" last="9313" endpage="233" page="233" title="XIX · 8" skill="substitute" />
+      <s:segment rooms="integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XIX-9" chapter="20" first="9314" last="9314" endpage="233" page="233" title="XIX · 9" skill="integratefractions" />
+      <s:segment rooms="integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XIX-10" chapter="20" first="9315" last="9317" endpage="233" page="233" title="XIX · 10" skill="integratefractions" />
+      <s:segment rooms="integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XIX-11" chapter="20" first="9318" last="9318" endpage="233" page="233" title="XIX · 11" skill="integratefractions" />
+      <s:segment rooms="integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XIX-12" chapter="20" first="9319" last="9321" endpage="233" page="233" title="XIX · 12" skill="integratefractions" />
+      <s:segment rooms="integration/fractions strategy/mixed setup/fractions setup/mixed execute/fractions execute/mixed" id="XIX-13" chapter="20" first="9322" last="9322" endpage="233" page="233" title="XIX · 13" skill="integratefractions" />
+      <s:segment rooms="" id="XIX-14" chapter="20" first="9323" last="9327" endpage="234" page="233" title="XIX · 14" skill="-" />
+    </s:reading>
+    <s:reading id="21" rooms="integration/solutions integration/forced" title="Finding some Solutions" source="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" exercises="0">
+      <s:segment rooms="integration/solutions" id="solutions" chapter="21" first="9328" last="9425" endpage="236" page="234" title="Homogeneous first-order equations" skill="" />
+      <s:segment rooms="integration/forced" id="forced" chapter="21" first="9426" last="9490" endpage="238" page="236" title="Constant forcing and equilibrium" skill="" />
+      <s:segment rooms="" id="periodic" chapter="21" first="9491" last="9624" endpage="242" page="238" title="Sinusoidal forcing" skill="" />
+      <s:segment rooms="" id="integratingfactor" chapter="21" first="9625" last="9710" endpage="244" page="242" title="Exact equations and integrating factors" skill="" />
+      <s:segment rooms="" id="oscillator" chapter="21" first="9711" last="9758" endpage="245" page="244" title="Oscillation" skill="" />
+      <s:segment rooms="" id="hyperbolic" chapter="21" first="9759" last="9813" endpage="246" page="245" title="Second-order exponential solutions" skill="" />
+      <s:segment rooms="" id="damping" chapter="21" first="9814" last="9841" endpage="247" page="246" title="Damped oscillations" skill="" />
+      <s:segment rooms="" id="wave" chapter="21" first="9842" last="9910" endpage="249" page="247" title="The wave equation" skill="" />
+    </s:reading>
   </s:book>
   <s:book id="graded" title="Graded Lessons in English" author="Alonzo Reed and Brainerd Kellogg" path="reed/pg7010.txt" sha256="c5a624874c0bff0b63a7e3ced4a4014213e2f262cadc671a33eeff7a29fbc6ff" unit="lesson">
     <s:reading id="1" rooms="grammar/words" title="Words and ideas" start="360" end="426" source="https://www.gutenberg.org/cache/epub/7010/pg7010.html#:~:text=LESSON%201." />

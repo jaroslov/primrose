@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="parts">
+  <w:title>Integration by parts</w:title>
+  <w:example>Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.</w:example>
+  <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
+  <w:parent>Try the example together. Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" />
+  <w:gate competency="setup" level="parts" after="direct" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="u = 2x, dv = cos x dx → 2x sin x − 2∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 2x cos x dx</w:item>
+      <w:item id="2" answer="u = 2x, dv = eˣ dx → 2x eˣ − 2∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 2x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 2 dx → 2x ln x − 2∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 2 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="u = 3x, dv = cos x dx → 3x sin x − 3∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 3x cos x dx</w:item>
+      <w:item id="2" answer="u = 3x, dv = eˣ dx → 3x eˣ − 3∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 3x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 3 dx → 3x ln x − 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 3 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="u = 4x, dv = cos x dx → 4x sin x − 4∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 4x cos x dx</w:item>
+      <w:item id="2" answer="u = 4x, dv = eˣ dx → 4x eˣ − 4∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 4x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 4 dx → 4x ln x − 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 4 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="u = 5x, dv = cos x dx → 5x sin x − 5∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 5x cos x dx</w:item>
+      <w:item id="2" answer="u = 5x, dv = eˣ dx → 5x eˣ − 5∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 5x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 5 dx → 5x ln x − 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 5 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="u = 6x, dv = cos x dx → 6x sin x − 6∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 6x cos x dx</w:item>
+      <w:item id="2" answer="u = 6x, dv = eˣ dx → 6x eˣ − 6∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 6x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 6 dx → 6x ln x − 6∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 6 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="u = 7x, dv = cos x dx → 7x sin x − 7∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 7x cos x dx</w:item>
+      <w:item id="2" answer="u = 7x, dv = eˣ dx → 7x eˣ − 7∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 7x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 7 dx → 7x ln x − 7∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 7 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="u = 8x, dv = cos x dx → 8x sin x − 8∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 8x cos x dx</w:item>
+      <w:item id="2" answer="u = 8x, dv = eˣ dx → 8x eˣ − 8∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 8x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 8 dx → 8x ln x − 8∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 8 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="u = 9x, dv = cos x dx → 9x sin x − 9∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 9x cos x dx</w:item>
+      <w:item id="2" answer="u = 9x, dv = eˣ dx → 9x eˣ − 9∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 9x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 9 dx → 9x ln x − 9∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 9 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="u = 10x, dv = cos x dx → 10x sin x − 10∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 10x cos x dx</w:item>
+      <w:item id="2" answer="u = 10x, dv = eˣ dx → 10x eˣ − 10∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 10x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 10 dx → 10x ln x − 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 10 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="u = 11x, dv = cos x dx → 11x sin x − 11∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 11x cos x dx</w:item>
+      <w:item id="2" answer="u = 11x, dv = eˣ dx → 11x eˣ − 11∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 11x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 11 dx → 11x ln x − 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 11 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="u = 12x, dv = cos x dx → 12x sin x − 12∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 12x cos x dx</w:item>
+      <w:item id="2" answer="u = 12x, dv = eˣ dx → 12x eˣ − 12∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 12x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 12 dx → 12x ln x − 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 12 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="u = 13x, dv = cos x dx → 13x sin x − 13∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 13x cos x dx</w:item>
+      <w:item id="2" answer="u = 13x, dv = eˣ dx → 13x eˣ − 13∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 13x eˣ dx</w:item>
+      <w:item id="3" answer="u = ln x, dv = 13 dx → 13x ln x − 13∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Integration by parts — ∫ 13 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

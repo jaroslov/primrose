@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="decay">
+  <w:title>Exponential decay</w:title>
+  <w:example>For y = 8 exp(−2t), the rate is −2y. After half a time unit the value is 8/e.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For y = 8 exp(−2t), the rate is −2y. After half a time unit the value is 8/e.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="XII-7 decay timeconstant XIII-1 XIII-2 XIII-4 XIII-6 XIII-7 XIII-8 XIII-9 XIII-10" />
+  <w:gate competency="calculus" level="decay" after="logarithms" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="−4 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 2 exp(−2t), find y′(0) and the time when y = 2/e.</w:item>
+      <w:item id="2" answer="−21 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 7 exp(−3t), find y′(0) and the time when y = 7/e.</w:item>
+      <w:item id="3" answer="−48 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 12 exp(−4t), find y′(0) and the time when y = 12/e.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="−6 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 3 exp(−2t), find y′(0) and the time when y = 3/e.</w:item>
+      <w:item id="2" answer="−24 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 8 exp(−3t), find y′(0) and the time when y = 8/e.</w:item>
+      <w:item id="3" answer="−52 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 13 exp(−4t), find y′(0) and the time when y = 13/e.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="−8 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 4 exp(−2t), find y′(0) and the time when y = 4/e.</w:item>
+      <w:item id="2" answer="−27 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 9 exp(−3t), find y′(0) and the time when y = 9/e.</w:item>
+      <w:item id="3" answer="−8 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 2 exp(−4t), find y′(0) and the time when y = 2/e.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="−10 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 5 exp(−2t), find y′(0) and the time when y = 5/e.</w:item>
+      <w:item id="2" answer="−30 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 10 exp(−3t), find y′(0) and the time when y = 10/e.</w:item>
+      <w:item id="3" answer="−12 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 3 exp(−4t), find y′(0) and the time when y = 3/e.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="−12 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 6 exp(−2t), find y′(0) and the time when y = 6/e.</w:item>
+      <w:item id="2" answer="−33 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 11 exp(−3t), find y′(0) and the time when y = 11/e.</w:item>
+      <w:item id="3" answer="−16 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 4 exp(−4t), find y′(0) and the time when y = 4/e.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="−14 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 7 exp(−2t), find y′(0) and the time when y = 7/e.</w:item>
+      <w:item id="2" answer="−36 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 12 exp(−3t), find y′(0) and the time when y = 12/e.</w:item>
+      <w:item id="3" answer="−20 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 5 exp(−4t), find y′(0) and the time when y = 5/e.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="−16 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 8 exp(−2t), find y′(0) and the time when y = 8/e.</w:item>
+      <w:item id="2" answer="−39 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 13 exp(−3t), find y′(0) and the time when y = 13/e.</w:item>
+      <w:item id="3" answer="−24 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 6 exp(−4t), find y′(0) and the time when y = 6/e.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="−18 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 9 exp(−2t), find y′(0) and the time when y = 9/e.</w:item>
+      <w:item id="2" answer="−6 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 2 exp(−3t), find y′(0) and the time when y = 2/e.</w:item>
+      <w:item id="3" answer="−28 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 7 exp(−4t), find y′(0) and the time when y = 7/e.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="−20 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 10 exp(−2t), find y′(0) and the time when y = 10/e.</w:item>
+      <w:item id="2" answer="−9 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 3 exp(−3t), find y′(0) and the time when y = 3/e.</w:item>
+      <w:item id="3" answer="−32 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 8 exp(−4t), find y′(0) and the time when y = 8/e.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="−22 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 11 exp(−2t), find y′(0) and the time when y = 11/e.</w:item>
+      <w:item id="2" answer="−12 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 4 exp(−3t), find y′(0) and the time when y = 4/e.</w:item>
+      <w:item id="3" answer="−36 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 9 exp(−4t), find y′(0) and the time when y = 9/e.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="−24 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 12 exp(−2t), find y′(0) and the time when y = 12/e.</w:item>
+      <w:item id="2" answer="−15 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 5 exp(−3t), find y′(0) and the time when y = 5/e.</w:item>
+      <w:item id="3" answer="−40 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 10 exp(−4t), find y′(0) and the time when y = 10/e.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="−26 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 13 exp(−2t), find y′(0) and the time when y = 13/e.</w:item>
+      <w:item id="2" answer="−18 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 6 exp(−3t), find y′(0) and the time when y = 6/e.</w:item>
+      <w:item id="3" answer="−44 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1.">For y = 11 exp(−4t), find y′(0) and the time when y = 11/e.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

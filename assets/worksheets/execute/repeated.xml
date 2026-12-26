@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="repeated">
+  <w:title>Repeated integration by parts</w:title>
+  <w:example>Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.</w:example>
+  <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
+  <w:parent>Try the example together. Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="repeated XIX-6" />
+  <w:gate competency="execute" level="repeated" after="identity" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 2x², dv = eˣ dx → 2x² eˣ − 4(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="2" answer="3(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 3x², dv = sin x dx → −3x² cos x + 6(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="3" answer="4eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 4x², dv = eˣ dx → 4x² eˣ − 8(x eˣ − ∫ eˣ dx)</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="5(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="2" answer="6eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 6x², dv = eˣ dx → 6x² eˣ − 12(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="3" answer="7(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 7x², dv = sin x dx → −7x² cos x + 14(x sin x − ∫ sin x dx)</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="8eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 8x², dv = eˣ dx → 8x² eˣ − 16(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="2" answer="9(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 9x², dv = sin x dx → −9x² cos x + 18(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="3" answer="10eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 10x², dv = eˣ dx → 10x² eˣ − 20(x eˣ − ∫ eˣ dx)</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="11(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 11x², dv = sin x dx → −11x² cos x + 22(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="2" answer="12eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="3" answer="13(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 13x², dv = sin x dx → −13x² cos x + 26(x sin x − ∫ sin x dx)</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="14eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 14x², dv = eˣ dx → 14x² eˣ − 28(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="2" answer="15(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 15x², dv = sin x dx → −15x² cos x + 30(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="3" answer="16eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 16x², dv = eˣ dx → 16x² eˣ − 32(x eˣ − ∫ eˣ dx)</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="17(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 17x², dv = sin x dx → −17x² cos x + 34(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="2" answer="18eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 18x², dv = eˣ dx → 18x² eˣ − 36(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="3" answer="19(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx)</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="20eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 20x², dv = eˣ dx → 20x² eˣ − 40(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="2" answer="21(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 21x², dv = sin x dx → −21x² cos x + 42(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="3" answer="22eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 22x², dv = eˣ dx → 22x² eˣ − 44(x eˣ − ∫ eˣ dx)</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="23(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 23x², dv = sin x dx → −23x² cos x + 46(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="2" answer="24eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 24x², dv = eˣ dx → 24x² eˣ − 48(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="3" answer="25(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 25x², dv = sin x dx → −25x² cos x + 50(x sin x − ∫ sin x dx)</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="26eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="2" answer="27(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 27x², dv = sin x dx → −27x² cos x + 54(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="3" answer="28eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 28x², dv = eˣ dx → 28x² eˣ − 56(x eˣ − ∫ eˣ dx)</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="29(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 29x², dv = sin x dx → −29x² cos x + 58(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="2" answer="30eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 30x², dv = eˣ dx → 30x² eˣ − 60(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="3" answer="31(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 31x², dv = sin x dx → −31x² cos x + 62(x sin x − ∫ sin x dx)</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="32eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 32x², dv = eˣ dx → 32x² eˣ − 64(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="2" answer="33(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="3" answer="34eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 34x², dv = eˣ dx → 34x² eˣ − 68(x eˣ − ∫ eˣ dx)</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="35(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 35x², dv = sin x dx → −35x² cos x + 70(x sin x − ∫ sin x dx)</w:item>
+      <w:item id="2" answer="36eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 36x², dv = eˣ dx → 36x² eˣ − 72(x eˣ − ∫ eˣ dx)</w:item>
+      <w:item id="3" answer="37(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C.">u = 37x², dv = sin x dx → −37x² cos x + 74(x sin x − ∫ sin x dx)</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

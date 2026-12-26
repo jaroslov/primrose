@@ -35,6 +35,7 @@ TRANCHES = (
 )
 ROOM_ALLOWLIST = {
     'calculus': None, 'integration': None, 'grammar': None,
+    'strategy': None, 'setup': None, 'execute': None,
     'addition': {'small', 'ten', 'bridge'},
     'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
     'equations': {'add', 'multiply', 'twostep', 'balance', 'classify'},
@@ -197,6 +198,8 @@ def equations(base, allowed=None, name='equations'):
             if diagram is not None:
                 room['diagram'] = [diagram.attrib['subject'], diagram.attrib['predicate']]
             room.update(generated=True, lesson=source['lesson'], url=source['url'])
+            if 'segments' in source:
+                room['segments'] = ids(one(node,S+'reading'),'segments')
             require(room['url'].startswith('https://www.gutenberg.org/'), f'{key}: invalid reading link')
         else:
             for attr in ('grade','page','reflection'):
@@ -246,7 +249,11 @@ def practice_courses(base):
             require(tranche not in seen, f'Duplicate tranche {tranche}')
             seen.add(tranche)
         courses.append((path.stem, course.get('kind'), tranche))
-    return sorted(courses, key=lambda row: TRANCHES.index(row[2]) if row[2] in TRANCHES else len(TRANCHES))
+    def order(row):
+        if row[2] in TRANCHES:
+            return TRANCHES.index(row[2])
+        return len(TRANCHES) + (list(ROOM_ALLOWLIST).index(row[0]) if row[0] in ROOM_ALLOWLIST else len(ROOM_ALLOWLIST))
+    return sorted(courses,key=order)
 
 
 def remedy_page(path):
@@ -466,7 +473,7 @@ def room_map(books):
                 anchor = 'graded' if subject=='Language Arts' else 'thompson'
                 index = f'<a href="readings.html#{anchor}">Reading index</a>'
             branches.append((title, f'''    <details class="branch" id="{ident}" data-course="{name}"{database}>
-      <summary><small>{escape(heading)}</small><b>{escape(title)}</b><div class="progress">{len(rooms)} rooms</div></summary>
+      <summary><small>{escape(heading)}</small><b>{escape(title)}</b><div class="progress">{len(rooms)} room{"s" if len(rooms)!=1 else ""}</div></summary>
       <div class="line"><a class="resume" href="{url}">Start course</a><a class="reports" href="{url}"></a>{index}</div>
 {children}
     </details>'''))
@@ -541,6 +548,8 @@ def edition(base, allowlist=None, images=None):
 
 
 def readings(base, practice):
+    from compiler.thompson_index import check
+    check(base,practice)
     catalog = ET.parse(base/'catalogs/classics.xml').getroot()
     links, books, seen = [], [], set()
     expected = {name+'/'+key for name,book in practice.items() if book.get('textbook')
@@ -569,6 +578,8 @@ def readings(base, practice):
                 seen.add(target)
                 actions.append(f'<a href="map.html#learner/{target}">Practice · {escape(node["title"])}</a>')
             reading = f'<a href="{escape(url)}">{label} · {escape(item["title"])}</a>'
+            if key=='thompson':
+                reading += f' · <a href="thompson.html#chapter-{number}">Outline</a>'
             rows.append(f'<li id="{key}-{int(number)}">{reading}<span>{" · ".join(actions) or "Reading only"}</span></li>')
         books.append(f'<article id="{key}"><h2>{title}</h2><p>{escape(book["author"])}</p><ul>'
                      + '\n'.join(rows) + '</ul></article>')
@@ -599,7 +610,9 @@ def artifacts(base, allowlist=None, images=None):
     }
 
     if any(book.get('textbook') for book in practice.values()):
+        from compiler.thompson_index import render
         outputs['readings.html'] = readings(base, practice)
+        outputs['thompson.html'] = render(base,practice)
     if path.exists():
         links = {}
         for name, book in {**practice, 'equations': books['equations']}.items():

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="substitute">
+  <w:title>u-substitution</w:title>
+  <w:example>Look for a function and its derivative. Replace every occurrence of x, including the differential.</w:example>
+  <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
+  <w:parent>Try the example together. Look for a function and its derivative. Replace every occurrence of x, including the differential.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="substitute XIX-4 XIX-5 XIX-7 XIX-8" />
+  <w:gate competency="setup" level="substitute" after="repeated" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="u = x² + 2, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 2) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 3, du = eˣ dx → 2∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2eˣ/(eˣ + 3) dx</w:item>
+      <w:item id="3" answer="u = ln x + 2, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 2)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="u = x² + 3, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 3) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 4, du = eˣ dx → 3∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 3eˣ/(eˣ + 4) dx</w:item>
+      <w:item id="3" answer="u = ln x + 3, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 3)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="u = x² + 4, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 4) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 5, du = eˣ dx → 4∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 4eˣ/(eˣ + 5) dx</w:item>
+      <w:item id="3" answer="u = ln x + 4, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 4)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="u = x² + 5, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 5) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 6, du = eˣ dx → 5∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 5eˣ/(eˣ + 6) dx</w:item>
+      <w:item id="3" answer="u = ln x + 5, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 5)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="u = x² + 6, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 6) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 7, du = eˣ dx → 6∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 6eˣ/(eˣ + 7) dx</w:item>
+      <w:item id="3" answer="u = ln x + 6, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 6)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="u = x² + 7, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 7) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 8, du = eˣ dx → 7∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 7eˣ/(eˣ + 8) dx</w:item>
+      <w:item id="3" answer="u = ln x + 7, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 7)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="u = x² + 8, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 8) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 9, du = eˣ dx → 8∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 8eˣ/(eˣ + 9) dx</w:item>
+      <w:item id="3" answer="u = ln x + 8, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 8)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="u = x² + 9, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 9) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 10, du = eˣ dx → 9∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 9eˣ/(eˣ + 10) dx</w:item>
+      <w:item id="3" answer="u = ln x + 9, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 9)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="u = x² + 10, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 10) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 11, du = eˣ dx → 10∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 10eˣ/(eˣ + 11) dx</w:item>
+      <w:item id="3" answer="u = ln x + 10, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 10)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="u = x² + 11, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 11) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 12, du = eˣ dx → 11∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 11eˣ/(eˣ + 12) dx</w:item>
+      <w:item id="3" answer="u = ln x + 11, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 11)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="u = x² + 12, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 12) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 13, du = eˣ dx → 12∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 12eˣ/(eˣ + 13) dx</w:item>
+      <w:item id="3" answer="u = ln x + 12, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 12)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="u = x² + 13, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 2x cos(x² + 13) dx</w:item>
+      <w:item id="2" answer="u = eˣ + 14, du = eˣ dx → 13∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ 13eˣ/(eˣ + 14) dx</w:item>
+      <w:item id="3" answer="u = ln x + 13, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">u-substitution — ∫ (ln x + 13)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

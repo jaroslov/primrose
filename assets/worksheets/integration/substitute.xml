@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="substitute">
+  <w:title>u-substitution</w:title>
+  <w:example>Look for a function and its derivative. Replace every occurrence of x, including the differential.</w:example>
+  <w:direction>Show the setup and finish each integral. Include the constant of integration.</w:direction>
+  <w:parent>Try the example together. Look for a function and its derivative. Replace every occurrence of x, including the differential.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="substitute XIX-4 XIX-5 XIX-7 XIX-8" />
+  <w:gate competency="integration" level="substitute" after="repeated" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="sin(x² + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 2) dx</w:item>
+      <w:item id="2" answer="2 ln(eˣ + 3) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2eˣ/(eˣ + 3) dx</w:item>
+      <w:item id="3" answer="(ln x + 2)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 2)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="sin(x² + 3) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 3) dx</w:item>
+      <w:item id="2" answer="3 ln(eˣ + 4) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 3eˣ/(eˣ + 4) dx</w:item>
+      <w:item id="3" answer="(ln x + 3)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 3)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="sin(x² + 4) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 4) dx</w:item>
+      <w:item id="2" answer="4 ln(eˣ + 5) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 4eˣ/(eˣ + 5) dx</w:item>
+      <w:item id="3" answer="(ln x + 4)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 4)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="sin(x² + 5) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 5) dx</w:item>
+      <w:item id="2" answer="5 ln(eˣ + 6) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 5eˣ/(eˣ + 6) dx</w:item>
+      <w:item id="3" answer="(ln x + 5)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 5)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="sin(x² + 6) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 6) dx</w:item>
+      <w:item id="2" answer="6 ln(eˣ + 7) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 6eˣ/(eˣ + 7) dx</w:item>
+      <w:item id="3" answer="(ln x + 6)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 6)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="sin(x² + 7) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 7) dx</w:item>
+      <w:item id="2" answer="7 ln(eˣ + 8) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 7eˣ/(eˣ + 8) dx</w:item>
+      <w:item id="3" answer="(ln x + 7)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 7)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="sin(x² + 8) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 8) dx</w:item>
+      <w:item id="2" answer="8 ln(eˣ + 9) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 8eˣ/(eˣ + 9) dx</w:item>
+      <w:item id="3" answer="(ln x + 8)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 8)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="sin(x² + 9) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 9) dx</w:item>
+      <w:item id="2" answer="9 ln(eˣ + 10) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 9eˣ/(eˣ + 10) dx</w:item>
+      <w:item id="3" answer="(ln x + 9)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 9)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="sin(x² + 10) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 10) dx</w:item>
+      <w:item id="2" answer="10 ln(eˣ + 11) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 10eˣ/(eˣ + 11) dx</w:item>
+      <w:item id="3" answer="(ln x + 10)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 10)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="sin(x² + 11) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 11) dx</w:item>
+      <w:item id="2" answer="11 ln(eˣ + 12) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 11eˣ/(eˣ + 12) dx</w:item>
+      <w:item id="3" answer="(ln x + 11)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 11)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="sin(x² + 12) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 12) dx</w:item>
+      <w:item id="2" answer="12 ln(eˣ + 13) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 12eˣ/(eˣ + 13) dx</w:item>
+      <w:item id="3" answer="(ln x + 12)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 12)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="sin(x² + 13) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x cos(x² + 13) dx</w:item>
+      <w:item id="2" answer="13 ln(eˣ + 14) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 13eˣ/(eˣ + 14) dx</w:item>
+      <w:item id="3" answer="(ln x + 13)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ (ln x + 13)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

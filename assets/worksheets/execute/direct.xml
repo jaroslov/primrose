@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="direct">
+  <w:title>Direct integration</w:title>
+  <w:example>Move constant factors outside and separate sums. Check for the special power −1.</w:example>
+  <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
+  <w:parent>Try the example together. Move constant factors outside and separate sums. Check for the special power −1.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-16 XVII-17 XVII-18" />
+  <w:gate competency="execute" level="direct" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2x³ + 3x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">6∫ x² dx + 3∫ 1 dx</w:item>
+      <w:item id="2" answer="2 ln|x| − 3x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">2∫ dx/x − 3∫ 1 dx</w:item>
+      <w:item id="3" answer="2 sin x + 3eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">2∫ cos x dx + 3∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3x³ + 4x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">9∫ x² dx + 4∫ 1 dx</w:item>
+      <w:item id="2" answer="3 ln|x| − 4x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">3∫ dx/x − 4∫ 1 dx</w:item>
+      <w:item id="3" answer="3 sin x + 4eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">3∫ cos x dx + 4∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4x³ + 5x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">12∫ x² dx + 5∫ 1 dx</w:item>
+      <w:item id="2" answer="4 ln|x| − 5x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">4∫ dx/x − 5∫ 1 dx</w:item>
+      <w:item id="3" answer="4 sin x + 5eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">4∫ cos x dx + 5∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5x³ + 6x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">15∫ x² dx + 6∫ 1 dx</w:item>
+      <w:item id="2" answer="5 ln|x| − 6x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">5∫ dx/x − 6∫ 1 dx</w:item>
+      <w:item id="3" answer="5 sin x + 6eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">5∫ cos x dx + 6∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6x³ + 7x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">18∫ x² dx + 7∫ 1 dx</w:item>
+      <w:item id="2" answer="6 ln|x| − 7x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">6∫ dx/x − 7∫ 1 dx</w:item>
+      <w:item id="3" answer="6 sin x + 7eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">6∫ cos x dx + 7∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7x³ + 8x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">21∫ x² dx + 8∫ 1 dx</w:item>
+      <w:item id="2" answer="7 ln|x| − 8x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">7∫ dx/x − 8∫ 1 dx</w:item>
+      <w:item id="3" answer="7 sin x + 8eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">7∫ cos x dx + 8∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8x³ + 9x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">24∫ x² dx + 9∫ 1 dx</w:item>
+      <w:item id="2" answer="8 ln|x| − 9x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">8∫ dx/x − 9∫ 1 dx</w:item>
+      <w:item id="3" answer="8 sin x + 9eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">8∫ cos x dx + 9∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9x³ + 10x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">27∫ x² dx + 10∫ 1 dx</w:item>
+      <w:item id="2" answer="9 ln|x| − 10x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">9∫ dx/x − 10∫ 1 dx</w:item>
+      <w:item id="3" answer="9 sin x + 10eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">9∫ cos x dx + 10∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10x³ + 11x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">30∫ x² dx + 11∫ 1 dx</w:item>
+      <w:item id="2" answer="10 ln|x| − 11x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">10∫ dx/x − 11∫ 1 dx</w:item>
+      <w:item id="3" answer="10 sin x + 11eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">10∫ cos x dx + 11∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11x³ + 12x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">33∫ x² dx + 12∫ 1 dx</w:item>
+      <w:item id="2" answer="11 ln|x| − 12x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">11∫ dx/x − 12∫ 1 dx</w:item>
+      <w:item id="3" answer="11 sin x + 12eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">11∫ cos x dx + 12∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12x³ + 13x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">36∫ x² dx + 13∫ 1 dx</w:item>
+      <w:item id="2" answer="12 ln|x| − 13x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">12∫ dx/x − 13∫ 1 dx</w:item>
+      <w:item id="3" answer="12 sin x + 13eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">12∫ cos x dx + 13∫ eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13x³ + 14x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">39∫ x² dx + 14∫ 1 dx</w:item>
+      <w:item id="2" answer="13 ln|x| − 14x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">13∫ dx/x − 14∫ 1 dx</w:item>
+      <w:item id="3" answer="13 sin x + 14eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C.">13∫ cos x dx + 14∫ eˣ dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

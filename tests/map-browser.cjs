@@ -1,23 +1,7 @@
 const assert = require('node:assert/strict');
-const {execFileSync} = require('node:child_process');
-const fs = require('node:fs');
-const os = require('node:os');
-const path = require('node:path');
+const printedPages = require('./printed-pages.cjs');
 const {chromium} = require('playwright');
 const origin = process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
-
-function printedPages(file){
-  // Embedded scans can exceed the capacity of a synchronous stdin pipe.
-  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'primrose-print-'));
-  try{
-    const pdf=path.join(dir,'sheet.pdf');
-    fs.writeFileSync(pdf,file);
-    const fd=fs.openSync(pdf,'r');
-    try{
-      return execFileSync('pdftotext',['-','-'],{stdio:[fd,'pipe','pipe'],timeout:15000}).toString().split('\f');
-    }finally{fs.closeSync(fd)}
-  }finally{fs.rmSync(dir,{recursive:true})}
-}
 
 async function run(browser){
   const page = await browser.newPage({viewport:{width:1320,height:970}});

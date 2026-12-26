@@ -4,8 +4,8 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For y = 3x² + 7, the 7 stays fixed. The slope is 3(2x) = 6x.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 5" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V" />
-  <w:gate competency="calculus" level="constants" after="powers" />
+  <s:reading lesson="Chapter 5" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V" segments="I-8 constants factors II-1 II-5 II-6" />
+  <w:gate competency="calculus" level="constants" after="fractional" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="6x². The constant 2. · 1) Multiplies by 3. 2) Drops the constant.">Find dy/dx for y = 2x³ + 2. Which term disappears?</w:item>

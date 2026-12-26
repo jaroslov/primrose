@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="setup" version="1" kind="equations" title="Set up the integral" level="Calculus" textbook="Calculus Made Easy" subject="Math">
+  <s:credit>Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed set up the integral.</c:completion>
+    <c:teacher>Check differentials, factors and signs. Stop before grading execution.</c:teacher>
+    <c:parent>Set up the integral</c:parent>
+    <c:goal>Turn a named method into an equivalent integral.</c:goal>
+    <c:activity>How does u = x² change 2x dx?</c:activity>
+    <c:hint>The whole product becomes du.</c:hint>
+  </c:guidance>
+  <c:mastery required="direct parts identity repeated substitute fractions trigsub mixed" />
+</c:curriculum>

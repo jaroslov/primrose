@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="repeated">
+  <w:title>Repeated integration by parts</w:title>
+  <w:example>Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.</w:example>
+  <w:direction>Show the setup and finish each integral. Include the constant of integration.</w:direction>
+  <w:parent>Try the example together. Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="repeated XIX-6" />
+  <w:gate competency="integration" level="repeated" after="identity" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 2x² eˣ dx</w:item>
+      <w:item id="2" answer="3(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 3x² sin x dx</w:item>
+      <w:item id="3" answer="4eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 4x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="5(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 5x² sin x dx</w:item>
+      <w:item id="2" answer="6eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 6x² eˣ dx</w:item>
+      <w:item id="3" answer="7(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 7x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="8eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 8x² eˣ dx</w:item>
+      <w:item id="2" answer="9(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 9x² sin x dx</w:item>
+      <w:item id="3" answer="10eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 10x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="11(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 11x² sin x dx</w:item>
+      <w:item id="2" answer="12eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 12x² eˣ dx</w:item>
+      <w:item id="3" answer="13(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 13x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="14eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 14x² eˣ dx</w:item>
+      <w:item id="2" answer="15(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 15x² sin x dx</w:item>
+      <w:item id="3" answer="16eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 16x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="17(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 17x² sin x dx</w:item>
+      <w:item id="2" answer="18eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 18x² eˣ dx</w:item>
+      <w:item id="3" answer="19(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 19x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="20eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 20x² eˣ dx</w:item>
+      <w:item id="2" answer="21(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 21x² sin x dx</w:item>
+      <w:item id="3" answer="22eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 22x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="23(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 23x² sin x dx</w:item>
+      <w:item id="2" answer="24eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 24x² eˣ dx</w:item>
+      <w:item id="3" answer="25(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 25x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="26eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 26x² eˣ dx</w:item>
+      <w:item id="2" answer="27(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 27x² sin x dx</w:item>
+      <w:item id="3" answer="28eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 28x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="29(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 29x² sin x dx</w:item>
+      <w:item id="2" answer="30eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 30x² eˣ dx</w:item>
+      <w:item id="3" answer="31(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 31x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="32eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 32x² eˣ dx</w:item>
+      <w:item id="2" answer="33(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 33x² sin x dx</w:item>
+      <w:item id="3" answer="34eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 34x² eˣ dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="35(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 35x² sin x dx</w:item>
+      <w:item id="2" answer="36eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 36x² eˣ dx</w:item>
+      <w:item id="3" answer="37(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C.">∫ 37x² sin x dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

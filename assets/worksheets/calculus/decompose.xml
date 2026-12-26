@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="decompose">
+  <w:title>Distinct linear factors</w:title>
+  <w:example>Write 3/[x(x + 3)] as A/x + B/(x + 3). Clearing denominators gives 3 = A(x + 3) + Bx.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Write 3/[x(x + 3)] as A/x + B/(x + 3). Clearing denominators gives 3 = A(x + 3) + Bx.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="linear XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8" />
+  <w:gate competency="calculus" level="decompose" after="inverse" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2/x + 2/(x + 3). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (4x + 6)/[x(x + 3)] into partial fractions.</w:item>
+      <w:item id="2" answer="7/x + 3/(x + 8). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (10x + 56)/[x(x + 8)] into partial fractions.</w:item>
+      <w:item id="3" answer="12/x + 4/(x + 13). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (16x + 156)/[x(x + 13)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3/x + 2/(x + 4). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (5x + 12)/[x(x + 4)] into partial fractions.</w:item>
+      <w:item id="2" answer="8/x + 3/(x + 9). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (11x + 72)/[x(x + 9)] into partial fractions.</w:item>
+      <w:item id="3" answer="13/x + 4/(x + 14). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (17x + 182)/[x(x + 14)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4/x + 2/(x + 5). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (6x + 20)/[x(x + 5)] into partial fractions.</w:item>
+      <w:item id="2" answer="9/x + 3/(x + 10). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (12x + 90)/[x(x + 10)] into partial fractions.</w:item>
+      <w:item id="3" answer="2/x + 4/(x + 3). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (6x + 6)/[x(x + 3)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5/x + 2/(x + 6). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (7x + 30)/[x(x + 6)] into partial fractions.</w:item>
+      <w:item id="2" answer="10/x + 3/(x + 11). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (13x + 110)/[x(x + 11)] into partial fractions.</w:item>
+      <w:item id="3" answer="3/x + 4/(x + 4). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (7x + 12)/[x(x + 4)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6/x + 2/(x + 7). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (8x + 42)/[x(x + 7)] into partial fractions.</w:item>
+      <w:item id="2" answer="11/x + 3/(x + 12). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (14x + 132)/[x(x + 12)] into partial fractions.</w:item>
+      <w:item id="3" answer="4/x + 4/(x + 5). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (8x + 20)/[x(x + 5)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7/x + 2/(x + 8). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (9x + 56)/[x(x + 8)] into partial fractions.</w:item>
+      <w:item id="2" answer="12/x + 3/(x + 13). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (15x + 156)/[x(x + 13)] into partial fractions.</w:item>
+      <w:item id="3" answer="5/x + 4/(x + 6). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (9x + 30)/[x(x + 6)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8/x + 2/(x + 9). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (10x + 72)/[x(x + 9)] into partial fractions.</w:item>
+      <w:item id="2" answer="13/x + 3/(x + 14). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (16x + 182)/[x(x + 14)] into partial fractions.</w:item>
+      <w:item id="3" answer="6/x + 4/(x + 7). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (10x + 42)/[x(x + 7)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9/x + 2/(x + 10). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (11x + 90)/[x(x + 10)] into partial fractions.</w:item>
+      <w:item id="2" answer="2/x + 3/(x + 3). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (5x + 6)/[x(x + 3)] into partial fractions.</w:item>
+      <w:item id="3" answer="7/x + 4/(x + 8). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (11x + 56)/[x(x + 8)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10/x + 2/(x + 11). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (12x + 110)/[x(x + 11)] into partial fractions.</w:item>
+      <w:item id="2" answer="3/x + 3/(x + 4). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (6x + 12)/[x(x + 4)] into partial fractions.</w:item>
+      <w:item id="3" answer="8/x + 4/(x + 9). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (12x + 72)/[x(x + 9)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11/x + 2/(x + 12). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (13x + 132)/[x(x + 12)] into partial fractions.</w:item>
+      <w:item id="2" answer="4/x + 3/(x + 5). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (7x + 20)/[x(x + 5)] into partial fractions.</w:item>
+      <w:item id="3" answer="9/x + 4/(x + 10). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (13x + 90)/[x(x + 10)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12/x + 2/(x + 13). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (14x + 156)/[x(x + 13)] into partial fractions.</w:item>
+      <w:item id="2" answer="5/x + 3/(x + 6). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (8x + 30)/[x(x + 6)] into partial fractions.</w:item>
+      <w:item id="3" answer="10/x + 4/(x + 11). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (14x + 110)/[x(x + 11)] into partial fractions.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13/x + 2/(x + 14). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (15x + 182)/[x(x + 14)] into partial fractions.</w:item>
+      <w:item id="2" answer="6/x + 3/(x + 7). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (9x + 42)/[x(x + 7)] into partial fractions.</w:item>
+      <w:item id="3" answer="11/x + 4/(x + 12). · 1) Clears both factors. 2) Coefficients reproduce numerator.">Split (15x + 132)/[x(x + 12)] into partial fractions.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

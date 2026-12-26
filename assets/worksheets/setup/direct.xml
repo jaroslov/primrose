@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="direct">
+  <w:title>Direct integration</w:title>
+  <w:example>Move constant factors outside and separate sums. Check for the special power −1.</w:example>
+  <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
+  <w:parent>Try the example together. Move constant factors outside and separate sums. Check for the special power −1.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-16 XVII-17 XVII-18" />
+  <w:gate competency="setup" level="direct" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="6∫ x² dx + 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (6x² + 3) dx</w:item>
+      <w:item id="2" answer="2∫ dx/x − 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (2/x − 3) dx</w:item>
+      <w:item id="3" answer="2∫ cos x dx + 3∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (2 cos x + 3eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="9∫ x² dx + 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (9x² + 4) dx</w:item>
+      <w:item id="2" answer="3∫ dx/x − 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (3/x − 4) dx</w:item>
+      <w:item id="3" answer="3∫ cos x dx + 4∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (3 cos x + 4eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="12∫ x² dx + 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (12x² + 5) dx</w:item>
+      <w:item id="2" answer="4∫ dx/x − 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (4/x − 5) dx</w:item>
+      <w:item id="3" answer="4∫ cos x dx + 5∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (4 cos x + 5eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="15∫ x² dx + 6∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (15x² + 6) dx</w:item>
+      <w:item id="2" answer="5∫ dx/x − 6∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (5/x − 6) dx</w:item>
+      <w:item id="3" answer="5∫ cos x dx + 6∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (5 cos x + 6eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="18∫ x² dx + 7∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (18x² + 7) dx</w:item>
+      <w:item id="2" answer="6∫ dx/x − 7∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (6/x − 7) dx</w:item>
+      <w:item id="3" answer="6∫ cos x dx + 7∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (6 cos x + 7eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="21∫ x² dx + 8∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (21x² + 8) dx</w:item>
+      <w:item id="2" answer="7∫ dx/x − 8∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (7/x − 8) dx</w:item>
+      <w:item id="3" answer="7∫ cos x dx + 8∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (7 cos x + 8eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="24∫ x² dx + 9∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (24x² + 9) dx</w:item>
+      <w:item id="2" answer="8∫ dx/x − 9∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (8/x − 9) dx</w:item>
+      <w:item id="3" answer="8∫ cos x dx + 9∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (8 cos x + 9eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="27∫ x² dx + 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (27x² + 10) dx</w:item>
+      <w:item id="2" answer="9∫ dx/x − 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (9/x − 10) dx</w:item>
+      <w:item id="3" answer="9∫ cos x dx + 10∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (9 cos x + 10eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="30∫ x² dx + 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (30x² + 11) dx</w:item>
+      <w:item id="2" answer="10∫ dx/x − 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (10/x − 11) dx</w:item>
+      <w:item id="3" answer="10∫ cos x dx + 11∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (10 cos x + 11eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="33∫ x² dx + 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (33x² + 12) dx</w:item>
+      <w:item id="2" answer="11∫ dx/x − 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (11/x − 12) dx</w:item>
+      <w:item id="3" answer="11∫ cos x dx + 12∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (11 cos x + 12eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="36∫ x² dx + 13∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (36x² + 13) dx</w:item>
+      <w:item id="2" answer="12∫ dx/x − 13∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (12/x − 13) dx</w:item>
+      <w:item id="3" answer="12∫ cos x dx + 13∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (12 cos x + 13eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="39∫ x² dx + 14∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (39x² + 14) dx</w:item>
+      <w:item id="2" answer="13∫ dx/x − 14∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (13/x − 14) dx</w:item>
+      <w:item id="3" answer="13∫ cos x dx + 14∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required.">Direct integration — ∫ (13 cos x + 14eˣ) dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -46,7 +46,12 @@ function routes({room,passed}) {
   const next = rooms[room].pass.find(key=>key!=='finish' && !known.has(key) &&
     rooms[key].prerequisites.every(dep=>known.has(dep)));
   if (next) choices[next]='pass';
-  else if (rooms[room].pass.includes('finish') && compiled.required.every(key=>known.has(key))) choices.finish='pass';
+  else if (rooms[room].segments) {
+    // Returning learners can already have passed the successor of an inserted room.
+    const missing=compiled.required.find(k=>!known.has(k) && rooms[k].prerequisites.every(dep=>known.has(dep)));
+    if(missing) choices[missing]='pass';
+    else if(compiled.required.every(k=>known.has(k))) choices.finish='pass';
+  } else if (rooms[room].pass.includes('finish') && compiled.required.every(key=>known.has(key))) choices.finish='pass';
   return choices;
 }
 function advance(state,marks,exit) {

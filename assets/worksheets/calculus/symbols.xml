@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. At 3 L/s, each short interval dt contributes 3 dt litres.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 1" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I" />
+  <s:reading lesson="Chapter 1" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I" segments="symbols" />
   <w:gate competency="calculus" level="symbols" after="" entry="yes" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

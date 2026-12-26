@@ -56,7 +56,7 @@ const url=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
    await p.waitForFunction(()=>current?.room==='done');
    assert.deepEqual(await p.evaluate(()=>current.passed),keys);
  }
- assert.equal(total,343);assert.deepEqual(errors,[]);
+ assert.equal(total,380);assert.deepEqual(errors,[]);
  console.log(total,'graded rooms, retries, completion and legacy replay passed');
  }finally{await browser.close()}
 })();

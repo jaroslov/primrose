@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="standard">
+  <w:title>Standard antiderivatives</w:title>
+  <w:example>The power rule for integration excludes −1. On an interval away from zero, ∫ dx/x = ln|x| + C.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. The power rule for integration excludes −1. On an interval away from zero, ∫ dx/x = ln|x| + C.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="standard XVII-12 XVII-16 XVII-17 XVII-18 pitfalls" />
+  <w:gate competency="integration" level="standard" after="expand" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="ln|x + 2| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 2).</w:item>
+      <w:item id="2" answer="sin(7x)/7 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(7x) dx.</w:item>
+      <w:item id="3" answer="exp(12x)/12 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(12x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="ln|x + 3| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 3).</w:item>
+      <w:item id="2" answer="sin(8x)/8 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(8x) dx.</w:item>
+      <w:item id="3" answer="exp(13x)/13 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(13x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="ln|x + 4| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 4).</w:item>
+      <w:item id="2" answer="sin(9x)/9 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(9x) dx.</w:item>
+      <w:item id="3" answer="exp(2x)/2 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(2x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="ln|x + 5| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 5).</w:item>
+      <w:item id="2" answer="sin(10x)/10 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(10x) dx.</w:item>
+      <w:item id="3" answer="exp(3x)/3 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(3x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="ln|x + 6| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 6).</w:item>
+      <w:item id="2" answer="sin(11x)/11 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(11x) dx.</w:item>
+      <w:item id="3" answer="exp(4x)/4 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(4x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="ln|x + 7| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 7).</w:item>
+      <w:item id="2" answer="sin(12x)/12 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(12x) dx.</w:item>
+      <w:item id="3" answer="exp(5x)/5 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(5x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="ln|x + 8| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 8).</w:item>
+      <w:item id="2" answer="sin(13x)/13 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(13x) dx.</w:item>
+      <w:item id="3" answer="exp(6x)/6 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(6x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="ln|x + 9| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 9).</w:item>
+      <w:item id="2" answer="sin(2x)/2 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(2x) dx.</w:item>
+      <w:item id="3" answer="exp(7x)/7 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(7x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="ln|x + 10| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 10).</w:item>
+      <w:item id="2" answer="sin(3x)/3 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(3x) dx.</w:item>
+      <w:item id="3" answer="exp(8x)/8 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(8x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="ln|x + 11| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 11).</w:item>
+      <w:item id="2" answer="sin(4x)/4 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(4x) dx.</w:item>
+      <w:item id="3" answer="exp(9x)/9 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(9x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="ln|x + 12| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 12).</w:item>
+      <w:item id="2" answer="sin(5x)/5 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(5x) dx.</w:item>
+      <w:item id="3" answer="exp(10x)/10 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(10x) dx.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="ln|x + 13| + C. · 1) Uses logarithm. 2) Includes absolute value and C.">Find ∫ dx/(x + 13).</w:item>
+      <w:item id="2" answer="sin(6x)/6 + C. · 1) Finds sine. 2) Scales and adds C.">Find ∫ cos(6x) dx.</w:item>
+      <w:item id="3" answer="exp(11x)/11 + C. · 1) Keeps exponential. 2) Scales and adds C.">Find ∫ exp(11x) dx.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

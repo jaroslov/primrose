@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="logarithms">
+  <w:title>Natural logarithms</w:title>
+  <w:example>For positive f, the derivative of ln f is f′/f. For ln(3x), this gives 3/(3x) = 1/x.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For positive f, the derivative of ln f is f′/f. For ln(3x), this gives 3/(3x) = 1/x.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="logarithms XII-6 XII-9 XII-15 XII-16 XIV-5" />
+  <w:gate competency="calculus" level="logarithms" after="growth" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2x^1/(x^2 + 2). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 2) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 7). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 7) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 12). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 12) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="2x^1/(x^2 + 3). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 3) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 8). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 8) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 13). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 13) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="2x^1/(x^2 + 4). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 4) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 9). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 9) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 2). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 2) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="2x^1/(x^2 + 5). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 5) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 10). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 10) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 3). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 3) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="2x^1/(x^2 + 6). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 6) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 11). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 11) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 4). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 4) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="2x^1/(x^2 + 7). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 7) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 12). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 12) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 5). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 5) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="2x^1/(x^2 + 8). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 8) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 13). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 13) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 6). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 6) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="2x^1/(x^2 + 9). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 9) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 2). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 2) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 7). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 7) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="2x^1/(x^2 + 10). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 10) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 3). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 3) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 8). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 8) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="2x^1/(x^2 + 11). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 11) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 4). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 4) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 9). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 9) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="2x^1/(x^2 + 12). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 12) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 5). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 5) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 10). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 10) for x &gt; 0.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="2x^1/(x^2 + 13). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^2 + 13) for x &gt; 0.</w:item>
+      <w:item id="2" answer="3x^2/(x^3 + 6). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^3 + 6) for x &gt; 0.</w:item>
+      <w:item id="3" answer="4x^3/(x^4 + 11). · 1) Differentiates argument. 2) Divides by argument.">Differentiate ln(x^4 + 11) for x &gt; 0.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -125777,18 +125777,27 @@ const practiceBooks = {
       "smallness",
       "rates",
       "powers",
+      "fractional",
       "constants",
       "products",
+      "productrule",
+      "quotient",
       "successive",
       "motion",
       "chain",
+      "nested",
       "tangents",
       "extrema",
       "concavity",
       "inverse",
+      "decompose",
+      "denominators",
       "growth",
+      "logarithms",
+      "decay",
       "trigonometric",
-      "partial"
+      "partial",
+      "stationary"
     ],
     "version": 1,
     "credit": "Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.",
@@ -125807,6 +125816,9 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 1",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_I",
+        "segments": [
+          "symbols"
+        ],
         "requires": [],
         "sheets": [
           [
@@ -125995,6 +126007,9 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 2",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_II",
+        "segments": [
+          "smallness"
+        ],
         "requires": [
           "symbols"
         ],
@@ -126185,6 +126200,9 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 3",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III",
+        "segments": [
+          "rates"
+        ],
         "requires": [
           "smallness"
         ],
@@ -126363,7 +126381,7 @@ const practiceBooks = {
         "title": "Differentiating powers",
         "example": "For y = x³, bring down 3 and lower the exponent to get 3x².",
         "pass": [
-          "constants"
+          "fractional"
         ],
         "parent": "Try the example together. For y = x³, bring down 3 and lower the exponent to get 3x².",
         "surface": "blank",
@@ -126375,6 +126393,12 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 4",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV",
+        "segments": [
+          "powers",
+          "negative",
+          "I-1",
+          "I-3"
+        ],
         "requires": [
           "rates"
         ],
@@ -126549,6 +126573,209 @@ const practiceBooks = {
           ]
         ]
       },
+      "fractional": {
+        "title": "Fractional powers",
+        "example": "For x > 0, √x = x^(1/2). Its derivative is 1/(2√x).",
+        "pass": [
+          "constants"
+        ],
+        "parent": "Try the example together. For x > 0, √x = x^(1/2). Its derivative is 1/(2√x).",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "powers"
+        ],
+        "generated": true,
+        "lesson": "Chapter 4",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV",
+        "segments": [
+          "fractional",
+          "I-2",
+          "I-4",
+          "I-5",
+          "I-6",
+          "I-7",
+          "I-9",
+          "I-10",
+          "II-2",
+          "II-3",
+          "II-4"
+        ],
+        "requires": [
+          "powers"
+        ],
+        "sheets": [
+          [
+            [
+              "Differentiate 4x^(1/2) for x > 0.",
+              "2x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 21x^(1/3) for x > 0.",
+              "7x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 48x^(1/4) for x > 0.",
+              "12x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 6x^(1/2) for x > 0.",
+              "3x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 24x^(1/3) for x > 0.",
+              "8x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 52x^(1/4) for x > 0.",
+              "13x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 8x^(1/2) for x > 0.",
+              "4x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 27x^(1/3) for x > 0.",
+              "9x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 8x^(1/4) for x > 0.",
+              "2x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 10x^(1/2) for x > 0.",
+              "5x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 30x^(1/3) for x > 0.",
+              "10x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 12x^(1/4) for x > 0.",
+              "3x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 12x^(1/2) for x > 0.",
+              "6x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 33x^(1/3) for x > 0.",
+              "11x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 16x^(1/4) for x > 0.",
+              "4x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 14x^(1/2) for x > 0.",
+              "7x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 36x^(1/3) for x > 0.",
+              "12x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 20x^(1/4) for x > 0.",
+              "5x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 16x^(1/2) for x > 0.",
+              "8x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 39x^(1/3) for x > 0.",
+              "13x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 24x^(1/4) for x > 0.",
+              "6x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 18x^(1/2) for x > 0.",
+              "9x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 6x^(1/3) for x > 0.",
+              "2x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 28x^(1/4) for x > 0.",
+              "7x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 20x^(1/2) for x > 0.",
+              "10x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 9x^(1/3) for x > 0.",
+              "3x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 32x^(1/4) for x > 0.",
+              "8x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 22x^(1/2) for x > 0.",
+              "11x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 12x^(1/3) for x > 0.",
+              "4x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 36x^(1/4) for x > 0.",
+              "9x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 24x^(1/2) for x > 0.",
+              "12x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 15x^(1/3) for x > 0.",
+              "5x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 40x^(1/4) for x > 0.",
+              "10x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ],
+          [
+            [
+              "Differentiate 26x^(1/2) for x > 0.",
+              "13x^(−1/2). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 18x^(1/3) for x > 0.",
+              "6x^(−2/3). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ],
+            [
+              "Differentiate 44x^(1/4) for x > 0.",
+              "11x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
+            ]
+          ]
+        ]
+      },
       "constants": {
         "title": "Constants and powers",
         "example": "For y = 3x² + 7, the 7 stays fixed. The slope is 3(2x) = 6x.",
@@ -126560,13 +126787,21 @@ const practiceBooks = {
         "direction": "Show your reasoning. Give exact answers.",
         "rubric": "{answer}",
         "prerequisites": [
-          "powers"
+          "fractional"
         ],
         "generated": true,
         "lesson": "Chapter 5",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_V",
+        "segments": [
+          "I-8",
+          "constants",
+          "factors",
+          "II-1",
+          "II-5",
+          "II-6"
+        ],
         "requires": [
-          "powers"
+          "fractional"
         ],
         "sheets": [
           [
@@ -126743,7 +126978,7 @@ const practiceBooks = {
         "title": "Sums, products and quotients",
         "example": "For y = x(x + 2), both factors vary. The slope is (x + 2) + x = 2x + 2.",
         "pass": [
-          "successive"
+          "productrule"
         ],
         "parent": "Try the example together. For y = x(x + 2), both factors vary. The slope is (x + 2) + x = 2x + 2.",
         "surface": "blank",
@@ -126755,6 +126990,26 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 6",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI",
+        "segments": [
+          "sums",
+          "products",
+          "quotient",
+          "III-1",
+          "III-2",
+          "III-3",
+          "III-4",
+          "III-5",
+          "III-6",
+          "III-7",
+          "III-8",
+          "III-9",
+          "III-10",
+          "XII-8",
+          "XII-10",
+          "XII-11",
+          "XII-12",
+          "XIV-8"
+        ],
         "requires": [
           "constants"
         ],
@@ -126929,6 +127184,405 @@ const practiceBooks = {
           ]
         ]
       },
+      "productrule": {
+        "title": "The product rule",
+        "example": "For uv the rate is u′v + uv′. Both factors get a turn.",
+        "pass": [
+          "quotient"
+        ],
+        "parent": "Try the example together. For uv the rate is u′v + uv′. Both factors get a turn.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "products"
+        ],
+        "generated": true,
+        "lesson": "Chapter 6",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI",
+        "segments": [
+          "products",
+          "III-3",
+          "III-4",
+          "III-5",
+          "III-6",
+          "XII-8",
+          "XII-10",
+          "XII-12",
+          "XIV-8"
+        ],
+        "requires": [
+          "products"
+        ],
+        "sheets": [
+          [
+            [
+              "Use the product rule on (x + 2)(x^2 − 3).",
+              "x^2 − 3 + 2x^1(x + 2). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 7)(x^3 − 8).",
+              "x^3 − 8 + 3x^2(x + 7). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 12)(x^4 − 13).",
+              "x^4 − 13 + 4x^3(x + 12). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 3)(x^2 − 4).",
+              "x^2 − 4 + 2x^1(x + 3). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 8)(x^3 − 9).",
+              "x^3 − 9 + 3x^2(x + 8). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 13)(x^4 − 14).",
+              "x^4 − 14 + 4x^3(x + 13). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 4)(x^2 − 5).",
+              "x^2 − 5 + 2x^1(x + 4). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 9)(x^3 − 10).",
+              "x^3 − 10 + 3x^2(x + 9). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 2)(x^4 − 3).",
+              "x^4 − 3 + 4x^3(x + 2). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 5)(x^2 − 6).",
+              "x^2 − 6 + 2x^1(x + 5). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 10)(x^3 − 11).",
+              "x^3 − 11 + 3x^2(x + 10). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 3)(x^4 − 4).",
+              "x^4 − 4 + 4x^3(x + 3). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 6)(x^2 − 7).",
+              "x^2 − 7 + 2x^1(x + 6). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 11)(x^3 − 12).",
+              "x^3 − 12 + 3x^2(x + 11). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 4)(x^4 − 5).",
+              "x^4 − 5 + 4x^3(x + 4). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 7)(x^2 − 8).",
+              "x^2 − 8 + 2x^1(x + 7). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 12)(x^3 − 13).",
+              "x^3 − 13 + 3x^2(x + 12). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 5)(x^4 − 6).",
+              "x^4 − 6 + 4x^3(x + 5). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 8)(x^2 − 9).",
+              "x^2 − 9 + 2x^1(x + 8). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 13)(x^3 − 14).",
+              "x^3 − 14 + 3x^2(x + 13). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 6)(x^4 − 7).",
+              "x^4 − 7 + 4x^3(x + 6). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 9)(x^2 − 10).",
+              "x^2 − 10 + 2x^1(x + 9). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 2)(x^3 − 3).",
+              "x^3 − 3 + 3x^2(x + 2). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 7)(x^4 − 8).",
+              "x^4 − 8 + 4x^3(x + 7). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 10)(x^2 − 11).",
+              "x^2 − 11 + 2x^1(x + 10). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 3)(x^3 − 4).",
+              "x^3 − 4 + 3x^2(x + 3). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 8)(x^4 − 9).",
+              "x^4 − 9 + 4x^3(x + 8). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 11)(x^2 − 12).",
+              "x^2 − 12 + 2x^1(x + 11). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 4)(x^3 − 5).",
+              "x^3 − 5 + 3x^2(x + 4). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 9)(x^4 − 10).",
+              "x^4 − 10 + 4x^3(x + 9). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 12)(x^2 − 13).",
+              "x^2 − 13 + 2x^1(x + 12). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 5)(x^3 − 6).",
+              "x^3 − 6 + 3x^2(x + 5). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 10)(x^4 − 11).",
+              "x^4 − 11 + 4x^3(x + 10). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ],
+          [
+            [
+              "Use the product rule on (x + 13)(x^2 − 14).",
+              "x^2 − 14 + 2x^1(x + 13). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 6)(x^3 − 7).",
+              "x^3 − 7 + 3x^2(x + 6). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ],
+            [
+              "Use the product rule on (x + 11)(x^4 − 12).",
+              "x^4 − 12 + 4x^3(x + 11). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
+            ]
+          ]
+        ]
+      },
+      "quotient": {
+        "title": "The quotient rule",
+        "example": "For u/v use (u′v − uv′)/v² where v ≠ 0. Keep the subtraction in order.",
+        "pass": [
+          "successive"
+        ],
+        "parent": "Try the example together. For u/v use (u′v − uv′)/v² where v ≠ 0. Keep the subtraction in order.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "productrule"
+        ],
+        "generated": true,
+        "lesson": "Chapter 6",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI",
+        "segments": [
+          "quotient",
+          "III-7",
+          "III-8",
+          "III-9",
+          "III-10",
+          "XII-11"
+        ],
+        "requires": [
+          "productrule"
+        ],
+        "sheets": [
+          [
+            [
+              "Differentiate (1x − 2)/(x + 3) where defined.",
+              "5/(x + 3)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 7)/(x + 8) where defined.",
+              "23/(x + 8)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 12)/(x + 13) where defined.",
+              "51/(x + 13)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 3)/(x + 4) where defined.",
+              "7/(x + 4)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 8)/(x + 9) where defined.",
+              "26/(x + 9)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 13)/(x + 14) where defined.",
+              "55/(x + 14)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 4)/(x + 5) where defined.",
+              "9/(x + 5)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 9)/(x + 10) where defined.",
+              "29/(x + 10)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 2)/(x + 3) where defined.",
+              "11/(x + 3)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 5)/(x + 6) where defined.",
+              "11/(x + 6)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 10)/(x + 11) where defined.",
+              "32/(x + 11)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 3)/(x + 4) where defined.",
+              "15/(x + 4)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 6)/(x + 7) where defined.",
+              "13/(x + 7)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 11)/(x + 12) where defined.",
+              "35/(x + 12)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 4)/(x + 5) where defined.",
+              "19/(x + 5)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 7)/(x + 8) where defined.",
+              "15/(x + 8)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 12)/(x + 13) where defined.",
+              "38/(x + 13)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 5)/(x + 6) where defined.",
+              "23/(x + 6)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 8)/(x + 9) where defined.",
+              "17/(x + 9)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 13)/(x + 14) where defined.",
+              "41/(x + 14)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 6)/(x + 7) where defined.",
+              "27/(x + 7)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 9)/(x + 10) where defined.",
+              "19/(x + 10)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 2)/(x + 3) where defined.",
+              "8/(x + 3)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 7)/(x + 8) where defined.",
+              "31/(x + 8)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 10)/(x + 11) where defined.",
+              "21/(x + 11)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 3)/(x + 4) where defined.",
+              "11/(x + 4)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 8)/(x + 9) where defined.",
+              "35/(x + 9)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 11)/(x + 12) where defined.",
+              "23/(x + 12)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 4)/(x + 5) where defined.",
+              "14/(x + 5)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 9)/(x + 10) where defined.",
+              "39/(x + 10)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 12)/(x + 13) where defined.",
+              "25/(x + 13)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 5)/(x + 6) where defined.",
+              "17/(x + 6)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 10)/(x + 11) where defined.",
+              "43/(x + 11)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ],
+          [
+            [
+              "Differentiate (1x − 13)/(x + 14) where defined.",
+              "27/(x + 14)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (2x − 6)/(x + 7) where defined.",
+              "20/(x + 7)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ],
+            [
+              "Differentiate (3x − 11)/(x + 12) where defined.",
+              "47/(x + 12)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
+            ]
+          ]
+        ]
+      },
       "successive": {
         "title": "Successive derivatives",
         "example": "Differentiate x³ once to get 3x², twice to get 6x, and three times to get 6.",
@@ -126940,13 +127594,20 @@ const practiceBooks = {
         "direction": "Show your reasoning. Give exact answers.",
         "rubric": "{answer}",
         "prerequisites": [
-          "products"
+          "quotient"
         ],
         "generated": true,
         "lesson": "Chapter 7",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII",
+        "segments": [
+          "successive",
+          "IV-1",
+          "IV-2",
+          "IV-3",
+          "IV-4"
+        ],
         "requires": [
-          "products"
+          "quotient"
         ],
         "sheets": [
           [
@@ -127135,6 +127796,19 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 8",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII",
+        "segments": [
+          "motion",
+          "acceleration",
+          "V-1",
+          "V-2",
+          "V-3",
+          "V-4",
+          "V-5",
+          "V-7",
+          "V-8",
+          "V-9",
+          "V-10"
+        ],
         "requires": [
           "successive"
         ],
@@ -127313,7 +127987,7 @@ const practiceBooks = {
         "title": "The chain rule",
         "example": "For y = (2x + 1)³ set u = 2x + 1. Multiply 3u² by du/dx = 2 to get 6(2x + 1)².",
         "pass": [
-          "tangents"
+          "nested"
         ],
         "parent": "Try the example together. For y = (2x + 1)³ set u = 2x + 1. Multiply 3u² by du/dx = 2 to get 6(2x + 1)².",
         "surface": "blank",
@@ -127325,6 +127999,18 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 9",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX",
+        "segments": [
+          "chain",
+          "VI-1",
+          "VI-2",
+          "VI-3",
+          "VI-4",
+          "VI-5",
+          "VI-6",
+          "VI-7",
+          "VI-8",
+          "VI-9"
+        ],
         "requires": [
           "motion"
         ],
@@ -127499,6 +128185,202 @@ const practiceBooks = {
           ]
         ]
       },
+      "nested": {
+        "title": "Nested changes",
+        "example": "If y depends on u, u on v and v on x, multiply dy/du, du/dv and dv/dx at the same point.",
+        "pass": [
+          "tangents"
+        ],
+        "parent": "Try the example together. If y depends on u, u on v and v on x, multiply dy/du, du/dv and dv/dx at the same point.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "chain"
+        ],
+        "generated": true,
+        "lesson": "Chapter 9",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX",
+        "segments": [
+          "nested",
+          "VII-1",
+          "VII-2",
+          "VII-3"
+        ],
+        "requires": [
+          "chain"
+        ],
+        "sheets": [
+          [
+            [
+              "Let v = 2x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "16x(4x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 7x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "294x(49x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 12x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "1152x(144x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 3x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "36x(9x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 8x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "384x(64x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 13x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "1352x(169x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 4x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "64x(16x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 9x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "486x(81x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 2x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "32x(4x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 5x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "100x(25x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 10x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "600x(100x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 3x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "72x(9x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 6x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "144x(36x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 11x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "726x(121x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 4x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "128x(16x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 7x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "196x(49x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 12x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "864x(144x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 5x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "200x(25x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 8x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "256x(64x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 13x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "1014x(169x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 6x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "288x(36x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 9x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "324x(81x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 2x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "24x(4x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 7x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "392x(49x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 10x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "400x(100x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 3x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "54x(9x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 8x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "512x(64x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 11x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "484x(121x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 4x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "96x(16x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 9x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "648x(81x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 12x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "576x(144x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 5x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "150x(25x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 10x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "800x(100x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ],
+          [
+            [
+              "Let v = 13x, u = v² + 1 and y = u^2. Find dy/dx in terms of x.",
+              "676x(169x² + 1)^1. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 6x, u = v² + 1 and y = u^3. Find dy/dx in terms of x.",
+              "216x(36x² + 1)^2. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ],
+            [
+              "Let v = 11x, u = v² + 1 and y = u^4. Find dy/dx in terms of x.",
+              "968x(121x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
+            ]
+          ]
+        ]
+      },
       "tangents": {
         "title": "Tangent and normal lines",
         "example": "At x = 2 on y = x², the point is (2, 4) and the slope is 4. The tangent is y − 4 = 4(x − 2).",
@@ -127510,13 +128392,25 @@ const practiceBooks = {
         "direction": "Show your reasoning. Give exact answers.",
         "rubric": "{answer}",
         "prerequisites": [
-          "chain"
+          "nested"
         ],
         "generated": true,
         "lesson": "Chapter 10",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_X",
+        "segments": [
+          "tangents",
+          "VIII-1",
+          "VIII-2",
+          "VIII-3",
+          "VIII-4",
+          "VIII-5",
+          "VIII-6",
+          "VIII-7",
+          "VIII-9",
+          "VIII-10"
+        ],
         "requires": [
-          "chain"
+          "nested"
         ],
         "sheets": [
           [
@@ -127705,6 +128599,39 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 11",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XI",
+        "segments": [
+          "extrema",
+          "optimize",
+          "IX-1",
+          "IX-2",
+          "IX-3",
+          "IX-4",
+          "IX-5",
+          "IX-6",
+          "IX-7",
+          "IX-8",
+          "IX-9",
+          "IX-10",
+          "IX-11",
+          "IX-12",
+          "X-1",
+          "X-2",
+          "X-3",
+          "X-4",
+          "X-5",
+          "X-6",
+          "X-7",
+          "X-8",
+          "X-9",
+          "X-10",
+          "X-11",
+          "X-12",
+          "XII-14",
+          "XIII-11",
+          "XIII-12",
+          "XIII-13",
+          "XIV-15"
+        ],
         "requires": [
           "tangents"
         ],
@@ -127895,6 +128822,9 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 12",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII",
+        "segments": [
+          "concavity"
+        ],
         "requires": [
           "extrema"
         ],
@@ -128073,7 +129003,7 @@ const practiceBooks = {
         "title": "Partial fractions and inverse functions",
         "example": "For f(x) = 2x + 1, f(3) = 7. At 7 the inverse has slope 1/2, the reciprocal of the original slope at 3.",
         "pass": [
-          "growth"
+          "decompose"
         ],
         "parent": "Try the example together. For f(x) = 2x + 1, f(3) = 7. At 7 the inverse has slope 1/2, the reciprocal of the original slope at 3.",
         "surface": "blank",
@@ -128085,6 +129015,18 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 13",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII",
+        "segments": [
+          "linear",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8",
+          "inverse"
+        ],
         "requires": [
           "concavity"
         ],
@@ -128259,13 +129201,13 @@ const practiceBooks = {
           ]
         ]
       },
-      "growth": {
-        "title": "Growth and decay",
-        "example": "For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.",
+      "decompose": {
+        "title": "Distinct linear factors",
+        "example": "Write 3/[x(x + 3)] as A/x + B/(x + 3). Clearing denominators gives 3 = A(x + 3) + Bx.",
         "pass": [
-          "trigonometric"
+          "denominators"
         ],
-        "parent": "Try the example together. For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.",
+        "parent": "Try the example together. Write 3/[x(x + 3)] as A/x + B/(x + 3). Clearing denominators gives 3 = A(x + 3) + Bx.",
         "surface": "blank",
         "direction": "Show your reasoning. Give exact answers.",
         "rubric": "{answer}",
@@ -128273,10 +129215,440 @@ const practiceBooks = {
           "inverse"
         ],
         "generated": true,
-        "lesson": "Chapter 14",
-        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV",
+        "lesson": "Chapter 13",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII",
+        "segments": [
+          "linear",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8"
+        ],
         "requires": [
           "inverse"
+        ],
+        "sheets": [
+          [
+            [
+              "Split (4x + 6)/[x(x + 3)] into partial fractions.",
+              "2/x + 2/(x + 3). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (10x + 56)/[x(x + 8)] into partial fractions.",
+              "7/x + 3/(x + 8). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (16x + 156)/[x(x + 13)] into partial fractions.",
+              "12/x + 4/(x + 13). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (5x + 12)/[x(x + 4)] into partial fractions.",
+              "3/x + 2/(x + 4). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (11x + 72)/[x(x + 9)] into partial fractions.",
+              "8/x + 3/(x + 9). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (17x + 182)/[x(x + 14)] into partial fractions.",
+              "13/x + 4/(x + 14). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (6x + 20)/[x(x + 5)] into partial fractions.",
+              "4/x + 2/(x + 5). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (12x + 90)/[x(x + 10)] into partial fractions.",
+              "9/x + 3/(x + 10). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (6x + 6)/[x(x + 3)] into partial fractions.",
+              "2/x + 4/(x + 3). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (7x + 30)/[x(x + 6)] into partial fractions.",
+              "5/x + 2/(x + 6). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (13x + 110)/[x(x + 11)] into partial fractions.",
+              "10/x + 3/(x + 11). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (7x + 12)/[x(x + 4)] into partial fractions.",
+              "3/x + 4/(x + 4). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (8x + 42)/[x(x + 7)] into partial fractions.",
+              "6/x + 2/(x + 7). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (14x + 132)/[x(x + 12)] into partial fractions.",
+              "11/x + 3/(x + 12). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (8x + 20)/[x(x + 5)] into partial fractions.",
+              "4/x + 4/(x + 5). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (9x + 56)/[x(x + 8)] into partial fractions.",
+              "7/x + 2/(x + 8). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (15x + 156)/[x(x + 13)] into partial fractions.",
+              "12/x + 3/(x + 13). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (9x + 30)/[x(x + 6)] into partial fractions.",
+              "5/x + 4/(x + 6). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (10x + 72)/[x(x + 9)] into partial fractions.",
+              "8/x + 2/(x + 9). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (16x + 182)/[x(x + 14)] into partial fractions.",
+              "13/x + 3/(x + 14). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (10x + 42)/[x(x + 7)] into partial fractions.",
+              "6/x + 4/(x + 7). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (11x + 90)/[x(x + 10)] into partial fractions.",
+              "9/x + 2/(x + 10). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (5x + 6)/[x(x + 3)] into partial fractions.",
+              "2/x + 3/(x + 3). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (11x + 56)/[x(x + 8)] into partial fractions.",
+              "7/x + 4/(x + 8). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (12x + 110)/[x(x + 11)] into partial fractions.",
+              "10/x + 2/(x + 11). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (6x + 12)/[x(x + 4)] into partial fractions.",
+              "3/x + 3/(x + 4). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (12x + 72)/[x(x + 9)] into partial fractions.",
+              "8/x + 4/(x + 9). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (13x + 132)/[x(x + 12)] into partial fractions.",
+              "11/x + 2/(x + 12). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (7x + 20)/[x(x + 5)] into partial fractions.",
+              "4/x + 3/(x + 5). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (13x + 90)/[x(x + 10)] into partial fractions.",
+              "9/x + 4/(x + 10). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (14x + 156)/[x(x + 13)] into partial fractions.",
+              "12/x + 2/(x + 13). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (8x + 30)/[x(x + 6)] into partial fractions.",
+              "5/x + 3/(x + 6). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (14x + 110)/[x(x + 11)] into partial fractions.",
+              "10/x + 4/(x + 11). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ],
+          [
+            [
+              "Split (15x + 182)/[x(x + 14)] into partial fractions.",
+              "13/x + 2/(x + 14). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (9x + 42)/[x(x + 7)] into partial fractions.",
+              "6/x + 3/(x + 7). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ],
+            [
+              "Split (15x + 132)/[x(x + 12)] into partial fractions.",
+              "11/x + 4/(x + 12). · 1) Clears both factors. 2) Coefficients reproduce numerator."
+            ]
+          ]
+        ]
+      },
+      "denominators": {
+        "title": "Repeated and quadratic factors",
+        "example": "Include a term for each power of a repeated factor. Over an irreducible quadratic use a linear numerator.",
+        "pass": [
+          "growth"
+        ],
+        "parent": "Try the example together. Include a term for each power of a repeated factor. Over an irreducible quadratic use a linear numerator.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "decompose"
+        ],
+        "generated": true,
+        "lesson": "Chapter 13",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII",
+        "segments": [
+          "quadratic",
+          "repeatedfactor",
+          "XI-9",
+          "XI-11",
+          "XI-12",
+          "XI-13",
+          "XI-14",
+          "XI-15",
+          "XI-16",
+          "XI-17",
+          "XI-18"
+        ],
+        "requires": [
+          "decompose"
+        ],
+        "sheets": [
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 3)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 3). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 7)²(x² + 8)]. Leave coefficients unknown.",
+              "A/(x + 7) + B/(x + 7)² + (Cx + D)/(x² + 8). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 12)³(x² + 13)]. Leave coefficients unknown.",
+              "A/(x + 12) + B/(x + 12)² + C/(x + 12)³ + (Dx + E)/(x² + 13). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 4)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 4). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 8)²(x² + 9)]. Leave coefficients unknown.",
+              "A/(x + 8) + B/(x + 8)² + (Cx + D)/(x² + 9). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 13)³(x² + 14)]. Leave coefficients unknown.",
+              "A/(x + 13) + B/(x + 13)² + C/(x + 13)³ + (Dx + E)/(x² + 14). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 5)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 5). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 9)²(x² + 10)]. Leave coefficients unknown.",
+              "A/(x + 9) + B/(x + 9)² + (Cx + D)/(x² + 10). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 2)³(x² + 3)]. Leave coefficients unknown.",
+              "A/(x + 2) + B/(x + 2)² + C/(x + 2)³ + (Dx + E)/(x² + 3). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 6)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 6). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 10)²(x² + 11)]. Leave coefficients unknown.",
+              "A/(x + 10) + B/(x + 10)² + (Cx + D)/(x² + 11). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 3)³(x² + 4)]. Leave coefficients unknown.",
+              "A/(x + 3) + B/(x + 3)² + C/(x + 3)³ + (Dx + E)/(x² + 4). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 7)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 7). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 11)²(x² + 12)]. Leave coefficients unknown.",
+              "A/(x + 11) + B/(x + 11)² + (Cx + D)/(x² + 12). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 4)³(x² + 5)]. Leave coefficients unknown.",
+              "A/(x + 4) + B/(x + 4)² + C/(x + 4)³ + (Dx + E)/(x² + 5). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 8)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 8). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 12)²(x² + 13)]. Leave coefficients unknown.",
+              "A/(x + 12) + B/(x + 12)² + (Cx + D)/(x² + 13). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 5)³(x² + 6)]. Leave coefficients unknown.",
+              "A/(x + 5) + B/(x + 5)² + C/(x + 5)³ + (Dx + E)/(x² + 6). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 9)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 9). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 13)²(x² + 14)]. Leave coefficients unknown.",
+              "A/(x + 13) + B/(x + 13)² + (Cx + D)/(x² + 14). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 6)³(x² + 7)]. Leave coefficients unknown.",
+              "A/(x + 6) + B/(x + 6)² + C/(x + 6)³ + (Dx + E)/(x² + 7). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 10)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 10). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 2)²(x² + 3)]. Leave coefficients unknown.",
+              "A/(x + 2) + B/(x + 2)² + (Cx + D)/(x² + 3). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 7)³(x² + 8)]. Leave coefficients unknown.",
+              "A/(x + 7) + B/(x + 7)² + C/(x + 7)³ + (Dx + E)/(x² + 8). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 11)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 11). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 3)²(x² + 4)]. Leave coefficients unknown.",
+              "A/(x + 3) + B/(x + 3)² + (Cx + D)/(x² + 4). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 8)³(x² + 9)]. Leave coefficients unknown.",
+              "A/(x + 8) + B/(x + 8)² + C/(x + 8)³ + (Dx + E)/(x² + 9). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 12)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 12). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 4)²(x² + 5)]. Leave coefficients unknown.",
+              "A/(x + 4) + B/(x + 4)² + (Cx + D)/(x² + 5). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 9)³(x² + 10)]. Leave coefficients unknown.",
+              "A/(x + 9) + B/(x + 9)² + C/(x + 9)³ + (Dx + E)/(x² + 10). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 13)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 13). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 5)²(x² + 6)]. Leave coefficients unknown.",
+              "A/(x + 5) + B/(x + 5)² + (Cx + D)/(x² + 6). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 10)³(x² + 11)]. Leave coefficients unknown.",
+              "A/(x + 10) + B/(x + 10)² + C/(x + 10)³ + (Dx + E)/(x² + 11). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ],
+          [
+            [
+              "Write the partial fraction form for 1/[x²(x² + 14)]. Leave coefficients unknown.",
+              "A/x + B/x² + (Cx + D)/(x² + 14). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 6)²(x² + 7)]. Leave coefficients unknown.",
+              "A/(x + 6) + B/(x + 6)² + (Cx + D)/(x² + 7). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ],
+            [
+              "Write the partial fraction form for 1/[(x + 11)³(x² + 12)]. Leave coefficients unknown.",
+              "A/(x + 11) + B/(x + 11)² + C/(x + 11)³ + (Dx + E)/(x² + 12). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
+            ]
+          ]
+        ]
+      },
+      "growth": {
+        "title": "Growth and decay",
+        "example": "For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.",
+        "pass": [
+          "logarithms"
+        ],
+        "parent": "Try the example together. For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "denominators"
+        ],
+        "generated": true,
+        "lesson": "Chapter 14",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV",
+        "segments": [
+          "growth",
+          "logarithms",
+          "XII-1",
+          "XII-2",
+          "XII-3",
+          "XII-4",
+          "XII-5",
+          "XII-6",
+          "XII-7",
+          "XII-9",
+          "XII-15",
+          "XII-16",
+          "decay",
+          "XIII-1",
+          "XIII-2",
+          "XIII-3",
+          "XIII-4",
+          "XIII-5",
+          "XIII-6",
+          "XIII-7",
+          "XIII-8",
+          "XIII-9",
+          "XIII-10",
+          "XIV-5"
+        ],
+        "requires": [
+          "denominators"
         ],
         "sheets": [
           [
@@ -128449,6 +129821,407 @@ const practiceBooks = {
           ]
         ]
       },
+      "logarithms": {
+        "title": "Natural logarithms",
+        "example": "For positive f, the derivative of ln f is f′/f. For ln(3x), this gives 3/(3x) = 1/x.",
+        "pass": [
+          "decay"
+        ],
+        "parent": "Try the example together. For positive f, the derivative of ln f is f′/f. For ln(3x), this gives 3/(3x) = 1/x.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "growth"
+        ],
+        "generated": true,
+        "lesson": "Chapter 14",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV",
+        "segments": [
+          "logarithms",
+          "XII-6",
+          "XII-9",
+          "XII-15",
+          "XII-16",
+          "XIV-5"
+        ],
+        "requires": [
+          "growth"
+        ],
+        "sheets": [
+          [
+            [
+              "Differentiate ln(x^2 + 2) for x > 0.",
+              "2x^1/(x^2 + 2). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 7) for x > 0.",
+              "3x^2/(x^3 + 7). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 12) for x > 0.",
+              "4x^3/(x^4 + 12). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 3) for x > 0.",
+              "2x^1/(x^2 + 3). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 8) for x > 0.",
+              "3x^2/(x^3 + 8). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 13) for x > 0.",
+              "4x^3/(x^4 + 13). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 4) for x > 0.",
+              "2x^1/(x^2 + 4). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 9) for x > 0.",
+              "3x^2/(x^3 + 9). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 2) for x > 0.",
+              "4x^3/(x^4 + 2). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 5) for x > 0.",
+              "2x^1/(x^2 + 5). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 10) for x > 0.",
+              "3x^2/(x^3 + 10). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 3) for x > 0.",
+              "4x^3/(x^4 + 3). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 6) for x > 0.",
+              "2x^1/(x^2 + 6). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 11) for x > 0.",
+              "3x^2/(x^3 + 11). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 4) for x > 0.",
+              "4x^3/(x^4 + 4). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 7) for x > 0.",
+              "2x^1/(x^2 + 7). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 12) for x > 0.",
+              "3x^2/(x^3 + 12). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 5) for x > 0.",
+              "4x^3/(x^4 + 5). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 8) for x > 0.",
+              "2x^1/(x^2 + 8). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 13) for x > 0.",
+              "3x^2/(x^3 + 13). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 6) for x > 0.",
+              "4x^3/(x^4 + 6). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 9) for x > 0.",
+              "2x^1/(x^2 + 9). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 2) for x > 0.",
+              "3x^2/(x^3 + 2). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 7) for x > 0.",
+              "4x^3/(x^4 + 7). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 10) for x > 0.",
+              "2x^1/(x^2 + 10). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 3) for x > 0.",
+              "3x^2/(x^3 + 3). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 8) for x > 0.",
+              "4x^3/(x^4 + 8). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 11) for x > 0.",
+              "2x^1/(x^2 + 11). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 4) for x > 0.",
+              "3x^2/(x^3 + 4). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 9) for x > 0.",
+              "4x^3/(x^4 + 9). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 12) for x > 0.",
+              "2x^1/(x^2 + 12). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 5) for x > 0.",
+              "3x^2/(x^3 + 5). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 10) for x > 0.",
+              "4x^3/(x^4 + 10). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ],
+          [
+            [
+              "Differentiate ln(x^2 + 13) for x > 0.",
+              "2x^1/(x^2 + 13). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^3 + 6) for x > 0.",
+              "3x^2/(x^3 + 6). · 1) Differentiates argument. 2) Divides by argument."
+            ],
+            [
+              "Differentiate ln(x^4 + 11) for x > 0.",
+              "4x^3/(x^4 + 11). · 1) Differentiates argument. 2) Divides by argument."
+            ]
+          ]
+        ]
+      },
+      "decay": {
+        "title": "Exponential decay",
+        "example": "For y = 8 exp(−2t), the rate is −2y. After half a time unit the value is 8/e.",
+        "pass": [
+          "trigonometric"
+        ],
+        "parent": "Try the example together. For y = 8 exp(−2t), the rate is −2y. After half a time unit the value is 8/e.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "logarithms"
+        ],
+        "generated": true,
+        "lesson": "Chapter 14",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV",
+        "segments": [
+          "XII-7",
+          "decay",
+          "timeconstant",
+          "XIII-1",
+          "XIII-2",
+          "XIII-4",
+          "XIII-6",
+          "XIII-7",
+          "XIII-8",
+          "XIII-9",
+          "XIII-10"
+        ],
+        "requires": [
+          "logarithms"
+        ],
+        "sheets": [
+          [
+            [
+              "For y = 2 exp(−2t), find y′(0) and the time when y = 2/e.",
+              "−4 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 7 exp(−3t), find y′(0) and the time when y = 7/e.",
+              "−21 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 12 exp(−4t), find y′(0) and the time when y = 12/e.",
+              "−48 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 3 exp(−2t), find y′(0) and the time when y = 3/e.",
+              "−6 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 8 exp(−3t), find y′(0) and the time when y = 8/e.",
+              "−24 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 13 exp(−4t), find y′(0) and the time when y = 13/e.",
+              "−52 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 4 exp(−2t), find y′(0) and the time when y = 4/e.",
+              "−8 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 9 exp(−3t), find y′(0) and the time when y = 9/e.",
+              "−27 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 2 exp(−4t), find y′(0) and the time when y = 2/e.",
+              "−8 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 5 exp(−2t), find y′(0) and the time when y = 5/e.",
+              "−10 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 10 exp(−3t), find y′(0) and the time when y = 10/e.",
+              "−30 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 3 exp(−4t), find y′(0) and the time when y = 3/e.",
+              "−12 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 6 exp(−2t), find y′(0) and the time when y = 6/e.",
+              "−12 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 11 exp(−3t), find y′(0) and the time when y = 11/e.",
+              "−33 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 4 exp(−4t), find y′(0) and the time when y = 4/e.",
+              "−16 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 7 exp(−2t), find y′(0) and the time when y = 7/e.",
+              "−14 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 12 exp(−3t), find y′(0) and the time when y = 12/e.",
+              "−36 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 5 exp(−4t), find y′(0) and the time when y = 5/e.",
+              "−20 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 8 exp(−2t), find y′(0) and the time when y = 8/e.",
+              "−16 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 13 exp(−3t), find y′(0) and the time when y = 13/e.",
+              "−39 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 6 exp(−4t), find y′(0) and the time when y = 6/e.",
+              "−24 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 9 exp(−2t), find y′(0) and the time when y = 9/e.",
+              "−18 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 2 exp(−3t), find y′(0) and the time when y = 2/e.",
+              "−6 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 7 exp(−4t), find y′(0) and the time when y = 7/e.",
+              "−28 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 10 exp(−2t), find y′(0) and the time when y = 10/e.",
+              "−20 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 3 exp(−3t), find y′(0) and the time when y = 3/e.",
+              "−9 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 8 exp(−4t), find y′(0) and the time when y = 8/e.",
+              "−32 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 11 exp(−2t), find y′(0) and the time when y = 11/e.",
+              "−22 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 4 exp(−3t), find y′(0) and the time when y = 4/e.",
+              "−12 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 9 exp(−4t), find y′(0) and the time when y = 9/e.",
+              "−36 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 12 exp(−2t), find y′(0) and the time when y = 12/e.",
+              "−24 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 5 exp(−3t), find y′(0) and the time when y = 5/e.",
+              "−15 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 10 exp(−4t), find y′(0) and the time when y = 10/e.",
+              "−40 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ],
+          [
+            [
+              "For y = 13 exp(−2t), find y′(0) and the time when y = 13/e.",
+              "−26 and 1/2. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 6 exp(−3t), find y′(0) and the time when y = 6/e.",
+              "−18 and 1/3. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ],
+            [
+              "For y = 11 exp(−4t), find y′(0) and the time when y = 11/e.",
+              "−44 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
+            ]
+          ]
+        ]
+      },
       "trigonometric": {
         "title": "Sines and cosines",
         "example": "Use radians. The derivative of sin(3x) is 3 cos(3x). The derivative of cos(3x) is −3 sin(3x).",
@@ -128460,13 +130233,28 @@ const practiceBooks = {
         "direction": "Show your reasoning. Give exact answers.",
         "rubric": "{answer}",
         "prerequisites": [
-          "growth"
+          "decay"
         ],
         "generated": true,
         "lesson": "Chapter 15",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV",
+        "segments": [
+          "trigonometric",
+          "secondtrig",
+          "trigchain",
+          "XIV-1",
+          "XIV-3",
+          "XIV-4",
+          "XIV-6",
+          "XIV-9",
+          "XIV-10",
+          "XIV-11",
+          "XIV-12",
+          "XIV-13",
+          "XIV-14"
+        ],
         "requires": [
-          "growth"
+          "decay"
         ],
         "sheets": [
           [
@@ -128643,7 +130431,7 @@ const practiceBooks = {
         "title": "Partial derivatives",
         "example": "For z = x²y, varying x alone gives 2xy. Varying y alone gives x².",
         "pass": [
-          "finish"
+          "stationary"
         ],
         "parent": "Try the example together. For z = x²y, varying x alone gives 2xy. Varying y alone gives x².",
         "surface": "blank",
@@ -128655,6 +130443,12 @@ const practiceBooks = {
         "generated": true,
         "lesson": "Chapter 16",
         "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI",
+        "segments": [
+          "partial",
+          "XV-1",
+          "XV-2",
+          "XV-3"
+        ],
         "requires": [
           "trigonometric"
         ],
@@ -128828,6 +130622,205 @@ const practiceBooks = {
             ]
           ]
         ]
+      },
+      "stationary": {
+        "title": "Two-variable minima",
+        "example": "For z = x² + y² both partial derivatives vanish at (0, 0). The sum of squares proves a minimum.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Try the example together. For z = x² + y² both partial derivatives vanish at (0, 0). The sum of squares proves a minimum.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "partial"
+        ],
+        "generated": true,
+        "lesson": "Chapter 16",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI",
+        "segments": [
+          "stationary",
+          "XV-7",
+          "XV-8",
+          "XV-9",
+          "XV-10",
+          "XV-11",
+          "XV-12"
+        ],
+        "requires": [
+          "partial"
+        ],
+        "sheets": [
+          [
+            [
+              "Minimize z = x² − 4x + y² + 4y. Use partial derivatives and justify.",
+              "At (2, −2), z = −8. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 14x + y² + 6y. Use partial derivatives and justify.",
+              "At (7, −3), z = −58. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 24x + y² + 8y. Use partial derivatives and justify.",
+              "At (12, −4), z = −160. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 6x + y² + 4y. Use partial derivatives and justify.",
+              "At (3, −2), z = −13. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 16x + y² + 6y. Use partial derivatives and justify.",
+              "At (8, −3), z = −73. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 26x + y² + 8y. Use partial derivatives and justify.",
+              "At (13, −4), z = −185. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 8x + y² + 4y. Use partial derivatives and justify.",
+              "At (4, −2), z = −20. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 18x + y² + 6y. Use partial derivatives and justify.",
+              "At (9, −3), z = −90. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 4x + y² + 8y. Use partial derivatives and justify.",
+              "At (2, −4), z = −20. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 10x + y² + 4y. Use partial derivatives and justify.",
+              "At (5, −2), z = −29. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 20x + y² + 6y. Use partial derivatives and justify.",
+              "At (10, −3), z = −109. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 6x + y² + 8y. Use partial derivatives and justify.",
+              "At (3, −4), z = −25. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 12x + y² + 4y. Use partial derivatives and justify.",
+              "At (6, −2), z = −40. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 22x + y² + 6y. Use partial derivatives and justify.",
+              "At (11, −3), z = −130. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 8x + y² + 8y. Use partial derivatives and justify.",
+              "At (4, −4), z = −32. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 14x + y² + 4y. Use partial derivatives and justify.",
+              "At (7, −2), z = −53. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 24x + y² + 6y. Use partial derivatives and justify.",
+              "At (12, −3), z = −153. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 10x + y² + 8y. Use partial derivatives and justify.",
+              "At (5, −4), z = −41. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 16x + y² + 4y. Use partial derivatives and justify.",
+              "At (8, −2), z = −68. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 26x + y² + 6y. Use partial derivatives and justify.",
+              "At (13, −3), z = −178. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 12x + y² + 8y. Use partial derivatives and justify.",
+              "At (6, −4), z = −52. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 18x + y² + 4y. Use partial derivatives and justify.",
+              "At (9, −2), z = −85. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 4x + y² + 6y. Use partial derivatives and justify.",
+              "At (2, −3), z = −13. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 14x + y² + 8y. Use partial derivatives and justify.",
+              "At (7, −4), z = −65. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 20x + y² + 4y. Use partial derivatives and justify.",
+              "At (10, −2), z = −104. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 6x + y² + 6y. Use partial derivatives and justify.",
+              "At (3, −3), z = −18. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 16x + y² + 8y. Use partial derivatives and justify.",
+              "At (8, −4), z = −80. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 22x + y² + 4y. Use partial derivatives and justify.",
+              "At (11, −2), z = −125. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 8x + y² + 6y. Use partial derivatives and justify.",
+              "At (4, −3), z = −25. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 18x + y² + 8y. Use partial derivatives and justify.",
+              "At (9, −4), z = −97. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 24x + y² + 4y. Use partial derivatives and justify.",
+              "At (12, −2), z = −148. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 10x + y² + 6y. Use partial derivatives and justify.",
+              "At (5, −3), z = −34. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 20x + y² + 8y. Use partial derivatives and justify.",
+              "At (10, −4), z = −116. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ],
+          [
+            [
+              "Minimize z = x² − 26x + y² + 4y. Use partial derivatives and justify.",
+              "At (13, −2), z = −173. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 12x + y² + 6y. Use partial derivatives and justify.",
+              "At (6, −3), z = −45. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ],
+            [
+              "Minimize z = x² − 22x + y² + 8y. Use partial derivatives and justify.",
+              "At (11, −4), z = −137. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
+            ]
+          ]
+        ]
       }
     },
     "textbook": "Calculus Made Easy",
@@ -128835,6 +130828,3201 @@ const practiceBooks = {
     "id": "calculus",
     "level": "Calculus",
     "title": "Differentiation"
+  },
+  "integration": {
+    "entry": "accumulation",
+    "guidance": {
+      "completion": "You completed integration.",
+      "teacher": "Check the result by differentiating. Look for the constant of integration in indefinite integrals.",
+      "parent": "Integration",
+      "goal": "Recover a family of functions from a rate of change.",
+      "activity": "What two different functions have derivative 2x?",
+      "hint": "Try x² and x² + 7. A constant disappears when you differentiate."
+    },
+    "required": [
+      "accumulation",
+      "initial",
+      "reverse",
+      "expand",
+      "standard",
+      "areas",
+      "volume",
+      "means",
+      "parts",
+      "identity",
+      "repeated",
+      "substitute",
+      "fractions",
+      "trigsub",
+      "solutions",
+      "forced"
+    ],
+    "version": 1,
+    "credit": "Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "accumulation": {
+        "title": "From sums to integrals",
+        "example": "Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.",
+        "pass": [
+          "initial"
+        ],
+        "parent": "Try the example together. Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Chapter 17",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII",
+        "segments": [
+          "accumulation",
+          "initial",
+          "XVI-1",
+          "XVI-4",
+          "XVI-5"
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Sum 4 + 2 + 2/2 + 2/4 + … if each term halves forever.",
+              "8. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 4x. Check by differentiating.",
+              "For example, 2x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 4x + 4, find all possible y.",
+              "2x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 6 + 3 + 3/2 + 3/4 + … if each term halves forever.",
+              "12. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 6x. Check by differentiating.",
+              "For example, 3x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 6x + 5, find all possible y.",
+              "3x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 8 + 4 + 4/2 + 4/4 + … if each term halves forever.",
+              "16. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 8x. Check by differentiating.",
+              "For example, 4x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 8x + 2, find all possible y.",
+              "4x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 10 + 5 + 5/2 + 5/4 + … if each term halves forever.",
+              "20. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 10x. Check by differentiating.",
+              "For example, 5x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 10x + 3, find all possible y.",
+              "5x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 12 + 6 + 6/2 + 6/4 + … if each term halves forever.",
+              "24. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 12x. Check by differentiating.",
+              "For example, 6x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 12x + 4, find all possible y.",
+              "6x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 14 + 7 + 7/2 + 7/4 + … if each term halves forever.",
+              "28. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 14x. Check by differentiating.",
+              "For example, 7x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 14x + 5, find all possible y.",
+              "7x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 16 + 8 + 8/2 + 8/4 + … if each term halves forever.",
+              "32. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 16x. Check by differentiating.",
+              "For example, 8x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 16x + 2, find all possible y.",
+              "8x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 18 + 9 + 9/2 + 9/4 + … if each term halves forever.",
+              "36. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 18x. Check by differentiating.",
+              "For example, 9x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 18x + 3, find all possible y.",
+              "9x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 20 + 10 + 10/2 + 10/4 + … if each term halves forever.",
+              "40. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 20x. Check by differentiating.",
+              "For example, 10x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 20x + 4, find all possible y.",
+              "10x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 22 + 11 + 11/2 + 11/4 + … if each term halves forever.",
+              "44. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 22x. Check by differentiating.",
+              "For example, 11x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 22x + 5, find all possible y.",
+              "11x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 24 + 12 + 12/2 + 12/4 + … if each term halves forever.",
+              "48. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 24x. Check by differentiating.",
+              "For example, 12x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 24x + 2, find all possible y.",
+              "12x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ],
+          [
+            [
+              "Sum 26 + 13 + 13/2 + 13/4 + … if each term halves forever.",
+              "52. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+            ],
+            [
+              "Find one function with derivative 26x. Check by differentiating.",
+              "For example, 13x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+            ],
+            [
+              "If dy/dx = 26x + 3, find all possible y.",
+              "13x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+            ]
+          ]
+        ]
+      },
+      "initial": {
+        "title": "Recovering a curve from a slope",
+        "example": "If y′ = 2x, then y = x² + C. Passing through (1, 4) fixes C = 3.",
+        "pass": [
+          "reverse"
+        ],
+        "parent": "Try the example together. If y′ = 2x, then y = x² + C. Passing through (1, 4) fixes C = 3.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "accumulation"
+        ],
+        "generated": true,
+        "lesson": "Chapter 17",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII",
+        "segments": [
+          "initial",
+          "XVI-4",
+          "XVI-5"
+        ],
+        "requires": [
+          "accumulation"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the curve with dy/dx = 4x + 3 passing through (1, 6).",
+              "y = 2x² + 3x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 14x + 8 passing through (2, 46).",
+              "y = 7x² + 8x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 24x + 13 passing through (3, 150).",
+              "y = 12x² + 13x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 6x + 4 passing through (1, 8).",
+              "y = 3x² + 4x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 16x + 9 passing through (2, 52).",
+              "y = 8x² + 9x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 26x + 14 passing through (3, 162).",
+              "y = 13x² + 14x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 8x + 5 passing through (1, 10).",
+              "y = 4x² + 5x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 18x + 10 passing through (2, 58).",
+              "y = 9x² + 10x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 4x + 3 passing through (3, 30).",
+              "y = 2x² + 3x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 10x + 6 passing through (1, 12).",
+              "y = 5x² + 6x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 20x + 11 passing through (2, 64).",
+              "y = 10x² + 11x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 6x + 4 passing through (3, 42).",
+              "y = 3x² + 4x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 12x + 7 passing through (1, 14).",
+              "y = 6x² + 7x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 22x + 12 passing through (2, 70).",
+              "y = 11x² + 12x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 8x + 5 passing through (3, 54).",
+              "y = 4x² + 5x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 14x + 8 passing through (1, 16).",
+              "y = 7x² + 8x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 24x + 13 passing through (2, 76).",
+              "y = 12x² + 13x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 10x + 6 passing through (3, 66).",
+              "y = 5x² + 6x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 16x + 9 passing through (1, 18).",
+              "y = 8x² + 9x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 26x + 14 passing through (2, 82).",
+              "y = 13x² + 14x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 12x + 7 passing through (3, 78).",
+              "y = 6x² + 7x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 18x + 10 passing through (1, 20).",
+              "y = 9x² + 10x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 4x + 3 passing through (2, 16).",
+              "y = 2x² + 3x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 14x + 8 passing through (3, 90).",
+              "y = 7x² + 8x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 20x + 11 passing through (1, 22).",
+              "y = 10x² + 11x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 6x + 4 passing through (2, 22).",
+              "y = 3x² + 4x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 16x + 9 passing through (3, 102).",
+              "y = 8x² + 9x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 22x + 12 passing through (1, 24).",
+              "y = 11x² + 12x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 8x + 5 passing through (2, 28).",
+              "y = 4x² + 5x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 18x + 10 passing through (3, 114).",
+              "y = 9x² + 10x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 24x + 13 passing through (1, 26).",
+              "y = 12x² + 13x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 10x + 6 passing through (2, 34).",
+              "y = 5x² + 6x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 20x + 11 passing through (3, 126).",
+              "y = 10x² + 11x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ],
+          [
+            [
+              "Find the curve with dy/dx = 26x + 14 passing through (1, 28).",
+              "y = 13x² + 14x + 1. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 12x + 7 passing through (2, 40).",
+              "y = 6x² + 7x + 2. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ],
+            [
+              "Find the curve with dy/dx = 22x + 12 passing through (3, 138).",
+              "y = 11x² + 12x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
+            ]
+          ]
+        ]
+      },
+      "reverse": {
+        "title": "Reversing differentiation",
+        "example": "∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.",
+        "pass": [
+          "expand"
+        ],
+        "parent": "Try the example together. ∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "initial"
+        ],
+        "generated": true,
+        "lesson": "Chapter 18",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII",
+        "segments": [
+          "powersint",
+          "sumint",
+          "constantint",
+          "XVII-1",
+          "XVII-2",
+          "XVII-3",
+          "XVII-4",
+          "XVII-5",
+          "XVII-6",
+          "XVII-7",
+          "XVII-11"
+        ],
+        "requires": [
+          "initial"
+        ],
+        "sheets": [
+          [
+            [
+              "Find ∫ 8x³ dx.",
+              "2x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (8/x⁵) dx for x > 0.",
+              "−2/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 4x + 4 and F(1) = 9.",
+              "F(x) = 2x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 15x⁴ dx.",
+              "3x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (15/x⁶) dx for x > 0.",
+              "−3/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 6x + 5 and F(1) = 11.",
+              "F(x) = 3x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 8x dx.",
+              "4x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (8/x³) dx for x > 0.",
+              "−4/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 8x + 2 and F(1) = 9.",
+              "F(x) = 4x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 15x² dx.",
+              "5x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (15/x⁴) dx for x > 0.",
+              "−5/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 10x + 3 and F(1) = 11.",
+              "F(x) = 5x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 24x³ dx.",
+              "6x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (24/x⁵) dx for x > 0.",
+              "−6/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 12x + 4 and F(1) = 13.",
+              "F(x) = 6x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 35x⁴ dx.",
+              "7x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (35/x⁶) dx for x > 0.",
+              "−7/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 14x + 5 and F(1) = 15.",
+              "F(x) = 7x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 16x dx.",
+              "8x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (16/x³) dx for x > 0.",
+              "−8/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 16x + 2 and F(1) = 13.",
+              "F(x) = 8x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 27x² dx.",
+              "9x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (27/x⁴) dx for x > 0.",
+              "−9/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 18x + 3 and F(1) = 15.",
+              "F(x) = 9x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 40x³ dx.",
+              "10x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (40/x⁵) dx for x > 0.",
+              "−10/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 20x + 4 and F(1) = 17.",
+              "F(x) = 10x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 55x⁴ dx.",
+              "11x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (55/x⁶) dx for x > 0.",
+              "−11/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 22x + 5 and F(1) = 19.",
+              "F(x) = 11x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 24x dx.",
+              "12x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (24/x³) dx for x > 0.",
+              "−12/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 24x + 2 and F(1) = 17.",
+              "F(x) = 12x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ],
+          [
+            [
+              "Find ∫ 39x² dx.",
+              "13x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
+            ],
+            [
+              "Find ∫ (39/x⁴) dx for x > 0.",
+              "−13/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
+            ],
+            [
+              "Find F if F′(x) = 26x + 3 and F(1) = 19.",
+              "F(x) = 13x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
+            ]
+          ]
+        ]
+      },
+      "expand": {
+        "title": "Expand before integrating",
+        "example": "Expand (x + 1)² to x² + 2x + 1. Integrate each term separately.",
+        "pass": [
+          "standard"
+        ],
+        "parent": "Try the example together. Expand (x + 1)² to x² + 2x + 1. Integrate each term separately.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "reverse"
+        ],
+        "generated": true,
+        "lesson": "Chapter 18",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII",
+        "segments": [
+          "expand",
+          "XVII-9",
+          "XVII-10"
+        ],
+        "requires": [
+          "reverse"
+        ],
+        "sheets": [
+          [
+            [
+              "Integrate (x + 2)(x + 1) with respect to x.",
+              "x³/3 + 3x²/2 + 2x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 7)(x + 2) with respect to x.",
+              "x³/3 + 9x²/2 + 14x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 12)(x + 3) with respect to x.",
+              "x³/3 + 15x²/2 + 36x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 3)(x + 1) with respect to x.",
+              "x³/3 + 4x²/2 + 3x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 8)(x + 2) with respect to x.",
+              "x³/3 + 10x²/2 + 16x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 13)(x + 3) with respect to x.",
+              "x³/3 + 16x²/2 + 39x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 4)(x + 1) with respect to x.",
+              "x³/3 + 5x²/2 + 4x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 9)(x + 2) with respect to x.",
+              "x³/3 + 11x²/2 + 18x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 2)(x + 3) with respect to x.",
+              "x³/3 + 5x²/2 + 6x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 5)(x + 1) with respect to x.",
+              "x³/3 + 6x²/2 + 5x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 10)(x + 2) with respect to x.",
+              "x³/3 + 12x²/2 + 20x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 3)(x + 3) with respect to x.",
+              "x³/3 + 6x²/2 + 9x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 6)(x + 1) with respect to x.",
+              "x³/3 + 7x²/2 + 6x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 11)(x + 2) with respect to x.",
+              "x³/3 + 13x²/2 + 22x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 4)(x + 3) with respect to x.",
+              "x³/3 + 7x²/2 + 12x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 7)(x + 1) with respect to x.",
+              "x³/3 + 8x²/2 + 7x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 12)(x + 2) with respect to x.",
+              "x³/3 + 14x²/2 + 24x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 5)(x + 3) with respect to x.",
+              "x³/3 + 8x²/2 + 15x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 8)(x + 1) with respect to x.",
+              "x³/3 + 9x²/2 + 8x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 13)(x + 2) with respect to x.",
+              "x³/3 + 15x²/2 + 26x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 6)(x + 3) with respect to x.",
+              "x³/3 + 9x²/2 + 18x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 9)(x + 1) with respect to x.",
+              "x³/3 + 10x²/2 + 9x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 2)(x + 2) with respect to x.",
+              "x³/3 + 4x²/2 + 4x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 7)(x + 3) with respect to x.",
+              "x³/3 + 10x²/2 + 21x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 10)(x + 1) with respect to x.",
+              "x³/3 + 11x²/2 + 10x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 3)(x + 2) with respect to x.",
+              "x³/3 + 5x²/2 + 6x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 8)(x + 3) with respect to x.",
+              "x³/3 + 11x²/2 + 24x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 11)(x + 1) with respect to x.",
+              "x³/3 + 12x²/2 + 11x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 4)(x + 2) with respect to x.",
+              "x³/3 + 6x²/2 + 8x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 9)(x + 3) with respect to x.",
+              "x³/3 + 12x²/2 + 27x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 12)(x + 1) with respect to x.",
+              "x³/3 + 13x²/2 + 12x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 5)(x + 2) with respect to x.",
+              "x³/3 + 7x²/2 + 10x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 10)(x + 3) with respect to x.",
+              "x³/3 + 13x²/2 + 30x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ],
+          [
+            [
+              "Integrate (x + 13)(x + 1) with respect to x.",
+              "x³/3 + 14x²/2 + 13x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 6)(x + 2) with respect to x.",
+              "x³/3 + 8x²/2 + 12x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ],
+            [
+              "Integrate (x + 11)(x + 3) with respect to x.",
+              "x³/3 + 14x²/2 + 33x + C. · 1) Expands product. 2) Integrates termwise with C."
+            ]
+          ]
+        ]
+      },
+      "standard": {
+        "title": "Standard antiderivatives",
+        "example": "The power rule for integration excludes −1. On an interval away from zero, ∫ dx/x = ln|x| + C.",
+        "pass": [
+          "areas"
+        ],
+        "parent": "Try the example together. The power rule for integration excludes −1. On an interval away from zero, ∫ dx/x = ln|x| + C.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "expand"
+        ],
+        "generated": true,
+        "lesson": "Chapter 18",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII",
+        "segments": [
+          "standard",
+          "XVII-12",
+          "XVII-16",
+          "XVII-17",
+          "XVII-18",
+          "pitfalls"
+        ],
+        "requires": [
+          "expand"
+        ],
+        "sheets": [
+          [
+            [
+              "Find ∫ dx/(x + 2).",
+              "ln|x + 2| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(7x) dx.",
+              "sin(7x)/7 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(12x) dx.",
+              "exp(12x)/12 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 3).",
+              "ln|x + 3| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(8x) dx.",
+              "sin(8x)/8 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(13x) dx.",
+              "exp(13x)/13 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 4).",
+              "ln|x + 4| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(9x) dx.",
+              "sin(9x)/9 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(2x) dx.",
+              "exp(2x)/2 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 5).",
+              "ln|x + 5| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(10x) dx.",
+              "sin(10x)/10 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(3x) dx.",
+              "exp(3x)/3 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 6).",
+              "ln|x + 6| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(11x) dx.",
+              "sin(11x)/11 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(4x) dx.",
+              "exp(4x)/4 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 7).",
+              "ln|x + 7| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(12x) dx.",
+              "sin(12x)/12 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(5x) dx.",
+              "exp(5x)/5 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 8).",
+              "ln|x + 8| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(13x) dx.",
+              "sin(13x)/13 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(6x) dx.",
+              "exp(6x)/6 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 9).",
+              "ln|x + 9| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(2x) dx.",
+              "sin(2x)/2 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(7x) dx.",
+              "exp(7x)/7 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 10).",
+              "ln|x + 10| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(3x) dx.",
+              "sin(3x)/3 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(8x) dx.",
+              "exp(8x)/8 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 11).",
+              "ln|x + 11| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(4x) dx.",
+              "sin(4x)/4 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(9x) dx.",
+              "exp(9x)/9 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 12).",
+              "ln|x + 12| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(5x) dx.",
+              "sin(5x)/5 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(10x) dx.",
+              "exp(10x)/10 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ],
+          [
+            [
+              "Find ∫ dx/(x + 13).",
+              "ln|x + 13| + C. · 1) Uses logarithm. 2) Includes absolute value and C."
+            ],
+            [
+              "Find ∫ cos(6x) dx.",
+              "sin(6x)/6 + C. · 1) Finds sine. 2) Scales and adds C."
+            ],
+            [
+              "Find ∫ exp(11x) dx.",
+              "exp(11x)/11 + C. · 1) Keeps exponential. 2) Scales and adds C."
+            ]
+          ]
+        ]
+      },
+      "areas": {
+        "title": "Finding areas by integration",
+        "example": "Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.",
+        "pass": [
+          "volume"
+        ],
+        "parent": "Try the example together. Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "standard"
+        ],
+        "generated": true,
+        "lesson": "Chapter 19",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX",
+        "segments": [
+          "areas",
+          "XVIII-1",
+          "XVIII-2",
+          "XVIII-3",
+          "XVIII-4",
+          "XVIII-5",
+          "XVIII-14"
+        ],
+        "requires": [
+          "standard"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the area under y = 4x from x = 0 to x = 4.",
+              "32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 6x² from x = 1 to x = 4.",
+              "126. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 4x + 4 and y = 2x on 0 ≤ x ≤ 2.",
+              "12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 6x from x = 0 to x = 5.",
+              "75 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 9x² from x = 1 to x = 5.",
+              "372. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 6x + 5 and y = 3x on 0 ≤ x ≤ 2.",
+              "16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 8x from x = 0 to x = 2.",
+              "16 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 12x² from x = 1 to x = 2.",
+              "28. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 8x + 2 and y = 4x on 0 ≤ x ≤ 2.",
+              "12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 10x from x = 0 to x = 3.",
+              "45 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 15x² from x = 1 to x = 3.",
+              "130. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 10x + 3 and y = 5x on 0 ≤ x ≤ 2.",
+              "16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 12x from x = 0 to x = 4.",
+              "96 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 18x² from x = 1 to x = 4.",
+              "378. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 12x + 4 and y = 6x on 0 ≤ x ≤ 2.",
+              "20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 14x from x = 0 to x = 5.",
+              "175 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 21x² from x = 1 to x = 5.",
+              "868. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 14x + 5 and y = 7x on 0 ≤ x ≤ 2.",
+              "24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 16x from x = 0 to x = 2.",
+              "32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 24x² from x = 1 to x = 2.",
+              "56. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 16x + 2 and y = 8x on 0 ≤ x ≤ 2.",
+              "20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 18x from x = 0 to x = 3.",
+              "81 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 27x² from x = 1 to x = 3.",
+              "234. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 18x + 3 and y = 9x on 0 ≤ x ≤ 2.",
+              "24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 20x from x = 0 to x = 4.",
+              "160 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 30x² from x = 1 to x = 4.",
+              "630. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 20x + 4 and y = 10x on 0 ≤ x ≤ 2.",
+              "28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 22x from x = 0 to x = 5.",
+              "275 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 33x² from x = 1 to x = 5.",
+              "1364. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 22x + 5 and y = 11x on 0 ≤ x ≤ 2.",
+              "32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 24x from x = 0 to x = 2.",
+              "48 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 36x² from x = 1 to x = 2.",
+              "84. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 24x + 2 and y = 12x on 0 ≤ x ≤ 2.",
+              "28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ],
+          [
+            [
+              "Find the area under y = 26x from x = 0 to x = 3.",
+              "117 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
+            ],
+            [
+              "Integrate y = 39x² from x = 1 to x = 3.",
+              "338. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
+            ],
+            [
+              "Find the area between y = 26x + 3 and y = 13x on 0 ≤ x ≤ 2.",
+              "32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
+            ]
+          ]
+        ]
+      },
+      "volume": {
+        "title": "Volumes by slicing",
+        "example": "For circular slices of radius r(x), add the disk areas πr(x)² times the thickness dx.",
+        "pass": [
+          "means"
+        ],
+        "parent": "Try the example together. For circular slices of radius r(x), add the disk areas πr(x)² times the thickness dx.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "areas"
+        ],
+        "generated": true,
+        "lesson": "Chapter 19",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX",
+        "segments": [
+          "volume",
+          "XVIII-6",
+          "XVIII-8",
+          "XVIII-9",
+          "XVIII-16"
+        ],
+        "requires": [
+          "areas"
+        ],
+        "sheets": [
+          [
+            [
+              "Rotate the region under y = 2x^1 on [0, 1] about the x-axis. Find its volume.",
+              "4π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 7x^2 on [0, 1] about the x-axis. Find its volume.",
+              "49π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 12x^3 on [0, 1] about the x-axis. Find its volume.",
+              "144π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 3x^1 on [0, 1] about the x-axis. Find its volume.",
+              "9π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 8x^2 on [0, 1] about the x-axis. Find its volume.",
+              "64π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 13x^3 on [0, 1] about the x-axis. Find its volume.",
+              "169π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 4x^1 on [0, 1] about the x-axis. Find its volume.",
+              "16π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 9x^2 on [0, 1] about the x-axis. Find its volume.",
+              "81π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 2x^3 on [0, 1] about the x-axis. Find its volume.",
+              "4π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 5x^1 on [0, 1] about the x-axis. Find its volume.",
+              "25π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 10x^2 on [0, 1] about the x-axis. Find its volume.",
+              "100π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 3x^3 on [0, 1] about the x-axis. Find its volume.",
+              "9π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 6x^1 on [0, 1] about the x-axis. Find its volume.",
+              "36π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 11x^2 on [0, 1] about the x-axis. Find its volume.",
+              "121π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 4x^3 on [0, 1] about the x-axis. Find its volume.",
+              "16π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 7x^1 on [0, 1] about the x-axis. Find its volume.",
+              "49π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 12x^2 on [0, 1] about the x-axis. Find its volume.",
+              "144π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 5x^3 on [0, 1] about the x-axis. Find its volume.",
+              "25π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 8x^1 on [0, 1] about the x-axis. Find its volume.",
+              "64π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 13x^2 on [0, 1] about the x-axis. Find its volume.",
+              "169π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 6x^3 on [0, 1] about the x-axis. Find its volume.",
+              "36π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 9x^1 on [0, 1] about the x-axis. Find its volume.",
+              "81π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 2x^2 on [0, 1] about the x-axis. Find its volume.",
+              "4π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 7x^3 on [0, 1] about the x-axis. Find its volume.",
+              "49π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 10x^1 on [0, 1] about the x-axis. Find its volume.",
+              "100π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 3x^2 on [0, 1] about the x-axis. Find its volume.",
+              "9π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 8x^3 on [0, 1] about the x-axis. Find its volume.",
+              "64π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 11x^1 on [0, 1] about the x-axis. Find its volume.",
+              "121π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 4x^2 on [0, 1] about the x-axis. Find its volume.",
+              "16π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 9x^3 on [0, 1] about the x-axis. Find its volume.",
+              "81π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 12x^1 on [0, 1] about the x-axis. Find its volume.",
+              "144π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 5x^2 on [0, 1] about the x-axis. Find its volume.",
+              "25π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 10x^3 on [0, 1] about the x-axis. Find its volume.",
+              "100π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ],
+          [
+            [
+              "Rotate the region under y = 13x^1 on [0, 1] about the x-axis. Find its volume.",
+              "169π/3. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 6x^2 on [0, 1] about the x-axis. Find its volume.",
+              "36π/5. · 1) Integrates πy². 2) Applies bounds."
+            ],
+            [
+              "Rotate the region under y = 11x^3 on [0, 1] about the x-axis. Find its volume.",
+              "121π/7. · 1) Integrates πy². 2) Applies bounds."
+            ]
+          ]
+        ]
+      },
+      "means": {
+        "title": "Mean and root mean square",
+        "example": "Average a function by dividing its integral by interval length. For RMS, average its square and take the square root.",
+        "pass": [
+          "parts"
+        ],
+        "parent": "Try the example together. Average a function by dividing its integral by interval length. For RMS, average its square and take the square root.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "volume"
+        ],
+        "generated": true,
+        "lesson": "Chapter 19",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX",
+        "segments": [
+          "means",
+          "XVIII-10",
+          "XVIII-11",
+          "XVIII-12",
+          "XVIII-13"
+        ],
+        "requires": [
+          "volume"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the mean and RMS of 2x^1 on [0, 1].",
+              "2/2 and 2/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 7x^2 on [0, 1].",
+              "7/3 and 7/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 12x^3 on [0, 1].",
+              "12/4 and 12/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 3x^1 on [0, 1].",
+              "3/2 and 3/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 8x^2 on [0, 1].",
+              "8/3 and 8/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 13x^3 on [0, 1].",
+              "13/4 and 13/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 4x^1 on [0, 1].",
+              "4/2 and 4/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 9x^2 on [0, 1].",
+              "9/3 and 9/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 2x^3 on [0, 1].",
+              "2/4 and 2/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 5x^1 on [0, 1].",
+              "5/2 and 5/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 10x^2 on [0, 1].",
+              "10/3 and 10/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 3x^3 on [0, 1].",
+              "3/4 and 3/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 6x^1 on [0, 1].",
+              "6/2 and 6/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 11x^2 on [0, 1].",
+              "11/3 and 11/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 4x^3 on [0, 1].",
+              "4/4 and 4/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 7x^1 on [0, 1].",
+              "7/2 and 7/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 12x^2 on [0, 1].",
+              "12/3 and 12/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 5x^3 on [0, 1].",
+              "5/4 and 5/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 8x^1 on [0, 1].",
+              "8/2 and 8/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 13x^2 on [0, 1].",
+              "13/3 and 13/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 6x^3 on [0, 1].",
+              "6/4 and 6/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 9x^1 on [0, 1].",
+              "9/2 and 9/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 2x^2 on [0, 1].",
+              "2/3 and 2/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 7x^3 on [0, 1].",
+              "7/4 and 7/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 10x^1 on [0, 1].",
+              "10/2 and 10/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 3x^2 on [0, 1].",
+              "3/3 and 3/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 8x^3 on [0, 1].",
+              "8/4 and 8/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 11x^1 on [0, 1].",
+              "11/2 and 11/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 4x^2 on [0, 1].",
+              "4/3 and 4/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 9x^3 on [0, 1].",
+              "9/4 and 9/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 12x^1 on [0, 1].",
+              "12/2 and 12/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 5x^2 on [0, 1].",
+              "5/3 and 5/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 10x^3 on [0, 1].",
+              "10/4 and 10/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ],
+          [
+            [
+              "Find the mean and RMS of 13x^1 on [0, 1].",
+              "13/2 and 13/√3. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 6x^2 on [0, 1].",
+              "6/3 and 6/√5. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ],
+            [
+              "Find the mean and RMS of 11x^3 on [0, 1].",
+              "11/4 and 11/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
+            ]
+          ]
+        ]
+      },
+      "parts": {
+        "title": "Integration by parts",
+        "example": "Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.",
+        "pass": [
+          "identity"
+        ],
+        "parent": "Try the example together. Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "means"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "parts",
+          "XIX-2",
+          "XIX-3"
+        ],
+        "requires": [
+          "means"
+        ],
+        "sheets": [
+          [
+            [
+              "Use integration by parts to find ∫ 2x sin x dx.",
+              "2(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 2x ln x dx for x > 0.",
+              "2x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 2x eˣ dx. Check by differentiating.",
+              "2(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 3x sin x dx.",
+              "3(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 3x ln x dx for x > 0.",
+              "3x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 3x eˣ dx. Check by differentiating.",
+              "3(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 4x sin x dx.",
+              "4(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 4x ln x dx for x > 0.",
+              "4x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 4x eˣ dx. Check by differentiating.",
+              "4(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 5x sin x dx.",
+              "5(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 5x ln x dx for x > 0.",
+              "5x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 5x eˣ dx. Check by differentiating.",
+              "5(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 6x sin x dx.",
+              "6(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 6x ln x dx for x > 0.",
+              "6x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 6x eˣ dx. Check by differentiating.",
+              "6(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 7x sin x dx.",
+              "7(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 7x ln x dx for x > 0.",
+              "7x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 7x eˣ dx. Check by differentiating.",
+              "7(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 8x sin x dx.",
+              "8(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 8x ln x dx for x > 0.",
+              "8x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 8x eˣ dx. Check by differentiating.",
+              "8(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 9x sin x dx.",
+              "9(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 9x ln x dx for x > 0.",
+              "9x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 9x eˣ dx. Check by differentiating.",
+              "9(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 10x sin x dx.",
+              "10(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 10x ln x dx for x > 0.",
+              "10x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 10x eˣ dx. Check by differentiating.",
+              "10(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 11x sin x dx.",
+              "11(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 11x ln x dx for x > 0.",
+              "11x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 11x eˣ dx. Check by differentiating.",
+              "11(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 12x sin x dx.",
+              "12(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 12x ln x dx for x > 0.",
+              "12x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 12x eˣ dx. Check by differentiating.",
+              "12(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ],
+          [
+            [
+              "Use integration by parts to find ∫ 13x sin x dx.",
+              "13(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
+            ],
+            [
+              "Find ∫ 13x ln x dx for x > 0.",
+              "13x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
+            ],
+            [
+              "Find ∫ 13x eˣ dx. Check by differentiating.",
+              "13(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
+            ]
+          ]
+        ]
+      },
+      "identity": {
+        "title": "Trigonometric identities",
+        "example": "In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.",
+        "pass": [
+          "repeated"
+        ],
+        "parent": "Try the example together. In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.",
+        "surface": "blank",
+        "direction": "Show the setup and finish each integral. Include the constant of integration.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "parts"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "XVII-13",
+          "XVII-14",
+          "XVII-15",
+          "squares"
+        ],
+        "requires": [
+          "parts"
+        ],
+        "sheets": [
+          [
+            [
+              "∫ cos²(2x) dx",
+              "x/2 + sin(4x)/8 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(3x) dx",
+              "x/2 − sin(6x)/12 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(4x) dx",
+              "x/2 + sin(8x)/16 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ sin²(5x) dx",
+              "x/2 − sin(10x)/20 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(6x) dx",
+              "x/2 + sin(12x)/24 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(7x) dx",
+              "x/2 − sin(14x)/28 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ cos²(8x) dx",
+              "x/2 + sin(16x)/32 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(9x) dx",
+              "x/2 − sin(18x)/36 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(10x) dx",
+              "x/2 + sin(20x)/40 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ sin²(11x) dx",
+              "x/2 − sin(22x)/44 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(12x) dx",
+              "x/2 + sin(24x)/48 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(13x) dx",
+              "x/2 − sin(26x)/52 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ cos²(14x) dx",
+              "x/2 + sin(28x)/56 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(15x) dx",
+              "x/2 − sin(30x)/60 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(16x) dx",
+              "x/2 + sin(32x)/64 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ sin²(17x) dx",
+              "x/2 − sin(34x)/68 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(18x) dx",
+              "x/2 + sin(36x)/72 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(19x) dx",
+              "x/2 − sin(38x)/76 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ cos²(20x) dx",
+              "x/2 + sin(40x)/80 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(21x) dx",
+              "x/2 − sin(42x)/84 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(22x) dx",
+              "x/2 + sin(44x)/88 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ sin²(23x) dx",
+              "x/2 − sin(46x)/92 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(24x) dx",
+              "x/2 + sin(48x)/96 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(25x) dx",
+              "x/2 − sin(50x)/100 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ cos²(26x) dx",
+              "x/2 + sin(52x)/104 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(27x) dx",
+              "x/2 − sin(54x)/108 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(28x) dx",
+              "x/2 + sin(56x)/112 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ sin²(29x) dx",
+              "x/2 − sin(58x)/116 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(30x) dx",
+              "x/2 + sin(60x)/120 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(31x) dx",
+              "x/2 − sin(62x)/124 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ cos²(32x) dx",
+              "x/2 + sin(64x)/128 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(33x) dx",
+              "x/2 − sin(66x)/132 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(34x) dx",
+              "x/2 + sin(68x)/136 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ sin²(35x) dx",
+              "x/2 − sin(70x)/140 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ cos²(36x) dx",
+              "x/2 + sin(72x)/144 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ sin²(37x) dx",
+              "x/2 − sin(74x)/148 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ]
+        ]
+      },
+      "repeated": {
+        "title": "Repeated integration by parts",
+        "example": "Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.",
+        "pass": [
+          "substitute"
+        ],
+        "parent": "Try the example together. Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.",
+        "surface": "blank",
+        "direction": "Show the setup and finish each integral. Include the constant of integration.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "identity"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "repeated",
+          "XIX-6"
+        ],
+        "requires": [
+          "identity"
+        ],
+        "sheets": [
+          [
+            [
+              "∫ 2x² eˣ dx",
+              "2eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 3x² sin x dx",
+              "3(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 4x² eˣ dx",
+              "4eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 5x² sin x dx",
+              "5(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 6x² eˣ dx",
+              "6eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 7x² sin x dx",
+              "7(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 8x² eˣ dx",
+              "8eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 9x² sin x dx",
+              "9(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 10x² eˣ dx",
+              "10eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 11x² sin x dx",
+              "11(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 12x² eˣ dx",
+              "12eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 13x² sin x dx",
+              "13(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 14x² eˣ dx",
+              "14eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 15x² sin x dx",
+              "15(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 16x² eˣ dx",
+              "16eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 17x² sin x dx",
+              "17(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 18x² eˣ dx",
+              "18eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 19x² sin x dx",
+              "19(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 20x² eˣ dx",
+              "20eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 21x² sin x dx",
+              "21(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 22x² eˣ dx",
+              "22eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 23x² sin x dx",
+              "23(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 24x² eˣ dx",
+              "24eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 25x² sin x dx",
+              "25(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 26x² eˣ dx",
+              "26eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 27x² sin x dx",
+              "27(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 28x² eˣ dx",
+              "28eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 29x² sin x dx",
+              "29(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 30x² eˣ dx",
+              "30eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 31x² sin x dx",
+              "31(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 32x² eˣ dx",
+              "32eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 33x² sin x dx",
+              "33(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 34x² eˣ dx",
+              "34eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 35x² sin x dx",
+              "35(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 36x² eˣ dx",
+              "36eˣ(x² − 2x + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 37x² sin x dx",
+              "37(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ]
+        ]
+      },
+      "substitute": {
+        "title": "u-substitution",
+        "example": "Look for a function and its derivative. Replace every occurrence of x, including the differential.",
+        "pass": [
+          "fractions"
+        ],
+        "parent": "Try the example together. Look for a function and its derivative. Replace every occurrence of x, including the differential.",
+        "surface": "blank",
+        "direction": "Show the setup and finish each integral. Include the constant of integration.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "repeated"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "substitute",
+          "XIX-4",
+          "XIX-5",
+          "XIX-7",
+          "XIX-8"
+        ],
+        "requires": [
+          "repeated"
+        ],
+        "sheets": [
+          [
+            [
+              "∫ 2x cos(x² + 2) dx",
+              "sin(x² + 2) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 2eˣ/(eˣ + 3) dx",
+              "2 ln(eˣ + 3) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 2)² dx/x, x > 0",
+              "(ln x + 2)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 3) dx",
+              "sin(x² + 3) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 3eˣ/(eˣ + 4) dx",
+              "3 ln(eˣ + 4) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 3)² dx/x, x > 0",
+              "(ln x + 3)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 4) dx",
+              "sin(x² + 4) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 4eˣ/(eˣ + 5) dx",
+              "4 ln(eˣ + 5) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 4)² dx/x, x > 0",
+              "(ln x + 4)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 5) dx",
+              "sin(x² + 5) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 5eˣ/(eˣ + 6) dx",
+              "5 ln(eˣ + 6) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 5)² dx/x, x > 0",
+              "(ln x + 5)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 6) dx",
+              "sin(x² + 6) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 6eˣ/(eˣ + 7) dx",
+              "6 ln(eˣ + 7) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 6)² dx/x, x > 0",
+              "(ln x + 6)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 7) dx",
+              "sin(x² + 7) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 7eˣ/(eˣ + 8) dx",
+              "7 ln(eˣ + 8) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 7)² dx/x, x > 0",
+              "(ln x + 7)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 8) dx",
+              "sin(x² + 8) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 8eˣ/(eˣ + 9) dx",
+              "8 ln(eˣ + 9) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 8)² dx/x, x > 0",
+              "(ln x + 8)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 9) dx",
+              "sin(x² + 9) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 9eˣ/(eˣ + 10) dx",
+              "9 ln(eˣ + 10) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 9)² dx/x, x > 0",
+              "(ln x + 9)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 10) dx",
+              "sin(x² + 10) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 10eˣ/(eˣ + 11) dx",
+              "10 ln(eˣ + 11) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 10)² dx/x, x > 0",
+              "(ln x + 10)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 11) dx",
+              "sin(x² + 11) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 11eˣ/(eˣ + 12) dx",
+              "11 ln(eˣ + 12) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 11)² dx/x, x > 0",
+              "(ln x + 11)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 12) dx",
+              "sin(x² + 12) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 12eˣ/(eˣ + 13) dx",
+              "12 ln(eˣ + 13) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 12)² dx/x, x > 0",
+              "(ln x + 12)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ 2x cos(x² + 13) dx",
+              "sin(x² + 13) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ 13eˣ/(eˣ + 14) dx",
+              "13 ln(eˣ + 14) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (ln x + 13)² dx/x, x > 0",
+              "(ln x + 13)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ]
+        ]
+      },
+      "fractions": {
+        "title": "Partial fractions",
+        "example": "Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.",
+        "pass": [
+          "trigsub"
+        ],
+        "parent": "Try the example together. Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.",
+        "surface": "blank",
+        "direction": "Show the setup and finish each integral. Include the constant of integration.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "substitute"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "linear",
+          "quadratic",
+          "repeatedfactor",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8",
+          "XI-9",
+          "XI-11",
+          "XI-12",
+          "XI-13",
+          "XI-14",
+          "XI-15",
+          "XI-16",
+          "XI-17",
+          "XI-18",
+          "integratefractions",
+          "XIX-9",
+          "XIX-10",
+          "XIX-11",
+          "XIX-12",
+          "XIX-13"
+        ],
+        "requires": [
+          "substitute"
+        ],
+        "sheets": [
+          [
+            [
+              "∫ (3x + 5)/[(x − 1)(x + 3)] dx",
+              "2 ln|x − 1| + ln|x + 3| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 5x + 6)/[x²(x + 3)] dx",
+              "ln|x| − 2/x + ln|x + 3| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 2x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 2 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (4x + 11)/[(x − 1)(x + 4)] dx",
+              "3 ln|x − 1| + ln|x + 4| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 7x + 12)/[x²(x + 4)] dx",
+              "ln|x| − 3/x + ln|x + 4| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 3x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 3 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (5x + 19)/[(x − 1)(x + 5)] dx",
+              "4 ln|x − 1| + ln|x + 5| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 9x + 20)/[x²(x + 5)] dx",
+              "ln|x| − 4/x + ln|x + 5| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 4x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 4 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (6x + 29)/[(x − 1)(x + 6)] dx",
+              "5 ln|x − 1| + ln|x + 6| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 11x + 30)/[x²(x + 6)] dx",
+              "ln|x| − 5/x + ln|x + 6| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 5x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 5 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (7x + 41)/[(x − 1)(x + 7)] dx",
+              "6 ln|x − 1| + ln|x + 7| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 13x + 42)/[x²(x + 7)] dx",
+              "ln|x| − 6/x + ln|x + 7| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 6x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 6 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (8x + 55)/[(x − 1)(x + 8)] dx",
+              "7 ln|x − 1| + ln|x + 8| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 15x + 56)/[x²(x + 8)] dx",
+              "ln|x| − 7/x + ln|x + 8| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 7x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 7 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (9x + 71)/[(x − 1)(x + 9)] dx",
+              "8 ln|x − 1| + ln|x + 9| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 17x + 72)/[x²(x + 9)] dx",
+              "ln|x| − 8/x + ln|x + 9| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 8x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 8 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (10x + 89)/[(x − 1)(x + 10)] dx",
+              "9 ln|x − 1| + ln|x + 10| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 19x + 90)/[x²(x + 10)] dx",
+              "ln|x| − 9/x + ln|x + 10| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 9x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 9 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (11x + 109)/[(x − 1)(x + 11)] dx",
+              "10 ln|x − 1| + ln|x + 11| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 21x + 110)/[x²(x + 11)] dx",
+              "ln|x| − 10/x + ln|x + 11| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 10x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 10 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (12x + 131)/[(x − 1)(x + 12)] dx",
+              "11 ln|x − 1| + ln|x + 12| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 23x + 132)/[x²(x + 12)] dx",
+              "ln|x| − 11/x + ln|x + 12| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 11x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 11 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (13x + 155)/[(x − 1)(x + 13)] dx",
+              "12 ln|x − 1| + ln|x + 13| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 25x + 156)/[x²(x + 13)] dx",
+              "ln|x| − 12/x + ln|x + 13| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 12x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 12 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ (14x + 181)/[(x − 1)(x + 14)] dx",
+              "13 ln|x − 1| + ln|x + 14| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (2x² + 27x + 182)/[x²(x + 14)] dx",
+              "ln|x| − 13/x + ln|x + 14| + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ (x² + 13x + 1)/[x(x² + 1)] dx",
+              "ln|x| + 13 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ]
+        ]
+      },
+      "trigsub": {
+        "title": "Trig substitution · supplement",
+        "example": "Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.",
+        "pass": [
+          "solutions"
+        ],
+        "parent": "Try the example together. Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.",
+        "surface": "blank",
+        "direction": "Show the setup and finish each integral. Include the constant of integration.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "fractions"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "radical",
+          "XIX-1"
+        ],
+        "requires": [
+          "fractions"
+        ],
+        "sheets": [
+          [
+            [
+              "∫ √(4 − x²) dx",
+              "[x√(4 − x²) + 4 arcsin(x/2)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(4 + x²)",
+              "arctan(x/2)/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 4)], x > 2",
+              "arccos(2/x)/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(9 − x²) dx",
+              "[x√(9 − x²) + 9 arcsin(x/3)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(9 + x²)",
+              "arctan(x/3)/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 9)], x > 3",
+              "arccos(3/x)/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(16 − x²) dx",
+              "[x√(16 − x²) + 16 arcsin(x/4)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(16 + x²)",
+              "arctan(x/4)/4 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 16)], x > 4",
+              "arccos(4/x)/4 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(25 − x²) dx",
+              "[x√(25 − x²) + 25 arcsin(x/5)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(25 + x²)",
+              "arctan(x/5)/5 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 25)], x > 5",
+              "arccos(5/x)/5 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(36 − x²) dx",
+              "[x√(36 − x²) + 36 arcsin(x/6)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(36 + x²)",
+              "arctan(x/6)/6 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 36)], x > 6",
+              "arccos(6/x)/6 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(49 − x²) dx",
+              "[x√(49 − x²) + 49 arcsin(x/7)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(49 + x²)",
+              "arctan(x/7)/7 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 49)], x > 7",
+              "arccos(7/x)/7 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(64 − x²) dx",
+              "[x√(64 − x²) + 64 arcsin(x/8)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(64 + x²)",
+              "arctan(x/8)/8 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 64)], x > 8",
+              "arccos(8/x)/8 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(81 − x²) dx",
+              "[x√(81 − x²) + 81 arcsin(x/9)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(81 + x²)",
+              "arctan(x/9)/9 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 81)], x > 9",
+              "arccos(9/x)/9 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(100 − x²) dx",
+              "[x√(100 − x²) + 100 arcsin(x/10)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(100 + x²)",
+              "arctan(x/10)/10 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 100)], x > 10",
+              "arccos(10/x)/10 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(121 − x²) dx",
+              "[x√(121 − x²) + 121 arcsin(x/11)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(121 + x²)",
+              "arctan(x/11)/11 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 121)], x > 11",
+              "arccos(11/x)/11 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(144 − x²) dx",
+              "[x√(144 − x²) + 144 arcsin(x/12)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(144 + x²)",
+              "arctan(x/12)/12 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 144)], x > 12",
+              "arccos(12/x)/12 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ √(169 − x²) dx",
+              "[x√(169 − x²) + 169 arcsin(x/13)]/2 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/(169 + x²)",
+              "arctan(x/13)/13 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ],
+            [
+              "∫ dx/[x√(x² − 169)], x > 13",
+              "arccos(13/x)/13 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
+            ]
+          ]
+        ]
+      },
+      "solutions": {
+        "title": "Solving differential equations",
+        "example": "If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.",
+        "pass": [
+          "forced"
+        ],
+        "parent": "Try the example together. If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "trigsub"
+        ],
+        "generated": true,
+        "lesson": "Chapter 21",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI",
+        "segments": [
+          "solutions"
+        ],
+        "requires": [
+          "trigsub"
+        ],
+        "sheets": [
+          [
+            [
+              "Check whether y = 2 exp(−4x) solves y′ + 4y = 0.",
+              "Yes, y′ = −8 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −2y with y(0) = 4.",
+              "y = 4 exp(−2x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 200 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
+              "200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 3 exp(−5x) solves y′ + 5y = 0.",
+              "Yes, y′ = −15 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −3y with y(0) = 5.",
+              "y = 5 exp(−3x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 300 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
+              "300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 4 exp(−2x) solves y′ + 2y = 0.",
+              "Yes, y′ = −8 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −4y with y(0) = 2.",
+              "y = 2 exp(−4x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 400 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
+              "400e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 5 exp(−3x) solves y′ + 3y = 0.",
+              "Yes, y′ = −15 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −5y with y(0) = 3.",
+              "y = 3 exp(−5x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 500 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
+              "500e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 6 exp(−4x) solves y′ + 4y = 0.",
+              "Yes, y′ = −24 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −6y with y(0) = 4.",
+              "y = 4 exp(−6x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 600 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
+              "600e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 7 exp(−5x) solves y′ + 5y = 0.",
+              "Yes, y′ = −35 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −7y with y(0) = 5.",
+              "y = 5 exp(−7x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 700 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
+              "700e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 8 exp(−2x) solves y′ + 2y = 0.",
+              "Yes, y′ = −16 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −8y with y(0) = 2.",
+              "y = 2 exp(−8x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 800 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
+              "800e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 9 exp(−3x) solves y′ + 3y = 0.",
+              "Yes, y′ = −27 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −9y with y(0) = 3.",
+              "y = 3 exp(−9x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 900 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
+              "900e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 10 exp(−4x) solves y′ + 4y = 0.",
+              "Yes, y′ = −40 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −10y with y(0) = 4.",
+              "y = 4 exp(−10x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1000 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
+              "1000e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 11 exp(−5x) solves y′ + 5y = 0.",
+              "Yes, y′ = −55 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −11y with y(0) = 5.",
+              "y = 5 exp(−11x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1100 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
+              "1100e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 12 exp(−2x) solves y′ + 2y = 0.",
+              "Yes, y′ = −24 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −12y with y(0) = 2.",
+              "y = 2 exp(−12x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1200 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
+              "1200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ],
+          [
+            [
+              "Check whether y = 13 exp(−3x) solves y′ + 3y = 0.",
+              "Yes, y′ = −39 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
+            ],
+            [
+              "Solve y′ = −13y with y(0) = 3.",
+              "y = 3 exp(−13x). · 1) Finds exponential decay. 2) Matches the initial value."
+            ],
+            [
+              "A culture starts with 1300 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
+              "1300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+            ]
+          ]
+        ]
+      },
+      "forced": {
+        "title": "Approaching equilibrium",
+        "example": "For y′ = 6 − 2y, the equilibrium is 3. The difference y − 3 decays exponentially.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Try the example together. For y′ = 6 − 2y, the equilibrium is 3. The difference y − 3 decays exponentially.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "solutions"
+        ],
+        "generated": true,
+        "lesson": "Chapter 21",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI",
+        "segments": [
+          "forced"
+        ],
+        "requires": [
+          "solutions"
+        ],
+        "sheets": [
+          [
+            [
+              "Solve y′ = 4 − 2y, y(0) = 5.",
+              "y = 2 + 3 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 21 − 3y, y(0) = 15.",
+              "y = 7 + 8 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 48 − 4y, y(0) = 25.",
+              "y = 12 + 13 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 6 − 2y, y(0) = 7.",
+              "y = 3 + 4 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 24 − 3y, y(0) = 17.",
+              "y = 8 + 9 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 52 − 4y, y(0) = 27.",
+              "y = 13 + 14 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 8 − 2y, y(0) = 9.",
+              "y = 4 + 5 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 27 − 3y, y(0) = 19.",
+              "y = 9 + 10 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 8 − 4y, y(0) = 5.",
+              "y = 2 + 3 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 10 − 2y, y(0) = 11.",
+              "y = 5 + 6 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 30 − 3y, y(0) = 21.",
+              "y = 10 + 11 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 12 − 4y, y(0) = 7.",
+              "y = 3 + 4 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 12 − 2y, y(0) = 13.",
+              "y = 6 + 7 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 33 − 3y, y(0) = 23.",
+              "y = 11 + 12 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 16 − 4y, y(0) = 9.",
+              "y = 4 + 5 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 14 − 2y, y(0) = 15.",
+              "y = 7 + 8 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 36 − 3y, y(0) = 25.",
+              "y = 12 + 13 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 20 − 4y, y(0) = 11.",
+              "y = 5 + 6 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 16 − 2y, y(0) = 17.",
+              "y = 8 + 9 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 39 − 3y, y(0) = 27.",
+              "y = 13 + 14 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 24 − 4y, y(0) = 13.",
+              "y = 6 + 7 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 18 − 2y, y(0) = 19.",
+              "y = 9 + 10 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 6 − 3y, y(0) = 5.",
+              "y = 2 + 3 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 28 − 4y, y(0) = 15.",
+              "y = 7 + 8 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 20 − 2y, y(0) = 21.",
+              "y = 10 + 11 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 9 − 3y, y(0) = 7.",
+              "y = 3 + 4 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 32 − 4y, y(0) = 17.",
+              "y = 8 + 9 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 22 − 2y, y(0) = 23.",
+              "y = 11 + 12 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 12 − 3y, y(0) = 9.",
+              "y = 4 + 5 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 36 − 4y, y(0) = 19.",
+              "y = 9 + 10 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 24 − 2y, y(0) = 25.",
+              "y = 12 + 13 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 15 − 3y, y(0) = 11.",
+              "y = 5 + 6 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 40 − 4y, y(0) = 21.",
+              "y = 10 + 11 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ],
+          [
+            [
+              "Solve y′ = 26 − 2y, y(0) = 27.",
+              "y = 13 + 14 exp(−2t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 18 − 3y, y(0) = 13.",
+              "y = 6 + 7 exp(−3t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ],
+            [
+              "Solve y′ = 44 − 4y, y(0) = 23.",
+              "y = 11 + 12 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Calculus Made Easy",
+    "subject": "Math",
+    "id": "integration",
+    "level": "Calculus",
+    "title": "Integration"
   },
   "grammar": {
     "entry": "words",
@@ -131158,968 +136346,260 @@ const practiceBooks = {
     "level": "Grammar",
     "title": "Grammar and sentence analysis"
   },
-  "integration": {
-    "entry": "accumulation",
+  "strategy": {
+    "entry": "mixed",
     "guidance": {
-      "completion": "You completed integration.",
-      "teacher": "Check the result by differentiating. Look for the constant of integration in indefinite integrals.",
-      "parent": "Integration",
-      "goal": "Recover a family of functions from a rate of change.",
-      "activity": "What two different functions have derivative 2x?",
-      "hint": "Try x² and x² + 7. A constant disappears when you differentiate."
+      "completion": "You completed choose a strategy.",
+      "teacher": "Accept any viable method backed by a specific feature. No setup or evaluation needed.",
+      "parent": "Choose a strategy",
+      "goal": "Recognize a promising integration method before doing algebra.",
+      "activity": "What would lead you to use parts on x cos x?",
+      "hint": "Differentiating x simplifies the product."
     },
     "required": [
-      "accumulation",
-      "reverse",
-      "areas",
-      "parts",
-      "solutions"
+      "mixed"
     ],
     "version": 1,
     "credit": "Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.",
     "rooms": {
-      "accumulation": {
-        "title": "From sums to integrals",
-        "example": "Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.",
+      "mixed": {
+        "title": "Mixed integrals",
+        "example": "More than one method can work. Give a feature of the integrand that supports your choice.",
         "pass": [
-          "reverse"
+          "finish"
         ],
-        "parent": "Try the example together. Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.",
+        "parent": "Try the example together. More than one method can work. Give a feature of the integrand that supports your choice.",
         "surface": "blank",
-        "direction": "Show your reasoning. Give exact answers.",
+        "direction": "Name a method and explain why it fits. Stop there.",
         "rubric": "{answer}",
         "prerequisites": [],
         "generated": true,
-        "lesson": "Chapter 17",
-        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII",
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "linear",
+          "quadratic",
+          "repeatedfactor",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8",
+          "XI-9",
+          "XI-11",
+          "XI-12",
+          "XI-13",
+          "XI-14",
+          "XI-15",
+          "XI-16",
+          "XI-17",
+          "XI-18",
+          "powersint",
+          "standard",
+          "XVII-1",
+          "XVII-2",
+          "XVII-3",
+          "XVII-5",
+          "XVII-11",
+          "XVII-12",
+          "XVII-13",
+          "XVII-14",
+          "XVII-15",
+          "XVII-16",
+          "XVII-17",
+          "XVII-18",
+          "methods",
+          "parts",
+          "squares",
+          "repeated",
+          "radical",
+          "substitute",
+          "integratefractions",
+          "XIX-1",
+          "XIX-2",
+          "XIX-3",
+          "XIX-4",
+          "XIX-5",
+          "XIX-6",
+          "XIX-7",
+          "XIX-8",
+          "XIX-9",
+          "XIX-10",
+          "XIX-11",
+          "XIX-12",
+          "XIX-13"
+        ],
         "requires": [],
         "sheets": [
           [
             [
-              "Sum 4 + 2 + 2/2 + 2/4 + … if each term halves forever.",
-              "8. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ (6x² + 3) dx",
+              "Direct integration. Sum of powers. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 4x. Check by differentiating.",
-              "For example, 2x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ 2x eˣ dx",
+              "Integration by parts. Linear factor vanishes after two derivatives. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 4x + 4, find all possible y.",
-              "2x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ cos²(4x) dx",
+              "Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 6 + 3 + 3/2 + 3/4 + … if each term halves forever.",
-              "12. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ 5x² sin x dx",
+              "Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 6x. Check by differentiating.",
-              "For example, 3x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ 3eˣ/(eˣ + 4) dx",
+              "u-substitution. Denominator derivative matches eˣ. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 6x + 5, find all possible y.",
-              "3x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ (x² + 3x + 1)/[x(x² + 1)] dx",
+              "Partial fractions. Linear and irreducible quadratic factors. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 8 + 4 + 4/2 + 4/4 + … if each term halves forever.",
-              "16. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ √(16 − x²) dx",
+              "Trig substitution. Sine turns the difference into a cosine square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 8x. Check by differentiating.",
-              "For example, 4x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ (4/x − 5) dx",
+              "Direct integration. Reciprocal and constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 8x + 2, find all possible y.",
-              "4x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ 4 ln x dx, x > 0",
+              "Integration by parts. A factor of x cancels the derivative of ln x. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 10 + 5 + 5/2 + 5/4 + … if each term halves forever.",
-              "20. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ sin²(11x) dx",
+              "Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 10x. Check by differentiating.",
-              "For example, 5x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ 12x² eˣ dx",
+              "Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 10x + 3, find all possible y.",
-              "5x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ (ln x + 5)² dx/x, x > 0",
+              "u-substitution. dx/x is the differential of ln x. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 12 + 6 + 6/2 + 6/4 + … if each term halves forever.",
-              "24. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ (7x + 41)/[(x − 1)(x + 7)] dx",
+              "Partial fractions. Proper rational function with distinct linear factors. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 12x. Check by differentiating.",
-              "For example, 6x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ dx/(36 + x²)",
+              "Trig substitution. Tangent turns the sum into a secant square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 12x + 4, find all possible y.",
-              "6x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ (6 cos x + 7eˣ) dx",
+              "Direct integration. Two standard derivatives. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 14 + 7 + 7/2 + 7/4 + … if each term halves forever.",
-              "28. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ 7x cos x dx",
+              "Integration by parts. Differentiating x leaves a constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 14x. Check by differentiating.",
-              "For example, 7x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ cos²(18x) dx",
+              "Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 14x + 5, find all possible y.",
-              "7x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ 19x² sin x dx",
+              "Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 16 + 8 + 8/2 + 8/4 + … if each term halves forever.",
-              "32. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ 2x cos(x² + 8) dx",
+              "u-substitution. 2x is the inner derivative. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 16x. Check by differentiating.",
-              "For example, 8x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ (2x² + 17x + 72)/[x²(x + 9)] dx",
+              "Partial fractions. Repeated factor x² calls for both reciprocal powers. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 16x + 2, find all possible y.",
-              "8x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ dx/[x√(x² − 64)], x > 8",
+              "Trig substitution. Secant turns the difference into a tangent square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 18 + 9 + 9/2 + 9/4 + … if each term halves forever.",
-              "36. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ (27x² + 10) dx",
+              "Direct integration. Sum of powers. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 18x. Check by differentiating.",
-              "For example, 9x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ 9x eˣ dx",
+              "Integration by parts. Linear factor vanishes after two derivatives. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 18x + 3, find all possible y.",
-              "9x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ sin²(25x) dx",
+              "Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 20 + 10 + 10/2 + 10/4 + … if each term halves forever.",
-              "40. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ 26x² eˣ dx",
+              "Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 20x. Check by differentiating.",
-              "For example, 10x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ 10eˣ/(eˣ + 11) dx",
+              "u-substitution. Denominator derivative matches eˣ. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 20x + 4, find all possible y.",
-              "10x² + 4x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ (x² + 10x + 1)/[x(x² + 1)] dx",
+              "Partial fractions. Linear and irreducible quadratic factors. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 22 + 11 + 11/2 + 11/4 + … if each term halves forever.",
-              "44. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ √(121 − x²) dx",
+              "Trig substitution. Sine turns the difference into a cosine square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 22x. Check by differentiating.",
-              "For example, 11x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ (11/x − 12) dx",
+              "Direct integration. Reciprocal and constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 22x + 5, find all possible y.",
-              "11x² + 5x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ 11 ln x dx, x > 0",
+              "Integration by parts. A factor of x cancels the derivative of ln x. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 24 + 12 + 12/2 + 12/4 + … if each term halves forever.",
-              "48. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ cos²(32x) dx",
+              "Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 24x. Check by differentiating.",
-              "For example, 12x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ 33x² sin x dx",
+              "Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 24x + 2, find all possible y.",
-              "12x² + 2x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
+              "∫ (ln x + 12)² dx/x, x > 0",
+              "u-substitution. dx/x is the differential of ln x. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ],
           [
             [
-              "Sum 26 + 13 + 13/2 + 13/4 + … if each term halves forever.",
-              "52. · 1) Recognizes ratio 1/2. 2) Finds the limiting total."
+              "∫ (14x + 181)/[(x − 1)(x + 14)] dx",
+              "Partial fractions. Proper rational function with distinct linear factors. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "Find one function with derivative 26x. Check by differentiating.",
-              "For example, 13x². · 1) Finds a quadratic. 2) Differentiates to recover the rate."
+              "∫ dx/(169 + x²)",
+              "Trig substitution. Tangent turns the sum into a secant square. · 1) Any viable method. 2) Justifies it with a specific feature."
             ],
             [
-              "If dy/dx = 26x + 3, find all possible y.",
-              "13x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
-            ]
-          ]
-        ]
-      },
-      "reverse": {
-        "title": "Reversing differentiation",
-        "example": "∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.",
-        "pass": [
-          "areas"
-        ],
-        "parent": "Try the example together. ∫ 6x² dx = 2x³ + C. Differentiate to check that the constant disappears.",
-        "surface": "blank",
-        "direction": "Show your reasoning. Give exact answers.",
-        "rubric": "{answer}",
-        "prerequisites": [
-          "accumulation"
-        ],
-        "generated": true,
-        "lesson": "Chapter 18",
-        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII",
-        "requires": [
-          "accumulation"
-        ],
-        "sheets": [
-          [
-            [
-              "Find ∫ 8x³ dx.",
-              "2x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (8/x⁵) dx for x > 0.",
-              "−2/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 4x + 4 and F(1) = 9.",
-              "F(x) = 2x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 15x⁴ dx.",
-              "3x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (15/x⁶) dx for x > 0.",
-              "−3/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 6x + 5 and F(1) = 11.",
-              "F(x) = 3x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 8x dx.",
-              "4x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (8/x³) dx for x > 0.",
-              "−4/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 8x + 2 and F(1) = 9.",
-              "F(x) = 4x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 15x² dx.",
-              "5x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (15/x⁴) dx for x > 0.",
-              "−5/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 10x + 3 and F(1) = 11.",
-              "F(x) = 5x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 24x³ dx.",
-              "6x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (24/x⁵) dx for x > 0.",
-              "−6/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 12x + 4 and F(1) = 13.",
-              "F(x) = 6x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 35x⁴ dx.",
-              "7x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (35/x⁶) dx for x > 0.",
-              "−7/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 14x + 5 and F(1) = 15.",
-              "F(x) = 7x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 16x dx.",
-              "8x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (16/x³) dx for x > 0.",
-              "−8/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 16x + 2 and F(1) = 13.",
-              "F(x) = 8x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 27x² dx.",
-              "9x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (27/x⁴) dx for x > 0.",
-              "−9/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 18x + 3 and F(1) = 15.",
-              "F(x) = 9x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 40x³ dx.",
-              "10x⁴ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (40/x⁵) dx for x > 0.",
-              "−10/x⁴ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 20x + 4 and F(1) = 17.",
-              "F(x) = 10x² + 4x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 55x⁴ dx.",
-              "11x⁵ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (55/x⁶) dx for x > 0.",
-              "−11/x⁵ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 22x + 5 and F(1) = 19.",
-              "F(x) = 11x² + 5x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 24x dx.",
-              "12x² + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (24/x³) dx for x > 0.",
-              "−12/x² + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 24x + 2 and F(1) = 17.",
-              "F(x) = 12x² + 2x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ],
-          [
-            [
-              "Find ∫ 39x² dx.",
-              "13x³ + C. · 1) Adds one to the exponent and divides by it. 2) Includes + C."
-            ],
-            [
-              "Find ∫ (39/x⁴) dx for x > 0.",
-              "−13/x³ + C. · 1) Integrates a negative power with the correct sign. 2) Includes + C."
-            ],
-            [
-              "Find F if F′(x) = 26x + 3 and F(1) = 19.",
-              "F(x) = 13x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
-            ]
-          ]
-        ]
-      },
-      "areas": {
-        "title": "Finding areas by integration",
-        "example": "Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.",
-        "pass": [
-          "parts"
-        ],
-        "parent": "Try the example together. Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.",
-        "surface": "blank",
-        "direction": "Show your reasoning. Give exact answers.",
-        "rubric": "{answer}",
-        "prerequisites": [
-          "reverse"
-        ],
-        "generated": true,
-        "lesson": "Chapter 19",
-        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX",
-        "requires": [
-          "reverse"
-        ],
-        "sheets": [
-          [
-            [
-              "Find the area under y = 4x from x = 0 to x = 4.",
-              "32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 6x² from x = 1 to x = 4.",
-              "126. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 4x + 4 and y = 2x on 0 ≤ x ≤ 2.",
-              "12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 6x from x = 0 to x = 5.",
-              "75 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 9x² from x = 1 to x = 5.",
-              "372. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 6x + 5 and y = 3x on 0 ≤ x ≤ 2.",
-              "16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 8x from x = 0 to x = 2.",
-              "16 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 12x² from x = 1 to x = 2.",
-              "28. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 8x + 2 and y = 4x on 0 ≤ x ≤ 2.",
-              "12 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 10x from x = 0 to x = 3.",
-              "45 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 15x² from x = 1 to x = 3.",
-              "130. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 10x + 3 and y = 5x on 0 ≤ x ≤ 2.",
-              "16 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 12x from x = 0 to x = 4.",
-              "96 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 18x² from x = 1 to x = 4.",
-              "378. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 12x + 4 and y = 6x on 0 ≤ x ≤ 2.",
-              "20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 14x from x = 0 to x = 5.",
-              "175 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 21x² from x = 1 to x = 5.",
-              "868. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 14x + 5 and y = 7x on 0 ≤ x ≤ 2.",
-              "24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 16x from x = 0 to x = 2.",
-              "32 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 24x² from x = 1 to x = 2.",
-              "56. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 16x + 2 and y = 8x on 0 ≤ x ≤ 2.",
-              "20 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 18x from x = 0 to x = 3.",
-              "81 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 27x² from x = 1 to x = 3.",
-              "234. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 18x + 3 and y = 9x on 0 ≤ x ≤ 2.",
-              "24 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 20x from x = 0 to x = 4.",
-              "160 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 30x² from x = 1 to x = 4.",
-              "630. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 20x + 4 and y = 10x on 0 ≤ x ≤ 2.",
-              "28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 22x from x = 0 to x = 5.",
-              "275 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 33x² from x = 1 to x = 5.",
-              "1364. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 22x + 5 and y = 11x on 0 ≤ x ≤ 2.",
-              "32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 24x from x = 0 to x = 2.",
-              "48 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 36x² from x = 1 to x = 2.",
-              "84. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 24x + 2 and y = 12x on 0 ≤ x ≤ 2.",
-              "28 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ],
-          [
-            [
-              "Find the area under y = 26x from x = 0 to x = 3.",
-              "117 square units. · 1) Uses a triangle or the integral. 2) Evaluates the area."
-            ],
-            [
-              "Integrate y = 39x² from x = 1 to x = 3.",
-              "338. · 1) Finds a cubic antiderivative. 2) Subtracts the lower endpoint value."
-            ],
-            [
-              "Find the area between y = 26x + 3 and y = 13x on 0 ≤ x ≤ 2.",
-              "32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
-            ]
-          ]
-        ]
-      },
-      "parts": {
-        "title": "Integration by parts",
-        "example": "Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.",
-        "pass": [
-          "solutions"
-        ],
-        "parent": "Try the example together. Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.",
-        "surface": "blank",
-        "direction": "Show your reasoning. Give exact answers.",
-        "rubric": "{answer}",
-        "prerequisites": [
-          "areas"
-        ],
-        "generated": true,
-        "lesson": "Chapter 20",
-        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
-        "requires": [
-          "areas"
-        ],
-        "sheets": [
-          [
-            [
-              "Use integration by parts to find ∫ 2x sin x dx.",
-              "2(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 2x ln x dx for x > 0.",
-              "2x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 2x eˣ dx. Check by differentiating.",
-              "2(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 3x sin x dx.",
-              "3(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 3x ln x dx for x > 0.",
-              "3x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 3x eˣ dx. Check by differentiating.",
-              "3(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 4x sin x dx.",
-              "4(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 4x ln x dx for x > 0.",
-              "4x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 4x eˣ dx. Check by differentiating.",
-              "4(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 5x sin x dx.",
-              "5(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 5x ln x dx for x > 0.",
-              "5x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 5x eˣ dx. Check by differentiating.",
-              "5(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 6x sin x dx.",
-              "6(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 6x ln x dx for x > 0.",
-              "6x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 6x eˣ dx. Check by differentiating.",
-              "6(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 7x sin x dx.",
-              "7(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 7x ln x dx for x > 0.",
-              "7x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 7x eˣ dx. Check by differentiating.",
-              "7(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 8x sin x dx.",
-              "8(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 8x ln x dx for x > 0.",
-              "8x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 8x eˣ dx. Check by differentiating.",
-              "8(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 9x sin x dx.",
-              "9(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 9x ln x dx for x > 0.",
-              "9x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 9x eˣ dx. Check by differentiating.",
-              "9(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 10x sin x dx.",
-              "10(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 10x ln x dx for x > 0.",
-              "10x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 10x eˣ dx. Check by differentiating.",
-              "10(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 11x sin x dx.",
-              "11(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 11x ln x dx for x > 0.",
-              "11x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 11x eˣ dx. Check by differentiating.",
-              "11(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 12x sin x dx.",
-              "12(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 12x ln x dx for x > 0.",
-              "12x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 12x eˣ dx. Check by differentiating.",
-              "12(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ],
-          [
-            [
-              "Use integration by parts to find ∫ 13x sin x dx.",
-              "13(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C."
-            ],
-            [
-              "Find ∫ 13x ln x dx for x > 0.",
-              "13x²(2 ln x − 1)/4 + C. · 1) Differentiates ln x in the parts formula. 2) Integrates the remainder and includes C."
-            ],
-            [
-              "Find ∫ 13x eˣ dx. Check by differentiating.",
-              "13(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
-            ]
-          ]
-        ]
-      },
-      "solutions": {
-        "title": "Solving differential equations",
-        "example": "If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.",
-        "pass": [
-          "finish"
-        ],
-        "parent": "Try the example together. If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.",
-        "surface": "blank",
-        "direction": "Show your reasoning. Give exact answers.",
-        "rubric": "{answer}",
-        "prerequisites": [
-          "parts"
-        ],
-        "generated": true,
-        "lesson": "Chapter 21",
-        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI",
-        "requires": [
-          "parts"
-        ],
-        "sheets": [
-          [
-            [
-              "Check whether y = 2 exp(−4x) solves y′ + 4y = 0.",
-              "Yes, y′ = −8 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −2y with y(0) = 4.",
-              "y = 4 exp(−2x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 200 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
-              "200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 3 exp(−5x) solves y′ + 5y = 0.",
-              "Yes, y′ = −15 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −3y with y(0) = 5.",
-              "y = 5 exp(−3x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 300 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
-              "300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 4 exp(−2x) solves y′ + 2y = 0.",
-              "Yes, y′ = −8 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −4y with y(0) = 2.",
-              "y = 2 exp(−4x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 400 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
-              "400e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 5 exp(−3x) solves y′ + 3y = 0.",
-              "Yes, y′ = −15 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −5y with y(0) = 3.",
-              "y = 3 exp(−5x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 500 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
-              "500e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 6 exp(−4x) solves y′ + 4y = 0.",
-              "Yes, y′ = −24 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −6y with y(0) = 4.",
-              "y = 4 exp(−6x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 600 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
-              "600e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 7 exp(−5x) solves y′ + 5y = 0.",
-              "Yes, y′ = −35 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −7y with y(0) = 5.",
-              "y = 5 exp(−7x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 700 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
-              "700e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 8 exp(−2x) solves y′ + 2y = 0.",
-              "Yes, y′ = −16 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −8y with y(0) = 2.",
-              "y = 2 exp(−8x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 800 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
-              "800e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 9 exp(−3x) solves y′ + 3y = 0.",
-              "Yes, y′ = −27 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −9y with y(0) = 3.",
-              "y = 3 exp(−9x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 900 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
-              "900e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 10 exp(−4x) solves y′ + 4y = 0.",
-              "Yes, y′ = −40 exp(−4x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −10y with y(0) = 4.",
-              "y = 4 exp(−10x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 1000 cells and grows by N′ = N/4 per hour. Find N after 4 hours.",
-              "1000e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 11 exp(−5x) solves y′ + 5y = 0.",
-              "Yes, y′ = −55 exp(−5x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −11y with y(0) = 5.",
-              "y = 5 exp(−11x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 1100 cells and grows by N′ = N/5 per hour. Find N after 5 hours.",
-              "1100e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 12 exp(−2x) solves y′ + 2y = 0.",
-              "Yes, y′ = −24 exp(−2x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −12y with y(0) = 2.",
-              "y = 2 exp(−12x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 1200 cells and grows by N′ = N/2 per hour. Find N after 2 hours.",
-              "1200e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
-            ]
-          ],
-          [
-            [
-              "Check whether y = 13 exp(−3x) solves y′ + 3y = 0.",
-              "Yes, y′ = −39 exp(−3x). · 1) Uses the chain rule. 2) Substitutes and obtains zero."
-            ],
-            [
-              "Solve y′ = −13y with y(0) = 3.",
-              "y = 3 exp(−13x). · 1) Finds exponential decay. 2) Matches the initial value."
-            ],
-            [
-              "A culture starts with 1300 cells and grows by N′ = N/3 per hour. Find N after 3 hours.",
-              "1300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
+              "∫ (13 cos x + 14eˣ) dx",
+              "Direct integration. Two standard derivatives. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ]
         ]
@@ -132127,9 +136607,3347 @@ const practiceBooks = {
     },
     "textbook": "Calculus Made Easy",
     "subject": "Math",
-    "id": "integration",
+    "id": "strategy",
     "level": "Calculus",
-    "title": "Integration"
+    "title": "Choose a strategy"
+  },
+  "setup": {
+    "entry": "direct",
+    "guidance": {
+      "completion": "You completed set up the integral.",
+      "teacher": "Check differentials, factors and signs. Stop before grading execution.",
+      "parent": "Set up the integral",
+      "goal": "Turn a named method into an equivalent integral.",
+      "activity": "How does u = x² change 2x dx?",
+      "hint": "The whole product becomes du."
+    },
+    "required": [
+      "direct",
+      "parts",
+      "identity",
+      "repeated",
+      "substitute",
+      "fractions",
+      "trigsub",
+      "mixed"
+    ],
+    "version": 1,
+    "credit": "Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "direct": {
+        "title": "Direct integration",
+        "example": "Move constant factors outside and separate sums. Check for the special power −1.",
+        "pass": [
+          "parts"
+        ],
+        "parent": "Try the example together. Move constant factors outside and separate sums. Check for the special power −1.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Chapter 18",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII",
+        "segments": [
+          "powersint",
+          "standard",
+          "XVII-1",
+          "XVII-2",
+          "XVII-3",
+          "XVII-5",
+          "XVII-11",
+          "XVII-12",
+          "XVII-16",
+          "XVII-17",
+          "XVII-18"
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Direct integration — ∫ (6x² + 3) dx",
+              "6∫ x² dx + 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (2/x − 3) dx",
+              "2∫ dx/x − 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (2 cos x + 3eˣ) dx",
+              "2∫ cos x dx + 3∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (9x² + 4) dx",
+              "9∫ x² dx + 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (3/x − 4) dx",
+              "3∫ dx/x − 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (3 cos x + 4eˣ) dx",
+              "3∫ cos x dx + 4∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (12x² + 5) dx",
+              "12∫ x² dx + 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (4/x − 5) dx",
+              "4∫ dx/x − 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (4 cos x + 5eˣ) dx",
+              "4∫ cos x dx + 5∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (15x² + 6) dx",
+              "15∫ x² dx + 6∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (5/x − 6) dx",
+              "5∫ dx/x − 6∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (5 cos x + 6eˣ) dx",
+              "5∫ cos x dx + 6∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (18x² + 7) dx",
+              "18∫ x² dx + 7∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (6/x − 7) dx",
+              "6∫ dx/x − 7∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (6 cos x + 7eˣ) dx",
+              "6∫ cos x dx + 7∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (21x² + 8) dx",
+              "21∫ x² dx + 8∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (7/x − 8) dx",
+              "7∫ dx/x − 8∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (7 cos x + 8eˣ) dx",
+              "7∫ cos x dx + 8∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (24x² + 9) dx",
+              "24∫ x² dx + 9∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (8/x − 9) dx",
+              "8∫ dx/x − 9∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (8 cos x + 9eˣ) dx",
+              "8∫ cos x dx + 9∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (27x² + 10) dx",
+              "27∫ x² dx + 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (9/x − 10) dx",
+              "9∫ dx/x − 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (9 cos x + 10eˣ) dx",
+              "9∫ cos x dx + 10∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (30x² + 11) dx",
+              "30∫ x² dx + 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (10/x − 11) dx",
+              "10∫ dx/x − 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (10 cos x + 11eˣ) dx",
+              "10∫ cos x dx + 11∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (33x² + 12) dx",
+              "33∫ x² dx + 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (11/x − 12) dx",
+              "11∫ dx/x − 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (11 cos x + 12eˣ) dx",
+              "11∫ cos x dx + 12∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (36x² + 13) dx",
+              "36∫ x² dx + 13∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (12/x − 13) dx",
+              "12∫ dx/x − 13∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (12 cos x + 13eˣ) dx",
+              "12∫ cos x dx + 13∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (39x² + 14) dx",
+              "39∫ x² dx + 14∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (13/x − 14) dx",
+              "13∫ dx/x − 14∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (13 cos x + 14eˣ) dx",
+              "13∫ cos x dx + 14∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      },
+      "parts": {
+        "title": "Integration by parts",
+        "example": "Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.",
+        "pass": [
+          "identity"
+        ],
+        "parent": "Try the example together. Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "direct"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "parts",
+          "XIX-2",
+          "XIX-3"
+        ],
+        "requires": [
+          "direct"
+        ],
+        "sheets": [
+          [
+            [
+              "Integration by parts — ∫ 2x cos x dx",
+              "u = 2x, dv = cos x dx → 2x sin x − 2∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 2x eˣ dx",
+              "u = 2x, dv = eˣ dx → 2x eˣ − 2∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 2 ln x dx, x > 0",
+              "u = ln x, dv = 2 dx → 2x ln x − 2∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 3x cos x dx",
+              "u = 3x, dv = cos x dx → 3x sin x − 3∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 3x eˣ dx",
+              "u = 3x, dv = eˣ dx → 3x eˣ − 3∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 3 ln x dx, x > 0",
+              "u = ln x, dv = 3 dx → 3x ln x − 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 4x cos x dx",
+              "u = 4x, dv = cos x dx → 4x sin x − 4∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 4x eˣ dx",
+              "u = 4x, dv = eˣ dx → 4x eˣ − 4∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 4 ln x dx, x > 0",
+              "u = ln x, dv = 4 dx → 4x ln x − 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 5x cos x dx",
+              "u = 5x, dv = cos x dx → 5x sin x − 5∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 5x eˣ dx",
+              "u = 5x, dv = eˣ dx → 5x eˣ − 5∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 5 ln x dx, x > 0",
+              "u = ln x, dv = 5 dx → 5x ln x − 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 6x cos x dx",
+              "u = 6x, dv = cos x dx → 6x sin x − 6∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 6x eˣ dx",
+              "u = 6x, dv = eˣ dx → 6x eˣ − 6∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 6 ln x dx, x > 0",
+              "u = ln x, dv = 6 dx → 6x ln x − 6∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 7x cos x dx",
+              "u = 7x, dv = cos x dx → 7x sin x − 7∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 7x eˣ dx",
+              "u = 7x, dv = eˣ dx → 7x eˣ − 7∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 7 ln x dx, x > 0",
+              "u = ln x, dv = 7 dx → 7x ln x − 7∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 8x cos x dx",
+              "u = 8x, dv = cos x dx → 8x sin x − 8∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 8x eˣ dx",
+              "u = 8x, dv = eˣ dx → 8x eˣ − 8∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 8 ln x dx, x > 0",
+              "u = ln x, dv = 8 dx → 8x ln x − 8∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 9x cos x dx",
+              "u = 9x, dv = cos x dx → 9x sin x − 9∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 9x eˣ dx",
+              "u = 9x, dv = eˣ dx → 9x eˣ − 9∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 9 ln x dx, x > 0",
+              "u = ln x, dv = 9 dx → 9x ln x − 9∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 10x cos x dx",
+              "u = 10x, dv = cos x dx → 10x sin x − 10∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 10x eˣ dx",
+              "u = 10x, dv = eˣ dx → 10x eˣ − 10∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 10 ln x dx, x > 0",
+              "u = ln x, dv = 10 dx → 10x ln x − 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 11x cos x dx",
+              "u = 11x, dv = cos x dx → 11x sin x − 11∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 11x eˣ dx",
+              "u = 11x, dv = eˣ dx → 11x eˣ − 11∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 11 ln x dx, x > 0",
+              "u = ln x, dv = 11 dx → 11x ln x − 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 12x cos x dx",
+              "u = 12x, dv = cos x dx → 12x sin x − 12∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 12x eˣ dx",
+              "u = 12x, dv = eˣ dx → 12x eˣ − 12∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 12 ln x dx, x > 0",
+              "u = ln x, dv = 12 dx → 12x ln x − 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 13x cos x dx",
+              "u = 13x, dv = cos x dx → 13x sin x − 13∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 13x eˣ dx",
+              "u = 13x, dv = eˣ dx → 13x eˣ − 13∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 13 ln x dx, x > 0",
+              "u = ln x, dv = 13 dx → 13x ln x − 13∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      },
+      "identity": {
+        "title": "Trigonometric identities",
+        "example": "In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.",
+        "pass": [
+          "repeated"
+        ],
+        "parent": "Try the example together. In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "parts"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "XVII-13",
+          "XVII-14",
+          "XVII-15",
+          "squares"
+        ],
+        "requires": [
+          "parts"
+        ],
+        "sheets": [
+          [
+            [
+              "Trigonometric identities — ∫ cos²(2x) dx",
+              "½ ∫ (1 + cos(4x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(3x) dx",
+              "½ ∫ (1 − cos(6x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(4x) dx",
+              "½ ∫ (1 + cos(8x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ sin²(5x) dx",
+              "½ ∫ (1 − cos(10x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(6x) dx",
+              "½ ∫ (1 + cos(12x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(7x) dx",
+              "½ ∫ (1 − cos(14x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ cos²(8x) dx",
+              "½ ∫ (1 + cos(16x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(9x) dx",
+              "½ ∫ (1 − cos(18x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(10x) dx",
+              "½ ∫ (1 + cos(20x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ sin²(11x) dx",
+              "½ ∫ (1 − cos(22x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(12x) dx",
+              "½ ∫ (1 + cos(24x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(13x) dx",
+              "½ ∫ (1 − cos(26x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ cos²(14x) dx",
+              "½ ∫ (1 + cos(28x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(15x) dx",
+              "½ ∫ (1 − cos(30x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(16x) dx",
+              "½ ∫ (1 + cos(32x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ sin²(17x) dx",
+              "½ ∫ (1 − cos(34x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(18x) dx",
+              "½ ∫ (1 + cos(36x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(19x) dx",
+              "½ ∫ (1 − cos(38x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ cos²(20x) dx",
+              "½ ∫ (1 + cos(40x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(21x) dx",
+              "½ ∫ (1 − cos(42x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(22x) dx",
+              "½ ∫ (1 + cos(44x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ sin²(23x) dx",
+              "½ ∫ (1 − cos(46x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(24x) dx",
+              "½ ∫ (1 + cos(48x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(25x) dx",
+              "½ ∫ (1 − cos(50x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ cos²(26x) dx",
+              "½ ∫ (1 + cos(52x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(27x) dx",
+              "½ ∫ (1 − cos(54x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(28x) dx",
+              "½ ∫ (1 + cos(56x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ sin²(29x) dx",
+              "½ ∫ (1 − cos(58x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(30x) dx",
+              "½ ∫ (1 + cos(60x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(31x) dx",
+              "½ ∫ (1 − cos(62x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ cos²(32x) dx",
+              "½ ∫ (1 + cos(64x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(33x) dx",
+              "½ ∫ (1 − cos(66x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(34x) dx",
+              "½ ∫ (1 + cos(68x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ sin²(35x) dx",
+              "½ ∫ (1 − cos(70x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(36x) dx",
+              "½ ∫ (1 + cos(72x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(37x) dx",
+              "½ ∫ (1 − cos(74x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      },
+      "repeated": {
+        "title": "Repeated integration by parts",
+        "example": "Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.",
+        "pass": [
+          "substitute"
+        ],
+        "parent": "Try the example together. Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "identity"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "repeated",
+          "XIX-6"
+        ],
+        "requires": [
+          "identity"
+        ],
+        "sheets": [
+          [
+            [
+              "Repeated integration by parts — ∫ 2x² eˣ dx",
+              "u = 2x², dv = eˣ dx → 2x² eˣ − 4(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 3x² sin x dx",
+              "u = 3x², dv = sin x dx → −3x² cos x + 6(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 4x² eˣ dx",
+              "u = 4x², dv = eˣ dx → 4x² eˣ − 8(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 5x² sin x dx",
+              "u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 6x² eˣ dx",
+              "u = 6x², dv = eˣ dx → 6x² eˣ − 12(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 7x² sin x dx",
+              "u = 7x², dv = sin x dx → −7x² cos x + 14(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 8x² eˣ dx",
+              "u = 8x², dv = eˣ dx → 8x² eˣ − 16(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 9x² sin x dx",
+              "u = 9x², dv = sin x dx → −9x² cos x + 18(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 10x² eˣ dx",
+              "u = 10x², dv = eˣ dx → 10x² eˣ − 20(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 11x² sin x dx",
+              "u = 11x², dv = sin x dx → −11x² cos x + 22(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 12x² eˣ dx",
+              "u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 13x² sin x dx",
+              "u = 13x², dv = sin x dx → −13x² cos x + 26(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 14x² eˣ dx",
+              "u = 14x², dv = eˣ dx → 14x² eˣ − 28(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 15x² sin x dx",
+              "u = 15x², dv = sin x dx → −15x² cos x + 30(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 16x² eˣ dx",
+              "u = 16x², dv = eˣ dx → 16x² eˣ − 32(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 17x² sin x dx",
+              "u = 17x², dv = sin x dx → −17x² cos x + 34(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 18x² eˣ dx",
+              "u = 18x², dv = eˣ dx → 18x² eˣ − 36(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 19x² sin x dx",
+              "u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 20x² eˣ dx",
+              "u = 20x², dv = eˣ dx → 20x² eˣ − 40(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 21x² sin x dx",
+              "u = 21x², dv = sin x dx → −21x² cos x + 42(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 22x² eˣ dx",
+              "u = 22x², dv = eˣ dx → 22x² eˣ − 44(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 23x² sin x dx",
+              "u = 23x², dv = sin x dx → −23x² cos x + 46(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 24x² eˣ dx",
+              "u = 24x², dv = eˣ dx → 24x² eˣ − 48(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 25x² sin x dx",
+              "u = 25x², dv = sin x dx → −25x² cos x + 50(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 26x² eˣ dx",
+              "u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 27x² sin x dx",
+              "u = 27x², dv = sin x dx → −27x² cos x + 54(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 28x² eˣ dx",
+              "u = 28x², dv = eˣ dx → 28x² eˣ − 56(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 29x² sin x dx",
+              "u = 29x², dv = sin x dx → −29x² cos x + 58(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 30x² eˣ dx",
+              "u = 30x², dv = eˣ dx → 30x² eˣ − 60(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 31x² sin x dx",
+              "u = 31x², dv = sin x dx → −31x² cos x + 62(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 32x² eˣ dx",
+              "u = 32x², dv = eˣ dx → 32x² eˣ − 64(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 33x² sin x dx",
+              "u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 34x² eˣ dx",
+              "u = 34x², dv = eˣ dx → 34x² eˣ − 68(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 35x² sin x dx",
+              "u = 35x², dv = sin x dx → −35x² cos x + 70(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 36x² eˣ dx",
+              "u = 36x², dv = eˣ dx → 36x² eˣ − 72(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 37x² sin x dx",
+              "u = 37x², dv = sin x dx → −37x² cos x + 74(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      },
+      "substitute": {
+        "title": "u-substitution",
+        "example": "Look for a function and its derivative. Replace every occurrence of x, including the differential.",
+        "pass": [
+          "fractions"
+        ],
+        "parent": "Try the example together. Look for a function and its derivative. Replace every occurrence of x, including the differential.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "repeated"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "substitute",
+          "XIX-4",
+          "XIX-5",
+          "XIX-7",
+          "XIX-8"
+        ],
+        "requires": [
+          "repeated"
+        ],
+        "sheets": [
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 2) dx",
+              "u = x² + 2, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 2eˣ/(eˣ + 3) dx",
+              "u = eˣ + 3, du = eˣ dx → 2∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 2)² dx/x, x > 0",
+              "u = ln x + 2, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 3) dx",
+              "u = x² + 3, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 3eˣ/(eˣ + 4) dx",
+              "u = eˣ + 4, du = eˣ dx → 3∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 3)² dx/x, x > 0",
+              "u = ln x + 3, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 4) dx",
+              "u = x² + 4, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 4eˣ/(eˣ + 5) dx",
+              "u = eˣ + 5, du = eˣ dx → 4∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 4)² dx/x, x > 0",
+              "u = ln x + 4, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 5) dx",
+              "u = x² + 5, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 5eˣ/(eˣ + 6) dx",
+              "u = eˣ + 6, du = eˣ dx → 5∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 5)² dx/x, x > 0",
+              "u = ln x + 5, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 6) dx",
+              "u = x² + 6, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 6eˣ/(eˣ + 7) dx",
+              "u = eˣ + 7, du = eˣ dx → 6∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 6)² dx/x, x > 0",
+              "u = ln x + 6, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 7) dx",
+              "u = x² + 7, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 7eˣ/(eˣ + 8) dx",
+              "u = eˣ + 8, du = eˣ dx → 7∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 7)² dx/x, x > 0",
+              "u = ln x + 7, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 8) dx",
+              "u = x² + 8, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 8eˣ/(eˣ + 9) dx",
+              "u = eˣ + 9, du = eˣ dx → 8∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 8)² dx/x, x > 0",
+              "u = ln x + 8, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 9) dx",
+              "u = x² + 9, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 9eˣ/(eˣ + 10) dx",
+              "u = eˣ + 10, du = eˣ dx → 9∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 9)² dx/x, x > 0",
+              "u = ln x + 9, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 10) dx",
+              "u = x² + 10, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 10eˣ/(eˣ + 11) dx",
+              "u = eˣ + 11, du = eˣ dx → 10∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 10)² dx/x, x > 0",
+              "u = ln x + 10, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 11) dx",
+              "u = x² + 11, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 11eˣ/(eˣ + 12) dx",
+              "u = eˣ + 12, du = eˣ dx → 11∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 11)² dx/x, x > 0",
+              "u = ln x + 11, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 12) dx",
+              "u = x² + 12, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 12eˣ/(eˣ + 13) dx",
+              "u = eˣ + 13, du = eˣ dx → 12∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 12)² dx/x, x > 0",
+              "u = ln x + 12, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 13) dx",
+              "u = x² + 13, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 13eˣ/(eˣ + 14) dx",
+              "u = eˣ + 14, du = eˣ dx → 13∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 13)² dx/x, x > 0",
+              "u = ln x + 13, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      },
+      "fractions": {
+        "title": "Partial fractions",
+        "example": "Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.",
+        "pass": [
+          "trigsub"
+        ],
+        "parent": "Try the example together. Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "substitute"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "linear",
+          "quadratic",
+          "repeatedfactor",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8",
+          "XI-9",
+          "XI-11",
+          "XI-12",
+          "XI-13",
+          "XI-14",
+          "XI-15",
+          "XI-16",
+          "XI-17",
+          "XI-18",
+          "integratefractions",
+          "XIX-9",
+          "XIX-10",
+          "XIX-11",
+          "XIX-12",
+          "XIX-13"
+        ],
+        "requires": [
+          "substitute"
+        ],
+        "sheets": [
+          [
+            [
+              "Partial fractions — ∫ (3x + 5)/[(x − 1)(x + 3)] dx",
+              "∫ [2/(x − 1) + 1/(x + 3)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 5x + 6)/[x²(x + 3)] dx",
+              "∫ [1/x + 2/x² + 1/(x + 3)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 2x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 2/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (4x + 11)/[(x − 1)(x + 4)] dx",
+              "∫ [3/(x − 1) + 1/(x + 4)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 7x + 12)/[x²(x + 4)] dx",
+              "∫ [1/x + 3/x² + 1/(x + 4)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 3x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 3/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (5x + 19)/[(x − 1)(x + 5)] dx",
+              "∫ [4/(x − 1) + 1/(x + 5)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 9x + 20)/[x²(x + 5)] dx",
+              "∫ [1/x + 4/x² + 1/(x + 5)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 4x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 4/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (6x + 29)/[(x − 1)(x + 6)] dx",
+              "∫ [5/(x − 1) + 1/(x + 6)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 11x + 30)/[x²(x + 6)] dx",
+              "∫ [1/x + 5/x² + 1/(x + 6)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 5x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 5/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (7x + 41)/[(x − 1)(x + 7)] dx",
+              "∫ [6/(x − 1) + 1/(x + 7)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 13x + 42)/[x²(x + 7)] dx",
+              "∫ [1/x + 6/x² + 1/(x + 7)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 6x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 6/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (8x + 55)/[(x − 1)(x + 8)] dx",
+              "∫ [7/(x − 1) + 1/(x + 8)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 15x + 56)/[x²(x + 8)] dx",
+              "∫ [1/x + 7/x² + 1/(x + 8)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 7x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 7/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (9x + 71)/[(x − 1)(x + 9)] dx",
+              "∫ [8/(x − 1) + 1/(x + 9)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 17x + 72)/[x²(x + 9)] dx",
+              "∫ [1/x + 8/x² + 1/(x + 9)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 8x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 8/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (10x + 89)/[(x − 1)(x + 10)] dx",
+              "∫ [9/(x − 1) + 1/(x + 10)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 19x + 90)/[x²(x + 10)] dx",
+              "∫ [1/x + 9/x² + 1/(x + 10)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 9x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 9/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (11x + 109)/[(x − 1)(x + 11)] dx",
+              "∫ [10/(x − 1) + 1/(x + 11)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 21x + 110)/[x²(x + 11)] dx",
+              "∫ [1/x + 10/x² + 1/(x + 11)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 10x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 10/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (12x + 131)/[(x − 1)(x + 12)] dx",
+              "∫ [11/(x − 1) + 1/(x + 12)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 23x + 132)/[x²(x + 12)] dx",
+              "∫ [1/x + 11/x² + 1/(x + 12)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 11x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 11/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (13x + 155)/[(x − 1)(x + 13)] dx",
+              "∫ [12/(x − 1) + 1/(x + 13)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 25x + 156)/[x²(x + 13)] dx",
+              "∫ [1/x + 12/x² + 1/(x + 13)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 12x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 12/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (14x + 181)/[(x − 1)(x + 14)] dx",
+              "∫ [13/(x − 1) + 1/(x + 14)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 27x + 182)/[x²(x + 14)] dx",
+              "∫ [1/x + 13/x² + 1/(x + 14)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 13x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 13/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      },
+      "trigsub": {
+        "title": "Trig substitution · supplement",
+        "example": "Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.",
+        "pass": [
+          "mixed"
+        ],
+        "parent": "Try the example together. Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "fractions"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "radical",
+          "XIX-1"
+        ],
+        "requires": [
+          "fractions"
+        ],
+        "sheets": [
+          [
+            [
+              "Trig substitution — ∫ √(4 − x²) dx",
+              "x = 2 sin θ, |θ| < π/2 → 4∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(4 + x²)",
+              "x = 2 tan θ, |θ| < π/2 → (1/2)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 4)], x > 2",
+              "x = 2 sec θ, 0 < θ < π/2 → (1/2)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(9 − x²) dx",
+              "x = 3 sin θ, |θ| < π/2 → 9∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(9 + x²)",
+              "x = 3 tan θ, |θ| < π/2 → (1/3)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 9)], x > 3",
+              "x = 3 sec θ, 0 < θ < π/2 → (1/3)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(16 − x²) dx",
+              "x = 4 sin θ, |θ| < π/2 → 16∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(16 + x²)",
+              "x = 4 tan θ, |θ| < π/2 → (1/4)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 16)], x > 4",
+              "x = 4 sec θ, 0 < θ < π/2 → (1/4)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(25 − x²) dx",
+              "x = 5 sin θ, |θ| < π/2 → 25∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(25 + x²)",
+              "x = 5 tan θ, |θ| < π/2 → (1/5)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 25)], x > 5",
+              "x = 5 sec θ, 0 < θ < π/2 → (1/5)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(36 − x²) dx",
+              "x = 6 sin θ, |θ| < π/2 → 36∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(36 + x²)",
+              "x = 6 tan θ, |θ| < π/2 → (1/6)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 36)], x > 6",
+              "x = 6 sec θ, 0 < θ < π/2 → (1/6)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(49 − x²) dx",
+              "x = 7 sin θ, |θ| < π/2 → 49∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(49 + x²)",
+              "x = 7 tan θ, |θ| < π/2 → (1/7)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 49)], x > 7",
+              "x = 7 sec θ, 0 < θ < π/2 → (1/7)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(64 − x²) dx",
+              "x = 8 sin θ, |θ| < π/2 → 64∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(64 + x²)",
+              "x = 8 tan θ, |θ| < π/2 → (1/8)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 64)], x > 8",
+              "x = 8 sec θ, 0 < θ < π/2 → (1/8)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(81 − x²) dx",
+              "x = 9 sin θ, |θ| < π/2 → 81∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(81 + x²)",
+              "x = 9 tan θ, |θ| < π/2 → (1/9)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 81)], x > 9",
+              "x = 9 sec θ, 0 < θ < π/2 → (1/9)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(100 − x²) dx",
+              "x = 10 sin θ, |θ| < π/2 → 100∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(100 + x²)",
+              "x = 10 tan θ, |θ| < π/2 → (1/10)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 100)], x > 10",
+              "x = 10 sec θ, 0 < θ < π/2 → (1/10)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(121 − x²) dx",
+              "x = 11 sin θ, |θ| < π/2 → 121∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(121 + x²)",
+              "x = 11 tan θ, |θ| < π/2 → (1/11)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 121)], x > 11",
+              "x = 11 sec θ, 0 < θ < π/2 → (1/11)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(144 − x²) dx",
+              "x = 12 sin θ, |θ| < π/2 → 144∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(144 + x²)",
+              "x = 12 tan θ, |θ| < π/2 → (1/12)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 144)], x > 12",
+              "x = 12 sec θ, 0 < θ < π/2 → (1/12)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(169 − x²) dx",
+              "x = 13 sin θ, |θ| < π/2 → 169∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(169 + x²)",
+              "x = 13 tan θ, |θ| < π/2 → (1/13)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 169)], x > 13",
+              "x = 13 sec θ, 0 < θ < π/2 → (1/13)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      },
+      "mixed": {
+        "title": "Mixed integrals",
+        "example": "Show the substitution, identity, decomposition or parts formula and account for every factor.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Try the example together. Show the substitution, identity, decomposition or parts formula and account for every factor.",
+        "surface": "blank",
+        "direction": "Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "trigsub"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "linear",
+          "quadratic",
+          "repeatedfactor",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8",
+          "XI-9",
+          "XI-11",
+          "XI-12",
+          "XI-13",
+          "XI-14",
+          "XI-15",
+          "XI-16",
+          "XI-17",
+          "XI-18",
+          "powersint",
+          "standard",
+          "XVII-1",
+          "XVII-2",
+          "XVII-3",
+          "XVII-5",
+          "XVII-11",
+          "XVII-12",
+          "XVII-13",
+          "XVII-14",
+          "XVII-15",
+          "XVII-16",
+          "XVII-17",
+          "XVII-18",
+          "methods",
+          "parts",
+          "squares",
+          "repeated",
+          "radical",
+          "substitute",
+          "integratefractions",
+          "XIX-1",
+          "XIX-2",
+          "XIX-3",
+          "XIX-4",
+          "XIX-5",
+          "XIX-6",
+          "XIX-7",
+          "XIX-8",
+          "XIX-9",
+          "XIX-10",
+          "XIX-11",
+          "XIX-12",
+          "XIX-13"
+        ],
+        "requires": [
+          "trigsub"
+        ],
+        "sheets": [
+          [
+            [
+              "Direct integration — ∫ (6x² + 3) dx",
+              "6∫ x² dx + 3∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 2x eˣ dx",
+              "u = 2x, dv = eˣ dx → 2x eˣ − 2∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(4x) dx",
+              "½ ∫ (1 + cos(8x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 5x² sin x dx",
+              "u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 3eˣ/(eˣ + 4) dx",
+              "u = eˣ + 4, du = eˣ dx → 3∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 3x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 3/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(16 − x²) dx",
+              "x = 4 sin θ, |θ| < π/2 → 16∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (4/x − 5) dx",
+              "4∫ dx/x − 5∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 4 ln x dx, x > 0",
+              "u = ln x, dv = 4 dx → 4x ln x − 4∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ sin²(11x) dx",
+              "½ ∫ (1 − cos(22x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 12x² eˣ dx",
+              "u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 5)² dx/x, x > 0",
+              "u = ln x + 5, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (7x + 41)/[(x − 1)(x + 7)] dx",
+              "∫ [6/(x − 1) + 1/(x + 7)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(36 + x²)",
+              "x = 6 tan θ, |θ| < π/2 → (1/6)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (6 cos x + 7eˣ) dx",
+              "6∫ cos x dx + 7∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Integration by parts — ∫ 7x cos x dx",
+              "u = 7x, dv = cos x dx → 7x sin x − 7∫ sin x dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ cos²(18x) dx",
+              "½ ∫ (1 + cos(36x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 19x² sin x dx",
+              "u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "u-substitution — ∫ 2x cos(x² + 8) dx",
+              "u = x² + 8, du = 2x dx → ∫ cos u du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (2x² + 17x + 72)/[x²(x + 9)] dx",
+              "∫ [1/x + 8/x² + 1/(x + 9)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/[x√(x² − 64)], x > 8",
+              "x = 8 sec θ, 0 < θ < π/2 → (1/8)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Direct integration — ∫ (27x² + 10) dx",
+              "27∫ x² dx + 10∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 9x eˣ dx",
+              "u = 9x, dv = eˣ dx → 9x eˣ − 9∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trigonometric identities — ∫ sin²(25x) dx",
+              "½ ∫ (1 − cos(50x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Repeated integration by parts — ∫ 26x² eˣ dx",
+              "u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ 10eˣ/(eˣ + 11) dx",
+              "u = eˣ + 11, du = eˣ dx → 10∫ du/u · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Partial fractions — ∫ (x² + 10x + 1)/[x(x² + 1)] dx",
+              "∫ [1/x + 10/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trig substitution — ∫ √(121 − x²) dx",
+              "x = 11 sin θ, |θ| < π/2 → 121∫ cos² θ dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (11/x − 12) dx",
+              "11∫ dx/x − 12∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Integration by parts — ∫ 11 ln x dx, x > 0",
+              "u = ln x, dv = 11 dx → 11x ln x − 11∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Trigonometric identities — ∫ cos²(32x) dx",
+              "½ ∫ (1 + cos(64x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Repeated integration by parts — ∫ 33x² sin x dx",
+              "u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "u-substitution — ∫ (ln x + 12)² dx/x, x > 0",
+              "u = ln x + 12, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ],
+          [
+            [
+              "Partial fractions — ∫ (14x + 181)/[(x − 1)(x + 14)] dx",
+              "∫ [13/(x − 1) + 1/(x + 14)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Trig substitution — ∫ dx/(169 + x²)",
+              "x = 13 tan θ, |θ| < π/2 → (1/13)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ],
+            [
+              "Direct integration — ∫ (13 cos x + 14eˣ) dx",
+              "13∫ cos x dx + 14∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Calculus Made Easy",
+    "subject": "Math",
+    "id": "setup",
+    "level": "Calculus",
+    "title": "Set up the integral"
+  },
+  "execute": {
+    "entry": "direct",
+    "guidance": {
+      "completion": "You completed finish a supplied setup.",
+      "teacher": "Assess the supplied calculation and return to x. Method selection is already given.",
+      "parent": "Finish a supplied setup",
+      "goal": "Carry out a transformation someone else has supplied.",
+      "activity": "How can you check an antiderivative?",
+      "hint": "Differentiate it and compare with the integrand."
+    },
+    "required": [
+      "direct",
+      "parts",
+      "identity",
+      "repeated",
+      "substitute",
+      "fractions",
+      "trigsub",
+      "mixed"
+    ],
+    "version": 1,
+    "credit": "Silvanus P. Thompson · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "direct": {
+        "title": "Direct integration",
+        "example": "Move constant factors outside and separate sums. Check for the special power −1.",
+        "pass": [
+          "parts"
+        ],
+        "parent": "Try the example together. Move constant factors outside and separate sums. Check for the special power −1.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Chapter 18",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII",
+        "segments": [
+          "powersint",
+          "standard",
+          "XVII-1",
+          "XVII-2",
+          "XVII-3",
+          "XVII-5",
+          "XVII-11",
+          "XVII-12",
+          "XVII-16",
+          "XVII-17",
+          "XVII-18"
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "6∫ x² dx + 3∫ 1 dx",
+              "2x³ + 3x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "2∫ dx/x − 3∫ 1 dx",
+              "2 ln|x| − 3x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "2∫ cos x dx + 3∫ eˣ dx",
+              "2 sin x + 3eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "9∫ x² dx + 4∫ 1 dx",
+              "3x³ + 4x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "3∫ dx/x − 4∫ 1 dx",
+              "3 ln|x| − 4x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "3∫ cos x dx + 4∫ eˣ dx",
+              "3 sin x + 4eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "12∫ x² dx + 5∫ 1 dx",
+              "4x³ + 5x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "4∫ dx/x − 5∫ 1 dx",
+              "4 ln|x| − 5x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "4∫ cos x dx + 5∫ eˣ dx",
+              "4 sin x + 5eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "15∫ x² dx + 6∫ 1 dx",
+              "5x³ + 6x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "5∫ dx/x − 6∫ 1 dx",
+              "5 ln|x| − 6x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "5∫ cos x dx + 6∫ eˣ dx",
+              "5 sin x + 6eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "18∫ x² dx + 7∫ 1 dx",
+              "6x³ + 7x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "6∫ dx/x − 7∫ 1 dx",
+              "6 ln|x| − 7x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "6∫ cos x dx + 7∫ eˣ dx",
+              "6 sin x + 7eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "21∫ x² dx + 8∫ 1 dx",
+              "7x³ + 8x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "7∫ dx/x − 8∫ 1 dx",
+              "7 ln|x| − 8x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "7∫ cos x dx + 8∫ eˣ dx",
+              "7 sin x + 8eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "24∫ x² dx + 9∫ 1 dx",
+              "8x³ + 9x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "8∫ dx/x − 9∫ 1 dx",
+              "8 ln|x| − 9x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "8∫ cos x dx + 9∫ eˣ dx",
+              "8 sin x + 9eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "27∫ x² dx + 10∫ 1 dx",
+              "9x³ + 10x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "9∫ dx/x − 10∫ 1 dx",
+              "9 ln|x| − 10x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "9∫ cos x dx + 10∫ eˣ dx",
+              "9 sin x + 10eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "30∫ x² dx + 11∫ 1 dx",
+              "10x³ + 11x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "10∫ dx/x − 11∫ 1 dx",
+              "10 ln|x| − 11x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "10∫ cos x dx + 11∫ eˣ dx",
+              "10 sin x + 11eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "33∫ x² dx + 12∫ 1 dx",
+              "11x³ + 12x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "11∫ dx/x − 12∫ 1 dx",
+              "11 ln|x| − 12x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "11∫ cos x dx + 12∫ eˣ dx",
+              "11 sin x + 12eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "36∫ x² dx + 13∫ 1 dx",
+              "12x³ + 13x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "12∫ dx/x − 13∫ 1 dx",
+              "12 ln|x| − 13x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "12∫ cos x dx + 13∫ eˣ dx",
+              "12 sin x + 13eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "39∫ x² dx + 14∫ 1 dx",
+              "13x³ + 14x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "13∫ dx/x − 14∫ 1 dx",
+              "13 ln|x| − 14x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "13∫ cos x dx + 14∫ eˣ dx",
+              "13 sin x + 14eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      },
+      "parts": {
+        "title": "Integration by parts",
+        "example": "Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.",
+        "pass": [
+          "identity"
+        ],
+        "parent": "Try the example together. Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "direct"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "parts",
+          "XIX-2",
+          "XIX-3"
+        ],
+        "requires": [
+          "direct"
+        ],
+        "sheets": [
+          [
+            [
+              "u = 2x, dv = cos x dx → 2x sin x − 2∫ sin x dx",
+              "2(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 2x, dv = eˣ dx → 2x eˣ − 2∫ eˣ dx",
+              "2(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 2 dx → 2x ln x − 2∫ 1 dx",
+              "2x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 3x, dv = cos x dx → 3x sin x − 3∫ sin x dx",
+              "3(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 3x, dv = eˣ dx → 3x eˣ − 3∫ eˣ dx",
+              "3(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 3 dx → 3x ln x − 3∫ 1 dx",
+              "3x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 4x, dv = cos x dx → 4x sin x − 4∫ sin x dx",
+              "4(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 4x, dv = eˣ dx → 4x eˣ − 4∫ eˣ dx",
+              "4(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 4 dx → 4x ln x − 4∫ 1 dx",
+              "4x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 5x, dv = cos x dx → 5x sin x − 5∫ sin x dx",
+              "5(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 5x, dv = eˣ dx → 5x eˣ − 5∫ eˣ dx",
+              "5(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 5 dx → 5x ln x − 5∫ 1 dx",
+              "5x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 6x, dv = cos x dx → 6x sin x − 6∫ sin x dx",
+              "6(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 6x, dv = eˣ dx → 6x eˣ − 6∫ eˣ dx",
+              "6(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 6 dx → 6x ln x − 6∫ 1 dx",
+              "6x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 7x, dv = cos x dx → 7x sin x − 7∫ sin x dx",
+              "7(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 7x, dv = eˣ dx → 7x eˣ − 7∫ eˣ dx",
+              "7(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 7 dx → 7x ln x − 7∫ 1 dx",
+              "7x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 8x, dv = cos x dx → 8x sin x − 8∫ sin x dx",
+              "8(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 8x, dv = eˣ dx → 8x eˣ − 8∫ eˣ dx",
+              "8(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 8 dx → 8x ln x − 8∫ 1 dx",
+              "8x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 9x, dv = cos x dx → 9x sin x − 9∫ sin x dx",
+              "9(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 9x, dv = eˣ dx → 9x eˣ − 9∫ eˣ dx",
+              "9(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 9 dx → 9x ln x − 9∫ 1 dx",
+              "9x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 10x, dv = cos x dx → 10x sin x − 10∫ sin x dx",
+              "10(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 10x, dv = eˣ dx → 10x eˣ − 10∫ eˣ dx",
+              "10(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 10 dx → 10x ln x − 10∫ 1 dx",
+              "10x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 11x, dv = cos x dx → 11x sin x − 11∫ sin x dx",
+              "11(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 11x, dv = eˣ dx → 11x eˣ − 11∫ eˣ dx",
+              "11(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 11 dx → 11x ln x − 11∫ 1 dx",
+              "11x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 12x, dv = cos x dx → 12x sin x − 12∫ sin x dx",
+              "12(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 12x, dv = eˣ dx → 12x eˣ − 12∫ eˣ dx",
+              "12(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 12 dx → 12x ln x − 12∫ 1 dx",
+              "12x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 13x, dv = cos x dx → 13x sin x − 13∫ sin x dx",
+              "13(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 13x, dv = eˣ dx → 13x eˣ − 13∫ eˣ dx",
+              "13(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 13 dx → 13x ln x − 13∫ 1 dx",
+              "13x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      },
+      "identity": {
+        "title": "Trigonometric identities",
+        "example": "In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.",
+        "pass": [
+          "repeated"
+        ],
+        "parent": "Try the example together. In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "parts"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "XVII-13",
+          "XVII-14",
+          "XVII-15",
+          "squares"
+        ],
+        "requires": [
+          "parts"
+        ],
+        "sheets": [
+          [
+            [
+              "½ ∫ (1 + cos(4x)) dx",
+              "x/2 + sin(4x)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(6x)) dx",
+              "x/2 − sin(6x)/12 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(8x)) dx",
+              "x/2 + sin(8x)/16 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 − cos(10x)) dx",
+              "x/2 − sin(10x)/20 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(12x)) dx",
+              "x/2 + sin(12x)/24 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(14x)) dx",
+              "x/2 − sin(14x)/28 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 + cos(16x)) dx",
+              "x/2 + sin(16x)/32 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(18x)) dx",
+              "x/2 − sin(18x)/36 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(20x)) dx",
+              "x/2 + sin(20x)/40 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 − cos(22x)) dx",
+              "x/2 − sin(22x)/44 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(24x)) dx",
+              "x/2 + sin(24x)/48 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(26x)) dx",
+              "x/2 − sin(26x)/52 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 + cos(28x)) dx",
+              "x/2 + sin(28x)/56 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(30x)) dx",
+              "x/2 − sin(30x)/60 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(32x)) dx",
+              "x/2 + sin(32x)/64 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 − cos(34x)) dx",
+              "x/2 − sin(34x)/68 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(36x)) dx",
+              "x/2 + sin(36x)/72 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(38x)) dx",
+              "x/2 − sin(38x)/76 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 + cos(40x)) dx",
+              "x/2 + sin(40x)/80 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(42x)) dx",
+              "x/2 − sin(42x)/84 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(44x)) dx",
+              "x/2 + sin(44x)/88 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 − cos(46x)) dx",
+              "x/2 − sin(46x)/92 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(48x)) dx",
+              "x/2 + sin(48x)/96 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(50x)) dx",
+              "x/2 − sin(50x)/100 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 + cos(52x)) dx",
+              "x/2 + sin(52x)/104 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(54x)) dx",
+              "x/2 − sin(54x)/108 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(56x)) dx",
+              "x/2 + sin(56x)/112 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 − cos(58x)) dx",
+              "x/2 − sin(58x)/116 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(60x)) dx",
+              "x/2 + sin(60x)/120 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(62x)) dx",
+              "x/2 − sin(62x)/124 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 + cos(64x)) dx",
+              "x/2 + sin(64x)/128 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(66x)) dx",
+              "x/2 − sin(66x)/132 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(68x)) dx",
+              "x/2 + sin(68x)/136 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 − cos(70x)) dx",
+              "x/2 − sin(70x)/140 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(72x)) dx",
+              "x/2 + sin(72x)/144 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(74x)) dx",
+              "x/2 − sin(74x)/148 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      },
+      "repeated": {
+        "title": "Repeated integration by parts",
+        "example": "Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.",
+        "pass": [
+          "substitute"
+        ],
+        "parent": "Try the example together. Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "identity"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "repeated",
+          "XIX-6"
+        ],
+        "requires": [
+          "identity"
+        ],
+        "sheets": [
+          [
+            [
+              "u = 2x², dv = eˣ dx → 2x² eˣ − 4(x eˣ − ∫ eˣ dx)",
+              "2eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 3x², dv = sin x dx → −3x² cos x + 6(x sin x − ∫ sin x dx)",
+              "3(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 4x², dv = eˣ dx → 4x² eˣ − 8(x eˣ − ∫ eˣ dx)",
+              "4eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx)",
+              "5(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 6x², dv = eˣ dx → 6x² eˣ − 12(x eˣ − ∫ eˣ dx)",
+              "6eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 7x², dv = sin x dx → −7x² cos x + 14(x sin x − ∫ sin x dx)",
+              "7(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 8x², dv = eˣ dx → 8x² eˣ − 16(x eˣ − ∫ eˣ dx)",
+              "8eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 9x², dv = sin x dx → −9x² cos x + 18(x sin x − ∫ sin x dx)",
+              "9(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 10x², dv = eˣ dx → 10x² eˣ − 20(x eˣ − ∫ eˣ dx)",
+              "10eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 11x², dv = sin x dx → −11x² cos x + 22(x sin x − ∫ sin x dx)",
+              "11(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx)",
+              "12eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 13x², dv = sin x dx → −13x² cos x + 26(x sin x − ∫ sin x dx)",
+              "13(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 14x², dv = eˣ dx → 14x² eˣ − 28(x eˣ − ∫ eˣ dx)",
+              "14eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 15x², dv = sin x dx → −15x² cos x + 30(x sin x − ∫ sin x dx)",
+              "15(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 16x², dv = eˣ dx → 16x² eˣ − 32(x eˣ − ∫ eˣ dx)",
+              "16eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 17x², dv = sin x dx → −17x² cos x + 34(x sin x − ∫ sin x dx)",
+              "17(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 18x², dv = eˣ dx → 18x² eˣ − 36(x eˣ − ∫ eˣ dx)",
+              "18eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx)",
+              "19(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 20x², dv = eˣ dx → 20x² eˣ − 40(x eˣ − ∫ eˣ dx)",
+              "20eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 21x², dv = sin x dx → −21x² cos x + 42(x sin x − ∫ sin x dx)",
+              "21(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 22x², dv = eˣ dx → 22x² eˣ − 44(x eˣ − ∫ eˣ dx)",
+              "22eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 23x², dv = sin x dx → −23x² cos x + 46(x sin x − ∫ sin x dx)",
+              "23(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 24x², dv = eˣ dx → 24x² eˣ − 48(x eˣ − ∫ eˣ dx)",
+              "24eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 25x², dv = sin x dx → −25x² cos x + 50(x sin x − ∫ sin x dx)",
+              "25(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx)",
+              "26eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 27x², dv = sin x dx → −27x² cos x + 54(x sin x − ∫ sin x dx)",
+              "27(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 28x², dv = eˣ dx → 28x² eˣ − 56(x eˣ − ∫ eˣ dx)",
+              "28eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 29x², dv = sin x dx → −29x² cos x + 58(x sin x − ∫ sin x dx)",
+              "29(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 30x², dv = eˣ dx → 30x² eˣ − 60(x eˣ − ∫ eˣ dx)",
+              "30eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 31x², dv = sin x dx → −31x² cos x + 62(x sin x − ∫ sin x dx)",
+              "31(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 32x², dv = eˣ dx → 32x² eˣ − 64(x eˣ − ∫ eˣ dx)",
+              "32eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx)",
+              "33(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 34x², dv = eˣ dx → 34x² eˣ − 68(x eˣ − ∫ eˣ dx)",
+              "34eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 35x², dv = sin x dx → −35x² cos x + 70(x sin x − ∫ sin x dx)",
+              "35(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 36x², dv = eˣ dx → 36x² eˣ − 72(x eˣ − ∫ eˣ dx)",
+              "36eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 37x², dv = sin x dx → −37x² cos x + 74(x sin x − ∫ sin x dx)",
+              "37(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      },
+      "substitute": {
+        "title": "u-substitution",
+        "example": "Look for a function and its derivative. Replace every occurrence of x, including the differential.",
+        "pass": [
+          "fractions"
+        ],
+        "parent": "Try the example together. Look for a function and its derivative. Replace every occurrence of x, including the differential.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "repeated"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "substitute",
+          "XIX-4",
+          "XIX-5",
+          "XIX-7",
+          "XIX-8"
+        ],
+        "requires": [
+          "repeated"
+        ],
+        "sheets": [
+          [
+            [
+              "u = x² + 2, du = 2x dx → ∫ cos u du",
+              "sin(x² + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 3, du = eˣ dx → 2∫ du/u",
+              "2 ln(eˣ + 3) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 2, du = dx/x → ∫ u² du",
+              "(ln x + 2)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 3, du = 2x dx → ∫ cos u du",
+              "sin(x² + 3) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 4, du = eˣ dx → 3∫ du/u",
+              "3 ln(eˣ + 4) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 3, du = dx/x → ∫ u² du",
+              "(ln x + 3)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 4, du = 2x dx → ∫ cos u du",
+              "sin(x² + 4) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 5, du = eˣ dx → 4∫ du/u",
+              "4 ln(eˣ + 5) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 4, du = dx/x → ∫ u² du",
+              "(ln x + 4)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 5, du = 2x dx → ∫ cos u du",
+              "sin(x² + 5) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 6, du = eˣ dx → 5∫ du/u",
+              "5 ln(eˣ + 6) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 5, du = dx/x → ∫ u² du",
+              "(ln x + 5)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 6, du = 2x dx → ∫ cos u du",
+              "sin(x² + 6) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 7, du = eˣ dx → 6∫ du/u",
+              "6 ln(eˣ + 7) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 6, du = dx/x → ∫ u² du",
+              "(ln x + 6)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 7, du = 2x dx → ∫ cos u du",
+              "sin(x² + 7) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 8, du = eˣ dx → 7∫ du/u",
+              "7 ln(eˣ + 8) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 7, du = dx/x → ∫ u² du",
+              "(ln x + 7)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 8, du = 2x dx → ∫ cos u du",
+              "sin(x² + 8) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 9, du = eˣ dx → 8∫ du/u",
+              "8 ln(eˣ + 9) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 8, du = dx/x → ∫ u² du",
+              "(ln x + 8)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 9, du = 2x dx → ∫ cos u du",
+              "sin(x² + 9) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 10, du = eˣ dx → 9∫ du/u",
+              "9 ln(eˣ + 10) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 9, du = dx/x → ∫ u² du",
+              "(ln x + 9)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 10, du = 2x dx → ∫ cos u du",
+              "sin(x² + 10) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 11, du = eˣ dx → 10∫ du/u",
+              "10 ln(eˣ + 11) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 10, du = dx/x → ∫ u² du",
+              "(ln x + 10)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 11, du = 2x dx → ∫ cos u du",
+              "sin(x² + 11) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 12, du = eˣ dx → 11∫ du/u",
+              "11 ln(eˣ + 12) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 11, du = dx/x → ∫ u² du",
+              "(ln x + 11)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 12, du = 2x dx → ∫ cos u du",
+              "sin(x² + 12) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 13, du = eˣ dx → 12∫ du/u",
+              "12 ln(eˣ + 13) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 12, du = dx/x → ∫ u² du",
+              "(ln x + 12)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 13, du = 2x dx → ∫ cos u du",
+              "sin(x² + 13) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 14, du = eˣ dx → 13∫ du/u",
+              "13 ln(eˣ + 14) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 13, du = dx/x → ∫ u² du",
+              "(ln x + 13)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      },
+      "fractions": {
+        "title": "Partial fractions",
+        "example": "Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.",
+        "pass": [
+          "trigsub"
+        ],
+        "parent": "Try the example together. Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "substitute"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "linear",
+          "quadratic",
+          "repeatedfactor",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8",
+          "XI-9",
+          "XI-11",
+          "XI-12",
+          "XI-13",
+          "XI-14",
+          "XI-15",
+          "XI-16",
+          "XI-17",
+          "XI-18",
+          "integratefractions",
+          "XIX-9",
+          "XIX-10",
+          "XIX-11",
+          "XIX-12",
+          "XIX-13"
+        ],
+        "requires": [
+          "substitute"
+        ],
+        "sheets": [
+          [
+            [
+              "∫ [2/(x − 1) + 1/(x + 3)] dx",
+              "2 ln|x − 1| + ln|x + 3| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 2/x² + 1/(x + 3)] dx",
+              "ln|x| − 2/x + ln|x + 3| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 2/(x² + 1)] dx",
+              "ln|x| + 2 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [3/(x − 1) + 1/(x + 4)] dx",
+              "3 ln|x − 1| + ln|x + 4| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 3/x² + 1/(x + 4)] dx",
+              "ln|x| − 3/x + ln|x + 4| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 3/(x² + 1)] dx",
+              "ln|x| + 3 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [4/(x − 1) + 1/(x + 5)] dx",
+              "4 ln|x − 1| + ln|x + 5| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 4/x² + 1/(x + 5)] dx",
+              "ln|x| − 4/x + ln|x + 5| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 4/(x² + 1)] dx",
+              "ln|x| + 4 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [5/(x − 1) + 1/(x + 6)] dx",
+              "5 ln|x − 1| + ln|x + 6| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 5/x² + 1/(x + 6)] dx",
+              "ln|x| − 5/x + ln|x + 6| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 5/(x² + 1)] dx",
+              "ln|x| + 5 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [6/(x − 1) + 1/(x + 7)] dx",
+              "6 ln|x − 1| + ln|x + 7| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 6/x² + 1/(x + 7)] dx",
+              "ln|x| − 6/x + ln|x + 7| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 6/(x² + 1)] dx",
+              "ln|x| + 6 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [7/(x − 1) + 1/(x + 8)] dx",
+              "7 ln|x − 1| + ln|x + 8| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 7/x² + 1/(x + 8)] dx",
+              "ln|x| − 7/x + ln|x + 8| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 7/(x² + 1)] dx",
+              "ln|x| + 7 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [8/(x − 1) + 1/(x + 9)] dx",
+              "8 ln|x − 1| + ln|x + 9| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 8/x² + 1/(x + 9)] dx",
+              "ln|x| − 8/x + ln|x + 9| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 8/(x² + 1)] dx",
+              "ln|x| + 8 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [9/(x − 1) + 1/(x + 10)] dx",
+              "9 ln|x − 1| + ln|x + 10| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 9/x² + 1/(x + 10)] dx",
+              "ln|x| − 9/x + ln|x + 10| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 9/(x² + 1)] dx",
+              "ln|x| + 9 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [10/(x − 1) + 1/(x + 11)] dx",
+              "10 ln|x − 1| + ln|x + 11| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 10/x² + 1/(x + 11)] dx",
+              "ln|x| − 10/x + ln|x + 11| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 10/(x² + 1)] dx",
+              "ln|x| + 10 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [11/(x − 1) + 1/(x + 12)] dx",
+              "11 ln|x − 1| + ln|x + 12| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 11/x² + 1/(x + 12)] dx",
+              "ln|x| − 11/x + ln|x + 12| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 11/(x² + 1)] dx",
+              "ln|x| + 11 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [12/(x − 1) + 1/(x + 13)] dx",
+              "12 ln|x − 1| + ln|x + 13| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 12/x² + 1/(x + 13)] dx",
+              "ln|x| − 12/x + ln|x + 13| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 12/(x² + 1)] dx",
+              "ln|x| + 12 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [13/(x − 1) + 1/(x + 14)] dx",
+              "13 ln|x − 1| + ln|x + 14| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 13/x² + 1/(x + 14)] dx",
+              "ln|x| − 13/x + ln|x + 14| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 13/(x² + 1)] dx",
+              "ln|x| + 13 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      },
+      "trigsub": {
+        "title": "Trig substitution · supplement",
+        "example": "Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.",
+        "pass": [
+          "mixed"
+        ],
+        "parent": "Try the example together. Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "fractions"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "radical",
+          "XIX-1"
+        ],
+        "requires": [
+          "fractions"
+        ],
+        "sheets": [
+          [
+            [
+              "x = 2 sin θ, |θ| < π/2 → 4∫ cos² θ dθ",
+              "[x√(4 − x²) + 4 arcsin(x/2)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 2 tan θ, |θ| < π/2 → (1/2)∫ 1 dθ",
+              "arctan(x/2)/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 2 sec θ, 0 < θ < π/2 → (1/2)∫ 1 dθ",
+              "arccos(2/x)/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 3 sin θ, |θ| < π/2 → 9∫ cos² θ dθ",
+              "[x√(9 − x²) + 9 arcsin(x/3)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 3 tan θ, |θ| < π/2 → (1/3)∫ 1 dθ",
+              "arctan(x/3)/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 3 sec θ, 0 < θ < π/2 → (1/3)∫ 1 dθ",
+              "arccos(3/x)/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 4 sin θ, |θ| < π/2 → 16∫ cos² θ dθ",
+              "[x√(16 − x²) + 16 arcsin(x/4)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 4 tan θ, |θ| < π/2 → (1/4)∫ 1 dθ",
+              "arctan(x/4)/4 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 4 sec θ, 0 < θ < π/2 → (1/4)∫ 1 dθ",
+              "arccos(4/x)/4 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 5 sin θ, |θ| < π/2 → 25∫ cos² θ dθ",
+              "[x√(25 − x²) + 25 arcsin(x/5)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 5 tan θ, |θ| < π/2 → (1/5)∫ 1 dθ",
+              "arctan(x/5)/5 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 5 sec θ, 0 < θ < π/2 → (1/5)∫ 1 dθ",
+              "arccos(5/x)/5 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 6 sin θ, |θ| < π/2 → 36∫ cos² θ dθ",
+              "[x√(36 − x²) + 36 arcsin(x/6)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 6 tan θ, |θ| < π/2 → (1/6)∫ 1 dθ",
+              "arctan(x/6)/6 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 6 sec θ, 0 < θ < π/2 → (1/6)∫ 1 dθ",
+              "arccos(6/x)/6 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 7 sin θ, |θ| < π/2 → 49∫ cos² θ dθ",
+              "[x√(49 − x²) + 49 arcsin(x/7)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 7 tan θ, |θ| < π/2 → (1/7)∫ 1 dθ",
+              "arctan(x/7)/7 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 7 sec θ, 0 < θ < π/2 → (1/7)∫ 1 dθ",
+              "arccos(7/x)/7 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 8 sin θ, |θ| < π/2 → 64∫ cos² θ dθ",
+              "[x√(64 − x²) + 64 arcsin(x/8)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 8 tan θ, |θ| < π/2 → (1/8)∫ 1 dθ",
+              "arctan(x/8)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 8 sec θ, 0 < θ < π/2 → (1/8)∫ 1 dθ",
+              "arccos(8/x)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 9 sin θ, |θ| < π/2 → 81∫ cos² θ dθ",
+              "[x√(81 − x²) + 81 arcsin(x/9)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 9 tan θ, |θ| < π/2 → (1/9)∫ 1 dθ",
+              "arctan(x/9)/9 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 9 sec θ, 0 < θ < π/2 → (1/9)∫ 1 dθ",
+              "arccos(9/x)/9 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 10 sin θ, |θ| < π/2 → 100∫ cos² θ dθ",
+              "[x√(100 − x²) + 100 arcsin(x/10)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 10 tan θ, |θ| < π/2 → (1/10)∫ 1 dθ",
+              "arctan(x/10)/10 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 10 sec θ, 0 < θ < π/2 → (1/10)∫ 1 dθ",
+              "arccos(10/x)/10 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 11 sin θ, |θ| < π/2 → 121∫ cos² θ dθ",
+              "[x√(121 − x²) + 121 arcsin(x/11)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 11 tan θ, |θ| < π/2 → (1/11)∫ 1 dθ",
+              "arctan(x/11)/11 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 11 sec θ, 0 < θ < π/2 → (1/11)∫ 1 dθ",
+              "arccos(11/x)/11 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 12 sin θ, |θ| < π/2 → 144∫ cos² θ dθ",
+              "[x√(144 − x²) + 144 arcsin(x/12)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 12 tan θ, |θ| < π/2 → (1/12)∫ 1 dθ",
+              "arctan(x/12)/12 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 12 sec θ, 0 < θ < π/2 → (1/12)∫ 1 dθ",
+              "arccos(12/x)/12 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 13 sin θ, |θ| < π/2 → 169∫ cos² θ dθ",
+              "[x√(169 − x²) + 169 arcsin(x/13)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 13 tan θ, |θ| < π/2 → (1/13)∫ 1 dθ",
+              "arctan(x/13)/13 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 13 sec θ, 0 < θ < π/2 → (1/13)∫ 1 dθ",
+              "arccos(13/x)/13 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      },
+      "mixed": {
+        "title": "Mixed integrals",
+        "example": "Use the supplied transformation. Check the result by differentiating with respect to x.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Try the example together. Use the supplied transformation. Check the result by differentiating with respect to x.",
+        "surface": "blank",
+        "direction": "Finish from the given setup. Return to x and include the integration constant.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "trigsub"
+        ],
+        "generated": true,
+        "lesson": "Chapter 20",
+        "url": "https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX",
+        "segments": [
+          "linear",
+          "quadratic",
+          "repeatedfactor",
+          "XI-1",
+          "XI-2",
+          "XI-3",
+          "XI-4",
+          "XI-5",
+          "XI-6",
+          "XI-7",
+          "XI-8",
+          "XI-9",
+          "XI-11",
+          "XI-12",
+          "XI-13",
+          "XI-14",
+          "XI-15",
+          "XI-16",
+          "XI-17",
+          "XI-18",
+          "powersint",
+          "standard",
+          "XVII-1",
+          "XVII-2",
+          "XVII-3",
+          "XVII-5",
+          "XVII-11",
+          "XVII-12",
+          "XVII-13",
+          "XVII-14",
+          "XVII-15",
+          "XVII-16",
+          "XVII-17",
+          "XVII-18",
+          "methods",
+          "parts",
+          "squares",
+          "repeated",
+          "radical",
+          "substitute",
+          "integratefractions",
+          "XIX-1",
+          "XIX-2",
+          "XIX-3",
+          "XIX-4",
+          "XIX-5",
+          "XIX-6",
+          "XIX-7",
+          "XIX-8",
+          "XIX-9",
+          "XIX-10",
+          "XIX-11",
+          "XIX-12",
+          "XIX-13"
+        ],
+        "requires": [
+          "trigsub"
+        ],
+        "sheets": [
+          [
+            [
+              "6∫ x² dx + 3∫ 1 dx",
+              "2x³ + 3x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 2x, dv = eˣ dx → 2x eˣ − 2∫ eˣ dx",
+              "2(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(8x)) dx",
+              "x/2 + sin(8x)/16 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 5x², dv = sin x dx → −5x² cos x + 10(x sin x − ∫ sin x dx)",
+              "5(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 4, du = eˣ dx → 3∫ du/u",
+              "3 ln(eˣ + 4) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 3/(x² + 1)] dx",
+              "ln|x| + 3 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 4 sin θ, |θ| < π/2 → 16∫ cos² θ dθ",
+              "[x√(16 − x²) + 16 arcsin(x/4)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "4∫ dx/x − 5∫ 1 dx",
+              "4 ln|x| − 5x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 4 dx → 4x ln x − 4∫ 1 dx",
+              "4x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 − cos(22x)) dx",
+              "x/2 − sin(22x)/44 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 12x², dv = eˣ dx → 12x² eˣ − 24(x eˣ − ∫ eˣ dx)",
+              "12eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 5, du = dx/x → ∫ u² du",
+              "(ln x + 5)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [6/(x − 1) + 1/(x + 7)] dx",
+              "6 ln|x − 1| + ln|x + 7| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 6 tan θ, |θ| < π/2 → (1/6)∫ 1 dθ",
+              "arctan(x/6)/6 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "6∫ cos x dx + 7∫ eˣ dx",
+              "6 sin x + 7eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 7x, dv = cos x dx → 7x sin x − 7∫ sin x dx",
+              "7(x sin x + cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 + cos(36x)) dx",
+              "x/2 + sin(36x)/72 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 19x², dv = sin x dx → −19x² cos x + 38(x sin x − ∫ sin x dx)",
+              "19(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = x² + 8, du = 2x dx → ∫ cos u du",
+              "sin(x² + 8) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 8/x² + 1/(x + 9)] dx",
+              "ln|x| − 8/x + ln|x + 9| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 8 sec θ, 0 < θ < π/2 → (1/8)∫ 1 dθ",
+              "arccos(8/x)/8 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "27∫ x² dx + 10∫ 1 dx",
+              "9x³ + 10x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 9x, dv = eˣ dx → 9x eˣ − 9∫ eˣ dx",
+              "9(x − 1)eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "½ ∫ (1 − cos(50x)) dx",
+              "x/2 − sin(50x)/100 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "u = 26x², dv = eˣ dx → 26x² eˣ − 52(x eˣ − ∫ eˣ dx)",
+              "26eˣ(x² − 2x + 2) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = eˣ + 11, du = eˣ dx → 10∫ du/u",
+              "10 ln(eˣ + 11) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "∫ [1/x + 10/(x² + 1)] dx",
+              "ln|x| + 10 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "x = 11 sin θ, |θ| < π/2 → 121∫ cos² θ dθ",
+              "[x√(121 − x²) + 121 arcsin(x/11)]/2 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "11∫ dx/x − 12∫ 1 dx",
+              "11 ln|x| − 12x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x, dv = 11 dx → 11x ln x − 11∫ 1 dx",
+              "11x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "½ ∫ (1 + cos(64x)) dx",
+              "x/2 + sin(64x)/128 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = 33x², dv = sin x dx → −33x² cos x + 66(x sin x − ∫ sin x dx)",
+              "33(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "u = ln x + 12, du = dx/x → ∫ u² du",
+              "(ln x + 12)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ],
+          [
+            [
+              "∫ [13/(x − 1) + 1/(x + 14)] dx",
+              "13 ln|x − 1| + ln|x + 14| + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "x = 13 tan θ, |θ| < π/2 → (1/13)∫ 1 dθ",
+              "arctan(x/13)/13 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ],
+            [
+              "13∫ cos x dx + 14∫ eˣ dx",
+              "13 sin x + 14eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Calculus Made Easy",
+    "subject": "Math",
+    "id": "execute",
+    "level": "Calculus",
+    "title": "Finish a supplied setup"
   }
 };
 const compiled = typeof document === 'undefined' ? equationBook : practiceBooks[document.currentScript?.dataset.course] || equationBook;

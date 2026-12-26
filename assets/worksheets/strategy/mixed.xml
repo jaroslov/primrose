@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="mixed">
+  <w:title>Mixed integrals</w:title>
+  <w:example>More than one method can work. Give a feature of the integrand that supports your choice.</w:example>
+  <w:direction>Name a method and explain why it fits. Stop there.</w:direction>
+  <w:parent>Try the example together. More than one method can work. Give a feature of the integrand that supports your choice.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-13 XVII-14 XVII-15 XVII-16 XVII-17 XVII-18 methods parts squares repeated radical substitute integratefractions XIX-1 XIX-2 XIX-3 XIX-4 XIX-5 XIX-6 XIX-7 XIX-8 XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" />
+  <w:gate competency="strategy" level="mixed" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Direct integration. Sum of powers. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (6x² + 3) dx</w:item>
+      <w:item id="2" answer="Integration by parts. Linear factor vanishes after two derivatives. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 2x eˣ dx</w:item>
+      <w:item id="3" answer="Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ cos²(4x) dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 5x² sin x dx</w:item>
+      <w:item id="2" answer="u-substitution. Denominator derivative matches eˣ. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 3eˣ/(eˣ + 4) dx</w:item>
+      <w:item id="3" answer="Partial fractions. Linear and irreducible quadratic factors. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (x² + 3x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Trig substitution. Sine turns the difference into a cosine square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ √(16 − x²) dx</w:item>
+      <w:item id="2" answer="Direct integration. Reciprocal and constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (4/x − 5) dx</w:item>
+      <w:item id="3" answer="Integration by parts. A factor of x cancels the derivative of ln x. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 4 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ sin²(11x) dx</w:item>
+      <w:item id="2" answer="Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 12x² eˣ dx</w:item>
+      <w:item id="3" answer="u-substitution. dx/x is the differential of ln x. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (ln x + 5)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Partial fractions. Proper rational function with distinct linear factors. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (7x + 41)/[(x − 1)(x + 7)] dx</w:item>
+      <w:item id="2" answer="Trig substitution. Tangent turns the sum into a secant square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ dx/(36 + x²)</w:item>
+      <w:item id="3" answer="Direct integration. Two standard derivatives. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (6 cos x + 7eˣ) dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Integration by parts. Differentiating x leaves a constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 7x cos x dx</w:item>
+      <w:item id="2" answer="Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ cos²(18x) dx</w:item>
+      <w:item id="3" answer="Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 19x² sin x dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="u-substitution. 2x is the inner derivative. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 2x cos(x² + 8) dx</w:item>
+      <w:item id="2" answer="Partial fractions. Repeated factor x² calls for both reciprocal powers. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (2x² + 17x + 72)/[x²(x + 9)] dx</w:item>
+      <w:item id="3" answer="Trig substitution. Secant turns the difference into a tangent square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ dx/[x√(x² − 64)], x &gt; 8</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Direct integration. Sum of powers. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (27x² + 10) dx</w:item>
+      <w:item id="2" answer="Integration by parts. Linear factor vanishes after two derivatives. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 9x eˣ dx</w:item>
+      <w:item id="3" answer="Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ sin²(25x) dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 26x² eˣ dx</w:item>
+      <w:item id="2" answer="u-substitution. Denominator derivative matches eˣ. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 10eˣ/(eˣ + 11) dx</w:item>
+      <w:item id="3" answer="Partial fractions. Linear and irreducible quadratic factors. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (x² + 10x + 1)/[x(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Trig substitution. Sine turns the difference into a cosine square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ √(121 − x²) dx</w:item>
+      <w:item id="2" answer="Direct integration. Reciprocal and constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (11/x − 12) dx</w:item>
+      <w:item id="3" answer="Integration by parts. A factor of x cancels the derivative of ln x. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 11 ln x dx, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Trigonometric identities. A double-angle identity removes the square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ cos²(32x) dx</w:item>
+      <w:item id="2" answer="Repeated integration by parts. Two reductions lower the quadratic to a constant. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ 33x² sin x dx</w:item>
+      <w:item id="3" answer="u-substitution. dx/x is the differential of ln x. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (ln x + 12)² dx/x, x &gt; 0</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Partial fractions. Proper rational function with distinct linear factors. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (14x + 181)/[(x − 1)(x + 14)] dx</w:item>
+      <w:item id="2" answer="Trig substitution. Tangent turns the sum into a secant square. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ dx/(169 + x²)</w:item>
+      <w:item id="3" answer="Direct integration. Two standard derivatives. · 1) Any viable method. 2) Justifies it with a specific feature.">∫ (13 cos x + 14eˣ) dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

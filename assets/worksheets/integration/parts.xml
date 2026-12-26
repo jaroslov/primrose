@@ -4,8 +4,8 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" />
-  <w:gate competency="integration" level="parts" after="areas" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" />
+  <w:gate competency="integration" level="parts" after="means" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="2(sin x − x cos x) + C. · 1) Integrates sine with the correct sign. 2) Subtracts the remaining integral and includes C.">Use integration by parts to find ∫ 2x sin x dx.</w:item>

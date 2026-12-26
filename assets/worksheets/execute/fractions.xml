@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="fractions">
+  <w:title>Partial fractions</w:title>
+  <w:example>Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.</w:example>
+  <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
+  <w:parent>Try the example together. Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 integratefractions XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" />
+  <w:gate competency="execute" level="fractions" after="substitute" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 ln|x − 1| + ln|x + 3| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [2/(x − 1) + 1/(x + 3)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 2/x + ln|x + 3| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 2/x² + 1/(x + 3)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 2 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 2/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3 ln|x − 1| + ln|x + 4| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [3/(x − 1) + 1/(x + 4)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 3/x + ln|x + 4| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 3/x² + 1/(x + 4)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 3 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 3/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4 ln|x − 1| + ln|x + 5| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [4/(x − 1) + 1/(x + 5)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 4/x + ln|x + 5| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 4/x² + 1/(x + 5)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 4 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 4/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5 ln|x − 1| + ln|x + 6| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [5/(x − 1) + 1/(x + 6)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 5/x + ln|x + 6| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 5/x² + 1/(x + 6)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 5 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 5/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 ln|x − 1| + ln|x + 7| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [6/(x − 1) + 1/(x + 7)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 6/x + ln|x + 7| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 6/x² + 1/(x + 7)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 6 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 6/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7 ln|x − 1| + ln|x + 8| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [7/(x − 1) + 1/(x + 8)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 7/x + ln|x + 8| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 7/x² + 1/(x + 8)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 7 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 7/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8 ln|x − 1| + ln|x + 9| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [8/(x − 1) + 1/(x + 9)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 8/x + ln|x + 9| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 8/x² + 1/(x + 9)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 8 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 8/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9 ln|x − 1| + ln|x + 10| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [9/(x − 1) + 1/(x + 10)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 9/x + ln|x + 10| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 9/x² + 1/(x + 10)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 9 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 9/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10 ln|x − 1| + ln|x + 11| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [10/(x − 1) + 1/(x + 11)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 10/x + ln|x + 11| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 10/x² + 1/(x + 11)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 10 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 10/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11 ln|x − 1| + ln|x + 12| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [11/(x − 1) + 1/(x + 12)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 11/x + ln|x + 12| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 11/x² + 1/(x + 12)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 11 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 11/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12 ln|x − 1| + ln|x + 13| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [12/(x − 1) + 1/(x + 13)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 12/x + ln|x + 13| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 12/x² + 1/(x + 13)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 12 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 12/(x² + 1)] dx</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13 ln|x − 1| + ln|x + 14| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [13/(x − 1) + 1/(x + 14)] dx</w:item>
+      <w:item id="2" answer="ln|x| − 13/x + ln|x + 14| + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 13/x² + 1/(x + 14)] dx</w:item>
+      <w:item id="3" answer="ln|x| + 13 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C.">∫ [1/x + 13/(x² + 1)] dx</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

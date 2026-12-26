@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="productrule">
+  <w:title>The product rule</w:title>
+  <w:example>For uv the rate is u′v + uv′. Both factors get a turn.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. For uv the rate is u′v + uv′. Both factors get a turn.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" segments="products III-3 III-4 III-5 III-6 XII-8 XII-10 XII-12 XIV-8" />
+  <w:gate competency="calculus" level="productrule" after="products" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="x^2 − 3 + 2x^1(x + 2). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 2)(x^2 − 3).</w:item>
+      <w:item id="2" answer="x^3 − 8 + 3x^2(x + 7). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 7)(x^3 − 8).</w:item>
+      <w:item id="3" answer="x^4 − 13 + 4x^3(x + 12). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 12)(x^4 − 13).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="x^2 − 4 + 2x^1(x + 3). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 3)(x^2 − 4).</w:item>
+      <w:item id="2" answer="x^3 − 9 + 3x^2(x + 8). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 8)(x^3 − 9).</w:item>
+      <w:item id="3" answer="x^4 − 14 + 4x^3(x + 13). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 13)(x^4 − 14).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x^2 − 5 + 2x^1(x + 4). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 4)(x^2 − 5).</w:item>
+      <w:item id="2" answer="x^3 − 10 + 3x^2(x + 9). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 9)(x^3 − 10).</w:item>
+      <w:item id="3" answer="x^4 − 3 + 4x^3(x + 2). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 2)(x^4 − 3).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x^2 − 6 + 2x^1(x + 5). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 5)(x^2 − 6).</w:item>
+      <w:item id="2" answer="x^3 − 11 + 3x^2(x + 10). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 10)(x^3 − 11).</w:item>
+      <w:item id="3" answer="x^4 − 4 + 4x^3(x + 3). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 3)(x^4 − 4).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x^2 − 7 + 2x^1(x + 6). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 6)(x^2 − 7).</w:item>
+      <w:item id="2" answer="x^3 − 12 + 3x^2(x + 11). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 11)(x^3 − 12).</w:item>
+      <w:item id="3" answer="x^4 − 5 + 4x^3(x + 4). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 4)(x^4 − 5).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="x^2 − 8 + 2x^1(x + 7). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 7)(x^2 − 8).</w:item>
+      <w:item id="2" answer="x^3 − 13 + 3x^2(x + 12). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 12)(x^3 − 13).</w:item>
+      <w:item id="3" answer="x^4 − 6 + 4x^3(x + 5). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 5)(x^4 − 6).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x^2 − 9 + 2x^1(x + 8). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 8)(x^2 − 9).</w:item>
+      <w:item id="2" answer="x^3 − 14 + 3x^2(x + 13). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 13)(x^3 − 14).</w:item>
+      <w:item id="3" answer="x^4 − 7 + 4x^3(x + 6). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 6)(x^4 − 7).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x^2 − 10 + 2x^1(x + 9). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 9)(x^2 − 10).</w:item>
+      <w:item id="2" answer="x^3 − 3 + 3x^2(x + 2). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 2)(x^3 − 3).</w:item>
+      <w:item id="3" answer="x^4 − 8 + 4x^3(x + 7). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 7)(x^4 − 8).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x^2 − 11 + 2x^1(x + 10). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 10)(x^2 − 11).</w:item>
+      <w:item id="2" answer="x^3 − 4 + 3x^2(x + 3). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 3)(x^3 − 4).</w:item>
+      <w:item id="3" answer="x^4 − 9 + 4x^3(x + 8). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 8)(x^4 − 9).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x^2 − 12 + 2x^1(x + 11). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 11)(x^2 − 12).</w:item>
+      <w:item id="2" answer="x^3 − 5 + 3x^2(x + 4). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 4)(x^3 − 5).</w:item>
+      <w:item id="3" answer="x^4 − 10 + 4x^3(x + 9). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 9)(x^4 − 10).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x^2 − 13 + 2x^1(x + 12). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 12)(x^2 − 13).</w:item>
+      <w:item id="2" answer="x^3 − 6 + 3x^2(x + 5). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 5)(x^3 − 6).</w:item>
+      <w:item id="3" answer="x^4 − 11 + 4x^3(x + 10). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 10)(x^4 − 11).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x^2 − 14 + 2x^1(x + 13). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 13)(x^2 − 14).</w:item>
+      <w:item id="2" answer="x^3 − 7 + 3x^2(x + 6). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 6)(x^3 − 7).</w:item>
+      <w:item id="3" answer="x^4 − 12 + 4x^3(x + 11). · 1) Keeps each undifferentiated factor. 2) Adds both terms.">Use the product rule on (x + 11)(x^4 − 12).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

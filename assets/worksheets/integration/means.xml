@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="means">
+  <w:title>Mean and root mean square</w:title>
+  <w:example>Average a function by dividing its integral by interval length. For RMS, average its square and take the square root.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Try the example together. Average a function by dividing its integral by interval length. For RMS, average its square and take the square root.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="means XVIII-10 XVIII-11 XVIII-12 XVIII-13" />
+  <w:gate competency="integration" level="means" after="volume" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2/2 and 2/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 2x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="7/3 and 7/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 7x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="12/4 and 12/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 12x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3/2 and 3/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 3x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="8/3 and 8/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 8x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="13/4 and 13/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 13x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4/2 and 4/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 4x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="9/3 and 9/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 9x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="2/4 and 2/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 2x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5/2 and 5/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 5x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="10/3 and 10/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 10x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="3/4 and 3/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 3x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6/2 and 6/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 6x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="11/3 and 11/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 11x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="4/4 and 4/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 4x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7/2 and 7/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 7x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="12/3 and 12/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 12x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="5/4 and 5/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 5x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8/2 and 8/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 8x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="13/3 and 13/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 13x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="6/4 and 6/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 6x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9/2 and 9/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 9x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="2/3 and 2/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 2x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="7/4 and 7/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 7x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10/2 and 10/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 10x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="3/3 and 3/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 3x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="8/4 and 8/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 8x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11/2 and 11/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 11x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="4/3 and 4/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 4x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="9/4 and 9/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 9x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12/2 and 12/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 12x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="5/3 and 5/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 5x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="10/4 and 10/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 10x^3 on [0, 1].</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13/2 and 13/√3. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 13x^1 on [0, 1].</w:item>
+      <w:item id="2" answer="6/3 and 6/√5. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 6x^2 on [0, 1].</w:item>
+      <w:item id="3" answer="11/4 and 11/√7. · 1) Finds ordinary mean. 2) Takes root of mean square.">Find the mean and RMS of 11x^3 on [0, 1].</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

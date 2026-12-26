@@ -15,7 +15,8 @@ class ThompsonTests(TestCase):
     def test_practice(self):
         chapters = inventory()
         practice = rooms()
-        self.assertEqual([r['chapter'] for r in practice], list(range(1,22)))
+        self.assertEqual(sorted({r['chapter'] for r in practice}), list(range(1,22)))
+        self.assertEqual(len(practice),41)
         for room in practice:
             with self.subTest(key=room['key']):
                 self.assertEqual(room['source'], chapters[room['chapter']-1]['source'])
