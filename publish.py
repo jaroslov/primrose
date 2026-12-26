@@ -34,7 +34,7 @@ TRANCHES = (
     'AlgII-m3t3', 'AlgII-m4t1', 'AlgII-m4t2', 'AlgII-m4t3', 'AlgII-m5t1', 'AlgII-m5t2',
 )
 ROOM_ALLOWLIST = {
-    'calculus': None, 'integration': None, 'grammar': None,
+    'calculus': None, 'integration': None, 'grammar': None, 'punctuation': None,
     'strategy': None, 'setup': None, 'execute': None,
     'addition': {'small', 'ten', 'bridge'},
     'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
@@ -471,7 +471,7 @@ def room_map(books):
       </details>''' for key, room in rooms)
             index = ''
             if book.get('textbook'):
-                anchor = 'graded' if subject=='Language Arts' else 'thompson'
+                anchor = {'grammar':'graded', 'punctuation':'century'}.get(name, 'thompson')
                 index = f'<a href="readings.html#{anchor}">Reading index</a>'
             branches.append((title, f'''    <details class="branch" id="{ident}" data-course="{name}"{database}>
       <summary><small>{escape(heading)}</small><b>{escape(title)}</b><div class="progress">{len(rooms)} room{"s" if len(rooms)!=1 else ""}</div></summary>

@@ -72,3 +72,16 @@ Run from the repository root. The first two queries work without the books.
 ```
 
 For the last two commands, save the plain UTF-8 texts from the printed URLs as `.runtime/elar/<number>.txt` or specify a directory with `--cache`. The tool verifies SHA-256 after normalizing line endings. A changed transcription requires review of line references. The tool reads local files only and does not modify the site.
+
+## Running the first room
+
+[Open the comma-splice room](http://ha-mbp.local/primrose/map.html#learner/punctuation/splice)
+under Language Arts → Grammar → Sentence boundaries. Run `python3 scripts/classics.py --write`
+then `./scripts/update.py` to regenerate and publish. Use `python3 scripts/classics.py --check`
+to check for drift.
+
+The pilot uses the [§18 excerpt](../assets/sources/century/section18.txt) from the 1927
+printing, Gutenberg 30294, lines 1475–1534. The compiler extracts all five numbered
+exercises, using reviewed clause boundaries. It adapts them for construction and
+mixes the parallel series with Primrose contrast cases. Twelve combinations reuse
+these materials. §19A, later essay tracking and automated C* referrals remain proposed.

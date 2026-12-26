@@ -11,7 +11,7 @@ BASE = Path(__file__).resolve().parents[1]/'assets'
 class ClassicTests(unittest.TestCase):
     def test_regeneration(self):
         catalog, files = compile_books()
-        self.assertEqual([len(b['entries']) for b in catalog.values()], [21,100,168])
+        self.assertEqual([len(b['entries']) for b in catalog.values()], [21,100,168,1])
         for name, content in files.items():
             self.assertEqual((BASE/name).read_text(),content,name)
 
@@ -22,7 +22,7 @@ class ClassicTests(unittest.TestCase):
             self.assertEqual(book['rooms'][book['entry']]['prerequisites'], [])
             labels = [int(r['lesson'].split()[1]) for r in book['rooms'].values()]
             self.assertEqual(labels,sorted(labels))
-            self.assertEqual(labels[0],{'strategy':20,'setup':18,'execute':18,'integration':17}.get(name,1))
+            self.assertEqual(labels[0],{'punctuation':18,'strategy':20,'setup':18,'execute':18,'integration':17}.get(name,1))
         html = publish.readings(BASE,practice)
         self.assertEqual(html.count('map.html#learner/'),sum(len(b['rooms']) for b in practice.values()))
         practice['grammar']['rooms']['diagram']['url'] = 'https://www.gutenberg.org/'

@@ -626,4 +626,7 @@
     <s:reading id="167" rooms="" title="Letter-writing — continued" start="15187" end="15264" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20167." />
     <s:reading id="168" rooms="" title="Letter-writing — continued" start="15265" end="15350" source="https://www.gutenberg.org/cache/epub/7188/pg7188.html#:~:text=LESSON%20168." />
   </s:book>
+  <s:book id="century" title="The Century Handbook of Writing" author="Garland Greever and Easley S. Jones" path="century/section18.txt" sha256="fa99977d0a77ffb4301114990930a2271f2ed0ca8c1e24e887365f9158e4255a" unit="section">
+    <s:reading id="18" rooms="punctuation/splice" title="The Comma Splice" source="https://www.gutenberg.org/files/30294/30294-h/30294-h.htm#article_18" start="1" end="59" />
+  </s:book>
 </s:catalog>

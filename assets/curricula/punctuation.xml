@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="punctuation" version="1" kind="equations" title="Sentence boundaries" level="Grammar" textbook="The Century Handbook of Writing" subject="Language Arts">
+  <s:credit>Garland Greever and Easley S. Jones · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed sentence boundaries.</c:completion>
+    <c:teacher>Accept defensible edits. Ask the writer to revisit one boundary in their own draft.</c:teacher>
+    <c:parent>Sentence boundaries</c:parent>
+    <c:goal>Decide how two thoughts belong together.</c:goal>
+    <c:activity>The winters were long and cold, nothing could live without shelter. Can each side stand alone?</c:activity>
+    <c:hint>Try a period for separate statements or add “so” to signal a result.</c:hint>
+  </c:guidance>
+  <c:mastery required="splice" />
+</c:curriculum>

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="splice">
+  <w:title>The comma splice</w:title>
+  <w:example>The winters were long and cold, so nothing could live without shelter. “So” signals a result. A period lets the reader infer the link.</w:example>
+  <w:direction>If both sides can stand alone, try a period, a semicolon or a comma with a conjunction. Watch for deliberate parallel lists.</w:direction>
+  <w:parent>Try a period in place of “, so” in the winter example. What must the reader infer now? Find a sentence in your own writing and explain its punctuation.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Section 18" url="https://www.gutenberg.org/files/30294/30294-h/30294-h.htm#article_18" />
+  <w:gate competency="punctuation" level="splice" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Keep. Short parallel actions make one scene. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The ducks quacked, the pigs squealed, the dogs barked.”</w:item>
+      <w:item id="2" answer="One option: The key is turned to the right. This unlocks the door. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The key is turned to the right, this unlocks the door.”</w:item>
+      <w:item id="3" answer="One option: The author keeps one guessing; there is no hint how the story will end. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “The author keeps one guessing. There is no hint how the story will end.”</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Keep. The opening when clause depends on the rest. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “When the key turns, the door unlocks.”</w:item>
+      <w:item id="2" answer="One option: The author keeps one guessing. There is no hint how the story will end. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The author keeps one guessing, there is no hint how the story will end.”</w:item>
+      <w:item id="3" answer="One option: The farmer is independent; he has no task-master. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “The farmer is independent. He has no task-master.”</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Keep. And joins two complete thoughts. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The farmer is independent, and he has no task-master.”</w:item>
+      <w:item id="2" answer="One option: The farmer is independent. He has no task-master. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The farmer is independent, he has no task-master.”</w:item>
+      <w:item id="3" answer="One option: There has been a change of government; in fact, there has been a revolution. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “There has been a change of government. In fact, there has been a revolution.”</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Repair. Two separate statements lack a connector. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The door opens, the key has turned.”</w:item>
+      <w:item id="2" answer="One option: There has been a change of government. In fact, there has been a revolution. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “There has been a change of government, in fact there has been a revolution.”</w:item>
+      <w:item id="3" answer="One option: Lamb had failed in poetry, in the drama, and in the novel; in the essay, at last, he succeeded. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “Lamb had failed in poetry, in the drama, and in the novel. In the essay, at last, he succeeded.”</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Repair. Each side can stand alone. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The author keeps us guessing, we cannot predict the ending.”</w:item>
+      <w:item id="2" answer="One option: Lamb had failed in poetry, in the drama, and in the novel. In the essay, at last, he succeeded. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “Lamb had failed in poetry, in the drama, and in the novel, in the essay, at last, he succeeded.”</w:item>
+      <w:item id="3" answer="One option: The key is turned to the right; this unlocks the door. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “The key is turned to the right. This unlocks the door.”</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Repair. “In fact” cannot join two sentences alone. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The government changed, in fact, there was a revolution.”</w:item>
+      <w:item id="2" answer="One option: The key is turned to the right. This unlocks the door. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The key is turned to the right, this unlocks the door.”</w:item>
+      <w:item id="3" answer="One option: The farmer is independent; he has no task-master. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “The farmer is independent. He has no task-master.”</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Keep. Short parallel actions make one scene. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The ducks quacked, the pigs squealed, the dogs barked.”</w:item>
+      <w:item id="2" answer="One option: The author keeps one guessing. There is no hint how the story will end. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The author keeps one guessing, there is no hint how the story will end.”</w:item>
+      <w:item id="3" answer="One option: There has been a change of government; in fact, there has been a revolution. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “There has been a change of government. In fact, there has been a revolution.”</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Keep. The opening when clause depends on the rest. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “When the key turns, the door unlocks.”</w:item>
+      <w:item id="2" answer="One option: The farmer is independent. He has no task-master. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The farmer is independent, he has no task-master.”</w:item>
+      <w:item id="3" answer="One option: Lamb had failed in poetry, in the drama, and in the novel; in the essay, at last, he succeeded. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “Lamb had failed in poetry, in the drama, and in the novel. In the essay, at last, he succeeded.”</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Keep. And joins two complete thoughts. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The farmer is independent, and he has no task-master.”</w:item>
+      <w:item id="2" answer="One option: There has been a change of government. In fact, there has been a revolution. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “There has been a change of government, in fact there has been a revolution.”</w:item>
+      <w:item id="3" answer="One option: The key is turned to the right; this unlocks the door. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “The key is turned to the right. This unlocks the door.”</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Repair. Two separate statements lack a connector. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The door opens, the key has turned.”</w:item>
+      <w:item id="2" answer="One option: Lamb had failed in poetry, in the drama, and in the novel. In the essay, at last, he succeeded. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “Lamb had failed in poetry, in the drama, and in the novel, in the essay, at last, he succeeded.”</w:item>
+      <w:item id="3" answer="One option: The author keeps one guessing; there is no hint how the story will end. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “The author keeps one guessing. There is no hint how the story will end.”</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Repair. Each side can stand alone. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The author keeps us guessing, we cannot predict the ending.”</w:item>
+      <w:item id="2" answer="One option: The key is turned to the right. This unlocks the door. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The key is turned to the right, this unlocks the door.”</w:item>
+      <w:item id="3" answer="One option: There has been a change of government; in fact, there has been a revolution. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “There has been a change of government. In fact, there has been a revolution.”</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Repair. “In fact” cannot join two sentences alone. Accept a justified alternative. · 1) Judges the boundary. 2) Explains the clause relationship.">Keep the punctuation or change it? Explain. “The government changed, in fact, there was a revolution.”</w:item>
+      <w:item id="2" answer="One option: The author keeps one guessing. There is no hint how the story will end. Accept other valid repairs. · 1) Fixes the boundary without losing meaning. 2) Explains the effect of the chosen repair.">Fix the splice. Explain your choice. “The author keeps one guessing, there is no hint how the story will end.”</w:item>
+      <w:item id="3" answer="One option: Lamb had failed in poetry, in the drama, and in the novel; in the essay, at last, he succeeded. Accept coordination or a sensible recast. · 1) Makes one grammatical sentence. 2) Preserves both ideas and their relationship.">Combine into one sentence. “Lamb had failed in poetry, in the drama, and in the novel. In the essay, at last, he succeeded.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

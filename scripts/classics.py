@@ -10,14 +10,20 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from compiler.proposals import C, S, W, xml
-from compiler import integration, thompson_index, thompson_reader
+from compiler import century, integration, thompson_index, thompson_reader
 
 BOOKS = {
     'thompson': ('Calculus Made Easy', 'Silvanus P. Thompson', 'thompson/33283-t.tex'),
     'graded': ('Graded Lessons in English', 'Alonzo Reed and Brainerd Kellogg', 'reed/pg7010.txt'),
     'higher': ('Higher Lessons in English', 'Alonzo Reed and Brainerd Kellogg', 'reed/pg7188.txt'),
+    'century': ('The Century Handbook of Writing', 'Garland Greever and Easley S. Jones', century.PATH),
 }
 GUIDES = {
+    'punctuation': (
+        'Sentence boundaries', 'Decide how two thoughts belong together.',
+        'The winters were long and cold, nothing could live without shelter. Can each side stand alone?',
+        'Try a period for separate statements or add “so” to signal a result.',
+        'Accept defensible edits. Ask the writer to revisit one boundary in their own draft.'),
     'calculus': (
         'Differentiation', 'Explain how a change in one quantity affects another.',
         'A square has side x. What new pieces appear if each side grows by h?',
@@ -47,7 +53,7 @@ GUIDES = {
 
 def workbook(name, rows, book):
     title, goal, activity, hint, teacher = GUIDES[name]
-    grammar = name == 'grammar'
+    grammar = name in ('grammar', 'punctuation')
     level = 'Grammar' if grammar else 'Calculus'
     keys = [r['key'] for r in rows]
     if not keys or len(set(keys)) != len(keys) or not all(re.fullmatch('[a-z]+', k) for k in keys):
@@ -103,10 +109,10 @@ def workbook(name, rows, book):
 
 def compile_books():
     from compiler import reed, thompson
-    inventory = {'thompson': thompson.inventory(), **reed.inventory()}
+    inventory = {'thompson': thompson.inventory(), **reed.inventory(), 'century': century.inventory()}
     catalog, files = {}, {}
     for key, (title,author,path) in BOOKS.items():
-        unit = 'chapter' if key=='thompson' else 'lesson'
+        unit = {'thompson':'chapter', 'century':'section'}.get(key, 'lesson')
         digest = hashlib.sha256((ROOT/'assets/sources'/path).read_bytes()).hexdigest()
         entries = inventory[key]
         numbers = [entry[unit] for entry in entries]
@@ -119,6 +125,7 @@ def compile_books():
     for name, rows, key in [('calculus',[r for r in math if r['chapter']<17],'thompson'),
                             ('integration',[r for r in math if r['chapter']>=17],'thompson'),
                             ('grammar',reed.rooms(),'graded'),
+                            ('punctuation',century.rooms(),'century'),
                             *((stage,list(integration.rooms(inventory['thompson'],stage)),'thompson')
                               for stage in integration.STAGES)]:
         book = catalog[key]
@@ -180,10 +187,13 @@ def main():
             (dest/name).write_text(data)
     for section in sections_for_report(files):
         print(section)
-    for book in catalog.values():
+    for key, book in catalog.items():
         entries = book['entries']
         covered = sum(bool(e.get('rooms')) for e in entries)
-        print(f"{book['title']} · {covered}/{len(entries)} {book['unit']}s with native practice")
+        if key == 'century':
+            print(f"{book['title']} · excerpt only · §18 with native practice")
+        else:
+            print(f"{book['title']} · {covered}/{len(entries)} {book['unit']}s with native practice")
 
 
 if __name__=='__main__':

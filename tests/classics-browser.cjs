@@ -19,9 +19,9 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     const rooms = await page.evaluate(()=>Object.values(practiceBooks)
       .filter(book=>book.textbook)
       .flatMap(book=>Object.keys(book.rooms).map(key=>[book.id,key])));
-    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['calculus','execute','grammar','integration','setup','strategy']);
+    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['calculus','execute','grammar','integration','punctuation','setup','strategy']);
     await page.goto(origin+'/readings.html');
-    assert.equal(await page.locator('li').count(),289);
+    assert.equal(await page.locator('li').count(),290);
     assert.equal(await page.locator('li span a').count(),rooms.length);
     await page.goto(origin+'/thompson.html#XIX-9');
     await page.locator('#XIX-9 a[href$="setup/fractions"]').click();
