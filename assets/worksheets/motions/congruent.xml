@@ -1,0 +1,218 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="congruent">
+  <w:title>Congruent figures</w:title>
+  <w:gate competency="motions" level="congruent" entry="yes" />
+  <s:student book="21754884" page="48" exercise="56" />
+  <w:work kind="placeholder">
+    <w:objective>Check that corresponding lengths and angles match after a rigid motion.</w:objective>
+    <w:probe>Trace a shape and slide, flip or turn it. Which measurements stay the same?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Check that corresponding lengths and angles match after a rigid motion.">1 B–D</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1 E–F</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 5,3 is translated by (3,-2). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 5,0 0,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="3,-2 8,-2 3,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7; angle measures are also preserved. | Length stays 7. | Names another rigid invariant.">
+        <w:prompt>A side of length 7 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 3,4 is translated by (-3,1). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 3,0 0,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="-3,1 0,1 -3,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5; angle measures are also preserved. | Length stays 5. | Names another rigid invariant.">
+        <w:prompt>A side of length 5 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 2,3 is translated by (-3,-2). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="-3,-2 -1,-2 -3,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4; angle measures are also preserved. | Length stays 4. | Names another rigid invariant.">
+        <w:prompt>A side of length 4 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 3,4 is translated by (-2,1). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 3,0 0,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="-2,1 1,1 -2,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5; angle measures are also preserved. | Length stays 5. | Names another rigid invariant.">
+        <w:prompt>A side of length 5 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 3,4 is translated by (2,-2). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 3,0 0,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="2,-2 5,-2 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5; angle measures are also preserved. | Length stays 5. | Names another rigid invariant.">
+        <w:prompt>A side of length 5 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 2,5 is translated by (2,1). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,5" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="2,1 4,1 2,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4; angle measures are also preserved. | Length stays 4. | Names another rigid invariant.">
+        <w:prompt>A side of length 4 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 2,5 is translated by (-3,2). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,5" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="-3,2 -1,2 -3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4; angle measures are also preserved. | Length stays 4. | Names another rigid invariant.">
+        <w:prompt>A side of length 4 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 4,2 is translated by (-2,2). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 4,0 0,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="-2,2 2,2 -2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6; angle measures are also preserved. | Length stays 6. | Names another rigid invariant.">
+        <w:prompt>A side of length 6 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 3,4 is translated by (2,2). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 3,0 0,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="2,2 5,2 2,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5; angle measures are also preserved. | Length stays 5. | Names another rigid invariant.">
+        <w:prompt>A side of length 5 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 5,3 is translated by (2,1). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 5,0 0,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="2,1 7,1 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7; angle measures are also preserved. | Length stays 7. | Names another rigid invariant.">
+        <w:prompt>A side of length 7 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 5,3 is translated by (3,2). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 5,0 0,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="3,2 8,2 3,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7; angle measures are also preserved. | Length stays 7. | Names another rigid invariant.">
+        <w:prompt>A side of length 7 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="13">
+      <w:item id="1" answer="Yes; translations preserve all side lengths and angle measures. | All lengths unchanged. | All angles unchanged.">
+        <w:prompt>A triangle with legs 4,2 is translated by (2,-1). Are its image and preimage congruent?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 4,0 0,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image">
+          <g:polygon id="0" points="2,-1 6,-1 2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42°. | Uses angle preservation. | Keeps the measure unchanged.">
+        <w:prompt>If a rigid motion sends a 42° angle to an image, what is the image angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6; angle measures are also preserved. | Length stays 6. | Names another rigid invariant.">
+        <w:prompt>A side of length 6 maps under a rigid motion. Give its image length and name one preserved feature.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

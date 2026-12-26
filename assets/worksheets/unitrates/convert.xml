@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="convert">
+  <w:title>Using Ratio Reasoning to Convert Units</w:title>
+  <w:gate competency="unitrates" level="convert" entry="yes" />
+  <s:student book="21754627" page="436" />
+  <w:work kind="native">
+    <w:objective>Convert 9 hours to minutes. 540 minutes</w:objective>
+    <w:probe>What amount corresponds to one unit?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="800 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 8 meters to centimeters.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="48 inches | 12 inches per unit">
+        <w:prompt>Convert 4 feet to inches.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="360 minutes | 60 minutes per unit">
+        <w:prompt>Convert 6 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="720 minutes | 60 minutes per unit">
+        <w:prompt>Convert 12 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="240 minutes | 60 minutes per unit">
+        <w:prompt>Convert 4 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60 inches | 12 inches per unit">
+        <w:prompt>Convert 5 feet to inches.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="120 inches | 12 inches per unit">
+        <w:prompt>Convert 10 feet to inches.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1100 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 11 meters to centimeters.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="660 minutes | 60 minutes per unit">
+        <w:prompt>Convert 11 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="1100 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 11 meters to centimeters.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="84 inches | 12 inches per unit">
+        <w:prompt>Convert 7 feet to inches.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="600 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 6 meters to centimeters.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="300 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 3 meters to centimeters.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1200 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 12 meters to centimeters.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="240 minutes | 60 minutes per unit">
+        <w:prompt>Convert 4 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="120 minutes | 60 minutes per unit">
+        <w:prompt>Convert 2 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36 inches | 12 inches per unit">
+        <w:prompt>Convert 3 feet to inches.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="600 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 6 meters to centimeters.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="180 minutes | 60 minutes per unit">
+        <w:prompt>Convert 3 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1200 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 12 meters to centimeters.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="540 minutes | 60 minutes per unit">
+        <w:prompt>Convert 9 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="48 inches | 12 inches per unit">
+        <w:prompt>Convert 4 feet to inches.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="480 minutes | 60 minutes per unit">
+        <w:prompt>Convert 8 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180 minutes | 60 minutes per unit">
+        <w:prompt>Convert 3 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="480 minutes | 60 minutes per unit">
+        <w:prompt>Convert 8 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="72 inches | 12 inches per unit">
+        <w:prompt>Convert 6 feet to inches.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="720 minutes | 60 minutes per unit">
+        <w:prompt>Convert 12 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="540 minutes | 60 minutes per unit">
+        <w:prompt>Convert 9 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24 inches | 12 inches per unit">
+        <w:prompt>Convert 2 feet to inches.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="420 minutes | 60 minutes per unit">
+        <w:prompt>Convert 7 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="360 minutes | 60 minutes per unit">
+        <w:prompt>Convert 6 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="600 minutes | 60 minutes per unit">
+        <w:prompt>Convert 10 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="480 minutes | 60 minutes per unit">
+        <w:prompt>Convert 8 hours to minutes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="720 minutes | 60 minutes per unit">
+        <w:prompt>Convert 12 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="660 minutes | 60 minutes per unit">
+        <w:prompt>Convert 11 hours to minutes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1200 centimeters | 100 centimeters per unit">
+        <w:prompt>Convert 12 meters to centimeters.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

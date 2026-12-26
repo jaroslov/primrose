@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="exponential">
+  <w:title>Solving Exponential Equations</w:title>
+  <w:gate competency="logarithms" level="exponential" after="expressions" />
+  <s:student book="21968586" page="530" />
+  <w:work kind="native">
+    <w:objective>Solve 8·5^x=25000. x=5</w:objective>
+    <w:probe>Rewrite in equivalent exponential form and check the domain.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=2 | divide by 8; get 4^x=16 | match powers with same base">
+        <w:prompt>Solve 8·4^x=128.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=6 | divide by 7; get 5^x=15625 | match powers with same base">
+        <w:prompt>Solve 7·5^x=109375.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3 | divide by 8; get 2^x=8 | match powers with same base">
+        <w:prompt>Solve 8·2^x=64.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=2 | divide by 6; get 3^x=9 | match powers with same base">
+        <w:prompt>Solve 6·3^x=54.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | divide by 7; get 4^x=16 | match powers with same base">
+        <w:prompt>Solve 7·4^x=112.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3 | divide by 2; get 2^x=8 | match powers with same base">
+        <w:prompt>Solve 2·2^x=16.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=4 | divide by 8; get 5^x=625 | match powers with same base">
+        <w:prompt>Solve 8·5^x=5000.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=7 | divide by 1; get 3^x=2187 | match powers with same base">
+        <w:prompt>Solve 1·3^x=2187.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3 | divide by 1; get 5^x=125 | match powers with same base">
+        <w:prompt>Solve 1·5^x=125.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=7 | divide by 1; get 5^x=78125 | match powers with same base">
+        <w:prompt>Solve 1·5^x=78125.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=4 | divide by 8; get 3^x=81 | match powers with same base">
+        <w:prompt>Solve 8·3^x=648.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3 | divide by 8; get 5^x=125 | match powers with same base">
+        <w:prompt>Solve 8·5^x=1000.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=6 | divide by 5; get 2^x=64 | match powers with same base">
+        <w:prompt>Solve 5·2^x=320.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | divide by 4; get 3^x=9 | match powers with same base">
+        <w:prompt>Solve 4·3^x=36.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=6 | divide by 8; get 4^x=4096 | match powers with same base">
+        <w:prompt>Solve 8·4^x=32768.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=2 | divide by 8; get 5^x=25 | match powers with same base">
+        <w:prompt>Solve 8·5^x=200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=6 | divide by 3; get 2^x=64 | match powers with same base">
+        <w:prompt>Solve 3·2^x=192.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=5 | divide by 1; get 5^x=3125 | match powers with same base">
+        <w:prompt>Solve 1·5^x=3125.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=7 | divide by 6; get 3^x=2187 | match powers with same base">
+        <w:prompt>Solve 6·3^x=13122.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | divide by 2; get 5^x=25 | match powers with same base">
+        <w:prompt>Solve 2·5^x=50.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=6 | divide by 1; get 3^x=729 | match powers with same base">
+        <w:prompt>Solve 1·3^x=729.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=4 | divide by 5; get 2^x=16 | match powers with same base">
+        <w:prompt>Solve 5·2^x=80.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | divide by 4; get 5^x=25 | match powers with same base">
+        <w:prompt>Solve 4·5^x=100.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2 | divide by 1; get 5^x=25 | match powers with same base">
+        <w:prompt>Solve 1·5^x=25.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=5 | divide by 7; get 4^x=1024 | match powers with same base">
+        <w:prompt>Solve 7·4^x=7168.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | divide by 6; get 2^x=4 | match powers with same base">
+        <w:prompt>Solve 6·2^x=24.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=7 | divide by 2; get 4^x=16384 | match powers with same base">
+        <w:prompt>Solve 2·4^x=32768.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=6 | divide by 2; get 2^x=64 | match powers with same base">
+        <w:prompt>Solve 2·2^x=128.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=4 | divide by 1; get 2^x=16 | match powers with same base">
+        <w:prompt>Solve 1·2^x=16.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3 | divide by 7; get 4^x=64 | match powers with same base">
+        <w:prompt>Solve 7·4^x=448.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=5 | divide by 8; get 4^x=1024 | match powers with same base">
+        <w:prompt>Solve 8·4^x=8192.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | divide by 5; get 3^x=9 | match powers with same base">
+        <w:prompt>Solve 5·3^x=45.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3 | divide by 1; get 3^x=27 | match powers with same base">
+        <w:prompt>Solve 1·3^x=27.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=7 | divide by 4; get 5^x=78125 | match powers with same base">
+        <w:prompt>Solve 4·5^x=312500.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | divide by 3; get 4^x=16 | match powers with same base">
+        <w:prompt>Solve 3·4^x=48.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2 | divide by 5; get 5^x=25 | match powers with same base">
+        <w:prompt>Solve 5·5^x=125.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

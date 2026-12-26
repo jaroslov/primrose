@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="compare">
+  <w:title>Comparing Two Populations</w:title>
+  <w:gate competency="populations" level="compare" after="bars" />
+  <s:student book="21754729" page="288" />
+  <w:work kind="native">
+    <w:objective>Population A mean is 22; B mean is 40. Which is greater and by how much? B; difference 18.</w:objective>
+    <w:probe>Who is in the sample and who is in the population?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="A; difference 3. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 25; B mean is 22. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 80. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 80 and 20. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 25; B has spread 22. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="A; difference 10. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 32; B mean is 22. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 30. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 30 and 25. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 32; B has spread 22. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="B; difference 9. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 15; B mean is 24. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 25. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 20 and 25. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="B. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 15; B has spread 24. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="A; difference 14. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 32; B mean is 18. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 120. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 40 and 120. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 32; B has spread 18. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="B; difference 18. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 22; B mean is 40. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 40. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 40 and 25. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="B. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 22; B has spread 40. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="B; difference 2. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 22; B mean is 24. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 250. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 150 and 250. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="B. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 22; B has spread 24. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="B; difference 7. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 15; B mean is 22. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 150. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 150 and 100. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="B. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 15; B has spread 22. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="B; difference 17. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 18; B mean is 35. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 80. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 60 and 80. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="B. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 18; B has spread 35. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="A; difference 6. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 24; B mean is 18. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 80. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 40 and 80. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 24; B has spread 18. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="A; difference 10. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 32; B mean is 22. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 100. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 100 and 60. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 32; B has spread 22. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="B; difference 16. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 12; B mean is 28. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="The sample of 150. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 150 and 80. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="B. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 12; B has spread 28. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="A; difference 2. | Compares centers. | Finds difference.">
+        <w:prompt>Population A mean is 30; B mean is 28. Which is greater and by how much?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Same size. | Compares sample sizes. | Larger random sample is steadier.">
+        <w:prompt>Sample sizes are 100 and 100. Which estimate is usually more stable?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A. | Compares spread. | Does not confuse spread with center.">
+        <w:prompt>A has spread 30; B has spread 28. Which varies more?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

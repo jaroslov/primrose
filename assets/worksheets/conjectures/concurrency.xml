@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="concurrency">
+  <w:title>Points of Concurrency</w:title>
+  <w:gate competency="conjectures" level="concurrency" after="triangles" />
+  <s:student book="21970038" page="506" exercise="522" />
+  <w:work kind="placeholder">
+    <w:objective>What stays true when the figure changes size?</w:objective>
+    <w:probe>Explain your approach to points of concurrency.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write 1–2</w:item>
+    <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3–4</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1a</w:item>
+  </w:work>
+</w:worksheet>

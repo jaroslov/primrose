@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="proportions">
+  <w:title>Introducing Proportions to Solve Percent Problems</w:title>
+  <w:gate competency="percentchange" level="proportions" entry="yes" />
+  <s:student book="21754730" page="220" />
+  <w:work kind="native">
+    <w:objective>Find 15% of 100. 15.</w:objective>
+    <w:probe>Which quantity is the starting value?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="15. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 20% of 75.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="375. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>75 is 20% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 75 is 15?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="10.5. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 35% of 30.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="600/7. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>30 is 35% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 30 is 10.5?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1.6. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 8% of 20.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="250. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>20 is 8% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 20 is 1.6?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="14. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 35% of 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="800/7. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>40 is 35% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 40 is 14?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="6. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 15% of 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="800/3. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>40 is 15% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 40 is 6?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="15. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 15% of 100.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2000/3. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>100 is 15% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 100 is 15?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="70. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 35% of 200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4000/7. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>200 is 35% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 200 is 70?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="6. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 10% of 60.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="600. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>60 is 10% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 60 is 6?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="7.2. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 18% of 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2000/9. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>40 is 18% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 40 is 7.2?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="28. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 35% of 80.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1600/7. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>80 is 35% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 80 is 28?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="5. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 5% of 100.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2000. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>100 is 5% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 100 is 5?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="24. | Writes percent as a rate. | Multiplies by base.">
+        <w:prompt>Find 30% of 80.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="800/3. | Sets part=percent×whole. | Divides by decimal rate.">
+        <w:prompt>80 is 30% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30%. | Divides part by whole. | Converts ratio to percent.">
+        <w:prompt>What percent of 80 is 24?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

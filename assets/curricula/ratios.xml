@@ -1,4 +1,4 @@
-<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="ratios" entry="start" version="1">
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="ratios" version="1">
   <s:references ref="ratios" />
   <c:pair a="2" b="3" />
   <c:pair a="3" b="5" />
@@ -8,13 +8,6 @@
   <c:pair a="5" b="4" />
   <c:pair a="4" b="5" />
   <c:pair a="5" b="3" />
-  <c:room id="start" pass="scale table lines graph compare" repair="" />
-  <c:room id="scale" pass="transfer table lines graph compare" repair="start table lines graph" />
-  <c:room id="table" pass="transfer scale lines graph compare" repair="start scale lines graph" />
-  <c:room id="lines" pass="transfer scale table graph compare" repair="start scale table graph" />
-  <c:room id="graph" pass="transfer scale table lines compare" repair="start scale table lines" />
-  <c:room id="transfer" pass="scale table lines graph compare" repair="start scale table lines graph" />
-  <c:room id="compare" pass="finish" repair="start scale table lines graph" />
   <c:guidance>
     <c:completion>You showed four ways to represent a ratio and explained your choice. See your graded work in Teacher.</c:completion>
     <c:teacher>Primer checks transfer after one method. The other models stay open until demonstrated. These gates are a pilot design.</c:teacher>

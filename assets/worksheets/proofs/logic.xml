@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="logic">
+  <w:title>Inverse, Contrapositive, Direct Proof, and Indirect Proof</w:title>
+  <w:gate competency="proofs" level="logic" after="bisectors" />
+  <s:student book="21970038" page="636" exercise="655" />
+  <w:work kind="placeholder">
+    <w:objective>Start with the givens and justify each conclusion.</w:objective>
+    <w:probe>Explain your approach to inverse, contrapositive, direct proof, and indirect proof.</w:probe>
+    <w:item id="1" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1b–c</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1d–e</w:item>
+  </w:work>
+</w:worksheet>

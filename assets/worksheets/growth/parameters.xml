@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="parameters">
+  <w:title>Interpret exponential parameters</w:title>
+  <w:gate competency="growth" level="parameters" after="interest" />
+  <s:student book="21754939" page="152" exercise="162" />
+  <w:work kind="placeholder">
+    <w:objective>Use a decay factor to model value over time and distinguish approaching zero from reaching it.</w:objective>
+    <w:probe>Compare adding 10 each year to starting at 100 and growing by 10 percent each year.</w:probe>
+    <w:item id="1" answer="Identify the asymptote and check the initial value and multiplier.">Write and 1a</w:item>
+    <w:item id="2" answer="Check time estimates by substitution and allow justified rounding.">1b–d</w:item>
+    <w:item id="3" answer="Check both positive targets and explain why zero is never reached.">1e–g</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="V(t)=18000(1-10/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $18000 car loses 10% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$16200; substitute t=1 into the decay model.">
+        <w:prompt>Find value at t=1 for V(t)=18000(1-10/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=18000(1-10/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="V(t)=20000(1-25/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $20000 car loses 25% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$11250; substitute t=2 into the decay model.">
+        <w:prompt>Find value at t=2 for V(t)=20000(1-25/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=20000(1-25/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="V(t)=20000(1-25/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $20000 car loses 25% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$15000; substitute t=1 into the decay model.">
+        <w:prompt>Find value at t=1 for V(t)=20000(1-25/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=20000(1-25/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="V(t)=12000(1-10/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $12000 car loses 10% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$39366/5; substitute t=4 into the decay model.">
+        <w:prompt>Find value at t=4 for V(t)=12000(1-10/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=12000(1-10/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="V(t)=10000(1-25/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $10000 car loses 25% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$50625/16; substitute t=4 into the decay model.">
+        <w:prompt>Find value at t=4 for V(t)=10000(1-25/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=10000(1-25/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="V(t)=12000(1-20/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $12000 car loses 20% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$7680; substitute t=2 into the decay model.">
+        <w:prompt>Find value at t=2 for V(t)=12000(1-20/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=12000(1-20/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="V(t)=15000(1-10/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $15000 car loses 10% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$10935; substitute t=3 into the decay model.">
+        <w:prompt>Find value at t=3 for V(t)=15000(1-10/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=15000(1-10/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="V(t)=18000(1-25/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $18000 car loses 25% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$13500; substitute t=1 into the decay model.">
+        <w:prompt>Find value at t=1 for V(t)=18000(1-25/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=18000(1-25/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="V(t)=15000(1-20/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $15000 car loses 20% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$6144; substitute t=4 into the decay model.">
+        <w:prompt>Find value at t=4 for V(t)=15000(1-20/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=15000(1-20/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="V(t)=18000(1-25/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $18000 car loses 25% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$10125; substitute t=2 into the decay model.">
+        <w:prompt>Find value at t=2 for V(t)=18000(1-25/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=18000(1-25/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="V(t)=10000(1-20/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $10000 car loses 20% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$8000; substitute t=1 into the decay model.">
+        <w:prompt>Find value at t=1 for V(t)=10000(1-20/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=10000(1-20/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="V(t)=20000(1-25/100)^t; horizontal asymptote y=0.">
+        <w:prompt>A $20000 car loses 25% value yearly. Write V(t) and name its asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$50625/8; substitute t=4 into the decay model.">
+        <w:prompt>Find value at t=4 for V(t)=20000(1-25/100)^t.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; positive powers stay positive and approach zero without reaching it.">
+        <w:prompt>Can a positive model V(t)=20000(1-25/100)^t ever equal $0?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

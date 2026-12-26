@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="fit">
+  <w:title>Model exponential data</w:title>
+  <w:gate competency="growth" level="fit" after="parameters" />
+  <s:student book="21754939" page="166" exercise="174" />
+  <w:work kind="placeholder">
+    <w:objective>Plot data before fitting a decay curve. Keep the time scale consistent between the plot and the equation.</w:objective>
+    <w:probe>Compare adding 10 each year to starting at 100 and growing by 10 percent each year.</w:probe>
+    <w:item id="1" answer="Distinguish constant differences from constant ratios.">Write</w:item>
+    <w:item id="2" answer="Check all plotted observations, axes and scale.">1a</w:item>
+    <w:item id="3" answer="Check model and overlay using a consistent time origin and unit.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="r=4; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [1, 4, 16]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=1·4^t; prediction 64 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="r=2; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [4, 8, 16]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4·2^t; prediction 32 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="r=2; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [1, 2, 4]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=1·2^t; prediction 8 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="r=3; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [1, 3, 9]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=1·3^t; prediction 27 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="r=4; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [4, 16, 64]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4·4^t; prediction 256 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="r=5; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [2, 10, 50]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2·5^t; prediction 250 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="r=2; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [2, 4, 8]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2·2^t; prediction 16 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="r=2; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [3, 6, 12]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=3·2^t; prediction 24 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="r=3; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [4, 12, 36]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4·3^t; prediction 108 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="r=3; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [2, 6, 18]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2·3^t; prediction 54 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="13">
+      <w:item id="1" answer="r=4; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [3, 12, 48]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=3·4^t; prediction 192 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="16">
+      <w:item id="1" answer="r=5; consecutive outputs divide to the same multiplier.">
+        <w:prompt>Data (thousands) at t=0,1,2 are [4, 20, 100]. Find both successive ratios.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4·5^t; prediction 500 thousand.">
+        <w:prompt>Build a model for those data. Predict the value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. Differences grow while ratios stay constant.">
+        <w:prompt>Would a line also fit all three points? Justify using differences.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

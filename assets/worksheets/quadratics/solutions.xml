@@ -1,0 +1,182 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="solutions">
+  <w:title>Represent quadratic solutions</w:title>
+  <w:gate competency="quadratics" level="solutions" entry="yes" />
+  <s:student book="21754939" page="356" exercise="370" />
+  <w:work kind="placeholder">
+    <w:objective>Relate a horizontal intersection to two symmetric inputs, one input or no real inputs.</w:objective>
+    <w:probe>Sketch a parabola above the horizontal axis. How could moving it down change its number of zeros?</w:probe>
+    <w:item id="1" answer="Check the zero product property, square roots and the parent vertex.">Write</w:item>
+    <w:item id="2" answer="Verify the solutions and graph locations.">1a–c</w:item>
+    <w:item id="3" answer="Check both symmetric offsets and explanations of any missing real roots.">1d–f</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y = 4 intersects at x = ±2. Both are 2 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 4. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√5. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 5 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −2. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y = 9 intersects at x = ±3. Both are 3 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 9. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√8. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 8 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −1. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y = 1 intersects at x = ±1. Both are 1 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 1. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√10. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 10 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −3. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y = 9 intersects at x = ±3. Both are 3 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 9. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√6. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 6 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −1. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y = 1 intersects at x = ±1. Both are 1 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 1. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√10. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 10 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −2. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y = 9 intersects at x = ±3. Both are 3 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 9. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√5. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 5 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −1. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y = 9 intersects at x = ±3. Both are 3 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 9. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√2. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 2 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −3. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="y = 4 intersects at x = ±2. Both are 2 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 4. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√5. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 5 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −3. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="y = 9 intersects at x = ±3. Both are 3 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 9. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√10. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 10 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −1. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="11">
+      <w:item id="1" answer="y = 1 intersects at x = ±1. Both are 1 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 1. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√6. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 6 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −3. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="12">
+      <w:item id="1" answer="y = 9 intersects at x = ±3. Both are 3 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 9. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√3. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 3 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −1. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="13">
+      <w:item id="1" answer="y = 1 intersects at x = ±1. Both are 1 units from x = 0.">
+        <w:prompt>Use the graph of y = x² to solve x² = 1. Draw the horizontal line and mark both points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 10">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="±√2. Opposite values at equal distance from zero.">
+        <w:prompt>Solve x² = 2 exactly and explain the symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="One at zero, none for a negative number. Real squares are nonnegative.">
+        <w:prompt>Compare the numbers of real solutions of x² = 0 and x² = −1. Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

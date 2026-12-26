@@ -1,0 +1,254 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="changes">
+  <w:title>Transform lines</w:title>
+  <w:gate competency="steepness" level="changes" after="triangles" />
+  <s:student book="21754884" page="320" exercise="338" />
+  <w:work kind="placeholder">
+    <w:objective>Track changes to slope and intercept in the order given.</w:objective>
+    <w:probe>Draw two different right triangles along the same ramp. Compare their rise over run.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Track changes to slope and intercept in the order given.">1a–c</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1d–f</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y=-2x+(2); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=2x+(1), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-1x+(4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=1x+(-1), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=1x+(2); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-1x+(-4), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y=1x+(4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-1x+(-2), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-1x+(3); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=1x+(0), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=2x+(1); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-2x+(-4), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y=3x+(-5); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-3x+(2), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-1x+(-6); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=1x+(3), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=3x+(5); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-3x+(-2), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y=-2x+(-2); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=2x+(4), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=4x+(-1); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-4x+(-2), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-3x+(4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=3x+(-2), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y=-4x+(0); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=4x+(2), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-1x+(2); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=1x+(0), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-2x+(-2); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=2x+(0), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y=-4x+(-3); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=4x+(0), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-4x+(-5); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=4x+(3), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=4x+(-1); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-4x+(3), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y=3x+(0); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-3x+(-3), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=1x+(-3); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-1x+(1), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-3x+(1); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=3x+(1), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y=-2x+(2); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=2x+(1), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=4x+(-2); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-4x+(4), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-2x+(-1); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=2x+(-1), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y=-1x+(4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=1x+(-1), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-4x+(-5); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=4x+(2), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-4x+(-3); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=4x+(1), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y=3x+(-5); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-3x+(3), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=3x+(-4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-3x+(2), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=1x+(-7); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-1x+(4), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y=-3x+(0); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=3x+(-3), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-3x+(1); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=3x+(-4), reflect over x-axis, then move up -3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-4x+(4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=4x+(-1), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y=3x+(-4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=-3x+(2), reflect over x-axis, then move up -2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-3x+(4); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=3x+(-2), reflect over x-axis, then move up 2.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-1x+(7); reflection negates both coefficients, then adds to intercept.">
+        <w:prompt>For y=1x+(-4), reflect over x-axis, then move up 3.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

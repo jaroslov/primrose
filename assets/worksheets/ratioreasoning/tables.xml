@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tables">
+  <w:title>Using Tables to Represent Equivalent Ratios and Rates</w:title>
+  <w:gate competency="ratioreasoning" level="tables" after="equivalent" />
+  <s:student book="21754627" page="306" />
+  <w:work kind="native">
+    <w:objective>Table: 5 items cost $15. Cost per item? $3</w:objective>
+    <w:probe>What does each part of the ratio measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$7 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $42. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$2 | divide total cost by number of items">
+        <w:prompt>Table: 4 items cost $8. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$3 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $18. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$2 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $4. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 5 items cost $40. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$6 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $36. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 5 items cost $40. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$6 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $12. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 3 items cost $24. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$6 | divide total cost by number of items">
+        <w:prompt>Table: 3 items cost $18. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $16. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$2 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $12. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$4 | divide total cost by number of items">
+        <w:prompt>Table: 4 items cost $16. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$7 | divide total cost by number of items">
+        <w:prompt>Table: 4 items cost $28. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$2 | divide total cost by number of items">
+        <w:prompt>Table: 5 items cost $10. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$4 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $24. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$6 | divide total cost by number of items">
+        <w:prompt>Table: 3 items cost $18. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $48. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$4 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $24. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 5 items cost $40. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$6 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $12. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $16. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$4 | divide total cost by number of items">
+        <w:prompt>Table: 3 items cost $12. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$7 | divide total cost by number of items">
+        <w:prompt>Table: 3 items cost $21. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $16. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$5 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $10. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$2 | divide total cost by number of items">
+        <w:prompt>Table: 4 items cost $8. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$3 | divide total cost by number of items">
+        <w:prompt>Table: 5 items cost $15. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$5 | divide total cost by number of items">
+        <w:prompt>Table: 3 items cost $15. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$8 | divide total cost by number of items">
+        <w:prompt>Table: 2 items cost $16. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$2 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $12. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$5 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $30. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$6 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $36. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$5 | divide total cost by number of items">
+        <w:prompt>Table: 5 items cost $25. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$6 | divide total cost by number of items">
+        <w:prompt>Table: 6 items cost $36. Cost per item?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$4 | divide total cost by number of items">
+        <w:prompt>Table: 3 items cost $12. Cost per item?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

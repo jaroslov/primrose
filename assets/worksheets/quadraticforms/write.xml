@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="write">
+  <w:title>Writing Quadratic Functions</w:title>
+  <w:gate competency="quadraticforms" level="write" after="forms" />
+  <s:student book="23176983" page="249" />
+  <w:work kind="native">
+    <w:objective>Write a monic quadratic with zeros -4 and -5. f(x)=(x−(-4))(x−(-5)).</w:objective>
+    <w:probe>Which form makes the vertex or zeros easiest to see?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="f(x)=(x−(-1))(x−(4)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros -1 and 4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=5(x−(-1))(x−(4)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros -1,4 and leading coefficient 5. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=2(x−(3))²+(-5). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (3,-5) and vertical scale 2. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="f(x)=(x−(-4))(x−(3)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros -4 and 3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=5(x−(-4))(x−(3)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros -4,3 and leading coefficient 5. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-3(x−(-3))²+(-1). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (-3,-1) and vertical scale -3. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="f(x)=(x−(1))(x−(-3)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros 1 and -3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=9(x−(1))(x−(-3)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros 1,-3 and leading coefficient 9. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-5(x−(-3))²+(-4). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (-3,-4) and vertical scale -5. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="f(x)=(x−(5))(x−(3)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros 5 and 3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=8(x−(5))(x−(3)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros 5,3 and leading coefficient 8. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-2(x−(-2))²+(1). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (-2,1) and vertical scale -2. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="f(x)=(x−(2))(x−(3)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros 2 and 3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=-1(x−(2))(x−(3)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros 2,3 and leading coefficient -1. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-2(x−(1))²+(-4). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (1,-4) and vertical scale -2. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="f(x)=(x−(4))(x−(-5)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros 4 and -5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=5(x−(4))(x−(-5)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros 4,-5 and leading coefficient 5. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5(x−(1))²+(1). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (1,1) and vertical scale 5. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="f(x)=(x−(-1))(x−(-5)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros -1 and -5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=-3(x−(-1))(x−(-5)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros -1,-5 and leading coefficient -3. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5(x−(-3))²+(3). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (-3,3) and vertical scale 5. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="f(x)=(x−(-5))(x−(-4)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros -5 and -4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=6(x−(-5))(x−(-4)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros -5,-4 and leading coefficient 6. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=1(x−(-2))²+(2). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (-2,2) and vertical scale 1. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="f(x)=(x−(-3))(x−(-2)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros -3 and -2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=9(x−(-3))(x−(-2)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros -3,-2 and leading coefficient 9. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-2(x−(2))²+(2). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (2,2) and vertical scale -2. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="f(x)=(x−(-3))(x−(-3)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros -3 and -3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=8(x−(-3))(x−(-3)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros -3,-3 and leading coefficient 8. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=3(x−(2))²+(-1). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (2,-1) and vertical scale 3. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="f(x)=(x−(3))(x−(5)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros 3 and 5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=-3(x−(3))(x−(5)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros 3,5 and leading coefficient -3. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5(x−(-4))²+(2). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (-4,2) and vertical scale 5. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="f(x)=(x−(4))(x−(5)). | Uses both roots. | Creates quadratic factors.">
+        <w:prompt>Write a monic quadratic with zeros 4 and 5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(x)=1(x−(4))(x−(5)). | Uses both zeros. | Uses leading coefficient.">
+        <w:prompt>A quadratic has zeros 4,5 and leading coefficient 1. Write factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=3(x−(4))²+(3). | Uses h,k correctly. | Uses vertical factor.">
+        <w:prompt>A parabola has vertex (4,3) and vertical scale 3. Write vertex form.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

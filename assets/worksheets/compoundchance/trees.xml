@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="trees">
+  <w:title>Using Tree Diagrams</w:title>
+  <w:gate competency="compoundchance" level="trees" after="arrays" />
+  <s:student book="21754729" page="148" />
+  <w:work kind="native">
+    <w:objective>Build the branches for 11 first choices then 6 second choices. How many leaves? 66 leaves.</w:objective>
+    <w:probe>Does the first event change the next set of choices?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="64 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 8 first choices then 8 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="64. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 8 first branches and 8 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="64. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 8 first choices leads to 8 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="44 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 4 first choices then 11 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="44. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 4 first branches and 11 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="44. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 4 first choices leads to 11 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="6 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 2 first choices then 3 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 2 first branches and 3 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 2 first choices leads to 3 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="55 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 5 first choices then 11 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 5 first branches and 11 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="55. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 5 first choices leads to 11 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="30 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 5 first choices then 6 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 5 first branches and 6 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 5 first choices leads to 6 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="66 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 11 first choices then 6 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="66. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 11 first branches and 6 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="66. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 11 first choices leads to 6 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="33 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 11 first choices then 3 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="33. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 11 first branches and 3 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="33. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 11 first choices leads to 3 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="28 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 7 first choices then 4 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 7 first branches and 4 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="28. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 7 first choices leads to 4 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="35 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 5 first choices then 7 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 5 first branches and 7 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 5 first choices leads to 7 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="99 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 9 first choices then 11 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="99. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 9 first branches and 11 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="99. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 9 first choices leads to 11 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="22 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 11 first choices then 2 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 11 first branches and 2 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 11 first choices leads to 2 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="90 leaves. | Branches each stage. | Counts terminal outcomes.">
+        <w:prompt>Build the branches for 9 first choices then 10 second choices. How many leaves?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90. | Reads branch counts. | Multiplies paths.">
+        <w:prompt>A tree has 9 first branches and 10 leaves under each. Count outcomes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90. | Uses product rule. | Counts complete paths.">
+        <w:prompt>If each of 9 first choices leads to 10 outcomes, total?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

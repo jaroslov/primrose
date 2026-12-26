@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="complex">
+  <w:title>Imaginary and Complex Numbers</w:title>
+  <w:gate competency="quadraticforms" level="complex" after="solve" />
+  <s:student book="23176983" page="283" />
+  <w:work kind="native">
+    <w:objective>Simplify (-4+12i)+(-5+11i). -9+23i.</w:objective>
+    <w:probe>Which form makes the vertex or zeros easiest to see?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="2+16i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (-1+9i)+(3+7i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="82. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (-1+9i)(-1−9i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-1+16i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (-4+8i)+(3+8i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (-4+8i)(-4−8i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="0+8i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (1+3i)+(-1+5i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (1+3i)(1−3i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="10+10i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (5+8i)+(5+2i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="89. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (5+8i)(5−8i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-1+10i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (2+8i)+(-3+2i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="68. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (2+8i)(2−8i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="7+5i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (4+1i)+(3+4i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (4+1i)(4−1i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-6+4i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (-1+1i)+(-5+3i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (-1+1i)(-1−1i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-1+4i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (-5+2i)+(4+2i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (-5+2i)(-5−2i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-8+6i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (-3+4i)+(-5+2i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (-3+4i)(-3−4i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^10.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="-8+9i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (-3+3i)+(-5+6i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (-3+3i)(-3−3i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-2+14i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (3+10i)+(-5+4i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="109. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (3+10i)(3−10i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^10.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="2+13i. | Combines real parts. | Combines imaginary parts.">
+        <w:prompt>Simplify (4+10i)+(-2+3i).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="116. | Uses conjugates. | Applies i²=−1.">
+        <w:prompt>Multiply (4+10i)(4−10i).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1. | Uses four-cycle powers. | Reduces exponent mod 4.">
+        <w:prompt>Simplify i^10.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

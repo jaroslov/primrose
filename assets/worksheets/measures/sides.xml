@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sides">
+  <w:title>Constructing Triangles Given Sides</w:title>
+  <w:gate competency="measures" level="sides" entry="yes" />
+  <s:student book="21754627" page="140" />
+  <w:work kind="native">
+    <w:objective>Can side lengths 3, 9, 9 form a triangle? yes</w:objective>
+    <w:probe>Which lengths are perpendicular? Label the units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 7, 12, 21 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 5, 6, 2 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 5, 4, 4 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 8, 10, 20 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 4, 7, 6 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 8, 10, 10 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 8, 11, 9 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 5, 11, 3 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 10, 8, 16 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 3, 8, 5 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 5, 7, 7 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 3, 5, 7 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 5, 10, 14 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 6, 5, 3 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 7, 5, 5 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 3, 11, 13 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 8, 11, 14 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 4, 9, 9 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 9, 8, 15 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 7, 10, 7 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 4, 9, 2 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 7, 9, 11 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 3, 11, 16 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 10, 10, 20 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 8, 10, 17 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 9, 9, 15 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 9, 8, 16 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 9, 6, 14 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 10, 9, 16 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 10, 4, 11 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 7, 6, 14 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 3, 11, 4 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 10, 8, 19 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="no | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 4, 11, 4 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 4, 9, 12 form a triangle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | two shorter sides must total more than the longest">
+        <w:prompt>Can side lengths 9, 7, 3 form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

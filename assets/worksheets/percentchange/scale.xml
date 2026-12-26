@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="scale">
+  <w:title>Scale and Scale Drawings</w:title>
+  <w:gate competency="percentchange" level="scale" after="changes" />
+  <s:student book="21754730" page="288" />
+  <w:work kind="native">
+    <w:objective>A map scale is 1 cm:2 km. What distance is 16 cm? 32 km.</w:objective>
+    <w:probe>Which quantity is the starting value?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="12 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:2 km. What distance is 6 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:2. An object is 6 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:2. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 6 cm model represents 12 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="18 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:3 km. What distance is 6 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:3. An object is 6 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:3. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 6 cm model represents 18 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="21 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:3 km. What distance is 7 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/3 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:3. An object is 7 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:3. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 7 cm model represents 21 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="60 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:15 km. What distance is 4 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4/15 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:15. An object is 4 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:15. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 4 cm model represents 60 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="48 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:3 km. What distance is 16 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16/3 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:3. An object is 16 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:3. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 16 cm model represents 48 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="210 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:30 km. What distance is 7 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/30 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:30. An object is 7 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:30. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 7 cm model represents 210 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="27 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:3 km. What distance is 9 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:3. An object is 9 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:3. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 9 cm model represents 27 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="140 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:10 km. What distance is 14 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/5 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:10. An object is 14 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:10. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 14 cm model represents 140 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="40 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:10 km. What distance is 4 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/5 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:10. An object is 4 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:10. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 4 cm model represents 40 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="48 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:8 km. What distance is 6 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/4 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:8. An object is 6 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:8. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 6 cm model represents 48 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="90 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:10 km. What distance is 9 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/10 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:10. An object is 9 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:10. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 9 cm model represents 90 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="108 km. | Uses scale ratio. | Multiplies map length.">
+        <w:prompt>A map scale is 1 cm:12 km. What distance is 9 cm?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/4 cm. | Divides by scale factor. | Uses matching units.">
+        <w:prompt>A drawing uses scale factor 1:12. An object is 9 cm. Find drawing length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1:12. | Simplifies ratio. | Keeps model:actual order.">
+        <w:prompt>A 9 cm model represents 108 cm. State the scale factor.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

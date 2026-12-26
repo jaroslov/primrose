@@ -1,0 +1,7 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="signs">
+  <w:title>Keep the minus sign</w:title>
+  <w:example>Copy the whole expression before simplifying. Circle each minus sign. In −(3²) the minus is outside the power. In (−3)² it is part of the base.</w:example>
+  <w:item id="1" answer="−16">−(4²)</w:item>
+  <w:item id="2" answer="16">(−4)²</w:item>
+  <w:item id="3" answer="−8">(−2)³</w:item>
+</w:worksheet>

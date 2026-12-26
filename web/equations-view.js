@@ -1,16 +1,18 @@
 const worksheetRooms = compiled.rooms;
 const guidance = compiled.guidance;
-const courseId = 'equations';
+const courseId = compiled.id || 'equations';
+const courseTitle = compiled.title || 'Equations';
+const courseLevel = compiled.level || 'Grades 6–8';
 function previewPage(room) {
   const page = newSheet({room,passed:sequence.slice(0,sequence.indexOf(room))});
   const seed = Number(new URLSearchParams(location.search).get('seed'));
   if (Number.isInteger(seed) && rooms[room].sheets[seed]) page.seed = seed;
   return page;
 }
-const storageName = 'primer.equations.v'+compiled.version;
+const storageName = 'primer.'+courseId+'.v'+compiled.version;
 const rooms = compiled.rooms;
 const sequence = Object.keys(rooms);
-const titles = {done:'Equation practice complete'};
+const titles = {done:compiled.title ? courseTitle+' complete' : 'Equation practice complete'};
 const examples = {};
 const completion = guidance.completion;
 for (const [key,room] of Object.entries(rooms)) {
@@ -28,11 +30,13 @@ function newSheet(frontier, previous) {
   if (!eligible.length) return {...frontier, blocked:true};
   const choices = eligible.length===1 ? eligible : eligible.filter(i=>i!==previous);
   const seed = choices[Math.floor(Math.random()*choices.length)];
-  return {...frontier, seed, strokes:[], id:identifier()};
+  return {...frontier, seed, strokes:[], id:identifier(), ...(rooms[frontier.room].generated?{native:true}:{})};
 }
-function sheet({room,seed}) {
-  return rooms[room].sheets[seed].map(([problem,answer])=>[
-    problem, rooms[room].rubric.replace('{answer}',()=>answer)
+function sheet({room,seed,native}) {
+  if (rooms[room].legacy && !native) return rooms[room].legacy.sheets[seed];
+  if (rooms[room].image) return rooms[room].sheets[seed];
+  return rooms[room].sheets[seed].map(([problem,answer,planes])=>[
+    problem, rooms[room].rubric.replace('{answer}',()=>answer), ...(planes?[planes]:[])
   ]);
 }
 function routes({room,passed}) {
@@ -66,17 +70,37 @@ function credits() {
   $('#terms').href = $('#terms').textContent = rooms[sequence[0]].license;
   $('#original').href = rooms[sequence[0]].url;
 }
-function decorate(section,{room,seed}) {
+function decorate(section,{room,seed,native}) {
   const node = rooms[room];
-  section.querySelector('small').textContent = 'GRADE '+node.grade+'  /  EQUATIONS';
+  if(section.closest('main')){
+    document.getElementById('extra-practice')?.remove();
+    if(node.assignment){
+      const extra=add($('#tools'),'a','Bluebonnet assignment');
+      extra.id='extra-practice';
+      extra.href='assignment.html?course='+courseId+'&room='+room+'&from=learner';
+      extra.target='_blank';
+      extra.rel='noopener';
+    }
+  }
+  if (node.image || (node.legacy && !native)) {
+    if (section.closest('main')) {
+      graderReview(node.lesson+' · PDF p. '+node.page+' · room '+courseId+'/'+room+'.', 'Grade the three groups listed below.');
+      const request = document.createElement('p');
+      request.textContent = 'Source fallback · '+node.url+'#page='+node.page+'. Flag defects with the question number. Propose a native replacement for assets/worksheets/'+courseId+'/'+room+'.xml using docs/assets.md. Preserve the gate, remediation IDs and credit. Include an example, variants, keys and print checks.';
+      document.querySelector('#review').append(request);
+      $('#original').href = node.url+'#page='+node.page;
+    }
+    return;
+  }
+  section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   section.querySelector('.direction').textContent = node.direction;
   if (section.closest('main')) {
-    graderReview('Equations v'+compiled.version+' · '+node.lesson+' · PDF p. '+node.page+' · room '+room+' · seed '+seed+'.', node.title+'.');
+    graderReview(courseTitle+' v'+compiled.version+' · '+node.lesson+' · PDF p. '+node.page+' · room '+room+' · seed '+seed+'.', node.title+'.');
     $('#original').href = node.url+'#page='+node.page;
   }
 }
 function teacherHeading(history) {
-  add(report,'h2','Equations · Grades 6–8');
+  add(report,'h2',courseTitle+' · '+courseLevel);
   const defects = history.filter(h=>h.exit==='defect').length;
   add(report,'p',(history.length-defects)+' graded attempts · '+defects+' reported worksheet defect'+(defects===1?'':'s'));
   add(report,'p',guidance.teacher);
@@ -84,8 +108,9 @@ function teacherHeading(history) {
 function teacherSources() {
   add(report,'h3','Lesson and skill references');
   for (const node of Object.values(rooms)) {
-    const line = add(report,'p','Grade '+node.grade+' · '+node.title+' · ');
+    const line = add(report,'p',(node.grade ? 'Grade '+node.grade : courseLevel)+' · '+node.title+' · ');
     for (const [label,page] of [['Lesson',node.page],['Self-reflection',node.reflection]]) {
+      if (!page) continue;
       const link = add(line,'a',label+' ↗');
       link.href = node.url+'#page='+page;
       link.target = '_blank';

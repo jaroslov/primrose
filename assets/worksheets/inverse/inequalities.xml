@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inequalities">
+  <w:title>Solving Inequalities with Inverse Operations</w:title>
+  <w:gate competency="inverse" level="inequalities" after="stories" />
+  <s:student book="21754626" page="218" />
+  <w:work kind="native">
+    <w:objective>Solve x+1&lt;15. x&lt;14</w:objective>
+    <w:probe>What operation preserves the relationship?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x&lt;17 | subtract same amount from both sides">
+        <w:prompt>Solve x+3&lt;20.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;8 | subtract same amount from both sides">
+        <w:prompt>Solve x+4&lt;12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;21 | subtract same amount from both sides">
+        <w:prompt>Solve x+12&lt;33.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x&lt;18 | subtract same amount from both sides">
+        <w:prompt>Solve x+10&lt;28.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;9 | subtract same amount from both sides">
+        <w:prompt>Solve x+5&lt;14.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;10 | subtract same amount from both sides">
+        <w:prompt>Solve x+2&lt;12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x&lt;5 | subtract same amount from both sides">
+        <w:prompt>Solve x+10&lt;15.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;13 | subtract same amount from both sides">
+        <w:prompt>Solve x+6&lt;19.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;19 | subtract same amount from both sides">
+        <w:prompt>Solve x+2&lt;21.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x&lt;4 | subtract same amount from both sides">
+        <w:prompt>Solve x+7&lt;11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;5 | subtract same amount from both sides">
+        <w:prompt>Solve x+2&lt;7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;8 | subtract same amount from both sides">
+        <w:prompt>Solve x+7&lt;15.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x&lt;6 | subtract same amount from both sides">
+        <w:prompt>Solve x+9&lt;15.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;5 | subtract same amount from both sides">
+        <w:prompt>Solve x+11&lt;16.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;9 | subtract same amount from both sides">
+        <w:prompt>Solve x+3&lt;12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x&lt;19 | subtract same amount from both sides">
+        <w:prompt>Solve x+1&lt;20.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;4 | subtract same amount from both sides">
+        <w:prompt>Solve x+4&lt;8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;10 | subtract same amount from both sides">
+        <w:prompt>Solve x+11&lt;21.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x&lt;6 | subtract same amount from both sides">
+        <w:prompt>Solve x+11&lt;17.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;7 | subtract same amount from both sides">
+        <w:prompt>Solve x+3&lt;10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;9 | subtract same amount from both sides">
+        <w:prompt>Solve x+8&lt;17.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x&lt;3 | subtract same amount from both sides">
+        <w:prompt>Solve x+10&lt;13.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;5 | subtract same amount from both sides">
+        <w:prompt>Solve x+3&lt;8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;10 | subtract same amount from both sides">
+        <w:prompt>Solve x+10&lt;20.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x&lt;8 | subtract same amount from both sides">
+        <w:prompt>Solve x+6&lt;14.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;11 | subtract same amount from both sides">
+        <w:prompt>Solve x+6&lt;17.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;3 | subtract same amount from both sides">
+        <w:prompt>Solve x+10&lt;13.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x&lt;6 | subtract same amount from both sides">
+        <w:prompt>Solve x+4&lt;10.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;6 | subtract same amount from both sides">
+        <w:prompt>Solve x+12&lt;18.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;13 | subtract same amount from both sides">
+        <w:prompt>Solve x+7&lt;20.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x&lt;4 | subtract same amount from both sides">
+        <w:prompt>Solve x+6&lt;10.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;17 | subtract same amount from both sides">
+        <w:prompt>Solve x+6&lt;23.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;6 | subtract same amount from both sides">
+        <w:prompt>Solve x+12&lt;18.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x&lt;20 | subtract same amount from both sides">
+        <w:prompt>Solve x+7&lt;27.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;14 | subtract same amount from both sides">
+        <w:prompt>Solve x+5&lt;19.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;8 | subtract same amount from both sides">
+        <w:prompt>Solve x+6&lt;14.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

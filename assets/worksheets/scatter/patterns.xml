@@ -1,0 +1,254 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="patterns">
+  <w:title>Patterns in scatterplots</w:title>
+  <w:gate competency="scatter" level="patterns" entry="yes" />
+  <s:student book="21754882" page="40" exercise="58" />
+  <w:work kind="placeholder">
+    <w:objective>Match data terms to descriptions of direction, association and unusual points.</w:objective>
+    <w:probe>Sketch a scatterplot of study time and quiz scores. What would a point far from the trend mean?</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write 1–2</w:item>
+    <w:item id="2" answer="Match data terms to descriptions of direction, association and unusual points.">Write 3–5</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">Write 6–7</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-2 -2,-2 -1,0 0,1 1,2 2,2 3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-2 -1,-1 0,0 1,0 2,3 3,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-2 -1,-1 0,-1 1,2 2,2 3,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-3 -1,-2 0,0 1,0 2,3 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-4 -2,-3 -1,-1 0,1 1,2 2,3 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-4 -2,-2 -1,-1 0,0 1,1 2,3 3,2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,2 -1,2 0,1 1,-1 2,-1 3,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,2 -1,2 0,-1 1,-1 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,2 -2,3 -1,0 0,-1 1,-1 2,-3 3,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,2 -2,2 -1,1 0,0 1,-1 2,-1 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-2 -1,-1 0,0 1,0 2,1 3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,2 -1,1 0,-1 1,-2 2,-3 3,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-2 -2,-2 -1,-2 0,-1 1,1 2,1 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,2 -1,2 0,1 1,-1 2,-1 3,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-2 -1,-2 0,0 1,1 2,1 3,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,1 -1,0 0,0 1,0 2,-1 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,1 -1,1 0,0 1,-1 2,-3 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-2 -2,-2 -1,0 0,0 1,2 2,3 3,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,4 -2,2 -1,1 0,0 1,-1 2,-2 3,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-2 -1,0 0,0 1,0 2,1 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,2 -1,2 0,0 1,-1 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-3 -1,-1 0,0 1,1 2,1 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,4 -2,1 -1,0 0,0 1,-1 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-2 -2,-2 -1,-1 0,-1 1,1 2,2 3,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-2 -1,-1 0,0 1,0 2,2 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-1 -1,-1 0,0 1,2 2,3 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-3 -1,-1 0,-1 1,1 2,2 3,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,2 -2,2 -1,1 0,0 1,0 2,-2 3,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-1 -1,0 0,0 1,1 2,3 3,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,2 -2,2 -1,1 0,-1 1,-1 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,2 -1,2 0,0 1,-1 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-4 -2,-1 -1,-1 0,1 1,1 2,2 3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="positive association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3 -2,-2 -1,-1 0,-1 1,0 2,2 3,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,2 -1,1 0,0 1,-1 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,2 -2,2 -1,0 0,0 1,-2 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="negative association; points closely follow a trend.">
+        <w:prompt>Describe the direction and strength of association in the scatterplot.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3 -2,3 -1,1 0,1 1,-2 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

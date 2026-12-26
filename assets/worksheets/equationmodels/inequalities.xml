@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inequalities">
+  <w:title>Using Inverse Operations to Solve Inequalities</w:title>
+  <w:gate competency="equationmodels" level="inequalities" after="numberline" />
+  <s:student book="21754730" page="530" />
+  <w:work kind="native">
+    <w:objective>Solve 3x−9 &lt; -12. x&lt;-1.</w:objective>
+    <w:probe>Show the same operation on both sides.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x&lt;2. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−9 &lt; -3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8+1p≤13. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $8 plus $1 per pass. Cost is at most $13. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=1 a solution to x+9&lt; 11?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x&lt;5. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−8 &lt; 7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4+2p≤14. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $4 plus $2 per pass. Cost is at most $14. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=4 a solution to x+8&lt; 13?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x&lt;-4. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−8 &lt; -20.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2+2p≤14. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $2 plus $2 per pass. Cost is at most $14. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=-5 a solution to x+8&lt; 4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x&lt;5. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−1 &lt; 14.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5+9p≤32. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $5 plus $9 per pass. Cost is at most $32. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=4 a solution to x+1&lt; 6?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x&lt;-1. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−8 &lt; -11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5+2p≤29. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $5 plus $2 per pass. Cost is at most $29. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=-2 a solution to x+8&lt; 7?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x&lt;-1. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x+3 &lt; 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11+13p≤89. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $11 plus $13 per pass. Cost is at most $89. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=-2 a solution to x−3&lt; -4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x&lt;-4. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−2 &lt; -14.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11+8p≤51. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $11 plus $8 per pass. Cost is at most $51. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=-5 a solution to x+2&lt; -2?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x&lt;-3. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−3 &lt; -12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7+7p≤84. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $7 plus $7 per pass. Cost is at most $84. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=-4 a solution to x+3&lt; 0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x&lt;0. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−3 &lt; -3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5+7p≤26. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $5 plus $7 per pass. Cost is at most $26. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=-1 a solution to x+3&lt; 3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x&lt;5. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−4 &lt; 11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9+6p≤39. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $9 plus $6 per pass. Cost is at most $39. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=4 a solution to x+4&lt; 9?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x&lt;-5. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−3 &lt; -18.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11+7p≤67. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $11 plus $7 per pass. Cost is at most $67. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=-6 a solution to x+3&lt; -2?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x&lt;4. | Uses inverse operations. | Preserves inequality direction.">
+        <w:prompt>Solve 3x−2 &lt; 10.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9+8p≤73. | Defines pass count. | Uses at-most inequality.">
+        <w:prompt>A ride costs $9 plus $8 per pass. Cost is at most $73. Write a condition.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; substitution makes a true statement. | Substitutes the value. | Checks truth.">
+        <w:prompt>Is x=3 a solution to x+2&lt; 6?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,191 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tables">
+  <w:title>Representing Equations with Tables and Graphs</w:title>
+  <w:gate competency="relationships" level="tables" entry="yes" />
+  <s:student book="21754730" page="558" />
+  <w:work kind="native">
+    <w:objective>A table follows y=2x. Give y when x=1. 2.</w:objective>
+    <w:probe>Check one input in both representations.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="20. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=4x. Give y when x=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,4),(2,8). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=4x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=4x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,8). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="8. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=2x. Give y when x=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,2),(2,4). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=2x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=2x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,4). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="8. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=4x. Give y when x=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,4),(2,8). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=4x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=4x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,8). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="25. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=5x. Give y when x=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,5),(2,10). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=5x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=5x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,10). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="20. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=5x. Give y when x=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,5),(2,10). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=5x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=5x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,10). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="4. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=4x. Give y when x=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,4),(2,8). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=4x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=4x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,8). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="2. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=2x. Give y when x=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,2),(2,4). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=2x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=2x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,4). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="6. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=3x. Give y when x=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,3),(2,6). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=3x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=3x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,6). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,6" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="12. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=4x. Give y when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,4),(2,8). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=4x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=4x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,8). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="15">
+      <w:item id="1" answer="4. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=2x. Give y when x=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,2),(2,4). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=2x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=2x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,4). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="16">
+      <w:item id="1" answer="16. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=4x. Give y when x=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,4),(2,8). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=4x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=4x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,8). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="18">
+      <w:item id="1" answer="15. | Uses table rate. | Multiplies by input.">
+        <w:prompt>A table follows y=5x. Give y when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(0,0),(1,5),(2,10). | Uses rule for each input. | Plots ordered pairs.">
+        <w:prompt>For y=5x, graph points at x=0,1,2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="y=5x. | Finds slope. | Uses origin intercept.">
+        <w:prompt>A line passes through (0,0) and (2,10). Find its rule.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="given points">
+          <g:points id="0" points="0,0 2,10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

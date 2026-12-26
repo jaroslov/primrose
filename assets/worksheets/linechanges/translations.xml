@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="translations">
+  <w:title>Translate a linear model</w:title>
+  <w:gate competency="linechanges" level="translations" after="transform" />
+  <s:student book="21754941" page="330" exercise="346" />
+  <w:work kind="placeholder">
+    <w:objective>Connect changes in a walking model to the graph and its practical limits.</w:objective>
+    <w:probe>Take a line through the origin and double every output. What happens to its slope?</w:probe>
+    <w:item id="1" answer="Compare horizontal and vertical shifts of the identity function.">Write</w:item>
+    <w:item id="2" answer="Check the graph and interpretation of each feature, including the domain.">1a–b</w:item>
+    <w:item id="3" answer="Justify the realistic limits and distinguish them from the algebraic domain.">1c</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="right 2; up 2. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(2))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+0; y-intercept 0; zero x=0. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(2))+(2) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="left 1; down 2. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(-1))+(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x-1; y-intercept -1; zero x=1. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(-1))+(-2) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="left 2; down 2. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(-2))+(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+0; y-intercept 0; zero x=0. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(-2))+(-2) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="left 1; down 1. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(-1))+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+0; y-intercept 0; zero x=0. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(-1))+(-1) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="left 1; up 1. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(-1))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+2; y-intercept 2; zero x=-2. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(-1))+(1) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="right 1; up 1. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(1))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+0; y-intercept 0; zero x=0. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(1))+(1) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="left 2; up 2. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(-2))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+4; y-intercept 4; zero x=-4. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(-2))+(2) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="right 1; down 1. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(1))+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x-2; y-intercept -2; zero x=2. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(1))+(-1) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="right 2; up 1. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(2))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x-1; y-intercept -1; zero x=1. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(2))+(1) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="14">
+      <w:item id="1" answer="left 2; down 1. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(-2))+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+1; y-intercept 1; zero x=-1. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(-2))+(-1) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="16">
+      <w:item id="1" answer="right 1; up 2. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(1))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+1; y-intercept 1; zero x=-1. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(1))+(2) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="21">
+      <w:item id="1" answer="left 1; up 2. | Interprets the input shift with opposite sign. | Interprets the outside constant as vertical shift.">
+        <w:prompt>Describe the shift from f(x)=x to g(x)=f(x−(-1))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(x)=x+3; y-intercept 3; zero x=-3. | Substitutes the parent function correctly. | Finds both intercepts from the transformed rule.">
+        <w:prompt>Write g(x)=f(x−(-1))+(2) for f(x)=x and give its intercepts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="p(t)=2−t; 0≤t≤2 in context. | Start and rate correct. | Gives realistic domain.">
+        <w:prompt>Walk 2 km west to the origin at 1 km/h, then stop there. Give position and domain during the walk.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

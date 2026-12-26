@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="special">
+  <w:title>Special Angle Relationships</w:title>
+  <w:gate competency="angles" level="special" after="pairs" />
+  <s:student book="21754729" page="374" />
+  <w:work kind="native">
+    <w:objective>Vertical angles are (2x+30)° and (4x−10)°. Find x. x=20.</w:objective>
+    <w:probe>What is the total angle measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=20. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+10)° and (4x−30)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 90° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 90°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=22.5. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+15)° and (4x−30)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="130°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 50° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 50°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=25. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+15)° and (4x−35)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="145°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 35° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 35°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=35. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+50)° and (4x−20)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="115°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 65° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 65°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=27.5. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+15)° and (4x−40)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="115°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 65° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 65°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=42.5. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+35)° and (4x−50)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 125° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="125°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 125°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=30. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+15)° and (4x−45)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 120° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="120°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 120°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=25. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+40)° and (4x−10)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="100°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 80° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 80°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=30. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+40)° and (4x−20)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="115°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 65° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 65°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=32.5. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+35)° and (4x−30)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 100° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 100°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=42.5. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+40)° and (4x−45)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 120° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="120°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 120°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=45. | Sets vertical angles equal. | Solves linear equation.">
+        <w:prompt>Vertical angles are (2x+45)° and (4x−45)°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80°. | Uses supplementary pair. | Sums to 180°.">
+        <w:prompt>A linear pair measures 100° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100°. Vertical angles are congruent. | Recognizes vertical angles. | States equal measures.">
+        <w:prompt>If one of two vertical angles is 100°, give the other angle and explain.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

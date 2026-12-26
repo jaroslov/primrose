@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="cylinders">
+  <w:title>Cylinders</w:title>
+  <w:gate competency="solids" level="cylinders" entry="yes" />
+  <s:student book="21754882" page="544" exercise="556" />
+  <w:work kind="placeholder">
+    <w:objective>Distinguish volume, curved area and area including both bases. Check radius and units.</w:objective>
+    <w:probe>Trace a can’s circular base. Which dimensions determine the area of its label?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Distinguish volume, curved area and area including both bases. Check radius and units.">1a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="576π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 8 and height 9. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="144π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 8 and height 9. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="272π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 8 and height 9. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="80π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 4 and height 5. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 4 and height 5. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="72π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 4 and height 5. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="12π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 2 and height 3. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 2 and height 3. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 2 and height 3. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="150π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 5 and height 6. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 5 and height 6. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="110π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 5 and height 6. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="72π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 3 and height 8. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="48π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 3 and height 8. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="66π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 3 and height 8. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="392π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 7 and height 8. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="112π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 7 and height 8. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="210π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 7 and height 8. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="810π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 9 and height 10. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="180π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 9 and height 10. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="342π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 9 and height 10. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="252π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 6 and height 7. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="84π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 6 and height 7. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="156π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 6 and height 7. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="36π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 3 and height 4. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 3 and height 4. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="42π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 3 and height 4. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="28π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 2 and height 7. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 2 and height 7. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="36π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 2 and height 7. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="144π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 4 and height 9. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="72π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 4 and height 9. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="104π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 4 and height 9. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="250π cubic units. | Uses πr²h. | Gives cubic units.">
+        <w:prompt>A cylinder has radius 5 and height 10. Give its volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="100π square units. | Uses 2πrh. | Excludes both bases.">
+        <w:prompt>A cylinder has radius 5 and height 10. Find curved surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="150π square units. | Adds two bases and curved area. | Uses radius, not diameter.">
+        <w:prompt>A cylinder has radius 5 and height 10. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

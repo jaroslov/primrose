@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="area">
+  <w:title>Area of Triangles and Quadrilaterals</w:title>
+  <w:gate competency="measures" level="area" after="angles" />
+  <s:student book="21754627" page="162" />
+  <w:work kind="native">
+    <w:objective>Find area of a rectangle 15 cm by 13 cm. 195 cm²</w:objective>
+    <w:probe>Which lengths are perpendicular? Label the units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="36 cm² | length times width">
+        <w:prompt>Find area of a rectangle 6 cm by 6 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 8 cm and height 10 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="156 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 12 cm and height 13 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="24 cm² | length times width">
+        <w:prompt>Find area of a rectangle 4 cm by 6 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 7 cm and height 5 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 4 cm and height 3 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="9 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 4,5 cm, height 2 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="46 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 14,9 cm, height 4 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="132 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 11 cm and height 12 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="75 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 15 cm and height 10 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 10 cm and height 9 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65/2 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 5 cm and height 13 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="81 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 16,11 cm, height 6 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 16 cm and height 4 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="26 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 13 cm and height 2 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="84 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 12 cm and height 7 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="171/2 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 4,15 cm, height 9 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 3 cm and height 12 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="143 cm² | length times width">
+        <w:prompt>Find area of a rectangle 11 cm by 13 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14 cm² | length times width">
+        <w:prompt>Find area of a rectangle 7 cm by 2 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="56 cm² | length times width">
+        <w:prompt>Find area of a rectangle 4 cm by 14 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="209/2 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 14,5 cm, height 11 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="54 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 9 cm and height 6 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="210 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 15 cm and height 14 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="24 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 12 cm and height 4 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="58 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 18,11 cm, height 4 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="39 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 3 cm and height 13 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="45/2 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 5 cm and height 9 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="65 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 5 cm and height 13 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="165 cm² | length times width">
+        <w:prompt>Find area of a rectangle 15 cm by 11 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="68 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 8,9 cm, height 8 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 cm² | base times perpendicular height">
+        <w:prompt>Find area of a parallelogram with base 6 cm and height 3 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 cm² | length times width">
+        <w:prompt>Find area of a rectangle 5 cm by 5 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="187/2 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 4,13 cm, height 11 cm. Find area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="72 cm² | half base times height">
+        <w:prompt>Find the area of a triangle with base 18 cm and height 8 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="117 cm² | half the sum of parallel bases times height">
+        <w:prompt>Trapezoid bases 13,13 cm, height 9 cm. Find area.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

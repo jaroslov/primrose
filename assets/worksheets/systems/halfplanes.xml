@@ -1,0 +1,159 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="halfplanes">
+  <w:title>Graph inequalities</w:title>
+  <w:gate competency="systems" level="halfplanes" after="eliminate" />
+  <s:student book="21754941" page="494" exercise="510" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Choose a solid or dashed boundary, then use a test point to determine the shaded side.</w:objective>
+    <w:probe>Compare two mobile plans with different starting fees and rates. When do they cost the same?</w:probe>
+    <w:item id="1" answer="Check both boundaries and the included side of each.">2a–b</w:item>
+    <w:item id="2" answer="Check strict versus inclusive lines and shading.">2c–d</w:item>
+    <w:item id="3" answer="Substitute the four proposed points into their inequalities.">Prepare 1</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="solid; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y≤2x+(-3). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="solid; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y≤3x+(2). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="dashed; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y&lt;-2x+(3). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="solid; shade above the line; strictness controls boundary.">
+        <w:prompt>Graph y≥1x+(-3). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="solid; shade above the line; strictness controls boundary.">
+        <w:prompt>Graph y≥-2x+(-2). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="solid; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y≤1x+(-2). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="dashed; shade above the line; strictness controls boundary.">
+        <w:prompt>Graph y&gt;-2x+(-3). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="9">
+      <w:item id="1" answer="dashed; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y&lt;1x+(-2). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="10">
+      <w:item id="1" answer="dashed; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y&lt;-1x+(1). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="11">
+      <w:item id="1" answer="solid; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y≤-1x+(3). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="12">
+      <w:item id="1" answer="dashed; shade above the line; strictness controls boundary.">
+        <w:prompt>Graph y&gt;1x+(-1). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="13">
+      <w:item id="1" answer="dashed; shade below the line; strictness controls boundary.">
+        <w:prompt>Graph y&lt;-1x+(3). Name boundary style and shaded side.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5" />
+      </w:item>
+      <w:item id="2" answer="Yes; 3&lt;5 and 3&lt;=4.">
+        <w:prompt>Does (2,1) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; 6 is not less than 5, so it is outside the overlap.">
+        <w:prompt>Does (4,2) satisfy x+y&lt;5 and 2x-y≤4?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

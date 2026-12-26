@@ -1,0 +1,251 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="properties">
+  <w:title>Properties of Exponential Graphs</w:title>
+  <w:gate competency="exponentials" level="properties" after="compare" />
+  <s:student book="21968586" page="376" />
+  <w:work kind="native">
+    <w:objective>For f(x)=3·3^x−3, state horizontal asymptote and y-intercept. y=-3; (0,0)</w:objective>
+    <w:probe>Identify the base and the quantities that change by a constant factor.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y=-1; (0,6) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=7·4^x−1, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="7" base="4" k="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-4; (0,-1) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=3·2^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="3" base="2" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=2; (0,6) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=4·2^x+2, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="4" base="2" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y=4; (0,6) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=2·3^x+4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="2" base="3" k="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-2; (0,1) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=3·4^x−2, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="3" base="4" k="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-4; (0,3) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=7·3^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="7" base="3" k="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y=-4; (0,4) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=8·2^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="8" base="2" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-3; (0,-1) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=2·2^x−3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="2" base="2" k="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-3; (0,0) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=3·3^x−3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="3" base="3" k="-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y=3; (0,11) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=8·3^x+3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="8" base="3" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-4; (0,2) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=6·2^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="6" base="2" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=1; (0,6) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=5·2^x+1, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="5" base="2" k="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y=2; (0,6) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=4·3^x+2, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="4" base="3" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=0; (0,6) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=6·4^x+0, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="6" base="4" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=5; (0,8) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=3·2^x+5, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="3" base="2" k="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y=-5; (0,-3) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=2·4^x−5, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="2" base="4" k="-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=3; (0,8) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=5·4^x+3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="5" base="4" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-4; (0,-3) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=1·3^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="1" base="3" k="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y=5; (0,11) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=6·2^x+5, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="6" base="2" k="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=3; (0,7) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=4·3^x+3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="4" base="3" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=0; (0,4) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=4·3^x+0, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="4" base="3" k="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y=-3; (0,5) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=8·3^x−3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="8" base="3" k="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=3; (0,5) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=2·4^x+3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="2" base="4" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=5; (0,6) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=1·3^x+5, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="1" base="3" k="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y=-4; (0,0) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=4·2^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="4" base="2" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-4; (0,2) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=6·2^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="6" base="2" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-2; (0,0) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=2·3^x−2, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="2" base="3" k="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y=-1; (0,0) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=1·2^x−1, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="1" base="2" k="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=-2; (0,-1) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=1·2^x−2, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="1" base="2" k="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=2; (0,7) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=5·3^x+2, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="5" base="3" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y=-2; (0,1) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=3·2^x−2, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="3" base="2" k="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=4; (0,7) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=3·2^x+4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="3" base="2" k="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-4; (0,-3) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=1·3^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="1" base="3" k="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y=-5; (0,-3) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=2·4^x−5, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="2" base="4" k="-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y=3; (0,7) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=4·2^x+3, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="4" base="2" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y=-4; (0,0) | vertical shift sets asymptote | evaluate at x=0">
+        <w:prompt>For f(x)=4·3^x−4, state horizontal asymptote and y-intercept.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -8 16">
+          <g:exponential id="0" a="4" base="3" k="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

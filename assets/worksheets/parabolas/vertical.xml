@@ -1,0 +1,158 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="vertical">
+  <w:title>Transform a parabola</w:title>
+  <w:gate competency="parabolas" level="vertical" after="features" />
+  <s:student book="21754939" page="232" exercise="248" />
+  <w:work kind="placeholder">
+    <w:objective>Apply the scale factor before translating the output. Track the vertex and a symmetric pair.</w:objective>
+    <w:probe>Sketch two parabolas with the same shape but different lowest points. How could their equations differ?</w:probe>
+    <w:item id="1" answer="Distinguish the effects of inside and outside changes.">Write</w:item>
+    <w:item id="2" answer="Describe the scaling and shift and give a correct point mapping.">1 rule</w:item>
+    <w:item id="3" answer="Check the vertex, opening and symmetric points.">1 graph</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Multiply outputs by 2 including its sign. Then shift by -1 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = 2x² − 1. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, 2y + (-1)). Image (2, 7).">
+        <w:prompt>Write the point mapping. Where does (2, 4) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -1). Check (±1, 1) and opening up.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Multiply outputs by -1 including its sign. Then shift by 1 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −x² + 1. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -1y + (1)). Image (1, 0).">
+        <w:prompt>Write the point mapping. Where does (1, 1) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, 1). Check (±1, 0) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Multiply outputs by -2 including its sign. Then shift by -2 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −2x² − 2. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -2y + (-2)). Image (3, -20).">
+        <w:prompt>Write the point mapping. Where does (3, 9) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -2). Check (±1, -4) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Multiply outputs by 2 including its sign. Then shift by -2 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = 2x² − 2. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, 2y + (-2)). Image (3, 16).">
+        <w:prompt>Write the point mapping. Where does (3, 9) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -2). Check (±1, 0) and opening up.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Multiply outputs by -2 including its sign. Then shift by -1 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −2x² − 1. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -2y + (-1)). Image (2, -9).">
+        <w:prompt>Write the point mapping. Where does (2, 4) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -1). Check (±1, -3) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="Multiply outputs by -1 including its sign. Then shift by -1 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −x² − 1. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -1y + (-1)). Image (2, -5).">
+        <w:prompt>Write the point mapping. Where does (2, 4) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -1). Check (±1, -2) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="Multiply outputs by -2 including its sign. Then shift by 2 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −2x² + 2. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -2y + (2)). Image (1, 0).">
+        <w:prompt>Write the point mapping. Where does (1, 1) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, 2). Check (±1, 0) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="Multiply outputs by 2 including its sign. Then shift by -2 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = 2x² − 2. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, 2y + (-2)). Image (2, 6).">
+        <w:prompt>Write the point mapping. Where does (2, 4) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -2). Check (±1, 0) and opening up.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Multiply outputs by -2 including its sign. Then shift by -2 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −2x² − 2. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -2y + (-2)). Image (1, -4).">
+        <w:prompt>Write the point mapping. Where does (1, 1) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -2). Check (±1, -4) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="Multiply outputs by 1 including its sign. Then shift by -1 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = x² − 1. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, 1y + (-1)). Image (2, 3).">
+        <w:prompt>Write the point mapping. Where does (2, 4) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, -1). Check (±1, 0) and opening up.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="Multiply outputs by -2 including its sign. Then shift by 1 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −2x² + 1. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -2y + (1)). Image (3, -17).">
+        <w:prompt>Write the point mapping. Where does (3, 9) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, 1). Check (±1, -1) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="Multiply outputs by -2 including its sign. Then shift by 1 vertically.">
+        <w:prompt>Compare f(x) = x² with g(x) = −2x² + 1. Describe the changes in order.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x,y) → (x, -2y + (1)). Image (2, -7).">
+        <w:prompt>Write the point mapping. Where does (2, 4) on f land on g?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0, 1). Check (±1, -1) and opening down.">
+        <w:prompt>Draw g. Label its vertex and two points equally far from the axis.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

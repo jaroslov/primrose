@@ -1,0 +1,159 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="vertexform">
+  <w:title>Solve in vertex form</w:title>
+  <w:gate competency="quadratics" level="vertexform" after="solutions" />
+  <s:student book="21754939" page="372" exercise="382" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Locate the axis of symmetry and measure the distance from it to each real zero.</w:objective>
+    <w:probe>Sketch a parabola above the horizontal axis. How could moving it down change its number of zeros?</w:probe>
+    <w:item id="1" answer="Describe the three possible counts of real zeros.">Write</w:item>
+    <w:item id="2" answer="Check graphs, axes and zeros for the first three expressions.">1a–c</w:item>
+    <w:item id="3" answer="Check the shifted vertices and repeated or paired roots.">1d–f</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Vertex (-3, −1). Opens up about x = -3.">
+        <w:prompt>Sketch y = (x + 3)² − 1. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = -3 ± 1, giving -4 and -2. Both distances are 1.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 1 gives a tangent at x = -3. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Vertex (-3, −9). Opens up about x = -3.">
+        <w:prompt>Sketch y = (x + 3)² − 9. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = -3 ± 3, giving -6 and 0. Both distances are 3.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 9 gives a tangent at x = -3. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Vertex (-1, −4). Opens up about x = -1.">
+        <w:prompt>Sketch y = (x + 1)² − 4. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = -1 ± 2, giving -3 and 1. Both distances are 2.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 4 gives a tangent at x = -1. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Vertex (2, −4). Opens up about x = 2.">
+        <w:prompt>Sketch y = (x − 2)² − 4. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = 2 ± 2, giving 0 and 4. Both distances are 2.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 4 gives a tangent at x = 2. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Vertex (3, −1). Opens up about x = 3.">
+        <w:prompt>Sketch y = (x − 3)² − 1. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = 3 ± 1, giving 2 and 4. Both distances are 1.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 1 gives a tangent at x = 3. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Vertex (1, −4). Opens up about x = 1.">
+        <w:prompt>Sketch y = (x − 1)² − 4. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = 1 ± 2, giving -1 and 3. Both distances are 2.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 4 gives a tangent at x = 1. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Vertex (-3, −4). Opens up about x = -3.">
+        <w:prompt>Sketch y = (x + 3)² − 4. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = -3 ± 2, giving -5 and -1. Both distances are 2.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 4 gives a tangent at x = -3. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Vertex (1, −1). Opens up about x = 1.">
+        <w:prompt>Sketch y = (x − 1)² − 1. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = 1 ± 1, giving 0 and 2. Both distances are 1.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 1 gives a tangent at x = 1. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Vertex (-1, −1). Opens up about x = -1.">
+        <w:prompt>Sketch y = (x + 1)² − 1. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = -1 ± 1, giving -2 and 0. Both distances are 1.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 1 gives a tangent at x = -1. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="15">
+      <w:item id="1" answer="Vertex (2, −1). Opens up about x = 2.">
+        <w:prompt>Sketch y = (x − 2)² − 1. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = 2 ± 1, giving 1 and 3. Both distances are 1.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 1 gives a tangent at x = 2. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="17">
+      <w:item id="1" answer="Vertex (-2, −4). Opens up about x = -2.">
+        <w:prompt>Sketch y = (x + 2)² − 4. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = -2 ± 2, giving -4 and 0. Both distances are 2.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 4 gives a tangent at x = -2. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="18">
+      <w:item id="1" answer="Vertex (-2, −1). Opens up about x = -2.">
+        <w:prompt>Sketch y = (x + 2)² − 1. Mark the vertex and symmetry axis.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -10 4" />
+      </w:item>
+      <w:item id="2" answer="x = -2 ± 1, giving -3 and -1. Both distances are 1.">
+        <w:prompt>Solve for both zeros. How far is each from the axis?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up 1 gives a tangent at x = -2. Farther up gives no real roots.">
+        <w:prompt>How far must this graph move up to have one real zero? What if it moves farther?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

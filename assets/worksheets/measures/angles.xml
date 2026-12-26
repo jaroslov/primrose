@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="angles">
+  <w:title>Triangle Sum Theorem</w:title>
+  <w:gate competency="measures" level="angles" after="sides" />
+  <s:student book="21754627" page="152" />
+  <w:work kind="native">
+    <w:objective>A triangle has angles 59° and 62°. Find the third angle. 59°</w:objective>
+    <w:probe>Which lengths are perpendicular? Label the units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="11° | interior angles total 180°">
+        <w:prompt>A triangle has angles 71° and 98°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7° | interior angles total 180°">
+        <w:prompt>A triangle has angles 75° and 98°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="95° | interior angles total 180°">
+        <w:prompt>A triangle has angles 35° and 50°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="83° | interior angles total 180°">
+        <w:prompt>A triangle has angles 37° and 60°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30° | interior angles total 180°">
+        <w:prompt>A triangle has angles 117° and 33°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="26° | interior angles total 180°">
+        <w:prompt>A triangle has angles 119° and 35°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="34° | interior angles total 180°">
+        <w:prompt>A triangle has angles 119° and 27°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="67° | interior angles total 180°">
+        <w:prompt>A triangle has angles 61° and 52°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="55° | interior angles total 180°">
+        <w:prompt>A triangle has angles 92° and 33°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="125° | interior angles total 180°">
+        <w:prompt>A triangle has angles 30° and 25°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19° | interior angles total 180°">
+        <w:prompt>A triangle has angles 111° and 50°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25° | interior angles total 180°">
+        <w:prompt>A triangle has angles 93° and 62°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="49° | interior angles total 180°">
+        <w:prompt>A triangle has angles 32° and 99°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4° | interior angles total 180°">
+        <w:prompt>A triangle has angles 84° and 92°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24° | interior angles total 180°">
+        <w:prompt>A triangle has angles 94° and 62°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="3° | interior angles total 180°">
+        <w:prompt>A triangle has angles 95° and 82°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9° | interior angles total 180°">
+        <w:prompt>A triangle has angles 120° and 51°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45° | interior angles total 180°">
+        <w:prompt>A triangle has angles 57° and 78°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="53° | interior angles total 180°">
+        <w:prompt>A triangle has angles 61° and 66°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24° | interior angles total 180°">
+        <w:prompt>A triangle has angles 113° and 43°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="68° | interior angles total 180°">
+        <w:prompt>A triangle has angles 30° and 82°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="10° | interior angles total 180°">
+        <w:prompt>A triangle has angles 57° and 113°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24° | interior angles total 180°">
+        <w:prompt>A triangle has angles 92° and 64°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5° | interior angles total 180°">
+        <w:prompt>A triangle has angles 47° and 128°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="58° | interior angles total 180°">
+        <w:prompt>A triangle has angles 80° and 42°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5° | interior angles total 180°">
+        <w:prompt>A triangle has angles 76° and 99°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="33° | interior angles total 180°">
+        <w:prompt>A triangle has angles 82° and 65°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="69° | interior angles total 180°">
+        <w:prompt>A triangle has angles 63° and 48°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5° | interior angles total 180°">
+        <w:prompt>A triangle has angles 30° and 145°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="51° | interior angles total 180°">
+        <w:prompt>A triangle has angles 88° and 41°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="61° | interior angles total 180°">
+        <w:prompt>A triangle has angles 34° and 85°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="110° | interior angles total 180°">
+        <w:prompt>A triangle has angles 36° and 34°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16° | interior angles total 180°">
+        <w:prompt>A triangle has angles 116° and 48°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="53° | interior angles total 180°">
+        <w:prompt>A triangle has angles 47° and 80°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="56° | interior angles total 180°">
+        <w:prompt>A triangle has angles 75° and 49°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="101° | interior angles total 180°">
+        <w:prompt>A triangle has angles 40° and 39°. Find the third angle.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

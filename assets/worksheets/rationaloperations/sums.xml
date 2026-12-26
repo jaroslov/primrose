@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sums">
+  <w:title>Adding and Subtracting Rational Numbers</w:title>
+  <w:gate competency="rationaloperations" level="sums" entry="yes" />
+  <s:student book="21754730" page="370" />
+  <w:work kind="native">
+    <w:objective>Compute (6/2)+(12/2). 9.</w:objective>
+    <w:probe>Use parentheses when substituting negative numbers.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="6. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (0/2)+(12/2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-4. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (0/2)−(12/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (0)+(12)−(1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-1. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (-8/2)+(6/2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-6. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (-8/2)−(6/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-14. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (-8)+(6)−(12).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="-21/4. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (-11/4)+(-10/4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-13/6. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (-11/2)−(-10/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-11. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (-11)+(-10)−(-10).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="1/3. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (-5/3)+(6/3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-9/2. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (-5/2)−(6/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-4. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (-5)+(6)−(5).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-1. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (-5/8)+(-3/8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-3/2. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (-5/2)−(-3/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (-5)+(-3)−(-9).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="3/4. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (7/4)+(-4/4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29/6. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (7/2)−(-4/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-8. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (7)+(-4)−(11).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-1. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (6/4)+(-10/4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19/3. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (6/2)−(-10/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-7. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (6)+(-10)−(3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-5/4. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (-2/8)+(-8/8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/3. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (-2/2)−(-8/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-10. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (-2)+(-8)−(0).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-2. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (-5/3)+(-1/3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-13/6. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (-5/2)−(-1/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-6. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (-5)+(-1)−(0).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="9/4. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (2/4)+(7/4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-4/3. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (2/2)−(7/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (2)+(7)−(-1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-1. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (6/5)+(-11/5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20/3. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (6/2)−(-11/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-6. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (6)+(-11)−(1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="7/5. | Combines signed values. | Keeps sign correct.">
+        <w:prompt>Compute (2/5)+(5/5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2/3. | Subtracts signed number. | Uses opposite correctly.">
+        <w:prompt>Compute (2/2)−(5/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-5. | Groups signed terms. | Evaluates in order.">
+        <w:prompt>Compute (2)+(5)−(12).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

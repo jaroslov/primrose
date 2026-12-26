@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="volume">
+  <w:title>Volume of Prisms and Pyramids</w:title>
+  <w:gate competency="prisms" level="volume" after="surface" />
+  <s:student book="21754729" page="434" />
+  <w:work kind="native">
+    <w:objective>A prism has base area 66 and height 2. Find volume. 132 cubic units.</w:objective>
+    <w:probe>Which faces are exposed? Distinguish square and cubic units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="128 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 64 and height 2. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="128/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 64 and height 2. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 128 has base area 64. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="132 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 44 and height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="132/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 44 and height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 132 has base area 44. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="18 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 6 and height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 6 and height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 18 has base area 6. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="550 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 55 and height 10. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="550/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 55 and height 10. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 550 has base area 55. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="90 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 30 and height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 30 and height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 90 has base area 30. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="858 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 66 and height 13. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="858/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 66 and height 13. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 858 has base area 66. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="297 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 33 and height 9. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="297/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 33 and height 9. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 297 has base area 33. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="224 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 28 and height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="224/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 28 and height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 224 has base area 28. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="280 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 35 and height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="280/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 35 and height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 280 has base area 35. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="693 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 99 and height 7. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="693/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 99 and height 7. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 693 has base area 99. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="176 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 22 and height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="176/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 22 and height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 176 has base area 22. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="810 cubic units. | Uses V=Bh. | Multiplies base by height.">
+        <w:prompt>A prism has base area 90 and height 9. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="810/3 cubic units. | Uses V=Bh/3. | Applies one-third.">
+        <w:prompt>A pyramid has base area 90 and height 9. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 units. | Divides volume by base area. | Includes length units.">
+        <w:prompt>A prism with volume 810 has base area 90. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

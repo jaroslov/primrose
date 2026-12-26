@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="estimate">
+  <w:title>Using Estimation and Benchmark Percents</w:title>
+  <w:gate competency="percents" level="estimate" after="equivalent" />
+  <s:student book="21754627" page="390" />
+  <w:work kind="native">
+    <w:objective>Estimate 75% of 100 using a benchmark percent. 75</w:objective>
+    <w:probe>Identify the quantity that represents 100%.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="20 | 25% is a familiar fraction of 80">
+        <w:prompt>Estimate 25% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75 | 75% is a familiar fraction of 100">
+        <w:prompt>Estimate 75% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | 25% is a familiar fraction of 60">
+        <w:prompt>Estimate 25% of 60 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="150 | 75% is a familiar fraction of 200">
+        <w:prompt>Estimate 75% of 200 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | 50% is a familiar fraction of 80">
+        <w:prompt>Estimate 50% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100 | 50% is a familiar fraction of 200">
+        <w:prompt>Estimate 50% of 200 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="10 | 10% is a familiar fraction of 100">
+        <w:prompt>Estimate 10% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | 10% is a familiar fraction of 80">
+        <w:prompt>Estimate 10% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | 25% is a familiar fraction of 80">
+        <w:prompt>Estimate 25% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="8 | 10% is a familiar fraction of 80">
+        <w:prompt>Estimate 10% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | 50% is a familiar fraction of 40">
+        <w:prompt>Estimate 50% of 40 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 | 25% is a familiar fraction of 100">
+        <w:prompt>Estimate 25% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="40 | 50% is a familiar fraction of 80">
+        <w:prompt>Estimate 50% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45 | 75% is a familiar fraction of 60">
+        <w:prompt>Estimate 75% of 60 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50 | 50% is a familiar fraction of 100">
+        <w:prompt>Estimate 50% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="20 | 50% is a familiar fraction of 40">
+        <w:prompt>Estimate 50% of 40 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | 10% is a familiar fraction of 40">
+        <w:prompt>Estimate 10% of 40 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | 25% is a familiar fraction of 80">
+        <w:prompt>Estimate 25% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="6 | 10% is a familiar fraction of 60">
+        <w:prompt>Estimate 10% of 60 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | 10% is a familiar fraction of 80">
+        <w:prompt>Estimate 10% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | 25% is a familiar fraction of 60">
+        <w:prompt>Estimate 25% of 60 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="25 | 25% is a familiar fraction of 100">
+        <w:prompt>Estimate 25% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75 | 75% is a familiar fraction of 100">
+        <w:prompt>Estimate 75% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | 25% is a familiar fraction of 40">
+        <w:prompt>Estimate 25% of 40 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="75 | 75% is a familiar fraction of 100">
+        <w:prompt>Estimate 75% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50 | 25% is a familiar fraction of 200">
+        <w:prompt>Estimate 25% of 200 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45 | 75% is a familiar fraction of 60">
+        <w:prompt>Estimate 75% of 60 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="8 | 10% is a familiar fraction of 80">
+        <w:prompt>Estimate 10% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | 50% is a familiar fraction of 80">
+        <w:prompt>Estimate 50% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60 | 75% is a familiar fraction of 80">
+        <w:prompt>Estimate 75% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="50 | 50% is a familiar fraction of 100">
+        <w:prompt>Estimate 50% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60 | 75% is a familiar fraction of 80">
+        <w:prompt>Estimate 75% of 80 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 | 10% is a familiar fraction of 40">
+        <w:prompt>Estimate 10% of 40 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="30 | 75% is a familiar fraction of 40">
+        <w:prompt>Estimate 75% of 40 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 | 25% is a familiar fraction of 40">
+        <w:prompt>Estimate 25% of 40 using a benchmark percent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 | 25% is a familiar fraction of 100">
+        <w:prompt>Estimate 25% of 100 using a benchmark percent.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

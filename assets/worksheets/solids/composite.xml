@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="composite">
+  <w:title>Composite solids</w:title>
+  <w:gate competency="solids" level="composite" after="spheres" />
+  <s:student book="21754882" page="590" exercise="604" />
+  <w:work kind="placeholder">
+    <w:objective>Break the solid into familiar parts and account for removed volume or shared faces.</w:objective>
+    <w:probe>Trace a can’s circular base. Which dimensions determine the area of its label?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Break the solid into familiar parts and account for removed volume or shared faces.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="64π(9+5/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=8, h=9) plus a cone (r=8, h=5). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25π(10−8/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 5, height 10, has a cone removed; its radius is 5, height 8. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="16π(5+3/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=4, h=5) plus a cone (r=4, h=3). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π(8−5/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 3, height 8, has a cone removed; its radius is 3, height 5. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="4π(3+2/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=2, h=3) plus a cone (r=2, h=2). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π(4−3/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 3, height 4, has a cone removed; its radius is 3, height 3. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="25π(6+4/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=5, h=6) plus a cone (r=5, h=4). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π(8−5/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 3, height 8, has a cone removed; its radius is 3, height 5. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="25π(6+4/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=5, h=6) plus a cone (r=5, h=4). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36π(7−4/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 6, height 7, has a cone removed; its radius is 6, height 4. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="9π(8+5/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=3, h=8) plus a cone (r=3, h=5). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36π(7−4/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 6, height 7, has a cone removed; its radius is 6, height 4. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="9π(8+5/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=3, h=8) plus a cone (r=3, h=5). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π(4−3/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 3, height 4, has a cone removed; its radius is 3, height 3. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="49π(8+6/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=7, h=8) plus a cone (r=7, h=6). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16π(5−3/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 4, height 5, has a cone removed; its radius is 4, height 3. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="25π(6+4/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=5, h=6) plus a cone (r=5, h=4). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="49π(8−6/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 7, height 8, has a cone removed; its radius is 7, height 6. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="81π(10+7/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=9, h=10) plus a cone (r=9, h=7). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π(8−5/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 3, height 8, has a cone removed; its radius is 3, height 5. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="9π(8+5/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=3, h=8) plus a cone (r=3, h=5). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4π(3−2/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 2, height 3, has a cone removed; its radius is 2, height 2. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="81π(10+7/3) cubic units. | Adds component volumes. | Uses cone one-third factor.">
+        <w:prompt>A solid is a cylinder (r=9, h=10) plus a cone (r=9, h=7). Find total volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4π(7−6/3) cubic units. | Subtracts removed cone. | Checks cone height fits.">
+        <w:prompt>A cylinder of radius 2, height 7, has a cone removed; its radius is 2, height 6. Find remaining volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only exposed faces count. | Excludes internal face. | Counts outside surface only.">
+        <w:prompt>Two solids share a face. Should the internal shared face count in outside surface area?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="circlegeometry" version="1" kind="placeholder" level="Geometry" title="Circle geometry" tranche="Geometry-m4t1">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Circle geometry.</c:completion>
+    <c:teacher>Locate the center and mark the known radii and angles.</c:teacher>
+    <c:parent>Circle geometry</c:parent>
+    <c:goal>Practice circle geometry.</c:goal>
+    <c:activity>Locate the center and mark the known radii and angles.</c:activity>
+    <c:hint>Locate the center and mark the known radii and angles.</c:hint>
+  </c:guidance>
+</c:curriculum>

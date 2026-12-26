@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="quotients">
+  <w:title>Quotients of Integers</w:title>
+  <w:gate competency="rationaloperations" level="quotients" after="sums" />
+  <s:student book="21754730" page="382" />
+  <w:work kind="native">
+    <w:objective>Compute -72÷(12). -6.</w:objective>
+    <w:probe>Use parentheses when substituting negative numbers.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="12. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute -72÷(-6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-12. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (72)/(-6) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-36/5° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes -72° over 10 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="10. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute -60÷(-6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-10. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (60)/(-6) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-20° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes -60° over 3 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="-8/3. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute 24÷(-9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/3. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (-24)/(-9) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24/13° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes 24° over 13 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="12. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute -48÷(-4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-12. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (48)/(-4) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-48/11° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes -48° over 11 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="24. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute 96÷(4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-24. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (-96)/(4) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="32/3° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes 96° over 9 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="2. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute 24÷(12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (-24)/(12) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24/13° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes 24° over 13 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="2. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute -24÷(-12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (24)/(-12) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-12° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes -24° over 2 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-7. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute 84÷(-12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (-84)/(-12) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="28° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes 84° over 3 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="6. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute -48÷(-8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-6. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (48)/(-8) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-48/13° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes -48° over 13 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="8/3. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute -24÷(-9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-8/3. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (24)/(-9) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-6° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes -24° over 4 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="16/3. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute 48÷(9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-16/3. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (-48)/(9) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes 48° over 2 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="8. | Divides magnitudes. | Uses sign rule.">
+        <w:prompt>Compute 48÷(6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-8. | Determines quotient sign. | Simplifies magnitude.">
+        <w:prompt>Compute (-48)/(6) as a signed quotient.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24/5° per step. | Divides total change. | Includes sign and units.">
+        <w:prompt>A temperature changes 48° over 10 equal steps. Find change per step.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

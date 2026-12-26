@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="numeric">
+  <w:title>Evaluating Numeric Expressions</w:title>
+  <w:gate competency="expressions" level="numeric" entry="yes" />
+  <s:student book="21754626" page="40" />
+  <w:work kind="native">
+    <w:objective>Evaluate 8+9×3. 35</w:objective>
+    <w:probe>Which terms can you combine?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="28 | multiply before adding">
+        <w:prompt>Evaluate 8+5×4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45 | multiply before adding">
+        <w:prompt>Evaluate 9+6×6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23 | multiply before adding">
+        <w:prompt>Evaluate 3+4×5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="41 | multiply before adding">
+        <w:prompt>Evaluate 9+8×4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17 | multiply before adding">
+        <w:prompt>Evaluate 2+5×3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="28 | multiply before adding">
+        <w:prompt>Evaluate 3+5×5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="53 | multiply before adding">
+        <w:prompt>Evaluate 5+8×6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="43 | multiply before adding">
+        <w:prompt>Evaluate 3+5×8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30 | multiply before adding">
+        <w:prompt>Evaluate 2+4×7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="44 | multiply before adding">
+        <w:prompt>Evaluate 2+7×6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22 | multiply before adding">
+        <w:prompt>Evaluate 8+7×2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="63 | multiply before adding">
+        <w:prompt>Evaluate 7+8×7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="39 | multiply before adding">
+        <w:prompt>Evaluate 3+9×4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="26 | multiply before adding">
+        <w:prompt>Evaluate 2+6×4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24 | multiply before adding">
+        <w:prompt>Evaluate 8+8×2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="15 | multiply before adding">
+        <w:prompt>Evaluate 9+2×3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="33 | multiply before adding">
+        <w:prompt>Evaluate 3+6×5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="27 | multiply before adding">
+        <w:prompt>Evaluate 9+2×9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="26 | multiply before adding">
+        <w:prompt>Evaluate 8+3×6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="81 | multiply before adding">
+        <w:prompt>Evaluate 9+8×9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="69 | multiply before adding">
+        <w:prompt>Evaluate 6+9×7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="26 | multiply before adding">
+        <w:prompt>Evaluate 2+4×6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29 | multiply before adding">
+        <w:prompt>Evaluate 8+7×3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60 | multiply before adding">
+        <w:prompt>Evaluate 4+8×7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="38 | multiply before adding">
+        <w:prompt>Evaluate 6+8×4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="70 | multiply before adding">
+        <w:prompt>Evaluate 6+8×8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="27 | multiply before adding">
+        <w:prompt>Evaluate 3+4×6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="34 | multiply before adding">
+        <w:prompt>Evaluate 7+9×3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="44 | multiply before adding">
+        <w:prompt>Evaluate 2+6×7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35 | multiply before adding">
+        <w:prompt>Evaluate 3+4×8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="56 | multiply before adding">
+        <w:prompt>Evaluate 8+6×8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="63 | multiply before adding">
+        <w:prompt>Evaluate 7+8×7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40 | multiply before adding">
+        <w:prompt>Evaluate 5+5×7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="26 | multiply before adding">
+        <w:prompt>Evaluate 2+6×4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="38 | multiply before adding">
+        <w:prompt>Evaluate 6+4×8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21 | multiply before adding">
+        <w:prompt>Evaluate 6+3×5.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

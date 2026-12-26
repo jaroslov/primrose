@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="circles">
+  <w:title>Angle Relationships Inside and Outside Circles</w:title>
+  <w:gate competency="proofs" level="circles" after="logic" />
+  <s:student book="21970038" page="660" exercise="690" />
+  <w:work kind="placeholder">
+    <w:objective>Start with the givens and justify each conclusion.</w:objective>
+    <w:probe>Explain your approach to angle relationships inside and outside circles.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–c</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1d–f</w:item>
+  </w:work>
+</w:worksheet>

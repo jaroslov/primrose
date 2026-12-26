@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="properties">
+  <w:title>Using Number Properties to Interpret Expressions with Signed Numbers</w:title>
+  <w:gate competency="rationaloperations" level="properties" after="simplify" />
+  <s:student book="21754730" page="406" />
+  <w:work kind="native">
+    <w:objective>Simplify −2(6−12). Which property changes both signs? 12; distributive property.</w:objective>
+    <w:probe>Use parentheses when substituting negative numbers.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="24; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(0−12). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−0. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+0) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="28; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(-8−6). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−24. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+8) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(-11+10). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−33. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+11) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="22; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(-5−6). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−15. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+5) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="4; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(-5+3). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−15. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+5) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="-22; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(7+4). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−21. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+7) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-32; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(6+10). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−18. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+6) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-12; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(-2+8). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−6. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+2) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="8; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(-5+1). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−15. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+5) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="10; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(2−7). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−6. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+2) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-34; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(6+11). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−18. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+6) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="6; distributive property. | Names distributive property. | Distributes to both terms.">
+        <w:prompt>Simplify −2(2−5). Which property changes both signs?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x−6. | Distributes −3. | Combines x terms.">
+        <w:prompt>Rewrite 4x−3(x+2) without parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; distributive property of −1. | Applies −1 to both terms. | Names distribution.">
+        <w:prompt>Is −(a+b)=−a−b? State the property used.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

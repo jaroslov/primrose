@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="inverse" version="1" kind="placeholder" level="Grade 6" title="Equations and inequalities" tranche="6-m4t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Equations and inequalities.</c:completion>
+    <c:teacher>What operation preserves the relationship?</c:teacher>
+    <c:parent>Equations and inequalities</c:parent>
+    <c:goal>Practice equations and inequalities.</c:goal>
+    <c:activity>What operation preserves the relationship?</c:activity>
+    <c:hint>What operation preserves the relationship?</c:hint>
+  </c:guidance>
+</c:curriculum>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="verify">
+  <w:title>Verifying Equivalent Expressions</w:title>
+  <w:gate competency="expressions" level="verify" after="equivalent" />
+  <s:student book="21754626" page="106" />
+  <w:work kind="native">
+    <w:objective>At x=4, compare 1(x+2) and 1x+2. equal</w:objective>
+    <w:probe>Which terms can you combine?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="second is greater | values are 6 and 7">
+        <w:prompt>At x=1, compare 2(x+2) and 2x+5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="equal | values are 27 and 27">
+        <w:prompt>At x=7, compare 3(x+2) and 3x+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 24 and 24">
+        <w:prompt>At x=2, compare 6(x+2) and 6x+12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="equal | values are 20 and 20">
+        <w:prompt>At x=2, compare 5(x+2) and 5x+10.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | values are 20 and 21">
+        <w:prompt>At x=8, compare 2(x+2) and 2x+5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 42 and 42">
+        <w:prompt>At x=5, compare 6(x+2) and 6x+12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="equal | values are 60 and 60">
+        <w:prompt>At x=8, compare 6(x+2) and 6x+12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="equal | values are 5 and 5">
+        <w:prompt>At x=3, compare 1(x+2) and 1x+2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 6 and 6">
+        <w:prompt>At x=4, compare 1(x+2) and 1x+2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="second is greater | values are 9 and 10">
+        <w:prompt>At x=7, compare 1(x+2) and 1x+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="equal | values are 28 and 28">
+        <w:prompt>At x=5, compare 4(x+2) and 4x+8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | values are 30 and 31">
+        <w:prompt>At x=8, compare 3(x+2) and 3x+7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="equal | values are 10 and 10">
+        <w:prompt>At x=8, compare 1(x+2) and 1x+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | values are 30 and 31">
+        <w:prompt>At x=3, compare 6(x+2) and 6x+13.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | values are 24 and 25">
+        <w:prompt>At x=4, compare 4(x+2) and 4x+9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="second is greater | values are 12 and 13">
+        <w:prompt>At x=1, compare 4(x+2) and 4x+9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | values are 28 and 29">
+        <w:prompt>At x=5, compare 4(x+2) and 4x+9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 27 and 27">
+        <w:prompt>At x=7, compare 3(x+2) and 3x+6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="second is greater | values are 10 and 11">
+        <w:prompt>At x=8, compare 1(x+2) and 1x+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | values are 24 and 25">
+        <w:prompt>At x=2, compare 6(x+2) and 6x+13.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | values are 24 and 25">
+        <w:prompt>At x=4, compare 4(x+2) and 4x+9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="equal | values are 3 and 3">
+        <w:prompt>At x=1, compare 1(x+2) and 1x+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="equal | values are 6 and 6">
+        <w:prompt>At x=1, compare 2(x+2) and 2x+4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 15 and 15">
+        <w:prompt>At x=1, compare 5(x+2) and 5x+10.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="second is greater | values are 3 and 4">
+        <w:prompt>At x=1, compare 1(x+2) and 1x+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | values are 10 and 11">
+        <w:prompt>At x=3, compare 2(x+2) and 2x+5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 21 and 21">
+        <w:prompt>At x=5, compare 3(x+2) and 3x+6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="equal | values are 28 and 28">
+        <w:prompt>At x=5, compare 4(x+2) and 4x+8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="equal | values are 7 and 7">
+        <w:prompt>At x=5, compare 1(x+2) and 1x+2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 24 and 24">
+        <w:prompt>At x=2, compare 6(x+2) and 6x+12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="second is greater | values are 32 and 33">
+        <w:prompt>At x=6, compare 4(x+2) and 4x+9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | values are 9 and 10">
+        <w:prompt>At x=1, compare 3(x+2) and 3x+7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 8 and 8">
+        <w:prompt>At x=2, compare 2(x+2) and 2x+4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="equal | values are 16 and 16">
+        <w:prompt>At x=2, compare 4(x+2) and 4x+8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | values are 8 and 9">
+        <w:prompt>At x=2, compare 2(x+2) and 2x+5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="equal | values are 48 and 48">
+        <w:prompt>At x=6, compare 6(x+2) and 6x+12.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

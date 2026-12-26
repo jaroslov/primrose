@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="shifts">
+  <w:title>Transformations Logarithmic Functions</w:title>
+  <w:gate competency="exponentials" level="shifts" after="logs" />
+  <s:student book="21968586" page="464" />
+  <w:work kind="native">
+    <w:objective>For y=log_4(x−1)−5, state domain and vertical asymptote. x&gt;1; x=1</w:objective>
+    <w:probe>Identify the base and the quantities that change by a constant factor.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x&gt;4; x=4 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−4)+3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;4; x=4 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−4)+2, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−5)−2, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x&gt;3; x=3 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−3)+2, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;2; x=2 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−2)+3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−5)−5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−6)−2, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−6)+1, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−6)−5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x&gt;3; x=3 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−3)+3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−6)−3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−5)−2, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−6)−3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;4; x=4 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−4)+1, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;1; x=1 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−1)+0, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x&gt;1; x=1 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−1)+5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−5)−5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;2; x=2 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−2)+0, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x&gt;1; x=1 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−1)+0, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;2; x=2 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−2)−1, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−5)+3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x&gt;2; x=2 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−2)−3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−5)+0, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;2; x=2 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−2)+1, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−5)+5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−6)−2, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−5)−5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−5)+5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;2; x=2 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−2)−1, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;4; x=4 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−4)+5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x&gt;5; x=5 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−5)+5, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−6)+4, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_3(x−6)+1, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−6)−3, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;6; x=6 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_4(x−6)+0, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;2; x=2 | log input must be positive | shift sets vertical asymptote">
+        <w:prompt>For y=log_2(x−2)−2, state domain and vertical asymptote.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

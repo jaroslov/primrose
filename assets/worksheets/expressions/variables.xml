@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="variables">
+  <w:title>Introduction to Algebraic Expressions</w:title>
+  <w:gate competency="expressions" level="variables" after="numeric" />
+  <s:student book="21754626" page="62" />
+  <w:work kind="native">
+    <w:objective>Evaluate 3x+3 when x=8. 27</w:objective>
+    <w:probe>Which terms can you combine?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="33 | replace x with its value">
+        <w:prompt>Evaluate 3x+9 when x=8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 | replace x with its value">
+        <w:prompt>Evaluate 3x+3 when x=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="17 | replace x with its value">
+        <w:prompt>Evaluate 3x+8 when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="33 | replace x with its value">
+        <w:prompt>Evaluate 3x+9 when x=8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="33 | replace x with its value">
+        <w:prompt>Evaluate 3x+6 when x=9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="23 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29 | replace x with its value">
+        <w:prompt>Evaluate 3x+8 when x=7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="31 | replace x with its value">
+        <w:prompt>Evaluate 3x+7 when x=8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="23 | replace x with its value">
+        <w:prompt>Evaluate 3x+8 when x=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="27 | replace x with its value">
+        <w:prompt>Evaluate 3x+9 when x=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | replace x with its value">
+        <w:prompt>Evaluate 3x+3 when x=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="18 | replace x with its value">
+        <w:prompt>Evaluate 3x+3 when x=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 | replace x with its value">
+        <w:prompt>Evaluate 3x+6 when x=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23 | replace x with its value">
+        <w:prompt>Evaluate 3x+8 when x=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="11 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28 | replace x with its value">
+        <w:prompt>Evaluate 3x+4 when x=8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="29 | replace x with its value">
+        <w:prompt>Evaluate 3x+5 when x=8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="14 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29 | replace x with its value">
+        <w:prompt>Evaluate 3x+8 when x=7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="28 | replace x with its value">
+        <w:prompt>Evaluate 3x+4 when x=8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="30 | replace x with its value">
+        <w:prompt>Evaluate 3x+3 when x=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="32 | replace x with its value">
+        <w:prompt>Evaluate 3x+8 when x=8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="34 | replace x with its value">
+        <w:prompt>Evaluate 3x+7 when x=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | replace x with its value">
+        <w:prompt>Evaluate 3x+3 when x=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="12 | replace x with its value">
+        <w:prompt>Evaluate 3x+3 when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | replace x with its value">
+        <w:prompt>Evaluate 3x+4 when x=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 | replace x with its value">
+        <w:prompt>Evaluate 3x+9 when x=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="20 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 | replace x with its value">
+        <w:prompt>Evaluate 3x+6 when x=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | replace x with its value">
+        <w:prompt>Evaluate 3x+6 when x=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="11 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17 | replace x with its value">
+        <w:prompt>Evaluate 3x+2 when x=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="33 | replace x with its value">
+        <w:prompt>Evaluate 3x+6 when x=9.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

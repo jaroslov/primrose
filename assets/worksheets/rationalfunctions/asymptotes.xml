@@ -1,0 +1,179 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="asymptotes">
+  <w:title>Exploring Asymptotes</w:title>
+  <w:gate competency="rationalfunctions" level="asymptotes" after="transformations" />
+  <s:student book="21968586" page="88" />
+  <w:work kind="native">
+    <w:objective>For f(x)=1/(x−(-4))+(0), state both asymptotes. x=-4, y=0</w:objective>
+    <w:probe>Record excluded inputs before simplifying.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=4, y=1 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(4))+(1), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-3, y=-6 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-3))+(-6), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=-5, y=-2 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-5))+(-2), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=-5, y=0 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-5))+(0), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-3, y=-1 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-3))+(-1), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=4, y=3 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(4))+(3), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=6, y=-8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(6))+(-8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-5, y=-6 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-5))+(-6), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=-7, y=-4 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-7))+(-4), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=6, y=1 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(6))+(1), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=3, y=-2 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(3))+(-2), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=-5, y=0 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-5))+(0), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=-2, y=2 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-2))+(2), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=7, y=2 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(7))+(2), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=3, y=-4 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(3))+(-4), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=-6, y=8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-6))+(8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-7, y=0 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-7))+(0), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=-8, y=6 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-8))+(6), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=3, y=-6 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(3))+(-6), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-2, y=4 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-2))+(4), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=8, y=-1 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(8))+(-1), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=7, y=7 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(7))+(7), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-3, y=8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-3))+(8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=8, y=-5 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(8))+(-5), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=8, y=-2 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(8))+(-2), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-5, y=-6 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-5))+(-6), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=2, y=-8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(2))+(-8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=8, y=-8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(8))+(-8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-6, y=1 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-6))+(1), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=-7, y=-8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-7))+(-8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=-3, y=-8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-3))+(-8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-2, y=-3 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-2))+(-3), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=-2, y=-8 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-2))+(-8), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=-6, y=-7 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-6))+(-7), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="2" answer="x=-1, y=-6 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(-1))+(-6), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+      <w:item id="3" answer="x=8, y=-1 | vertical asymptote makes denominator zero | horizontal asymptote is vertical shift">
+        <w:prompt>For f(x)=1/(x−(8))+(-1), state both asymptotes.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="blank grid" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="eliminate">
+  <w:title>Eliminate a variable</w:title>
+  <w:gate competency="systems" level="eliminate" after="substitution" />
+  <s:student book="21754941" page="478" exercise="490" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Scale an entire equation before combining rows to cancel one variable.</w:objective>
+    <w:probe>Compare two mobile plans with different starting fees and rates. When do they cost the same?</w:probe>
+    <w:item id="1" answer="Verify the proposed combination eliminates a variable and leads to both values.">Write</w:item>
+    <w:item id="2" answer="Check coefficients, totals and the comparison between the two schools.">1a–b</w:item>
+    <w:item id="3" answer="Check the scaled equations and name which unknown survives.">1c</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=3, y=5; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=21; 4x+1y=17 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=21; 4x+1y=17, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=3, b=5; both school totals verify.">
+        <w:prompt>If 3v+6b=39 and 6v+7b=53, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=4, y=10; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=38; 4x+1y=26 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=38; 4x+1y=26, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=4, b=10; both school totals verify.">
+        <w:prompt>If 3v+6b=72 and 6v+7b=94, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=8, y=15; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=61; 4x+1y=47 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=61; 4x+1y=47, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=8, b=15; both school totals verify.">
+        <w:prompt>If 3v+6b=114 and 6v+7b=153, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=11, y=15; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=67; 4x+1y=59 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=67; 4x+1y=59, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=11, b=15; both school totals verify.">
+        <w:prompt>If 3v+6b=123 and 6v+7b=171, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=12, y=14; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=66; 4x+1y=62 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=66; 4x+1y=62, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=12, b=14; both school totals verify.">
+        <w:prompt>If 3v+6b=120 and 6v+7b=170, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=9, y=7; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=39; 4x+1y=43 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=39; 4x+1y=43, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=9, b=7; both school totals verify.">
+        <w:prompt>If 3v+6b=69 and 6v+7b=103, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=6, y=8; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=36; 4x+1y=32 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=36; 4x+1y=32, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=6, b=8; both school totals verify.">
+        <w:prompt>If 3v+6b=66 and 6v+7b=92, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="x=10, y=11; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=53; 4x+1y=51 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=53; 4x+1y=51, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=10, b=11; both school totals verify.">
+        <w:prompt>If 3v+6b=96 and 6v+7b=137, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="x=10, y=14; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=62; 4x+1y=54 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=62; 4x+1y=54, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=10, b=14; both school totals verify.">
+        <w:prompt>If 3v+6b=114 and 6v+7b=158, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="x=11, y=7; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=43; 4x+1y=51 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=43; 4x+1y=51, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=11, b=7; both school totals verify.">
+        <w:prompt>If 3v+6b=75 and 6v+7b=115, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="x=9, y=5; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=33; 4x+1y=41 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=33; 4x+1y=41, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=9, b=5; both school totals verify.">
+        <w:prompt>If 3v+6b=57 and 6v+7b=89, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="x=10, y=15; substitution verifies both totals.">
+        <w:prompt>Solve 2x+3y=65; 4x+1y=55 by elimination.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scale the first row by 2 and the second by -1; x cancels.">
+        <w:prompt>For 2x+3y=65; 4x+1y=55, which row scale cancels x?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="v=10, b=15; both school totals verify.">
+        <w:prompt>If 3v+6b=120 and 6v+7b=165, find van and bus seats.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

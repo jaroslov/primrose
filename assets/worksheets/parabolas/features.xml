@@ -1,0 +1,159 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="features">
+  <w:title>Read quadratic features</w:title>
+  <w:gate competency="parabolas" level="features" after="explore" />
+  <s:student book="21754939" page="204" exercise="228" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Choose a useful form for reading intercepts. Determine the opening from the leading coefficient.</w:objective>
+    <w:probe>Sketch two parabolas with the same shape but different lowest points. How could their equations differ?</w:probe>
+    <w:item id="1" answer="Identify features visible in standard and factored forms.">Write</w:item>
+    <w:item id="2" answer="Check each form, opening and type of extremum.">1a–c</w:item>
+    <w:item id="3" answer="Check intercepts for both functions using the given expressions.">1d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 0).">
+        <w:prompt>For f(x) = 2x² + 8x, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -4 and 0. Their midpoint gives x = -2.">
+        <w:prompt>The same function is 2(x + 4)(x). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Minimum at (-2, -8). Opens up through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -20 20" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 0).">
+        <w:prompt>For f(x) = x² − 4x, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros 0 and 4. Their midpoint gives x = 2.">
+        <w:prompt>The same function is 1(x)(x − 4). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Minimum at (2, -4). Opens up through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 0).">
+        <w:prompt>For f(x) = −x² − 6x, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -6 and 0. Their midpoint gives x = -3.">
+        <w:prompt>The same function is -1(x + 6)(x). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum at (-3, 9). Opens down through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -20 20" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="4">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 3).">
+        <w:prompt>For f(x) = −x² − 2x + 3, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -3 and 1. Their midpoint gives x = -1.">
+        <w:prompt>The same function is -1(x + 3)(x − 1). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum at (-1, 4). Opens down through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 3).">
+        <w:prompt>For f(x) = x² + 4x + 3, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -3 and -1. Their midpoint gives x = -2.">
+        <w:prompt>The same function is 1(x + 3)(x + 1). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Minimum at (-2, -1). Opens up through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, -10).">
+        <w:prompt>For f(x) = −2x² − 12x − 10, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -5 and -1. Their midpoint gives x = -3.">
+        <w:prompt>The same function is -2(x + 5)(x + 1). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum at (-3, 8). Opens down through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -20 20" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, -8).">
+        <w:prompt>For f(x) = x² − 2x − 8, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -2 and 4. Their midpoint gives x = 1.">
+        <w:prompt>The same function is 1(x + 2)(x − 4). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Minimum at (1, -9). Opens up through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -20 20" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 0).">
+        <w:prompt>For f(x) = 2x² − 4x, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros 0 and 2. Their midpoint gives x = 1.">
+        <w:prompt>The same function is 2(x)(x − 2). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Minimum at (1, -2). Opens up through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 0).">
+        <w:prompt>For f(x) = −2x² − 12x, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -6 and 0. Their midpoint gives x = -3.">
+        <w:prompt>The same function is -2(x + 6)(x). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum at (-3, 18). Opens down through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -20 20" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 8).">
+        <w:prompt>For f(x) = −x² − 2x + 8, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -4 and 2. Their midpoint gives x = -1.">
+        <w:prompt>The same function is -1(x + 4)(x − 2). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum at (-1, 9). Opens down through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -20 20" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, 0).">
+        <w:prompt>For f(x) = −2x² + 4x, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros 0 and 2. Their midpoint gives x = 1.">
+        <w:prompt>The same function is -2(x)(x − 2). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum at (1, 2). Opens down through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="Standard form. Substitute zero to get (0, -5).">
+        <w:prompt>For f(x) = −x² − 6x − 5, name the form and find the y-intercept.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zeros -5 and -1. Their midpoint gives x = -3.">
+        <w:prompt>The same function is -1(x + 5)(x + 1). Find its zeros and axis of symmetry.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum at (-3, 4). Opens down through both zeros.">
+        <w:prompt>Find the vertex and classify the extremum. Use the grid to sketch the parabola.</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

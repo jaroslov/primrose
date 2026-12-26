@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="loans">
+  <w:title>Loan terms</w:title>
+  <w:gate competency="finance" level="loans" after="interest" />
+  <s:student book="21754882" page="482" exercise="492" />
+  <w:work kind="placeholder">
+    <w:objective>Use the number of monthly payments and the payment amount to compare total costs.</w:objective>
+    <w:probe>Compare two savings accounts over several years using the same starting amount.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Use the number of monthly payments and the payment amount to compare total costs.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="24 × 196 = $4,704.00. Subtract principal for $704.00 interest.">
+        <w:prompt>Borrow $4000. Plan A has 24 payments of $196. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $5,256.00. A saves $552.00.">
+        <w:prompt>Plan B has 36 payments of $146 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $151 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="24 × 363 = $8,712.00. Subtract principal for $712.00 interest.">
+        <w:prompt>Borrow $8000. Plan A has 24 payments of $363. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $9,252.00. A saves $540.00.">
+        <w:prompt>Plan B has 36 payments of $257 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $262 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="24 × 384 = $9,216.00. Subtract principal for $716.00 interest.">
+        <w:prompt>Borrow $8500. Plan A has 24 payments of $384. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $9,756.00. A saves $540.00.">
+        <w:prompt>Plan B has 36 payments of $271 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $276 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="24 × 238 = $5,712.00. Subtract principal for $712.00 interest.">
+        <w:prompt>Borrow $5000. Plan A has 24 payments of $238. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $6,228.00. A saves $516.00.">
+        <w:prompt>Plan B has 36 payments of $173 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $178 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="24 × 300 = $7,200.00. Subtract principal for $700.00 interest.">
+        <w:prompt>Borrow $6500. Plan A has 24 payments of $300. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $7,740.00. A saves $540.00.">
+        <w:prompt>Plan B has 36 payments of $215 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $220 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="24 × 134 = $3,216.00. Subtract principal for $716.00 interest.">
+        <w:prompt>Borrow $2500. Plan A has 24 payments of $134. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $3,744.00. A saves $528.00.">
+        <w:prompt>Plan B has 36 payments of $104 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $109 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="8">
+      <w:item id="1" answer="24 × 405 = $9,720.00. Subtract principal for $720.00 interest.">
+        <w:prompt>Borrow $9000. Plan A has 24 payments of $405. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $10,260.00. A saves $540.00.">
+        <w:prompt>Plan B has 36 payments of $285 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $290 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="10">
+      <w:item id="1" answer="24 × 217 = $5,208.00. Subtract principal for $708.00 interest.">
+        <w:prompt>Borrow $4500. Plan A has 24 payments of $217. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $5,760.00. A saves $552.00.">
+        <w:prompt>Plan B has 36 payments of $160 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $165 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="13">
+      <w:item id="1" answer="24 × 259 = $6,216.00. Subtract principal for $716.00 interest.">
+        <w:prompt>Borrow $5500. Plan A has 24 payments of $259. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $6,732.00. A saves $516.00.">
+        <w:prompt>Plan B has 36 payments of $187 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $192 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="14">
+      <w:item id="1" answer="24 × 321 = $7,704.00. Subtract principal for $704.00 interest.">
+        <w:prompt>Borrow $7000. Plan A has 24 payments of $321. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $8,244.00. A saves $540.00.">
+        <w:prompt>Plan B has 36 payments of $229 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $234 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="24 × 280 = $6,720.00. Subtract principal for $720.00 interest.">
+        <w:prompt>Borrow $6000. Plan A has 24 payments of $280. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $7,236.00. A saves $516.00.">
+        <w:prompt>Plan B has 36 payments of $201 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $206 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="22">
+      <w:item id="1" answer="24 × 175 = $4,200.00. Subtract principal for $700.00 interest.">
+        <w:prompt>Borrow $3500. Plan A has 24 payments of $175. With no fees, find total paid and interest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan B costs $4,752.00. A saves $552.00.">
+        <w:prompt>Plan B has 36 payments of $132 for the same loan. Which plan costs less overall, and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only B fits. Smaller monthly payments come with a higher total.">
+        <w:prompt>With $137 available each month, which plan fits? Explain the trade-off.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

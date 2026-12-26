@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="random">
+  <w:title>Random samples</w:title>
+  <w:gate competency="samples" level="random" after="deviation" />
+  <s:student book="21754882" page="138" exercise="166" />
+  <w:work kind="placeholder">
+    <w:objective>Identify who has a chance of selection and explain any sampling bias.</w:objective>
+    <w:probe>Compare the average and spread of two small sets of travel times.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write 1–4</w:item>
+    <w:item id="2" answer="Identify who has a chance of selection and explain any sampling bias.">Write 5–8</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1a</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="selection frame is volunteers in one lunch period; biased toward that schedule.">
+        <w:prompt>Target: all school students; sample: volunteers in one lunch period. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is volunteers at the front desk; volunteer bias may overrepresent frequent users.">
+        <w:prompt>Target: all library users; sample: volunteers at the front desk. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random names from the city register; reasonable if register covers residents.">
+        <w:prompt>Target: all city residents; sample: random names from the city register. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is people at a weekend street fair; biased toward fair attendees.">
+        <w:prompt>Target: all city residents; sample: people at a weekend street fair. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="selection frame is volunteers in one lunch period; biased toward that schedule.">
+        <w:prompt>Target: all school students; sample: volunteers in one lunch period. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is random IDs from current member cards; reasonable if all users have cards.">
+        <w:prompt>Target: all library users; sample: random IDs from current member cards. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="selection frame is random names from the city register; reasonable if register covers residents.">
+        <w:prompt>Target: all city residents; sample: random names from the city register. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is volunteers in one lunch period; biased toward that schedule.">
+        <w:prompt>Target: all school students; sample: volunteers in one lunch period. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is volunteers in one lunch period; biased toward that schedule.">
+        <w:prompt>Target: all school students; sample: volunteers in one lunch period. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is people at a weekend street fair; biased toward fair attendees.">
+        <w:prompt>Target: all city residents; sample: people at a weekend street fair. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="selection frame is random IDs from current member cards; reasonable if all users have cards.">
+        <w:prompt>Target: all library users; sample: random IDs from current member cards. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is people at a weekend street fair; biased toward fair attendees.">
+        <w:prompt>Target: all city residents; sample: people at a weekend street fair. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random names from the city register; reasonable if register covers residents.">
+        <w:prompt>Target: all city residents; sample: random names from the city register. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is random IDs from current member cards; reasonable if all users have cards.">
+        <w:prompt>Target: all library users; sample: random IDs from current member cards. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="selection frame is people at a weekend street fair; biased toward fair attendees.">
+        <w:prompt>Target: all city residents; sample: people at a weekend street fair. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random IDs from current member cards; reasonable if all users have cards.">
+        <w:prompt>Target: all library users; sample: random IDs from current member cards. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="selection frame is people at a weekend street fair; biased toward fair attendees.">
+        <w:prompt>Target: all city residents; sample: people at a weekend street fair. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is volunteers in one lunch period; biased toward that schedule.">
+        <w:prompt>Target: all school students; sample: volunteers in one lunch period. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="selection frame is random IDs from current member cards; reasonable if all users have cards.">
+        <w:prompt>Target: all library users; sample: random IDs from current member cards. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random names from the city register; reasonable if register covers residents.">
+        <w:prompt>Target: all city residents; sample: random names from the city register. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is people at a weekend street fair; biased toward fair attendees.">
+        <w:prompt>Target: all city residents; sample: people at a weekend street fair. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="selection frame is random IDs from current member cards; reasonable if all users have cards.">
+        <w:prompt>Target: all library users; sample: random IDs from current member cards. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is people at a weekend street fair; biased toward fair attendees.">
+        <w:prompt>Target: all city residents; sample: people at a weekend street fair. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="13">
+      <w:item id="1" answer="selection frame is volunteers in one lunch period; biased toward that schedule.">
+        <w:prompt>Target: all school students; sample: volunteers in one lunch period. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="selection frame is random IDs from the full student roster; reasonable if every student is listed.">
+        <w:prompt>Target: all school students; sample: random IDs from the full student roster. Is it representative?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="selection frame is random names from the city register; reasonable if register covers residents.">
+        <w:prompt>Target: all city residents; sample: random names from the city register. Is it representative?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

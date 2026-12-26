@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="distribute">
+  <w:title>Rewriting Expressions Using the Distributive Property</w:title>
+  <w:gate competency="rationaloperations" level="distribute" after="evaluate" />
+  <s:student book="21754730" page="428" />
+  <w:work kind="native">
+    <w:objective>Expand -11(x+12). -11x−132.</w:objective>
+    <w:probe>Use parentheses when substituting negative numbers.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="-11x−132. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand -11(x+12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6(x+9). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 6x+54.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x-60. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(12))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-10x−60. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand -10(x+6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6(x+2). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 6x+12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x-30. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(6))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2x−20. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand 2(x−10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4(x+5). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 4x+20.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+50. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(-10))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="-8x−48. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand -8(x+6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7(x+10). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 7x+70.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x-30. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(6))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3x−9. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand 3(x−3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9(x+3). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 9x+27.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+15. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(-3))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="2x−8. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand 2(x−4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10(x+1). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 10x+10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+20. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(-4))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-4x+40. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand -4(x−10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2(x+1). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 2x+2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+50. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(-10))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="11x−88. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand 11(x−8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2(x+2). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 2x+4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+40. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(-8))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-8x+8. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand -8(x−1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5(x+1). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 5x+5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+5. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(-1))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="-4x−28. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand -4(x+7).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4(x+3). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 4x+12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x-35. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(7))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="6x−66. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand 6(x−11).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2(x+4). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 2x+8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+55. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(-11))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="5x+25. | Multiplies each term. | Keeps signed product.">
+        <w:prompt>Expand 5(x+5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9(x+9). | Finds common factor. | Checks by distribution.">
+        <w:prompt>Factor 9x+81.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x-25. | Distributes 5. | Combines x terms.">
+        <w:prompt>Rewrite 5(x−(5))+2x by combining like terms.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

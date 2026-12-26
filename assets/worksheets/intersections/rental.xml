@@ -1,0 +1,290 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rental">
+  <w:title>Represent a system</w:title>
+  <w:gate competency="intersections" level="rental" after="tanks" />
+  <s:student book="21754882" page="300" exercise="310" />
+  <w:work kind="placeholder">
+    <w:objective>Compare the two rental costs on either side of their break-even point.</w:objective>
+    <w:probe>Compare two savings plans. When will their balances agree?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Compare the two rental costs on either side of their break-even point.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Below: rate 2 cheaper, above rate 1; both cost 10 at d=4.">
+        <w:prompt>Rental A costs 2d+(2); B costs 1d+(6). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="2" />
+          <g:line id="1" m="1" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 2 cheaper, above rate 1; both cost 4 at d=1.">
+        <w:prompt>Rental A costs 1d+(3); B costs 2d+(2). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="2" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 5 at d=2.">
+        <w:prompt>Rental A costs 1d+(3); B costs 2d+(1). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="2" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 2; both cost 18 at d=4.">
+        <w:prompt>Rental A costs 3d+(6); B costs 2d+(10). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="6" />
+          <g:line id="1" m="2" b="10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 3 cheaper, above rate 2; both cost 9 at d=2.">
+        <w:prompt>Rental A costs 2d+(5); B costs 3d+(3). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="5" />
+          <g:line id="1" m="3" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 7 at d=1.">
+        <w:prompt>Rental A costs 2d+(5); B costs 1d+(6). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="5" />
+          <g:line id="1" m="1" b="6" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Below: rate 2 cheaper, above rate 1; both cost 8 at d=4.">
+        <w:prompt>Rental A costs 2d+(0); B costs 1d+(4). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="0" />
+          <g:line id="1" m="1" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 3 cheaper, above rate 1; both cost 6 at d=2.">
+        <w:prompt>Rental A costs 3d+(0); B costs 1d+(4). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+          <g:line id="1" m="1" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 10 at d=2.">
+        <w:prompt>Rental A costs 2d+(6); B costs 1d+(8). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="6" />
+          <g:line id="1" m="1" b="8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 2; both cost 16 at d=4.">
+        <w:prompt>Rental A costs 3d+(4); B costs 2d+(8). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="2" b="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 3 cheaper, above rate 2; both cost 15 at d=4.">
+        <w:prompt>Rental A costs 2d+(7); B costs 3d+(3). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="7" />
+          <g:line id="1" m="3" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 3 cheaper, above rate 2; both cost 14 at d=3.">
+        <w:prompt>Rental A costs 3d+(5); B costs 2d+(8). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="5" />
+          <g:line id="1" m="2" b="8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 1; both cost 16 at d=4.">
+        <w:prompt>Rental A costs 3d+(4); B costs 1d+(12). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="1" b="12" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 2 cheaper, above rate 1; both cost 7 at d=1.">
+        <w:prompt>Rental A costs 2d+(5); B costs 1d+(6). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="5" />
+          <g:line id="1" m="1" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 2 at d=1.">
+        <w:prompt>Rental A costs 1d+(1); B costs 2d+(0). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="1" />
+          <g:line id="1" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 2; both cost 12 at d=4.">
+        <w:prompt>Rental A costs 3d+(0); B costs 2d+(4). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+          <g:line id="1" m="2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 2 cheaper, above rate 1; both cost 4 at d=2.">
+        <w:prompt>Rental A costs 2d+(0); B costs 1d+(2). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="0" />
+          <g:line id="1" m="1" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 3 cheaper, above rate 2; both cost 18 at d=4.">
+        <w:prompt>Rental A costs 3d+(6); B costs 2d+(10). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="6" />
+          <g:line id="1" m="2" b="10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 1; both cost 10 at d=3.">
+        <w:prompt>Rental A costs 3d+(1); B costs 1d+(7). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="1" b="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 3 cheaper, above rate 1; both cost 15 at d=3.">
+        <w:prompt>Rental A costs 3d+(6); B costs 1d+(12). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="6" />
+          <g:line id="1" m="1" b="12" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 6 at d=3.">
+        <w:prompt>Rental A costs 1d+(3); B costs 2d+(0). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 1; both cost 7 at d=1.">
+        <w:prompt>Rental A costs 3d+(4); B costs 1d+(6). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="1" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 2 cheaper, above rate 1; both cost 10 at d=4.">
+        <w:prompt>Rental A costs 1d+(6); B costs 2d+(2). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="6" />
+          <g:line id="1" m="2" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 3 cheaper, above rate 1; both cost 8 at d=2.">
+        <w:prompt>Rental A costs 1d+(6); B costs 3d+(2). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="6" />
+          <g:line id="1" m="3" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 2; both cost 13 at d=3.">
+        <w:prompt>Rental A costs 2d+(7); B costs 3d+(4). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="7" />
+          <g:line id="1" m="3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 3 cheaper, above rate 2; both cost 7 at d=1.">
+        <w:prompt>Rental A costs 3d+(4); B costs 2d+(5). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="2" b="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 9 at d=4.">
+        <w:prompt>Rental A costs 1d+(5); B costs 2d+(1). Which is cheaper below/above d=4?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="5" />
+          <g:line id="1" m="2" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Below: rate 2 cheaper, above rate 1; both cost 5 at d=1.">
+        <w:prompt>Rental A costs 1d+(4); B costs 2d+(3). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="4" />
+          <g:line id="1" m="2" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 3 cheaper, above rate 2; both cost 7 at d=1.">
+        <w:prompt>Rental A costs 3d+(4); B costs 2d+(5). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="2" b="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 7 at d=3.">
+        <w:prompt>Rental A costs 1d+(4); B costs 2d+(1). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="4" />
+          <g:line id="1" m="2" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 2; both cost 9 at d=1.">
+        <w:prompt>Rental A costs 2d+(7); B costs 3d+(6). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="7" />
+          <g:line id="1" m="3" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 2 cheaper, above rate 1; both cost 6 at d=1.">
+        <w:prompt>Rental A costs 2d+(4); B costs 1d+(5). Which is cheaper below/above d=1?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="4" />
+          <g:line id="1" m="1" b="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 8 at d=3.">
+        <w:prompt>Rental A costs 2d+(2); B costs 1d+(5). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="2" />
+          <g:line id="1" m="1" b="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Below: rate 3 cheaper, above rate 1; both cost 6 at d=2.">
+        <w:prompt>Rental A costs 1d+(4); B costs 3d+(0). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="4" />
+          <g:line id="1" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Below: rate 3 cheaper, above rate 2; both cost 7 at d=2.">
+        <w:prompt>Rental A costs 3d+(1); B costs 2d+(3). Which is cheaper below/above d=2?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="2" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Below: rate 2 cheaper, above rate 1; both cost 8 at d=3.">
+        <w:prompt>Rental A costs 1d+(5); B costs 2d+(2). Which is cheaper below/above d=3?</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="5" />
+          <g:line id="1" m="2" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

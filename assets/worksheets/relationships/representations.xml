@@ -1,0 +1,191 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="representations">
+  <w:title>Using Multiple Representations to Solve Problems</w:title>
+  <w:gate competency="relationships" level="representations" after="modeling" />
+  <s:student book="21754730" page="602" />
+  <w:work kind="native">
+    <w:objective>A graph passes through (0,0) and (2,4). Find k in y=kx. k=2.</w:objective>
+    <w:probe>Check one input in both representations.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="k=4. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,8). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,4,8. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(5,20). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=4x through x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="k=2. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,4). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,2,4. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(4,8). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=2x through x=4 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="k=4. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,8). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,4,8. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2,8). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=4x through x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="k=5. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,10). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,5,10. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(5,25). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=5x through x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="k=5. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,10). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,5,10. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(4,20). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=5x through x=4 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="k=4. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,8). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,4,8. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(1,4). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=4x through x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="k=2. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,4). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,2,4. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(1,2). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=2x through x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="k=3. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,6). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,3,6. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2,6). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=3x through x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="k=4. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,8). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,4,8. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(3,12). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=4x through x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="15">
+      <w:item id="1" answer="k=2. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,4). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,2,4. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2,4). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=2x through x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="16">
+      <w:item id="1" answer="k=4. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,8). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,4,8. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(4,16). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=4x through x=4 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="18">
+      <w:item id="1" answer="k=5. | Uses y/x. | Identifies unit rate.">
+        <w:prompt>A graph passes through (0,0) and (2,10). Find k in y=kx.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5. | Finds y/x. | Checks repeated ratio.">
+        <w:prompt>A table gives x=0,1,2 and y=0,5,10. State constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(3,15). | Uses slope k. | Finds matching output.">
+        <w:prompt>Graph y=5x through x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="blank grid" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

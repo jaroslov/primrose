@@ -24,7 +24,7 @@ function attachInkCanvas(canvas, strokes, save, signal) {
     context.lineWidth = 2.4;
     context.strokeStyle = '#27372c';
     context.fillStyle = '#27372c';
-    if (points.length === 1) {
+    if (points.length && points.every(p => p.x === points[0].x && p.y === points[0].y)) {
       context.beginPath();
       context.arc(points[0].x * rect.width, points[0].y * rect.height, 1.2, 0, Math.PI * 2);
       context.fill();

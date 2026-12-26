@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rational">
+  <w:title>Rational and irrational numbers</w:title>
+  <w:gate competency="realnumbers" level="rational" after="sorting" />
+  <s:student book="21754882" page="334" exercise="346" />
+  <w:work kind="placeholder">
+    <w:objective>Match decimal forms and notation. The softball table is context for the next page only.</w:objective>
+    <w:probe>Sort fractions, square roots and decimals on a number line. Explain each placement.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write 1–2</w:item>
+    <w:item id="2" answer="Match decimal forms and notation. The softball table is context for the next page only.">Write 3</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">Write 4</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="0.375. The denominator is a power of 2.">
+        <w:prompt>Write 3/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 8, so x = 8/9. The repeating tails cancel.">
+        <w:prompt>The digit 8 repeats forever in 0.888… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 &lt; √65 &lt; 9. Irrational because 65 is an integer but not a perfect square.">
+        <w:prompt>Is √65 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="0.875. The denominator is a power of 2.">
+        <w:prompt>Write 7/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 2, so x = 2/9. The repeating tails cancel.">
+        <w:prompt>The digit 2 repeats forever in 0.222… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 &lt; √160 &lt; 13. Irrational because 160 is an integer but not a perfect square.">
+        <w:prompt>Is √160 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="0.125. The denominator is a power of 2.">
+        <w:prompt>Write 1/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 4, so x = 4/9. The repeating tails cancel.">
+        <w:prompt>The digit 4 repeats forever in 0.444… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 &lt; √90 &lt; 10. Irrational because 90 is an integer but not a perfect square.">
+        <w:prompt>Is √90 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="0.875. The denominator is a power of 2.">
+        <w:prompt>Write 7/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 9, so x = 1. The repeating tails cancel.">
+        <w:prompt>The digit 9 repeats forever in 0.999… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 &lt; √8 &lt; 3. Irrational because 8 is an integer but not a perfect square.">
+        <w:prompt>Is √8 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="0.375. The denominator is a power of 2.">
+        <w:prompt>Write 3/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 7, so x = 7/9. The repeating tails cancel.">
+        <w:prompt>The digit 7 repeats forever in 0.777… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 &lt; √143 &lt; 12. Irrational because 143 is an integer but not a perfect square.">
+        <w:prompt>Is √143 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="0.375. The denominator is a power of 2.">
+        <w:prompt>Write 3/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 6, so x = 2/3. The repeating tails cancel.">
+        <w:prompt>The digit 6 repeats forever in 0.666… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 &lt; √6 &lt; 3. Irrational because 6 is an integer but not a perfect square.">
+        <w:prompt>Is √6 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="0.125. The denominator is a power of 2.">
+        <w:prompt>Write 1/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 6, so x = 2/3. The repeating tails cancel.">
+        <w:prompt>The digit 6 repeats forever in 0.666… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 &lt; √61 &lt; 8. Irrational because 61 is an integer but not a perfect square.">
+        <w:prompt>Is √61 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="0.125. The denominator is a power of 2.">
+        <w:prompt>Write 1/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 7, so x = 7/9. The repeating tails cancel.">
+        <w:prompt>The digit 7 repeats forever in 0.777… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 &lt; √33 &lt; 6. Irrational because 33 is an integer but not a perfect square.">
+        <w:prompt>Is √33 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="0.875. The denominator is a power of 2.">
+        <w:prompt>Write 7/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 6, so x = 2/3. The repeating tails cancel.">
+        <w:prompt>The digit 6 repeats forever in 0.666… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 &lt; √99 &lt; 10. Irrational because 99 is an integer but not a perfect square.">
+        <w:prompt>Is √99 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="0.625. The denominator is a power of 2.">
+        <w:prompt>Write 5/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 3, so x = 1/3. The repeating tails cancel.">
+        <w:prompt>The digit 3 repeats forever in 0.333… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 &lt; √21 &lt; 5. Irrational because 21 is an integer but not a perfect square.">
+        <w:prompt>Is √21 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="0.875. The denominator is a power of 2.">
+        <w:prompt>Write 7/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 4, so x = 4/9. The repeating tails cancel.">
+        <w:prompt>The digit 4 repeats forever in 0.444… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 &lt; √105 &lt; 11. Irrational because 105 is an integer but not a perfect square.">
+        <w:prompt>Is √105 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="0.375. The denominator is a power of 2.">
+        <w:prompt>Write 3/8 as a decimal. Why does it terminate?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x = 5, so x = 5/9. The repeating tails cancel.">
+        <w:prompt>The digit 5 repeats forever in 0.555… . Use 10x − x to write this number as a reduced fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 &lt; √51 &lt; 8. Irrational because 51 is an integer but not a perfect square.">
+        <w:prompt>Is √51 rational? Locate it between consecutive integers and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

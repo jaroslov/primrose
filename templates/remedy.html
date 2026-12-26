@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primrose · $title</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ratios.css">
+<header><a href="map.html">Room map</a>
+<button id="eraser" aria-pressed="false">Eraser</button>
+<button onclick="window.print()">Print / Save PDF</button></header>
+<section><small>Supporting practice · Ungraded</small><h1>$title</h1>
+<p class="example">$example</p><p class="direction">Copy each expression, then simplify it.</p>
+<ol>$tasks</ol><canvas></canvas></section>
+<details><summary>Check your work</summary>$answers</details>
+<script src="ink.js"></script>
+<script>
+const eraser=document.querySelector('#eraser');
+eraser.onclick=()=>{
+  eraserMode=!eraserMode;
+  eraser.setAttribute('aria-pressed',String(eraserMode));
+};
+const key='primrose.practice.'+location.pathname;
+const strokes=JSON.parse(localStorage.getItem(key) || '[]');
+attachInkCanvas(document.querySelector('canvas'),strokes,
+  ()=>localStorage.setItem(key,JSON.stringify(strokes)),new AbortController().signal);
+</script>
+</html>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="transformations">
+  <w:title>Transformations of Rational Functions</w:title>
+  <w:gate competency="rationalfunctions" level="transformations" after="intro" />
+  <s:student book="21968586" page="62" />
+  <w:work kind="native">
+    <w:objective>For f(x)=1/(x−(-5))+(0), find f(-1). 1/4</w:objective>
+    <w:probe>Record excluded inputs before simplifying.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="-3/2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=1/(x−(2))+(-2), find f(4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-5/3 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=1/(x−(2))+(-2), find f(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=1/(x−(2))+(-2), find f(3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="11/2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(-1))+(3), find f(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(-1))+(3), find f(0).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(-1))+(3), find f(3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="11/2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(5))+(3), find f(7).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(5))+(3), find f(9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(5))+(3), find f(6).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="-4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(-5))+(-5), find f(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(-5))+(-5), find f(-4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-17/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(-5))+(-5), find f(-1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-3/2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(1))+(-3), find f(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-9/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(1))+(-3), find f(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(1))+(-3), find f(2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="0 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=2/(x−(5))+(-1), find f(7).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=2/(x−(5))+(-1), find f(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1/3 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=2/(x−(5))+(-1), find f(8).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="0 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=4/(x−(0))+(-4), find f(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-8/3 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=4/(x−(0))+(-4), find f(3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=4/(x−(0))+(-4), find f(2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="3 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=2/(x−(2))+(2), find f(4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=2/(x−(2))+(2), find f(3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=2/(x−(2))+(2), find f(6).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(-5))+(1), find f(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(-5))+(1), find f(-1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(-5))+(1), find f(-3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="23/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(3))+(5), find f(7).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(3))+(5), find f(4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=3/(x−(3))+(5), find f(6).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="9 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(-3))+(4), find f(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(-3))+(4), find f(1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13/2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=5/(x−(-3))+(4), find f(-1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="-8/3 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=1/(x−(-4))+(-3), find f(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-11/4 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=1/(x−(-4))+(-3), find f(0).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-2 | substitute the input | respect the translated reciprocal">
+        <w:prompt>For f(x)=1/(x−(-4))+(-3), find f(-3).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

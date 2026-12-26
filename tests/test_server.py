@@ -31,7 +31,21 @@ class GradeTest(unittest.TestCase):
         self.assertEqual(read_call(pdf([self.line], ['Feedback', self.line])),
                          b'0123456789abcdef CCCCCC table')
 
+    def test_indented_grade_after_feedback(self):
+        grade = 'PRIMER1 0123456789abcdef CCCCII retry'
+        self.assertEqual(read_call(pdf(['Feedback', ' ' + grade + '  '])),
+                         b'0123456789abcdef CCCCII retry')
+        for lines in [[grade, ' ' + grade], ['Feedback: ' + grade]]:
+            with self.subTest(lines=lines), self.assertRaises(ValueError):
+                read_call(pdf(lines))
+
     def test_invalid(self):
         for lines in [['Missing'], [self.line, self.line], [self.line.replace('CCCCCC', 'XCCCCC')]]:
             with self.subTest(lines=lines), self.assertRaises(ValueError):
                 read_call(pdf([self.line], lines))
+
+    def test_supporting_assignment(self):
+        self.assertEqual(read_call(pdf([self.line + ' C* signs'])),
+                         b'0123456789abcdef CCCCCC table C* signs')
+        with self.assertRaises(ValueError):
+            read_call(pdf([self.line + ' C* ../../signs']))

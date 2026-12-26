@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="center">
+  <w:title>Analyzing Data Using Measures of Center</w:title>
+  <w:gate competency="summaries" level="center" entry="yes" />
+  <s:student book="21754626" page="528" />
+  <w:work kind="native">
+    <w:objective>Find the mean of 24, 23, 23, 25, 31, 20, 28. 174/7</w:objective>
+    <w:probe>Sort the data first and check the middle position.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="274/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 51, 47, 33, 38, 43, 33, 29.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="38 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 51, 47, 33, 38, 43, 33, 29.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 4. | Explain the shift.">
+        <w:prompt>If every score rises by 4, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="94/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 18, 23, 11, 13, 12, 6, 11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 18, 23, 11, 13, 12, 6, 11.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 5. | Explain the shift.">
+        <w:prompt>If every score rises by 5, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="247/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 35, 42, 40, 41, 30, 30, 29.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 35, 42, 40, 41, 30, 30, 29.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 1. | Explain the shift.">
+        <w:prompt>If every score rises by 1, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="122/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 14, 23, 28, 9, 16, 18, 14.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 14, 23, 28, 9, 16, 18, 14.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 5. | Explain the shift.">
+        <w:prompt>If every score rises by 5, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="97/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 14, 12, 9, 12, 20, 13, 17.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 14, 12, 9, 12, 20, 13, 17.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 3. | Explain the shift.">
+        <w:prompt>If every score rises by 3, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="209/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 24, 29, 24, 21, 34, 37, 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 24, 29, 24, 21, 34, 37, 40.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 3. | Explain the shift.">
+        <w:prompt>If every score rises by 3, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="241/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 39, 32, 44, 34, 27, 32, 33.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="33 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 39, 32, 44, 34, 27, 32, 33.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 5. | Explain the shift.">
+        <w:prompt>If every score rises by 5, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="130/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 14, 18, 14, 22, 26, 12, 24.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 14, 18, 14, 22, 26, 12, 24.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 2. | Explain the shift.">
+        <w:prompt>If every score rises by 2, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="118/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 23, 12, 16, 20, 9, 26, 12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 23, 12, 16, 20, 9, 26, 12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 3. | Explain the shift.">
+        <w:prompt>If every score rises by 3, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="178/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 24, 37, 27, 16, 32, 21, 21.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 24, 37, 27, 16, 32, 21, 21.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 5. | Explain the shift.">
+        <w:prompt>If every score rises by 5, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="177/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 30, 21, 31, 21, 20, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 30, 21, 31, 21, 20, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 1. | Explain the shift.">
+        <w:prompt>If every score rises by 1, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="185/7 | Divide the sum by seven.">
+        <w:prompt>Find the mean of 21, 39, 16, 21, 34, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25 | Sort and take the fourth value.">
+        <w:prompt>Find the median of 21, 39, 16, 21, 34, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both increase by 5. | Explain the shift.">
+        <w:prompt>If every score rises by 5, how do the mean and median change?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

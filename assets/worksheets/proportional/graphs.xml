@@ -1,0 +1,251 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="graphs">
+  <w:title>Identifying the Constant of Proportionality in Graphs</w:title>
+  <w:gate competency="proportional" level="graphs" after="constant" />
+  <s:student book="21754730" page="178" />
+  <w:work kind="native">
+    <w:objective>A graph contains (0,0) and (1,2). Find its constant of proportionality. k=2.</w:objective>
+    <w:probe>Is the ratio of output to nonzero input constant?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="k=4. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (4,16). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 4,16" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="20. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=4x, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(5,20). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=4x: (5,20) or (5,21)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="k=4. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (4,16). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 4,16" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=4x, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(1,4). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=4x: (1,4) or (1,5)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="k=4. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (3,12). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 3,12" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="8. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=4x, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(2,8). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=4x: (2,8) or (2,9)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="k=3. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (5,15). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 5,15" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=3x, find y when x=3.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(3,9). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=3x: (3,9) or (3,10)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="k=5. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (2,10). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 2,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="20. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=5x, find y when x=4.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(4,20). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=5x: (4,20) or (4,21)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="k=4. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (1,4). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 1,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="20. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=4x, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(5,20). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=4x: (5,20) or (5,21)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="k=4. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (1,4). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 1,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=4x, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(1,4). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=4x: (1,4) or (1,5)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="k=2. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (5,10). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 5,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=2x, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(1,2). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=2x: (1,2) or (1,3)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="k=3. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (1,3). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 1,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=3x, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(2,6). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=3x: (2,6) or (2,7)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="k=4. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (2,8). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="8. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=4x, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(2,8). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=4x: (2,8) or (2,9)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="k=5. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (1,5). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 1,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="25. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=5x, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(5,25). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=5x: (5,25) or (5,26)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="k=5. | Uses y/x. | Checks nonzero point.">
+        <w:prompt>A graph contains (0,0) and (5,25). Find its constant of proportionality.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="proportional graph">
+          <g:points id="0" points="0,0 5,25" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="25. | Uses graph's rate. | Multiplies k by x.">
+        <w:prompt>On y=5x, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" label="y=kx">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(5,25). | Checks y=kx. | Rejects nonmatching point.">
+        <w:prompt>Which point fits y=5x: (5,25) or (5,26)?</w:prompt>
+        <g:plane id="0" bounds="-5 5 -30 30" label="y=kx">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

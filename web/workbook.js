@@ -43,13 +43,37 @@ function updateCall() {
 }
 function fillSheet(section, page) {
   const {room} = page;
+  const node = worksheetRooms[room];
+  section.querySelector('img.source')?.remove();
+  const sourceImage=node.image || (!page.native && node.legacy?.image);
+  section.classList.toggle('embedded', Boolean(sourceImage));
+  section.classList.toggle('generated', Boolean(node.generated && page.native));
+  section.classList.toggle("long-title", node.generated && titles[room].length > 50);
+  if (sourceImage) {
+    const image = document.createElement('img');
+    image.className='source';
+    image.alt=node.title+' · Bluebonnet student edition, PDF page '+node.page;
+    if (section.closest('main')) {
+      $('#print').disabled=true;
+      image.onload=()=>{if(image.isConnected) $('#print').disabled=false};
+      image.onerror=()=>{if(image.isConnected) notice.textContent='Page unavailable. Open the original student edition below.'};
+    }
+    image.src=sourceImage;
+    section.prepend(image);
+    decorate(section,page);
+    return;
+  }
   section.querySelector('h1').textContent = titles[room];
   section.querySelector('.example').textContent = examples[room];
   decorate(section,page);
   const list = section.querySelector('ol');
   list.replaceChildren();
-  for (const [task] of sheet(page)) {
+  for (const [task,,planes] of sheet(page)) {
     const item = add(list,'li',task,'task');
+    if(planes?.length){
+      const strip=add(item,'div','','planes');
+      for(const plane of planes) cartesian(strip,plane);
+    }
     const spec = worksheetRooms[room];
     if (spec.surface !== 'blank') answerSurface(item,spec);
   }
@@ -85,16 +109,17 @@ function answerSurface(item,{surface,columns,rows}) {
 function learner() {
   $('main').hidden = false;
   const {room, strokes} = current;
+  $('#print').disabled=false;
   fillSheet($('main section'),current);
+  remediationDirectory(worksheetRooms[room]);
   $('#rubric').replaceChildren();
-  sheet(current).forEach(([, criteria],i)=>{
-
-    add($('#rubric'),'p',(i+1)+'. '+criteria);
+  sheet(current).forEach(([task, criteria],i)=>{
+    add($('#rubric'),'p',($('main section').classList.contains('embedded') ? task : i+1)+'. '+criteria);
   });
   $('ul').replaceChildren();
   for (const [exit,gate] of Object.entries(routes(current))) {
     const rule = {pass:'Pass',repair:'Repair',either:'Pass or repair',any:'Any marks',invalid:'Invalid worksheet only'}[gate];
-    const label = exit==='defect' ? 'report a worksheet issue without scoring' : exit==='retry' ? 'fresh practice here' : exit==='finish' ? 'complete the unit' : titles[exit];
+    const label = exit==='defect' ? 'report a worksheet issue without scoring' : exit==='retry' ? (worksheetRooms[room].image ? 'try this page again' : 'fresh practice here') : exit==='finish' ? 'complete the unit' : titles[exit];
     add($('ul'),'li',exit+' — '+rule+' · '+label);
   }
   updateCall();
@@ -128,8 +153,9 @@ function teacher(history) {
     if (defect) add(details,'p','Unscored. See the worksheet report in the returned PDF.');
     if (entry.seed !== undefined) {
       add(details,'p',entry.room+' · seed '+entry.seed+' · '+entry.exit);
-      if (entry.exit==='defect') add(details,'code','python3 compiler/secondary.py replay '+entry.room+' '+entry.seed);
+      if (entry.exit==='defect' && courseId==='equations') add(details,'code','python3 compiler/secondary.py replay '+entry.room+' '+entry.seed);
     }
+    practiceLinks(details,entry.assignment ? {[entry.assignment]:entry.room} : {},worksheetRooms);
     if (!defect) sheet(entry).forEach(([task,criteria],i)=>{
       add(details,'p',task);
       const labels = [...entry.marks.slice(i*2,i*2+2)].map(c=>({C:'Correct',I:'Incorrect',U:'Unclear'})[c]);
@@ -190,6 +216,11 @@ function render() {
     report.hidden = true;
     learner();
   }
+  document.querySelector('#assignments')?.remove();
+  const assignments = document.createElement('div');
+  assignments.id='assignments';
+  practiceLinks(assignments,current.assignments,worksheetRooms);
+  notice.after(assignments);
   window.scrollTo(0,0);
 }
 $('#eraser').onclick = ()=>{
@@ -204,14 +235,20 @@ $('input').onchange = async event=>{
   if (!file) return;
   input.disabled = true;
   try {
-    const response = await fetch('/grade',{method:'POST',headers:{'Content-Type':'application/pdf'},body:file});
+    const response = await fetch('grade',{method:'POST',headers:{'Content-Type':'application/pdf'},body:file});
     if (!response.ok) throw Error('Cannot read the grade. Check the final PRIMER1 line.');
-    const [id,marks,exit] = (await response.text()).split(' ');
+    const [id,marks,exit,...suffix] = (await response.text()).split(' ');
     if (id!==current.id || current.room==='done') throw Error('This grade belongs to a different worksheet version.');
+    const assignment = assignedPractice(worksheetRooms[current.room],marks,suffix);
+    if (assignment && !['pass','either'].includes(routes(current)[exit])) throw Error('C* requires a passing exit.');
     const transition = advance(current,marks,exit);
     const next = transition.hold ? {...current,id:identifier()} : newSheet(transition,current.pair ?? current.seed);
+    if (current.assignments || assignment) {
+      next.assignments = {...current.assignments};
+      if (assignment) next.assignments[assignment]=current.room;
+    }
     events?.abort();
-    await store(next,{...current,marks,exit,next:next.room,file,at:Date.now()});
+    await store(next,{...current,marks,exit,assignment,next:next.room,file,at:Date.now()});
     current = next;
     render();
     if (exit==='defect') {
@@ -246,7 +283,9 @@ if (preview) {
     read.onsuccess = async ()=>{
       current = read.result || newSheet({room:sequence[0],passed:[]});
       savedId = read.result?.id;
-      if (!read.result) {
+      const pending = typeof compiled === 'undefined' ? current.room : resumeRoom(compiled,current);
+      if (pending !== current.room) current = newSheet({...current,room:pending});
+      if (!read.result || current !== read.result) {
         try { await store(current); } catch (error) { fail(error); return; }
       }
       window.addEventListener('hashchange',render);

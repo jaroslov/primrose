@@ -1,0 +1,148 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="linear">
+  <w:title>Solve linear equations</w:title>
+  <w:gate competency="solving" level="linear" entry="yes" />
+  <s:student book="21754941" page="388" exercise="400" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:remediation id="reciprocal">A fraction was transcribed upside down after the correct ratio was identified.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Use the same operation on both sides. Check a candidate by substitution.</w:objective>
+    <w:probe>Compare a budget of at most 30 dollars with spending exactly 30 dollars.</w:probe>
+    <w:item id="1" answer="Distinguish an identity from a contradiction after simplifying.">Write</w:item>
+    <w:item id="2" answer="Verify the solutions and each use of an equality property.">1a–b</w:item>
+    <w:item id="3" answer="Check distribution, fraction handling and final substitutions.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=0; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(4))=3x+(8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-2; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(1))=3x+(2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="All real numbers. Both sides expand to the same expression.">
+        <w:prompt>Classify 8(x+2)=8x+16.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=-1; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(-4))=1x+(-19).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-2; substitution makes both sides equal.">
+        <w:prompt>Solve 5(x+(0))=2x+(-6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; equal x-terms leave unequal constants.">
+        <w:prompt>Classify 4(x+2)=4x+6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=0; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(3))=3x+(12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-1; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(-1))=1x+(-7).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; equal x-terms leave unequal constants.">
+        <w:prompt>Classify 7(x+2)=7x+11.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=-3; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(5))=3x+(13).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=3; substitution makes both sides equal.">
+        <w:prompt>Solve 5(x+(-5))=3x+(-19).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="All real numbers. Both sides expand to the same expression.">
+        <w:prompt>Classify 8(x+2)=8x+16.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=-4; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(-1))=2x+(-12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-4; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(3))=2x+(4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="All real numbers. Both sides expand to the same expression.">
+        <w:prompt>Classify 6(x+2)=6x+12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=-4; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(2))=3x+(8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-2; substitution makes both sides equal.">
+        <w:prompt>Solve 3(x+(-1))=2x+(-5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="All real numbers. Both sides expand to the same expression.">
+        <w:prompt>Classify 5(x+2)=5x+10.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=0; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(4))=1x+(16).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=4; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(-1))=1x+(8).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; equal x-terms leave unequal constants.">
+        <w:prompt>Classify 7(x+2)=7x+16.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=-3; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(2))=1x+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=4; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(-2))=2x+(0).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; equal x-terms leave unequal constants.">
+        <w:prompt>Classify 3(x+2)=3x+4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=3; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(-4))=2x+(-10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-3; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(5))=1x+(7).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="All real numbers. Both sides expand to the same expression.">
+        <w:prompt>Classify 6(x+2)=6x+12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=4; substitution makes both sides equal.">
+        <w:prompt>Solve 4(x+(4))=1x+(28).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=4; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(4))=1x+(12).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; equal x-terms leave unequal constants.">
+        <w:prompt>Classify 3(x+2)=3x+4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=2; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(-4))=1x+(-6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-1; substitution makes both sides equal.">
+        <w:prompt>Solve 5(x+(-3))=3x+(-17).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; equal x-terms leave unequal constants.">
+        <w:prompt>Classify 7(x+2)=7x+11.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=2; substitution makes both sides equal.">
+        <w:prompt>Solve 3(x+(-2))=1x+(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-3; substitution makes both sides equal.">
+        <w:prompt>Solve 2(x+(4))=3x+(11).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="All real numbers. Both sides expand to the same expression.">
+        <w:prompt>Classify 2(x+2)=2x+4.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

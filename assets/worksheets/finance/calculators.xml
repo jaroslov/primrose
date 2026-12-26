@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="calculators">
+  <w:title>Credit calculators</w:title>
+  <w:gate competency="finance" level="calculators" after="loans" />
+  <s:student book="21754882" page="496" exercise="510" />
+  <w:work kind="placeholder">
+    <w:objective>Check calculator inputs, payment assumptions and payoff time. A calculator is allowed.</w:objective>
+    <w:probe>Compare two savings accounts over several years using the same starting amount.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Check calculator inputs, payment assumptions and payoff time. A calculator is allowed.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Interest $24.00. After payment $744.00.">
+        <w:prompt>A card owes $800. Add 3% monthly interest, then pay $80. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $22.32. New balance $686.32.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $24 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Interest $12.00. After payment $512.00.">
+        <w:prompt>A card owes $600. Add 2% monthly interest, then pay $100. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $10.24. New balance $422.24.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $12 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Interest $24.00. After payment $1,114.00.">
+        <w:prompt>A card owes $1200. Add 2% monthly interest, then pay $110. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $22.28. New balance $1,026.28.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $24 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Interest $9.00. After payment $209.00.">
+        <w:prompt>A card owes $300. Add 3% monthly interest, then pay $100. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $6.27. New balance $115.27.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $9 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Interest $7.00. After payment $627.00.">
+        <w:prompt>A card owes $700. Add 1% monthly interest, then pay $80. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $6.27. New balance $553.27.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $7 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Interest $6.00. After payment $496.00.">
+        <w:prompt>A card owes $600. Add 1% monthly interest, then pay $110. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $4.96. New balance $390.96.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $6 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="Interest $4.00. After payment $294.00.">
+        <w:prompt>A card owes $400. Add 1% monthly interest, then pay $110. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $2.94. New balance $186.94.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $4 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="Interest $34.00. After payment $1,614.00.">
+        <w:prompt>A card owes $1700. Add 2% monthly interest, then pay $120. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $32.28. New balance $1,526.28.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $34 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Interest $10.00. After payment $440.00.">
+        <w:prompt>A card owes $500. Add 2% monthly interest, then pay $70. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $8.80. New balance $378.80.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $10 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="Interest $11.00. After payment $1,031.00.">
+        <w:prompt>A card owes $1100. Add 1% monthly interest, then pay $80. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $10.31. New balance $961.31.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $11 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="Interest $13.00. After payment $1,223.00.">
+        <w:prompt>A card owes $1300. Add 1% monthly interest, then pay $90. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $12.23. New balance $1,145.23.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $13 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="Interest $9.00. After payment $219.00.">
+        <w:prompt>A card owes $300. Add 3% monthly interest, then pay $90. No fees or new spending. Find the balance.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Interest $6.57. New balance $135.57.">
+        <w:prompt>Repeat for month two. Round interest to cents before applying the payment. A calculator is allowed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. That covers exactly one month of interest and never reduces the principal.">
+        <w:prompt>If you paid only $9 each month from the start, would the card ever be paid off? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

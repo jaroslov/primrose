@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="summaries" version="1" kind="placeholder" level="Grade 6" title="Summarizing data" tranche="6-m5t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Summarizing data.</c:completion>
+    <c:teacher>Sort the data first and check the middle position.</c:teacher>
+    <c:parent>Summarizing data</c:parent>
+    <c:goal>Practice summarizing data.</c:goal>
+    <c:activity>Sort the data first and check the middle position.</c:activity>
+    <c:hint>Sort the data first and check the middle position.</c:hint>
+  </c:guidance>
+</c:curriculum>

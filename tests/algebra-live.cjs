@@ -1,0 +1,61 @@
+const assert=require('node:assert/strict');
+const {chromium}=require('playwright');
+const url=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
+(async()=>{
+ const browser=await chromium.launch();
+ try{
+ const p=await browser.newPage(),grader=await browser.newPage();
+ p.setDefaultTimeout(5000);
+ const errors=[];
+ p.on('pageerror',e=>errors.push(e));
+ const open=async course=>{
+   await p.goto(url+'/'+course+'.html');
+   await p.waitForSelector('canvas');
+ };
+ async function grade(exit){
+   const id=await p.evaluate(()=>current.id);
+   await grader.setContent('<pre>PRIMER1 '+id+' CCCCCC '+exit+'</pre>');
+   await p.locator('input').setInputFiles({name:'grade.pdf',mimeType:'application/pdf',buffer:await grader.pdf()});
+   await p.waitForFunction(id=>current.id!==id,id);
+ }
+ await open('powers');
+ const previous=await p.evaluate(async()=>{
+   const state={...current,seed:0,strokes:[{points:[{x:.1,y:.2},{x:.2,y:.3}]}]};
+   delete state.native;
+   await store(state);
+   return state;
+ });
+ await open('powers');
+ await p.waitForSelector('img.source');
+ assert.deepEqual(await p.evaluate(()=>current),previous);
+ await grade('retry');
+ await p.waitForSelector('section.generated');
+ await p.goto(url+'/powers.html#teacher');
+ await p.click('#report details summary');
+ await p.waitForSelector('#report details img.source');
+ await p.goto(url+'/map.html');
+ const courses=await p.evaluate(()=>Object.entries(practiceBooks).filter(([,b])=>['Geometry','Algebra 2','Algebra 1','Grade 8','Grade 7','Grade 6'].includes(b.level)).map(([id,b])=>[id,Object.keys(b.rooms),b.level]));
+ let total=0;
+ for(const [course,keys,level] of courses){
+   await open(course);
+   for(const [i,key] of keys.entries()){
+     const seed=await p.evaluate(()=>current.seed);
+     assert.equal(await p.evaluate(()=>current.room),key);
+     if(level==='Geometry') await p.waitForSelector('section.embedded img.source');
+     if(i===0){
+       await grade('retry');
+       const nextSeed=await p.evaluate(()=>current.seed);
+       if(level==='Geometry') assert.equal(nextSeed,seed);
+       else assert.notEqual(nextSeed,seed);
+     }
+     await grade(keys[i+1]||'finish');
+     total++;
+   }
+   await p.reload();
+   await p.waitForFunction(()=>current?.room==='done');
+   assert.deepEqual(await p.evaluate(()=>current.passed),keys);
+ }
+ assert.equal(total,310);assert.deepEqual(errors,[]);
+ console.log(total,'graded rooms, retries, completion and legacy replay passed');
+ }finally{await browser.close()}
+})();

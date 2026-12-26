@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="explore">
+  <w:title>Build a quadratic model</w:title>
+  <w:gate competency="parabolas" level="explore" entry="yes" />
+  <s:student book="21754939" page="188" exercise="202" />
+  <w:work kind="placeholder">
+    <w:objective>Express one dimension using the perimeter constraint before multiplying length by width.</w:objective>
+    <w:probe>Sketch two parabolas with the same shape but different lowest points. How could their equations differ?</w:probe>
+    <w:item id="1" answer="Check vocabulary concerning zeros, shape and intercepts.">Write</w:item>
+    <w:item id="2" answer="Count only the new fencing and isolate the length.">1a</w:item>
+    <w:item id="3" answer="Verify the area function and explain the type of extremum.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Count two ends. Length 48 − 2x m, with 0 &lt; x &lt; 24.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 48 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 48x. At 0 and 24 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 12. Dimensions 12 by 24 m, area 288 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Count two ends. Length 44 − 2x m, with 0 &lt; x &lt; 22.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 44 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 44x. At 0 and 22 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 11. Dimensions 11 by 22 m, area 242 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Count two ends. Length 32 − 2x m, with 0 &lt; x &lt; 16.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 32 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 32x. At 0 and 16 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 8. Dimensions 8 by 16 m, area 128 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Count two ends. Length 68 − 2x m, with 0 &lt; x &lt; 34.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 68 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 68x. At 0 and 34 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 17. Dimensions 17 by 34 m, area 578 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Count two ends. Length 76 − 2x m, with 0 &lt; x &lt; 38.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 76 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 76x. At 0 and 38 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 19. Dimensions 19 by 38 m, area 722 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Count two ends. Length 20 − 2x m, with 0 &lt; x &lt; 10.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 20 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 20x. At 0 and 10 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 5. Dimensions 5 by 10 m, area 50 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Count two ends. Length 60 − 2x m, with 0 &lt; x &lt; 30.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 60 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 60x. At 0 and 30 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 15. Dimensions 15 by 30 m, area 450 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Count two ends. Length 40 − 2x m, with 0 &lt; x &lt; 20.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 40 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 40x. At 0 and 20 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 10. Dimensions 10 by 20 m, area 200 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Count two ends. Length 64 − 2x m, with 0 &lt; x &lt; 32.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 64 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 64x. At 0 and 32 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 16. Dimensions 16 by 32 m, area 512 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="14">
+      <w:item id="1" answer="Count two ends. Length 52 − 2x m, with 0 &lt; x &lt; 26.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 52 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 52x. At 0 and 26 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 13. Dimensions 13 by 26 m, area 338 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="16">
+      <w:item id="1" answer="Count two ends. Length 28 − 2x m, with 0 &lt; x &lt; 14.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 28 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 28x. At 0 and 14 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 7. Dimensions 7 by 14 m, area 98 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="17">
+      <w:item id="1" answer="Count two ends. Length 16 − 2x m, with 0 &lt; x &lt; 8.">
+        <w:prompt>A wall forms one side of a rectangular pen. Use 16 m of fence on the other three. If each end is x m, find the opposite side and allowed x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A = −2x² + 16x. At 0 and 8 m one dimension vanishes.">
+        <w:prompt>Write the area A(x) in standard form. What do the zeros mean here?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Downward parabola with axis x = 4. Dimensions 4 by 8 m, area 32 m².">
+        <w:prompt>What dimensions maximize the area? Explain why and give the area with units.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

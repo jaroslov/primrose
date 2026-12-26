@@ -1,0 +1,230 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="scale">
+  <w:title>Dilations</w:title>
+  <w:gate competency="dilations" level="scale" entry="yes" />
+  <s:student book="21754884" page="158" exercise="172" />
+  <w:work kind="placeholder">
+    <w:objective>Multiply each distance from the center by the scale factor along its ray.</w:objective>
+    <w:probe>Double the size of a drawing on graph paper. What happens to each angle?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Multiply each distance from the center by the scale factor along its ray.">1a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="P′=(6,-6). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(2,-2) from the origin by scale factor 3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="2,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 4 units before a dilation by 3. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[3, 3], [6, 3], [3, 6]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 3; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="P′=(-4,2). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(-2,1) from the origin by scale factor 2.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="-2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 3 units before a dilation by 2. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[2, 2], [4, 2], [2, 4]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 2; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="P′=(-4,-4). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(-2,-2) from the origin by scale factor 2.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="-2,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 3 units before a dilation by 2. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[2, 2], [4, 2], [2, 4]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 2; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="P′=(-2,2). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(-1,1) from the origin by scale factor 2.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="-1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 3 units before a dilation by 2. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[2, 2], [4, 2], [2, 4]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 2; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="P′=(2,-4). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(1,-2) from the origin by scale factor 2.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="1,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 3 units before a dilation by 2. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[2, 2], [4, 2], [2, 4]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 2; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="P′=(4,4). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(1,1) from the origin by scale factor 4.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="20 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 5 units before a dilation by 4. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[4, 4], [8, 4], [4, 8]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 4; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="P′=(-8,8). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(-2,2) from the origin by scale factor 4.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="-2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="20 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 5 units before a dilation by 4. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[4, 4], [8, 4], [4, 8]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 4; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="P′=(-3,6). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(-1,2) from the origin by scale factor 3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="-1,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 4 units before a dilation by 3. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[3, 3], [6, 3], [3, 6]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 3; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="P′=(2,4). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(1,2) from the origin by scale factor 2.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="1,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 3 units before a dilation by 2. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[2, 2], [4, 2], [2, 4]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 2; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="P′=(3,3). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(1,1) from the origin by scale factor 3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 4 units before a dilation by 3. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[3, 3], [6, 3], [3, 6]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 3; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="P′=(6,6). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(2,2) from the origin by scale factor 3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 4 units before a dilation by 3. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[3, 3], [6, 3], [3, 6]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 3; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="13">
+      <w:item id="1" answer="P′=(3,-3). | Scales both coordinates. | Image stays on same ray.">
+        <w:prompt>Dilate P=(1,-1) from the origin by scale factor 3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:points id="0" points="1,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 units. | Multiplies by scale factor. | Includes length units.">
+        <w:prompt>A side is 4 units before a dilation by 3. Find its image length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[3, 3], [6, 3], [3, 6]] | Scales every vertex. | Uses the center consistently.">
+        <w:prompt>Dilate triangle [[1, 1], [2, 1], [1, 2]] from the origin by factor 3; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 2,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

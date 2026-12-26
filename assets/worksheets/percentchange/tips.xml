@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tips">
+  <w:title>Calculating Tips, Commissions, and Simple Interest</w:title>
+  <w:gate competency="percentchange" level="tips" after="proportions" />
+  <s:student book="21754730" page="240" />
+  <w:work kind="native">
+    <w:objective>A meal costs $100; tip rate is 15%. Find tip. $15.</w:objective>
+    <w:probe>Which quantity is the starting value?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$15. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $75; tip rate is 20%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$150. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 20% commission on $750. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$30. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $75 at 20% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$10.5. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $30; tip rate is 35%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$105. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 35% commission on $300. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$21. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $30 at 35% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$1.6. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $20; tip rate is 8%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$16. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 8% commission on $200. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$3.2. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $20 at 8% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$14. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $40; tip rate is 35%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$140. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 35% commission on $400. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$28. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $40 at 35% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$6. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $40; tip rate is 15%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$60. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 15% commission on $400. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$12. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $40 at 15% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$15. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $100; tip rate is 15%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$150. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 15% commission on $1000. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$30. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $100 at 15% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$70. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $200; tip rate is 35%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$700. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 35% commission on $2000. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$140. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $200 at 35% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$6. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $60; tip rate is 10%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$60. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 10% commission on $600. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$12. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $60 at 10% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$7.2. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $40; tip rate is 18%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$72. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 18% commission on $400. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$14.4. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $40 at 18% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$28. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $80; tip rate is 35%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$280. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 35% commission on $800. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$56. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $80 at 35% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$5. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $100; tip rate is 5%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$50. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 5% commission on $1000. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$10. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $100 at 5% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$24. | Uses tip rate. | Multiplies cost by rate.">
+        <w:prompt>A meal costs $80; tip rate is 30%. Find tip.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$240. | Uses commission rate. | Multiplies sales by rate.">
+        <w:prompt>A salesperson earns 30% commission on $800. Find commission.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$48. | Uses I=Prt. | Uses 2 years.">
+        <w:prompt>Find simple interest on $80 at 30% for 2 years.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="spaces">
+  <w:title>Compound Sample Spaces</w:title>
+  <w:gate competency="events" level="spaces" entry="yes" />
+  <s:student book="21979368" page="480" exercise="506" />
+  <w:work kind="placeholder">
+    <w:objective>Which outcomes belong to both events?</w:objective>
+    <w:probe>Explain your approach to compound sample spaces.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write 1–3</w:item>
+    <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 4–6</w:item>
+    <w:item id="3" answer="Check the definition or explanation against the stated geometric relationships.">Write 7–8</w:item>
+  </w:work>
+</w:worksheet>

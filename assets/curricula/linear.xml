@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="linear" version="1" kind="placeholder" level="Algebra 1" title="Linear models" tranche="AlgI-m2t1">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Linear models.</c:completion>
+    <c:teacher>Connect rates of change to equations, graphs and data.</c:teacher>
+    <c:parent>Linear models</c:parent>
+    <c:goal>Connect rates of change to equations, graphs and data.</c:goal>
+    <c:activity>Compare a fixed fare plus a per-mile fee with a fare charged entirely per mile.</c:activity>
+    <c:hint>The initial value is the cost at zero miles. The slope is the extra cost per mile.</c:hint>
+  </c:guidance>
+</c:curriculum>

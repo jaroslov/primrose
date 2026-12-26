@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="similarity">
+  <w:title>Angle-angle similarity</w:title>
+  <w:gate competency="anglefacts" level="similarity" after="transversal" />
+  <s:student book="21754884" page="246" exercise="254" />
+  <w:work kind="placeholder">
+    <w:objective>Compare two pairs of corresponding angles before declaring similarity.</w:objective>
+    <w:probe>Draw two parallel lines and a crossing line. Label the angles from one known measure.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Compare two pairs of corresponding angles before declaring similarity.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 65°, 60°. Triangle B has 65°, 60°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 65° and 60°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (65°,60°) and (65°,62°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 45°, 50°. Triangle B has 45°, 50°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="85°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 45° and 50°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (45°,50°) and (45°,52°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 35°, 30°. Triangle B has 35°, 30°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="115°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 35° and 30°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (35°,30°) and (35°,32°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 50°, 50°. Triangle B has 50°, 50°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 50° and 50°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (50°,50°) and (50°,52°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 50°, 40°. Triangle B has 50°, 40°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 50° and 40°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (50°,40°) and (50°,42°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 80°, 40°. Triangle B has 80°, 40°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 80° and 40°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (80°,40°) and (80°,42°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 80°, 60°. Triangle B has 80°, 60°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 80° and 60°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (80°,60°) and (80°,62°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 60°, 35°. Triangle B has 60°, 35°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="85°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 60° and 35°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (60°,35°) and (60°,37°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 70°, 50°. Triangle B has 70°, 50°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 70° and 50°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (70°,50°) and (70°,52°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 80°, 30°. Triangle B has 80°, 30°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="70°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 80° and 30°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (80°,30°) and (80°,32°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 70°, 60°. Triangle B has 70°, 60°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 70° and 60°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (70°,60°) and (70°,62°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="Yes; two corresponding angle pairs match. | Checks two angle pairs. | Uses AA similarity.">
+        <w:prompt>Triangle A has angles 70°, 40°. Triangle B has 70°, 40°. Are they similar by AA?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="70°. | Uses 180° triangle sum. | Subtracts both known angles.">
+        <w:prompt>Triangle A has angles 70° and 40°. Find its third angle.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; only one pair matches. | Compares two pairs. | Does not infer similarity from one angle.">
+        <w:prompt>Triangles have angles (70°,40°) and (70°,42°). Does AA establish similarity?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

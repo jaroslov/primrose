@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="steepness" version="1" kind="placeholder" level="Grade 8" title="Proportional relationships and slope" tranche="8-m2t1">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Proportional relationships and slope.</c:completion>
+    <c:teacher>Draw two different right triangles along the same ramp. Compare their rise over run.</c:teacher>
+    <c:parent>Proportional relationships and slope</c:parent>
+    <c:goal>Explore proportional relationships and slope.</c:goal>
+    <c:activity>Draw two different right triangles along the same ramp. Compare their rise over run.</c:activity>
+    <c:hint>For a line through the origin, divide y by a nonzero x.</c:hint>
+  </c:guidance>
+</c:curriculum>

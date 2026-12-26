@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rational">
+  <w:title>Rational Number System</w:title>
+  <w:gate competency="signednumbers" level="rational" after="distance" />
+  <s:student book="21754627" page="536" />
+  <w:work kind="native">
+    <w:objective>Is 4/4 rational? Give a different equivalent fraction. yes</w:objective>
+    <w:probe>Where is zero and what does each direction mean?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="yes | 16/24 is an equivalent ratio of integers">
+        <w:prompt>Is 8/12 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 10/16 is an equivalent ratio of integers">
+        <w:prompt>Is 5/8 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 16/4 is an equivalent ratio of integers">
+        <w:prompt>Is 8/2 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="yes | 12/10 is an equivalent ratio of integers">
+        <w:prompt>Is 6/5 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 18/24 is an equivalent ratio of integers">
+        <w:prompt>Is 9/12 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 24/16 is an equivalent ratio of integers">
+        <w:prompt>Is 12/8 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="yes | 20/16 is an equivalent ratio of integers">
+        <w:prompt>Is 10/8 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 12/24 is an equivalent ratio of integers">
+        <w:prompt>Is 6/12 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 12/22 is an equivalent ratio of integers">
+        <w:prompt>Is 6/11 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="yes | 18/4 is an equivalent ratio of integers">
+        <w:prompt>Is 9/2 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 14/4 is an equivalent ratio of integers">
+        <w:prompt>Is 7/2 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 12/8 is an equivalent ratio of integers">
+        <w:prompt>Is 6/4 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="yes | 10/20 is an equivalent ratio of integers">
+        <w:prompt>Is 5/10 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 16/14 is an equivalent ratio of integers">
+        <w:prompt>Is 8/7 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 4/18 is an equivalent ratio of integers">
+        <w:prompt>Is 2/9 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="yes | 24/24 is an equivalent ratio of integers">
+        <w:prompt>Is 12/12 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 24/14 is an equivalent ratio of integers">
+        <w:prompt>Is 12/7 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 12/8 is an equivalent ratio of integers">
+        <w:prompt>Is 6/4 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="yes | 6/12 is an equivalent ratio of integers">
+        <w:prompt>Is 3/6 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 6/22 is an equivalent ratio of integers">
+        <w:prompt>Is 3/11 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 4/12 is an equivalent ratio of integers">
+        <w:prompt>Is 2/6 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="yes | 8/6 is an equivalent ratio of integers">
+        <w:prompt>Is 4/3 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 14/4 is an equivalent ratio of integers">
+        <w:prompt>Is 7/2 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 8/20 is an equivalent ratio of integers">
+        <w:prompt>Is 4/10 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="yes | 4/24 is an equivalent ratio of integers">
+        <w:prompt>Is 2/12 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 6/22 is an equivalent ratio of integers">
+        <w:prompt>Is 3/11 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 16/24 is an equivalent ratio of integers">
+        <w:prompt>Is 8/12 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="yes | 18/18 is an equivalent ratio of integers">
+        <w:prompt>Is 9/9 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 22/22 is an equivalent ratio of integers">
+        <w:prompt>Is 11/11 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 8/10 is an equivalent ratio of integers">
+        <w:prompt>Is 4/5 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="yes | 12/6 is an equivalent ratio of integers">
+        <w:prompt>Is 6/3 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 12/12 is an equivalent ratio of integers">
+        <w:prompt>Is 6/6 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 12/16 is an equivalent ratio of integers">
+        <w:prompt>Is 6/8 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="yes | 18/20 is an equivalent ratio of integers">
+        <w:prompt>Is 9/10 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="yes | 12/14 is an equivalent ratio of integers">
+        <w:prompt>Is 6/7 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="yes | 18/6 is an equivalent ratio of integers">
+        <w:prompt>Is 9/3 rational? Give a different equivalent fraction.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

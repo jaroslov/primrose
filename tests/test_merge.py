@@ -82,7 +82,7 @@ class MergeTests(unittest.TestCase):
 
     def test_invalid_connectivity_stops_merge(self):
         path = self.theirs/'worksheets/addition/ten.xml'
-        path.write_text(path.read_text().replace('pass="bridge"', 'pass="small"'))
-        with self.assertRaisesRegex(ValueError,'differs from curriculum'):
+        path.write_text(path.read_text().replace('after="small"', 'after="bridge"'))
+        with self.assertRaisesRegex(ValueError,'competency cycle'):
             self.run_merge()
         self.assertFalse(self.out.exists())

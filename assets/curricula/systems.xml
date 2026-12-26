@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="systems" version="1" kind="placeholder" level="Algebra 1" title="Linear systems" tranche="AlgI-m3t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Linear systems.</c:completion>
+    <c:teacher>Find values that satisfy several constraints at once and test the result in context.</c:teacher>
+    <c:parent>Linear systems</c:parent>
+    <c:goal>Find values that satisfy several constraints at once and test the result in context.</c:goal>
+    <c:activity>Compare two mobile plans with different starting fees and rates. When do they cost the same?</c:activity>
+    <c:hint>Use the same input for both plans and check both bills at the intersection.</c:hint>
+  </c:guidance>
+</c:curriculum>

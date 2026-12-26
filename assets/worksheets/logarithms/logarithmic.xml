@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="logarithmic">
+  <w:title>Solving Logarithmic Equations</w:title>
+  <w:gate competency="logarithms" level="logarithmic" after="exponential" />
+  <s:student book="21968586" page="546" />
+  <w:work kind="native">
+    <w:objective>Solve log_5(x)=6. x=15625</w:objective>
+    <w:probe>Rewrite in equivalent exponential form and check the domain.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=2 | rewrite as x=2^1 | check x is positive">
+        <w:prompt>Solve log_2(x)=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=1024 | rewrite as x=4^5 | check x is positive">
+        <w:prompt>Solve log_4(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=25 | rewrite as x=5^2 | check x is positive">
+        <w:prompt>Solve log_5(x)=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=27 | rewrite as x=3^3 | check x is positive">
+        <w:prompt>Solve log_3(x)=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=3125 | rewrite as x=5^5 | check x is positive">
+        <w:prompt>Solve log_5(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=4 | rewrite as x=4^1 | check x is positive">
+        <w:prompt>Solve log_4(x)=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=64 | rewrite as x=2^6 | check x is positive">
+        <w:prompt>Solve log_2(x)=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=1024 | rewrite as x=4^5 | check x is positive">
+        <w:prompt>Solve log_4(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=15625 | rewrite as x=5^6 | check x is positive">
+        <w:prompt>Solve log_5(x)=6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=3125 | rewrite as x=5^5 | check x is positive">
+        <w:prompt>Solve log_5(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2 | rewrite as x=2^1 | check x is positive">
+        <w:prompt>Solve log_2(x)=1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=256 | rewrite as x=4^4 | check x is positive">
+        <w:prompt>Solve log_4(x)=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=256 | rewrite as x=4^4 | check x is positive">
+        <w:prompt>Solve log_4(x)=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=1024 | rewrite as x=4^5 | check x is positive">
+        <w:prompt>Solve log_4(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=4096 | rewrite as x=4^6 | check x is positive">
+        <w:prompt>Solve log_4(x)=6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=64 | rewrite as x=4^3 | check x is positive">
+        <w:prompt>Solve log_4(x)=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=81 | rewrite as x=3^4 | check x is positive">
+        <w:prompt>Solve log_3(x)=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=27 | rewrite as x=3^3 | check x is positive">
+        <w:prompt>Solve log_3(x)=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=32 | rewrite as x=2^5 | check x is positive">
+        <w:prompt>Solve log_2(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=3 | rewrite as x=3^1 | check x is positive">
+        <w:prompt>Solve log_3(x)=1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=4 | rewrite as x=2^2 | check x is positive">
+        <w:prompt>Solve log_2(x)=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=4 | rewrite as x=2^2 | check x is positive">
+        <w:prompt>Solve log_2(x)=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=3125 | rewrite as x=5^5 | check x is positive">
+        <w:prompt>Solve log_5(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=4 | rewrite as x=4^1 | check x is positive">
+        <w:prompt>Solve log_4(x)=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=15625 | rewrite as x=5^6 | check x is positive">
+        <w:prompt>Solve log_5(x)=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=5 | rewrite as x=5^1 | check x is positive">
+        <w:prompt>Solve log_5(x)=1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=16 | rewrite as x=4^2 | check x is positive">
+        <w:prompt>Solve log_4(x)=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=243 | rewrite as x=3^5 | check x is positive">
+        <w:prompt>Solve log_3(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=16 | rewrite as x=4^2 | check x is positive">
+        <w:prompt>Solve log_4(x)=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=256 | rewrite as x=4^4 | check x is positive">
+        <w:prompt>Solve log_4(x)=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=25 | rewrite as x=5^2 | check x is positive">
+        <w:prompt>Solve log_5(x)=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=32 | rewrite as x=2^5 | check x is positive">
+        <w:prompt>Solve log_2(x)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=5 | rewrite as x=5^1 | check x is positive">
+        <w:prompt>Solve log_5(x)=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=625 | rewrite as x=5^4 | check x is positive">
+        <w:prompt>Solve log_5(x)=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=9 | rewrite as x=3^2 | check x is positive">
+        <w:prompt>Solve log_3(x)=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=1024 | rewrite as x=4^5 | check x is positive">
+        <w:prompt>Solve log_4(x)=5.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

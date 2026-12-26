@@ -1,61 +1,137 @@
 const assert = require('node:assert/strict');
 const {execFileSync} = require('node:child_process');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
 const {chromium} = require('playwright');
 const origin = process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
 
+function printedPages(file){
+  // Embedded scans can exceed the capacity of a synchronous stdin pipe.
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'primrose-print-'));
+  try{
+    const pdf=path.join(dir,'sheet.pdf');
+    fs.writeFileSync(pdf,file);
+    const fd=fs.openSync(pdf,'r');
+    try{
+      return execFileSync('pdftotext',['-','-'],{stdio:[fd,'pipe','pipe'],timeout:15000}).toString().split('\f');
+    }finally{fs.closeSync(fd)}
+  }finally{fs.rmSync(dir,{recursive:true})}
+}
+
 async function run(browser){
   const page = await browser.newPage({viewport:{width:1320,height:970}});
-  page.setDefaultTimeout(4000);
+  page.setDefaultTimeout(15000);
   const errors = [];
-  page.on('pageerror',error=>errors.push(error));
+  page.on('pageerror',error=>errors.push([page.url(), error.message]));
+  page.on('requestfailed',req=>{
+    if(req.resourceType()==='script') errors.push([page.url(),req.url(),req.failure()]);
+  });
+  page.on('response',res=>{
+    if(res.request().resourceType()==='script' && !res.ok()) errors.push([page.url(),res.url(),res.status()]);
+  });
   const open = path=>page.goto(origin+'/'+path);
   await open('map.html');
-  await page.waitForSelector('.room');
-  assert.equal(await page.locator('.room').count(),15);
+  await page.waitForSelector('.room',{state:'attached'});
+  assert.deepEqual(await page.locator('#math .level').evaluateAll(nodes=>nodes.map(n=>n.dataset.level)),
+    ['Foundations','Grade 6','Grade 7','Grade 8','Algebra 1','Geometry','Algebra 2']);
+  assert.equal(await page.locator('#branches > .subject').count(),2);
+  assert.equal(await page.locator('#math .level .room').count(),325);
+  await page.pdf({path:'.runtime/overview.pdf',format:'Letter'});
+  await page.selectOption('#grade','Grade 6');
+  assert.equal(await page.locator('.room:visible').count(),66);
+  assert.equal(await page.locator('.room').count(),325);
+  await page.selectOption('#grade','Grade 8');
+  assert.equal(await page.locator('.level:visible .module').count(),5);
+  assert.equal(await page.locator('.room:visible').count(),50);
+  assert.equal(await page.locator('.module:visible #equations .room:visible').count(),2);
+  await page.selectOption('#grade','Grade 7');
+  assert.equal(await page.locator('.room:visible').count(),52);
+  for(const [level,count] of [['Geometry',58],['Algebra 2',50]]){
+    await page.selectOption('#grade',level);
+    assert.equal(await page.locator('.level:visible .module').count(),5);
+    assert.equal(await page.locator('.room:visible').count(),count);
+  }
+  await page.selectOption('#grade','Algebra 1');
+  assert.equal(await page.locator('.room:visible').count(),46);
+  await page.click('#powers .room summary');
+  await page.click('#powers .cta');
+  await page.waitForSelector('#print:enabled');
+  assert.equal(await page.locator('section.generated .task').count(),3);
+  const sourceGrader=await browser.newPage();
+  const sourceId=await page.evaluate(()=>current.id);
+  for(const target of ['unknown','signs']){
+    await sourceGrader.setContent('<pre>PRIMER1 '+sourceId+' CCCCCC properties C* '+target+'</pre>');
+    await page.locator('input').setInputFiles({name:'graded.pdf',mimeType:'application/pdf',buffer:await sourceGrader.pdf()});
+    if(target==='unknown') await page.waitForSelector('[role=status]:has-text("Invalid supporting")');
+  }
+  await page.waitForSelector('#assignments a[href="remedy-signs.html"]');
+  assert.equal(await page.evaluate(()=>current.room),'properties');
+  await sourceGrader.close();
+  await page.click('.preview a');
+  await page.click('#powers .room summary');
+  await page.selectOption('#grade','Grade 8');
   await page.click('#equations [data-key="balance"] summary');
   await page.click('[href="#teacher"]');
   await page.waitForSelector('.info');
-  await page.selectOption('.content select','4');
+  await page.selectOption('#equations .content select','4');
   await page.click('[href="#parent"]');
   await page.waitForSelector('small:text("Try together")');
   await page.click('[href="#teacher"]');
   await page.waitForSelector('.info');
   if(process.env.MAP_SCREENSHOT) await page.screenshot({path:process.env.MAP_SCREENSHOT,fullPage:true});
-  assert.equal(await page.locator('.content select').inputValue(),'4');
+  assert.equal(await page.locator('#equations .content select').inputValue(),'4');
   await page.click('.cta');
   await page.waitForSelector('canvas');
   assert.equal(await page.evaluate(()=>current.seed),4);
   await page.click('.preview a');
   await page.waitForSelector('.info');
   assert.equal(await page.locator('nav [aria-current]').innerText(),'Teacher');
-  assert.equal(await page.locator('.content select').inputValue(),'4');
-  const all = await page.locator('.room').evaluateAll(els=>els.map(e=>[e.parentElement.id,e.dataset.key]));
+  assert.equal(await page.locator('#equations .content select').inputValue(),'4');
+  const all = await page.locator('.branch:has(.line:not([hidden])) .room').evaluateAll(els=>els.map(e=>[e.parentElement.dataset.course,e.dataset.key]));
   for(const [course,key] of all){
     await open('map.html#learner/'+course+'/'+key);
-    await page.click('#'+course+' [data-key="'+key+'"] .cta');
+    await page.click('[data-course="'+course+'"] [data-key="'+key+'"] .cta');
+    await page.waitForLoadState('load');
+    await page.waitForSelector('.preview');
     await page.waitForSelector('canvas');
+    const embedded=await page.locator('img.source').count();
+    if(embedded) await page.waitForSelector('#print:enabled');
     assert.equal(await page.evaluate(()=>typeof current==='undefined'?page.room:current.room),key);
+    assert.deepEqual(errors,[]);
     const file=await page.pdf({preferCSSPageSize:true});
-    const pages=execFileSync('pdftotext',['-','-'],{input:file}).toString().split('\f');
+    const pages=printedPages(file);
     assert.equal(pages.length,3,course+' / '+key+' overflow');
     const [front,back]=pages.map(p=>p.replace(/\s+/g,' '));
     assert(!front.includes('Audit the worksheet'));
     assert(back.includes('Audit the worksheet first'));
     assert(back.includes('UUUUUU defect'));
-    assert(back.includes('room '+key));
+    if(embedded){
+      assert(back.includes('room '+course+'/'+key),course+' / '+key);
+      assert(back.includes('Source fallback'));
+      if(key==='integer') assert(back.includes('C*') && back.includes('signs') && back.includes('reciprocal'));
+    }else{
+      assert(back.includes('room '+key),course+' / '+key);
+    }
     if (key==='graph') {
       assert(back.includes('Constructing a coordinate grid from scratch is outside the target'));
       assert(!front.includes('coordinate grid'));
     }
   }
   assert.deepEqual(await page.evaluate(async()=>[(await indexedDB.databases()).length,localStorage.length]),[0,0]);
+  await open('map.html#teacher/functions/quantities');
+  await page.waitForSelector('#functions a[href$="21754949/download#page=33"]');
+  await page.click('[href="#parent"]');
+  await page.waitForSelector('#functions a[href$="21754913/download#page=25"]');
+  assert.equal(await page.locator('#functions a[href*="21754949"]').count(),0);
   await open('equations.html');
   await page.waitForSelector('canvas');
   const box = await page.locator('canvas').boundingBox();
   await page.mouse.click(box.x+80,box.y+360);
   const saved = await page.evaluate(()=>current);
   await page.click('.map-link');
-  await page.waitForSelector('#equations .current');
+  await page.waitForSelector('[data-course=equations] .current');
+  await page.selectOption('#grade','Grade 8');
   await page.click('#equations [data-key="balance"] summary');
   await page.click('#equations [data-key="balance"] .cta');
   await page.waitForSelector('canvas');

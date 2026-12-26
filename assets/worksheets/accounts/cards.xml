@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="cards">
+  <w:title>Debit Cards vs. Credit Cards</w:title>
+  <w:gate competency="accounts" level="cards" after="checking" />
+  <s:student book="21754626" page="380" />
+  <w:work kind="native">
+    <w:objective>Spend $43 by debit from $45. What remains? How would credit differ? $2 remains; debit uses account funds</w:objective>
+    <w:probe>Track money coming in and money going out separately.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$10 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $209 by debit from $219. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$2 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $211 by debit from $213. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$19 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $177 by debit from $196. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$7 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $30 by debit from $37. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$13 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $145 by debit from $158. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$17 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $283 by debit from $300. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$17 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $143 by debit from $160. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$10 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $190 by debit from $200. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$1 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $137 by debit from $138. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$1 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $32 by debit from $33. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$17 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $248 by debit from $265. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$4 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $100 by debit from $104. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$13 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $43 by debit from $56. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$4 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $51 by debit from $55. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$13 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $236 by debit from $249. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$17 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $202 by debit from $219. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$6 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $286 by debit from $292. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$6 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $132 by debit from $138. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$20 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $84 by debit from $104. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$2 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $296 by debit from $298. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$7 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $84 by debit from $91. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$20 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $158 by debit from $178. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $95 by debit from $96. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$10 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $201 by debit from $211. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$19 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $202 by debit from $221. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$15 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $119 by debit from $134. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$6 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $158 by debit from $164. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$17 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $220 by debit from $237. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$18 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $87 by debit from $105. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$18 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $79 by debit from $97. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$14 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $148 by debit from $162. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$7 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $35 by debit from $42. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$11 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $91 by debit from $102. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$19 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $37 by debit from $56. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$11 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $149 by debit from $160. What remains? How would credit differ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$16 remains; debit uses account funds | credit is borrowed money to repay">
+        <w:prompt>Spend $222 by debit from $238. What remains? How would credit differ?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

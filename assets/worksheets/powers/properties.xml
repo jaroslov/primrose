@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="properties">
+  <w:title>Analyze properties of powers</w:title>
+  <w:gate competency="powers" level="properties" after="integer" />
+  <s:student book="21754939" page="66" exercise="78" />
+  <w:remediation id="signs">A negative factor lost its sign during copying.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Justify each simplification. Multiplying powers of a common base adds exponents. Raising a power to a power multiplies them.</w:objective>
+    <w:probe>How could you show why (x²)³ and x² · x³ give different results?</w:probe>
+    <w:item id="1" answer="Check the three rules and examples that correctly illustrate them.">Write</w:item>
+    <w:item id="2" answer="24x⁸y⁷ and 21a³b¹⁰. Check both products and justification of the steps.">1–2</w:item>
+    <w:item id="3" answer="64m⁶n¹⁵ and −243x³⁵y¹⁵. Check distribution of the power and treatment of signs and zero powers.">3–4</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x^8; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^4)^2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^8; same-base product adds exponents.">
+        <w:prompt>Simplify (m^4)(m^4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^7; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^4)(x^4)/(x^1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x^12; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^6)^2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^6; same-base product adds exponents.">
+        <w:prompt>Simplify (m^3)(m^3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^5; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^3)(x^3)/(x^1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x^16; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^4)^4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^8; same-base product adds exponents.">
+        <w:prompt>Simplify (m^5)(m^3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^7; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^5)(x^3)/(x^1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x^10; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^5)^2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^6; same-base product adds exponents.">
+        <w:prompt>Simplify (m^3)(m^3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^3; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^3)(x^3)/(x^3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x^2; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^2)^1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^6; same-base product adds exponents.">
+        <w:prompt>Simplify (m^3)(m^3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^4; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^3)(x^3)/(x^2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x^8; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^2)^4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^8; same-base product adds exponents.">
+        <w:prompt>Simplify (m^4)(m^4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^6; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^4)(x^4)/(x^2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x^10; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^5)^2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^9; same-base product adds exponents.">
+        <w:prompt>Simplify (m^5)(m^4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^7; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^5)(x^4)/(x^2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x^12; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^6)^2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^6; same-base product adds exponents.">
+        <w:prompt>Simplify (m^4)(m^2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^3; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^4)(x^2)/(x^3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x^2; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^2)^1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^8; same-base product adds exponents.">
+        <w:prompt>Simplify (m^4)(m^4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^5; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^4)(x^4)/(x^3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="x^6; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^6)^1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^7; same-base product adds exponents.">
+        <w:prompt>Simplify (m^3)(m^4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^4; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^3)(x^4)/(x^3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="x^12; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^4)^3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^7; same-base product adds exponents.">
+        <w:prompt>Simplify (m^3)(m^4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^6; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^3)(x^4)/(x^1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="x^4; power of a power multiplies exponents.">
+        <w:prompt>Simplify (x^2)^2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="m^5; same-base product adds exponents.">
+        <w:prompt>Simplify (m^3)(m^2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x^3; add product exponents, then subtract quotient exponent.">
+        <w:prompt>For x≠0, simplify (x^3)(x^2)/(x^2).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

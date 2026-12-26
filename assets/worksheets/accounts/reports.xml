@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reports">
+  <w:title>Understanding Credit Reports</w:title>
+  <w:gate competency="accounts" level="reports" after="cards" />
+  <s:student book="21754626" page="396" />
+  <w:work kind="native">
+    <w:objective>A score of 671 changes by -13. Find it. Name one item on a credit report. 658</w:objective>
+    <w:probe>Track money coming in and money going out separately.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="668 | examples include payment history or account balances">
+        <w:prompt>A score of 638 changes by 30. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="617 | examples include payment history or account balances">
+        <w:prompt>A score of 627 changes by -10. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="735 | examples include payment history or account balances">
+        <w:prompt>A score of 733 changes by 2. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="695 | examples include payment history or account balances">
+        <w:prompt>A score of 689 changes by 6. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="668 | examples include payment history or account balances">
+        <w:prompt>A score of 691 changes by -23. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="643 | examples include payment history or account balances">
+        <w:prompt>A score of 657 changes by -14. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="504 | examples include payment history or account balances">
+        <w:prompt>A score of 510 changes by -6. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="646 | examples include payment history or account balances">
+        <w:prompt>A score of 625 changes by 21. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="674 | examples include payment history or account balances">
+        <w:prompt>A score of 662 changes by 12. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="658 | examples include payment history or account balances">
+        <w:prompt>A score of 623 changes by 35. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="679 | examples include payment history or account balances">
+        <w:prompt>A score of 670 changes by 9. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="588 | examples include payment history or account balances">
+        <w:prompt>A score of 617 changes by -29. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="483 | examples include payment history or account balances">
+        <w:prompt>A score of 512 changes by -29. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="762 | examples include payment history or account balances">
+        <w:prompt>A score of 728 changes by 34. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="564 | examples include payment history or account balances">
+        <w:prompt>A score of 580 changes by -16. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="544 | examples include payment history or account balances">
+        <w:prompt>A score of 523 changes by 21. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="513 | examples include payment history or account balances">
+        <w:prompt>A score of 531 changes by -18. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="735 | examples include payment history or account balances">
+        <w:prompt>A score of 716 changes by 19. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="716 | examples include payment history or account balances">
+        <w:prompt>A score of 682 changes by 34. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="585 | examples include payment history or account balances">
+        <w:prompt>A score of 587 changes by -2. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="624 | examples include payment history or account balances">
+        <w:prompt>A score of 591 changes by 33. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="603 | examples include payment history or account balances">
+        <w:prompt>A score of 564 changes by 39. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="512 | examples include payment history or account balances">
+        <w:prompt>A score of 526 changes by -14. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="620 | examples include payment history or account balances">
+        <w:prompt>A score of 602 changes by 18. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="720 | examples include payment history or account balances">
+        <w:prompt>A score of 684 changes by 36. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="770 | examples include payment history or account balances">
+        <w:prompt>A score of 757 changes by 13. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="531 | examples include payment history or account balances">
+        <w:prompt>A score of 506 changes by 25. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="676 | examples include payment history or account balances">
+        <w:prompt>A score of 682 changes by -6. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="764 | examples include payment history or account balances">
+        <w:prompt>A score of 724 changes by 40. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="629 | examples include payment history or account balances">
+        <w:prompt>A score of 638 changes by -9. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="736 | examples include payment history or account balances">
+        <w:prompt>A score of 700 changes by 36. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="551 | examples include payment history or account balances">
+        <w:prompt>A score of 567 changes by -16. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="704 | examples include payment history or account balances">
+        <w:prompt>A score of 724 changes by -20. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="651 | examples include payment history or account balances">
+        <w:prompt>A score of 628 changes by 23. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="512 | examples include payment history or account balances">
+        <w:prompt>A score of 515 changes by -3. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="581 | examples include payment history or account balances">
+        <w:prompt>A score of 571 changes by 10. Find it. Name one item on a credit report.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

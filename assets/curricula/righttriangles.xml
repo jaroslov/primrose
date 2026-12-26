@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="righttriangles" version="1" kind="placeholder" level="Grade 8" title="The Pythagorean theorem" tranche="8-m5t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed The Pythagorean theorem.</c:completion>
+    <c:teacher>Measure the sides of a rectangular screen. Predict the diagonal and check it.</c:teacher>
+    <c:parent>The Pythagorean theorem</c:parent>
+    <c:goal>Explore the pythagorean theorem.</c:goal>
+    <c:activity>Measure the sides of a rectangular screen. Predict the diagonal and check it.</c:activity>
+    <c:hint>Identify the hypotenuse before using the sum of the squared leg lengths.</c:hint>
+  </c:guidance>
+</c:curriculum>

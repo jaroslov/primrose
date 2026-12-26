@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equal">
+  <w:title>Modeling Equations as Equal Expressions</w:title>
+  <w:gate competency="equationmodels" level="equal" entry="yes" />
+  <s:student book="21754730" page="456" />
+  <w:work kind="native">
+    <w:objective>If x=-2, what is the common value of 3x and x+x+x? -6.</w:objective>
+    <w:probe>Show the same operation on both sides.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="3. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=1, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−9)=2x−18 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+8=6; n=-2. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘8 more than n equals 6.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="12. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=4, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−8)=2x−16 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+4=2; n=-2. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘4 more than n equals 2.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="-15. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=-5, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−8)=2x−16 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+2=1; n=-1. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘2 more than n equals 1.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="12. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=4, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−1)=2x−2 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+5=1; n=-4. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘5 more than n equals 1.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-6. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=-2, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−8)=2x−16 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+5=11; n=6. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘5 more than n equals 11.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="-6. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=-2, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x+3)=2x+6 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+11=10; n=-1. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘11 more than n equals 10.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-15. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=-5, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−2)=2x−4 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+11=9; n=-2. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘11 more than n equals 9.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-12. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=-4, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−3)=2x−6 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+7=12; n=5. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘7 more than n equals 12.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-3. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=-1, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−3)=2x−6 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+5=1; n=-4. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘5 more than n equals 1.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="12. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=4, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−4)=2x−8 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+9=7; n=-2. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘9 more than n equals 7.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-18. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=-6, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−3)=2x−6 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+11=13; n=2. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘11 more than n equals 13.’</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="9. | Substitutes x. | Checks equal expressions.">
+        <w:prompt>If x=3, what is the common value of 3x and x+x+x?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="All real x; both sides simplify identically. | Simplifies both sides. | Recognizes identity.">
+        <w:prompt>Solve 2(x−2)=2x−4 for x. What does the identity show?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="n+9=11; n=2. | Translates words. | Finds solution.">
+        <w:prompt>Write an equation for ‘9 more than n equals 11.’</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

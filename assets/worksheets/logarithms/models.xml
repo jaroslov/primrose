@@ -1,0 +1,251 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="models">
+  <w:title>Modeling with Linear, Quadratic, and Exponential Functions</w:title>
+  <w:gate competency="logarithms" level="models" after="applications" />
+  <s:student book="21968586" page="580" />
+  <w:work kind="native">
+    <w:objective>Data at x=0,1,2,3 are [1, 2, 3, 4]. Choose linear, quadratic, or exponential. linear; y=1x+1</w:objective>
+    <w:probe>Rewrite in equivalent exponential form and check the domain.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="quadratic; y=3x²+3 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 6, 15, 30]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 32">
+          <g:points id="0" points="0,3 1,6 2,15 3,30" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="quadratic; y=2x²+1 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 3, 9, 19]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 21">
+          <g:points id="0" points="0,1 1,3 2,9 3,19" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=1·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 2, 4, 8]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 10">
+          <g:points id="0" points="0,1 1,2 2,4 3,8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="quadratic; y=2x²+5 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [5, 7, 13, 23]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 25">
+          <g:points id="0" points="0,5 1,7 2,13 3,23" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="linear; y=5x+7 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [7, 12, 17, 22]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 24">
+          <g:points id="0" points="0,7 1,12 2,17 3,22" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=1·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 3, 9, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,1 1,3 2,9 3,27" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="exponential; y=1·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 3, 9, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,1 1,3 2,9 3,27" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="exponential; y=2·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [2, 4, 8, 16]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 18">
+          <g:points id="0" points="0,2 1,4 2,8 3,16" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="linear; y=3x+6 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [6, 9, 12, 15]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 17">
+          <g:points id="0" points="0,6 1,9 2,12 3,15" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="quadratic; y=3x²+0 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [0, 3, 12, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,0 1,3 2,12 3,27" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="exponential; y=1·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 2, 4, 8]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 10">
+          <g:points id="0" points="0,1 1,2 2,4 3,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=1·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 3, 9, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,1 1,3 2,9 3,27" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="exponential; y=1·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 3, 9, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,1 1,3 2,9 3,27" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="quadratic; y=3x²+0 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [0, 3, 12, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,0 1,3 2,12 3,27" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="quadratic; y=2x²+3 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 5, 11, 21]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 23">
+          <g:points id="0" points="0,3 1,5 2,11 3,21" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="linear; y=3x+1 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 4, 7, 10]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 12">
+          <g:points id="0" points="0,1 1,4 2,7 3,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="exponential; y=1·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 3, 9, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,1 1,3 2,9 3,27" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=2·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [2, 4, 8, 16]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 18">
+          <g:points id="0" points="0,2 1,4 2,8 3,16" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="linear; y=3x+3 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 6, 9, 12]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 14">
+          <g:points id="0" points="0,3 1,6 2,9 3,12" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="quadratic; y=3x²+4 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [4, 7, 16, 31]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 33">
+          <g:points id="0" points="0,4 1,7 2,16 3,31" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=2·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [2, 4, 8, 16]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 18">
+          <g:points id="0" points="0,2 1,4 2,8 3,16" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="linear; y=2x+6 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [6, 8, 10, 12]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 14">
+          <g:points id="0" points="0,6 1,8 2,10 3,12" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="linear; y=2x+7 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [7, 9, 11, 13]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 15">
+          <g:points id="0" points="0,7 1,9 2,11 3,13" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=3·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 6, 12, 24]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 26">
+          <g:points id="0" points="0,3 1,6 2,12 3,24" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="quadratic; y=1x²+5 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [5, 6, 9, 14]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 16">
+          <g:points id="0" points="0,5 1,6 2,9 3,14" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="exponential; y=1·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 3, 9, 27]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 29">
+          <g:points id="0" points="0,1 1,3 2,9 3,27" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="linear; y=3x+3 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 6, 9, 12]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 14">
+          <g:points id="0" points="0,3 1,6 2,9 3,12" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="exponential; y=3·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 9, 27, 81]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 83">
+          <g:points id="0" points="0,3 1,9 2,27 3,81" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="linear; y=3x+7 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [7, 10, 13, 16]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 18">
+          <g:points id="0" points="0,7 1,10 2,13 3,16" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=3·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 6, 12, 24]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 26">
+          <g:points id="0" points="0,3 1,6 2,12 3,24" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="exponential; y=3·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 6, 12, 24]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 26">
+          <g:points id="0" points="0,3 1,6 2,12 3,24" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="exponential; y=3·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 9, 27, 81]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 83">
+          <g:points id="0" points="0,3 1,9 2,27 3,81" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="quadratic; y=1x²+1 | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 2, 5, 10]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 12">
+          <g:points id="0" points="0,1 1,2 2,5 3,10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="exponential; y=3·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 6, 12, 24]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 26">
+          <g:points id="0" points="0,3 1,6 2,12 3,24" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="exponential; y=3·3^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [3, 9, 27, 81]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 83">
+          <g:points id="0" points="0,3 1,9 2,27 3,81" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="exponential; y=1·2^x | compare first or second differences/ratios | select matching model family">
+        <w:prompt>Data at x=0,1,2,3 are [1, 2, 4, 8]. Choose linear, quadratic, or exponential.</w:prompt>
+        <g:plane id="0" bounds="0 4 0 10">
+          <g:points id="0" points="0,1 1,2 2,4 3,8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

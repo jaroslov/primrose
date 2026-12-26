@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sine">
+  <w:title>Exploring Sine and Cosine Ratios</w:title>
+  <w:gate competency="trigonometry" level="sine" after="tangent" />
+  <s:student book="21979368" page="220" exercise="242" />
+  <w:work kind="placeholder">
+    <w:objective>Label the sides relative to the reference angle.</w:objective>
+    <w:probe>Explain your approach to exploring sine and cosine ratios.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write 1</w:item>
+    <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 2</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1a</w:item>
+  </w:work>
+</w:worksheet>

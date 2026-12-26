@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="evaluate">
+  <w:title>Evaluating Algebraic Expressions</w:title>
+  <w:gate competency="rationaloperations" level="evaluate" after="properties" />
+  <s:student book="21754730" page="416" />
+  <w:work kind="native">
+    <w:objective>Evaluate 3x−12 for x=-5. -27.</w:objective>
+    <w:probe>Use parentheses when substituting negative numbers.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="-27. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x−12 for x=-5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=-5, y=0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-23. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=0, b=12, c=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-18. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x−6 for x=-4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=-4, y=-8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-16. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=-8, b=6, c=12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="13. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x+10 for x=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-21. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=1, y=-11.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-12. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=-11, b=-10, c=-10.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="-15. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x−6 for x=-3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=-3, y=-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-17. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=-5, b=6, c=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="24. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x+3 for x=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="39. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=7, y=-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-13. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=-5, b=-3, c=-9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="7. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x+4 for x=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=1, y=7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="33. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=7, b=-4, c=11.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="7. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x+10 for x=-1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=-1, y=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=6, b=-10, c=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="26. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x+8 for x=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=6, y=-2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=-2, b=-8, c=0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-8. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x+1 for x=-3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=-3, y=-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-8. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=-5, b=-1, c=0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="-10. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x−7 for x=-1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=-1, y=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-11. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=2, b=7, c=-1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="20. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x+11 for x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=3, y=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=6, b=-11, c=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="4. | Substitutes x. | Follows order of operations.">
+        <w:prompt>Evaluate 3x−5 for x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13. | Substitutes both values. | Squares before adding.">
+        <w:prompt>Evaluate x²+2y for x=3, y=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6. | Substitutes values. | Distributes and simplifies.">
+        <w:prompt>Evaluate 2(a−b)+c for a=2, b=5, c=12.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

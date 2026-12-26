@@ -44,3 +44,25 @@ summary{cursor:pointer}
 section:has(.direction) li.task{font:3.4cqw Georgia}
 @media print{#terms{display:block;white-space:nowrap}}
 li.task svg.response{width:54cqw;height:20cqw;margin:0 auto}
+section.embedded{aspect-ratio:auto}
+section.embedded>:not(.source,canvas){display:none}
+img.source{display:block;width:100%}
+@media print{
+ section.embedded{width:7in}
+ main:has(.embedded) article{font-size:10pt;line-height:1.22}
+}
+section.generated h1{font-size:4.15cqw}
+section.generated.long-title h1{font-size:3.5cqw;line-height:1.1}
+section.generated .example{font-size:2.1cqw}
+section.generated .direction{font-size:2.05cqw;margin:1.3cqw 7cqw}
+section.generated ol{inset:24% 6% 2%;grid-template-rows:repeat(3,minmax(0,1fr))}
+section.generated li.task{font:2.35cqw/1.35 system-ui;white-space:pre-line;position:relative}
+.generated .planes{position:absolute;right:0;top:1cqw;display:flex;gap:.4cqw}
+.generated .planes svg{width:28cqw;height:28cqw;margin:0}
+.generated .task:has(.planes){padding-right:30cqw}
+.generated .task:has(.planes svg:nth-child(2)){padding-right:46cqw;font-size:2.05cqw}
+.generated .planes:has(svg:nth-child(2)) svg{width:22cqw}
+.generated .task:has(.planes svg:nth-child(3)){padding:1cqw 0;font-size:2cqw}
+.generated .planes:has(svg:nth-child(3)){top:6cqw;left:0;justify-content:space-evenly}
+.generated .planes:has(svg:nth-child(3)) svg{width:23cqw;height:23cqw}
+@media print{main:has(.generated) article{font-size:10pt;line-height:1.21}}

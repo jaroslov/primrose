@@ -21,7 +21,7 @@ def moves(course, book, room, passed):
         return
 
     known = passed | {room}
-    if course == 'equations':
+    if 'required' in book:
         for target in node['requires']:
             yield 'repair', target, passed - {target}
         for target in node['pass']:
@@ -120,17 +120,28 @@ def explore(course, book):
 def verify(base, report=None):
     readers = {'addition': publish.addition, 'ratios': lambda b: publish.ratios(b)[1],
                'equations': publish.equations}
+    for name, kind, _ in publish.practice_courses(base):
+        if kind == 'placeholder':
+            readers[name] = lambda edition, name=name: publish.placeholder(edition, name)[0]
+        else:
+            readers[name] = lambda edition, name=name: publish.equations(edition, name=name)
     errors = []
     results = {}
     for course, read in readers.items():
         try:
             book = read(base)
-            results[course] = (len(book['rooms']), explore(course, book))
+            results[course] = (len(book['rooms']), 0 if book.get('placeholder') else explore(course, book))
             if report:
                 report(course, *results[course])
         except (ValueError, KeyError, ET.ParseError, OSError) as error:
             errors.append(f'{course}: {error}')
-    expected = {Path('sources/ratios.xml')}
+    expected = {Path('sources/ratios.xml'),Path('sources/assignments.xml')}
+    for path in (base/'remediation').glob('*.xml'):
+        expected.add(path.relative_to(base))
+        try:
+            publish.remedy_page(path)
+        except (ValueError, KeyError, ET.ParseError, OSError) as error:
+            errors.append(f'{path.name}: {error}')
     for name in readers:
         expected.add(Path('curricula') / f'{name}.xml')
         expected.update(path.relative_to(base) for path in (base/'worksheets'/name).glob('*.xml'))
@@ -139,7 +150,10 @@ def verify(base, report=None):
         expected.add(Path('catalogs/math.xml'))
         try:
             import catalog
-            catalog.read(path)
+            from compiler.source_index import resources
+            _, _, practice, _ = publish.edition(base, publish.ROOM_ALLOWLIST)
+            _, linked = resources(base, catalog.read(path)['courses'], practice)
+            expected.update(Path('sources')/(name+'.xml') for name in linked)
         except (ValueError, KeyError, ET.ParseError, OSError) as error:
             errors.append(f'math catalog: {error}')
     extra = sorted(str(path.relative_to(base)) for path in base.rglob('*.xml')
@@ -156,7 +170,10 @@ if __name__ == '__main__':
     parser.add_argument('edition', nargs='?', type=Path, default=publish.ROOT/'assets')
     try:
         def report(name, rooms, states):
-            print(f'{name}: {rooms} rooms, {states} reachable learner states verified', flush=True)
+            if states == 0:
+                print(f'{name}: ungraded placeholder verified', flush=True)
+            else:
+                print(f'{name}: {rooms} rooms, {states} reachable learner states verified', flush=True)
 
         verify(parser.parse_args().edition, report)
     except ValueError as error:

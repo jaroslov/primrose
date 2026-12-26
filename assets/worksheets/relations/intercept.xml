@@ -1,0 +1,254 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="intercept">
+  <w:title>Slope-intercept form</w:title>
+  <w:gate competency="relations" level="intercept" after="context" />
+  <s:student book="21754884" page="394" exercise="408" />
+  <w:work kind="placeholder">
+    <w:objective>Find the rate of change and the output when the input is zero.</w:objective>
+    <w:probe>Compare two taxi fares with different starting fees and per-mile charges.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Find the rate of change and the output when the input is zero.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="rate=4; output at x=0 is -1.">
+        <w:prompt>For y=4x+(-1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=1; output at x=0 is 0.">
+        <w:prompt>For y=1x+(0), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=-2; output at x=0 is -4.">
+        <w:prompt>For y=-2x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="rate=3; output at x=0 is 4.">
+        <w:prompt>For y=3x+(4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=2; output at x=0 is 2.">
+        <w:prompt>For y=2x+(2), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=4; output at x=0 is -4.">
+        <w:prompt>For y=4x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="rate=-2; output at x=0 is 0.">
+        <w:prompt>For y=-2x+(0), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=-2; output at x=0 is 1.">
+        <w:prompt>For y=-2x+(1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=3; output at x=0 is 4.">
+        <w:prompt>For y=3x+(4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="rate=-3; output at x=0 is 4.">
+        <w:prompt>For y=-3x+(4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=3; output at x=0 is -1.">
+        <w:prompt>For y=3x+(-1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=4; output at x=0 is 4.">
+        <w:prompt>For y=4x+(4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="rate=3; output at x=0 is -1.">
+        <w:prompt>For y=3x+(-1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=-3; output at x=0 is 0.">
+        <w:prompt>For y=-3x+(0), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=-2; output at x=0 is -4.">
+        <w:prompt>For y=-2x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="rate=1; output at x=0 is -3.">
+        <w:prompt>For y=1x+(-3), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=3; output at x=0 is 2.">
+        <w:prompt>For y=3x+(2), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=-4; output at x=0 is -4.">
+        <w:prompt>For y=-4x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="rate=3; output at x=0 is 1.">
+        <w:prompt>For y=3x+(1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=3; output at x=0 is -1.">
+        <w:prompt>For y=3x+(-1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=-3; output at x=0 is -4.">
+        <w:prompt>For y=-3x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="rate=4; output at x=0 is -2.">
+        <w:prompt>For y=4x+(-2), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=-3; output at x=0 is 1.">
+        <w:prompt>For y=-3x+(1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=-1; output at x=0 is -3.">
+        <w:prompt>For y=-1x+(-3), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="rate=-1; output at x=0 is -4.">
+        <w:prompt>For y=-1x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=-1; output at x=0 is 0.">
+        <w:prompt>For y=-1x+(0), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=4; output at x=0 is 1.">
+        <w:prompt>For y=4x+(1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="rate=2; output at x=0 is -4.">
+        <w:prompt>For y=2x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=1; output at x=0 is -3.">
+        <w:prompt>For y=1x+(-3), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=1; output at x=0 is 0.">
+        <w:prompt>For y=1x+(0), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="rate=-1; output at x=0 is 2.">
+        <w:prompt>For y=-1x+(2), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=-2; output at x=0 is 3.">
+        <w:prompt>For y=-2x+(3), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=-4; output at x=0 is -4.">
+        <w:prompt>For y=-4x+(-4), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="rate=3; output at x=0 is -3.">
+        <w:prompt>For y=3x+(-3), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="rate=4; output at x=0 is -1.">
+        <w:prompt>For y=4x+(-1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="rate=2; output at x=0 is 1.">
+        <w:prompt>For y=2x+(1), report rate and output when input is zero.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="indirect">
+  <w:title>Application of Similar Triangles</w:title>
+  <w:gate competency="similarity" level="indirect" after="means" />
+  <s:student book="21979368" page="134" exercise="148" />
+  <w:work kind="placeholder">
+    <w:objective>Keep corresponding lengths in the same order.</w:objective>
+    <w:probe>Explain your approach to application of similar triangles.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 diagram</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 tree height</w:item>
+  </w:work>
+</w:worksheet>

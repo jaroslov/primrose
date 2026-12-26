@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inference">
+  <w:title>Using Random Samples to Draw Inferences</w:title>
+  <w:gate competency="populations" level="inference" after="random" />
+  <s:student book="21754729" page="236" />
+  <w:work kind="native">
+    <w:objective>A random sample of 150 has mean 22. Predict the population mean cautiously. About 22; sampling variation remains.</w:objective>
+    <w:probe>Who is in the sample and who is in the population?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="About 25; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 80 has mean 25. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 25 and 29. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.025. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 80 contains 2 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="About 32; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 30 has mean 32. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 32 and 36. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.1. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 30 contains 3 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="About 15; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 20 has mean 15. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 15 and 19. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.15. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 20 contains 3 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="About 32; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 40 has mean 32. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 32 and 36. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.375. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 40 contains 15 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="About 22; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 40 has mean 22. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 22 and 26. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.075. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 40 contains 3 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="About 22; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 150 has mean 22. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 22 and 26. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.166667. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 150 contains 25 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="About 15; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 150 has mean 15. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 15 and 19. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.08. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 150 contains 12 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="About 18; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 60 has mean 18. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 18 and 22. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.166667. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 60 contains 10 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="About 24; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 40 has mean 24. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 24 and 28. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.25. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 40 contains 10 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="About 32; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 100 has mean 32. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 32 and 36. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.08. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 100 contains 8 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="About 12; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 150 has mean 12. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 12 and 16. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.0666667. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 150 contains 10 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="About 30; sampling variation remains. | Uses sample estimate. | Notes uncertainty.">
+        <w:prompt>A random sample of 100 has mean 30. Predict the population mean cautiously.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; sample variation may explain the gap. | Avoids certainty. | Mentions sampling variability.">
+        <w:prompt>Two random samples estimate 30 and 34. Are population means certainly different?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0.12. | Uses sample proportion. | Treats as estimate.">
+        <w:prompt>A sample of 100 contains 12 successes. Estimate population proportion.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

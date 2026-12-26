@@ -1,0 +1,230 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="slide">
+  <w:title>Translations</w:title>
+  <w:gate competency="motions" level="slide" after="rigid" />
+  <s:student book="21754884" page="82" exercise="94" />
+  <w:work kind="placeholder">
+    <w:objective>Add the same horizontal and vertical changes to every point.</w:objective>
+    <w:probe>Trace a shape and slide, flip or turn it. Which measurements stay the same?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Add the same horizontal and vertical changes to every point.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="A′=(0,2). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(-2,1) by (2,1). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="-2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[1, 2], [3, 2], [1, 3]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[-2, 1], [0, 1], [-2, 2]] by (3,1); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,1 0,1 -2,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(2,-1). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (1,1). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="A′=(-5,3). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(-2,1) by (-3,2). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="-2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-6, 2], [-4, 2], [-6, 3]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[-2, 1], [0, 1], [-2, 2]] by (-4,1); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,1 0,1 -2,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(2,1). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (1,3). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="A′=(-6,-2). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(-2,1) by (-4,-3). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="-2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-5, 4], [-3, 4], [-5, 5]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[-2, 1], [0, 1], [-2, 2]] by (-3,3); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,1 0,1 -2,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(4,-1). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (3,1). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="A′=(-4,3). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(-1,1) by (-3,2). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="-1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[2, 2], [4, 2], [2, 3]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[-1, 1], [1, 1], [-1, 2]] by (3,1); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,1 1,1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(4,2). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (3,4). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="A′=(-5,1). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(-2,2) by (-3,-1). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="-2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[0, 0], [2, 0], [0, 1]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[-2, 2], [0, 2], [-2, 3]] by (2,-2); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,2 0,2 -2,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,-3). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (-5,-1). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="A′=(4,-3). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(1,-2) by (3,-1). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="1,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[3, -4], [5, -4], [3, -3]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[1, -2], [3, -2], [1, -1]] by (2,-2); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,-2 3,-2 1,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(4,-3). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (3,-1). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="A′=(5,-2). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(2,1) by (3,-3). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-2, -2], [0, -2], [-2, -1]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[2, 1], [4, 1], [2, 2]] by (-4,-3); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,1 4,1 2,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-3,3). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (-4,5). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="A′=(0,-4). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(2,-2) by (-2,-2). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="2,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-2, 0], [0, 0], [-2, 1]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[2, -2], [4, -2], [2, -1]] by (-4,2); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,-2 4,-2 2,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,-1). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (-5,1). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="A′=(-1,-2). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(2,-1) by (-3,-1). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="2,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-1, 2], [1, 2], [-1, 3]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[2, -1], [4, -1], [2, 0]] by (-3,3); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,-1 4,-1 2,0" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,-3). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (-5,-1). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="A′=(3,3). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(1,1) by (2,2). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-2, -1], [0, -1], [-2, 0]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[1, 1], [3, 1], [1, 2]] by (-3,-2); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,1 3,1 1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(4,-3). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (3,-1). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="A′=(5,-1). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(2,2) by (3,-3). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[5, -1], [7, -1], [5, 0]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[2, 2], [4, 2], [2, 3]] by (3,-3); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,2 4,2 2,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-3,1). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (-4,3). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="A′=(4,4). | Adds horizontal shift. | Adds vertical shift.">
+        <w:prompt>Slide A=(2,2) by (2,2). Give A′.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="A">
+          <g:points id="0" points="2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[5, 4], [7, 4], [5, 5]] | Applies shift to all vertices. | Preserves the shape.">
+        <w:prompt>Translate triangle [[2, 2], [4, 2], [2, 3]] by (3,2); list its image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,2 4,2 2,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-3,-2). | Finds Δx. | Finds Δy.">
+        <w:prompt>A translation maps (−1,2) to (-4,0). Give its vector.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

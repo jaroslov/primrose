@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="interest">
+  <w:title>Simple and Compound Interest</w:title>
+  <w:gate competency="budgets" level="interest" entry="yes" />
+  <s:student book="21754730" page="318" />
+  <w:work kind="native">
+    <w:objective>$1000 earns 6% simple interest for 2 years. Find interest and total. Interest $120; total $1120.</w:objective>
+    <w:probe>Separate current balances from changes over time.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Interest $140; total $840. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$700 earns 10% simple interest for 2 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$847.00. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$700 compounds annually at 10% for 2 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 10%, which grows faster over 2 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Interest $180; total $480. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$300 earns 20% simple interest for 3 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$518.40. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$300 compounds annually at 20% for 3 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 20%, which grows faster over 3 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Interest $9; total $109. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$100 earns 3% simple interest for 3 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$109.27. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$100 compounds annually at 3% for 3 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 3%, which grows faster over 3 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Interest $800; total $1200. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$400 earns 20% simple interest for 10 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$2476.69. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$400 compounds annually at 20% for 10 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 20%, which grows faster over 10 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Interest $72; total $472. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$400 earns 6% simple interest for 3 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$476.41. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$400 compounds annually at 6% for 3 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 6%, which grows faster over 3 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Interest $420; total $1420. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$1000 earns 6% simple interest for 7 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1503.63. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$1000 compounds annually at 6% for 7 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 6%, which grows faster over 7 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Interest $270; total $1270. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$1000 earns 3% simple interest for 9 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1304.77. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$1000 compounds annually at 3% for 9 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 3%, which grows faster over 9 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Interest $192; total $792. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$600 earns 4% simple interest for 8 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$821.14. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$600 compounds annually at 4% for 8 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 4%, which grows faster over 8 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Interest $256; total $656. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$400 earns 8% simple interest for 8 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$740.37. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$400 compounds annually at 8% for 8 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 8%, which grows faster over 8 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Interest $1120; total $1920. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$800 earns 20% simple interest for 7 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$2866.54. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$800 compounds annually at 20% for 7 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 20%, which grows faster over 7 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Interest $160; total $1160. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$1000 earns 2% simple interest for 8 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1171.66. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$1000 compounds annually at 2% for 8 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 2%, which grows faster over 8 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Interest $1080; total $1880. | Uses I=Prt. | Adds interest to principal.">
+        <w:prompt>$800 earns 15% simple interest for 9 years. Find interest and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$2814.30. | Uses P(1+r)^t. | Compounds each year.">
+        <w:prompt>$800 compounds annually at 15% for 9 years. Find the balance to the nearest cent.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound, after the first year. | Distinguishes interest types. | Explains interest on interest.">
+        <w:prompt>At 15%, which grows faster over 9 years: simple or compound interest?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

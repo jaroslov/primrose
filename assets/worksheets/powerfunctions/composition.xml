@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="composition">
+  <w:title>Compositions of Functions</w:title>
+  <w:gate competency="powerfunctions" level="composition" after="transformations" />
+  <s:student book="21968586" page="260" />
+  <w:work kind="native">
+    <w:objective>If f(x)=4x+5, g(x)=3x+3, simplify f(g(x)). 12x+17</w:objective>
+    <w:probe>Check the input and output restrictions at each step.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="25x+12 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=5x+2, g(x)=5x+2, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12x+8 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x−4, g(x)=3x+3, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12x−17 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x−1, g(x)=3x−4, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="8x+7 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=2x−1, g(x)=4x+4, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1x+9 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x+4, g(x)=1x+5, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16x−11 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x+1, g(x)=4x−3, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="3x+8 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x+5, g(x)=3x+3, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24x+20 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=6x−4, g(x)=4x+4, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3x+1 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−1, g(x)=3x+2, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="4x−13 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x+3, g(x)=1x−4, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20x−4 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x−4, g(x)=5x+0, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25x−5 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=5x+0, g(x)=5x−1, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="1x+4 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x+2, g(x)=1x+2, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4x+5 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x−3, g(x)=1x+2, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25x−15 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=5x+5, g(x)=5x−4, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="18x−2 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=6x+4, g(x)=3x−1, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12x+17 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x−3, g(x)=3x+5, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4x+5 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x+4, g(x)=4x+1, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5x+25 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=5x+5, g(x)=1x+4, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2x−10 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−5, g(x)=2x−5, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10x+16 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=5x−4, g(x)=2x+4, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="5x−1 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−2, g(x)=5x+1, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2x+0 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−2, g(x)=2x+2, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3x−1 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x+0, g(x)=3x−1, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="4x+22 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x+2, g(x)=1x+5, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6x−7 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=2x−3, g(x)=3x−2, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4x−6 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−3, g(x)=4x−3, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="10x+3 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=2x+3, g(x)=5x+0, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+4 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=3x+1, g(x)=3x+1, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2x−2 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−3, g(x)=2x+1, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="4x+14 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x−2, g(x)=1x+4, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4x−1 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−5, g(x)=4x+4, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8x+1 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=2x−1, g(x)=4x+1, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="8x−10 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=4x+2, g(x)=2x−3, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15x+26 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=5x+1, g(x)=3x+5, simplify f(g(x)).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3x−4 | substitute g into f | distribute and combine constants">
+        <w:prompt>If f(x)=1x−3, g(x)=3x−1, simplify f(g(x)).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

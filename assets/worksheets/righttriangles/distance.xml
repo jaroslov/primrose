@@ -1,0 +1,194 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="distance">
+  <w:title>Distance on a grid</w:title>
+  <w:gate competency="righttriangles" level="distance" after="converse" />
+  <s:student book="21754882" page="432" exercise="442" />
+  <w:work kind="placeholder">
+    <w:objective>Use horizontal and vertical differences as the legs of a right triangle.</w:objective>
+    <w:probe>Measure the sides of a rectangular screen. Predict the diagonal and check it.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write and 1</w:item>
+    <w:item id="2" answer="Use horizontal and vertical differences as the legs of a right triangle.">2a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="√(2²+8²)=√68. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, 0) and (2, 8).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0" />
+          <g:points id="1" points="2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9 and 4 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 9 and y by 4. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√25 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 3 and y by 4. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="√(6²+7²)=√85. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, -1) and (6, 6).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,-1" />
+          <g:points id="1" points="6,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 and 8 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 3 and y by 8. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√29 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 5 and y by 2. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="√(3²+4²)=√25. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, -1) and (3, 3).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,-1" />
+          <g:points id="1" points="3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5 and 2 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 5 and y by 2. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√128 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 8 and y by 8. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="√(8²+3²)=√73. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (-1, 0) and (7, 3).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="-1,0" />
+          <g:points id="1" points="7,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 and 8 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 3 and y by 8. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√61 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 5 and y by 6. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="√(8²+3²)=√73. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, 0) and (8, 3).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0" />
+          <g:points id="1" points="8,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4 and 9 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 4 and y by 9. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√29 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 5 and y by 2. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="√(3²+8²)=√73. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (-1, 0) and (2, 8).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="-1,0" />
+          <g:points id="1" points="2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4 and 9 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 4 and y by 9. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√82 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 9 and y by 1. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="√(3²+8²)=√73. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, -1) and (3, 7).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,-1" />
+          <g:points id="1" points="3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5 and 2 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 5 and y by 2. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√74 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 7 and y by 5. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="√(9²+1²)=√82. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (-1, -1) and (8, 0).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="-1,-1" />
+          <g:points id="1" points="8,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 and 7 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 6 and y by 7. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√68 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 2 and y by 8. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="√(8²+3²)=√73. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (-1, -1) and (7, 2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="-1,-1" />
+          <g:points id="1" points="7,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9 and 1 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 9 and y by 1. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√68 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 2 and y by 8. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="√(7²+5²)=√74. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, -1) and (7, 4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,-1" />
+          <g:points id="1" points="7,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 and 8 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 3 and y by 8. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√82 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 9 and y by 1. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="√(3²+8²)=√73. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, -1) and (3, 7).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,-1" />
+          <g:points id="1" points="3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 and 4 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 3 and y by 4. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√68 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 2 and y by 8. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="√(7²+5²)=√74. | Finds horizontal/vertical differences. | Uses the right-triangle theorem.">
+        <w:prompt>Find the distance between (0, -1) and (7, 4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,-1" />
+          <g:points id="1" points="7,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5 and 6 units. | Uses absolute differences. | Includes both legs.">
+        <w:prompt>A grid segment changes x by 5 and y by 6. State both leg lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√97 units. | Squares both changes. | Takes the positive root.">
+        <w:prompt>A different grid segment changes x by 9 and y by 4. Find its length.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

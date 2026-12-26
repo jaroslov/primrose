@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="parabola">
+  <w:title>Equation of a Parabola</w:title>
+  <w:gate competency="conics" level="parabola" after="modeling" />
+  <s:student book="23176983" page="393" />
+  <w:work kind="native">
+    <w:objective>A parabola has focus (-5,-9) and directrix y=-1. Give vertex and equation. Vertex (-5,-5); (x−(-5))²=-16(y−(-5)).</w:objective>
+    <w:probe>Sketch the curves and label the points that satisfy the conditions.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Vertex (4,3); (x−(4))²=-4(y−(3)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (4,2) and directrix y=4. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-1,5). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(-1))²=8(y−(3)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-3. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(5))²=4(y−(-2)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Vertex (-4,3); (x−(-4))²=-4(y−(3)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (-4,2) and directrix y=4. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(3,5). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(3))²=12(y−(2)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(-4))²=-8(y−(3)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Vertex (-3,-1); (x−(-3))²=4(y−(-1)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (-3,0) and directrix y=-2. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(5,-3). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(5))²=-4(y−(-2)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=0. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(-5))²=20(y−(5)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Vertex (1,5); (x−(1))²=-12(y−(5)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (1,2) and directrix y=8. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(5,-1). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(5))²=12(y−(-4)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-2. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(-5))²=20(y−(3)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Vertex (3,-3); (x−(3))²=8(y−(-3)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (3,-1) and directrix y=-5. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-4,-9). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(-4))²=-16(y−(-5)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-3. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(4))²=8(y−(-1)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Vertex (4,-5); (x−(4))²=4(y−(-5)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (4,-4) and directrix y=-6. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-2,-2). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(-2))²=12(y−(-5)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=4. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(-4))²=-12(y−(1)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Vertex (-5,-5); (x−(-5))²=-4(y−(-5)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (-5,-6) and directrix y=-4. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(5,0). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(5))²=-12(y−(3)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-6. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(1))²=4(y−(-5)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Vertex (-4,4); (x−(-4))²=-20(y−(4)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (-4,-1) and directrix y=9. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(1,1). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(1))²=-16(y−(5)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=3. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(4))²=-20(y−(-2)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Vertex (-2,-5); (x−(-2))²=-12(y−(-5)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (-2,-8) and directrix y=-2. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-3,-6). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(-3))²=-16(y−(-2)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-2. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(-2))²=16(y−(2)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Vertex (-3,-3); (x−(-3))²=-4(y−(-3)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (-3,-4) and directrix y=-2. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(1,-1). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(1))²=-20(y−(4)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-7. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(5))²=12(y−(-4)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Vertex (5,-5); (x−(5))²=12(y−(-5)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (5,-2) and directrix y=-8. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(3,1). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(3))²=-8(y−(3)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-4. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(-3))²=-4(y−(-5)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Vertex (4,5); (x−(4))²=12(y−(5)). | Finds midpoint focus/directrix. | Uses 4p form.">
+        <w:prompt>A parabola has focus (4,8) and directrix y=2. Give vertex and equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-3,2). | Reads vertex and p. | Moves p along axis.">
+        <w:prompt>For (x−(-3))²=-8(y−(4)), state focus.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=-6. | Reads vertical axis. | Moves p opposite focus.">
+        <w:prompt>For (x−(5))²=12(y−(-3)), state directrix.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

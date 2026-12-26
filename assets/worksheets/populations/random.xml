@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="random">
+  <w:title>Collecting Random Samples</w:title>
+  <w:gate competency="populations" level="random" entry="yes" />
+  <s:student book="21754729" page="212" />
+  <w:work kind="native">
+    <w:objective>Select 150 students from a school of 1500. Name a fair sampling method. Randomly choose students from the full roster.</w:objective>
+    <w:probe>Who is in the sample and who is in the population?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 80 students from a school of 800. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/80. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 80 has 1 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 30 students from a school of 300. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/30. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 30 has 2 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 20 students from a school of 200. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/20. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 20 has 2 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 40 students from a school of 400. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12/40. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 40 has 12 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 40 students from a school of 400. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/40. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 40 has 2 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 150 students from a school of 1500. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20/150. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 150 has 20 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 150 students from a school of 1500. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10/150. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 150 has 10 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 60 students from a school of 600. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/60. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 60 has 8 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 40 students from a school of 400. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/40. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 40 has 8 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 100 students from a school of 1000. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6/100. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 100 has 6 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 150 students from a school of 1500. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/150. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 150 has 8 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Randomly choose students from the full roster. | Uses full population frame. | Avoids convenience bias.">
+        <w:prompt>Select 100 students from a school of 1000. Name a fair sampling method.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10/100. | Uses sample count. | Divides by sample size.">
+        <w:prompt>A random sample of 100 has 10 successes. Give sample proportion.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Random selection reduces systematic selection bias. | Mentions random selection. | Connects to representativeness.">
+        <w:prompt>Why should a random sample represent the population?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

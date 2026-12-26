@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="experimental">
+  <w:title>Determining Experimental Probability of Simple Events</w:title>
+  <w:gate competency="chance" level="experimental" after="models" />
+  <s:student book="21754729" page="78" />
+  <w:work kind="native">
+    <w:objective>In 20 trials an event occurs 10 times. Find experimental probability. 10/20.</w:objective>
+    <w:probe>List possible outcomes and identify the favorable ones.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="5/20. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 20 trials an event occurs 5 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.25. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 5 times in 20 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="5/25. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 25 trials an event occurs 5 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.2. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 5 times in 25 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="3">
+      <w:item id="1" answer="4/120. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 120 trials an event occurs 4 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.0333333. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 4 times in 120 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="4">
+      <w:item id="1" answer="10/25. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 25 trials an event occurs 10 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.4. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 10 times in 25 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="5/250. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 250 trials an event occurs 5 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.02. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 5 times in 250 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="12/100. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 100 trials an event occurs 12 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.12. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 12 times in 100 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="10/80. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 80 trials an event occurs 10 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.125. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 10 times in 80 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="4/80. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 80 trials an event occurs 4 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.05. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 4 times in 80 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="5/60. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 60 trials an event occurs 5 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.0833333. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 5 times in 60 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="6/80. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 80 trials an event occurs 6 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.075. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 6 times in 80 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="6/100. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 100 trials an event occurs 6 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.06. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 6 times in 100 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="8/200. | Uses observed successes. | Divides by trials.">
+        <w:prompt>In 200 trials an event occurs 8 times. Find experimental probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="About 0.04. | Uses relative frequency. | Treats as estimate.">
+        <w:prompt>An event happened 8 times in 200 trials. Estimate its next-trial chance.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To make relative frequency stabilize near the theoretical probability. | Mentions repeated trials. | Connects frequency and model.">
+        <w:prompt>Why repeat a simple probability experiment many times?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

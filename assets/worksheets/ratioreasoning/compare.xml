@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="compare">
+  <w:title>Comparing Ratios and Rates to Solve Problems</w:title>
+  <w:gate competency="ratioreasoning" level="compare" after="intro" />
+  <s:student book="21754627" page="272" />
+  <w:work kind="native">
+    <w:objective>Compare rates 6/6 and 7/7 units per minute. equal rates</w:objective>
+    <w:probe>What does each part of the ratio measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 7/8 and 3/5 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 6/7 and 8/6 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 5/6 and 2/2 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 3/6 and 4/4 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 3/6 and 7/9 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 5/4 and 9/2 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 2/6 and 5/4 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 5/7 and 2/3 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 7/8 and 5/4 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 2/2 and 8/3 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 7/4 and 9/5 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 6/6 and 6/8 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 2/9 and 7/9 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 8/3 and 7/9 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 9/7 and 2/6 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="equal rates | compare using equivalent denominators">
+        <w:prompt>Compare rates 8/6 and 8/6 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 8/4 and 3/7 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 2/6 and 9/8 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 6/7 and 6/2 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 9/9 and 8/2 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 2/2 and 2/4 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 6/4 and 4/2 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 4/2 and 4/3 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 8/6 and 4/6 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 8/4 and 8/9 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 7/9 and 9/2 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 7/8 and 3/9 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 6/4 and 2/9 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 4/9 and 6/2 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 6/8 and 5/9 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 3/9 and 3/3 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 7/8 and 5/2 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 4/7 and 2/9 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 4/8 and 8/5 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 3/3 and 6/3 units per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="second is greater | compare using equivalent denominators">
+        <w:prompt>Compare rates 5/5 and 8/5 units per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

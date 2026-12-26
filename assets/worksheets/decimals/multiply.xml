@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="multiply">
+  <w:title>Multiplying Decimals</w:title>
+  <w:gate competency="decimals" level="multiply" after="order" />
+  <s:student book="21754627" page="214" />
+  <w:work kind="native">
+    <w:objective>Multiply 7.3 × 8.3. 60.59</w:objective>
+    <w:probe>Estimate the size first, then check the decimal point.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="18.4 | count decimal places in both factors">
+        <w:prompt>Multiply 4.6 × 4.0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="71.54 | count decimal places in both factors">
+        <w:prompt>Multiply 7.3 × 9.8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24.57 | count decimal places in both factors">
+        <w:prompt>Multiply 6.3 × 3.9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="53.3 | count decimal places in both factors">
+        <w:prompt>Multiply 8.2 × 6.5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="48.02 | count decimal places in both factors">
+        <w:prompt>Multiply 4.9 × 9.8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40.05 | count decimal places in both factors">
+        <w:prompt>Multiply 4.5 × 8.9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="10.5 | count decimal places in both factors">
+        <w:prompt>Multiply 7.0 × 1.5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9.9 | count decimal places in both factors">
+        <w:prompt>Multiply 5.5 × 1.8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16.5 | count decimal places in both factors">
+        <w:prompt>Multiply 5.0 × 3.3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="55.29 | count decimal places in both factors">
+        <w:prompt>Multiply 5.7 × 9.7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18.2 | count decimal places in both factors">
+        <w:prompt>Multiply 9.1 × 2.0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23.66 | count decimal places in both factors">
+        <w:prompt>Multiply 2.6 × 9.1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="86.48 | count decimal places in both factors">
+        <w:prompt>Multiply 9.2 × 9.4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="26.79 | count decimal places in both factors">
+        <w:prompt>Multiply 5.7 × 4.7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25.08 | count decimal places in both factors">
+        <w:prompt>Multiply 3.3 × 7.6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="12.22 | count decimal places in both factors">
+        <w:prompt>Multiply 2.6 × 4.7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17.64 | count decimal places in both factors">
+        <w:prompt>Multiply 2.1 × 8.4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | count decimal places in both factors">
+        <w:prompt>Multiply 1.8 × 5.0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="7.8 | count decimal places in both factors">
+        <w:prompt>Multiply 3.0 × 2.6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9.69 | count decimal places in both factors">
+        <w:prompt>Multiply 5.7 × 1.7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23.24 | count decimal places in both factors">
+        <w:prompt>Multiply 2.8 × 8.3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="55.8 | count decimal places in both factors">
+        <w:prompt>Multiply 6.0 × 9.3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25.8 | count decimal places in both factors">
+        <w:prompt>Multiply 4.3 × 6.0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9.15 | count decimal places in both factors">
+        <w:prompt>Multiply 6.1 × 1.5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="49.7 | count decimal places in both factors">
+        <w:prompt>Multiply 7.0 × 7.1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="71.4 | count decimal places in both factors">
+        <w:prompt>Multiply 8.4 × 8.5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12.58 | count decimal places in both factors">
+        <w:prompt>Multiply 3.4 × 3.7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="11.88 | count decimal places in both factors">
+        <w:prompt>Multiply 4.4 × 2.7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21.16 | count decimal places in both factors">
+        <w:prompt>Multiply 4.6 × 4.6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="33.5 | count decimal places in both factors">
+        <w:prompt>Multiply 5.0 × 6.7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="53.72 | count decimal places in both factors">
+        <w:prompt>Multiply 6.8 × 7.9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29.07 | count decimal places in both factors">
+        <w:prompt>Multiply 5.1 × 5.7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17.02 | count decimal places in both factors">
+        <w:prompt>Multiply 7.4 × 2.3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="17.46 | count decimal places in both factors">
+        <w:prompt>Multiply 1.8 × 9.7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14.74 | count decimal places in both factors">
+        <w:prompt>Multiply 6.7 × 2.2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24.42 | count decimal places in both factors">
+        <w:prompt>Multiply 3.7 × 6.6.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

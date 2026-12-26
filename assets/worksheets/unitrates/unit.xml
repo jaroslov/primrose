@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unit">
+  <w:title>Introduction to Unit Rates</w:title>
+  <w:gate competency="unitrates" level="unit" after="convert" />
+  <s:student book="21754627" page="458" />
+  <w:work kind="native">
+    <w:objective>11 notebooks cost $41. Find dollars per notebook. $41/11</w:objective>
+    <w:probe>What amount corresponds to one unit?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$37/12 | divide cost by number of notebooks">
+        <w:prompt>12 notebooks cost $37. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$8 | divide cost by number of notebooks">
+        <w:prompt>4 notebooks cost $32. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$9/5 | divide cost by number of notebooks">
+        <w:prompt>5 notebooks cost $9. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$31/3 | divide cost by number of notebooks">
+        <w:prompt>3 notebooks cost $31. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$7/2 | divide cost by number of notebooks">
+        <w:prompt>12 notebooks cost $42. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$22/9 | divide cost by number of notebooks">
+        <w:prompt>9 notebooks cost $22. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$22 | divide cost by number of notebooks">
+        <w:prompt>2 notebooks cost $44. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$14/5 | divide cost by number of notebooks">
+        <w:prompt>10 notebooks cost $28. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$23/8 | divide cost by number of notebooks">
+        <w:prompt>8 notebooks cost $23. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$32/5 | divide cost by number of notebooks">
+        <w:prompt>5 notebooks cost $32. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$16/9 | divide cost by number of notebooks">
+        <w:prompt>9 notebooks cost $16. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$11/3 | divide cost by number of notebooks">
+        <w:prompt>6 notebooks cost $22. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$35/2 | divide cost by number of notebooks">
+        <w:prompt>2 notebooks cost $35. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$13/3 | divide cost by number of notebooks">
+        <w:prompt>3 notebooks cost $13. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$22/5 | divide cost by number of notebooks">
+        <w:prompt>5 notebooks cost $22. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$2 | divide cost by number of notebooks">
+        <w:prompt>3 notebooks cost $6. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$2 | divide cost by number of notebooks">
+        <w:prompt>4 notebooks cost $8. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$33/2 | divide cost by number of notebooks">
+        <w:prompt>2 notebooks cost $33. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$2 | divide cost by number of notebooks">
+        <w:prompt>4 notebooks cost $8. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$11/4 | divide cost by number of notebooks">
+        <w:prompt>8 notebooks cost $22. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$28/3 | divide cost by number of notebooks">
+        <w:prompt>3 notebooks cost $28. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$15 | divide cost by number of notebooks">
+        <w:prompt>3 notebooks cost $45. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$11/3 | divide cost by number of notebooks">
+        <w:prompt>12 notebooks cost $44. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$37/4 | divide cost by number of notebooks">
+        <w:prompt>4 notebooks cost $37. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$26/9 | divide cost by number of notebooks">
+        <w:prompt>9 notebooks cost $26. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$13/2 | divide cost by number of notebooks">
+        <w:prompt>2 notebooks cost $13. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$24/7 | divide cost by number of notebooks">
+        <w:prompt>7 notebooks cost $24. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$10/3 | divide cost by number of notebooks">
+        <w:prompt>3 notebooks cost $10. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$21/5 | divide cost by number of notebooks">
+        <w:prompt>10 notebooks cost $42. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$4 | divide cost by number of notebooks">
+        <w:prompt>4 notebooks cost $16. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$3/2 | divide cost by number of notebooks">
+        <w:prompt>6 notebooks cost $9. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$5/2 | divide cost by number of notebooks">
+        <w:prompt>6 notebooks cost $15. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$45/4 | divide cost by number of notebooks">
+        <w:prompt>4 notebooks cost $45. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$23/8 | divide cost by number of notebooks">
+        <w:prompt>8 notebooks cost $23. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$7/3 | divide cost by number of notebooks">
+        <w:prompt>6 notebooks cost $14. Find dollars per notebook.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$31/12 | divide cost by number of notebooks">
+        <w:prompt>12 notebooks cost $31. Find dollars per notebook.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

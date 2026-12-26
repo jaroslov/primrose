@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="experiment">
+  <w:title>Compare experimental trends</w:title>
+  <w:gate competency="scatter" level="experiment" after="rates" />
+  <s:student book="21754882" page="104" exercise="110" />
+  <w:work kind="placeholder">
+    <w:objective>Distinguish the number recalled from the fraction recalled. Accept justified predictions.</w:objective>
+    <w:probe>Sketch a scatterplot of study time and quiz scores. What would a point far from the trend mean?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Distinguish the number recalled from the fraction recalled. Accept justified predictions.">1a word count</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1a percentage</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="A: 21 words (31.3%). B: 25 (28.7%); compare counts and proportions.">
+        <w:prompt>Group A recalls 21/67; B recalls 25/87. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 50 words (98.0%). B: 57 (80.3%); compare counts and proportions.">
+        <w:prompt>Group A recalls 50/51; B recalls 57/71. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 11 words (23.4%). B: 19 (28.4%); compare counts and proportions.">
+        <w:prompt>Group A recalls 11/47; B recalls 19/67. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="A: 85 words (96.6%). B: 94 (87.0%); compare counts and proportions.">
+        <w:prompt>Group A recalls 85/88; B recalls 94/108. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 44 words (55.0%). B: 52 (52.0%); compare counts and proportions.">
+        <w:prompt>Group A recalls 44/80; B recalls 52/100. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 18 words (40.0%). B: 21 (32.3%); compare counts and proportions.">
+        <w:prompt>Group A recalls 18/45; B recalls 21/65. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="A: 33 words (42.9%). B: 35 (36.1%); compare counts and proportions.">
+        <w:prompt>Group A recalls 33/77; B recalls 35/97. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 26 words (43.3%). B: 29 (36.2%); compare counts and proportions.">
+        <w:prompt>Group A recalls 26/60; B recalls 29/80. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 36 words (62.1%). B: 39 (50.0%); compare counts and proportions.">
+        <w:prompt>Group A recalls 36/58; B recalls 39/78. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="A: 38 words (39.2%). B: 45 (38.5%); compare counts and proportions.">
+        <w:prompt>Group A recalls 38/97; B recalls 45/117. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 59 words (74.7%). B: 60 (60.6%); compare counts and proportions.">
+        <w:prompt>Group A recalls 59/79; B recalls 60/99. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 70 words (95.9%). B: 77 (82.8%); compare counts and proportions.">
+        <w:prompt>Group A recalls 70/73; B recalls 77/93. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="A: 20 words (50.0%). B: 30 (50.0%); compare counts and proportions.">
+        <w:prompt>Group A recalls 20/40; B recalls 30/60. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 76 words (92.7%). B: 81 (79.4%); compare counts and proportions.">
+        <w:prompt>Group A recalls 76/82; B recalls 81/102. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 48 words (49.5%). B: 52 (44.4%); compare counts and proportions.">
+        <w:prompt>Group A recalls 48/97; B recalls 52/117. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="A: 31 words (68.9%). B: 37 (56.9%); compare counts and proportions.">
+        <w:prompt>Group A recalls 31/45; B recalls 37/65. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 82 words (89.1%). B: 84 (75.0%); compare counts and proportions.">
+        <w:prompt>Group A recalls 82/92; B recalls 84/112. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 52 words (75.4%). B: 56 (62.9%); compare counts and proportions.">
+        <w:prompt>Group A recalls 52/69; B recalls 56/89. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="A: 27 words (36.0%). B: 35 (36.8%); compare counts and proportions.">
+        <w:prompt>Group A recalls 27/75; B recalls 35/95. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 61 words (81.3%). B: 63 (66.3%); compare counts and proportions.">
+        <w:prompt>Group A recalls 61/75; B recalls 63/95. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 37 words (56.9%). B: 42 (49.4%); compare counts and proportions.">
+        <w:prompt>Group A recalls 37/65; B recalls 42/85. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="A: 26 words (66.7%). B: 29 (49.2%); compare counts and proportions.">
+        <w:prompt>Group A recalls 26/39; B recalls 29/59. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 16 words (30.8%). B: 24 (33.3%); compare counts and proportions.">
+        <w:prompt>Group A recalls 16/52; B recalls 24/72. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 46 words (66.7%). B: 51 (57.3%); compare counts and proportions.">
+        <w:prompt>Group A recalls 46/69; B recalls 51/89. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="A: 45 words (78.9%). B: 47 (61.0%); compare counts and proportions.">
+        <w:prompt>Group A recalls 45/57; B recalls 47/77. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 36 words (52.9%). B: 42 (47.7%); compare counts and proportions.">
+        <w:prompt>Group A recalls 36/68; B recalls 42/88. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 35 words (55.6%). B: 36 (43.4%); compare counts and proportions.">
+        <w:prompt>Group A recalls 35/63; B recalls 36/83. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="A: 68 words (84.0%). B: 70 (69.3%); compare counts and proportions.">
+        <w:prompt>Group A recalls 68/81; B recalls 70/101. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 21 words (55.3%). B: 28 (48.3%); compare counts and proportions.">
+        <w:prompt>Group A recalls 21/38; B recalls 28/58. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 60 words (65.9%). B: 70 (63.1%); compare counts and proportions.">
+        <w:prompt>Group A recalls 60/91; B recalls 70/111. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="A: 23 words (30.7%). B: 26 (27.4%); compare counts and proportions.">
+        <w:prompt>Group A recalls 23/75; B recalls 26/95. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 31 words (34.8%). B: 36 (33.0%); compare counts and proportions.">
+        <w:prompt>Group A recalls 31/89; B recalls 36/109. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 37 words (37.0%). B: 45 (37.5%); compare counts and proportions.">
+        <w:prompt>Group A recalls 37/100; B recalls 45/120. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="A: 61 words (77.2%). B: 70 (70.7%); compare counts and proportions.">
+        <w:prompt>Group A recalls 61/79; B recalls 70/99. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: 45 words (54.2%). B: 52 (50.5%); compare counts and proportions.">
+        <w:prompt>Group A recalls 45/83; B recalls 52/103. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="A: 56 words (66.7%). B: 59 (56.7%); compare counts and proportions.">
+        <w:prompt>Group A recalls 56/84; B recalls 59/104. Compare counts and rates to tenths.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

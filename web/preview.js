@@ -16,3 +16,10 @@ function roomPreview(course, keys) {
   document.querySelector('header .map-link').hidden = true;
   return room;
 }
+
+// An earlier edition may have ended before new required rooms were appended.
+function resumeRoom(book, state) {
+  if (state?.room !== 'done' || !book.required) return state?.room;
+  return book.required.find(key => !state.passed.includes(key) &&
+    book.rooms[key].prerequisites.every(dep => state.passed.includes(dep))) || 'done';
+}

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equations">
+  <w:title>Solving Problems with Rational Equations</w:title>
+  <w:gate competency="rationalfunctions" level="equations" after="operations" />
+  <s:student book="21968586" page="132" />
+  <w:work kind="native">
+    <w:objective>Solve (x+7)/(x−6)=3. x=25/2</w:objective>
+    <w:probe>Record excluded inputs before simplifying.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=12 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+8)/(x−8)=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=27/4 | x≠5 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+2)/(x−5)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=28/3 | x≠5 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+8)/(x−5)=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=7 | x≠5 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+3)/(x−5)=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=9 | x≠2 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+5)/(x−2)=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=12 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+8)/(x−8)=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=31/4 | x≠6 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+1)/(x−6)=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=34/3 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+2)/(x−8)=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=22/3 | x≠5 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+2)/(x−5)=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=9 | x≠1 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+7)/(x−1)=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=20 | x≠7 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+6)/(x−7)=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=38/3 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+6)/(x−8)=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=18 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+2)/(x−8)=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=19/2 | x≠6 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+8)/(x−6)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2 | x≠1 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+3)/(x−1)=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=21/2 | x≠5 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+6)/(x−5)=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=20/3 | x≠3 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+8)/(x−3)=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=11/4 | x≠1 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+6)/(x−1)=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=16 | x≠7 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+2)/(x−7)=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=20/3 | x≠4 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+4)/(x−4)=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=17/2 | x≠5 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+2)/(x−5)=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=11/2 | x≠4 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+2)/(x−4)=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=11/2 | x≠2 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+5)/(x−2)=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=35/3 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+3)/(x−8)=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=24 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+8)/(x−8)=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=17/2 | x≠4 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+5)/(x−4)=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=9 | x≠4 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+6)/(x−4)=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=21/2 | x≠6 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+3)/(x−6)=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=34/3 | x≠7 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+6)/(x−7)=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=19 | x≠6 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+7)/(x−6)=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=15 | x≠4 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+7)/(x−4)=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=11 | x≠2 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+7)/(x−2)=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=19/3 | x≠3 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+7)/(x−3)=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=31/2 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+7)/(x−8)=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=7 | x≠5 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+3)/(x−5)=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=22 | x≠8 | cross-multiply and check restriction">
+        <w:prompt>Solve (x+6)/(x−8)=2.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

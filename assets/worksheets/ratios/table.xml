@@ -4,7 +4,7 @@
   <w:objective>Organize equivalent ratios in a labeled table.</w:objective>
   <w:drawing>Red   │  2  │  4  │  6
 Blue  │  3  │  6  │  9</w:drawing>
-  <w:links inputs="start scale lines graph transfer compare" pass="transfer scale lines graph compare" repair="start scale lines graph" />
+  <w:gate competency="ratios" level="model" after="start" priority="2" repair="start model" pass="transfer model compare" />
   <w:work kind="ratios" factor="1" model="yes" surface="blank" preview="start">
     <w:item id="1" rubric="Correct pairs; requested model accurately constructed.">One batch has {a} red to {b} blue. Draw a labeled table for one and two batches.</w:item>
     <w:item id="2" rubric="All pairs correct; accurate labeled model or explicit scaling.">Use the same model for 1, 2 and 3 batches of {aPlusOne} red to {bPlusOne} blue.</w:item>

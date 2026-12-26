@@ -9,8 +9,8 @@ Keep source references and attribution with the work. See [NOTICE](../NOTICE.md)
 
 | Artifact | Responsibility |
 |---|---|
-| `assets/worksheets/<course>/<room>.xml` | Defines the task, examples, assessment, response surface and local connections. |
-| `assets/curricula/<course>.xml` | Independently declares membership, entry, order, expected exits, course guidance and mastery settings. |
+| `assets/worksheets/<course>/<room>.xml` | Defines the task, examples, assessment, response surface and competency gates. |
+| `assets/curricula/<course>.xml` | Supplies shared guidance, sources, parameters and mastery settings. |
 | `assets/sources/` and embedded source elements | Identify source materials, pages, roles and credits where available. |
 | `.runtime/proposals/` | Holds replaceable bulk import proposals. |
 | Generated data in `web/` | Serves the reviewed edition to the browser. Regenerate after editing XML. |
@@ -118,6 +118,15 @@ exit. Use single ASCII spaces. The ID is 16 lowercase hexadecimal digits.
 The six marks are ordered by item, one per sum or two per ratios or
 equations task. C means correct, I incorrect and U missing or unreadable.
 The exit contains lowercase ASCII letters.
+
+A passing grade may append one provisional assignment when the primary
+skill is demonstrated and the evidence identifies a separate supporting
+slip. For example, `PRIMER1 0123456789abcdef CCCCCC finish C* signs`.
+Include the exact step in the written feedback. The client requires all
+six primary marks, a passing exit and a remediation ID listed for this room.
+The assignment is saved with the grade and carried to the next state.
+Supporting worksheets are self-check practice. They do not block progress
+or clear assignments automatically. Preview assignments last only in memory.
 
 | Action | Condition and effect |
 |---|---|

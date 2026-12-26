@@ -13,16 +13,25 @@ from pypdf import PdfReader
 
 def read_call(data):
     page = PdfReader(io.BytesIO(data)).pages[-1]
-    calls = re.findall(r"^PRIMER1 ([a-f0-9]{16}) ([CIU]{6}) ([a-z]+)$",
-                       page.extract_text().strip(), re.MULTILINE)
+    # PDF layout can add indentation or padding to a standalone grade line.
+    calls = []
+    for line in page.extract_text().splitlines():
+        match = re.fullmatch(r"PRIMER1 ([a-f0-9]{16} [CIU]{6} [a-z]+(?: C\* [a-z]+)?)",
+                             line.strip())
+        if match:
+            calls.append(match[1])
     if len(calls) != 1:
         raise ValueError("Expected one Primer call")
-    return " ".join(calls[0]).encode()
+    return calls[0].encode()
 
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args):
         super().__init__(*args, directory=str(Path(__file__).parent / "web"))
+
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
 
     def do_POST(self):
         if self.path != "/grade" or self.headers.get("Content-Type") != "application/pdf":

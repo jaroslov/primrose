@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="simulation">
+  <w:title>Simulating Probability of Compound Events</w:title>
+  <w:gate competency="compoundchance" level="simulation" after="probability" />
+  <s:student book="21754729" page="182" />
+  <w:work kind="native">
+    <w:objective>Simulate 20 two-coin trials; 2 had two heads. Estimate P(two heads). 2/20.</w:objective>
+    <w:probe>Does the first event change the next set of choices?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="5/20. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 20 two-coin trials; 5 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 20 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="5/30. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 30 two-coin trials; 5 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7.5. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 30 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="6/30. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 30 two-coin trials; 6 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7.5. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 30 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="3/150. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 150 two-coin trials; 3 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="37.5. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 150 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="8/30. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 30 two-coin trials; 8 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7.5. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 30 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="6/300. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 300 two-coin trials; 6 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 300 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5/120. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 120 two-coin trials; 5 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 120 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/100. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 100 two-coin trials; 1 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 100 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="3/100. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 100 two-coin trials; 3 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 100 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="5/80. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 80 two-coin trials; 5 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 80 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="10/100. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 100 two-coin trials; 10 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 100 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="10/120. | Uses successes/trials. | Reports experimental probability.">
+        <w:prompt>Simulate 120 two-coin trials; 10 had two heads. Estimate P(two heads).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30. | Uses theoretical probability. | Multiplies by trials.">
+        <w:prompt>If theoretical P=1/4, about how many successes in 120 trials?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It repeats the full outcome process and records relative frequency. | Models all stages. | Uses relative frequency.">
+        <w:prompt>Why can a simulation estimate compound-event probability?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

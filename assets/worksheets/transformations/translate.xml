@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="translate">
+  <w:title>Translations On and Off the Coordinate Plane</w:title>
+  <w:gate competency="transformations" level="translate" entry="yes" />
+  <s:student book="21970038" page="256" exercise="268" />
+  <w:work kind="placeholder">
+    <w:objective>Track each vertex through the transformations in order.</w:objective>
+    <w:probe>Explain your approach to translations on and off the coordinate plane.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write 1–2</w:item>
+    <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="surface">
+  <w:title>Total Surface Area of Prisms and Pyramids</w:title>
+  <w:gate competency="prisms" level="surface" after="composite" />
+  <s:student book="21754729" page="412" />
+  <w:work kind="native">
+    <w:objective>A rectangular prism has dimensions 11,6,6. Find total surface area. 2(66+66+36)=336 square units.</w:objective>
+    <w:probe>Which faces are exposed? Distinguish square and cubic units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="2(64+40+40)=288 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 8,8,5. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×8×5=80 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 8 and slant height 5. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="320 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 64 and height 5. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2(44+12+33)=178 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 4,11,3. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×4×3=24 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 4 and slant height 3. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="132 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 44 and height 3. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2(6+6+9)=42 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 2,3,3. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×2×3=12 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 2 and slant height 3. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 6 and height 3. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2(55+50+110)=430 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 5,11,10. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×5×10=100 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 5 and slant height 10. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="550 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 55 and height 10. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="2(30+15+18)=126 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 5,6,3. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×5×3=30 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 5 and slant height 3. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 30 and height 3. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="2(66+143+78)=574 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 11,6,13. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×11×13=286 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 11 and slant height 13. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="858 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 66 and height 13. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="2(33+99+27)=318 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 11,3,9. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×11×9=198 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 11 and slant height 9. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="297 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 33 and height 9. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2(28+56+32)=232 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 7,4,8. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×7×8=112 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 7 and slant height 8. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="224 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 28 and height 8. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2(35+40+56)=262 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 5,7,8. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×5×8=80 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 5 and slant height 8. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="280 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 35 and height 8. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="2(99+63+77)=478 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 9,11,7. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×9×7=126 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 9 and slant height 7. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="693 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 99 and height 7. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="2(22+88+16)=252 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 11,2,8. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×11×8=176 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 11 and slant height 8. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="176 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 22 and height 8. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="2(90+81+90)=522 square units. | Uses all three face pairs. | Adds square units.">
+        <w:prompt>A rectangular prism has dimensions 9,10,9. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2×9×9=162 square units. | Uses half perimeter times slant height. | Excludes base area.">
+        <w:prompt>A square pyramid has base side 9 and slant height 9. Find lateral area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="810 cubic units. | Uses base area×height. | Uses cubic units.">
+        <w:prompt>A prism has base area 90 and height 9. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

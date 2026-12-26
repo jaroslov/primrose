@@ -1,0 +1,215 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="area">
+  <w:title>Area of Circles</w:title>
+  <w:gate competency="circles" level="area" after="circumference" />
+  <s:student book="21754730" page="60" />
+  <w:work kind="native">
+    <w:objective>Find the area of a circle with radius 6 units. 36π square units.</w:objective>
+    <w:probe>Distinguish radius from diameter and length from area.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="64π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 8 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="64π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 16. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="64π and 81π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 8 to 9, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="121π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 11 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="11" ry="11" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="121π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 22. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="11" ry="11" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="121π and 144π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 11 to 12, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="9π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 3 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="3" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 6. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="3" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="9π and 16π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 3 to 4, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="4">
+      <w:item id="1" answer="36π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 6 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="6" ry="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="36π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 12. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="6" ry="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="36π and 49π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 6 to 7, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="7">
+      <w:item id="1" answer="16π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 4 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="4" ry="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="16π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 8. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="4" ry="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="16π and 25π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 4 to 5, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="8">
+      <w:item id="1" answer="49π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 7 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="49π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 14. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="49π and 64π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 7 to 8, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="10">
+      <w:item id="1" answer="4π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 2 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="2" ry="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 4. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="2" ry="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="4π and 9π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 2 to 3, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="11">
+      <w:item id="1" answer="100π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 10 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="10" ry="10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="100π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 20. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="10" ry="10" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="100π and 121π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 10 to 11, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="16">
+      <w:item id="1" answer="81π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 9 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="9" ry="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="81π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 18. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="9" ry="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="81π and 100π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 9 to 10, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="20">
+      <w:item id="1" answer="144π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 12 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="12" ry="12" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="144π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 24. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="12" ry="12" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="144π and 169π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 12 to 13, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="22">
+      <w:item id="1" answer="25π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 5 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="5" ry="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="25π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 10. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="5" ry="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="25π and 36π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 5 to 6, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="28">
+      <w:item id="1" answer="169π square units. | Uses A=πr². | Squares radius.">
+        <w:prompt>Find the area of a circle with radius 13 units.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="13" ry="13" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="169π square units. | Halves diameter first. | Uses square units.">
+        <w:prompt>A circle has diameter 26. Find its area.</w:prompt>
+        <g:plane id="0" bounds="-15 15 -15 15" label="circle">
+          <g:ellipse id="0" cx="0" cy="0" rx="13" ry="13" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="169π and 196π. | Uses both radii. | Compares squared radii.">
+        <w:prompt>If a circle's radius changes from 13 to 14, give both areas.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

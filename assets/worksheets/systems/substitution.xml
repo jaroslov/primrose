@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="substitution">
+  <w:title>Solve by substitution</w:title>
+  <w:gate competency="systems" level="substitution" after="graphing" />
+  <s:student book="21754941" page="456" exercise="472" />
+  <w:work kind="placeholder">
+    <w:objective>Replace one variable with an equivalent expression and check the result in both equations.</w:objective>
+    <w:probe>Compare two mobile plans with different starting fees and rates. When do they cost the same?</w:probe>
+    <w:item id="1" answer="Describe substitution and how to recover the second unknown.">Write</w:item>
+    <w:item id="2" answer="Check total volume and the relationship between ingredients.">1a–b</w:item>
+    <w:item id="3" answer="Verify both amounts and interpret them in fluid ounces.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=8 oz, y=24 oz; total and ratio both check.">
+        <w:prompt>A 32-oz mix has oil y and lemon x, with y=3x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=8, y=24; substitute into both original equations.">
+        <w:prompt>Solve y=3x and 3x+y=48 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=8, y=25; both equations hold.">
+        <w:prompt>Solve y=3x+1 and 3x+y=49.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=7 oz, y=28 oz; total and ratio both check.">
+        <w:prompt>A 35-oz mix has oil y and lemon x, with y=4x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=7, y=28; substitute into both original equations.">
+        <w:prompt>Solve y=4x and 3x+y=49 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=7, y=29; both equations hold.">
+        <w:prompt>Solve y=4x+1 and 2x+y=43.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=12 oz, y=24 oz; total and ratio both check.">
+        <w:prompt>A 36-oz mix has oil y and lemon x, with y=2x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=12, y=24; substitute into both original equations.">
+        <w:prompt>Solve y=2x and 2x+y=48 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=12, y=25; both equations hold.">
+        <w:prompt>Solve y=2x+1 and 4x+y=73.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=10 oz, y=40 oz; total and ratio both check.">
+        <w:prompt>A 50-oz mix has oil y and lemon x, with y=4x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=10, y=40; substitute into both original equations.">
+        <w:prompt>Solve y=4x and 2x+y=60 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=10, y=41; both equations hold.">
+        <w:prompt>Solve y=4x+1 and 4x+y=81.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=8 oz, y=16 oz; total and ratio both check.">
+        <w:prompt>A 24-oz mix has oil y and lemon x, with y=2x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=8, y=16; substitute into both original equations.">
+        <w:prompt>Solve y=2x and 4x+y=48 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=8, y=17; both equations hold.">
+        <w:prompt>Solve y=2x+1 and 2x+y=33.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=9 oz, y=18 oz; total and ratio both check.">
+        <w:prompt>A 27-oz mix has oil y and lemon x, with y=2x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=9, y=18; substitute into both original equations.">
+        <w:prompt>Solve y=2x and 2x+y=36 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=9, y=19; both equations hold.">
+        <w:prompt>Solve y=2x+1 and 4x+y=55.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=6 oz, y=18 oz; total and ratio both check.">
+        <w:prompt>A 24-oz mix has oil y and lemon x, with y=3x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=6, y=18; substitute into both original equations.">
+        <w:prompt>Solve y=3x and 5x+y=48 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=6, y=19; both equations hold.">
+        <w:prompt>Solve y=3x+1 and 4x+y=43.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=5 oz, y=10 oz; total and ratio both check.">
+        <w:prompt>A 15-oz mix has oil y and lemon x, with y=2x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=5, y=10; substitute into both original equations.">
+        <w:prompt>Solve y=2x and 3x+y=25 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=5, y=11; both equations hold.">
+        <w:prompt>Solve y=2x+1 and 4x+y=31.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=10 oz, y=30 oz; total and ratio both check.">
+        <w:prompt>A 40-oz mix has oil y and lemon x, with y=3x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=10, y=30; substitute into both original equations.">
+        <w:prompt>Solve y=3x and 3x+y=60 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=10, y=31; both equations hold.">
+        <w:prompt>Solve y=3x+1 and 4x+y=71.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=5 oz, y=10 oz; total and ratio both check.">
+        <w:prompt>A 15-oz mix has oil y and lemon x, with y=2x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=5, y=10; substitute into both original equations.">
+        <w:prompt>Solve y=2x and 2x+y=20 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=5, y=11; both equations hold.">
+        <w:prompt>Solve y=2x+1 and 2x+y=21.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=5 oz, y=15 oz; total and ratio both check.">
+        <w:prompt>A 20-oz mix has oil y and lemon x, with y=3x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=5, y=15; substitute into both original equations.">
+        <w:prompt>Solve y=3x and 4x+y=35 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=5, y=16; both equations hold.">
+        <w:prompt>Solve y=3x+1 and 5x+y=41.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=9 oz, y=27 oz; total and ratio both check.">
+        <w:prompt>A 36-oz mix has oil y and lemon x, with y=3x. Solve the system.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=9, y=27; substitute into both original equations.">
+        <w:prompt>Solve y=3x and 5x+y=72 by substitution.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=9, y=28; both equations hold.">
+        <w:prompt>Solve y=3x+1 and 4x+y=64.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

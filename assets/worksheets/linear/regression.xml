@@ -1,0 +1,242 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="regression">
+  <w:title>Fit a regression line</w:title>
+  <w:gate competency="linear" level="regression" entry="yes" />
+  <s:student book="21754941" page="190" exercise="203" />
+  <w:work kind="placeholder">
+    <w:objective>Plot the observations before fitting a line. Use the scatter to explain what the model misses.</w:objective>
+    <w:probe>Compare a fixed fare plus a per-mile fee with a fare charged entirely per mile.</w:probe>
+    <w:item id="1" answer="Check all six month and index pairs and the axis scales.">1a plot</w:item>
+    <w:item id="2" answer="Describe the overall trend and the sharp change in the data.">1a interpretation</w:item>
+    <w:item id="3" answer="Check the regression coefficients and the interval modeled.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="[[-2, 2], [-1, 1], [0, 2], [1, 5], [2, 5], [3, 6]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,2), (-1,1), (0,2), (1,5), (2,5), (3,6).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Upward trend; sharp rise then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,2 -1,1 0,2 1,5 2,5 3,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=5; predicted y=4; residual=1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=x+3, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,2 -1,1 0,2 1,5 2,5 3,6" />
+          <g:line id="1" m="1" b="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="[[-2, 2], [-1, 3], [0, 2], [1, -1], [2, -1], [3, -2]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,2), (-1,3), (0,2), (1,-1), (2,-1), (3,-2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Downward trend; sharp fall then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,2 -1,3 0,2 1,-1 2,-1 3,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=-1; predicted y=0; residual=-1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=−x+1, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,2 -1,3 0,2 1,-1 2,-1 3,-2" />
+          <g:line id="1" m="-1" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="[[-2, 4], [-1, 5], [0, 4], [1, 1], [2, 1], [3, 0]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,4), (-1,5), (0,4), (1,1), (2,1), (3,0).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Downward trend; sharp fall then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,4 -1,5 0,4 1,1 2,1 3,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=1; predicted y=2; residual=-1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=−x+3, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,4 -1,5 0,4 1,1 2,1 3,0" />
+          <g:line id="1" m="-1" b="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="[[-2, 1], [-1, 2], [0, 1], [1, -2], [2, -2], [3, -3]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,1), (-1,2), (0,1), (1,-2), (2,-2), (3,-3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Downward trend; sharp fall then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,1 -1,2 0,1 1,-2 2,-2 3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=-2; predicted y=-1; residual=-1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=−x+0, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,1 -1,2 0,1 1,-2 2,-2 3,-3" />
+          <g:line id="1" m="-1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="[[-2, -1], [-1, -2], [0, -1], [1, 2], [2, 2], [3, 3]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,-1), (-1,-2), (0,-1), (1,2), (2,2), (3,3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Upward trend; sharp rise then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,-1 -1,-2 0,-1 1,2 2,2 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=2; predicted y=1; residual=1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=x+0, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,-1 -1,-2 0,-1 1,2 2,2 3,3" />
+          <g:line id="1" m="1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="[[-2, 0], [-1, -1], [0, 0], [1, 3], [2, 3], [3, 4]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,0), (-1,-1), (0,0), (1,3), (2,3), (3,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Upward trend; sharp rise then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,0 -1,-1 0,0 1,3 2,3 3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=3; predicted y=2; residual=1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=x+1, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,0 -1,-1 0,0 1,3 2,3 3,4" />
+          <g:line id="1" m="1" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="[[-2, -3], [-1, -4], [0, -3], [1, 0], [2, 0], [3, 1]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,-3), (-1,-4), (0,-3), (1,0), (2,0), (3,1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Upward trend; sharp rise then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,-3 -1,-4 0,-3 1,0 2,0 3,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=0; predicted y=-1; residual=1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=x-2, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,-3 -1,-4 0,-3 1,0 2,0 3,1" />
+          <g:line id="1" m="1" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="[[-2, -1], [-1, 0], [0, -1], [1, -4], [2, -4], [3, -5]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,-1), (-1,0), (0,-1), (1,-4), (2,-4), (3,-5).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Downward trend; sharp fall then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,-1 -1,0 0,-1 1,-4 2,-4 3,-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=-4; predicted y=-3; residual=-1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=−x-2, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,-1 -1,0 0,-1 1,-4 2,-4 3,-5" />
+          <g:line id="1" m="-1" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="[[-2, 3], [-1, 2], [0, 3], [1, 6], [2, 6], [3, 7]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,3), (-1,2), (0,3), (1,6), (2,6), (3,7).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Upward trend; sharp rise then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,3 -1,2 0,3 1,6 2,6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=6; predicted y=5; residual=1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=x+4, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,3 -1,2 0,3 1,6 2,6 3,7" />
+          <g:line id="1" m="1" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="[[-2, -4], [-1, -5], [0, -4], [1, -1], [2, -1], [3, 0]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,-4), (-1,-5), (0,-4), (1,-1), (2,-1), (3,0).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Upward trend; sharp rise then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,-4 -1,-5 0,-4 1,-1 2,-1 3,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=-1; predicted y=-2; residual=1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=x-3, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,-4 -1,-5 0,-4 1,-1 2,-1 3,0" />
+          <g:line id="1" m="1" b="-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="14">
+      <w:item id="1" answer="[[-2, 3], [-1, 4], [0, 3], [1, 0], [2, 0], [3, -1]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,3), (-1,4), (0,3), (1,0), (2,0), (3,-1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Downward trend; sharp fall then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,3 -1,4 0,3 1,0 2,0 3,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=0; predicted y=1; residual=-1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=−x+2, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,3 -1,4 0,3 1,0 2,0 3,-1" />
+          <g:line id="1" m="-1" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="16">
+      <w:item id="1" answer="[[-2, 1], [-1, 0], [0, 1], [1, 4], [2, 4], [3, 5]]. | Six points correct. | Coordinates in order.">
+        <w:prompt>Plot (-2,1), (-1,0), (0,1), (1,4), (2,4), (3,5).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="Upward trend; sharp rise then plateau. | Correct direction. | Notes local change.">
+        <w:prompt>Describe the scatter's overall direction and one feature a line may miss.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations">
+          <g:points id="0" points="-2,1 -1,0 0,1 1,4 2,4 3,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Observed y=4; predicted y=3; residual=1. | Observed minus predicted. | Correct signed residual.">
+        <w:prompt>For the least-squares fit y=x+2, find the residual at x=1.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="fit and data">
+          <g:points id="0" points="-2,1 -1,0 0,1 1,4 2,4 3,5" />
+          <g:line id="1" m="1" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

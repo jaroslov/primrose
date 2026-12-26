@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="education">
+  <w:title>Financing education</w:title>
+  <w:gate competency="finance" level="education" after="calculators" />
+  <s:student book="21754882" page="516" exercise="528" />
+  <w:work kind="placeholder">
+    <w:objective>Support each judgment with funding options and their repayment conditions.</w:objective>
+    <w:probe>Compare two savings accounts over several years using the same starting amount.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Support each judgment with funding options and their repayment conditions.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $2,400.00.">
+        <w:prompt>One year costs $5000. You have a $1200 grant and $1400 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $2,976.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 8% simple interest for 3 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 2400 by 180. Round up to 14 hours per week.">
+        <w:prompt>Instead, work 12 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $400.00.">
+        <w:prompt>One year costs $4000. You have a $1600 grant and $2000 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $472.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 6% simple interest for 3 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 400 by 180. Round up to 3 hours per week.">
+        <w:prompt>Instead, work 12 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $5,100.00.">
+        <w:prompt>One year costs $8000. You have a $1200 grant and $1700 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $6,171.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 7% simple interest for 3 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 5100 by 180. Round up to 29 hours per week.">
+        <w:prompt>Instead, work 12 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $2,300.00.">
+        <w:prompt>One year costs $6000. You have a $1800 grant and $1900 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $2,530.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 5% simple interest for 2 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 2300 by 120. Round up to 20 hours per week.">
+        <w:prompt>Instead, work 8 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $3,300.00.">
+        <w:prompt>One year costs $7000. You have a $1800 grant and $1900 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $3,630.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 5% simple interest for 2 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 3300 by 120. Round up to 28 hours per week.">
+        <w:prompt>Instead, work 8 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $6,700.00.">
+        <w:prompt>One year costs $9000. You have a $900 grant and $1400 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $7,772.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 8% simple interest for 2 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 6700 by 120. Round up to 56 hours per week.">
+        <w:prompt>Instead, work 8 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $4,700.00.">
+        <w:prompt>One year costs $7000. You have a $1400 grant and $900 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $5,640.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 5% simple interest for 4 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 4700 by 240. Round up to 20 hours per week.">
+        <w:prompt>Instead, work 16 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $1,000.00.">
+        <w:prompt>One year costs $4000. You have a $1700 grant and $1300 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $1,160.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 4% simple interest for 4 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 1000 by 240. Round up to 5 hours per week.">
+        <w:prompt>Instead, work 16 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $5,300.00.">
+        <w:prompt>One year costs $8000. You have a $1000 grant and $1700 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $5,830.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 2% simple interest for 5 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 5300 by 300. Round up to 18 hours per week.">
+        <w:prompt>Instead, work 20 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $3,300.00.">
+        <w:prompt>One year costs $6000. You have a $1800 grant and $900 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $4,356.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 8% simple interest for 4 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 3300 by 240. Round up to 14 hours per week.">
+        <w:prompt>Instead, work 16 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $2,000.00.">
+        <w:prompt>One year costs $5000. You have a $1100 grant and $1900 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $2,480.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 8% simple interest for 3 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 2000 by 180. Round up to 12 hours per week.">
+        <w:prompt>Instead, work 12 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Subtract both sources from the cost. Gap $6,300.00.">
+        <w:prompt>One year costs $9000. You have a $1300 grant and $1400 savings. How much remains? Show the calculation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Scholarship needs no repayment. Loan principal plus interest totals $7,560.00.">
+        <w:prompt>Compare a scholarship for this gap with a loan at 4% simple interest for 5 years. No fees. Find total loan repayment.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Divide 6300 by 300. Round up to 21 hours per week.">
+        <w:prompt>Instead, work 20 weeks at $15 per hour. Ignoring taxes, how many whole hours per week cover the gap?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

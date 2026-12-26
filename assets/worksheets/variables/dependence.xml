@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="dependence">
+  <w:title>Independent and Dependent Variables</w:title>
+  <w:gate competency="variables" level="dependence" entry="yes" />
+  <s:student book="21754626" page="254" />
+  <w:work kind="native">
+    <w:objective>Total pay is $5 per hour times h hours. Which variable depends on the other? pay depends on hours</w:objective>
+    <w:probe>Name the input, output and units of each quantity.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="pay depends on hours | pay=3h">
+        <w:prompt>Total pay is $3 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=7h">
+        <w:prompt>Total pay is $7 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=6h">
+        <w:prompt>Total pay is $6 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="pay depends on hours | pay=7h">
+        <w:prompt>Total pay is $7 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=2h">
+        <w:prompt>Total pay is $2 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=4h">
+        <w:prompt>Total pay is $4 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="pay depends on hours | pay=7h">
+        <w:prompt>Total pay is $7 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=5h">
+        <w:prompt>Total pay is $5 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=3h">
+        <w:prompt>Total pay is $3 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="pay depends on hours | pay=8h">
+        <w:prompt>Total pay is $8 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=6h">
+        <w:prompt>Total pay is $6 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=7h">
+        <w:prompt>Total pay is $7 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="pay depends on hours | pay=3h">
+        <w:prompt>Total pay is $3 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=6h">
+        <w:prompt>Total pay is $6 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=2h">
+        <w:prompt>Total pay is $2 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="pay depends on hours | pay=5h">
+        <w:prompt>Total pay is $5 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=7h">
+        <w:prompt>Total pay is $7 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=6h">
+        <w:prompt>Total pay is $6 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="pay depends on hours | pay=2h">
+        <w:prompt>Total pay is $2 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=4h">
+        <w:prompt>Total pay is $4 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=3h">
+        <w:prompt>Total pay is $3 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="pay depends on hours | pay=3h">
+        <w:prompt>Total pay is $3 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=5h">
+        <w:prompt>Total pay is $5 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=8h">
+        <w:prompt>Total pay is $8 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="pay depends on hours | pay=2h">
+        <w:prompt>Total pay is $2 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=8h">
+        <w:prompt>Total pay is $8 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=4h">
+        <w:prompt>Total pay is $4 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="pay depends on hours | pay=5h">
+        <w:prompt>Total pay is $5 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=4h">
+        <w:prompt>Total pay is $4 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=6h">
+        <w:prompt>Total pay is $6 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="pay depends on hours | pay=5h">
+        <w:prompt>Total pay is $5 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=2h">
+        <w:prompt>Total pay is $2 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=8h">
+        <w:prompt>Total pay is $8 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="pay depends on hours | pay=6h">
+        <w:prompt>Total pay is $6 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="pay depends on hours | pay=4h">
+        <w:prompt>Total pay is $4 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="pay depends on hours | pay=7h">
+        <w:prompt>Total pay is $7 per hour times h hours. Which variable depends on the other?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

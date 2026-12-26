@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="cubic">
+  <w:title>Exploring Cubic Functions</w:title>
+  <w:gate competency="cubicmodels" level="cubic" after="shapes" />
+  <s:student book="23176983" page="471" />
+  <w:work kind="native">
+    <w:objective>For f(x)=(x−(-3))(x−(-4))(x−(-4)), list zeros. -3,-4,-4.</w:objective>
+    <w:probe>Start with the parent function and trace the changes.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1,4,3. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(1))(x−(4))(x−(3)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−4x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+4x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-3,4,4. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(-3))(x−(4))(x−(4)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³+1x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³−1x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2,-2,1. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(2))(x−(-2))(x−(1)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³+3x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³−3x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="4,-3,-4. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(4))(x−(-3))(x−(-4)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−1x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+1x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3,4,-2. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(3))(x−(4))(x−(-2)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−1x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+1x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="-4,4,-1. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(-4))(x−(4))(x−(-1)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−7x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+7x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="1,-4,-4. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(1))(x−(-4))(x−(-4)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−7x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+7x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-4,-3,-3. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(-4))(x−(-3))(x−(-3)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−3x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+3x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-2,-1,-4. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(-2))(x−(-1))(x−(-4)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−1x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+1x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="-2,-2,-4. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(-2))(x−(-2))(x−(-4)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−5x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+5x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="4,-4,-1. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(4))(x−(-4))(x−(-1)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−7x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+7x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="-1,-2,4. | Sets each factor to zero. | Lists all roots.">
+        <w:prompt>For f(x)=(x−(-1))(x−(-2))(x−(4)), list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y→∞. | Reads leading term. | Uses positive cubic coefficient.">
+        <w:prompt>For y=x³−5x, what is the end behavior as x→∞?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Up. | Checks leading coefficient. | Uses odd degree.">
+        <w:prompt>Does y=−x³+5x² have left end up or down?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

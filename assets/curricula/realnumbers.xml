@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="realnumbers" version="1" kind="placeholder" level="Grade 8" title="Real numbers" tranche="8-m5t1">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Real numbers.</c:completion>
+    <c:teacher>Sort fractions, square roots and decimals on a number line. Explain each placement.</c:teacher>
+    <c:parent>Real numbers</c:parent>
+    <c:goal>Explore real numbers.</c:goal>
+    <c:activity>Sort fractions, square roots and decimals on a number line. Explain each placement.</c:activity>
+    <c:hint>State a consistent grouping rule and test all examples against it.</c:hint>
+  </c:guidance>
+</c:curriculum>

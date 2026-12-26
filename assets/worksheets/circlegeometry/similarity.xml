@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="similarity">
+  <w:title>Similarity Relationships in Circles</w:title>
+  <w:gate competency="circlegeometry" level="similarity" after="chords" />
+  <s:student book="21979368" page="298" exercise="314" />
+  <w:work kind="placeholder">
+    <w:objective>Locate the center and mark the known radii and angles.</w:objective>
+    <w:probe>Explain your approach to similarity relationships in circles.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">2</w:item>
+  </w:work>
+</w:worksheet>

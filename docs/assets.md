@@ -3,7 +3,132 @@
 Bluebonnet remains the instructional source for the Bluebonnet pilots.
 The reviewed Primrose edition lives in `assets/`. An editor can correct
 a worksheet there without downloading textbooks or running a compiler.
-The browser reads checked-in JavaScript built from those files.
+Run `python3 publish.py` to generate the Mathematics hierarchy in
+`web/map.html` and the workbook data. The publisher uses `templates/map.html`
+and follows the compiled competency order, taking each room title from its worksheet.
+`ROOM_ALLOWLIST` in `publish.py` selects individual rooms, including the original 15.
+`TRANCHES` selects complete topics in map order. Algebra 1 covers all 46 catalog
+lessons across 11 topics. All use native sets. The three sequence lessons use
+the original sequence generator. The other 43 have native variants alongside
+the original source sheet for replaying older work.
+Grade 8 covers 50 lessons in 13 topics across five modules. Two lessons in
+`8-m4t1` use the existing Equations workbook. The other 48 lessons each have
+12 native practice sets. Earlier saved PDF worksheets still open with their
+ink. Start a new attempt to use a native set. Select Grade 8 to see those two shared
+rooms alongside inequalities in Module 4. Their saved work stays in Equations.
+
+Grade 6 covers 59 catalog lessons across 14 topics. Grade 7 covers 52 across
+13 topics. Each grade has five modules. The existing Equations workbook supplies
+two Grade 6 lessons and one Grade 7 lesson. The other 108 lessons each have
+12 native sets of three tasks. The seven original Ratios rooms remain available
+separately in Grade 6 and retain their progress.
+
+The map groups workbooks by level and the module and topic in their tranche
+IDs. These headings control navigation only. Worksheet gates determine
+progress within a workbook.
+
+Run `python3 tranches.py` to refresh the inventory and `./scripts/update.py`
+to regenerate the Bonjour site from the checkout.
+
+For a separate, complete copy of the website, run
+`python3 publish.py --output .runtime/site`. The update script uses the
+same publisher for the Bonjour site.
+
+## Generate Geometry and Algebra 2
+
+Geometry has 58 source worksheets in 13 topics. Each graded sheet uses one
+selected page with three groups of questions. The Bluebonnet assignment
+link opens the complete set of practice pages with separate ink.
+Algebra 2 has 50 native worksheets in 12 topics. Each has 12 sets of three
+questions plus the link to the original assignment.
+
+Run `./scripts/highschool.py` for proposals under `.runtime/proposals`.
+Add `--course Geometry` or `--course AlgII` to select one course. The write
+command replaces generated curriculum and worksheet XML. Edit the topic
+definitions and Geometry question groups in `scripts/highschool.py`.
+Algebra 2 uses `compiler/proposals_algebra/algii_first.py` for modules 1–3
+and `algii_last.py` for modules 4–5.
+
+```sh
+./scripts/highschool.py --write
+./scripts/highschool.py --check
+./scripts/update.py
+```
+
+The checked-in assignment index identifies pages by student book checksum.
+Geometry volume 1 has incorrect running heads on PDF pages 80 and 561.
+The scanner records these continuations under the enclosing lessons for
+this edition only. Recheck them when changing editions.
+
+## Generate Grade 6 and 7 workbooks
+
+Run `./scripts/middle.py` to preview the curriculum and worksheet XML under
+`.runtime/proposals`. Use `--grade 6` or `--grade 7` to limit the output.
+The write command replaces the generated XML for the selected grades. Make
+lasting edits in the topic map in `scripts/middle.py` and the lesson generators
+in `compiler/proposals_algebra/{six,six_data,seven}.py`. Keep workbook and
+room IDs stable so that earlier attempts still refer to the same room.
+
+```sh
+./scripts/middle.py --write
+./scripts/middle.py --check
+./scripts/update.py
+```
+
+The assignment index is checked in. After changing lesson anchors or source
+editions, rebuild it with `uv run scripts/assignments.py` before publishing.
+The native worksheets use the catalog lesson opening for attribution.
+The separate assignment link uses the exercise pages.
+
+## Generate native Algebra 1 sets
+
+Run from the repository root. Without a write flag the generator places
+proposed XML in `.runtime/proposals/worksheets`. Inspect the proposal before
+updating the reviewed assets. Omit `--module 5` for all 43 conversions.
+
+```sh
+./scripts/algebra.py --module 5
+./scripts/algebra.py --module 5 --write
+./scripts/algebra.py --check
+python3 publish.py
+./scripts/update.py
+```
+
+The generator replaces only the `w:variants` subtree. Preserve manual
+changes there in the generating code before regenerating. Room IDs,
+prerequisites, support links and textbook references stay with the worksheet.
+The web publisher consumes these XML assets without calling a generator.
+Each set has three prompts and keys. The map selector picks a set, and retry
+chooses a different eligible set. The `seed` is the saved index and `draw`
+is the generator input after skipping duplicates. Preserve existing indices
+when expanding sets. Legacy work retains its original PDF page and keys.
+
+### Cartesian planes
+
+Declare `xmlns:g="urn:primrose:graph:1"` on the worksheet. After the prompt,
+a plane with no plots provides a blank drawing surface. To supply a graph,
+add mathematical objects. Bounds are left, right, bottom, top and include
+the origin. Each child ID identifies the object for XML merges.
+
+```xml
+<w:item id="1" answer="Vertex (2, 3). The parabola opens down.">
+  <w:prompt>Find the vertex and state the opening direction.</w:prompt>
+  <g:plane id="0" bounds="-6 6 -6 6">
+    <g:quadratic id="0" a="-1" h="2" k="3" />
+  </g:plane>
+</w:item>
+```
+
+`compiler/cartesian.py` validates the numeric fields. The SVG renderer
+in `web/cartesian.js` shares the worksheet coordinate layer with pen input,
+printing and history. A quadratic represents a(x−h)²+k, a radical represents
+a√(x−h)+k, and a sideways V represents x=h+|y−k|. A line takes m and b.
+The points, polygon and polyline elements take a space-separated list
+of coordinate pairs such as `points="0,1 1,4 2,5"`. The vocabulary also
+supports an individual point, segment, ray, ellipse, cubic and exponential.
+
+These are competency-based adaptations. A native source-page anchor does
+not establish that every subproblem or continuation has been converted.
 
 ## Change one worksheet
 
@@ -13,7 +138,7 @@ The browser reads checked-in JavaScript built from those files.
 2. Run `python3 verify.py` and investigate any route failures using
    the [review protocol](protocols.md#review-and-release). Once verified,
    run `python3 publish.py` from the repository root. It uses only the
-   standard library and validates all three courses before writing.
+   standard library for validation and calls uv for missing source page renders.
 3. Run `python3 publish.py --check` to detect stale browser data. Preview
    the room and its PDF, then review and commit the XML and generated
    browser data together. Resolve any generated file conflicts by
@@ -21,27 +146,35 @@ The browser reads checked-in JavaScript built from those files.
 
 ## Connectivity and work
 
-A worksheet declares its incoming rooms and ordered destinations.
-For example, the middle addition room declares the following links.
+Run `python3 graph.py` to print the derived graph as JSON. Pass an edition
+directory to inspect a candidate. The graph compiler reads only worksheets.
+Publication and verification use it directly. The course XML supplies shared
+guidance and mastery policy. Older editions with explicit room lists and
+worksheet links remain readable by the publisher.
+
+Each worksheet in `assets/worksheets/<competency>/` declares one gate.
+For example, the addition entry worksheet has this gate.
 
 ```xml
-<w:links xmlns:w="urn:primrose:worksheet:1"
-         inputs="small bridge" pass="bridge" repair="small" />
+<w:gate xmlns:w="urn:primrose:worksheet:1"
+        competency="addition" level="ten" after="small" entry="yes" />
 ```
 
-The separate `assets/curricula/addition.xml` records the expected exits.
-
-```xml
-<c:room xmlns:c="urn:primrose:curriculum:1"
-        id="ten" pass="bridge" repair="small" />
-```
-
-For a route change, review the curriculum independently, update both
-ends of each worksheet connection and check the entry room. Publication
-checks membership, ordered exits, target existence, reciprocal inputs
-and reachability from entry. The terminal pass action is `finish`.
-The browser still applies mastery gates, retry and defect handling.
-A structurally valid graph alone cannot guarantee a viable teaching path.
+- `level` names the output within the competency. `after` names its direct
+  predecessors, separated by spaces. Levels form a partial order. Exactly one
+  worksheet starts the course. Earlier levels can serve as remediation.
+- The compiler emits successive topological layers. Within a layer, smaller
+  integer `priority` values come first (default zero). Ties produce a warning
+  and use worksheet ID order. Worksheets sharing a level share its predecessors.
+- By default a pass opens the immediate successor levels, or `finish` at a
+  leaf. Repair returns to predecessor levels. Explicit `pass` and `repair`
+  lists override these defaults in the given order. A level expands to its
+  worksheets, excluding the current worksheet. The compiler derives incoming
+  connections. Missing levels, precedence cycles and unreachable rooms fail
+  compilation. Routing cycles are allowed.
+- Ratios uses a shared `model` level for four parallel methods. The browser
+  applies the existing evidence rules to the available routes. Run
+  `python3 verify.py` to check state-dependent mastery and recovery.
 
 The current work kinds use the existing browser renderers.
 
@@ -141,3 +274,126 @@ The browser implements the supported work kinds, mastery algorithms,
 six-mark PDF protocol and rendering primitives. XML chooses content and
 parameters within those capabilities. A new interaction or scoring
 algorithm still needs runtime support.
+
+### Algebra 1 sequences
+
+Run `python3 compiler/sequences.py` to regenerate proposed worksheets in
+`.runtime/proposals/worksheets/sequences/`. The generator uses the Algebra I
+student volume 1 catalog entries for module 1, topic 2. Review these proposals
+against `assets/worksheets/sequences/` before accepting edits. The reviewed
+XML remains the input to `python3 publish.py`. The shared seeded workbook
+uses the course title and level from `assets/curricula/sequences.xml`.
+
+### Embedded Bluebonnet assignments
+
+Use a placeholder course when a native generator is missing. For a complete
+topic, put its tranche ID on the course, for example `tranche="AlgI-m4t1"`.
+The publisher requires one worksheet per catalog lesson in that topic.
+Order and gates come from the worksheets. Use `python3 tranches.py` to
+refresh the lesson inventory and `python3 tranches.py --tranche AlgI-m4t1`
+to inspect this topic. In the
+worksheet's student reference, `page` is the catalog lesson opening and
+`exercise` selects one reviewed PDF page inside that lesson. In
+`powers/integer.xml`, these are pages 40 and 64 of book 21754939.
+Three `w:item` elements identify the question groups and the two
+grading criteria per group. Verify the source page visually before choosing
+these groups. The course XML supplies its attribution.
+
+Run `python3 publish.py` or `./scripts/update.py`. Missing page renders
+are built with uv. To rebuild explicitly, run `uv run compiler/embedded.py`.
+Pass `--offline` after the PDF is cached. The compiler checks the catalog
+digest and lesson boundary, then renders the selected page at 216 dpi.
+The PDF stays local. The publisher serves the selected page images.
+The ink layer, grading exchange and reports use the regular workbook.
+A placeholder without an exercise reference still prints the ungraded
+authoring request. To promote a room to native practice, keep the IDs,
+replace its placeholder work and course kind, and preserve its supporting
+edges. Review saved work compatibility before changing the layout.
+
+### Supporting practice
+
+Declare an optional edge directly in a worksheet, alongside its gate.
+
+```xml
+<w:remediation id="signs">A minus sign disappeared when copying a step.</w:remediation>
+```
+
+The ID resolves to `assets/remediation/signs.xml`. Its title, short
+example, three tasks and answers build a separate writable self-check page.
+These edges have no effect on prerequisite order, recovery paths or required
+mastery. The map exposes them for practice and the grader page lists each
+ID and the observation that warrants it. See the [grade protocol](protocols.md).
+
+## Check PDF page coverage
+
+Run `./scripts/coverage.py` for the catalog inventory. Run
+`./scripts/coverage.py --tranche AlgI-m1t1 --strict` to check the reviewed
+Algebra 1 pilot and fail on gaps. JSON reports in `.runtime/coverage/` retain
+all uses of each physical PDF page. Each page counts once, with native
+worksheet provenance taking priority over embedded pages, then contextual
+links. An index entry or a lesson opening alone does not cover the lesson.
+The separate legacy ratios edition has no matching catalog identity.
+
+For another topic, follow `assets/sources/functions.xml`. Use the workbook
+ID for the filename. Check inclusive PDF page bounds against each edition,
+including material before and after the numbered lessons. A scope defines
+what to audit. Inside it, a range creates a link to its first page and
+displays the span in the Teacher or Parent room map. Omit the room for
+topic-wide resources. Use an `s:exclude` element with first and last
+attributes and a written reason for intentional omissions. Exclusions
+cannot overlap actual uses. The checker measures references, not how
+completely the worksheet reproduces or teaches the source content.
+
+### Generate practice sets and original assignment links
+
+Run `./scripts/grade8.py --write` or `./scripts/algebra.py --write` to regenerate
+the worksheet variants. Use `--module 5` to limit the change or `--check` to
+detect stale variants. Run `./scripts/update.py` to publish the assets locally.
+
+Run `uv run scripts/assignments.py` to rebuild `assets/sources/assignments.xml`
+from cached Grade 6–8, Algebra 1, Geometry and Algebra 2 student editions. Use `--check` to compare.
+The compiler checks each page range and records reviewed heading-only pages at either end
+as exclusions. The Bluebonnet assignment link opens the complete practice
+pages. Learners can print or annotate them. The browser saves ink per source
+page separately from graded attempts.
+
+### Check both directions and assignment completeness
+
+Run these commands from the checkout.
+
+```sh
+./scripts/coverage.py --room functions/quantities
+./scripts/coverage.py --page 21754941/61
+./scripts/coverage.py --tranche AlgI-m1t1 --scan --strict
+./scripts/coverage.py --tranche AlgI-m1t1 --require-learner
+./scripts/coverage.py --course Geometry --check-assignments
+./scripts/coverage.py --course AlgII --check-assignments
+./scripts/coverage.py --course AlgI --check-assignments
+./scripts/coverage.py --course 6 --check-assignments
+./scripts/coverage.py --course 7 --check-assignments
+./scripts/coverage.py --course 8 --check-assignments
+```
+
+Room lookup includes shared workbook resources. Page lookup reports all
+uses of that physical PDF page. The audience “both” means teacher and
+parent. The JSON fields `lessons`, `targets` and `pages` index lesson openings,
+Primrose assets and physical pages respectively. A lesson counts once when
+at least one published native or embedded room points to its opening.
+A course report includes all catalog books for the course. A tranche
+report uses reviewed PDF boundaries.
+
+The optional scan uses uv and pypdfium2 to read cached student PDFs under
+`.runtime/bluebonnet/math`, verifying their catalog checksums first.
+It matches module, topic and lesson assignment headings anywhere on a
+page within each published lesson, including native rooms. It includes pages before the chosen
+sheet. It can flag header-only pages and cannot recognize continuations
+with no assignment heading. Check the PDF before drawing conclusions
+about individual exercises. Native generators need separate review.
+
+With `--strict`, unaccounted pages or lessons without practice fail the
+check. With `--scan`, strict mode also fails on unmatched assignment headers
+or assignment pages without a matching room use or documented exclusion.
+`--require-learner` implies both flags and also fails for assignment pages
+available only as resource links. Status 1 indicates gaps. Status 2
+indicates an input or configuration error. Scan results use the suffix
+`.scan.json` so ordinary lookups preserve the last scan.

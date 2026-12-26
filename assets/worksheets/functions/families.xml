@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="families">
+  <w:title>Recognize function families</w:title>
+  <w:gate competency="functions" level="families" after="sorting" />
+  <s:student book="21754941" page="80" exercise="101" />
+  <w:work kind="placeholder">
+    <w:objective>Use the formula and its graph to distinguish a constant rate, a constant multiplier and a turning point.</w:objective>
+    <w:probe>Draw the height of water in a glass as you pour, pause and pour again.</w:probe>
+    <w:item id="1" answer="Identify the quadratic model and describe its change in direction.">Practice 1</w:item>
+    <w:item id="2" answer="Distinguish exponential growth from linear decline and explain the rates.">Practice 2–3</w:item>
+    <w:item id="3" answer="Match both sketches to their equations and directions.">Prepare 1</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="linear; decreasing; straight line; absolute maximum 22000 at x=0 and absolute minimum 0 at x=44/3.">
+        <w:prompt>For S(x)=22000-1500x with 0 &lt;= x &lt;= 44/3 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="exponential; increasing; smooth curve; absolute minimum 400 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=400(1+0.03)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 4585/48 at x=575/12; no absolute minimum.">
+        <w:prompt>For P(x)=11.5x-0.12x^2-180 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="linear; decreasing; straight line; absolute maximum 22000 at x=0 and absolute minimum 0 at x=44/3.">
+        <w:prompt>For S(x)=22000-1500x with 0 &lt;= x &lt;= 44/3 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 1685/8 at x=125/2; no absolute minimum.">
+        <w:prompt>For P(x)=12.5x-0.1x^2-180 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="exponential; increasing; smooth curve; absolute minimum 400 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=400(1+0.02)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 6225/32 at x=525/8; no absolute minimum.">
+        <w:prompt>For P(x)=10.5x-0.08x^2-150 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="exponential; increasing; smooth curve; absolute minimum 500 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=500(1+0.02)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear; decreasing; straight line; absolute maximum 18000 at x=0 and absolute minimum 0 at x=12.">
+        <w:prompt>For S(x)=18000-1500x with 0 &lt;= x &lt;= 12 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 9865/48 at x=625/12; no absolute minimum.">
+        <w:prompt>For P(x)=12.5x-0.12x^2-120 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear; decreasing; straight line; absolute maximum 18000 at x=0 and absolute minimum 0 at x=12.">
+        <w:prompt>For S(x)=18000-1500x with 0 &lt;= x &lt;= 12 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="exponential; increasing; smooth curve; absolute minimum 400 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=400(1+0.02)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="exponential; increasing; smooth curve; absolute minimum 600 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=600(1+0.04)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 9865/32 at x=625/8; no absolute minimum.">
+        <w:prompt>For P(x)=12.5x-0.08x^2-180 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear; decreasing; straight line; absolute maximum 22000 at x=0 and absolute minimum 0 at x=11.">
+        <w:prompt>For S(x)=22000-2000x with 0 &lt;= x &lt;= 11 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 4585/48 at x=575/12; no absolute minimum.">
+        <w:prompt>For P(x)=11.5x-0.12x^2-180 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="exponential; increasing; smooth curve; absolute minimum 500 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=500(1+0.03)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear; decreasing; straight line; absolute maximum 20000 at x=0 and absolute minimum 0 at x=40/3.">
+        <w:prompt>For S(x)=20000-1500x with 0 &lt;= x &lt;= 40/3 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="linear; decreasing; straight line; absolute maximum 22000 at x=0 and absolute minimum 0 at x=11.">
+        <w:prompt>For S(x)=22000-2000x with 0 &lt;= x &lt;= 11 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="exponential; increasing; smooth curve; absolute minimum 500 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=500(1+0.03)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 9865/48 at x=625/12; no absolute minimum.">
+        <w:prompt>For P(x)=12.5x-0.12x^2-120 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="exponential; increasing; smooth curve; absolute minimum 500 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=500(1+0.04)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 1755/16 at x=175/4; no absolute minimum.">
+        <w:prompt>For P(x)=10.5x-0.12x^2-120 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear; decreasing; straight line; absolute maximum 18000 at x=0 and absolute minimum 0 at x=9.">
+        <w:prompt>For S(x)=18000-2000x with 0 &lt;= x &lt;= 9 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 6985/48 at x=625/12; no absolute minimum.">
+        <w:prompt>For P(x)=12.5x-0.12x^2-180 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear; decreasing; straight line; absolute maximum 22000 at x=0 and absolute minimum 0 at x=44/5.">
+        <w:prompt>For S(x)=22000-2500x with 0 &lt;= x &lt;= 44/5 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="exponential; increasing; smooth curve; absolute minimum 500 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=500(1+0.03)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 9865/48 at x=625/12; no absolute minimum.">
+        <w:prompt>For P(x)=12.5x-0.12x^2-120 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="exponential; increasing; smooth curve; absolute minimum 500 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=500(1+0.04)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear; decreasing; straight line; absolute maximum 22000 at x=0 and absolute minimum 0 at x=44/5.">
+        <w:prompt>For S(x)=22000-2500x with 0 &lt;= x &lt;= 44/5 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="linear; decreasing; straight line; absolute maximum 22000 at x=0 and absolute minimum 0 at x=11.">
+        <w:prompt>For S(x)=22000-2000x with 0 &lt;= x &lt;= 11 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="exponential; increasing; smooth curve; absolute minimum 600 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=600(1+0.02)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 2165/8 at x=125/2; no absolute minimum.">
+        <w:prompt>For P(x)=12.5x-0.1x^2-120 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="exponential; increasing; smooth curve; absolute minimum 400 at x=0; no absolute maximum.">
+        <w:prompt>For A(x)=400(1+0.04)^x with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear; decreasing; straight line; absolute maximum 20000 at x=0 and absolute minimum 0 at x=8.">
+        <w:prompt>For S(x)=20000-2500x with 0 &lt;= x &lt;= 8 (nonnegative salvage value), classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="quadratic; increasing then decreasing; smooth curve; absolute maximum 7465/32 at x=575/8; no absolute minimum.">
+        <w:prompt>For P(x)=11.5x-0.08x^2-180 with x &gt;= 0, classify the family. Give direction and absolute extrema.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

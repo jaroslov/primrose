@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="stories">
+  <w:title>Solving Equations to Solve Problems</w:title>
+  <w:gate competency="inverse" level="stories" after="balance" />
+  <s:student book="21754626" page="206" />
+  <w:work kind="native">
+    <w:objective>A box had 7 cards and now has 18. How many were added? 11</w:objective>
+    <w:probe>What operation preserves the relationship?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="20 | unknown + starting amount = final amount">
+        <w:prompt>A box had 33 cards and now has 53. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 | unknown + starting amount = final amount">
+        <w:prompt>A box had 15 cards and now has 25. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30 | unknown + starting amount = final amount">
+        <w:prompt>A box had 16 cards and now has 46. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="22 | unknown + starting amount = final amount">
+        <w:prompt>A box had 36 cards and now has 58. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | unknown + starting amount = final amount">
+        <w:prompt>A box had 10 cards and now has 26. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 | unknown + starting amount = final amount">
+        <w:prompt>A box had 17 cards and now has 31. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="30 | unknown + starting amount = final amount">
+        <w:prompt>A box had 5 cards and now has 35. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | unknown + starting amount = final amount">
+        <w:prompt>A box had 27 cards and now has 31. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | unknown + starting amount = final amount">
+        <w:prompt>A box had 9 cards and now has 16. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="6 | unknown + starting amount = final amount">
+        <w:prompt>A box had 30 cards and now has 36. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="26 | unknown + starting amount = final amount">
+        <w:prompt>A box had 13 cards and now has 39. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | unknown + starting amount = final amount">
+        <w:prompt>A box had 14 cards and now has 34. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="2 | unknown + starting amount = final amount">
+        <w:prompt>A box had 35 cards and now has 37. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | unknown + starting amount = final amount">
+        <w:prompt>A box had 5 cards and now has 13. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23 | unknown + starting amount = final amount">
+        <w:prompt>A box had 16 cards and now has 39. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="21 | unknown + starting amount = final amount">
+        <w:prompt>A box had 7 cards and now has 28. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13 | unknown + starting amount = final amount">
+        <w:prompt>A box had 22 cards and now has 35. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | unknown + starting amount = final amount">
+        <w:prompt>A box had 34 cards and now has 39. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="20 | unknown + starting amount = final amount">
+        <w:prompt>A box had 3 cards and now has 23. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | unknown + starting amount = final amount">
+        <w:prompt>A box had 6 cards and now has 12. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | unknown + starting amount = final amount">
+        <w:prompt>A box had 17 cards and now has 37. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="18 | unknown + starting amount = final amount">
+        <w:prompt>A box had 8 cards and now has 26. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="23 | unknown + starting amount = final amount">
+        <w:prompt>A box had 7 cards and now has 30. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | unknown + starting amount = final amount">
+        <w:prompt>A box had 14 cards and now has 21. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="8 | unknown + starting amount = final amount">
+        <w:prompt>A box had 8 cards and now has 16. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25 | unknown + starting amount = final amount">
+        <w:prompt>A box had 8 cards and now has 33. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | unknown + starting amount = final amount">
+        <w:prompt>A box had 22 cards and now has 37. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="21 | unknown + starting amount = final amount">
+        <w:prompt>A box had 17 cards and now has 38. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="23 | unknown + starting amount = final amount">
+        <w:prompt>A box had 17 cards and now has 40. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21 | unknown + starting amount = final amount">
+        <w:prompt>A box had 20 cards and now has 41. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="15 | unknown + starting amount = final amount">
+        <w:prompt>A box had 37 cards and now has 52. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 | unknown + starting amount = final amount">
+        <w:prompt>A box had 25 cards and now has 35. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 | unknown + starting amount = final amount">
+        <w:prompt>A box had 12 cards and now has 25. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="13 | unknown + starting amount = final amount">
+        <w:prompt>A box had 13 cards and now has 26. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13 | unknown + starting amount = final amount">
+        <w:prompt>A box had 18 cards and now has 31. How many were added?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | unknown + starting amount = final amount">
+        <w:prompt>A box had 2 cards and now has 22. How many were added?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

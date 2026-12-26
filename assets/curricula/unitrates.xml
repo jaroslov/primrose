@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="unitrates" version="1" kind="placeholder" level="Grade 6" title="Unit rates" tranche="6-m2t3">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Unit rates.</c:completion>
+    <c:teacher>What amount corresponds to one unit?</c:teacher>
+    <c:parent>Unit rates</c:parent>
+    <c:goal>Practice unit rates.</c:goal>
+    <c:activity>What amount corresponds to one unit?</c:activity>
+    <c:hint>What amount corresponds to one unit?</c:hint>
+  </c:guidance>
+</c:curriculum>

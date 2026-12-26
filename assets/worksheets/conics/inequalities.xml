@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inequalities">
+  <w:title>Solving Quadratic Inequalities</w:title>
+  <w:gate competency="conics" level="inequalities" entry="yes" />
+  <s:student book="23176983" page="329" />
+  <w:work kind="native">
+    <w:objective>Solve -3(x−(-2))(x−(4))≤0. x≤-2 or x≥4.</w:objective>
+    <w:probe>Sketch the curves and label the points that satisfy the conditions.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x≤1 or x≥6. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve -3(x−(1))(x−(6))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;1 or x&gt;6. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(1))(x−(6)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[1,6]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(1))(x−(6))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x≤-4 or x≥4. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve -3(x−(-4))(x−(4))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-4 or x&gt;4. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-4))(x−(4)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-4,4]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-4))(x−(4))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x≤-6 or x≥-5. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve -3(x−(-6))(x−(-5))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-6 or x&gt;-5. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-6))(x−(-5)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-6,-5]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-6))(x−(-5))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="[-3,4]. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve 2(x−(-3))(x−(4))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-3 or x&gt;4. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-3))(x−(4)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-3,4]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-3))(x−(4))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x≤-3 or x≥-2. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve -3(x−(-3))(x−(-2))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-3 or x&gt;-2. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-3))(x−(-2)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-3,-2]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-3))(x−(-2))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="[-2,4]. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve 3(x−(-2))(x−(4))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-2 or x&gt;4. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-2))(x−(4)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-2,4]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-2))(x−(4))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="[-5,4]. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve 1(x−(-5))(x−(4))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-5 or x&gt;4. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-5))(x−(4)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-5,4]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-5))(x−(4))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="[-4,-1]. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve 1(x−(-4))(x−(-1))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-4 or x&gt;-1. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-4))(x−(-1)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-4,-1]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-4))(x−(-1))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="[-3,-1]. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve 1(x−(-3))(x−(-1))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-3 or x&gt;-1. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-3))(x−(-1)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-3,-1]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-3))(x−(-1))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x≤2 or x≥4. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve -1(x−(2))(x−(4))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;2 or x&gt;4. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(2))(x−(4)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[2,4]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(2))(x−(4))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="[-6,4]. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve 1(x−(-6))(x−(4))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-6 or x&gt;4. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(-6))(x−(4)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-6,4]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(-6))(x−(4))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="[2,3]. | Finds zeros. | Tests interval signs.">
+        <w:prompt>Solve 1(x−(2))(x−(3))≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;2 or x&gt;3. | Uses roots as boundaries. | Selects outside intervals.">
+        <w:prompt>For f(x)=(x−(2))(x−(3)), where is f(x)&gt;0?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[2,3]. | Uses roots. | Includes endpoints.">
+        <w:prompt>Where is f(x)=(x−(2))(x−(3))≤0?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="pairs">
+  <w:title>Relationships Between 90° and 180° Angles</w:title>
+  <w:gate competency="angles" level="pairs" after="triangles" />
+  <s:student book="21754729" page="358" />
+  <w:work kind="native">
+    <w:objective>Two angles form a straight angle. One is 120°. Find the other. 60°.</w:objective>
+    <w:probe>What is the total angle measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="90°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 90°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 10° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 90° and 90° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="130°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 50°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 15° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 50° and 130° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="145°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 35°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 15° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 35° and 145° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="115°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 65°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 50° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 65° and 115° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="115°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 65°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 15° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 65° and 115° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="55°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 125°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 65° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 125° and 55° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="60°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 120°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 15° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 120° and 60° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="100°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 80°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 40° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 80° and 100° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="115°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 65°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 40° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 65° and 115° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="80°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 100°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 35° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 100° and 80° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="60°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 120°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 40° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 120° and 60° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="80°. | Uses 180° line. | Subtracts known angle.">
+        <w:prompt>Two angles form a straight angle. One is 100°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45°. | Uses 90° total. | Finds complement.">
+        <w:prompt>A right angle is split into 45° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180°; supplementary. | Adds measures. | Names supplement.">
+        <w:prompt>Angles 100° and 80° form what sum?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

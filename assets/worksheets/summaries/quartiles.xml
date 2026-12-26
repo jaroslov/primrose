@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="quartiles">
+  <w:title>Displaying the Five-Number Summary</w:title>
+  <w:gate competency="summaries" level="quartiles" after="center" />
+  <s:student book="21754626" page="548" />
+  <w:work kind="native">
+    <w:objective>Find the five-number summary of 24, 23, 23, 25, 31, 20, 28. Exclude the median from both halves. 20, 23, 24, 28, 31</w:objective>
+    <w:probe>Sort the data first and check the middle position.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="29, 33, 38, 47, 51 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 51, 47, 33, 38, 43, 33, 29. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 33 to 47, median 38. | Whiskers to 29 and 51.">
+        <w:prompt>Draw a box plot for 51, 47, 33, 38, 43, 33, 29. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 33 and Q3 = 47, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="6, 11, 12, 18, 23 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 18, 23, 11, 13, 12, 6, 11. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 11 to 18, median 12. | Whiskers to 6 and 23.">
+        <w:prompt>Draw a box plot for 18, 23, 11, 13, 12, 6, 11. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 11 and Q3 = 18, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="29, 30, 35, 41, 42 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 35, 42, 40, 41, 30, 30, 29. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 30 to 41, median 35. | Whiskers to 29 and 42.">
+        <w:prompt>Draw a box plot for 35, 42, 40, 41, 30, 30, 29. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 30 and Q3 = 41, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="9, 14, 16, 23, 28 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 14, 23, 28, 9, 16, 18, 14. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 14 to 23, median 16. | Whiskers to 9 and 28.">
+        <w:prompt>Draw a box plot for 14, 23, 28, 9, 16, 18, 14. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 14 and Q3 = 23, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="9, 12, 13, 17, 20 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 14, 12, 9, 12, 20, 13, 17. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 12 to 17, median 13. | Whiskers to 9 and 20.">
+        <w:prompt>Draw a box plot for 14, 12, 9, 12, 20, 13, 17. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 12 and Q3 = 17, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="21, 24, 29, 37, 40 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 24, 29, 24, 21, 34, 37, 40. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 24 to 37, median 29. | Whiskers to 21 and 40.">
+        <w:prompt>Draw a box plot for 24, 29, 24, 21, 34, 37, 40. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 24 and Q3 = 37, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="27, 32, 33, 39, 44 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 39, 32, 44, 34, 27, 32, 33. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 32 to 39, median 33. | Whiskers to 27 and 44.">
+        <w:prompt>Draw a box plot for 39, 32, 44, 34, 27, 32, 33. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 32 and Q3 = 39, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="12, 14, 18, 24, 26 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 14, 18, 14, 22, 26, 12, 24. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 14 to 24, median 18. | Whiskers to 12 and 26.">
+        <w:prompt>Draw a box plot for 14, 18, 14, 22, 26, 12, 24. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 14 and Q3 = 24, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="9, 12, 16, 23, 26 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 23, 12, 16, 20, 9, 26, 12. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 12 to 23, median 16. | Whiskers to 9 and 26.">
+        <w:prompt>Draw a box plot for 23, 12, 16, 20, 9, 26, 12. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 12 and Q3 = 23, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="16, 21, 24, 32, 37 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 24, 37, 27, 16, 32, 21, 21. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 21 to 32, median 24. | Whiskers to 16 and 37.">
+        <w:prompt>Draw a box plot for 24, 37, 27, 16, 32, 21, 21. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 21 and Q3 = 32, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="20, 21, 25, 30, 31 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 30, 21, 31, 21, 20, 29, 25. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 21 to 30, median 25. | Whiskers to 20 and 31.">
+        <w:prompt>Draw a box plot for 30, 21, 31, 21, 20, 29, 25. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 21 and Q3 = 30, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="16, 21, 25, 34, 39 | Use the middle of each sorted half.">
+        <w:prompt>Find the five-number summary of 21, 39, 16, 21, 34, 29, 25. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Box 21 to 34, median 25. | Whiskers to 16 and 39.">
+        <w:prompt>Draw a box plot for 21, 39, 16, 21, 34, 29, 25. Exclude the median from both halves.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 | Subtract Q1 from Q3.">
+        <w:prompt>Given Q1 = 21 and Q3 = 34, find the interquartile range.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

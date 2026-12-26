@@ -1,0 +1,251 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="transformations">
+  <w:title>Transformations of Radical Functions</w:title>
+  <w:gate competency="powerfunctions" level="transformations" after="radicals" />
+  <s:student book="21968586" page="238" />
+  <w:work kind="native">
+    <w:objective>For y=1√(x−(4))+1, give endpoint and domain. (4,1); x≥4</w:objective>
+    <w:probe>Check the input and output restrictions at each step.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(0,-4); x≥0 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=3√(x−(0))−4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="3" h="0" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,1); x≥2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=2√(x−(2))+1, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="2" h="2" k="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(1,-4); x≥1 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-2√(x−(1))−4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-2" h="1" k="-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(-2,-5); x≥-2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-2))−5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-2" k="-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-1,-4); x≥-1 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(-1))−4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="-1" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-4,-2); x≥-4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-3√(x−(-4))−2, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-3" h="-4" k="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(5,4); x≥5 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(5))+4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="5" k="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(0,5); x≥0 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(0))+5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="0" k="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-2,5); x≥-2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-3√(x−(-2))+5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-3" h="-2" k="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(5,4); x≥5 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(5))+4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="5" k="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-5,-3); x≥-5 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-5))−3, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-5" k="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(2,2); x≥2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-2√(x−(2))+2, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-2" h="2" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(4,-5); x≥4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=2√(x−(4))−5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="2" h="4" k="-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-1,-2); x≥-1 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-3√(x−(-1))−2, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-3" h="-1" k="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-2,3); x≥-2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-2))+3, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-2" k="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(2,-4); x≥2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=3√(x−(2))−4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="3" h="2" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,5); x≥2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=2√(x−(2))+5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="2" h="2" k="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-4,4); x≥-4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-2√(x−(-4))+4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-2" h="-4" k="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(-3,5); x≥-3 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-3))+5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-3" k="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(5,4); x≥5 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(5))+4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="5" k="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-4,5); x≥-4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-3√(x−(-4))+5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-3" h="-4" k="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(-5,-1); x≥-5 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-5))−1, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-5" k="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(1,-4); x≥1 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=2√(x−(1))−4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="2" h="1" k="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-2,2); x≥-2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-3√(x−(-2))+2, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-3" h="-2" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(4,-1); x≥4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(4))−1, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="4" k="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(1,5); x≥1 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-3√(x−(1))+5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-3" h="1" k="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-5,0); x≥-5 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-5))+0, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-5" k="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(-4,4); x≥-4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=2√(x−(-4))+4, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="2" h="-4" k="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-4,-5); x≥-4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-4))−5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-4" k="-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(4,-5); x≥4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(4))−5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="4" k="-5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(0,2); x≥0 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(0))+2, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="0" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(3,-3); x≥3 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-3√(x−(3))−3, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-3" h="3" k="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-1,-2); x≥-1 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-2√(x−(-1))−2, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-2" h="-1" k="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(2,-2); x≥2 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(2))−2, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="2" k="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-4,-3); x≥-4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=1√(x−(-4))−3, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="1" h="-4" k="-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(-4,5); x≥-4 | radicand starts at zero | apply horizontal and vertical shifts">
+        <w:prompt>For y=-1√(x−(-4))+5, give endpoint and domain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:radical id="0" a="-1" h="-4" k="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

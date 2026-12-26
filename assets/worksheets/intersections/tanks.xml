@@ -1,0 +1,290 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tanks">
+  <w:title>Systems of equations</w:title>
+  <w:gate competency="intersections" level="tanks" after="crossing" />
+  <s:student book="21754882" page="276" exercise="296" />
+  <w:work kind="placeholder">
+    <w:objective>Use the starting water levels and signed rates to model each tank.</w:objective>
+    <w:probe>Compare two savings plans. When will their balances agree?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Use the starting water levels and signed rates to model each tank.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="t=4; both levels equal 9 at that time.">
+        <w:prompt>Tank levels: 5+1t and 17-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="1" b="5" />
+          <g:line id="1" m="-2" b="17" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=2; both levels equal 8 at that time.">
+        <w:prompt>Tank levels: 2+3t and 14-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="-3" b="14" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=4; both levels equal 12 at that time.">
+        <w:prompt>Tank levels: 4+2t and 16-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="2" b="4" />
+          <g:line id="1" m="-1" b="16" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="t=2; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 1+2t and 11-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="2" b="1" />
+          <g:line id="1" m="-3" b="11" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=2; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 3+1t and 9-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="-2" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=3; both levels equal 8 at that time.">
+        <w:prompt>Tank levels: 2+2t and 17-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 3 0 30">
+          <g:line id="0" m="2" b="2" />
+          <g:line id="1" m="-3" b="17" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="t=2; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 3+1t and 9-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="-2" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=1; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 3+2t and 6-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="2" b="3" />
+          <g:line id="1" m="-1" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=1; both levels equal 6 at that time.">
+        <w:prompt>Tank levels: 4+2t and 7-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="2" b="4" />
+          <g:line id="1" m="-1" b="7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="t=1; both levels equal 2 at that time.">
+        <w:prompt>Tank levels: 1+1t and 4-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="1" b="1" />
+          <g:line id="1" m="-2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=3; both levels equal 12 at that time.">
+        <w:prompt>Tank levels: 3+3t and 15-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 3 0 30">
+          <g:line id="0" m="3" b="3" />
+          <g:line id="1" m="-1" b="15" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=2; both levels equal 7 at that time.">
+        <w:prompt>Tank levels: 5+1t and 9-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="1" b="5" />
+          <g:line id="1" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="t=3; both levels equal 11 at that time.">
+        <w:prompt>Tank levels: 5+2t and 17-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 3 0 30">
+          <g:line id="0" m="2" b="5" />
+          <g:line id="1" m="-2" b="17" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=2; both levels equal 7 at that time.">
+        <w:prompt>Tank levels: 3+2t and 13-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="2" b="3" />
+          <g:line id="1" m="-3" b="13" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=3; both levels equal 10 at that time.">
+        <w:prompt>Tank levels: 1+3t and 13-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 3 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="-1" b="13" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="t=1; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 2+3t and 7-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="-2" b="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=3; both levels equal 10 at that time.">
+        <w:prompt>Tank levels: 1+3t and 13-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 3 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="-1" b="13" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=2; both levels equal 8 at that time.">
+        <w:prompt>Tank levels: 2+3t and 10-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="-1" b="10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="t=4; both levels equal 13 at that time.">
+        <w:prompt>Tank levels: 1+3t and 17-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="-1" b="17" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=4; both levels equal 12 at that time.">
+        <w:prompt>Tank levels: 4+2t and 16-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="2" b="4" />
+          <g:line id="1" m="-1" b="16" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=1; both levels equal 4 at that time.">
+        <w:prompt>Tank levels: 1+3t and 7-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="-3" b="7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="t=2; both levels equal 7 at that time.">
+        <w:prompt>Tank levels: 5+1t and 13-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="1" b="5" />
+          <g:line id="1" m="-3" b="13" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=2; both levels equal 11 at that time.">
+        <w:prompt>Tank levels: 5+3t and 17-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="3" b="5" />
+          <g:line id="1" m="-3" b="17" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=2; both levels equal 7 at that time.">
+        <w:prompt>Tank levels: 1+3t and 9-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="t=4; both levels equal 15 at that time.">
+        <w:prompt>Tank levels: 3+3t and 27-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="3" b="3" />
+          <g:line id="1" m="-3" b="27" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=4; both levels equal 17 at that time.">
+        <w:prompt>Tank levels: 5+3t and 21-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="3" b="5" />
+          <g:line id="1" m="-1" b="21" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=2; both levels equal 10 at that time.">
+        <w:prompt>Tank levels: 4+3t and 14-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="-2" b="14" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="t=4; both levels equal 7 at that time.">
+        <w:prompt>Tank levels: 3+1t and 11-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="-1" b="11" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=1; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 3+2t and 6-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="2" b="3" />
+          <g:line id="1" m="-1" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=1; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 2+3t and 6-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="-1" b="6" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="t=3; both levels equal 7 at that time.">
+        <w:prompt>Tank levels: 4+1t and 13-2t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 3 0 30">
+          <g:line id="0" m="1" b="4" />
+          <g:line id="1" m="-2" b="13" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=4; both levels equal 13 at that time.">
+        <w:prompt>Tank levels: 5+2t and 17-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 4 0 30">
+          <g:line id="0" m="2" b="5" />
+          <g:line id="1" m="-1" b="17" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=2; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 3+1t and 11-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 2 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="-3" b="11" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="t=1; both levels equal 4 at that time.">
+        <w:prompt>Tank levels: 1+3t and 7-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="-3" b="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="t=1; both levels equal 5 at that time.">
+        <w:prompt>Tank levels: 3+2t and 8-3t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 1 0 30">
+          <g:line id="0" m="2" b="3" />
+          <g:line id="1" m="-3" b="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="t=3; both levels equal 13 at that time.">
+        <w:prompt>Tank levels: 4+3t and 16-1t. When are levels equal?</w:prompt>
+        <g:plane id="0" bounds="0 3 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="-1" b="16" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

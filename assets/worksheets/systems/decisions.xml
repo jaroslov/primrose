@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="decisions">
+  <w:title>Choose a model for a decision</w:title>
+  <w:gate competency="systems" level="decisions" after="constraints" />
+  <s:student book="21754941" page="530" exercise="538" />
+  <w:work kind="placeholder">
+    <w:objective>Compare total costs over whole-number inputs and explain when a choice changes.</w:objective>
+    <w:probe>Compare two mobile plans with different starting fees and rates. When do they cost the same?</w:probe>
+    <w:item id="1" answer="Check fixed charges and rates in both equations.">1a</w:item>
+    <w:item id="2" answer="Verify the break-even calculation and compare whole-number cases.">1b</w:item>
+    <w:item id="3" answer="Justify the recommendation using a specific usage range.">1c</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="m=3; the two totals are both $29.">
+        <w:prompt>Plan A costs 20+3m; B costs 11+6m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$32, B=$35.">
+        <w:prompt>At m=4, compare A=20+3m with B=11+6m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;3; for whole uses, m&lt;=2.">
+        <w:prompt>For whole m, when is B cheaper than A: 20+3m vs 11+6m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="m=5; the two totals are both $33.">
+        <w:prompt>Plan A costs 23+2m; B costs 13+4m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$35, B=$37.">
+        <w:prompt>At m=6, compare A=23+2m with B=13+4m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;5; for whole uses, m&lt;=4.">
+        <w:prompt>For whole m, when is B cheaper than A: 23+2m vs 13+4m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="m=5; the two totals are both $42.">
+        <w:prompt>Plan A costs 27+3m; B costs 17+5m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$45, B=$47.">
+        <w:prompt>At m=6, compare A=27+3m with B=17+5m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;5; for whole uses, m&lt;=4.">
+        <w:prompt>For whole m, when is B cheaper than A: 27+3m vs 17+5m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="m=3; the two totals are both $28.">
+        <w:prompt>Plan A costs 19+3m; B costs 13+5m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$31, B=$33.">
+        <w:prompt>At m=4, compare A=19+3m with B=13+5m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;3; for whole uses, m&lt;=2.">
+        <w:prompt>For whole m, when is B cheaper than A: 19+3m vs 13+5m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="m=2; the two totals are both $13.">
+        <w:prompt>Plan A costs 11+1m; B costs 5+4m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$14, B=$17.">
+        <w:prompt>At m=3, compare A=11+1m with B=5+4m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;2; for whole uses, m&lt;=1.">
+        <w:prompt>For whole m, when is B cheaper than A: 11+1m vs 5+4m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="m=5; the two totals are both $39.">
+        <w:prompt>Plan A costs 24+3m; B costs 19+4m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$42, B=$43.">
+        <w:prompt>At m=6, compare A=24+3m with B=19+4m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;5; for whole uses, m&lt;=4.">
+        <w:prompt>For whole m, when is B cheaper than A: 24+3m vs 19+4m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="m=4; the two totals are both $26.">
+        <w:prompt>Plan A costs 18+2m; B costs 10+4m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$28, B=$30.">
+        <w:prompt>At m=5, compare A=18+2m with B=10+4m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;4; for whole uses, m&lt;=3.">
+        <w:prompt>For whole m, when is B cheaper than A: 18+2m vs 10+4m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="m=2; the two totals are both $14.">
+        <w:prompt>Plan A costs 12+1m; B costs 6+4m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$15, B=$18.">
+        <w:prompt>At m=3, compare A=12+1m with B=6+4m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;2; for whole uses, m&lt;=1.">
+        <w:prompt>For whole m, when is B cheaper than A: 12+1m vs 6+4m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="m=4; the two totals are both $19.">
+        <w:prompt>Plan A costs 15+1m; B costs 7+3m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$20, B=$22.">
+        <w:prompt>At m=5, compare A=15+1m with B=7+3m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;4; for whole uses, m&lt;=3.">
+        <w:prompt>For whole m, when is B cheaper than A: 15+1m vs 7+3m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="m=2; the two totals are both $14.">
+        <w:prompt>Plan A costs 10+2m; B costs 6+4m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$16, B=$18.">
+        <w:prompt>At m=3, compare A=10+2m with B=6+4m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;2; for whole uses, m&lt;=1.">
+        <w:prompt>For whole m, when is B cheaper than A: 10+2m vs 6+4m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="m=3; the two totals are both $12.">
+        <w:prompt>Plan A costs 9+1m; B costs 6+2m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$13, B=$14.">
+        <w:prompt>At m=4, compare A=9+1m with B=6+2m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;3; for whole uses, m&lt;=2.">
+        <w:prompt>For whole m, when is B cheaper than A: 9+1m vs 6+2m?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="m=3; the two totals are both $25.">
+        <w:prompt>Plan A costs 16+3m; B costs 13+4m. Break-even m?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Plan A is cheaper; A=$28, B=$29.">
+        <w:prompt>At m=4, compare A=16+3m with B=13+4m.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="m&lt;3; for whole uses, m&lt;=2.">
+        <w:prompt>For whole m, when is B cheaper than A: 16+3m vs 13+4m?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

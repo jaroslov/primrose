@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="simulation">
+  <w:title>Simulating Simple Experiments</w:title>
+  <w:gate competency="chance" level="simulation" after="experimental" />
+  <s:student book="21754729" page="100" />
+  <w:work kind="native">
+    <w:objective>Simulate 10 trials with event chance 1/2. Give one possible event count. Any integer 0–10 is possible; expected near 5.</w:objective>
+    <w:probe>List possible outcomes and identify the favorable ones.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Any integer 0–7 is possible; expected near 3.5. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 7 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3.5. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 7 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/14. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 14 trials, 7 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Any integer 0–3 is possible; expected near 1.5. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 3 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1.5. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 3 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/13. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 13 trials, 10 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Any integer 0–1 is possible; expected near 0.5. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 1 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.5. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 1 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/3. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 3 trials, 2 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Any integer 0–4 is possible; expected near 2. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 4 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 4 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/14. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 14 trials, 10 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Any integer 0–4 is possible; expected near 2. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 4 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 4 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/9. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 9 trials, 5 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Any integer 0–10 is possible; expected near 5. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 10 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 10 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/15. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 15 trials, 5 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Any integer 0–10 is possible; expected near 5. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 10 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 10 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/12. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 12 trials, 2 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Any integer 0–6 is possible; expected near 3. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 6 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 6 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/9. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 9 trials, 3 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Any integer 0–4 is possible; expected near 2. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 4 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 4 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6/10. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 10 trials, 6 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Any integer 0–8 is possible; expected near 4. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 8 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 8 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/18. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 18 trials, 10 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Any integer 0–10 is possible; expected near 5. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 10 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 10 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/11. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 11 trials, 1 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Any integer 0–8 is possible; expected near 4. | Count is within bounds. | Uses expected frequency.">
+        <w:prompt>Simulate 8 trials with event chance 1/2. Give one possible event count.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4. | Uses P(heads)=1/2. | Multiplies by trials.">
+        <w:prompt>A fair coin is tossed 8 times. What is expected heads count?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9/17. | Uses successes/trials. | Reports relative frequency.">
+        <w:prompt>In 17 trials, 9 successes occurred. Give simulated probability.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

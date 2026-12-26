@@ -1,0 +1,179 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="attributes">
+  <w:title>Key Attributes of Cubic Functions</w:title>
+  <w:gate competency="cubics" level="attributes" after="transformations" />
+  <s:student book="23176983" page="571" />
+  <w:work kind="native">
+    <w:objective>For f(x)=2(x−(1))³+(-5), give inflection point. (1,-5).</w:objective>
+    <w:probe>Compare the values at opposite inputs.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(3,-5). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(3))³+(-5), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="-18" c="54" d="-59" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+4, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−4x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(-3,-1). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(-3))³+(-1), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="18" c="54" d="53" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³−1, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³+1x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(-3,-4). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(-3))³+(-4), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="18" c="54" d="50" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³−3, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³+3x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(-2,1). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(-2))³+(1), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="12" c="24" d="17" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+1, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−1x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(1,-4). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(1))³+(-4), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="-6" c="6" d="-6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+1, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−1x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(1,1). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(1))³+(1), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="-6" c="6" d="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+7, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−7x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(-3,3). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(-3))³+(3), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="18" c="54" d="57" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+7, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−7x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(-2,2). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(-2))³+(2), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="12" c="24" d="18" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+3, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−3x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(2,2). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(2))³+(2), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="-12" c="24" d="-14" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+1, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−1x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(2,-1). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(2))³+(-1), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="-12" c="24" d="-17" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+5, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−5x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(-4,2). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(-4))³+(2), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="24" c="96" d="130" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+7, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−7x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(4,3). | Reads shifts. | Finds cubic center.">
+        <w:prompt>For f(x)=2(x−(4))³+(3), give inflection point.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:cubic id="0" a="2" b="-24" c="96" d="-125" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="f(x)→−∞. | Uses leading sign. | Uses odd degree.">
+        <w:prompt>For f(x)=−3x³+5, state end behavior as x→∞.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,0). | Sets x=0. | Reads intercept.">
+        <w:prompt>For f(x)=x³−5x, find y-intercept.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

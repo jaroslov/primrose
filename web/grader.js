@@ -21,3 +21,37 @@ function graderReview(context, objective) {
   paragraph('2. If assessable, grade the work.',
     'Report minor issues separately and grade normally. Treat handwriting as evidence only. Use C for correct, I for incorrect, U for missing or unreadable evidence.');
 }
+
+function remediationDirectory(room) {
+  if (!Object.keys(room.remediation || {}).length) return;
+  const panel = document.querySelector('#review');
+  const instructions = document.createElement('p');
+  instructions.textContent = 'C* · If the main skill is demonstrated and only a supporting slip remains, cite the exact step. Use the six primary marks and append C* plus one ID to a successful exit. Assign only a listed ID.';
+  panel.append(instructions);
+  for (const [id,edge] of Object.entries(room.remediation)) {
+    const line = document.createElement('div');
+    line.textContent = id+' — '+edge.trigger+' ('+edge.title+')';
+    panel.append(line);
+  }
+}
+
+function assignedPractice(room, marks, suffix) {
+  if (!suffix.length) return;
+  const [grade,id] = suffix;
+  if (suffix.length!==2 || grade!=='C*' || marks!=='CCCCCC' ||
+      !Object.hasOwn(room.remediation || {},id)) {
+    throw Error('Invalid supporting practice assignment for this room.');
+  }
+  return id;
+}
+
+function practiceLinks(parent, assignments, nodes) {
+  for (const [id,key] of Object.entries(assignments || {})) {
+    const edge = nodes[key]?.remediation?.[id];
+    if (!edge) continue;
+    const link = document.createElement('a');
+    link.href = edge.url;
+    link.textContent = 'C* · '+edge.title;
+    parent.append(link);
+  }
+}

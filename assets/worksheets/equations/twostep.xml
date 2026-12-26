@@ -2,7 +2,7 @@
   <w:title>Solve in two steps</w:title>
   <w:example>Undo addition or subtraction first. For 3x + 2 = 17, subtract 2 to get 3x = 15. Divide by 3 to get x = 5.</w:example>
   <s:student grade="7" lesson="g7m3t2l4" page="510" reflection="548" url="https://tealearn.instructure.com/files/21754730/download" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" license="https://creativecommons.org/licenses/by-nc/4.0/" />
-  <w:links inputs="add multiply balance" pass="balance" repair="add multiply" prerequisites="add multiply" />
+  <w:gate competency="equations" level="twostep" after="add multiply" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="x = 6">8x + 6 = 54</w:item>

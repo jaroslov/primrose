@@ -30,7 +30,9 @@ for(const course of mathCatalog.courses) {
       element(row,'small',lesson.topic+' · Lesson '+lesson.number+' · PDF page '+lesson.page);
       const actions=element(row,'nav','');
       link(actions,'Source lesson ↗',book.url+'#page='+lesson.page);
-      if(lesson.status==='no-generator') element(row,'small','Worksheet generation pending');
+      if(lesson.placeholder) link(actions,'Open placeholder',lesson.placeholder);
+      else if(lesson.practice) link(actions,'Try generated practice',lesson.practice);
+      else if(lesson.status==='no-generator') element(row,'small','Worksheet generation pending');
       else link(actions,'Try generated practice','equations.html?preview='+encodeURIComponent(lesson.status));
     }
     nodes.push({block,book,rows:[...list.children]});

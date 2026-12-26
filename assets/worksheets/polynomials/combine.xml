@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="combine">
+  <w:title>Add and subtract polynomials</w:title>
+  <w:gate competency="polynomials" level="combine" entry="yes" />
+  <s:student book="21754939" page="288" exercise="309" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Distribute a subtraction sign to every term before combining like powers.</w:objective>
+    <w:probe>Multiply a binomial by a linear factor and divide the product back by that factor.</w:probe>
+    <w:item id="1" answer="Check function operations and descending powers.">3a–f</w:item>
+    <w:item id="2" answer="Check grouping of like terms and subtraction signs.">4a–f</w:item>
+    <w:item id="3" answer="Check distribution and the product rule for exponents.">Prepare 1–4</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Combine like degrees. 2x + 4.">
+        <w:prompt>Let F(x) = 2x² − 2x + 6 and G(x) = −2x² + 4x − 2. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. −4x² + 6x − 8.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. 12x³ − 12x² + 36x.">
+        <w:prompt>Expand 6x(2x² − 2x + 6) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Combine like degrees. −2x² + 4x + 2.">
+        <w:prompt>Let F(x) = −x² − 2x + 5 and G(x) = −x² + 6x − 3. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. 8x − 8.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −5x³ − 10x² + 25x.">
+        <w:prompt>Expand 5x(−x² − 2x + 5) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Combine like degrees. −4x² + 6x + 2.">
+        <w:prompt>Let F(x) = −2x² + 3x + 5 and G(x) = −2x² + 3x − 3. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. −8.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −10x³ + 15x² + 25x.">
+        <w:prompt>Expand 5x(−2x² + 3x + 5) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Combine like degrees. −3x² + 3x + 5.">
+        <w:prompt>Let F(x) = −2x² − 3x + 8 and G(x) = −x² + 6x − 3. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. x² + 9x − 11.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −16x³ − 24x² + 64x.">
+        <w:prompt>Expand 8x(−2x² − 3x + 8) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Combine like degrees. −2x² + 5x + 2.">
+        <w:prompt>Let F(x) = −x² − x + 4 and G(x) = −x² + 6x − 2. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. 7x − 6.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −4x³ − 4x² + 16x.">
+        <w:prompt>Expand 4x(−x² − x + 4) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Combine like degrees. −x² + 5x + 1.">
+        <w:prompt>Let F(x) = −2x² − 2x + 3 and G(x) = x² + 7x − 2. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. 3x² + 9x − 5.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −6x³ − 6x² + 9x.">
+        <w:prompt>Expand 3x(−2x² − 2x + 3) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Combine like degrees. x² + x − 1.">
+        <w:prompt>Let F(x) = −x² − x + 2 and G(x) = 2x² + 2x − 3. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. 3x² + 3x − 5.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −2x³ − 2x² + 4x.">
+        <w:prompt>Expand 2x(−x² − x + 2) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Combine like degrees. −x² + 6x + 4.">
+        <w:prompt>Let F(x) = −2x² + 2x + 6 and G(x) = x² + 4x − 2. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. 3x² + 2x − 8.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −12x³ + 12x² + 36x.">
+        <w:prompt>Expand 6x(−2x² + 2x + 6) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Combine like degrees. −x² + 6x + 2.">
+        <w:prompt>Let F(x) = −2x² + 2x + 5 and G(x) = x² + 4x − 3. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. 3x² + 2x − 8.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −10x³ + 10x² + 25x.">
+        <w:prompt>Expand 5x(−2x² + 2x + 5) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Combine like degrees. −x² + 5x + 2.">
+        <w:prompt>Let F(x) = −2x² + x + 3 and G(x) = x² + 4x − 1. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. 3x² + 3x − 4.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −6x³ + 3x² + 9x.">
+        <w:prompt>Expand 3x(−2x² + x + 3) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Combine like degrees. −3x² − x + 5.">
+        <w:prompt>Let F(x) = −x² − 3x + 8 and G(x) = −2x² + 2x − 3. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. −x² + 5x − 11.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −8x³ − 24x² + 64x.">
+        <w:prompt>Expand 8x(−x² − 3x + 8) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Combine like degrees. −3x² + x + 4.">
+        <w:prompt>Let F(x) = −x² − x + 5 and G(x) = −2x² + 2x − 1. Write F + G in standard form.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Negate every term of F. −x² + 3x − 6.">
+        <w:prompt>Find G − F. Show what happens to each sign when you remove parentheses.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Distribute to all terms. −5x³ − 5x² + 25x.">
+        <w:prompt>Expand 5x(−x² − x + 5) and arrange by descending powers.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

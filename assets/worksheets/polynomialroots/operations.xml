@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="operations">
+  <w:title>Adding, Subtracting, and Multiplying Polynomials</w:title>
+  <w:gate competency="polynomialroots" level="operations" entry="yes" />
+  <s:student book="23176983" page="603" />
+  <w:work kind="native">
+    <w:objective>Add (x²+7x+1)+(2x²−7x+3). 3x²+4.</w:objective>
+    <w:probe>Check a possible zero by substitution.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+4x+1)+(2x²−4x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+7x+12. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+4)(x+3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+4. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²−1x+1)+(2x²+1x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²−4x+3. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x−1)(x−3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x−1. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²+1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²−3x+1)+(2x²+3x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²−6x+9. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x−3)(x−3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x−3. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²+3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+1x+1)+(2x²−1x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²−1x−2. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+1)(x−2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+1. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+1x+1)+(2x²−1x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+2x+1. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+1)(x+1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+1. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+7x+1)+(2x²−7x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+8x+7. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+7)(x+1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+7. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+7x+1)+(2x²−7x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+4x−21. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+7)(x−3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+7. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+3x+1)+(2x²−3x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+1x−6. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+3)(x−2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+3. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+1x+1)+(2x²−1x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+3x+2. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+1)(x+2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+1. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+5x+1)+(2x²−5x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+7x+10. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+5)(x+2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+5. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−5).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+7x+1)+(2x²−7x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+3x−28. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+7)(x−4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+7. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="3x²+4. | Combines like terms. | Adds coefficients.">
+        <w:prompt>Add (x²+5x+1)+(2x²−5x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+9x+20. | Uses distributive property. | Combines terms.">
+        <w:prompt>Multiply (x+5)(x+4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x²+x+5. | Distributes subtraction. | Combines like powers.">
+        <w:prompt>Subtract (2x²+x)−(x²−5).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

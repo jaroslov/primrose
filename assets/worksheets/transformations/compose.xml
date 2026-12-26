@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="compose">
+  <w:title>Compositions of Functions</w:title>
+  <w:gate competency="transformations" level="compose" after="rotate" />
+  <s:student book="21970038" page="336" exercise="346" />
+  <w:work kind="placeholder">
+    <w:objective>Track each vertex through the transformations in order.</w:objective>
+    <w:probe>Explain your approach to compositions of functions.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 first sequence</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 second sequence</w:item>
+  </w:work>
+</w:worksheet>

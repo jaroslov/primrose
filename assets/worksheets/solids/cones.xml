@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="cones">
+  <w:title>Cones</w:title>
+  <w:gate competency="solids" level="cones" after="cylinders" />
+  <s:student book="21754882" page="560" exercise="574" />
+  <w:work kind="placeholder">
+    <w:objective>Use perpendicular height and one third of the corresponding cylinder volume.</w:objective>
+    <w:probe>Trace a can’s circular base. Which dimensions determine the area of its label?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Use perpendicular height and one third of the corresponding cylinder volume.">1a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="576/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 8 and perpendicular height 9. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=250π, cone=250/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 5 and height 10. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 3, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="80/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 4 and perpendicular height 5. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=72π, cone=72/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 3 and height 8. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 9, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="12/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 2 and perpendicular height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=36π, cone=36/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 3 and height 4. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 3, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="150/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 5 and perpendicular height 6. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=72π, cone=72/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 3 and height 8. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 7, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="150/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 5 and perpendicular height 6. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=252π, cone=252/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 6 and height 7. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 3, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="72/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 3 and perpendicular height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=252π, cone=252/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 6 and height 7. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 8, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="72/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 3 and perpendicular height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=36π, cone=36/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 3 and height 4. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 6, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="392/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 7 and perpendicular height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=80π, cone=80/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 4 and height 5. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 6, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="150/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 5 and perpendicular height 6. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=392π, cone=392/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 7 and height 8. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 6, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="810/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 9 and perpendicular height 10. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=72π, cone=72/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 3 and height 8. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 5, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="72/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 3 and perpendicular height 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=12π, cone=12/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 2 and height 3. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 6, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="810/3 π cubic units. | Uses V=πr²h/3. | Uses perpendicular height.">
+        <w:prompt>A cone has radius 9 and perpendicular height 10. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Cone volume is one-third: cylinder=28π, cone=28/3π. | Uses same radius and height. | Applies one-third relationship.">
+        <w:prompt>A cone and cylinder share radius 2 and height 7. Compare their volumes.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="By 4. | Squares radius factor. | Keeps height fixed.">
+        <w:prompt>If a cone's radius doubles and height stays 9, by what factor does volume change?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

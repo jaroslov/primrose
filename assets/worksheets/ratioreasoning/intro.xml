@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="intro">
+  <w:title>Introduction to Ratio and Ratio Reasoning</w:title>
+  <w:gate competency="ratioreasoning" level="intro" entry="yes" />
+  <s:student book="21754627" page="254" />
+  <w:work kind="native">
+    <w:objective>A mix has 2 cups juice and 7 cups water. Give juice:water. 2:7</w:objective>
+    <w:probe>What does each part of the ratio measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="6:4 | order follows juice then water">
+        <w:prompt>A mix has 6 cups juice and 4 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6:6 | order follows juice then water">
+        <w:prompt>A mix has 6 cups juice and 6 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11:10 | order follows juice then water">
+        <w:prompt>A mix has 11 cups juice and 10 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="7:11 | order follows juice then water">
+        <w:prompt>A mix has 7 cups juice and 11 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8:11 | order follows juice then water">
+        <w:prompt>A mix has 8 cups juice and 11 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3:5 | order follows juice then water">
+        <w:prompt>A mix has 3 cups juice and 5 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="3:6 | order follows juice then water">
+        <w:prompt>A mix has 3 cups juice and 6 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4:4 | order follows juice then water">
+        <w:prompt>A mix has 4 cups juice and 4 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10:10 | order follows juice then water">
+        <w:prompt>A mix has 10 cups juice and 10 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="11:2 | order follows juice then water">
+        <w:prompt>A mix has 11 cups juice and 2 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6:5 | order follows juice then water">
+        <w:prompt>A mix has 6 cups juice and 5 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10:4 | order follows juice then water">
+        <w:prompt>A mix has 10 cups juice and 4 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="4:8 | order follows juice then water">
+        <w:prompt>A mix has 4 cups juice and 8 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8:5 | order follows juice then water">
+        <w:prompt>A mix has 8 cups juice and 5 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3:3 | order follows juice then water">
+        <w:prompt>A mix has 3 cups juice and 3 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="2:11 | order follows juice then water">
+        <w:prompt>A mix has 2 cups juice and 11 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9:10 | order follows juice then water">
+        <w:prompt>A mix has 9 cups juice and 10 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10:11 | order follows juice then water">
+        <w:prompt>A mix has 10 cups juice and 11 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="8:4 | order follows juice then water">
+        <w:prompt>A mix has 8 cups juice and 4 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3:7 | order follows juice then water">
+        <w:prompt>A mix has 3 cups juice and 7 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2:6 | order follows juice then water">
+        <w:prompt>A mix has 2 cups juice and 6 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="6:7 | order follows juice then water">
+        <w:prompt>A mix has 6 cups juice and 7 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6:2 | order follows juice then water">
+        <w:prompt>A mix has 6 cups juice and 2 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9:9 | order follows juice then water">
+        <w:prompt>A mix has 9 cups juice and 9 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="8:6 | order follows juice then water">
+        <w:prompt>A mix has 8 cups juice and 6 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9:11 | order follows juice then water">
+        <w:prompt>A mix has 9 cups juice and 11 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12:10 | order follows juice then water">
+        <w:prompt>A mix has 12 cups juice and 10 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="8:4 | order follows juice then water">
+        <w:prompt>A mix has 8 cups juice and 4 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8:11 | order follows juice then water">
+        <w:prompt>A mix has 8 cups juice and 11 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9:7 | order follows juice then water">
+        <w:prompt>A mix has 9 cups juice and 7 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="6:4 | order follows juice then water">
+        <w:prompt>A mix has 6 cups juice and 4 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2:9 | order follows juice then water">
+        <w:prompt>A mix has 2 cups juice and 9 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4:9 | order follows juice then water">
+        <w:prompt>A mix has 4 cups juice and 9 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="3:9 | order follows juice then water">
+        <w:prompt>A mix has 3 cups juice and 9 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3:3 | order follows juice then water">
+        <w:prompt>A mix has 3 cups juice and 3 cups water. Give juice:water.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7:12 | order follows juice then water">
+        <w:prompt>A mix has 7 cups juice and 12 cups water. Give juice:water.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

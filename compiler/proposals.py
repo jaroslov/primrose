@@ -28,18 +28,18 @@ def propose(files, check=False):
 
 def equations(rooms, credit):
     files = {}
-    course = ET.Element(C+'curriculum', id='equations', entry='add', version='1')
+    course = ET.Element(C+'curriculum', id='equations', version='1')
     ET.SubElement(course, S+'credit').text = credit
     for key, room in rooms.items():
-        targets = [name for name, other in rooms.items() if key in other['requires']]
-        outgoing = {'pass': ' '.join(targets) or 'finish', 'repair': ' '.join(room['requires'])}
-        ET.SubElement(course, C+'room', id=key, **outgoing)
         node = ET.Element(W+'worksheet', id=key)
         ET.SubElement(node, W+'title').text = room['title']
         ET.SubElement(node, W+'example').text = room['example']
         ET.SubElement(node, S+'student', **{k:str(room[k]) for k in
                        ('grade','lesson','page','reflection','url','sha256','license')})
-        ET.SubElement(node, W+'links', inputs=' '.join(room['requires']+targets), **outgoing)
+        gate = ET.SubElement(node, W+'gate', competency='equations', level=key,
+                             after=' '.join(room['requires']))
+        if key == 'add':
+            gate.set('entry', 'yes')
         work = ET.SubElement(node, W+'work', kind='equations')
         for seed, tasks in enumerate(room['sheets']):
             variant = ET.SubElement(work, W+'variant', seed=str(seed))

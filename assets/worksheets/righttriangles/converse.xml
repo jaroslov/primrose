@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="converse">
+  <w:title>Test for a right triangle</w:title>
+  <w:gate competency="righttriangles" level="converse" after="missing" />
+  <s:student book="21754882" page="418" exercise="428" />
+  <w:work kind="placeholder">
+    <w:objective>Compare the square of the longest side with the sum of the other two squares.</w:objective>
+    <w:probe>Measure the sides of a rectangular screen. Predict the diagonal and check it.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Compare the square of the longest side with the sum of the other two squares.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="right; 81+1600 = 1681. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 9,40,41 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="not right; 16+25 ≠ 36. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 4,5,6 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 100+576 = 676. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 10,24,26 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="not right; 16+25 ≠ 36. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 4,5,6 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 36+64 = 100. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 6,8,10 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 144+1225 = 1369. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,35,37 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="not right; 16+25 ≠ 36. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 4,5,6 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 9+16 = 25. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 3,4,5 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 25+144 = 169. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 5,12,13 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="not right; 64+81 ≠ 144. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 8,9,12 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 144+1225 = 1369. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,35,37 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 64+225 = 289. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 8,15,17 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="right; 64+225 = 289. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 8,15,17 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 49+576 = 625. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 7,24,25 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="not right; 16+25 ≠ 36. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 4,5,6 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="not right; 81+100 ≠ 196. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 9,10,14 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 144+1225 = 1369. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,35,37 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 49+576 = 625. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 7,24,25 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="not right; 49+64 ≠ 121. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 7,8,11 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 144+1225 = 1369. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,35,37 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 25+144 = 169. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 5,12,13 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="right; 36+64 = 100. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 6,8,10 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 81+144 = 225. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 9,12,15 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="not right; 49+64 ≠ 121. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 7,8,11 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="right; 81+144 = 225. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 9,12,15 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="not right; 49+64 ≠ 121. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 7,8,11 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 64+225 = 289. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 8,15,17 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="not right; 36+49 ≠ 81. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 6,7,9 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 144+256 = 400. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,16,20 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 144+1225 = 1369. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,35,37 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="not right; 49+64 ≠ 121. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 7,8,11 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 144+1225 = 1369. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,35,37 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 9+16 = 25. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 3,4,5 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="not right; 49+64 ≠ 121. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 7,8,11 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="right; 144+256 = 400. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 12,16,20 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="right; 400+441 = 841. | Longest side is c. | Compares square sums.">
+        <w:prompt>Do lengths 20,21,29 form a right triangle? Compare squares.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="similar">
+  <w:title>Map similar figures</w:title>
+  <w:gate competency="dilations" level="similar" after="coordinates" />
+  <s:student book="21754884" page="190" exercise="200" />
+  <w:work kind="placeholder">
+    <w:objective>Use corresponding sides to find and verify the scale factor.</w:objective>
+    <w:probe>Double the size of a drawing on graph paper. What happens to each angle?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Use corresponding sides to find and verify the scale factor.">1a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="3. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 7 and 21. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16. | Finds common scale factor 2. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 7,8,9; a similar image has first side 14. What length corresponds to 8?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="47°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 3. If a preimage angle is 47°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 4 and 8. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20. | Finds common scale factor 4. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 4,5,6; a similar image has first side 16. What length corresponds to 5?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="44°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 2. If a preimage angle is 44°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 5 and 10. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18. | Finds common scale factor 3. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 5,6,7; a similar image has first side 15. What length corresponds to 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 2. If a preimage angle is 45°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 2 and 4. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Finds common scale factor 4. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 2,3,4; a similar image has first side 8. What length corresponds to 3?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="42°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 2. If a preimage angle is 42°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="2. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 4 and 8. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15. | Finds common scale factor 3. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 4,5,6; a similar image has first side 12. What length corresponds to 5?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="44°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 2. If a preimage angle is 44°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="4. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 3 and 12. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18. | Finds common scale factor 3. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 3,6,8; a similar image has first side 9. What length corresponds to 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="43°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 4. If a preimage angle is 43°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="4. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 4 and 16. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Finds common scale factor 2. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 4,6,7; a similar image has first side 8. What length corresponds to 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="44°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 4. If a preimage angle is 44°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="3. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 5 and 15. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Finds common scale factor 2. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 5,6,9; a similar image has first side 10. What length corresponds to 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 3. If a preimage angle is 45°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 5 and 10. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18. | Finds common scale factor 3. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 5,6,9; a similar image has first side 15. What length corresponds to 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 2. If a preimage angle is 45°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 3 and 9. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20. | Finds common scale factor 4. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 3,5,7; a similar image has first side 12. What length corresponds to 5?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="43°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 3. If a preimage angle is 43°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="4. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 5 and 20. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Finds common scale factor 2. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 5,6,9; a similar image has first side 10. What length corresponds to 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 4. If a preimage angle is 45°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="3. | Uses image/preimage order. | Divides corresponding sides.">
+        <w:prompt>Corresponding sides are 4 and 12. Find the scale factor from smaller to larger.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24. | Finds common scale factor 4. | Scales the corresponding side.">
+        <w:prompt>A triangle has sides 4,6,7; a similar image has first side 16. What length corresponds to 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="44°. | Dilation preserves angle measure. | Does not scale angles.">
+        <w:prompt>A dilation uses factor 3. If a preimage angle is 44°, what is its image angle?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

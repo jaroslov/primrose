@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="families">
+  <w:title>Arithmetic or geometric?</w:title>
+  <w:example>In 3, 6, 12, each term doubles. A constant ratio makes this geometric.</w:example>
+  <w:direction>Classify each sequence. Give the common difference or common ratio.</w:direction>
+  <w:parent>Compare adding 2 each day with doubling each day. When do the totals differ?</w:parent>
+  <w:rubric>Correct result: {answer}. Award the second mark for reasoning that supports the result.</w:rubric>
+  <s:student lesson="AlgI M1 T2 L2" page="138" url="https://tealearn.instructure.com/files/21754941/download" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <w:gate competency="sequences" level="families" after="patterns" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="arithmetic, d = 2">2, 4, 6, 8</w:item>
+      <w:item id="2" answer="geometric, r = 3">4, 12, 36, 108</w:item>
+      <w:item id="3" answer="arithmetic, d = 4">6, 10, 14, 18</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="geometric, r = 3">3, 9, 27, 81</w:item>
+      <w:item id="2" answer="arithmetic, d = -4">5, 1, -3, -7</w:item>
+      <w:item id="3" answer="geometric, r = 2">7, 14, 28, 56</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="arithmetic, d = 4">4, 8, 12, 16</w:item>
+      <w:item id="2" answer="geometric, r = 2">6, 12, 24, 48</w:item>
+      <w:item id="3" answer="arithmetic, d = 2">8, 10, 12, 14</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="geometric, r = 2">5, 10, 20, 40</w:item>
+      <w:item id="2" answer="arithmetic, d = -2">7, 5, 3, 1</w:item>
+      <w:item id="3" answer="geometric, r = 4">9, 36, 144, 576</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="arithmetic, d = 2">6, 8, 10, 12</w:item>
+      <w:item id="2" answer="geometric, r = 4">8, 32, 128, 512</w:item>
+      <w:item id="3" answer="arithmetic, d = 4">10, 14, 18, 22</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="geometric, r = 4">7, 28, 112, 448</w:item>
+      <w:item id="2" answer="arithmetic, d = -4">9, 5, 1, -3</w:item>
+      <w:item id="3" answer="geometric, r = 3">11, 33, 99, 297</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="arithmetic, d = 4">8, 12, 16, 20</w:item>
+      <w:item id="2" answer="geometric, r = 3">10, 30, 90, 270</w:item>
+      <w:item id="3" answer="arithmetic, d = 2">12, 14, 16, 18</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="geometric, r = 3">9, 27, 81, 243</w:item>
+      <w:item id="2" answer="arithmetic, d = -2">11, 9, 7, 5</w:item>
+      <w:item id="3" answer="geometric, r = 2">13, 26, 52, 104</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="arithmetic, d = 2">10, 12, 14, 16</w:item>
+      <w:item id="2" answer="geometric, r = 2">12, 24, 48, 96</w:item>
+      <w:item id="3" answer="arithmetic, d = 4">14, 18, 22, 26</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="geometric, r = 2">11, 22, 44, 88</w:item>
+      <w:item id="2" answer="arithmetic, d = -4">13, 9, 5, 1</w:item>
+      <w:item id="3" answer="geometric, r = 4">15, 60, 240, 960</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="arithmetic, d = 4">12, 16, 20, 24</w:item>
+      <w:item id="2" answer="geometric, r = 4">14, 56, 224, 896</w:item>
+      <w:item id="3" answer="arithmetic, d = 2">16, 18, 20, 22</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="geometric, r = 4">13, 52, 208, 832</w:item>
+      <w:item id="2" answer="arithmetic, d = -2">15, 13, 11, 9</w:item>
+      <w:item id="3" answer="geometric, r = 3">17, 51, 153, 459</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

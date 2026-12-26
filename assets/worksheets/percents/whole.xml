@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="whole">
+  <w:title>Determining the Part and the Whole in Percent Problems</w:title>
+  <w:gate competency="percents" level="whole" after="estimate" />
+  <s:student book="21754627" page="406" />
+  <w:work kind="native">
+    <w:objective>Find 20% of 60. 12</w:objective>
+    <w:probe>Identify the quantity that represents 100%.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="18 | multiply whole by percent as a decimal">
+        <w:prompt>Find 30% of 60.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="200 | part divided by percent-as-decimal gives whole">
+        <w:prompt>100 is 50% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50% | divide part by whole and multiply by 100">
+        <w:prompt>20 is what percent of 40?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="15 | multiply whole by percent as a decimal">
+        <w:prompt>Find 25% of 60.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="200 | part divided by percent-as-decimal gives whole">
+        <w:prompt>100 is 50% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25% | divide part by whole and multiply by 100">
+        <w:prompt>20 is what percent of 80?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="48 | multiply whole by percent as a decimal">
+        <w:prompt>Find 40% of 120.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="120 | part divided by percent-as-decimal gives whole">
+        <w:prompt>48 is 40% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40% | divide part by whole and multiply by 100">
+        <w:prompt>40 is what percent of 100?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="12 | multiply whole by percent as a decimal">
+        <w:prompt>Find 30% of 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | part divided by percent-as-decimal gives whole">
+        <w:prompt>16 is 40% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20% | divide part by whole and multiply by 100">
+        <w:prompt>20 is what percent of 100?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="40 | multiply whole by percent as a decimal">
+        <w:prompt>Find 20% of 200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="120 | part divided by percent-as-decimal gives whole">
+        <w:prompt>60 is 50% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75% | divide part by whole and multiply by 100">
+        <w:prompt>30 is what percent of 40?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="48 | multiply whole by percent as a decimal">
+        <w:prompt>Find 60% of 80.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80 | part divided by percent-as-decimal gives whole">
+        <w:prompt>32 is 40% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15% | divide part by whole and multiply by 100">
+        <w:prompt>30 is what percent of 200?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="12 | multiply whole by percent as a decimal">
+        <w:prompt>Find 15% of 80.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | part divided by percent-as-decimal gives whole">
+        <w:prompt>8 is 20% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20% | divide part by whole and multiply by 100">
+        <w:prompt>20 is what percent of 100?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="8 | multiply whole by percent as a decimal">
+        <w:prompt>Find 20% of 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | part divided by percent-as-decimal gives whole">
+        <w:prompt>16 is 40% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50% | divide part by whole and multiply by 100">
+        <w:prompt>40 is what percent of 80?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="6 | multiply whole by percent as a decimal">
+        <w:prompt>Find 15% of 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | part divided by percent-as-decimal gives whole">
+        <w:prompt>20 is 50% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50% | divide part by whole and multiply by 100">
+        <w:prompt>20 is what percent of 40?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="36 | multiply whole by percent as a decimal">
+        <w:prompt>Find 30% of 120.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80 | part divided by percent-as-decimal gives whole">
+        <w:prompt>20 is 25% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5% | divide part by whole and multiply by 100">
+        <w:prompt>10 is what percent of 200?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="10 | multiply whole by percent as a decimal">
+        <w:prompt>Find 25% of 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="120 | part divided by percent-as-decimal gives whole">
+        <w:prompt>48 is 40% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30% | divide part by whole and multiply by 100">
+        <w:prompt>30 is what percent of 100?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="72 | multiply whole by percent as a decimal">
+        <w:prompt>Find 60% of 120.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="120 | part divided by percent-as-decimal gives whole">
+        <w:prompt>48 is 40% of what number?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5% | divide part by whole and multiply by 100">
+        <w:prompt>10 is what percent of 200?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

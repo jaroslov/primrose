@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="decompose">
+  <w:title>Decomposing Cubic Functions</w:title>
+  <w:gate competency="cubicmodels" level="decompose" after="cubic" />
+  <s:student book="23176983" page="491" />
+  <w:work kind="native">
+    <w:objective>Write monic cubic with roots 3,-3,3. x³−3x²−9x+27.</w:objective>
+    <w:probe>Start with the parent function and trace the changes.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x³−2x²−1x+2. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots -1,2,1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(1))(x−(-1))(x−(1)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−1x²−1x+1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x³+1x²−5x+3. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots -3,1,1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(1))(x−(3))(x−(1)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−5x²+7x−3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x³−0x²−7x−6. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots -1,-2,3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(3))(x−(-1))(x−(-1)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−1x²−5x−3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x³−6x²+11x−6. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots 2,1,3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(2))(x−(-3))(x−(2)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−1x²−8x+12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x³−5x²+7x−3. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots 3,1,1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(-2))(x−(-3))(x−(-3)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³+8x²+21x+18.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x³−9x²+27x−27. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots 3,3,3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(2))(x−(-3))(x−(1)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−0x²−7x+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x³+7x²+15x+9. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots -1,-3,-3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(-2))(x−(3))(x−(2)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−3x²−4x+12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x³+3x²−9x−27. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots 3,-3,-3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(2))(x−(-3))(x−(-1)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³+2x²−5x−6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x³+1x²−8x−12. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots -2,-2,3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(-3))(x−(-3))(x−(-2)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³+8x²+21x+18.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x³+1x²−8x−12. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots -2,-2,3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(-3))(x−(-1))(x−(2)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³+2x²−5x−6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x³−0x²−7x+6. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots 1,2,-3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(-2))(x−(1))(x−(1)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−0x²−3x+2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x³−2x²−4x+8. | Uses all roots. | Computes symmetric coefficients.">
+        <w:prompt>Write monic cubic with roots 2,2,-2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x−(-2))(x−(2))(x−(1)). | Recognizes root factors. | Checks coefficients.">
+        <w:prompt>Factor x³−1x²−4x+4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Three. | Counts factors. | Includes multiplicity.">
+        <w:prompt>A cubic is a product of three linear factors. How many zeros counting multiplicity?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

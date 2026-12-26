@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equivalent">
+  <w:title>Determining Equivalent Ratios and Rates</w:title>
+  <w:gate competency="ratioreasoning" level="equivalent" after="compare" />
+  <s:student book="21754627" page="284" />
+  <w:work kind="native">
+    <w:objective>Complete an equivalent ratio: 8:4 = 48:?. 24</w:objective>
+    <w:probe>What does each part of the ratio measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="18 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 3:6 = 9:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 4:3 = 16:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="27 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 7:9 = 21:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="18 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 2:6 = 6:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 4:5 = 16:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 2:3 = 8:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="10 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 2:2 = 10:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 3:7 = 9:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 9:5 = 36:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="9 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 8:3 = 24:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 9:6 = 18:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 2:6 = 8:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="30 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 8:6 = 40:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 6:8 = 18:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 3:7 = 6:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="28 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 6:7 = 24:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 2:9 = 10:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 8:2 = 16:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="24 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 6:4 = 36:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 4:2 = 12:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 2:4 = 4:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="48 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 7:8 = 42:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 3:5 = 12:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="32 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 7:8 = 28:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="8 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 6:4 = 12:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 9:4 = 45:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 6:2 = 24:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="18 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 3:9 = 6:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 3:7 = 15:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 5:2 = 15:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="40 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 4:8 = 20:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 5:3 = 10:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 6:3 = 18:?.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="54 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 2:9 = 12:?.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 7:9 = 35:?.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35 | multiply both ratio parts by the same factor">
+        <w:prompt>Complete an equivalent ratio: 3:7 = 15:?.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

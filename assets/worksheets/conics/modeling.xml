@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="modeling">
+  <w:title>Modeling with Linear and Quadratic Functions</w:title>
+  <w:gate competency="conics" level="modeling" after="systems" />
+  <s:student book="23176983" page="363" />
+  <w:work kind="native">
+    <w:objective>A ball follows h(t)=−(t−12)(t−15). Find height at t=13. 2 units.</w:objective>
+    <w:probe>Sketch the curves and label the points that satisfy the conditions.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="9 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−5)(t−15). Find height at t=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=5 and 15. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−5)(t−15), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=10. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−5)(t−15), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−5)(t−8). Find height at t=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=5 and 8. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−5)(t−8), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=6.5. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−5)(t−8), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="3 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−6)(t−10). Find height at t=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=6 and 10. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−6)(t−10), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=8. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−6)(t−10), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="6 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−3)(t−10). Find height at t=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=3 and 10. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−3)(t−10), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=6.5. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−3)(t−10), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="7 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−12)(t−20). Find height at t=13.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=12 and 20. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−12)(t−20), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=16. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−12)(t−20), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="12 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−6)(t−19). Find height at t=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=6 and 19. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−6)(t−19), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=12.5. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−6)(t−19), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="1 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−5)(t−7). Find height at t=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=5 and 7. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−5)(t−7), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=6. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−5)(t−7), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−11)(t−13). Find height at t=12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=11 and 13. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−11)(t−13), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=12. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−11)(t−13), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="4 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−3)(t−8). Find height at t=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=3 and 8. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−3)(t−8), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=5.5. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−3)(t−8), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−5)(t−9). Find height at t=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=5 and 9. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−5)(t−9), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=7. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−5)(t−9), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="10 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−8)(t−19). Find height at t=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=8 and 19. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−8)(t−19), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=13.5. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−8)(t−19), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="9 units. | Substitutes positive time. | Evaluates height.">
+        <w:prompt>A ball follows h(t)=−(t−8)(t−18). Find height at t=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="t=8 and 18. | Sets height to zero. | Keeps nonnegative times.">
+        <w:prompt>For h(t)=−(t−8)(t−18), when is the ball at ground level?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="t=13. | Finds midpoint of roots. | Uses vertex time.">
+        <w:prompt>For h(t)=−(t−8)(t−18), at what time is maximum height reached?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

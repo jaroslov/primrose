@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="applications">
+  <w:title>Solving Area and Circumference Problems</w:title>
+  <w:gate competency="circles" level="applications" after="area" />
+  <s:student book="21754730" page="76" />
+  <w:work kind="native">
+    <w:objective>A round table has radius 6 ft. Find its circumference exactly. 12π ft.</w:objective>
+    <w:probe>Distinguish radius from diameter and length from area.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="16π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 8 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="64π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 8 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 10 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="22π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 11 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="121π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 11 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="36/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 6 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="6π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 3 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 3 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 4 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="22π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 11 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="121π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 11 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="49/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 7 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="12π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 6 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 6 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="49/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 7 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="12π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 6 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 6 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="169/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 13 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="6π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 3 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 3 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="169/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 13 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="8π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 4 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 4 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="81/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 9 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="14π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 7 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="49π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 7 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="49/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 7 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="22π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 11 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="121π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 11 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="121/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 11 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="4π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 2 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 2 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="169/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 13 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="20π ft. | Uses C=2πr. | Keeps exact π form.">
+        <w:prompt>A round table has radius 10 ft. Find its circumference exactly.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="100π m². | Uses A=πr². | Uses square units.">
+        <w:prompt>A circular garden has radius 10 m. Find its area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="121/4 π ft². | Uses radius d/2. | Squares the radius.">
+        <w:prompt>A circular rug has diameter 11 ft. Find its area exactly.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

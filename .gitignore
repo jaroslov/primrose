@@ -10,3 +10,6 @@ node_modules/
 *.epub
 *.sqlite*
 *.jsonl
+
+# Local renderings of the source books
+web/source-pages/

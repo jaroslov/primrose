@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="geometric">
+  <w:title>Geometric sequences and exponential functions</w:title>
+  <w:gate competency="powers" level="geometric" after="properties" />
+  <s:student book="21754939" page="80" exercise="94" />
+  <w:remediation id="reciprocal">A ratio was copied upside down after the correct order was established.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Compare outputs one interval apart. A constant ratio lets you model growth or decay with an exponential function.</w:objective>
+    <w:probe>What changes if a quantity doubles every year instead of growing by two every year?</w:probe>
+    <w:item id="1" answer="Distinguish constant difference from constant ratio. Check the explanation for equal input intervals.">Write</w:item>
+    <w:item id="2" answer="Bases approximately 1.014, 1.012 and 0.982. Check the time origin and three models, allowing rounded populations.">1a–c</w:item>
+    <w:item id="3" answer="605 · 4^t. Check the factor of four and definitions of days and bacteria count.">2a</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="r=3; next term 81; divide consecutive terms.">
+        <w:prompt>Sequence 3, 9, 27. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=3·3^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 3 and multiplies by 3 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 3, 6, 9 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="r=2; next term 24; divide consecutive terms.">
+        <w:prompt>Sequence 3, 6, 12. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=3·2^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 3 and multiplies by 2 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 3, 5, 7 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="r=3; next term 216; divide consecutive terms.">
+        <w:prompt>Sequence 8, 24, 72. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=8·3^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 8 and multiplies by 3 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 8, 11, 14 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="r=4; next term 512; divide consecutive terms.">
+        <w:prompt>Sequence 8, 32, 128. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=8·4^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 8 and multiplies by 4 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 8, 12, 16 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="r=4; next term 320; divide consecutive terms.">
+        <w:prompt>Sequence 5, 20, 80. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=5·4^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 5 and multiplies by 4 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 5, 9, 13 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="r=3; next term 270; divide consecutive terms.">
+        <w:prompt>Sequence 10, 30, 90. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=10·3^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 10 and multiplies by 3 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 10, 13, 16 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="8">
+      <w:item id="1" answer="r=3; next term 324; divide consecutive terms.">
+        <w:prompt>Sequence 12, 36, 108. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=12·3^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 12 and multiplies by 3 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 12, 15, 18 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="9">
+      <w:item id="1" answer="r=4; next term 192; divide consecutive terms.">
+        <w:prompt>Sequence 3, 12, 48. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=3·4^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 3 and multiplies by 4 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 3, 7, 11 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="10">
+      <w:item id="1" answer="r=4; next term 768; divide consecutive terms.">
+        <w:prompt>Sequence 12, 48, 192. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=12·4^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 12 and multiplies by 4 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 12, 16, 20 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="13">
+      <w:item id="1" answer="r=3; next term 135; divide consecutive terms.">
+        <w:prompt>Sequence 5, 15, 45. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=5·3^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 5 and multiplies by 3 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 5, 8, 11 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="15">
+      <w:item id="1" answer="r=2; next term 80; divide consecutive terms.">
+        <w:prompt>Sequence 10, 20, 40. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=10·2^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 10 and multiplies by 2 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 10, 12, 14 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="16">
+      <w:item id="1" answer="r=2; next term 40; divide consecutive terms.">
+        <w:prompt>Sequence 5, 10, 20. Give its common ratio and next term.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="P(t)=5·2^t; start is value at t=0, ratio is yearly multiplier.">
+        <w:prompt>Population starts 5 and multiplies by 2 yearly. Write P(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; consecutive quotients differ, so it is arithmetic, not geometric.">
+        <w:prompt>Does 5, 7, 9 have a constant ratio?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

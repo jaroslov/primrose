@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="notation">
+  <w:title>Scientific notation</w:title>
+  <w:gate competency="realnumbers" level="notation" after="sets" />
+  <s:student book="21754882" page="364" exercise="382" />
+  <w:work kind="placeholder">
+    <w:objective>Check that the coefficient is at least one and less than ten and the exponent is an integer.</w:objective>
+    <w:probe>Sort fractions, square roots and decimals on a number line. Explain each placement.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Check that the coefficient is at least one and less than ten and the exponent is an integer.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1.59 × 10^5. Move left 5 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 159,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.00000159. Divide by ten 6 times.">
+        <w:prompt>Write 1.59 × 10^(−6) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 1.59 × 10^14 preserves the value.">
+        <w:prompt>Is 159 × 10^12 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="5.1 × 10^6. Move left 6 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 5,100,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.00051. Divide by ten 4 times.">
+        <w:prompt>Write 5.1 × 10^(−4) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 5.1 × 10^14 preserves the value.">
+        <w:prompt>Is 510 × 10^12 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1.22 × 10^5. Move left 5 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 122,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.000122. Divide by ten 4 times.">
+        <w:prompt>Write 1.22 × 10^(−4) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 1.22 × 10^4 preserves the value.">
+        <w:prompt>Is 122 × 10^2 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="6.41 × 10^7. Move left 7 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 64,100,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.0000641. Divide by ten 5 times.">
+        <w:prompt>Write 6.41 × 10^(−5) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 6.41 × 10^4 preserves the value.">
+        <w:prompt>Is 641 × 10^2 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="5.42 × 10^4. Move left 4 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 54,200 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.0000000542. Divide by ten 8 times.">
+        <w:prompt>Write 5.42 × 10^(−8) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 5.42 × 10^10 preserves the value.">
+        <w:prompt>Is 542 × 10^8 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="1.55 × 10^6. Move left 6 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 1,550,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.000155. Divide by ten 4 times.">
+        <w:prompt>Write 1.55 × 10^(−4) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 1.55 × 10^10 preserves the value.">
+        <w:prompt>Is 155 × 10^8 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="7.98 × 10^5. Move left 5 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 798,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.000000798. Divide by ten 7 times.">
+        <w:prompt>Write 7.98 × 10^(−7) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 7.98 × 10^7 preserves the value.">
+        <w:prompt>Is 798 × 10^5 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="7.89 × 10^10. Move left 10 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 78,900,000,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.00789. Divide by ten 3 times.">
+        <w:prompt>Write 7.89 × 10^(−3) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 7.89 × 10^14 preserves the value.">
+        <w:prompt>Is 789 × 10^12 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="9.77 × 10^5. Move left 5 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 977,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.00000977. Divide by ten 6 times.">
+        <w:prompt>Write 9.77 × 10^(−6) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 9.77 × 10^4 preserves the value.">
+        <w:prompt>Is 977 × 10^2 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="4.86 × 10^9. Move left 9 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 4,860,000,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.00000486. Divide by ten 6 times.">
+        <w:prompt>Write 4.86 × 10^(−6) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 4.86 × 10^9 preserves the value.">
+        <w:prompt>Is 486 × 10^7 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="4.58 × 10^5. Move left 5 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 458,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.000458. Divide by ten 4 times.">
+        <w:prompt>Write 4.58 × 10^(−4) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 4.58 × 10^12 preserves the value.">
+        <w:prompt>Is 458 × 10^10 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="5.52 × 10^10. Move left 10 places to get a coefficient in [1, 10).">
+        <w:prompt>Write 55,200,000,000 in scientific notation. Show the decimal shift.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0.000000552. Divide by ten 7 times.">
+        <w:prompt>Write 5.52 × 10^(−7) in decimal form and explain the direction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No, the coefficient is too large. 5.52 × 10^10 preserves the value.">
+        <w:prompt>Is 552 × 10^8 in scientific notation? Rewrite it in standard scientific notation.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

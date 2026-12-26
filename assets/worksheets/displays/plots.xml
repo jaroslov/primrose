@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="plots">
+  <w:title>Analyzing Numerical Data Displays</w:title>
+  <w:gate competency="displays" level="plots" after="questions" />
+  <s:student book="21754626" page="474" />
+  <w:work kind="native">
+    <w:objective>Make a dot plot of these scores: 24, 23, 23, 25, 31, 20, 28. Two dots at 23, one at each other value.</w:objective>
+    <w:probe>How does each data value appear in the display?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Two dots at 33, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 51, 47, 33, 38, 43, 33, 29.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="33 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 51, 47, 33, 38, 43, 33, 29.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 51, 47, 33, 38, 43, 33, 29.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Two dots at 11, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 18, 23, 11, 13, 12, 6, 11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 18, 23, 11, 13, 12, 6, 11.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 18, 23, 11, 13, 12, 6, 11.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Two dots at 30, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 35, 42, 40, 41, 30, 30, 29.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 35, 42, 40, 41, 30, 30, 29.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 35, 42, 40, 41, 30, 30, 29.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Two dots at 14, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 14, 23, 28, 9, 16, 18, 14.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 14, 23, 28, 9, 16, 18, 14.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="19 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 14, 23, 28, 9, 16, 18, 14.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Two dots at 12, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 14, 12, 9, 12, 20, 13, 17.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 14, 12, 9, 12, 20, 13, 17.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 14, 12, 9, 12, 20, 13, 17.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Two dots at 24, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 24, 29, 24, 21, 34, 37, 40.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 24, 29, 24, 21, 34, 37, 40.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="19 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 24, 29, 24, 21, 34, 37, 40.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Two dots at 32, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 39, 32, 44, 34, 27, 32, 33.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 39, 32, 44, 34, 27, 32, 33.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 39, 32, 44, 34, 27, 32, 33.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Two dots at 14, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 14, 18, 14, 22, 26, 12, 24.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 14, 18, 14, 22, 26, 12, 24.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 14, 18, 14, 22, 26, 12, 24.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Two dots at 12, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 23, 12, 16, 20, 9, 26, 12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 23, 12, 16, 20, 9, 26, 12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 23, 12, 16, 20, 9, 26, 12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Two dots at 21, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 24, 37, 27, 16, 32, 21, 21.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 24, 37, 27, 16, 32, 21, 21.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 24, 37, 27, 16, 32, 21, 21.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Two dots at 21, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 30, 21, 31, 21, 20, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 30, 21, 31, 21, 20, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 30, 21, 31, 21, 20, 29, 25.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Two dots at 21, one at each other value. | Use a uniform scale.">
+        <w:prompt>Make a dot plot of these scores: 21, 39, 16, 21, 34, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | Identify the most frequent score.">
+        <w:prompt>Find the mode of 21, 39, 16, 21, 34, 29, 25.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23 | Subtract minimum from maximum.">
+        <w:prompt>Find the range of 21, 39, 16, 21, 34, 29, 25.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

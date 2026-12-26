@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="arrays">
+  <w:title>Using Arrays to Organize Outcomes</w:title>
+  <w:gate competency="compoundchance" level="arrays" entry="yes" />
+  <s:student book="21754729" page="128" />
+  <w:work kind="native">
+    <w:objective>Shirts in 11 colors and 6 pants colors make how many outfits? 66.</w:objective>
+    <w:probe>Does the first event change the next set of choices?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="64. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 8 colors and 8 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="64. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 8 mains and 8 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 rows of 8 (or vice versa), 64 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 8×8 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="44. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 4 colors and 11 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="44. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 4 mains and 11 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 rows of 11 (or vice versa), 44 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 4×11 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="6. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 2 colors and 3 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 2 mains and 3 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 rows of 3 (or vice versa), 6 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 2×3 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="55. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 5 colors and 11 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 5 mains and 11 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 rows of 11 (or vice versa), 55 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 5×11 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="30. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 5 colors and 6 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 5 mains and 6 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 rows of 6 (or vice versa), 30 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 5×6 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="66. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 11 colors and 6 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="66. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 11 mains and 6 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 rows of 6 (or vice versa), 66 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 11×6 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="33. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 11 colors and 3 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="33. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 11 mains and 3 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 rows of 3 (or vice versa), 33 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 11×3 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="28. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 7 colors and 4 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 7 mains and 4 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 rows of 4 (or vice versa), 28 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 7×4 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="35. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 5 colors and 7 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 5 mains and 7 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 rows of 7 (or vice versa), 35 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 5×7 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="99. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 9 colors and 11 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="99. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 9 mains and 11 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 rows of 11 (or vice versa), 99 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 9×11 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="22. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 11 colors and 2 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 11 mains and 2 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 rows of 2 (or vice versa), 22 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 11×2 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="90. | Counts first choices. | Multiplies independent choices.">
+        <w:prompt>Shirts in 9 colors and 10 pants colors make how many outfits?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90. | Uses one choice from each set. | Multiplies counts.">
+        <w:prompt>A menu has 9 mains and 10 drinks. How many pairs?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 rows of 10 (or vice versa), 90 total. | Rows/columns match choices. | Counts all combinations.">
+        <w:prompt>List a way to organize 9×10 outcomes in an array.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

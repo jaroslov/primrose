@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="distribute">
+  <w:title>Writing Equivalent Expressions Using the Distributive Property</w:title>
+  <w:gate competency="fractions" level="distribute" entry="yes" />
+  <s:student book="21754627" page="48" />
+  <w:work kind="native">
+    <w:objective>Expand 5(9+x)+3. 5x+48</w:objective>
+    <w:probe>Use equal parts to explain each fraction.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="4x+53 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 4(12+x)+5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4x+50 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 4(11+x)+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4x+23 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 4(4+x)+7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2x+20 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 2(7+x)+6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7x+83 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(11+x)+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+31 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(4+x)+3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="8x+59 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 8(7+x)+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7x+83 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(11+x)+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+91 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(12+x)+7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="4x+25 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 4(6+x)+1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6x+18 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 6(2+x)+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9x+79 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 9(8+x)+7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3x+17 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 3(5+x)+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3x+33 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 3(10+x)+3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6x+73 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 6(12+x)+1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="4x+32 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 4(6+x)+8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2x+23 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 2(8+x)+7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+37 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(5+x)+2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5x+62 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 5(11+x)+7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+75 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 9(8+x)+3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5x+30 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 5(5+x)+5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2x+9 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 2(4+x)+1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7x+69 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(9+x)+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5x+22 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 5(4+x)+2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="7x+51 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(7+x)+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+101 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 9(11+x)+2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+53 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 7(7+x)+4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3x+34 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 3(11+x)+1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5x+60 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 5(11+x)+5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3x+33 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 3(9+x)+6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="2x+13 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 2(5+x)+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+22 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 9(2+x)+4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3x+21 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 3(5+x)+6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="8x+53 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 8(6+x)+5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5x+49 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 5(9+x)+4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8x+100 | distribute to both terms, then combine constants">
+        <w:prompt>Expand 8(12+x)+4.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

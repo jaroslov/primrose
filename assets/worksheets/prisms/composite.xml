@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="composite">
+  <w:title>Composite Figures</w:title>
+  <w:gate competency="prisms" level="composite" entry="yes" />
+  <s:student book="21754729" page="402" />
+  <w:work kind="native">
+    <w:objective>A composite figure is a 11×6 rectangle plus a 2×6 rectangle. Find total area. 78 square units.</w:objective>
+    <w:probe>Which faces are exposed? Distinguish square and cubic units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="80 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 8×8 rectangle plus a 2×8 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="49 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 8×8 rectangle has a 3×5 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 64 and 16 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="77 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 4×11 rectangle plus a 3×11 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 4×11 rectangle has a 2×2 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="77. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 44 and 33 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="15 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 2×3 rectangle plus a 3×3 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 2×3 rectangle has a 1×1 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 6 and 9 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="165 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 5×11 rectangle plus a 10×11 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="43 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 5×11 rectangle has a 2×6 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="165. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 55 and 110 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="48 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 5×6 rectangle plus a 3×6 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 5×6 rectangle has a 4×4 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="48. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 30 and 18 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="144 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 11×6 rectangle plus a 13×6 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 11×6 rectangle has a 6×5 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="144. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 66 and 78 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="60 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 11×3 rectangle plus a 9×3 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 11×3 rectangle has a 5×1 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 33 and 27 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="60 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 7×4 rectangle plus a 8×4 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 7×4 rectangle has a 6×1 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 28 and 32 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="91 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 5×7 rectangle plus a 8×7 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="31 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 5×7 rectangle has a 2×2 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="91. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 35 and 56 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="176 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 9×11 rectangle plus a 7×11 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="84 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 9×11 rectangle has a 5×3 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="176. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 99 and 77 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="38 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 11×2 rectangle plus a 8×2 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 11×2 rectangle has a 8×1 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="38. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 22 and 16 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="180 square units. | Adds nonoverlap areas. | Uses square units.">
+        <w:prompt>A composite figure is a 9×10 rectangle plus a 9×10 rectangle. Find total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 square units. | Subtracts removed area. | Uses matching dimensions.">
+        <w:prompt>A 9×10 rectangle has a 8×9 corner removed. Find remaining area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="180. | Adds areas. | Avoids double-counting.">
+        <w:prompt>Two rectangles have areas 90 and 90 with no overlap. Find combined area.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

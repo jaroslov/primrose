@@ -1,11 +1,16 @@
 // Catalog entries come from the same definitions as the printable workbooks.
-const courses = {
-  addition:{name:'Addition',level:'Foundations',url:'index.html',start:additionBook.entry,nodes:rooms},
-  ratios:{name:'Equivalent ratios',level:'Grade 6',url:'ratios.html',start:ratioBook.entry,db:'primer.ratios.v1',
-    nodes:ratioBook.rooms},
-  equations:{name:'Equations',level:'Grades 6–8',url:'equations.html',start:compiled.entry,
-    db:'primer.equations.v'+compiled.version,nodes:compiled.rooms}
-};
+const books = {addition:additionBook, ratios:ratioBook, equations:compiled, ...practiceBooks};
+const courses = {};
+for(const branch of document.querySelectorAll('#branches .branch')){
+  const book=books[branch.dataset.course];
+  courses[branch.dataset.course]={
+    url:branch.querySelector('.resume').getAttribute('href'),
+    start:book.entry,
+    placeholder:book.placeholder,
+    nodes:book.rooms,
+    db:branch.dataset.db
+  };
+}
 function add(parent,tag,text='',cls=''){
   const el=document.createElement(tag);
   el.textContent=text;
@@ -51,17 +56,23 @@ function snapshot(course){
   });
 }
 const root=document.querySelector('#branches');
+const branches=Array.from(root.querySelectorAll('.branch'));
+const levelsOnMap=root.querySelectorAll('.level');
+
 const roles=['learner','teacher','parent'];
 const mobile=matchMedia('(max-width:900px)');
 let role;
-const total=Object.values(courses).reduce((n,c)=>n+Object.keys(c.nodes).length,0);
-document.querySelector('#count').textContent='3 courses · '+total+' rooms';
 document.querySelector('#credit').textContent=source.credit;
 
 function describe(el,id,key){
   const course=courses[id], node=course.nodes[key];
   const body=el.querySelector('.content');
   body.replaceChildren();
+  if(node.placeholder){
+    add(body,'p','This room has an optional warm-up. Save both pages to request the worksheet.');
+    link(body,'Open placeholder',course.url,'cta');
+    return;
+  }
   const seed=Number(el.dataset.seed || 0);
   if(role==='parent'){
     add(body,'small','Try together');
@@ -73,7 +84,9 @@ function describe(el,id,key){
   const actions=add(body,'div','','actions');
   const preview=link(actions,role==='learner'?'Try worksheet':'Preview worksheet',
     course.url+'?preview='+key+'&from='+role,'cta');
-  if(node.sheets){
+  if(node.assignment) link(actions,'Bluebonnet assignment',
+    'assignment.html?course='+id+'&room='+key+'&from='+role);
+  if(node.sheets && !node.image){
     const select=add(actions,'select');
     select.setAttribute('aria-label','Worksheet variant for '+node.title);
     node.sheets.forEach((_,i)=>select.add(new Option(role==='teacher'?'Seed '+i:'Set '+(i+1),i)));
@@ -85,16 +98,28 @@ function describe(el,id,key){
       body.querySelector('select').focus({preventScroll:true});
     };
   }
+  for(const edge of Object.values(node.remediation || {})){
+    link(actions,edge.title,edge.url);
+  }
+  if(role!=='learner' && books[id].resources){
+    const refs=add(body,'div','','info');
+    add(refs,'small','Bluebonnet resources');
+    for(const ref of books[id].resources){
+      if((ref.room && ref.room!==key) || !['both',role].includes(ref.audience)) continue;
+      const pages=ref.first===ref.last?ref.first:ref.first+'–'+ref.last;
+      link(add(refs,'p'),ref.label+' · PDF '+pages+' ↗',ref.url+'#page='+ref.first);
+    }
+  }
   if(role!=='teacher') return;
   const info=add(body,'div','','info');
   if(node.sheets){
     const names=node.prerequisites.map(k=>course.nodes[k].title);
     add(info,'p','Prerequisites · '+(names.join(', ') || 'Entry room'));
-    add(info,'small','Questions and key');
+    add(info,'small',node.image?'Source questions and criteria':'Questions and key');
     for(const [task,answer] of node.sheets[seed]) add(info,'div',task+' → '+answer);
     const refs=add(info,'div','','actions');
     link(refs,node.lesson+' ↗',node.url+'#page='+node.page);
-    link(refs,'Skill reference ↗',node.url+'#page='+node.reflection);
+    if(node.reflection) link(refs,'Skill reference ↗',node.url+'#page='+node.reflection);
   }else if(id==='ratios'){
     add(info,'p',node.teacher);
     link(info,'Bluebonnet target ↗',source.base+'SE_Vol_1.pdf#page='+source.student);
@@ -104,43 +129,40 @@ function describe(el,id,key){
   }
 }
 
-function build(){
-  for(const [id,course] of Object.entries(courses)){
-    const branch=add(root,'details','','branch');
-    branch.id=id;
+function bindRooms(){
+  for(const branch of branches){
     branch.open=!mobile.matches;
-    const summary=add(branch,'summary');
-    add(summary,'small',course.level);
-    add(summary,'b',course.name);
-    add(summary,'div',Object.keys(course.nodes).length+' rooms','progress');
-    const line=add(branch,'div','','line');
-    link(line,'Start course',course.url,'resume');
-    link(line,'',course.url,'reports');
-    for(const [key,node] of Object.entries(course.nodes)){
-      const room=add(branch,'details','','room');
-      room.dataset.key=key;
-      const label=add(room,'summary',node.title);
-      add(label,'span','','status');
-      add(room,'div','','content');
-      room.ontoggle=()=>{if(room.open) describe(room,id,key)};
+    for(const room of branch.querySelectorAll('.room')){
+      room.ontoggle=()=>{if(room.open) describe(room,branch.dataset.course,room.dataset.key)};
     }
   }
 }
 async function refresh(){
-  for(const [id,course] of Object.entries(courses)){
-    const branch=document.getElementById(id);
+  const snapshots=new Map();
+  for(const branch of branches){
+    const id=branch.dataset.course, course=courses[id];
+    if(course.placeholder){
+      branch.querySelector('.line').hidden=true;
+      branch.querySelector('.status').textContent='Ungraded placeholder';
+      continue;
+    }
     let state,failed=false;
-    try{state=await snapshot(course)}catch{failed=true}
+    try{
+      if(!snapshots.has(id)) snapshots.set(id,snapshot(course));
+      state=await snapshots.get(id);
+    }catch{failed=true}
     const passed=state?.passed || [];
-    const name=course.nodes[state?.room]?.title;
-    const done=state?.room==='done';
+    const activeRoom=resumeRoom(books[id],state);
+    const name=course.nodes[activeRoom]?.title;
+    const done=activeRoom==='done';
+    const keys=Array.from(branch.querySelectorAll('.room'),r=>r.dataset.key);
     branch.querySelector('.progress').textContent=failed?'Progress unavailable':
-      passed.length+' of '+Object.keys(course.nodes).length+' demonstrated';
+      keys.filter(k=>passed.includes(k)).length+' of '+keys.length+' demonstrated';
     branch.querySelector('.resume').textContent=failed?'Open course':done?'View completion':
       name?'Resume · '+name:'Start · '+course.nodes[course.start].title;
     for(const el of branch.querySelectorAll('.room')){
       const key=el.dataset.key;
-      const active=key===state?.room;
+      const active=key===activeRoom;
       el.classList.toggle('current',active);
       const status=active?(state.blocked?'Needs review':'Current'):passed.includes(key)?'✓ Demonstrated':
         !state && !failed && key===course.start?'Start here':id==='addition'&&course.nodes[course.start].back===key?'Review':'';
@@ -148,6 +170,30 @@ async function refresh(){
     }
   }
 }
+const grade=document.querySelector('#grade');
+const levels=new Set(Array.from(levelsOnMap,g=>g.dataset.level));
+for(const level of levels) grade.add(new Option(level,level));
+function filterRooms(){
+  for(const group of levelsOnMap){
+    group.hidden=!!grade.value && group.dataset.level!==grade.value;
+    group.open=!!grade.value && !group.hidden;
+    for(const module of group.querySelectorAll('.module')) module.open=group.open && !mobile.matches;
+  }
+  const shown=branches.filter(b=>!b.closest('.level').hidden);
+  const count=shown.reduce((n,b)=>n+b.querySelectorAll('.room').length,0);
+  document.querySelector('#count').textContent=count+(count===1?' room':' rooms');
+}
+grade.onchange=()=>{
+  history.replaceState(null,'','#'+role);
+  filterRooms();
+  try{sessionStorage.setItem('primrose.map.grade',grade.value)}catch{}
+};
+try{
+  const saved=sessionStorage.getItem('primrose.map.grade');
+  if(levels.has(saved)) grade.value=saved;
+}catch{}
+filterRooms();
+
 function navigate(){
   const [view,id,key,seed]=location.hash.slice(1).split('/');
   role=roles.includes(view)?view:'learner';
@@ -160,17 +206,26 @@ function navigate(){
     teacher:'Inspect instructions, prerequisites and source pages. Open a course report for graded work.',
     parent:'Open a room for an activity to try together. The course summary describes the learner’s progress.'
   }[role];
-  for(const b of root.children){
+  for(const b of branches){
     const report=b.querySelector('.reports');
-    report.hidden=role==='learner'||b.id==='addition';
+    report.hidden=role==='learner'||b.dataset.course==='addition';
     report.textContent=role==='teacher'?'Course report':'Family summary';
-    report.href=courses[b.id].url+'#'+role;
-    for(const el of b.querySelectorAll('.room[open]')) describe(el,b.id,el.dataset.key);
+    report.href=courses[b.dataset.course].url+'#'+role;
+    for(const el of b.querySelectorAll('.room[open]')) describe(el,b.dataset.course,el.dataset.key);
   }
-  const branch=Array.from(root.children).find(b=>b.id===id);
+  const branch=branches.find(b=>b.dataset.course===id &&
+    Array.from(b.querySelectorAll('.room')).some(r=>r.dataset.key===key)) ||
+    branches.find(b=>b.dataset.course===id);
   if(branch){
     branch.open=true;
     const target=Array.from(branch.querySelectorAll('.room')).find(el=>el.dataset.key===key);
+    if(branch.closest('.level').hidden){
+      grade.value='';
+      filterRooms();
+    }
+    for(let parent=branch.parentElement;parent!==root;parent=parent.parentElement){
+      if(parent.matches('details')) parent.open=true;
+    }
     if(target){
       if(courses[id].nodes[key].sheets?.[Number(seed)]) target.dataset.seed=Number(seed);
       target.open=true;
@@ -183,7 +238,7 @@ document.querySelector('#overview').onclick=()=>{
   for(const el of root.querySelectorAll('details')) el.open=false;
   history.replaceState(null,'','#'+role);
 };
-build();
+bindRooms();
 navigate();
 window.addEventListener('hashchange',navigate);
 window.addEventListener('pageshow',refresh);

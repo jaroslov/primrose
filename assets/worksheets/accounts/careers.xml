@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="careers">
+  <w:title>Career Exploration</w:title>
+  <w:gate competency="accounts" level="careers" after="reports" />
+  <s:student book="21754626" page="410" />
+  <w:work kind="native">
+    <w:objective>Earn $18/hour for 20 hours. Find gross pay. $360</w:objective>
+    <w:probe>Track money coming in and money going out separately.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$924 | multiply hourly wage by hours">
+        <w:prompt>Earn $28/hour for 33 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$896 | multiply hourly wage by hours">
+        <w:prompt>Earn $28/hour for 32 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$1053 | multiply hourly wage by hours">
+        <w:prompt>Earn $27/hour for 39 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$700 | multiply hourly wage by hours">
+        <w:prompt>Earn $20/hour for 35 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$722 | multiply hourly wage by hours">
+        <w:prompt>Earn $19/hour for 38 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$578 | multiply hourly wage by hours">
+        <w:prompt>Earn $17/hour for 34 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$667 | multiply hourly wage by hours">
+        <w:prompt>Earn $23/hour for 29 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$483 | multiply hourly wage by hours">
+        <w:prompt>Earn $23/hour for 21 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$798 | multiply hourly wage by hours">
+        <w:prompt>Earn $21/hour for 38 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$312 | multiply hourly wage by hours">
+        <w:prompt>Earn $12/hour for 26 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$760 | multiply hourly wage by hours">
+        <w:prompt>Earn $19/hour for 40 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$864 | multiply hourly wage by hours">
+        <w:prompt>Earn $24/hour for 36 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$684 | multiply hourly wage by hours">
+        <w:prompt>Earn $19/hour for 36 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$638 | multiply hourly wage by hours">
+        <w:prompt>Earn $22/hour for 29 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$380 | multiply hourly wage by hours">
+        <w:prompt>Earn $19/hour for 20 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$240 | multiply hourly wage by hours">
+        <w:prompt>Earn $12/hour for 20 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$936 | multiply hourly wage by hours">
+        <w:prompt>Earn $26/hour for 36 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$391 | multiply hourly wage by hours">
+        <w:prompt>Earn $17/hour for 23 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$416 | multiply hourly wage by hours">
+        <w:prompt>Earn $13/hour for 32 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$299 | multiply hourly wage by hours">
+        <w:prompt>Earn $13/hour for 23 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$800 | multiply hourly wage by hours">
+        <w:prompt>Earn $25/hour for 32 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$930 | multiply hourly wage by hours">
+        <w:prompt>Earn $30/hour for 31 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1092 | multiply hourly wage by hours">
+        <w:prompt>Earn $28/hour for 39 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$700 | multiply hourly wage by hours">
+        <w:prompt>Earn $28/hour for 25 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$540 | multiply hourly wage by hours">
+        <w:prompt>Earn $27/hour for 20 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$841 | multiply hourly wage by hours">
+        <w:prompt>Earn $29/hour for 29 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$570 | multiply hourly wage by hours">
+        <w:prompt>Earn $15/hour for 38 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$828 | multiply hourly wage by hours">
+        <w:prompt>Earn $23/hour for 36 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1064 | multiply hourly wage by hours">
+        <w:prompt>Earn $28/hour for 38 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$440 | multiply hourly wage by hours">
+        <w:prompt>Earn $22/hour for 20 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$874 | multiply hourly wage by hours">
+        <w:prompt>Earn $23/hour for 38 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$612 | multiply hourly wage by hours">
+        <w:prompt>Earn $18/hour for 34 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$1102 | multiply hourly wage by hours">
+        <w:prompt>Earn $29/hour for 38 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$864 | multiply hourly wage by hours">
+        <w:prompt>Earn $24/hour for 36 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$592 | multiply hourly wage by hours">
+        <w:prompt>Earn $16/hour for 37 hours. Find gross pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$555 | multiply hourly wage by hours">
+        <w:prompt>Earn $15/hour for 37 hours. Find gross pay.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

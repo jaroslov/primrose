@@ -1,0 +1,179 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equations">
+  <w:title>Multiple Representations of Equations</w:title>
+  <w:gate competency="variables" level="equations" after="graphs" />
+  <s:student book="21754626" page="294" />
+  <w:work kind="native">
+    <w:objective>Equation y=2x+4; find y for x=3 and give the point. y=10; (3,10)</w:objective>
+    <w:probe>Name the input, output and units of each quantity.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y=12; (2,12) | substitute x into equation">
+        <w:prompt>Equation y=4x+4; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=14; (5,14) | substitute x into equation">
+        <w:prompt>Equation y=2x+4; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=22; (5,22) | substitute x into equation">
+        <w:prompt>Equation y=4x+2; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y=4; (2,4) | substitute x into equation">
+        <w:prompt>Equation y=2x+0; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=13; (3,13) | substitute x into equation">
+        <w:prompt>Equation y=3x+4; find y for x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=8; (1,8) | substitute x into equation">
+        <w:prompt>Equation y=4x+4; find y for x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y=7; (2,7) | substitute x into equation">
+        <w:prompt>Equation y=2x+3; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=19; (5,19) | substitute x into equation">
+        <w:prompt>Equation y=3x+4; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=8; (4,8) | substitute x into equation">
+        <w:prompt>Equation y=1x+4; find y for x=4 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y=24; (5,24) | substitute x into equation">
+        <w:prompt>Equation y=4x+4; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=9; (5,9) | substitute x into equation">
+        <w:prompt>Equation y=1x+4; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=6; (3,6) | substitute x into equation">
+        <w:prompt>Equation y=2x+0; find y for x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y=5; (3,5) | substitute x into equation">
+        <w:prompt>Equation y=1x+2; find y for x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=2; (1,2) | substitute x into equation">
+        <w:prompt>Equation y=1x+1; find y for x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=3; (1,3) | substitute x into equation">
+        <w:prompt>Equation y=1x+2; find y for x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y=12; (4,12) | substitute x into equation">
+        <w:prompt>Equation y=2x+4; find y for x=4 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=11; (2,11) | substitute x into equation">
+        <w:prompt>Equation y=4x+3; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=2; (2,2) | substitute x into equation">
+        <w:prompt>Equation y=1x+0; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y=1; (1,1) | substitute x into equation">
+        <w:prompt>Equation y=1x+0; find y for x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=4; (1,4) | substitute x into equation">
+        <w:prompt>Equation y=1x+3; find y for x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=7; (5,7) | substitute x into equation">
+        <w:prompt>Equation y=1x+2; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y=5; (2,5) | substitute x into equation">
+        <w:prompt>Equation y=2x+1; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=2; (1,2) | substitute x into equation">
+        <w:prompt>Equation y=1x+1; find y for x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=8; (3,8) | substitute x into equation">
+        <w:prompt>Equation y=2x+2; find y for x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y=8; (1,8) | substitute x into equation">
+        <w:prompt>Equation y=4x+4; find y for x=1 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=6; (5,6) | substitute x into equation">
+        <w:prompt>Equation y=1x+1; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=6; (2,6) | substitute x into equation">
+        <w:prompt>Equation y=1x+4; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y=6; (2,6) | substitute x into equation">
+        <w:prompt>Equation y=1x+4; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=15; (5,15) | substitute x into equation">
+        <w:prompt>Equation y=3x+0; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=14; (5,14) | substitute x into equation">
+        <w:prompt>Equation y=2x+4; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y=7; (3,7) | substitute x into equation">
+        <w:prompt>Equation y=2x+1; find y for x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=19; (5,19) | substitute x into equation">
+        <w:prompt>Equation y=3x+4; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=6; (2,6) | substitute x into equation">
+        <w:prompt>Equation y=3x+0; find y for x=2 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y=6; (5,6) | substitute x into equation">
+        <w:prompt>Equation y=1x+1; find y for x=5 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="2" answer="y=7; (3,7) | substitute x into equation">
+        <w:prompt>Equation y=1x+4; find y for x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+      <w:item id="3" answer="y=12; (3,12) | substitute x into equation">
+        <w:prompt>Equation y=4x+0; find y for x=3 and give the point.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

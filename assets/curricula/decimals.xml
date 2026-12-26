@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="decimals" version="1" kind="placeholder" level="Grade 6" title="Rational numbers and decimals" tranche="6-m1t3">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Rational numbers and decimals.</c:completion>
+    <c:teacher>Estimate the size first, then check the decimal point.</c:teacher>
+    <c:parent>Rational numbers and decimals</c:parent>
+    <c:goal>Practice rational numbers and decimals.</c:goal>
+    <c:activity>Estimate the size first, then check the decimal point.</c:activity>
+    <c:hint>Estimate the size first, then check the decimal point.</c:hint>
+  </c:guidance>
+</c:curriculum>

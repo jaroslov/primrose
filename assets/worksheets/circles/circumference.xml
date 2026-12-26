@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="circumference">
+  <w:title>Exploring the Ratio of Circle Circumference to Diameter</w:title>
+  <w:gate competency="circles" level="circumference" entry="yes" />
+  <s:student book="21754730" page="48" />
+  <w:work kind="native">
+    <w:objective>A circle has circumference 13π units and diameter 13. Find C/d. π.</w:objective>
+    <w:probe>Distinguish radius from diameter and length from area.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 10π units and diameter 10. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 10. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 6π units and diameter 6. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 6. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 4π units and diameter 4. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 4. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 7π units and diameter 7. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 7. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 13π units and diameter 13. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 13. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 9π units and diameter 9. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 9. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 11π units and diameter 11. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 11. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 8π units and diameter 8. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 8. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 5π units and diameter 5. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 5. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 12π units and diameter 12. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 12. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 14π units and diameter 14. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 14. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="π. | Uses C=πd. | Ratio is π.">
+        <w:prompt>A circle has circumference 15π units and diameter 15. Find C/d.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15π units. | Uses diameter. | Includes length units.">
+        <w:prompt>A circle has diameter 15. Write circumference in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; the ratio is constant. | States proportionality. | Uses constant ratio.">
+        <w:prompt>Circle A has C/d=π. Is circumference proportional to diameter?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

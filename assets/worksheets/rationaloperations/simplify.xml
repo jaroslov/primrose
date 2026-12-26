@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="simplify">
+  <w:title>Simplifying Expressions to Solve Problems</w:title>
+  <w:gate competency="rationaloperations" level="simplify" after="quotients" />
+  <s:student book="21754730" page="392" />
+  <w:work kind="native">
+    <w:objective>Simplify 3(1+12)+3. 42.</w:objective>
+    <w:probe>Use parentheses when substituting negative numbers.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="17. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(1+5)−1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (1+5)+(1−1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1+5n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $1 plus $5 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="9. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(2+5)−12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (2+5)+(12−2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2+5n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $2 plus $5 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="37. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(6+3)+10.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-7. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (6+3)+(-10−6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6+3n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $6 plus $3 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="22. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(3+6)−5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (3+6)+(5−3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3+6n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $3 plus $6 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="66. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(12+7)+9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (12+7)+(-9−12).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12+7n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $12 plus $7 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="43. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(6+12)−11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="23. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (6+12)+(11−6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6+12n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $6 plus $12 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="15. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(5+1)−3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (5+1)+(3−5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5+1n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $5 plus $1 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="36. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(11+1)−0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (11+1)+(0−11).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11+1n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $11 plus $1 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="21. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(3+4)−0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (3+4)+(0−3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3+4n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $3 plus $4 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="25. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(5+3)+1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (5+3)+(-1−5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5+3n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $5 plus $3 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="53. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(8+10)−1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (8+10)+(1−8).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8+10n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $8 plus $10 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="36. | Distributes 3. | Combines signed terms.">
+        <w:prompt>Simplify 3(8+8)−12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20. | Groups like terms. | Cancels opposites.">
+        <w:prompt>Simplify (8+8)+(12−8).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8+8n. | Identifies fixed amount. | Uses per-item rate.">
+        <w:prompt>A fee is $8 plus $8 per item. Write cost for n items.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

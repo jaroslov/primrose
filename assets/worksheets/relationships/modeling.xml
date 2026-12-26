@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="modeling">
+  <w:title>Building Inequalities and Equations to Solve Problems</w:title>
+  <w:gate competency="relationships" level="modeling" after="tables" />
+  <s:student book="21754730" page="584" />
+  <w:work kind="native">
+    <w:objective>A taxi charges $6 plus $11 per mile. Write cost C for m miles. C=11m+6.</w:objective>
+    <w:probe>Check one input in both representations.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="C=8m+8. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $8 plus $8 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=8x+3. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,3),(1,11),(2,19). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=8x+3, find y when x=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="C=4m+2. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $2 plus $4 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4x−3. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,-3),(1,1),(2,5). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=4x−3, find y when x=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="C=2m+2. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $2 plus $2 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2x−3. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,-3),(1,-1),(2,1). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=2x−3, find y when x=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="C=5m+3. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $3 plus $5 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x−2. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,-2),(1,3),(2,8). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="28. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=5x−2, find y when x=6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="C=5m+6. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $6 plus $5 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x+1. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,1),(1,6),(2,11). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=5x+1, find y when x=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="C=11m+6. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $6 plus $11 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x+1. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,1),(1,12),(2,23). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="133. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=11x+1, find y when x=12.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="C=11m+2. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $2 plus $11 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x−3. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,-3),(1,8),(2,19). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="85. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=11x−3, find y when x=8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="C=7m+3. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $3 plus $7 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=7x−2. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,-2),(1,5),(2,12). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="47. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=7x−2, find y when x=7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="C=5m+7. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $7 plus $5 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x+2. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,2),(1,7),(2,12). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="37. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=5x+2, find y when x=7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="C=9m+7. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $7 plus $9 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9x+2. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,2),(1,11),(2,20). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="47. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=9x+2, find y when x=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="C=11m+1. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $1 plus $11 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x−4. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,-4),(1,7),(2,18). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="73. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=11x−4, find y when x=7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="C=9m+9. | Finds fixed fee. | Finds per-mile rate.">
+        <w:prompt>A taxi charges $9 plus $9 per mile. Write cost C for m miles.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9x+4. | Reads constant difference. | Uses initial value.">
+        <w:prompt>A table has (0,4),(1,13),(2,22). Give the linear rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="76. | Substitutes input. | Evaluates correctly.">
+        <w:prompt>For y=9x+4, find y when x=8.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

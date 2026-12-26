@@ -1,0 +1,290 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="crossing">
+  <w:title>Intersections of graphs</w:title>
+  <w:gate competency="intersections" level="crossing" entry="yes" />
+  <s:student book="21754882" page="256" exercise="270" />
+  <w:work kind="placeholder">
+    <w:objective>Evaluate each cost model at the requested quantity. At a crossing both costs agree.</w:objective>
+    <w:probe>Compare two savings plans. When will their balances agree?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Evaluate each cost model at the requested quantity. At a crossing both costs agree.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(1,4); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(2) and y=3x+(1). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="2" />
+          <g:line id="1" m="3" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(1,7); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(4) and y=2x+(5). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="2" b="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(2,9); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(3) and y=2x+(5). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="3" />
+          <g:line id="1" m="2" b="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(4,12); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(0) and y=1x+(8). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+          <g:line id="1" m="1" b="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(4,14); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(2) and y=1x+(10). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="1" b="10" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(3,11); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(5) and y=1x+(8). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="5" />
+          <g:line id="1" m="1" b="8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(2,10); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(8) and y=2x+(6). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="8" />
+          <g:line id="1" m="2" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(3,10); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(4) and y=3x+(1). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="4" />
+          <g:line id="1" m="3" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(3,7); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(4) and y=2x+(1). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="4" />
+          <g:line id="1" m="2" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(2,10); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(6) and y=1x+(8). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="6" />
+          <g:line id="1" m="1" b="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(1,5); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(2) and y=2x+(3). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="2" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(3,14); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(11) and y=3x+(5). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="11" />
+          <g:line id="1" m="3" b="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(4,17); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(13) and y=3x+(5). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="13" />
+          <g:line id="1" m="3" b="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,12); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(8) and y=3x+(6). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="8" />
+          <g:line id="1" m="3" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(1,3); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(2) and y=3x+(0). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="2" />
+          <g:line id="1" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(4,15); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(7) and y=3x+(3). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="7" />
+          <g:line id="1" m="3" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,11); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(5) and y=1x+(9). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="5" />
+          <g:line id="1" m="1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(4,18); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(14) and y=3x+(6). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="14" />
+          <g:line id="1" m="3" b="6" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(3,10); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(7) and y=2x+(4). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="7" />
+          <g:line id="1" m="2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,9); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(3) and y=1x+(7). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="3" />
+          <g:line id="1" m="1" b="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(1,3); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(0) and y=1x+(2). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+          <g:line id="1" m="1" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(3,6); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(3) and y=2x+(0). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="3" />
+          <g:line id="1" m="2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(4,13); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(1) and y=1x+(9). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="1" />
+          <g:line id="1" m="1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(2,11); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(9) and y=3x+(5). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="9" />
+          <g:line id="1" m="3" b="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(2,12); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(6) and y=2x+(8). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="6" />
+          <g:line id="1" m="2" b="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(3,9); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(3) and y=1x+(6). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="3" />
+          <g:line id="1" m="1" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(4,15); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(7) and y=3x+(3). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="7" />
+          <g:line id="1" m="3" b="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(2,8); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(6) and y=2x+(4). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="6" />
+          <g:line id="1" m="2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(3,9); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(0) and y=1x+(6). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+          <g:line id="1" m="1" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(3,12); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(9) and y=3x+(3). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="9" />
+          <g:line id="1" m="3" b="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(4,12); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(4) and y=1x+(8). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="4" />
+          <g:line id="1" m="1" b="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(3,12); substituting x gives y in both models.">
+        <w:prompt>Costs are y=3x+(3) and y=1x+(9). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="3" />
+          <g:line id="1" m="1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(3,7); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(4) and y=2x+(1). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="4" />
+          <g:line id="1" m="2" b="1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(1,6); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(4) and y=1x+(5). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="4" />
+          <g:line id="1" m="1" b="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,10); substituting x gives y in both models.">
+        <w:prompt>Costs are y=1x+(8) and y=3x+(4). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="8" />
+          <g:line id="1" m="3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(3,12); substituting x gives y in both models.">
+        <w:prompt>Costs are y=2x+(6) and y=1x+(9). Find crossing and equal cost.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="6" />
+          <g:line id="1" m="1" b="9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

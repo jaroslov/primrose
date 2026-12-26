@@ -1430,45 +1430,45 @@
       <i:lesson id="224" page="224" topic="m2t1" number="3" status="no-generator">Making Connections Between Arithmetic Sequences and Linear Functions</i:lesson>
       <i:lesson id="244" page="244" topic="m2t1" number="4" status="no-generator">Point-Slope Form of a Line</i:lesson>
       <i:lesson id="260" page="260" topic="m2t1" number="5" status="no-generator">Using Linear Equations</i:lesson>
-      <i:lesson id="282" page="282" topic="m2t1" number="6" status="no-generator">Making Sense of Different Analyzing and Sorting Representations of a Graphs Linear Function LEARNING</i:lesson>
+      <i:lesson id="282" page="282" topic="m2t1" number="6" status="no-generator">Making Sense of Different Representations of a Linear Function</i:lesson>
       <i:lesson id="312" page="312" topic="m2t2" number="1" status="no-generator">Transforming Linear Functions</i:lesson>
       <i:lesson id="330" page="330" topic="m2t2" number="2" status="no-generator">Vertical and Horizontal Transformations of Linear Functions</i:lesson>
-      <i:lesson id="348" page="348" topic="m2t2" number="3" status="no-generator">Determining Slopes Understanding Perpendicular and Quantities of Their Relationships Lines</i:lesson>
+      <i:lesson id="348" page="348" topic="m2t2" number="3" status="no-generator">Determining Slopes of Perpendicular Lines</i:lesson>
       <i:lesson id="362" page="362" topic="m2t2" number="4" status="no-generator">Comparing Linear Functions in Different Forms</i:lesson>
       <i:lesson id="388" page="388" topic="m3t1" number="1" status="no-generator">Solving Linear Equations</i:lesson>
       <i:lesson id="402" page="402" topic="m3t1" number="2" status="no-generator">Literal Equations</i:lesson>
       <i:lesson id="416" page="416" topic="m3t1" number="3" status="no-generator">Modeling Linear Inequalities</i:lesson>
-      <i:lesson id="438" page="438" topic="m3t2" number="1" status="no-generator">Using Graphing to Solve Solving Linear Equations Systems of Equations</i:lesson>
-      <i:lesson id="456" page="456" topic="m3t2" number="2" status="no-generator">Using Substitution Recognizing and Linear Patterns Sequences Systems to Solve</i:lesson>
-      <i:lesson id="478" page="478" topic="m3t2" number="3" status="no-generator">Using Linear Combinations Recognizing Patterns to Solve a System of and Sequences Linear Equations</i:lesson>
+      <i:lesson id="438" page="438" topic="m3t2" number="1" status="no-generator">Using Graphing to Solve Systems of Equations</i:lesson>
+      <i:lesson id="456" page="456" topic="m3t2" number="2" status="no-generator">Using Substitution to Solve Linear Systems</i:lesson>
+      <i:lesson id="478" page="478" topic="m3t2" number="3" status="no-generator">Using Linear Combinations to Solve a System of Linear Equations</i:lesson>
       <i:lesson id="494" page="494" topic="m3t2" number="4" status="no-generator">Graphing Inequalities in Two Variables</i:lesson>
-      <i:lesson id="512" page="512" topic="m3t2" number="5" status="no-generator">Systems of Linear Solving Linear Equations Inequalities</i:lesson>
-      <i:lesson id="530" page="530" topic="m3t2" number="6" status="no-generator">Solving Systems of Solving Linear Equations Equations and Inequalities</i:lesson>
+      <i:lesson id="512" page="512" topic="m3t2" number="5" status="no-generator">Systems of Linear Inequalities</i:lesson>
+      <i:lesson id="530" page="530" topic="m3t2" number="6" status="no-generator">Solving Systems of Equations and Inequalities</i:lesson>
     </i:book>
     <i:book id="21754933" name="BLSECMATH-AlgI-Student-V1-M1-ENG.pdf" sha256="94ba11c54749df2dcb0d5bcbe0b72b8d290053d1080fd8be8ec9e0bd2f79c4d3" pages="151" primary="0" url="https://tealearn.instructure.com/files/21754933/download" />
     <i:book id="21754934" name="BLSECMATH-AlgI-Student-V1-M2-ENG.pdf" sha256="ea48d845472feb1b69800e7df253512a4ac0a1b1fb12231de088b6f5b30939ee" pages="199" primary="0" url="https://tealearn.instructure.com/files/21754934/download" />
     <i:book id="21754935" name="BLSECMATH-AlgI-Student-V1-M3-ENG.pdf" sha256="24f8e9f897110a4f15308030afe72381f6fd75f265e846c860b95e45b04c2137" pages="169" primary="0" url="https://tealearn.instructure.com/files/21754935/download" />
     <i:book id="21754939" name="BLSECMATH-AlgI-Student-V2-ENG.pdf" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" pages="469" primary="1" url="https://tealearn.instructure.com/files/21754939/download">
       <i:lesson id="40" page="40" topic="m4t1" number="1" status="no-generator">Properties of Powers with Integer Exponents</i:lesson>
-      <i:lesson id="66" page="66" topic="m4t1" number="2" status="no-generator">Properties Analyzing and of Powers Sorting Graphs</i:lesson>
-      <i:lesson id="80" page="80" topic="m4t1" number="3" status="no-generator">Geometric Sequences and Solving Linear Equations Exponential Functions</i:lesson>
+      <i:lesson id="66" page="66" topic="m4t1" number="2" status="no-generator">Analyzing Properties of Powers</i:lesson>
+      <i:lesson id="80" page="80" topic="m4t1" number="3" status="no-generator">Geometric Sequences and Exponential Functions</i:lesson>
       <i:lesson id="96" page="96" topic="m4t1" number="4" status="no-generator">Rewriting Square Roots</i:lesson>
       <i:lesson id="108" page="108" topic="m4t1" number="5" status="no-generator">Rational Exponents and Graphs of Exponential Functions</i:lesson>
       <i:lesson id="138" page="138" topic="m4t2" number="1" status="no-generator">Exponential Equations for Growth and Decay</i:lesson>
-      <i:lesson id="152" page="152" topic="m4t2" number="2" status="no-generator">Interpreting Parameters in Contextt</i:lesson>
+      <i:lesson id="152" page="152" topic="m4t2" number="2" status="no-generator">Interpreting Parameters in Context</i:lesson>
       <i:lesson id="166" page="166" topic="m4t2" number="3" status="no-generator">Modeling Using Exponential Functions</i:lesson>
-      <i:lesson id="188" page="188" topic="m5t1" number="1" status="no-generator">Exploring Transforming Functions Linear Quadratic Functions</i:lesson>
-      <i:lesson id="204" page="204" topic="m5t1" number="2" status="no-generator">Key Characteristics Exponential Quadratic Growth and Equations Functions Decay of for</i:lesson>
-      <i:lesson id="232" page="232" topic="m5t1" number="3" status="no-generator">Quadratic Function Solving Linear Equations Transformations</i:lesson>
-      <i:lesson id="252" page="252" topic="m5t1" number="4" status="no-generator">Horizontal Transformations Transformations and Quadratic of Vertex Functions Form</i:lesson>
-      <i:lesson id="288" page="288" topic="m5t2" number="1" status="no-generator">Adding and Subtracting Literal Equations Polynomials</i:lesson>
-      <i:lesson id="310" page="310" topic="m5t2" number="2" status="no-generator">Solving Linear Multiplying Equations Polynomials</i:lesson>
-      <i:lesson id="330" page="330" topic="m5t2" number="3" status="no-generator">Polynomial Solving Linear Division Equations</i:lesson>
-      <i:lesson id="356" page="356" topic="m5t3" number="1" status="no-generator">RepresentingEquations Exponential Quadratic Growth and Solutionsfor Equations Decay to</i:lesson>
+      <i:lesson id="188" page="188" topic="m5t1" number="1" status="no-generator">Exploring Quadratic Functions</i:lesson>
+      <i:lesson id="204" page="204" topic="m5t1" number="2" status="no-generator">Key Characteristics of Quadratic Functions</i:lesson>
+      <i:lesson id="232" page="232" topic="m5t1" number="3" status="no-generator">Quadratic Function Transformations</i:lesson>
+      <i:lesson id="252" page="252" topic="m5t1" number="4" status="no-generator">Horizontal Transformations and Vertex Form</i:lesson>
+      <i:lesson id="288" page="288" topic="m5t2" number="1" status="no-generator">Adding and Subtracting Polynomials</i:lesson>
+      <i:lesson id="310" page="310" topic="m5t2" number="2" status="no-generator">Multiplying Polynomials</i:lesson>
+      <i:lesson id="330" page="330" topic="m5t2" number="3" status="no-generator">Polynomial Division</i:lesson>
+      <i:lesson id="356" page="356" topic="m5t3" number="1" status="no-generator">Representing Solutions to Quadratic Equations</i:lesson>
       <i:lesson id="372" page="372" topic="m5t3" number="2" status="no-generator">Solutions to Quadratic Equations in Vertex Form</i:lesson>
       <i:lesson id="384" page="384" topic="m5t3" number="3" status="no-generator">Factoring and Completing the Square</i:lesson>
       <i:lesson id="408" page="408" topic="m5t3" number="4" status="no-generator">The Quadratic Formula</i:lesson>
-      <i:lesson id="430" page="430" topic="m5t3" number="5" status="no-generator">Using Quadratic Functions Literal Equations to Model Data</i:lesson>
+      <i:lesson id="430" page="430" topic="m5t3" number="5" status="no-generator">Using Quadratic Functions to Model Data</i:lesson>
     </i:book>
     <i:book id="21754936" name="BLSECMATH-AlgI-Student-V2-M4-ENG.pdf" sha256="dd01f781b61dbf9fd65da1e2f2c3fc9550ed4cec411ce4b19d18c5961cc68f54" pages="149" primary="0" url="https://tealearn.instructure.com/files/21754936/download" />
     <i:book id="21754928" name="BLSECMATH-AlgI-Student-V2-M5-ENG.pdf" sha256="d7ed76c5973ff35a73b8884f7de42682c31544d034c73d982f5f9d3da3caa8c3" pages="267" primary="0" url="https://tealearn.instructure.com/files/21754928/download" />

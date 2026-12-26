@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="missing">
+  <w:title>Find a missing side</w:title>
+  <w:gate competency="righttriangles" level="missing" entry="yes" />
+  <s:student book="21754882" page="394" exercise="414" />
+  <w:work kind="placeholder">
+    <w:objective>Identify the hypotenuse before using the sum of the squared leg lengths.</w:objective>
+    <w:probe>Measure the sides of a rectangular screen. Predict the diagonal and check it.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Identify the hypotenuse before using the sum of the squared leg lengths.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="41. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 9 and 40. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 26 and one leg is 10. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 5 and leg 4. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="10. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 6 and 8. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 37 and one leg is 12. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 13 and leg 12. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="5. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 3 and 4. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 13 and one leg is 5. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 25 and leg 20. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="17. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 8 and 15. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 37 and one leg is 12. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 29 and leg 21. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="17. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 8 and 15. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 25 and one leg is 7. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 13 and leg 12. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="37. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 12 and 35. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 25 and one leg is 7. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 15 and leg 12. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="37. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 12 and 35. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 13 and one leg is 5. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 20 and leg 16. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="15. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 9 and 12. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 10 and one leg is 6. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 41 and leg 40. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="17. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 8 and 15. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 15 and one leg is 9. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 41 and leg 40. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="20. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 12 and 16. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 37 and one leg is 12. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 15 and leg 12. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="37. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 12 and 35. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 5 and one leg is 3. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 41 and leg 40. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="20. | Identifies c as hypotenuse. | Uses a²+b²=c².">
+        <w:prompt>A right triangle has legs 12 and 16. Find the hypotenuse.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21. | Subtracts known square. | Takes positive square root.">
+        <w:prompt>The hypotenuse is 29 and one leg is 20. Find the other leg.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10. | Identifies hypotenuse first. | Uses positive root.">
+        <w:prompt>A right triangle has hypotenuse 26 and leg 24. Find the missing leg.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

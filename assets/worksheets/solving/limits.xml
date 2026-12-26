@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="limits">
+  <w:title>Model a linear inequality</w:title>
+  <w:gate competency="solving" level="limits" after="literal" />
+  <s:student book="21754941" page="416" exercise="428" />
+  <w:work kind="placeholder">
+    <w:objective>Separate fixed and variable costs, then decide which values meet the budget.</w:objective>
+    <w:probe>Compare a budget of at most 30 dollars with spending exactly 30 dollars.</w:probe>
+    <w:item id="1" answer="Explain when an inequality sign reverses.">Write</w:item>
+    <w:item id="2" answer="Check the cost function and meaning of its slope and intercept.">1a–b</w:item>
+    <w:item id="3" answer="Check the graph and the inclusive maximum on fuel use.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x&gt;=1/6; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -6x+7≤6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=30+9g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $30 plus $9 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $9/gal, after $30 fixed cost, budget is $162. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x&gt;=-1; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -4x−2≤2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=50+5g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $50 plus $5 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $5/gal, after $50 fixed cost, budget is $90. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x&gt;=6/5; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -5x+4≤-2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=30+8g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $30 plus $8 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $8/gal, after $30 fixed cost, budget is $60. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x&gt;=6/5; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -5x+2≤-4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=40+9g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $40 plus $9 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $9/gal, after $40 fixed cost, budget is $150. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x&gt;=-13/3; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -3x−7≤6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=30+9g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $30 plus $9 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $9/gal, after $30 fixed cost, budget is $96. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x&gt;=5/8; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -8x−3≤-8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=40+2g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $40 plus $2 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $2/gal, after $40 fixed cost, budget is $80. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x&gt;=1; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -3x+3≤0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=50+8g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $50 plus $8 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $8/gal, after $50 fixed cost, budget is $122. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x&gt;=-3/4; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -8x−5≤1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=50+9g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $50 plus $9 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $9/gal, after $50 fixed cost, budget is $122. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x&gt;=5/6; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -6x+4≤-1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=20+9g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $20 plus $9 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $9/gal, after $20 fixed cost, budget is $134. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x&gt;=4/5; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -5x+0≤-4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=20+3g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $20 plus $3 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $3/gal, after $20 fixed cost, budget is $80. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x&gt;=1; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -3x+2≤-1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=20+9g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $20 plus $9 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $9/gal, after $20 fixed cost, budget is $56. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x&gt;=3/2; reverse the sign when dividing by a negative.">
+        <w:prompt>Solve -2x+5≤2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C(g)=50+3g; fixed cost is intercept and rate is slope.">
+        <w:prompt>Trip cost is $50 plus $3 per gallon. Write C(g).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 gallons; solve fixed+rate·g&lt;=budget and use whole gallons.">
+        <w:prompt>At $3/gal, after $50 fixed cost, budget is $74. Max whole gallons?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

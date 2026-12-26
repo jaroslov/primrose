@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="circles">
+  <w:title>Using Circles to Make Conjectures</w:title>
+  <w:gate competency="conjectures" level="circles" entry="yes" />
+  <s:student book="21970038" page="432" exercise="446" />
+  <w:work kind="placeholder">
+    <w:objective>What stays true when the figure changes size?</w:objective>
+    <w:probe>Explain your approach to using circles to make conjectures.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write 1–3</w:item>
+    <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 4–6</w:item>
+    <w:item id="3" answer="Check the definition or explanation against the stated geometric relationships.">Write 7–10</w:item>
+  </w:work>
+</w:worksheet>

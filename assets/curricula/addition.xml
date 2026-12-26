@@ -1,7 +1,4 @@
-<c:curriculum xmlns:c="urn:primrose:curriculum:1" id="addition" entry="ten" version="1">
-  <c:room id="small" pass="ten" repair="" />
-  <c:room id="ten" pass="bridge" repair="small" />
-  <c:room id="bridge" pass="finish" repair="ten" />
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" id="addition" version="1">
   <c:guidance>
     <c:completion>Addition complete. Well done!</c:completion>
     <c:grading>Mark the six sums in order. Use practice for missing or unreadable work.</c:grading>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="conclusions">
+  <w:title>Using Random Samples from Two Populations to Draw Conclusions</w:title>
+  <w:gate competency="populations" level="conclusions" after="compare" />
+  <s:student book="21754729" page="304" />
+  <w:work kind="native">
+    <w:objective>Random samples estimate population A mean 22 and B mean 27. State a cautious conclusion. B's sample mean is higher; more evidence is needed for a population claim.</w:objective>
+    <w:probe>Who is in the sample and who is in the population?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 25 and B mean 30. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 80; their means differ by 25. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 32 and B mean 37. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 30; their means differ by 32. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 15 and B mean 20. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 20; their means differ by 15. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 32 and B mean 37. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 40; their means differ by 32. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 22 and B mean 27. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 40; their means differ by 22. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 22 and B mean 27. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 150; their means differ by 22. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 15 and B mean 20. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 150; their means differ by 15. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 18 and B mean 23. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 60; their means differ by 18. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 24 and B mean 29. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 40; their means differ by 24. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 32 and B mean 37. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 100; their means differ by 32. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 12 and B mean 17. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 150; their means differ by 12. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="B's sample mean is higher; more evidence is needed for a population claim. | Compares sample estimates. | Avoids overclaiming.">
+        <w:prompt>Random samples estimate population A mean 30 and B mean 35. State a cautious conclusion.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Sample variability and whether the difference is meaningful. | Considers spread. | Mentions uncertainty.">
+        <w:prompt>Two samples each have size 100; their means differ by 30. What should be considered?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="To reduce selection bias and compare like evidence. | Samples both groups. | Uses random selection.">
+        <w:prompt>Why use random samples from both populations before comparing?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="solve">
+  <w:title>Solve linear inequalities</w:title>
+  <w:gate competency="inequalities" level="solve" entry="yes" />
+  <s:student book="21754882" page="238" exercise="246" />
+  <w:work kind="placeholder">
+    <w:objective>Collect variable terms on one side. Reverse the inequality when dividing by a negative number.</w:objective>
+    <w:probe>Compare the solutions of x &lt; 3 and −x &gt; −3 with a number line.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Collect variable terms on one side. Reverse the inequality when dividing by a negative number.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x&lt;=-1; reverse inequality when dividing by -6.">
+        <w:prompt>Solve -6x+(-1) &gt;= 5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;=-2; reverse inequality when dividing by -5.">
+        <w:prompt>Solve -5x+(-8) &gt;= 2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;-9/2; reverse inequality when dividing by -2.">
+        <w:prompt>Solve -2x+(-8) &gt; 1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x&gt;=-1/4; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(-3) &lt;= -2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;8/7; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(4) &lt; -4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;=5/7; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(7) &lt;= 2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x&lt;-1; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(-5) &gt; 2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;13/7; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(7) &gt; -6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;=-5/7; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(-1) &lt;= 4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x&gt;=3/4; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(-3) &lt;= -6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;=-3/4; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(-4) &gt;= -1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&gt;-5; reverse inequality when dividing by -3.">
+        <w:prompt>Solve -3x+(-8) &lt; 7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x&gt;=-7/3; reverse inequality when dividing by -6.">
+        <w:prompt>Solve -6x+(-6) &lt;= 8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;=2/7; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(-3) &gt;= -5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;1/6; reverse inequality when dividing by -6.">
+        <w:prompt>Solve -6x+(1) &gt; 0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x&lt;-3/2; reverse inequality when dividing by -2.">
+        <w:prompt>Solve -2x+(2) &gt; 5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&gt;=1; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(8) &lt;= 1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;=1; reverse inequality when dividing by -5.">
+        <w:prompt>Solve -5x+(2) &gt;= -3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x&gt;-2/7; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(4) &lt; 6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;=-3/2; reverse inequality when dividing by -6.">
+        <w:prompt>Solve -6x+(-6) &gt;= 3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;7/5; reverse inequality when dividing by -5.">
+        <w:prompt>Solve -5x+(4) &gt; -3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x&lt;-5/2; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(-4) &gt; 6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;=-1; reverse inequality when dividing by -5.">
+        <w:prompt>Solve -5x+(-5) &gt;= 0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;5/4; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(-2) &gt; -7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x&lt;=-4/5; reverse inequality when dividing by -5.">
+        <w:prompt>Solve -5x+(4) &gt;= 8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-1/4; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(4) &gt; 5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;=-5/3; reverse inequality when dividing by -3.">
+        <w:prompt>Solve -3x+(-5) &gt;= 0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x&lt;=-2; reverse inequality when dividing by -3.">
+        <w:prompt>Solve -3x+(-5) &gt;= 1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;=2/7; reverse inequality when dividing by -7.">
+        <w:prompt>Solve -7x+(2) &gt;= 0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;=-1/2; reverse inequality when dividing by -2.">
+        <w:prompt>Solve -2x+(-8) &gt;= -7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x&gt;-13/3; reverse inequality when dividing by -3.">
+        <w:prompt>Solve -3x+(-7) &lt; 6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;-1/3; reverse inequality when dividing by -6.">
+        <w:prompt>Solve -6x+(5) &gt; 7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;1/4; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(-3) &gt; -4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x&lt;=-1/2; reverse inequality when dividing by -4.">
+        <w:prompt>Solve -4x+(-5) &gt;= -3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x&lt;=1; reverse inequality when dividing by -3.">
+        <w:prompt>Solve -3x+(1) &gt;= -2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x&lt;-3/2; reverse inequality when dividing by -2.">
+        <w:prompt>Solve -2x+(-2) &gt; 1.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

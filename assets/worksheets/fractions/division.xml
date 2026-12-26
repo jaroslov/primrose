@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="division">
+  <w:title>Fraction by Fraction Division</w:title>
+  <w:gate competency="fractions" level="division" after="products" />
+  <s:student book="21754627" page="110" />
+  <w:work kind="native">
+    <w:objective>Divide 6/2 ÷ 4/3; simplify. 9/4</w:objective>
+    <w:probe>Use equal parts to explain each fraction.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1/2 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/8 ÷ 3/4; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/7 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 4/4 ÷ 7/3; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/2 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/4 ÷ 4/8; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="7/15 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 7/5 ÷ 6/2; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/8 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 7/4 ÷ 6/3; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8/5 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 8/2 ÷ 5/2; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="12 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 4/3 ÷ 1/9; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/4 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 6/6 ÷ 4/9; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 6/2 ÷ 3/5; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="4 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 4/3 ÷ 1/3; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14/27 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 2/9 ÷ 3/7; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4/7 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 8/4 ÷ 7/2; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/6 ÷ 1/6; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/7 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 1/7 ÷ 8/8; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="49/24 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 7/6 ÷ 4/7; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="7/6 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/6 ÷ 3/7; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6/7 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/4 ÷ 7/8; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/3 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/9 ÷ 4/4; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5/4 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 5/8 ÷ 4/8; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/4 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 1/2 ÷ 2/3; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 4/5 ÷ 1/5; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="7/3 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 7/7 ÷ 3/7; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12/49 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 6/7 ÷ 7/2; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45/49 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 5/7 ÷ 7/9; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="7/4 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 1/4 ÷ 1/7; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/7 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 8/7 ÷ 4/4; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18/7 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 2/7 ÷ 1/9; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3/5 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 2/5 ÷ 2/3; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/6 ÷ 1/4; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 6/6 ÷ 4/8; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="1/6 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 1/7 ÷ 6/7; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/7 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 6/7 ÷ 3/4; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/4 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 2/2 ÷ 4/5; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="1/2 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 4/8 ÷ 8/8; simplify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/10 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 3/5 ÷ 4/6; simplify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/20 | multiply by the reciprocal and reduce">
+        <w:prompt>Divide 1/5 ÷ 8/2; simplify.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

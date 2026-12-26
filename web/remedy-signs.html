@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primrose · Keep the minus sign</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ratios.css">
+<header><a href="map.html">Room map</a>
+<button id="eraser" aria-pressed="false">Eraser</button>
+<button onclick="window.print()">Print / Save PDF</button></header>
+<section><small>Supporting practice · Ungraded</small><h1>Keep the minus sign</h1>
+<p class="example">Copy the whole expression before simplifying. Circle each minus sign. In −(3²) the minus is outside the power. In (−3)² it is part of the base.</p><p class="direction">Copy each expression, then simplify it.</p>
+<ol><li>−(4²)</li><li>(−4)²</li><li>(−2)³</li></ol><canvas></canvas></section>
+<details><summary>Check your work</summary>−16 · 16 · −8</details>
+<script src="ink.js"></script>
+<script>
+const eraser=document.querySelector('#eraser');
+eraser.onclick=()=>{
+  eraserMode=!eraserMode;
+  eraser.setAttribute('aria-pressed',String(eraserMode));
+};
+const key='primrose.practice.'+location.pathname;
+const strokes=JSON.parse(localStorage.getItem(key) || '[]');
+attachInkCanvas(document.querySelector('canvas'),strokes,
+  ()=>localStorage.setItem(key,JSON.stringify(strokes)),new AbortController().signal);
+</script>
+</html>

@@ -4,7 +4,7 @@
   <w:objective>Represent equivalent ratios on aligned double number lines.</w:objective>
   <w:drawing>Red    0────2────4────6
 Blue   0────3────6────9</w:drawing>
-  <w:links inputs="start scale table graph transfer compare" pass="transfer scale table graph compare" repair="start scale table graph" />
+  <w:gate competency="ratios" level="model" after="start" priority="3" repair="start model" pass="transfer model compare" />
   <w:work kind="ratios" factor="1" model="yes" surface="blank" preview="start">
     <w:item id="1" rubric="Correct pairs; requested model accurately constructed.">One batch has {a} red to {b} blue. Draw aligned, labeled number lines from zero for one and two batches.</w:item>
     <w:item id="2" rubric="All pairs correct; accurate labeled model or explicit scaling.">Use the same model for 1, 2 and 3 batches of {aPlusOne} red to {bPlusOne} blue.</w:item>

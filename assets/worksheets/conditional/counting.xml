@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="counting">
+  <w:title>Permutations and Combinations</w:title>
+  <w:gate competency="conditional" level="counting" after="conditional" />
+  <s:student book="21979368" page="618" exercise="642" />
+  <w:work kind="placeholder">
+    <w:objective>Identify the possible outcomes before assigning probabilities.</w:objective>
+    <w:probe>Explain your approach to permutations and combinations.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
+  </w:work>
+</w:worksheet>

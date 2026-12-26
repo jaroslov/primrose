@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="representations">
+  <w:title>Using and Comparing Ratio and Rate Representations</w:title>
+  <w:gate competency="ratioreasoning" level="representations" after="graphs" />
+  <s:student book="21754627" page="342" />
+  <w:work kind="native">
+    <w:objective>A table has 6 miles in 6 hours. Find miles per hour. 1</w:objective>
+    <w:probe>What does each part of the ratio measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="8/5 | divide distance by time">
+        <w:prompt>A table has 8 miles in 5 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | divide distance by time">
+        <w:prompt>A table has 6 miles in 2 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8/3 | divide distance by time">
+        <w:prompt>A table has 8 miles in 3 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="3/4 | divide distance by time">
+        <w:prompt>A table has 6 miles in 8 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/8 | divide distance by time">
+        <w:prompt>A table has 3 miles in 8 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 | divide distance by time">
+        <w:prompt>A table has 2 miles in 2 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2 | divide distance by time">
+        <w:prompt>A table has 8 miles in 4 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/2 | divide distance by time">
+        <w:prompt>A table has 6 miles in 4 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 | divide distance by time">
+        <w:prompt>A table has 6 miles in 2 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="7/6 | divide distance by time">
+        <w:prompt>A table has 7 miles in 6 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/3 | divide distance by time">
+        <w:prompt>A table has 2 miles in 3 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/4 | divide distance by time">
+        <w:prompt>A table has 6 miles in 8 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="2/3 | divide distance by time">
+        <w:prompt>A table has 4 miles in 6 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/5 | divide distance by time">
+        <w:prompt>A table has 8 miles in 5 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 | divide distance by time">
+        <w:prompt>A table has 6 miles in 2 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="1 | divide distance by time">
+        <w:prompt>A table has 8 miles in 8 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/2 | divide distance by time">
+        <w:prompt>A table has 2 miles in 4 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/3 | divide distance by time">
+        <w:prompt>A table has 7 miles in 3 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="7/6 | divide distance by time">
+        <w:prompt>A table has 7 miles in 6 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/2 | divide distance by time">
+        <w:prompt>A table has 2 miles in 4 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/2 | divide distance by time">
+        <w:prompt>A table has 3 miles in 6 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1 | divide distance by time">
+        <w:prompt>A table has 2 miles in 2 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/7 | divide distance by time">
+        <w:prompt>A table has 8 miles in 7 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8/5 | divide distance by time">
+        <w:prompt>A table has 8 miles in 5 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="1/3 | divide distance by time">
+        <w:prompt>A table has 2 miles in 6 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/7 | divide distance by time">
+        <w:prompt>A table has 5 miles in 7 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 | divide distance by time">
+        <w:prompt>A table has 6 miles in 6 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="6/7 | divide distance by time">
+        <w:prompt>A table has 6 miles in 7 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6/5 | divide distance by time">
+        <w:prompt>A table has 6 miles in 5 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4/5 | divide distance by time">
+        <w:prompt>A table has 4 miles in 5 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="1 | divide distance by time">
+        <w:prompt>A table has 4 miles in 4 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1 | divide distance by time">
+        <w:prompt>A table has 7 miles in 7 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 | divide distance by time">
+        <w:prompt>A table has 4 miles in 2 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="4/7 | divide distance by time">
+        <w:prompt>A table has 4 miles in 7 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4/3 | divide distance by time">
+        <w:prompt>A table has 8 miles in 6 hours. Find miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/4 | divide distance by time">
+        <w:prompt>A table has 6 miles in 8 hours. Find miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

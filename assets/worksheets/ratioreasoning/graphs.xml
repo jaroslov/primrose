@@ -1,0 +1,251 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="graphs">
+  <w:title>Graphs of Ratios and Rates</w:title>
+  <w:gate competency="ratioreasoning" level="graphs" after="tables" />
+  <s:student book="21754627" page="322" />
+  <w:work kind="native">
+    <w:objective>Read the unit rate from the graph through (0,0) and (4,8). 2</w:objective>
+    <w:probe>What does each part of the ratio measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,2).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,30).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="6" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="5 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,10).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="4 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,8).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,10).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,6).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,5).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,9).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="1 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,3).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (4,12).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,10).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="6 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (4,24).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="6" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,9).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,15).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="1 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,3).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,15).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,10).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="2 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (4,8).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,10).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (4,12).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="6 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,30).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="6" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="6 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,12).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="6" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,9).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="5 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,15).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="5" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,10).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (3,12).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="1 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,2).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="1 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,5).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (4,24).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="6" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="4 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,20).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="2 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,4).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (2,6).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,15).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="3 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (4,12).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (4,24).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="6" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="1 | unit rate is y/x; graph passes through origin">
+        <w:prompt>Read the unit rate from the graph through (0,0) and (5,5).</w:prompt>
+        <g:plane id="0" bounds="0 5 0 30">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

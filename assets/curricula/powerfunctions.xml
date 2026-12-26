@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="powerfunctions" version="1" kind="placeholder" level="Algebra 2" title="Powers and inverses" tranche="AlgII-m4t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Powers and inverses.</c:completion>
+    <c:teacher>Check the input and output restrictions at each step.</c:teacher>
+    <c:parent>Powers and inverses</c:parent>
+    <c:goal>Practice powers and inverses.</c:goal>
+    <c:activity>Check the input and output restrictions at each step.</c:activity>
+    <c:hint>Check the input and output restrictions at each step.</c:hint>
+  </c:guidance>
+</c:curriculum>

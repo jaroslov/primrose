@@ -1,0 +1,182 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="model">
+  <w:title>Model data with quadratics</w:title>
+  <w:gate competency="quadratics" level="model" after="formula" />
+  <s:student book="21754939" page="430" exercise="438" />
+  <w:work kind="placeholder">
+    <w:objective>Use a scatterplot to compare rates of change and assess whether a quadratic model is reasonable over the observed interval.</w:objective>
+    <w:probe>Sketch a parabola above the horizontal axis. How could moving it down change its number of zeros?</w:probe>
+    <w:item id="1" answer="Check the initial model prediction and its justification.">1a</w:item>
+    <w:item id="2" answer="Check axes, scale and plotted percentages.">1b</w:item>
+    <w:item id="3" answer="Assess the conclusion against the plotted trend and changing rates.">1c</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="2,3 3,6 4,7 5,6 6,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (4, 7), scale −1. y = 7 − (x − 4)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 6.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 4.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="0,5 1,8 2,9 3,8 4,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (2, 9), scale −1. y = 9 − (x − 2)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 8.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 2.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="0,1 1,4 2,5 3,4 4,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (2, 5), scale −1. y = 5 − (x − 2)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 4.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 2.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="4">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="2,1 3,4 4,5 5,4 6,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (4, 5), scale −1. y = 5 − (x − 4)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 4.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 4.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="1,5 2,8 3,9 4,8 5,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (3, 9), scale −1. y = 9 − (x − 3)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 8.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 3.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="2,2 3,5 4,6 5,5 6,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (4, 6), scale −1. y = 6 − (x − 4)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 5.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 4.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="2,4 3,7 4,8 5,7 6,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (4, 8), scale −1. y = 8 − (x − 4)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 7.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 4.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="1,1 2,4 3,5 4,4 5,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (3, 5), scale −1. y = 5 − (x − 3)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 4.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 3.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="0,3 1,6 2,7 3,6 4,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (2, 7), scale −1. y = 7 − (x − 2)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 6.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 2.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="0,4 1,7 2,8 3,7 4,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (2, 8), scale −1. y = 8 − (x − 2)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 7.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 2.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="12">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="1,2 2,5 3,6 4,5 5,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (3, 6), scale −1. y = 6 − (x − 3)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 5.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 3.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="13">
+      <w:item id="1" answer="Changes 3, 1, −1, −3. Constant second differences of −2 support a quadratic.">
+        <w:prompt>Compare successive changes in the plotted data. Why choose a quadratic over a line?</w:prompt>
+        <g:plane id="0" bounds="-1 7 -1 10">
+          <g:points id="0" points="2,5 3,8 4,9 5,8 6,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Vertex (4, 9), scale −1. y = 9 − (x − 4)².">
+        <w:prompt>Use the highest point and a neighbor to build a model in vertex form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Interpolation gives 8.75. 30 is outside the observed interval, so extrapolation is uncertain.">
+        <w:prompt>Estimate y at x = 4.5. Would you trust the model at x = 30? Explain.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

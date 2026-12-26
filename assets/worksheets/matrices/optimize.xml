@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="optimize">
+  <w:title>Optimization</w:title>
+  <w:gate competency="matrices" level="optimize" after="systems" />
+  <s:student book="23176983" page="141" />
+  <w:work kind="native">
+    <w:objective>Maximize 3x+2y for x,y≥0, x≤3, y≤3, x+y≤4. At (3,1), max=11.</w:objective>
+    <w:probe>Check solutions against every original constraint.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="At (10,7), max=44. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤10, y≤9, x+y≤17.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=1x+5y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $1 per item A and $5 per item B; total items ≤16. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 15 at (0,5). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (1,0), (0,5). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="At (10,8), max=46. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤10, y≤10, x+y≤18.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=2x+5y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $2 per item A and $5 per item B; total items ≤9. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 15 at (0,5). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (2,0), (0,5). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="At (7,5), max=31. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤7, y≤7, x+y≤12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=2x+6y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $2 per item A and $6 per item B; total items ≤10. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 18 at (0,6). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (2,0), (0,6). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="At (12,8), max=52. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤12, y≤10, x+y≤20.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=9x+3y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $9 per item A and $3 per item B; total items ≤13. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 18 at (9,0). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (9,0), (0,3). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="At (10,3), max=36. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤10, y≤5, x+y≤13.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=2x+12y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $2 per item A and $12 per item B; total items ≤14. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 36 at (0,12). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (2,0), (0,12). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="At (11,1), max=35. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤11, y≤3, x+y≤12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=12x+6y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $12 per item A and $6 per item B; total items ≤19. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 24 at (12,0). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (12,0), (0,6). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="At (3,3), max=15. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤3, y≤5, x+y≤6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=8x+5y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $8 per item A and $5 per item B; total items ≤8. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 16 at (8,0). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (8,0), (0,5). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="At (4,9), max=30. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤4, y≤11, x+y≤13.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=7x+11y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $7 per item A and $11 per item B; total items ≤8. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 33 at (0,11). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (7,0), (0,11). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="At (3,2), max=13. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤3, y≤4, x+y≤5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=7x+3y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $7 per item A and $3 per item B; total items ≤11. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 14 at (7,0). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (7,0), (0,3). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="At (5,1), max=17. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤5, y≤3, x+y≤6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=6x+5y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $6 per item A and $5 per item B; total items ≤10. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 15 at (0,5). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (6,0), (0,5). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="At (3,4), max=17. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤3, y≤6, x+y≤7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=7x+8y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $7 per item A and $8 per item B; total items ≤17. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 24 at (0,8). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (7,0), (0,8). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="At (12,4), max=44. | Checks feasible corners. | Compares objective values.">
+        <w:prompt>Maximize 3x+2y for x,y≥0, x≤12, y≤6, x+y≤16.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Maximize P=8x+8y. | Defines quantities. | Uses contribution rates.">
+        <w:prompt>A plan earns $8 per item A and $8 per item B; total items ≤16. What objective is maximized?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Maximum 24 at (0,8). | Evaluates each vertex. | Chooses largest value.">
+        <w:prompt>Feasible vertices are (0,0), (8,0), (0,8). Maximize P=2x+3y.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

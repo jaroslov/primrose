@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="transform">
+  <w:title>Transformations of Absolute Value Functions</w:title>
+  <w:gate competency="absolute" level="transform" after="define" />
+  <s:student book="23176983" page="63" />
+  <w:work kind="native">
+    <w:objective>If f(x)=|x|, write g(x)=10f(x−(-2))+(-6). g(x)=10|x−(-2)|+(-6).</w:objective>
+    <w:probe>Treat absolute value as distance from a reference point.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="g(x)=3|x−(1)|+(-6). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=3f(x−(1))+(-6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(1,-6). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=3|x−(1)|+(-6), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=3|x−(1)|+(-6), find g(2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="g(x)=3|x−(4)|+(-5). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=3f(x−(4))+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(4,-5). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=3|x−(4)|+(-5), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=3|x−(4)|+(-5), find g(-3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="g(x)=4|x−(-5)|+(-5). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=4f(x−(-5))+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-5,-5). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=4|x−(-5)|+(-5), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=4|x−(-5)|+(-5), find g(-2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="g(x)=-1|x−(4)|+(3). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=-1f(x−(4))+(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(4,3). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=-1|x−(4)|+(3), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-2. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=-1|x−(4)|+(3), find g(-1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="g(x)=10|x−(-2)|+(-5). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=10f(x−(-2))+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-2,-5). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=10|x−(-2)|+(-5), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=10|x−(-2)|+(-5), find g(1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="g(x)=4|x−(-2)|+(6). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=4f(x−(-2))+(6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-2,6). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=4|x−(-2)|+(6), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="26. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=4|x−(-2)|+(6), find g(3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="g(x)=3|x−(-5)|+(2). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=3f(x−(-5))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-5,2). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=3|x−(-5)|+(2), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=3|x−(-5)|+(2), find g(-3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="g(x)=9|x−(-4)|+(1). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=9f(x−(-4))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-4,1). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=9|x−(-4)|+(1), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=9|x−(-4)|+(1), find g(-3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="g(x)=-1|x−(-1)|+(1). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=-1f(x−(-1))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-1,1). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=-1|x−(-1)|+(1), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=-1|x−(-1)|+(1), find g(-2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="g(x)=3|x−(4)|+(-1). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=3f(x−(4))+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(4,-1). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=3|x−(4)|+(-1), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=3|x−(4)|+(-1), find g(-2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="g(x)=6|x−(-6)|+(1). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=6f(x−(-6))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(-6,1). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=6|x−(-6)|+(1), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="49. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=6|x−(-6)|+(1), find g(2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="g(x)=6|x−(3)|+(2). | Input shift sign is correct. | Applies output factor and shift.">
+        <w:prompt>If f(x)=|x|, write g(x)=6f(x−(3))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(3,2). | Reads horizontal shift. | Reads vertical shift.">
+        <w:prompt>For g(x)=6|x−(3)|+(2), give vertex.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8. | Substitutes input. | Uses absolute value.">
+        <w:prompt>For g(x)=6|x−(3)|+(2), find g(2).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

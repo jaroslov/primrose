@@ -1,0 +1,251 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="plane">
+  <w:title>Extending the Coordinate Plane</w:title>
+  <w:gate competency="signednumbers" level="plane" after="rational" />
+  <s:student book="21754627" page="552" />
+  <w:work kind="native">
+    <w:objective>Name the quadrant containing (3,2). I</w:objective>
+    <w:probe>Where is zero and what does each direction mean?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-4,-2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-4,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-4,-3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-4,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (2,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (2,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="2,2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,-3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (2,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (4,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="4,2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (3,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="3,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,-2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (2,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,-4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (3,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (4,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="4,2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,-3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-3,-2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-3,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-4,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-4,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (3,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="3,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (2,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="2,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-4,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-4,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-4,3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-4,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (4,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="4,2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (2,2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="I | use signs of x and y">
+        <w:prompt>Name the quadrant containing (3,3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="IV | use signs of x and y">
+        <w:prompt>Name the quadrant containing (4,-3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="4,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,-4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="II | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,4).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="III | use signs of x and y">
+        <w:prompt>Name the quadrant containing (-2,-2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

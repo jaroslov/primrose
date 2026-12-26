@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rates">
+  <w:title>Analyze trend lines</w:title>
+  <w:gate competency="scatter" level="rates" after="fit" />
+  <s:student book="21754882" page="86" exercise="96" />
+  <w:work kind="placeholder">
+    <w:objective>Divide the change in points by the elapsed playing time for each interval.</w:objective>
+    <w:probe>Sketch a scatterplot of study time and quiz scores. What would a point far from the trend mean?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Divide the change in points by the elapsed playing time for each interval.">1a first interval</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1a last two intervals</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="first rate=2 and second rate=3; each is output change divided by input change.">
+        <w:prompt>Points (0,0),(1,2),(3,8); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=-2 and second rate=-1; each is output change divided by input change.">
+        <w:prompt>Points (2,2),(3,0),(4,-1); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=-3 and second rate=-1; each is output change divided by input change.">
+        <w:prompt>Points (1,0),(4,-9),(7,-12); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="first rate=-3 and second rate=1; each is output change divided by input change.">
+        <w:prompt>Points (2,1),(3,-2),(4,-1); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=2 and second rate=1; each is output change divided by input change.">
+        <w:prompt>Points (2,-1),(5,5),(7,7); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=3 and second rate=-2; each is output change divided by input change.">
+        <w:prompt>Points (0,-1),(2,5),(3,3); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="first rate=-1 and second rate=-1; each is output change divided by input change.">
+        <w:prompt>Points (2,0),(3,-1),(5,-3); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=2 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (2,1),(4,5),(6,-1); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=2 and second rate=-1; each is output change divided by input change.">
+        <w:prompt>Points (0,1),(1,3),(3,1); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="first rate=-2 and second rate=2; each is output change divided by input change.">
+        <w:prompt>Points (1,-1),(4,-7),(7,-1); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=-1 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (2,-2),(4,-4),(6,-10); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=2 and second rate=3; each is output change divided by input change.">
+        <w:prompt>Points (1,2),(2,4),(5,13); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="first rate=-3 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (2,1),(5,-8),(6,-11); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=3 and second rate=-1; each is output change divided by input change.">
+        <w:prompt>Points (0,-1),(2,5),(4,3); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=2 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (1,2),(4,8),(7,-1); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="first rate=2 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (2,-1),(3,1),(4,-2); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=-3 and second rate=3; each is output change divided by input change.">
+        <w:prompt>Points (1,-2),(3,-8),(4,-5); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=-2 and second rate=-2; each is output change divided by input change.">
+        <w:prompt>Points (0,0),(2,-4),(4,-8); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="first rate=1 and second rate=3; each is output change divided by input change.">
+        <w:prompt>Points (2,-1),(3,0),(6,9); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=-2 and second rate=-1; each is output change divided by input change.">
+        <w:prompt>Points (0,0),(3,-6),(6,-9); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=-1 and second rate=1; each is output change divided by input change.">
+        <w:prompt>Points (1,2),(3,0),(4,1); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="first rate=1 and second rate=-2; each is output change divided by input change.">
+        <w:prompt>Points (1,-1),(2,0),(4,-4); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=-2 and second rate=-2; each is output change divided by input change.">
+        <w:prompt>Points (1,-1),(2,-3),(5,-9); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=1 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (0,0),(1,1),(4,-8); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="first rate=-3 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (2,2),(3,-1),(6,-10); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=1 and second rate=1; each is output change divided by input change.">
+        <w:prompt>Points (1,1),(3,3),(6,6); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=2 and second rate=-2; each is output change divided by input change.">
+        <w:prompt>Points (0,0),(2,4),(4,0); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="first rate=-2 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (0,2),(3,-4),(5,-10); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=2 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (2,-2),(3,0),(6,-9); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=-1 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (2,1),(3,0),(5,-6); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="first rate=-2 and second rate=-3; each is output change divided by input change.">
+        <w:prompt>Points (1,1),(2,-1),(3,-4); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=-2 and second rate=1; each is output change divided by input change.">
+        <w:prompt>Points (0,-2),(2,-6),(3,-5); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=1 and second rate=2; each is output change divided by input change.">
+        <w:prompt>Points (2,-1),(5,2),(8,8); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="first rate=-1 and second rate=1; each is output change divided by input change.">
+        <w:prompt>Points (0,-2),(2,-4),(3,-3); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="first rate=-3 and second rate=-2; each is output change divided by input change.">
+        <w:prompt>Points (0,2),(2,-4),(4,-8); find rates on both intervals.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="first rate=2 and second rate=3; each is output change divided by input change.">
+        <w:prompt>Points (0,2),(2,6),(3,9); find rates on both intervals.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

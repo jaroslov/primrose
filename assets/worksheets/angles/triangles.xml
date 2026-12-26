@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="triangles">
+  <w:title>Solving Equations Using the Triangle Sum Theorem</w:title>
+  <w:gate competency="angles" level="triangles" entry="yes" />
+  <s:student book="21754729" page="346" />
+  <w:work kind="native">
+    <w:objective>A triangle has angles 120° and 55°. Find the third angle. 5°.</w:objective>
+    <w:probe>What is the total angle measure?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="35°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 90° and 55°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 145°. One remote angle is 90°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 90°, 55°, 25° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="60°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 50° and 70°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="70°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 120°. One remote angle is 50°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 50°, 70°, 30° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="115°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 35° and 30°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 65°. One remote angle is 35°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 35°, 30°, 30° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="45°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 65° and 70°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="70°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 135°. One remote angle is 65°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 65°, 70°, 65° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="70°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 65° and 45°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 110°. One remote angle is 65°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 65°, 45°, 30° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="20°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 125° and 35°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 160°. One remote angle is 125°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 125°, 35°, 80° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 120° and 55°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 175°. One remote angle is 120°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 120°, 55°, 30° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="65°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 80° and 35°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 115°. One remote angle is 80°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 80°, 35°, 55° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="65°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 65° and 50°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 115°. One remote angle is 65°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 65°, 50°, 55° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="10°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 100° and 70°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="70°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 170°. One remote angle is 100°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 100°, 70°, 50° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="35°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 120° and 25°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 145°. One remote angle is 120°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 120°, 25°, 55° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="15°. | Uses triangle sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 100° and 65°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="65°. | Uses exterior angle theorem. | Subtracts remote angle.">
+        <w:prompt>An exterior angle is 165°. One remote angle is 100°. Find the other.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No. | Checks 180° sum. | Uses all three angles.">
+        <w:prompt>Can angles 100°, 65°, 60° form a triangle?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

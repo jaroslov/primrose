@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="interest">
+  <w:title>Simple and compound interest</w:title>
+  <w:gate competency="finance" level="interest" entry="yes" />
+  <s:student book="21754882" page="468" exercise="478" />
+  <w:work kind="placeholder">
+    <w:objective>Compare constant dollar increases with constant percentage increases.</w:objective>
+    <w:probe>Compare two savings accounts over several years using the same starting amount.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Compare constant dollar increases with constant percentage increases.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Interest $64.00. Add the principal for $864.00.">
+        <w:prompt>Deposit $800 at 4% simple interest per year. Find the balance after 2 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.04 each year. Balance $865.28.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $1.28. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Interest $252.00. Add the principal for $1,652.00.">
+        <w:prompt>Deposit $1400 at 6% simple interest per year. Find the balance after 3 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.06 each year. Balance $1,667.42.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $15.42. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Interest $96.00. Add the principal for $896.00.">
+        <w:prompt>Deposit $800 at 6% simple interest per year. Find the balance after 2 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.06 each year. Balance $898.88.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $2.88. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Interest $75.00. Add the principal for $575.00.">
+        <w:prompt>Deposit $500 at 3% simple interest per year. Find the balance after 5 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.03 each year. Balance $579.64.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $4.64. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Interest $114.00. Add the principal for $2,014.00.">
+        <w:prompt>Deposit $1900 at 2% simple interest per year. Find the balance after 3 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.02 each year. Balance $2,016.30.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $2.30. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Interest $300.00. Add the principal for $2,300.00.">
+        <w:prompt>Deposit $2000 at 3% simple interest per year. Find the balance after 5 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.03 each year. Balance $2,318.55.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $18.55. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Interest $48.00. Add the principal for $448.00.">
+        <w:prompt>Deposit $400 at 6% simple interest per year. Find the balance after 2 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.06 each year. Balance $449.44.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $1.44. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Interest $408.00. Add the principal for $2,108.00.">
+        <w:prompt>Deposit $1700 at 8% simple interest per year. Find the balance after 3 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.08 each year. Balance $2,141.51.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $33.51. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Interest $96.00. Add the principal for $696.00.">
+        <w:prompt>Deposit $600 at 4% simple interest per year. Find the balance after 4 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.04 each year. Balance $701.92.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $5.92. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Interest $120.00. Add the principal for $1,320.00.">
+        <w:prompt>Deposit $1200 at 5% simple interest per year. Find the balance after 2 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.05 each year. Balance $1,323.00.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $3.00. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Interest $260.00. Add the principal for $1,560.00.">
+        <w:prompt>Deposit $1300 at 5% simple interest per year. Find the balance after 4 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.05 each year. Balance $1,580.16.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $20.16. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Interest $378.00. Add the principal for $2,178.00.">
+        <w:prompt>Deposit $1800 at 7% simple interest per year. Find the balance after 3 years.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Multiply by 1.07 each year. Balance $2,205.08.">
+        <w:prompt>Use the same deposit, rate and term, compounded annually instead. Round only the final balance to cents.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Compound by $27.08. Earlier interest also earns interest.">
+        <w:prompt>Which earns more? Find the difference to the nearest cent and explain the cause.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

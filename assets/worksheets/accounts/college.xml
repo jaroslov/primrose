@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="college">
+  <w:title>Paying for College</w:title>
+  <w:gate competency="accounts" level="college" after="careers" />
+  <s:student book="21754626" page="426" />
+  <w:work kind="native">
+    <w:objective>College costs $7161; savings cover $1659. Amount still needed? $5502</w:objective>
+    <w:probe>Track money coming in and money going out separately.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$4099 | subtract savings from total cost">
+        <w:prompt>College costs $7486; savings cover $3387. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$12800 | subtract savings from total cost">
+        <w:prompt>College costs $15383; savings cover $2583. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$13911 | subtract savings from total cost">
+        <w:prompt>College costs $16037; savings cover $2126. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$12677 | subtract savings from total cost">
+        <w:prompt>College costs $15346; savings cover $2669. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$8167 | subtract savings from total cost">
+        <w:prompt>College costs $10816; savings cover $2649. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$13770 | subtract savings from total cost">
+        <w:prompt>College costs $15900; savings cover $2130. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$5980 | subtract savings from total cost">
+        <w:prompt>College costs $8431; savings cover $2451. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$12426 | subtract savings from total cost">
+        <w:prompt>College costs $13943; savings cover $1517. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$12404 | subtract savings from total cost">
+        <w:prompt>College costs $13572; savings cover $1168. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$8425 | subtract savings from total cost">
+        <w:prompt>College costs $10078; savings cover $1653. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$9410 | subtract savings from total cost">
+        <w:prompt>College costs $10143; savings cover $733. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$6222 | subtract savings from total cost">
+        <w:prompt>College costs $9054; savings cover $2832. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$15766 | subtract savings from total cost">
+        <w:prompt>College costs $16348; savings cover $582. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$5695 | subtract savings from total cost">
+        <w:prompt>College costs $7199; savings cover $1504. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$12244 | subtract savings from total cost">
+        <w:prompt>College costs $14385; savings cover $2141. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$12846 | subtract savings from total cost">
+        <w:prompt>College costs $16283; savings cover $3437. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$14925 | subtract savings from total cost">
+        <w:prompt>College costs $16409; savings cover $1484. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$10580 | subtract savings from total cost">
+        <w:prompt>College costs $12445; savings cover $1865. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$3874 | subtract savings from total cost">
+        <w:prompt>College costs $4407; savings cover $533. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$7970 | subtract savings from total cost">
+        <w:prompt>College costs $11325; savings cover $3355. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$8902 | subtract savings from total cost">
+        <w:prompt>College costs $12262; savings cover $3360. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$2608 | subtract savings from total cost">
+        <w:prompt>College costs $4740; savings cover $2132. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$16177 | subtract savings from total cost">
+        <w:prompt>College costs $16927; savings cover $750. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$14083 | subtract savings from total cost">
+        <w:prompt>College costs $14996; savings cover $913. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$5058 | subtract savings from total cost">
+        <w:prompt>College costs $7300; savings cover $2242. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$13538 | subtract savings from total cost">
+        <w:prompt>College costs $14524; savings cover $986. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$8888 | subtract savings from total cost">
+        <w:prompt>College costs $9567; savings cover $679. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$11382 | subtract savings from total cost">
+        <w:prompt>College costs $11982; savings cover $600. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$11070 | subtract savings from total cost">
+        <w:prompt>College costs $12786; savings cover $1716. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$3099 | subtract savings from total cost">
+        <w:prompt>College costs $5976; savings cover $2877. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$7278 | subtract savings from total cost">
+        <w:prompt>College costs $9914; savings cover $2636. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$11636 | subtract savings from total cost">
+        <w:prompt>College costs $14193; savings cover $2557. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$10544 | subtract savings from total cost">
+        <w:prompt>College costs $13567; savings cover $3023. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$6903 | subtract savings from total cost">
+        <w:prompt>College costs $9831; savings cover $2928. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$3677 | subtract savings from total cost">
+        <w:prompt>College costs $7170; savings cover $3493. Amount still needed?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$8410 | subtract savings from total cost">
+        <w:prompt>College costs $11170; savings cover $2760. Amount still needed?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="model">
+  <w:title>Modeling with Functions</w:title>
+  <w:gate competency="cubicmodels" level="model" entry="yes" />
+  <s:student book="23176983" page="435" />
+  <w:work kind="native">
+    <w:objective>A function maps x to 2x+7. Find f(1). 9.</w:objective>
+    <w:probe>Start with the parent function and trace the changes.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="10. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+4. Find f(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(3))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x+3, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=4·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 4. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-7. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x−1. Find f(-3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(-3))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x−3, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=-1·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from -1. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="-9. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x−3. Find f(-3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(-3))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x−3, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=-3·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from -3. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="-3. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+1. Find f(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(-2))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x−2, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=1·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 1. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+1. Find f(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(1))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x+1, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=1·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 1. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="9. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+7. Find f(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(1))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x+1, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=7·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 7. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="1. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+7. Find f(-3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(-3))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x−3, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=7·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 7. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-1. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+3. Find f(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(-2))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x−2, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=3·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 3. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="5. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+1. Find f(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(2))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x+2, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=1·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 1. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="9. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+5. Find f(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(2))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x+2, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=5·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 5. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-1. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+7. Find f(-4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(-4))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x−4, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=7·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 7. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="13. | Substitutes input. | Evaluates output.">
+        <w:prompt>A function maps x to 2x+5. Find f(4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x+(4))². | Applies g first. | Substitutes into f.">
+        <w:prompt>If f(x)=x² and g(x)=x+4, find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(n)=5·2ⁿ. | Uses initial value. | Uses multiplier 2.">
+        <w:prompt>A quantity doubles each step from 5. Give an exponential rule after n steps.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

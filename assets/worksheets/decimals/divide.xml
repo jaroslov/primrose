@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="divide">
+  <w:title>Dividing Decimals</w:title>
+  <w:gate competency="decimals" level="divide" after="multiply" />
+  <s:student book="21754627" page="226" />
+  <w:work kind="native">
+    <w:objective>Divide 1.6 ÷ 0.4. 4</w:objective>
+    <w:probe>Estimate the size first, then check the decimal point.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="8 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 4.0 ÷ 0.5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 6.4 ÷ 0.8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.0 ÷ 0.5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 3.0 ÷ 0.5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 7.2 ÷ 0.8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 2.0 ÷ 0.4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="10 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 8.0 ÷ 0.8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 3.6 ÷ 0.6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 7.7 ÷ 0.7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="9 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.8 ÷ 0.2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.4 ÷ 0.2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 2.4 ÷ 0.4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="5 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 4.0 ÷ 0.8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.4 ÷ 0.2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 6.3 ÷ 0.7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="12 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 8.4 ÷ 0.7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 2.4 ÷ 0.4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 9.0 ÷ 0.9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="3 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.8 ÷ 0.6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 0.6 ÷ 0.2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 2.4 ÷ 0.4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="4 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.2 ÷ 0.3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.4 ÷ 0.2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 2.0 ÷ 0.5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 0.6 ÷ 0.3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 8.8 ÷ 0.8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 2.4 ÷ 0.2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="9 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 8.1 ÷ 0.9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 4.4 ÷ 0.4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 4.5 ÷ 0.9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 1.8 ÷ 0.3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 3.6 ÷ 0.6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 4.8 ÷ 0.8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="9 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 5.4 ÷ 0.6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 6.3 ÷ 0.9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 | multiply both numbers by 10 to divide whole numbers">
+        <w:prompt>Divide 0.6 ÷ 0.2.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

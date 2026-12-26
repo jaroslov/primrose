@@ -1,0 +1,26 @@
+<s:coverage xmlns:s="urn:primrose:source:1" tranche="AlgI-m1t1">
+  <s:scope book="21754941" first="38" last="123" id="student">
+    <s:range first="38" last="47" audience="both" id="topic-topic">Topic introduction and learning resources</s:range>
+    <s:range first="48" last="59" room="quantities" audience="both" id="quantities-student">Student lesson</s:range>
+    <s:range first="60" last="62" room="quantities" audience="both" id="quantities-full">Full assignment including graphs on page 61</s:range>
+    <s:range first="64" last="77" room="sorting" audience="both" id="sorting-student">Student lesson</s:range>
+    <s:range first="78" last="79" room="sorting" audience="both" id="sorting-full">Full assignment</s:range>
+    <s:range first="80" last="99" room="families" audience="both" id="families-student">Student lesson</s:range>
+    <s:range first="100" last="101" room="families" audience="both" id="families-full">Full assignment</s:range>
+    <s:range first="102" last="111" room="features" audience="both" id="features-student">Student lesson</s:range>
+    <s:range first="112" last="114" room="features" audience="both" id="features-full">Full assignment</s:range>
+    <s:range first="116" last="123" audience="both" id="topic-self-reflection">Self-reflection and topic summary</s:range>
+  </s:scope>
+  <s:scope book="21754949" first="7" last="150" id="teacher">
+    <s:range first="7" last="16" audience="teacher" id="topic-overview">Overview and pacing guide</s:range>
+    <s:range first="17" last="32" audience="teacher" id="topic-problem-solving">Problem-solving model and resources</s:range>
+    <s:range first="33" last="58" room="quantities" audience="teacher" id="quantities-lesson">Lesson plan and teaching notes</s:range>
+    <s:range first="59" last="82" room="sorting" audience="teacher" id="sorting-lesson">Lesson plan and teaching notes</s:range>
+    <s:range first="83" last="120" room="families" audience="teacher" id="families-lesson">Lesson plan and teaching notes</s:range>
+    <s:range first="121" last="142" room="features" audience="teacher" id="features-lesson">Lesson plan and teaching notes</s:range>
+    <s:range first="143" last="150" audience="teacher" id="topic-reflection">Reflection and summary notes</s:range>
+  </s:scope>
+  <s:scope book="21754913" first="25" last="28" id="family">
+    <s:range first="25" last="28" audience="parent" id="topic-family">Family guide and talking points</s:range>
+  </s:scope>
+</s:coverage>

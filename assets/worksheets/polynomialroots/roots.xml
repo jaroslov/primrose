@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="roots">
+  <w:title>Rational Root Theorem</w:title>
+  <w:gate competency="polynomialroots" level="roots" after="division" />
+  <s:student book="23176983" page="669" />
+  <w:work kind="native">
+    <w:objective>For monic x³+7x²+1x−5, list possible integer rational roots. ± factors of 5.</w:objective>
+    <w:probe>Check a possible zero by substitution.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="± factors of 5. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+4x²+3x−5, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is -2 a rational-root candidate for x³+4x²+3x−5?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+4x²+3x−5, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="± factors of 1. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³−1x²−3x−1, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is -5 a rational-root candidate for x³−1x²−3x−1?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³−1x²−3x−1, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="± factors of 4. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³−3x²−3x−4, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; every integer divisor of the constant is a candidate. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is -1 a rational-root candidate for x³−3x²−3x−4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³−3x²−3x−4, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="± factors of 1. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+1x²−2x+1, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is 4 a rational-root candidate for x³+1x²−2x+1?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+1x²−2x+1, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="± factors of 4. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+1x²+1x−4, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is 6 a rational-root candidate for x³+1x²+1x−4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+1x²+1x−4, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="± factors of 1. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+7x²+1x+1, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is 6 a rational-root candidate for x³+7x²+1x+1?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+7x²+1x+1, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="± factors of 3. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+7x²−3x+3, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is -2 a rational-root candidate for x³+7x²−3x+3?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+7x²−3x+3, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="± factors of 2. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+3x²−2x+2, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is 5 a rational-root candidate for x³+3x²−2x+2?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+3x²−2x+2, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="± factors of 2. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+1x²+2x+2, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is -4 a rational-root candidate for x³+1x²+2x+2?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+1x²+2x+2, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="± factors of 1. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+5x²+2x−1, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No; it does not divide the constant term. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is -4 a rational-root candidate for x³+5x²+2x−1?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+5x²+2x−1, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="± factors of 2. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+7x²−4x+2, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; every integer divisor of the constant is a candidate. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is 2 a rational-root candidate for x³+7x²−4x+2?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+7x²−4x+2, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="± factors of 3. | Uses constant-term factors. | Uses monic leading coefficient.">
+        <w:prompt>For monic x³+5x²+4x+3, list possible integer rational roots.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; every integer divisor of the constant is a candidate. | Checks factor of constant. | Applies rational-root theorem.">
+        <w:prompt>Is 3 a rational-root candidate for x³+5x²+4x+3?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factors of 2: 1 or 2. | Uses leading coefficient. | Lists possible denominators.">
+        <w:prompt>For 2x³+5x²+4x+3, what denominators can rational roots have?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

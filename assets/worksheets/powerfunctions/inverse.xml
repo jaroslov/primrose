@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inverse">
+  <w:title>Inverses of Power Functions</w:title>
+  <w:gate competency="powerfunctions" level="inverse" entry="yes" />
+  <s:student book="21968586" page="188" />
+  <w:work kind="native">
+    <w:objective>Find inverse of f(x)=x^2/2; use domain x≥0. f⁻¹(x)=(2x)^(1/2)</w:objective>
+    <w:probe>Check the input and output restrictions at each step.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="f⁻¹(x)=(8x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/8; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(5x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/5; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(6x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/6; use domain x≥0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="f⁻¹(x)=(3x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/3; use domain all real x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(7x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/7; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(8x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/8; use domain all real x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="f⁻¹(x)=(8x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/8; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(7x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/7; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(3x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/3; use domain all real x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="f⁻¹(x)=(3x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/3; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(3x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/3; use domain all real x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(5x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/5; use domain all real x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="f⁻¹(x)=(8x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/8; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(4x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/4; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(6x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/6; use domain x≥0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="f⁻¹(x)=(7x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/7; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(4x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/4; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(8x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/8; use domain x≥0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="f⁻¹(x)=(8x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/8; use domain all real x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(4x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/4; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(2x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/2; use domain all real x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="f⁻¹(x)=(3x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/3; use domain all real x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(5x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/5; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(2x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/2; use domain all real x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="f⁻¹(x)=(4x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/4; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(5x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/5; use domain all real x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(5x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/5; use domain x≥0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="f⁻¹(x)=(7x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/7; use domain all real x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(6x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/6; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(5x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/5; use domain x≥0.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="f⁻¹(x)=(6x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/6; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(6x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/6; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(2x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/2; use domain all real x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="f⁻¹(x)=(4x)^(1/3) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^3/4; use domain all real x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f⁻¹(x)=(7x)^(1/4) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^4/7; use domain x≥0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f⁻¹(x)=(6x)^(1/2) | swap input and output | state restricted branch for even power">
+        <w:prompt>Find inverse of f(x)=x^2/6; use domain x≥0.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

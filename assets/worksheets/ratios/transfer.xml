@@ -2,7 +2,7 @@
   <w:title>Try a new situation</w:title>
   <w:example>Choose your own strategy. Show enough work for someone else to follow your reasoning.</w:example>
   <w:objective>Use proportional reasoning in unfamiliar contexts and justify the strategy.</w:objective>
-  <w:links inputs="scale table lines graph" pass="scale table lines graph compare" repair="start scale table lines graph" />
+  <w:gate competency="ratios" level="transfer" after="model" repair="start model" pass="model compare" />
   <w:work kind="ratios" factor="1" model="no" surface="blank" preview="start scale">
     <w:item id="1" rubric="Correct oats with units; valid ratio reasoning.">{a} cups of flour need {b} cups of oats. How many cups of oats for {aTriple} cups of flour?</w:item>
     <w:item id="2" rubric="Correct time with units; valid ratio reasoning.">A printer makes {b} labels in {a} seconds at a steady rate. How long for {bQuad} labels?</w:item>

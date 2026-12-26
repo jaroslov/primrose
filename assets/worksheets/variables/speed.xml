@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="speed">
+  <w:title>Relating Distance, Rate, and Time</w:title>
+  <w:gate competency="variables" level="speed" after="equations" />
+  <s:student book="21754626" page="314" />
+  <w:work kind="native">
+    <w:objective>Travel 201 miles in 3 hours at constant speed. Find speed. 67 mph</w:objective>
+    <w:probe>Name the input, output and units of each quantity.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="113/2 mph | speed = distance divided by time">
+        <w:prompt>Travel 113 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="123/4 mph | speed = distance divided by time">
+        <w:prompt>Travel 123 miles in 4 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="189/4 mph | speed = distance divided by time">
+        <w:prompt>Travel 189 miles in 4 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="116/5 mph | speed = distance divided by time">
+        <w:prompt>Travel 116 miles in 5 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="57/2 mph | speed = distance divided by time">
+        <w:prompt>Travel 114 miles in 4 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="191/6 mph | speed = distance divided by time">
+        <w:prompt>Travel 191 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="30 mph | speed = distance divided by time">
+        <w:prompt>Travel 180 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="105 mph | speed = distance divided by time">
+        <w:prompt>Travel 210 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="94/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 188 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="77/4 mph | speed = distance divided by time">
+        <w:prompt>Travel 77 miles in 4 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="67 mph | speed = distance divided by time">
+        <w:prompt>Travel 134 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="113/2 mph | speed = distance divided by time">
+        <w:prompt>Travel 113 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="35/2 mph | speed = distance divided by time">
+        <w:prompt>Travel 105 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="159/5 mph | speed = distance divided by time">
+        <w:prompt>Travel 159 miles in 5 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="266/5 mph | speed = distance divided by time">
+        <w:prompt>Travel 266 miles in 5 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="35 mph | speed = distance divided by time">
+        <w:prompt>Travel 70 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36 mph | speed = distance divided by time">
+        <w:prompt>Travel 72 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="161/2 mph | speed = distance divided by time">
+        <w:prompt>Travel 161 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="85/2 mph | speed = distance divided by time">
+        <w:prompt>Travel 255 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="293/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 293 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40 mph | speed = distance divided by time">
+        <w:prompt>Travel 120 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="29 mph | speed = distance divided by time">
+        <w:prompt>Travel 87 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="119/5 mph | speed = distance divided by time">
+        <w:prompt>Travel 119 miles in 5 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="117/2 mph | speed = distance divided by time">
+        <w:prompt>Travel 234 miles in 4 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="108 mph | speed = distance divided by time">
+        <w:prompt>Travel 216 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="215/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 215 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65 mph | speed = distance divided by time">
+        <w:prompt>Travel 260 miles in 4 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="289/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 289 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="287/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 287 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="127/6 mph | speed = distance divided by time">
+        <w:prompt>Travel 127 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="133/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 133 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="277/6 mph | speed = distance divided by time">
+        <w:prompt>Travel 277 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="51 mph | speed = distance divided by time">
+        <w:prompt>Travel 153 miles in 3 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="117 mph | speed = distance divided by time">
+        <w:prompt>Travel 234 miles in 2 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="121/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 242 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="134/3 mph | speed = distance divided by time">
+        <w:prompt>Travel 268 miles in 6 hours at constant speed. Find speed.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

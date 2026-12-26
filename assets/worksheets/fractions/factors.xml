@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="factors">
+  <w:title>Identifying Common Factors and Common Multiples</w:title>
+  <w:gate competency="fractions" level="factors" after="distribute" />
+  <s:student book="21754627" page="56" />
+  <w:work kind="native">
+    <w:objective>Find the GCF and LCM of 56 and 45. GCF 1</w:objective>
+    <w:probe>Use equal parts to explain each fraction.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="GCF 2 | LCM 550">
+        <w:prompt>Find the GCF and LCM of 22 and 50.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 3 | LCM 345">
+        <w:prompt>Find the GCF and LCM of 69 and 15.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 3384">
+        <w:prompt>Find the GCF and LCM of 72 and 47.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="GCF 9 | LCM 567">
+        <w:prompt>Find the GCF and LCM of 63 and 81.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 1 | LCM 1581">
+        <w:prompt>Find the GCF and LCM of 51 and 31.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 7 | LCM 441">
+        <w:prompt>Find the GCF and LCM of 63 and 49.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="GCF 1 | LCM 1932">
+        <w:prompt>Find the GCF and LCM of 28 and 69.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 1 | LCM 2709">
+        <w:prompt>Find the GCF and LCM of 63 and 43.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 3 | LCM 1518">
+        <w:prompt>Find the GCF and LCM of 69 and 66.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="GCF 3 | LCM 1311">
+        <w:prompt>Find the GCF and LCM of 57 and 69.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 2 | LCM 608">
+        <w:prompt>Find the GCF and LCM of 32 and 38.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 2656">
+        <w:prompt>Find the GCF and LCM of 32 and 83.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="GCF 1 | LCM 3854">
+        <w:prompt>Find the GCF and LCM of 47 and 82.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 1 | LCM 1140">
+        <w:prompt>Find the GCF and LCM of 57 and 20.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 2 | LCM 176">
+        <w:prompt>Find the GCF and LCM of 22 and 16.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="GCF 9 | LCM 567">
+        <w:prompt>Find the GCF and LCM of 63 and 81.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 1 | LCM 741">
+        <w:prompt>Find the GCF and LCM of 19 and 39.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 414">
+        <w:prompt>Find the GCF and LCM of 18 and 23.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="GCF 1 | LCM 854">
+        <w:prompt>Find the GCF and LCM of 14 and 61.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 1 | LCM 2805">
+        <w:prompt>Find the GCF and LCM of 51 and 55.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 3770">
+        <w:prompt>Find the GCF and LCM of 65 and 58.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="GCF 9 | LCM 315">
+        <w:prompt>Find the GCF and LCM of 63 and 45.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 3 | LCM 1008">
+        <w:prompt>Find the GCF and LCM of 48 and 63.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 2967">
+        <w:prompt>Find the GCF and LCM of 43 and 69.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="GCF 12 | LCM 144">
+        <w:prompt>Find the GCF and LCM of 36 and 48.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 3 | LCM 816">
+        <w:prompt>Find the GCF and LCM of 51 and 48.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 1950">
+        <w:prompt>Find the GCF and LCM of 26 and 75.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="GCF 3 | LCM 969">
+        <w:prompt>Find the GCF and LCM of 51 and 57.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 1 | LCM 3465">
+        <w:prompt>Find the GCF and LCM of 63 and 55.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 2 | LCM 832">
+        <w:prompt>Find the GCF and LCM of 64 and 26.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="GCF 1 | LCM 1081">
+        <w:prompt>Find the GCF and LCM of 23 and 47.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 2 | LCM 440">
+        <w:prompt>Find the GCF and LCM of 40 and 22.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 4160">
+        <w:prompt>Find the GCF and LCM of 64 and 65.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="GCF 1 | LCM 931">
+        <w:prompt>Find the GCF and LCM of 49 and 19.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="GCF 5 | LCM 175">
+        <w:prompt>Find the GCF and LCM of 25 and 35.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="GCF 1 | LCM 860">
+        <w:prompt>Find the GCF and LCM of 43 and 20.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

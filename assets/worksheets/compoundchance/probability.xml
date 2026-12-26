@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="probability">
+  <w:title>Determining Compound Probability</w:title>
+  <w:gate competency="compoundchance" level="probability" after="trees" />
+  <s:student book="21754729" page="164" />
+  <w:work kind="native">
+    <w:objective>A fair coin and a die are used. Find P(heads and rolling 6). 1/12.</w:objective>
+    <w:probe>Does the first event change the next set of choices?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="64/256. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 8 red, 8 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="44/225. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 4 red, 11 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6/25. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 2 red, 3 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55/256. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 5 red, 11 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30/121. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 5 red, 6 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="66/289. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 11 red, 6 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="33/196. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 11 red, 3 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28/121. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 7 red, 4 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35/144. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 5 red, 7 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="99/400. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 9 red, 11 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22/169. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 11 red, 2 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="1/12. | Multiplies independent probabilities. | Uses 1/2 and 1/6.">
+        <w:prompt>A fair coin and a die are used. Find P(heads and rolling 4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90/361. | Uses replacement probabilities. | Multiplies stages.">
+        <w:prompt>A bag has 9 red, 10 blue. With replacement, find P(red then blue).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Two independent 1/2 events. | Multiplies probabilities.">
+        <w:prompt>A fair coin is tossed twice. Find P(two tails).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

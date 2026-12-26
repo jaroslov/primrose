@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="applications">
+  <w:title>Solving Work, Mixture, Distance, and Cost Problems</w:title>
+  <w:gate competency="rationalfunctions" level="applications" after="equations" />
+  <s:student book="21968586" page="156" />
+  <w:work kind="native">
+    <w:objective>Two workers take 3 and 8 hours alone. How long together? 24/11 hours</w:objective>
+    <w:probe>Record excluded inputs before simplifying.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="6/5 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 2 and 3 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 15% and 47% juice to make 20 L at 31%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1911/44 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 117 miles each way at 39 mph out and 49 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="30/13 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 3 and 10 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 14% and 37% juice to make 4 L at 25.5%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1656/41 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 108 miles each way at 36 mph out and 46 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="63/16 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 7 and 9 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 15% and 36% juice to make 22 L at 25.5%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3819/62 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 285 miles each way at 57 mph out and 67 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="12/7 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 4 and 3 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 13% and 50% juice to make 10 L at 31.5%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3944/63 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 116 miles each way at 58 mph out and 68 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="8/5 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 2 and 8 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 7% and 47% juice to make 12 L at 27%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3111/56 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 204 miles each way at 51 mph out and 61 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="44/15 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 4 and 11 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 7% and 50% juice to make 12 L at 28.5%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1419/38 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 99 miles each way at 33 mph out and 43 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="33/14 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 3 and 11 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 15% and 48% juice to make 24 L at 31.5%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2279/48 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 258 miles each way at 43 mph out and 53 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="12/7 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 3 and 4 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 6% and 35% juice to make 18 L at 20.5%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="240/7 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 90 miles each way at 30 mph out and 40 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="4 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 8 and 8 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 9% and 39% juice to make 20 L at 24%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2784/53 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 192 miles each way at 48 mph out and 58 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="35/12 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 5 and 7 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 9% and 47% juice to make 6 L at 28%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="840/13 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 180 miles each way at 60 mph out and 70 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="2 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 4 and 4 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 11% and 47% juice to make 18 L at 29%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="315/8 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 175 miles each way at 35 mph out and 45 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="12/5 hours | add work rates 1/a+1/b | invert combined rate">
+        <w:prompt>Two workers take 3 and 12 hours alone. How long together?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 L each | balance the juice content | check the combined volume">
+        <w:prompt>Mix 14% and 35% juice to make 8 L at 24.5%. How much of each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1911/44 mph | add both travel times | divide total distance by total time">
+        <w:prompt>Drive 156 miles each way at 39 mph out and 49 mph back. Find average speed.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

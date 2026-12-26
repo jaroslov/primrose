@@ -1,0 +1,326 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="transversal">
+  <w:title>Parallel lines and transversals</w:title>
+  <w:gate competency="anglefacts" level="transversal" after="triangles" />
+  <s:student book="21754884" page="224" exercise="242" />
+  <w:work kind="placeholder">
+    <w:objective>Classify angle pairs by position relative to the transversal and the two lines.</w:objective>
+    <w:probe>Draw two parallel lines and a crossing line. Label the angles from one known measure.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write 1–2</w:item>
+    <w:item id="2" answer="Classify angle pairs by position relative to the transversal and the two lines.">Write 3–4</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">Write 5</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="60°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=60°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="120°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=60°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="115°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=115°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="40°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=40°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="140°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=40°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="100°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=100°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="29°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=29°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="151°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=29°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="140°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=140°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="45°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=45°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="135°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=45°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="100°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=100°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="45°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=45°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="135°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=45°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="125°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=125°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="75°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=75°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="105°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=75°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="130°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=130°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="75°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=75°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="105°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=75°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="145°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=145°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="55°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=55°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="125°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=55°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="140°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=140°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="45°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=45°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="135°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=45°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="120°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=120°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="65°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=65°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="115°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=65°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="100°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=100°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="75°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=75°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="105°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=75°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="151°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=151°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="65°; vertical angles. | Identifies vertical pair. | Keeps equal measure.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=65°, find ∠3.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="115°; supplementary to ∠5=∠1. | Uses corresponding angles. | Uses a linear pair.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠1=65°, find ∠6.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="105°. | Identifies alternate interior pair. | Equal angles for parallel lines.">
+        <w:prompt>Parallel lines: top NE,SE,SW,NW are 1–4; bottom same are 5–8. If ∠2=105°, find alternate interior ∠8.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="Not to scale">
+          <g:segment id="0" x1="-5" y1="1" x2="5" y2="1" />
+          <g:segment id="1" x1="-5" y1="-1" x2="5" y2="-1" />
+          <g:segment id="2" x1="-5" y1="-5" x2="5" y2="5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

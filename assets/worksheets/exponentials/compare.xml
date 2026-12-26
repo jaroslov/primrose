@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="compare">
+  <w:title>Comparing Linear and Exponential Functions</w:title>
+  <w:gate competency="exponentials" level="compare" entry="yes" />
+  <s:student book="21968586" page="356" />
+  <w:work kind="native">
+    <w:objective>At x=6, compare linear y=1x and exponential y=2·3^x. linear 6; exponential 1458</w:objective>
+    <w:probe>Identify the base and the quantities that change by a constant factor.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="linear 7; exponential 640 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=1x and exponential y=5·2^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 8; exponential 64 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=2x and exponential y=4·2^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 14; exponential 768 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=2x and exponential y=6·2^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="linear 8; exponential 1024 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=2x and exponential y=4·4^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 18; exponential 256 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=6, compare linear y=3x and exponential y=4·2^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 9; exponential 512 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=3, compare linear y=3x and exponential y=8·4^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="linear 20; exponential 1792 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=5x and exponential y=7·4^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 12; exponential 16 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=3, compare linear y=4x and exponential y=2·2^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 20; exponential 729 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=5, compare linear y=4x and exponential y=3·3^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="linear 10; exponential 64 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=5, compare linear y=2x and exponential y=2·2^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 16; exponential 80 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=4x and exponential y=5·2^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 12; exponential 512 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=3, compare linear y=4x and exponential y=8·4^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="linear 21; exponential 1024 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=3x and exponential y=8·2^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 15; exponential 189 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=3, compare linear y=5x and exponential y=7·3^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 7; exponential 13122 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=1x and exponential y=6·3^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="linear 8; exponential 567 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=2x and exponential y=7·3^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 5; exponential 1944 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=5, compare linear y=1x and exponential y=8·3^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 14; exponential 131072 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=2x and exponential y=8·4^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="linear 12; exponential 32 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=3, compare linear y=4x and exponential y=4·2^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 9; exponential 48 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=3, compare linear y=3x and exponential y=6·2^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 10; exponential 64 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=5, compare linear y=2x and exponential y=2·2^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="linear 8; exponential 405 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=2x and exponential y=5·3^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 7; exponential 10935 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=1x and exponential y=5·3^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 21; exponential 1024 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=3x and exponential y=8·2^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="linear 15; exponential 486 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=5, compare linear y=3x and exponential y=2·3^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 16; exponential 1792 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=4x and exponential y=7·4^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 18; exponential 16384 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=6, compare linear y=3x and exponential y=4·4^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="linear 18; exponential 24576 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=6, compare linear y=3x and exponential y=6·4^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 6; exponential 2916 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=6, compare linear y=1x and exponential y=4·3^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 24; exponential 28672 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=6, compare linear y=4x and exponential y=7·4^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="linear 35; exponential 1024 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=5x and exponential y=8·2^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 20; exponential 162 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=4, compare linear y=5x and exponential y=2·3^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 28; exponential 768 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=4x and exponential y=6·2^x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="linear 21; exponential 81920 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=7, compare linear y=3x and exponential y=5·4^x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="linear 25; exponential 2048 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=5, compare linear y=5x and exponential y=2·4^x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="linear 5; exponential 729 | substitute x in both models | compare the resulting outputs">
+        <w:prompt>At x=5, compare linear y=1x and exponential y=3·3^x.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

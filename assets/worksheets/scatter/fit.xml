@@ -1,0 +1,254 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="fit">
+  <w:title>Draw trend lines</w:title>
+  <w:gate competency="scatter" level="fit" after="patterns" />
+  <s:student book="21754882" page="66" exercise="80" />
+  <w:work kind="placeholder">
+    <w:objective>Estimate slope and intercept for a line through the middle of the data. Allow reasonable variation.</w:objective>
+    <w:probe>Sketch a scatterplot of study time and quiz scores. What would a point far from the trend mean?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Estimate slope and intercept for a line through the middle of the data. Allow reasonable variation.">1a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y≈-2x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,4 -1,1 0,0 1,-2 2,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈1x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-1 -1,-1 0,1 1,1 2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-2x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,5 -1,4 0,1 1,-2 2,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y≈-1x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,1 -1,-1 0,-1 1,-3 2,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈2x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-4 -1,-1 0,0 1,2 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-1x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,1 -1,0 0,-1 1,-3 2,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y≈1x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-1 -1,1 0,1 1,2 2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-2 -1,0 0,0 1,1 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-1x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3 -1,3 0,1 1,0 2,-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y≈1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-2 -1,0 0,0 1,1 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈-1x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,1 -1,-1 0,-1 1,-2 2,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,2 -1,0 0,0 1,-2 2,-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y≈1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-2 -1,-2 0,0 1,0 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈2x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-5 -1,-4 0,-1 1,2 2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-1x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,1 -1,-1 0,-1 1,-1 2,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y≈-1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,2 -1,2 0,0 1,-2 2,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈-2x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3 -1,1 0,-1 1,-4 2,-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-1x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,1 -1,-1 0,-1 1,-2 2,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y≈2x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-3 -1,-2 0,1 1,3 2,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈-2x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,5 -1,4 0,1 1,0 2,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈2x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-3 -1,-1 0,1 1,3 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y≈1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-2 -1,-1 0,0 1,1 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-2 -1,0 0,0 1,0 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈1x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-3 -1,-1 0,-1 1,0 2,1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y≈-2x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3 -1,0 0,-1 1,-3 2,-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈2x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-3 -1,0 0,1 1,3 2,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-2x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3 -1,2 0,-1 1,-4 2,-5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y≈-1x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3 -1,1 0,1 1,-1 2,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈2x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-5 -1,-3 0,-1 1,2 2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-2x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,5 -1,2 0,1 1,-2 2,-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y≈-2x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,4 -1,3 0,0 1,-3 2,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-2 -1,0 0,0 1,2 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-1x+1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,3 -1,2 0,1 1,0 2,-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y≈1x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-3 -1,-2 0,-1 1,-1 2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="y≈2x+-1; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,-5 -1,-3 0,-1 1,0 2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="y≈-1x+0; line runs through middle with correct direction and scale.">
+        <w:prompt>Draw a reasonable trend line through these points.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:points id="0" points="-2,2 -1,1 0,0 1,-2 2,-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

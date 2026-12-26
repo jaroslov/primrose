@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="models">
+  <w:title>Probability Models</w:title>
+  <w:gate competency="chance" level="models" after="events" />
+  <s:student book="21754729" page="64" />
+  <w:work kind="native">
+    <w:objective>A model has 10 favorable of 15 equally likely outcomes. Find probability. 10/15.</w:objective>
+    <w:probe>List possible outcomes and identify the favorable ones.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="7/14. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 7 favorable of 14 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/14. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 7 red, 7 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="3/13. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 3 favorable of 13 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/13. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 3 red, 10 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1/3. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 1 favorable of 3 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/3. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 1 red, 2 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="4/14. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 4 favorable of 14 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/14. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 4 red, 10 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="4/9. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 4 favorable of 9 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/9. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 4 red, 5 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="10/15. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 10 favorable of 15 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/15. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 10 red, 5 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="10/12. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 10 favorable of 12 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/12. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 10 red, 2 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="6/9. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 6 favorable of 9 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/9. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 6 red, 3 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="4/10. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 4 favorable of 10 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6/10. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 4 red, 6 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="8/18. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 8 favorable of 18 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/18. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 8 red, 10 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="10/11. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 10 favorable of 11 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/11. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 10 red, 1 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="8/17. | Counts favorable outcomes. | Uses total outcomes.">
+        <w:prompt>A model has 8 favorable of 17 equally likely outcomes. Find probability.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/6. | Lists favorable faces. | Divides by six.">
+        <w:prompt>A die is rolled. Find P(rolling greater than 4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9/17. | Uses complement outcomes. | Uses total count.">
+        <w:prompt>A bag has 8 red, 9 blue. Find P(not red).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,158 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="arithmetic">
+  <w:title>Sequences as linear functions</w:title>
+  <w:gate competency="linear" level="arithmetic" after="correlation" />
+  <s:student book="21754941" page="224" exercise="240" />
+  <w:work kind="placeholder">
+    <w:objective>Rewrite a first-term formula in slope-intercept form and locate its discrete points.</w:objective>
+    <w:probe>Compare a fixed fare plus a per-mile fee with a fare charged entirely per mile.</w:probe>
+    <w:item id="1" answer="Relate the common difference to a one-step change in output.">Write</w:item>
+    <w:item id="2" answer="Check distribution and simplification to 5n − 7.">1a</w:item>
+    <w:item id="3" answer="Verify the line and the five marked points beginning at n = 1.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Each step in n changes a_n by 2. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=1+2(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=2n-1. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=1+2(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, 1], [2, 3], [3, 5], [4, 7]]; f(n)=2n-1. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=1+2(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Each step in n changes a_n by -2. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=-1+-2(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=-2n+1. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=-1+-2(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, -1], [2, -3], [3, -5], [4, -7]]; f(n)=-2n+1. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=-1+-2(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Each step in n changes a_n by -2. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=-2+-2(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=-2n+0. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=-2+-2(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, -2], [2, -4], [3, -6], [4, -8]]; f(n)=-2n+0. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=-2+-2(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Each step in n changes a_n by -1. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=-1+-1(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=−n+0. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=-1+-1(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, -1], [2, -2], [3, -3], [4, -4]]; f(n)=−n+0. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=-1+-1(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Each step in n changes a_n by 1. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=-1+1(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=n-2. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=-1+1(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, -1], [2, 0], [3, 1], [4, 2]]; f(n)=n-2. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=-1+1(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Each step in n changes a_n by 1. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=2+1(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=n+1. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=2+1(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, 2], [2, 3], [3, 4], [4, 5]]; f(n)=n+1. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=2+1(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Each step in n changes a_n by -2. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=2+-2(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=-2n+4. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=2+-2(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, 2], [2, 0], [3, -2], [4, -4]]; f(n)=-2n+4. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=2+-2(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Each step in n changes a_n by -1. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=0+-1(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=−n+1. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=0+-1(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, 0], [2, -1], [3, -2], [4, -3]]; f(n)=−n+1. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=0+-1(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Each step in n changes a_n by 1. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=1+1(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=n+0. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=1+1(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, 1], [2, 2], [3, 3], [4, 4]]; f(n)=n+0. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=1+1(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="13">
+      <w:item id="1" answer="Each step in n changes a_n by 1. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=0+1(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=n-1. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=0+1(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, 0], [2, 1], [3, 2], [4, 3]]; f(n)=n-1. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=0+1(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="14">
+      <w:item id="1" answer="Each step in n changes a_n by -1. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=-2+-1(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=−n-1. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=-2+-1(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, -2], [2, -3], [3, -4], [4, -5]]; f(n)=−n-1. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=-2+-1(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="16">
+      <w:item id="1" answer="Each step in n changes a_n by 2. | Names the common difference as slope. | Connects one input step to the signed output change.">
+        <w:prompt>For a_n=0+2(n−1), what does the common difference mean?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="f(n)=2n-2. | Distributes the common difference. | Combines constants with correct signs.">
+        <w:prompt>Rewrite a_n=0+2(n−1) as f(n)=mn+b.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[[1, 0], [2, 2], [3, 4], [4, 6]]; f(n)=2n-2. | Four points correct. | Integer n only.">
+        <w:prompt>Graph the first four terms of a_n=0+2(n−1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="sequence" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,326 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sorting">
+  <w:title>Sort graphs by their features</w:title>
+  <w:gate competency="functions" level="sorting" after="quantities" />
+  <s:student book="21754941" page="64" exercise="78" />
+  <w:work kind="placeholder">
+    <w:objective>Reflect a graph across a candidate axis to test symmetry. Count quadrants using points off the axes.</w:objective>
+    <w:probe>Draw the height of water in a glass as you pour, pause and pour again.</w:probe>
+    <w:item id="1" answer="Explain a use of graphs with an example.">Write</w:item>
+    <w:item id="2" answer="Identify all vertical and horizontal symmetries and justify them.">1a,c</w:item>
+    <w:item id="3" answer="Check quadrant coverage, excluding points on axes.">1b,d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Vertical: E: x=2, B: x=2. Horizontal: B: y=2, D: y=1.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:radical id="0" a="2" h="2" k="1" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:ellipse id="0" cx="2" cy="2" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="2" bounds="-2 2 -2 2" label="C">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="A. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:sideways id="0" h="2" k="1" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:quadratic id="0" a="-1" h="2" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="C. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Vertical: E: x=1, B: x=1. Horizontal: B: y=3, A: y=1.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:sideways id="0" h="1" k="1" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:ellipse id="0" cx="1" cy="3" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="2" bounds="-2 2 -2 2" label="C">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="D. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:radical id="0" a="3" h="1" k="1" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:quadratic id="0" a="-1" h="1" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="E, C. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Vertical: D: x=1, E: x=1. Horizontal: E: y=1, B: y=1.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:radical id="0" a="1" h="1" k="1" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:sideways id="0" h="1" k="1" />
+        </g:plane>
+        <g:plane id="2" bounds="-2 2 -2 2" label="C">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="A. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:quadratic id="0" a="-1" h="1" k="1" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:ellipse id="0" cx="1" cy="1" rx="2" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="E, C. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Vertical: E: x=1, D: x=1. Horizontal: D: y=3, C: y=3.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:radical id="0" a="3" h="1" k="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-2 2 -2 2" label="B">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:sideways id="0" h="1" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="A. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:ellipse id="0" cx="1" cy="3" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:quadratic id="0" a="-1" h="1" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="E, B. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Vertical: C: x=1, A: x=1. Horizontal: A: y=2, E: y=1.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:ellipse id="0" cx="1" cy="2" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:radical id="0" a="2" h="1" k="1" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:quadratic id="0" a="-1" h="1" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="B. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-2 2 -2 2" label="D">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:sideways id="0" h="1" k="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="C, A, D. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Vertical: D: x=2, B: x=2. Horizontal: B: y=3, A: y=2.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:sideways id="0" h="2" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:ellipse id="0" cx="2" cy="3" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:radical id="0" a="3" h="2" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="C, B. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:quadratic id="0" a="-1" h="2" k="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-2 2 -2 2" label="E">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="E. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Vertical: B: x=1, D: x=1. Horizontal: D: y=2, E: y=2.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-2 2 -2 2" label="A">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:quadratic id="0" a="-1" h="1" k="2" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:radical id="0" a="2" h="1" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="C. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:ellipse id="0" cx="1" cy="2" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:sideways id="0" h="1" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="B, D, A. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Vertical: D: x=2, C: x=2. Horizontal: C: y=1, E: y=2.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-2 2 -2 2" label="A">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:radical id="0" a="1" h="2" k="2" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:ellipse id="0" cx="2" cy="1" rx="2" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="B. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:quadratic id="0" a="-1" h="2" k="1" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:sideways id="0" h="2" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Vertical: A: x=1, C: x=1. Horizontal: C: y=2, E: y=2.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:quadratic id="0" a="-1" h="1" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-2 2 -2 2" label="B">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:ellipse id="0" cx="1" cy="2" rx="2" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="D. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:radical id="0" a="2" h="1" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:sideways id="0" h="1" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A, C, B. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Vertical: E: x=2, A: x=2. Horizontal: A: y=3, B: y=2.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:ellipse id="0" cx="2" cy="3" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:sideways id="0" h="2" k="2" />
+        </g:plane>
+        <g:plane id="2" bounds="-2 2 -2 2" label="C">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="D, A. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:radical id="0" a="3" h="2" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:quadratic id="0" a="-1" h="2" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="C. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Vertical: B: x=1, D: x=1. Horizontal: D: y=2, A: y=2.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:sideways id="0" h="1" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:quadratic id="0" a="-1" h="1" k="2" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:radical id="0" a="2" h="1" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="C. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="D">
+          <g:ellipse id="0" cx="1" cy="2" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-2 2 -2 2" label="E">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="B, D, E. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Vertical: E: x=2, A: x=2. Horizontal: A: y=3, B: y=2.">
+        <w:prompt>Use graphs A–E below. List the vertical and horizontal symmetry lines by graph letter.</w:prompt>
+        <g:plane id="0" bounds="-7 7 -7 7" label="A">
+          <g:ellipse id="0" cx="2" cy="3" rx="2" ry="3" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="B">
+          <g:sideways id="0" h="2" k="2" />
+        </g:plane>
+        <g:plane id="2" bounds="-7 7 -7 7" label="C">
+          <g:radical id="0" a="3" h="2" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="C, A. Check both coordinate signs for each entire graph.">
+        <w:prompt>Which of A–E enter exactly one quadrant? Explain. Ignore points on axes.</w:prompt>
+        <g:plane id="0" bounds="-2 2 -2 2" label="D">
+          <g:cubic id="0" a="1" b="0" c="-1" d="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-7 7 -7 7" label="E">
+          <g:quadratic id="0" a="-1" h="2" k="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="D. Verify points in each of the four sign combinations.">
+        <w:prompt>Which of A–E enter all four quadrants? Explain using the signs of the coordinates.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

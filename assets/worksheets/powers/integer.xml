@@ -1,0 +1,153 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="integer">
+  <w:title>Integer exponents</w:title>
+  <w:gate competency="powers" level="integer" entry="yes" />
+  <s:student book="21754939" page="40" exercise="64" />
+  <w:remediation id="signs">A copied sign changed or parentheses disappeared.</w:remediation>
+  <w:remediation id="reciprocal">The learner inverted a fraction incorrectly.</w:remediation>
+  <w:work kind="placeholder">
+    <w:item id="1" answer="False with a valid positive counterexample, e.g. 2⁻² = 1/4.">5</w:item>
+    <w:item id="2" answer="Negative result and valid example, e.g. (−2)⁻³ = −1/8.">6</w:item>
+    <w:item id="3" answer="Check a–j independently. Mark exponent rules and simplified results separately.">7</w:item>
+    <w:question>What happens when the exponent drops by one?</w:question>
+    <w:example>Start with 2³ = 8 and 2² = 4. Divide by 2 each time the exponent drops by one. Keep going past zero.</w:example>
+    <w:prompt>2¹ = ____     2⁰ = ____     2⁻¹ = ____     2⁻² = ____</w:prompt>
+    <w:probe>Someone says 2⁻² must be negative. What would you tell them?</w:probe>
+    <w:objective>Connect repeated multiplication and division. Explain why a nonzero base raised to zero gives 1 and why a negative exponent gives a reciprocal. Then apply product, quotient and power-of-a-power rules.</w:objective>
+    <w:diagnostic>Expected values are 2, 1, 1/2 and 1/4. If a learner writes −4, contrast the reciprocal 2⁻² with the negation −(2²). If they write 0 for 2⁰, return to 2² ÷ 2². Treat blanks as unknown.</w:diagnostic>
+    <w:constraints>Use nonzero bases for zero and negative exponents. Check keys with exact fractions. Include a sign or parentheses contrast and a case where adding exponents would be wrong.</w:constraints>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1/3125; negative exponent means reciprocal.">
+        <w:prompt>Simplify 5^-5 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/27; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-3)^-3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5^9; 5 − (−4) = 9.">
+        <w:prompt>Simplify 5^5/5^(−4). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="1/49; negative exponent means reciprocal.">
+        <w:prompt>Simplify 7^-2 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/1024; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-4)^-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7^5; 2 − (−3) = 5.">
+        <w:prompt>Simplify 7^2/7^(−3). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1/15625; negative exponent means reciprocal.">
+        <w:prompt>Simplify 5^-6 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/64; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-4)^-3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5^9; 6 − (−3) = 9.">
+        <w:prompt>Simplify 5^6/5^(−3). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="1/117649; negative exponent means reciprocal.">
+        <w:prompt>Simplify 7^-6 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/64; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-4)^-3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7^8; 6 − (−2) = 8.">
+        <w:prompt>Simplify 7^6/7^(−2). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="1/64; negative exponent means reciprocal.">
+        <w:prompt>Simplify 2^-6 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/27; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-3)^-3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2^10; 6 − (−4) = 10.">
+        <w:prompt>Simplify 2^6/2^(−4). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="1/3125; negative exponent means reciprocal.">
+        <w:prompt>Simplify 5^-5 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/27; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-3)^-3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5^8; 5 − (−3) = 8.">
+        <w:prompt>Simplify 5^5/5^(−3). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="1/3125; negative exponent means reciprocal.">
+        <w:prompt>Simplify 5^-5 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/243; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-3)^-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5^6; 5 − (−1) = 6.">
+        <w:prompt>Simplify 5^5/5^(−1). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/117649; negative exponent means reciprocal.">
+        <w:prompt>Simplify 7^-6 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/32; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-2)^-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7^9; 6 − (−3) = 9.">
+        <w:prompt>Simplify 7^6/7^(−3). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="1/4; negative exponent means reciprocal.">
+        <w:prompt>Simplify 2^-2 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/32; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-2)^-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2^3; 2 − (−1) = 3.">
+        <w:prompt>Simplify 2^2/2^(−1). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="1/3125; negative exponent means reciprocal.">
+        <w:prompt>Simplify 5^-5 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/243; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-3)^-5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5^9; 5 − (−4) = 9.">
+        <w:prompt>Simplify 5^5/5^(−4). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="1/32; negative exponent means reciprocal.">
+        <w:prompt>Simplify 2^-5 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/64; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-4)^-3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2^7; 5 − (−2) = 7.">
+        <w:prompt>Simplify 2^5/2^(−2). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="1/49; negative exponent means reciprocal.">
+        <w:prompt>Simplify 7^-2 using a positive exponent.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1/27; odd power keeps negative sign, then invert.">
+        <w:prompt>Evaluate (-3)^-3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7^6; 2 − (−4) = 6.">
+        <w:prompt>Simplify 7^2/7^(−4). Write the exponent subtraction.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

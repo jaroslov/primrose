@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="applications">
+  <w:title>Using Triangle Congruence to Solve Problems</w:title>
+  <w:gate competency="congruence" level="applications" after="theorems" />
+  <s:student book="21970038" page="404" exercise="414" />
+  <w:work kind="placeholder">
+    <w:objective>Match corresponding sides and angles in vertex order.</w:objective>
+    <w:probe>Explain your approach to using triangle congruence to solve problems.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c–d</w:item>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="constraints">
+  <w:title>Combine constraints</w:title>
+  <w:gate competency="systems" level="constraints" after="halfplanes" />
+  <s:student book="21754941" page="512" exercise="524" />
+  <w:work kind="placeholder">
+    <w:objective>Translate limits on area and cost into simultaneous inequalities and test a proposed solution.</w:objective>
+    <w:probe>Compare two mobile plans with different starting fees and rates. When do they cost the same?</w:probe>
+    <w:item id="1" answer="Explain why the overlap contains the solutions.">Write</w:item>
+    <w:item id="2" answer="Check area, cost, units and nonnegative quantities.">1a</w:item>
+    <w:item id="3" answer="Test both constraints and justify the feasibility decision.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x+y&lt;=1200; 4x+8y&lt;=8000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1200 ft², $4/$8 per ft², budget $8000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 800, cost $5600.">
+        <w:prompt>Test (200,600) ft² against area 1200 and $8000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 1200, cost $7200.">
+        <w:prompt>At most 1200 ft² and $8000: test (600,600) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x+y&lt;=1200; 4x+8y&lt;=12000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1200 ft², $4/$8 per ft², budget $12000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 800, cost $4800.">
+        <w:prompt>Test (400,400) ft² against area 1200 and $12000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 1200, cost $7200.">
+        <w:prompt>At most 1200 ft² and $12000: test (600,600) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x+y&lt;=2000; 4x+8y&lt;=12000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 2000 ft², $4/$8 per ft², budget $12000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 1100, cost $7600.">
+        <w:prompt>Test (300,800) ft² against area 2000 and $12000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 2000, cost $12000.">
+        <w:prompt>At most 2000 ft² and $12000: test (1000,1000) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x+y&lt;=1000; 4x+8y&lt;=6000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1000 ft², $4/$8 per ft², budget $6000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Not feasible; area 1200, cost $8800.">
+        <w:prompt>Test (200,1000) ft² against area 1000 and $6000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 1000, cost $6000.">
+        <w:prompt>At most 1000 ft² and $6000: test (500,500) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x+y&lt;=1200; 4x+8y&lt;=6000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1200 ft², $4/$8 per ft², budget $6000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Not feasible; area 1000, cost $7200.">
+        <w:prompt>Test (200,800) ft² against area 1200 and $6000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Not feasible; area 1200, cost $7200.">
+        <w:prompt>At most 1200 ft² and $6000: test (600,600) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="x+y&lt;=2000; 4x+8y&lt;=10000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 2000 ft², $4/$8 per ft², budget $10000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 600, cost $4000.">
+        <w:prompt>Test (200,400) ft² against area 2000 and $10000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Not feasible; area 2000, cost $12000.">
+        <w:prompt>At most 2000 ft² and $10000: test (1000,1000) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="x+y&lt;=2000; 4x+8y&lt;=12000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 2000 ft², $4/$8 per ft², budget $12000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 900, cost $5200.">
+        <w:prompt>Test (500,400) ft² against area 2000 and $12000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 2000, cost $12000.">
+        <w:prompt>At most 2000 ft² and $12000: test (1000,1000) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="8">
+      <w:item id="1" answer="x+y&lt;=1000; 4x+8y&lt;=6000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1000 ft², $4/$8 per ft², budget $6000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 900, cost $6000.">
+        <w:prompt>Test (300,600) ft² against area 1000 and $6000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 1000, cost $6000.">
+        <w:prompt>At most 1000 ft² and $6000: test (500,500) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="x+y&lt;=2000; 4x+8y&lt;=8000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 2000 ft², $4/$8 per ft², budget $8000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 1100, cost $7600.">
+        <w:prompt>Test (300,800) ft² against area 2000 and $8000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Not feasible; area 2000, cost $12000.">
+        <w:prompt>At most 2000 ft² and $8000: test (1000,1000) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="x+y&lt;=1000; 4x+8y&lt;=12000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1000 ft², $4/$8 per ft², budget $12000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 900, cost $6000.">
+        <w:prompt>Test (300,600) ft² against area 1000 and $12000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 1000, cost $6000.">
+        <w:prompt>At most 1000 ft² and $12000: test (500,500) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="x+y&lt;=1600; 4x+8y&lt;=10000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1600 ft², $4/$8 per ft², budget $10000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 800, cost $5600.">
+        <w:prompt>Test (200,600) ft² against area 1600 and $10000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 1600, cost $9600.">
+        <w:prompt>At most 1600 ft² and $10000: test (800,800) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="x+y&lt;=1200; 4x+8y&lt;=12000; x,y&gt;=0.">
+        <w:prompt>Carpet x and wood y: at most 1200 ft², $4/$8 per ft², budget $12000. Write constraints.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Feasible; area 900, cost $5200.">
+        <w:prompt>Test (500,400) ft² against area 1200 and $12000 budget at $4/$8 per ft².</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Feasible; area 1200, cost $7200.">
+        <w:prompt>At most 1200 ft² and $12000: test (600,600) at $4/$8 per ft².</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

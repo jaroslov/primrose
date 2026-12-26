@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="factor">
+  <w:title>Factoring Polynomials to Identify Zeros</w:title>
+  <w:gate competency="polynomialroots" level="factor" after="operations" />
+  <s:student book="23176983" page="617" />
+  <w:work kind="native">
+    <w:objective>Factor x²+7x+12 and list zeros. (x+3)(x+4); zeros -3,-4.</w:objective>
+    <w:probe>Check a possible zero by substitution.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(x−1)(x−4); zeros 1,4. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²−5x+4 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1,-4. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(1))(x+4). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), -3. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x+3), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(x+3)(x−4); zeros -3,4. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²−1x−12 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-3,-4. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(-3))(x+4). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), -4. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x+4), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(x−2)(x+2); zeros 2,-2. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²−0x−4 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2,2. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(2))(x−2). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), -1. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x+1), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(x−4)(x+3); zeros 4,-3. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²−1x−12 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4,3. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(4))(x−3). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), 5. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x−5), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(x−3)(x−4); zeros 3,4. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²−7x+12 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3,-4. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(3))(x+4). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), 3. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x−3), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(x+4)(x−4); zeros -4,4. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²−0x−16 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-4,-4. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(-4))(x+4). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), 1. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x−1), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(x−1)(x+4); zeros 1,-4. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²+3x−4 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1,4. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(1))(x−4). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), 5. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x−5), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(x+4)(x+3); zeros -4,-3. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²+7x+12 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-4,3. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(-4))(x−3). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), -5. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x+5), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(x+2)(x+1); zeros -2,-1. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²+3x+2 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2,1. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(-2))(x−1). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), 5. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x−5), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(x+2)(x+2); zeros -2,-2. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²+4x+4 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2,2. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(-2))(x−2). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), 5. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x−5), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(x−4)(x+4); zeros 4,-4. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²−0x−16 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4,4. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(4))(x−4). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), 1. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x−1), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(x+1)(x+2); zeros -1,-2. | Factors polynomial. | Identifies zeros.">
+        <w:prompt>Factor x²+3x+2 and list zeros.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1,2. | Sets factors to zero. | Tracks signs.">
+        <w:prompt>A polynomial has factors (x−(-1))(x−2). Give zeros.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 (twice), -5. | Reads each factor. | Counts repeated root.">
+        <w:prompt>If f(x)=(x−2)²(x+5), list zeros with multiplicity.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

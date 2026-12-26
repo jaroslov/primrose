@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="inequalities" version="1" kind="placeholder" level="Grade 8" title="Linear inequalities" tranche="8-m4t1">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Linear inequalities.</c:completion>
+    <c:teacher>Compare the solutions of x &lt; 3 and −x &gt; −3 with a number line.</c:teacher>
+    <c:parent>Linear inequalities</c:parent>
+    <c:goal>Explore linear inequalities.</c:goal>
+    <c:activity>Compare the solutions of x &lt; 3 and −x &gt; −3 with a number line.</c:activity>
+    <c:hint>Collect variable terms on one side. Reverse the inequality when dividing by a negative number.</c:hint>
+  </c:guidance>
+</c:curriculum>

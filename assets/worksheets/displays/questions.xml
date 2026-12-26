@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="questions">
+  <w:title>Understanding the Statistical Process</w:title>
+  <w:gate competency="displays" level="questions" entry="yes" />
+  <s:student book="21754626" page="454" />
+  <w:work kind="native">
+    <w:objective>A class of 40 students studies reading times. Write a statistical question about them. Example: How many minutes did each student read yesterday?</w:objective>
+    <w:probe>How does each data value appear in the display?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 49 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 49 students, why avoid asking only 4 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 9 of the 49 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 26 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 26 students, why avoid asking only 5 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 6 of the 26 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 49 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 49 students, why avoid asking only 1 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 6 of the 49 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 29 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 29 students, why avoid asking only 5 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 7 of the 29 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 29 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 29 students, why avoid asking only 3 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 4 of the 29 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 41 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 41 students, why avoid asking only 3 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 8 of the 41 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 47 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 47 students, why avoid asking only 5 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 6 of the 47 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 32 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 32 students, why avoid asking only 2 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 6 of the 32 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 29 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 29 students, why avoid asking only 3 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 7 of the 29 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 36 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 36 students, why avoid asking only 5 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 8 of the 36 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 40 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 40 students, why avoid asking only 1 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 5 of the 40 students.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Example: How many minutes did each student read yesterday? | Expect varied numerical responses.">
+        <w:prompt>A class of 36 students studies reading times. Write a statistical question about them.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Club members may read more. | Explain selection bias.">
+        <w:prompt>To estimate reading time for all 36 students, why avoid asking only 5 book club members?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Draw different names from a complete roster at random. | Each student has an equal chance.">
+        <w:prompt>Describe how to randomly select 9 of the 36 students.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

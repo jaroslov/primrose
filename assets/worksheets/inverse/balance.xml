@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="balance">
+  <w:title>Reasoning with Equal Expressions</w:title>
+  <w:gate competency="inverse" level="balance" entry="yes" />
+  <s:student book="21754626" page="138" />
+  <w:work kind="native">
+    <w:objective>Complete an equal-expression statement: 7(x+4) = ? 7x+28</w:objective>
+    <w:probe>What operation preserves the relationship?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="5x+15 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 5(x+3) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3x+27 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 3(x+9) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6x+24 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 6(x+4) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="7x+56 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 7(x+8) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8x+16 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 8(x+2) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4x+16 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 4(x+4) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="4x+36 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 4(x+9) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5x+40 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 5(x+8) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8x+32 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 8(x+4) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="5x+15 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 5(x+3) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+18 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 9(x+2) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+35 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 7(x+5) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="9x+36 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 9(x+4) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4x+20 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 4(x+5) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+21 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 7(x+3) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="9x+45 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 9(x+5) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6x+30 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 6(x+5) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3x+27 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 3(x+9) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="3x+21 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 3(x+7) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7x+21 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 7(x+3) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+28 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 7(x+4) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2x+16 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 2(x+8) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3x+9 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 3(x+3) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4x+32 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 4(x+8) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2x+10 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 2(x+5) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3x+24 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 3(x+8) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4x+20 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 4(x+5) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="4x+36 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 4(x+9) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2x+6 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 2(x+3) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8x+64 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 8(x+8) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="5x+25 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 5(x+5) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6x+42 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 6(x+7) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6x+24 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 6(x+4) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="2x+8 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 2(x+4) = ?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7x+28 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 7(x+4) = ?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5x+20 | distribute to both terms">
+        <w:prompt>Complete an equal-expression statement: 5(x+4) = ?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

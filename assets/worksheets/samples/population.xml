@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="population">
+  <w:title>Samples and populations</w:title>
+  <w:gate competency="samples" level="population" after="random" />
+  <s:student book="21754882" page="174" exercise="192" />
+  <w:work kind="placeholder">
+    <w:objective>Explain when a representative subset can stand in for a large population.</w:objective>
+    <w:probe>Compare the average and spread of two small sets of travel times.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write and 1</w:item>
+    <w:item id="2" answer="Explain when a representative subset can stand in for a large population.">2a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="about 288; sample proportion is 24/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 24 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 780; sample proportion is 26/40, applied to population.">
+        <w:prompt>A random sample of 40 voters has 26 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 667; sample proportion is 50/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 50 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="about 500; sample proportion is 25/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 25 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 120; sample proportion is 12/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 12 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 960; sample proportion is 48/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 48 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="about 381; sample proportion is 61/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 61 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 350; sample proportion is 56/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 56 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 275; sample proportion is 33/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 33 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="about 460; sample proportion is 23/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 23 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 275; sample proportion is 55/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 55 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 285; sample proportion is 19/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 19 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="about 142; sample proportion is 17/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 17 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 700; sample proportion is 70/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 70 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 225; sample proportion is 18/40, applied to population.">
+        <w:prompt>A random sample of 40 voters has 18 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="about 640; sample proportion is 48/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 48 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 496; sample proportion is 62/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 62 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 350; sample proportion is 28/40, applied to population.">
+        <w:prompt>A random sample of 40 voters has 28 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="about 870; sample proportion is 29/40, applied to population.">
+        <w:prompt>A random sample of 40 voters has 29 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 756; sample proportion is 63/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 63 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 400; sample proportion is 40/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 40 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="about 590; sample proportion is 59/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 59 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 375; sample proportion is 60/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 60 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 300; sample proportion is 10/40, applied to population.">
+        <w:prompt>A random sample of 40 voters has 10 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="about 1020; sample proportion is 85/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 85 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 352; sample proportion is 44/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 44 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 175; sample proportion is 14/40, applied to population.">
+        <w:prompt>A random sample of 40 voters has 14 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="about 212; sample proportion is 34/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 34 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 75; sample proportion is 12/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 12 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 120; sample proportion is 10/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 10 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="about 480; sample proportion is 36/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 36 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 132; sample proportion is 11/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 11 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 700; sample proportion is 70/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 70 supporting a measure. Estimate support among 800.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="about 315; sample proportion is 21/80, applied to population.">
+        <w:prompt>A random sample of 80 voters has 21 supporting a measure. Estimate support among 1200.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="about 392; sample proportion is 47/60, applied to population.">
+        <w:prompt>A random sample of 60 voters has 47 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="about 135; sample proportion is 27/100, applied to population.">
+        <w:prompt>A random sample of 100 voters has 27 supporting a measure. Estimate support among 500.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

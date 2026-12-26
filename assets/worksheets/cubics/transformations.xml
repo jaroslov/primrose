@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="transformations">
+  <w:title>Transformations of Cubic Functions</w:title>
+  <w:gate competency="cubics" level="transformations" after="symmetry" />
+  <s:student book="23176983" page="535" />
+  <w:work kind="native">
+    <w:objective>If f(x)=x³, write g(x)=f(x−(1))+(-5). (x−(1))³+(-5).</w:objective>
+    <w:probe>Compare the values at opposite inputs.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(x−(3))³+(-5). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(3))+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(3))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(3,-5). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(3))³+(-5), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(x−(-3))³+(-1). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(-3))+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(-3))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(-3,-1). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(-3))³+(-1), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(x−(-3))³+(-4). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(-3))+(-4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(-3))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(-3,-4). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(-3))³+(-4), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(x−(-2))³+(1). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(-2))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(-2))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(-2,1). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(-2))³+(1), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(x−(1))³+(-4). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(1))+(-4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(1))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(1,-4). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(1))³+(-4), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(x−(1))³+(1). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(1))+(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(1))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(1,1). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(1))³+(1), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(x−(-3))³+(3). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(-3))+(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(-3))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(-3,3). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(-3))³+(3), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(x−(-2))³+(2). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(-2))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(-2))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(-2,2). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(-2))³+(2), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(x−(2))³+(2). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(2))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(2))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2,2). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(2))³+(2), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(x−(2))³+(-1). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(2))+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(2))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2,-1). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(2))³+(-1), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(x−(-4))³+(2). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(-4))+(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(-4))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(-4,2). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(-4))³+(2), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(x−(4))³+(3). | Shifts input horizontally. | Shifts output vertically.">
+        <w:prompt>If f(x)=x³, write g(x)=f(x−(4))+(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Reflect across x-axis; vertical scale 2. | Reads negative sign. | Reads magnitude 2.">
+        <w:prompt>For y=−2(x−(4))³, name reflection and scale.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(4,3). | Tracks translated origin. | Identifies cubic center.">
+        <w:prompt>For g(x)=(x−(4))³+(3), give inflection point.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

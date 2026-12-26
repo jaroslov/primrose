@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rules">
+  <w:title>Write two sequence rules</w:title>
+  <w:example>Start at 5 and add 3. From term 2, add 3 to the prior term. Term n is 5 + 3(n − 1).</w:example>
+  <w:direction>Write a recursive rule with its first term and an explicit rule. Start at n = 1.</w:direction>
+  <w:parent>Why does the tenth term use nine changes from the first term?</w:parent>
+  <w:rubric>Correct result: {answer}. Award the second mark for reasoning that supports the result.</w:rubric>
+  <s:student lesson="AlgI M1 T2 L3" page="162" url="https://tealearn.instructure.com/files/21754941/download" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <w:gate competency="sequences" level="rules" after="families" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="a(1) = 2, a(n) = a(n−1) + 2, a(n) = 2 + 2(n−1)">Day 1 ends with $2. Save $2 more each day.</w:item>
+      <w:item id="2" answer="a(1) = 4, a(n) = 3a(n−1), a(n) = 4·3^(n−1)">Day 1 has 4 cells. Each day the count triples.</w:item>
+      <w:item id="3" answer="a(1) = 6, a(n) = a(n−1) + 4, a(n) = 6 + 4(n−1)">Day 1 ends with $6. Save $4 more each day.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="a(1) = 3, a(n) = 3a(n−1), a(n) = 3·3^(n−1)">Day 1 has 3 cells. Each day the count triples.</w:item>
+      <w:item id="2" answer="a(1) = 5, a(n) = a(n−1) + 4, a(n) = 5 + 4(n−1)">Day 1 ends with $5. Save $4 more each day.</w:item>
+      <w:item id="3" answer="a(1) = 7, a(n) = 2a(n−1), a(n) = 7·2^(n−1)">Day 1 has 7 cells. Each day the count multiplies by 2.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="a(1) = 4, a(n) = a(n−1) + 4, a(n) = 4 + 4(n−1)">Day 1 ends with $4. Save $4 more each day.</w:item>
+      <w:item id="2" answer="a(1) = 6, a(n) = 2a(n−1), a(n) = 6·2^(n−1)">Day 1 has 6 cells. Each day the count multiplies by 2.</w:item>
+      <w:item id="3" answer="a(1) = 8, a(n) = a(n−1) + 2, a(n) = 8 + 2(n−1)">Day 1 ends with $8. Save $2 more each day.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="a(1) = 5, a(n) = 2a(n−1), a(n) = 5·2^(n−1)">Day 1 has 5 cells. Each day the count multiplies by 2.</w:item>
+      <w:item id="2" answer="a(1) = 7, a(n) = a(n−1) + 2, a(n) = 7 + 2(n−1)">Day 1 ends with $7. Save $2 more each day.</w:item>
+      <w:item id="3" answer="a(1) = 9, a(n) = 4a(n−1), a(n) = 9·4^(n−1)">Day 1 has 9 cells. Each day the count multiplies by 4.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="a(1) = 6, a(n) = a(n−1) + 2, a(n) = 6 + 2(n−1)">Day 1 ends with $6. Save $2 more each day.</w:item>
+      <w:item id="2" answer="a(1) = 8, a(n) = 4a(n−1), a(n) = 8·4^(n−1)">Day 1 has 8 cells. Each day the count multiplies by 4.</w:item>
+      <w:item id="3" answer="a(1) = 10, a(n) = a(n−1) + 4, a(n) = 10 + 4(n−1)">Day 1 ends with $10. Save $4 more each day.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="a(1) = 7, a(n) = 4a(n−1), a(n) = 7·4^(n−1)">Day 1 has 7 cells. Each day the count multiplies by 4.</w:item>
+      <w:item id="2" answer="a(1) = 9, a(n) = a(n−1) + 4, a(n) = 9 + 4(n−1)">Day 1 ends with $9. Save $4 more each day.</w:item>
+      <w:item id="3" answer="a(1) = 11, a(n) = 3a(n−1), a(n) = 11·3^(n−1)">Day 1 has 11 cells. Each day the count triples.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="a(1) = 8, a(n) = a(n−1) + 4, a(n) = 8 + 4(n−1)">Day 1 ends with $8. Save $4 more each day.</w:item>
+      <w:item id="2" answer="a(1) = 10, a(n) = 3a(n−1), a(n) = 10·3^(n−1)">Day 1 has 10 cells. Each day the count triples.</w:item>
+      <w:item id="3" answer="a(1) = 12, a(n) = a(n−1) + 2, a(n) = 12 + 2(n−1)">Day 1 ends with $12. Save $2 more each day.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="a(1) = 9, a(n) = 3a(n−1), a(n) = 9·3^(n−1)">Day 1 has 9 cells. Each day the count triples.</w:item>
+      <w:item id="2" answer="a(1) = 11, a(n) = a(n−1) + 2, a(n) = 11 + 2(n−1)">Day 1 ends with $11. Save $2 more each day.</w:item>
+      <w:item id="3" answer="a(1) = 13, a(n) = 2a(n−1), a(n) = 13·2^(n−1)">Day 1 has 13 cells. Each day the count multiplies by 2.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="a(1) = 10, a(n) = a(n−1) + 2, a(n) = 10 + 2(n−1)">Day 1 ends with $10. Save $2 more each day.</w:item>
+      <w:item id="2" answer="a(1) = 12, a(n) = 2a(n−1), a(n) = 12·2^(n−1)">Day 1 has 12 cells. Each day the count multiplies by 2.</w:item>
+      <w:item id="3" answer="a(1) = 14, a(n) = a(n−1) + 4, a(n) = 14 + 4(n−1)">Day 1 ends with $14. Save $4 more each day.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="a(1) = 11, a(n) = 2a(n−1), a(n) = 11·2^(n−1)">Day 1 has 11 cells. Each day the count multiplies by 2.</w:item>
+      <w:item id="2" answer="a(1) = 13, a(n) = a(n−1) + 4, a(n) = 13 + 4(n−1)">Day 1 ends with $13. Save $4 more each day.</w:item>
+      <w:item id="3" answer="a(1) = 15, a(n) = 4a(n−1), a(n) = 15·4^(n−1)">Day 1 has 15 cells. Each day the count multiplies by 4.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="a(1) = 12, a(n) = a(n−1) + 4, a(n) = 12 + 4(n−1)">Day 1 ends with $12. Save $4 more each day.</w:item>
+      <w:item id="2" answer="a(1) = 14, a(n) = 4a(n−1), a(n) = 14·4^(n−1)">Day 1 has 14 cells. Each day the count multiplies by 4.</w:item>
+      <w:item id="3" answer="a(1) = 16, a(n) = a(n−1) + 2, a(n) = 16 + 2(n−1)">Day 1 ends with $16. Save $2 more each day.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="a(1) = 13, a(n) = 4a(n−1), a(n) = 13·4^(n−1)">Day 1 has 13 cells. Each day the count multiplies by 4.</w:item>
+      <w:item id="2" answer="a(1) = 15, a(n) = a(n−1) + 2, a(n) = 15 + 2(n−1)">Day 1 ends with $15. Save $2 more each day.</w:item>
+      <w:item id="3" answer="a(1) = 17, a(n) = 3a(n−1), a(n) = 17·3^(n−1)">Day 1 has 17 cells. Each day the count triples.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

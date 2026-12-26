@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="systems">
+  <w:title>Solving Systems of Equations</w:title>
+  <w:gate competency="matrices" level="systems" entry="yes" />
+  <s:student book="23176983" page="113" />
+  <w:work kind="native">
+    <w:objective>Solve 1x+12y=-7 and 2x+11y=-1. (x,y)=(5,-1).</w:objective>
+    <w:probe>Check solutions against every original constraint.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(x,y)=(2,2). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 1x+5y=12 and 2x+4y=12.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=1x+5 and y=1x−5. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,5). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=1x+5 and y=−1x+5 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(x,y)=(-3,5). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 2x+5y=19 and 3x+4y=11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=2x+5 and y=2x−5. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,5). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=2x+5 and y=−2x+5 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(x,y)=(-5,-4). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 2x+6y=-34 and 3x+5y=-35.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=2x+6 and y=2x−6. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,6). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=2x+6 and y=−2x+6 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(x,y)=(-2,5). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 9x+3y=-3 and 10x+2y=-10.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=9x+3 and y=9x−3. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,3). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=9x+3 and y=−9x+3 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(x,y)=(-2,-1). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 2x+12y=-16 and 3x+11y=-17.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=2x+12 and y=2x−12. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,12). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=2x+12 and y=−2x+12 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(x,y)=(5,-1). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 12x+6y=54 and 13x+5y=60.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=12x+6 and y=12x−6. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,6). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=12x+6 and y=−12x+6 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(x,y)=(5,-4). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 8x+5y=20 and 9x+4y=29.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=8x+5 and y=8x−5. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,5). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=8x+5 and y=−8x+5 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(x,y)=(1,-3). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 7x+11y=-26 and 8x+10y=-22.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=7x+11 and y=7x−11. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,11). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=7x+11 and y=−7x+11 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(x,y)=(-2,1). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 7x+3y=-11 and 8x+2y=-14.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=7x+3 and y=7x−3. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,3). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=7x+3 and y=−7x+3 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(x,y)=(3,5). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 6x+5y=43 and 7x+4y=41.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=6x+5 and y=6x−5. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,5). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=6x+5 and y=−6x+5 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(x,y)=(5,-5). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 7x+8y=-5 and 8x+7y=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=7x+8 and y=7x−8. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,8). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=7x+8 and y=−7x+8 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(x,y)=(3,4). | Satisfies both equations. | Finds their intersection.">
+        <w:prompt>Solve 8x+8y=56 and 9x+7y=55.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No solution; distinct parallel lines. | Compares slopes. | Compares intercepts.">
+        <w:prompt>A system has lines y=8x+8 and y=8x−8. How many solutions?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(0,8). | Sets expressions equal. | Checks both equations.">
+        <w:prompt>Solve y=8x+8 and y=−8x+8 by substitution.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

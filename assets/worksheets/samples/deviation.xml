@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="deviation">
+  <w:title>Mean absolute deviation</w:title>
+  <w:gate competency="samples" level="deviation" entry="yes" />
+  <s:student book="21754882" page="122" exercise="134" />
+  <w:work kind="placeholder">
+    <w:objective>Distinguish a mean, a distance from the mean and the mean of those distances.</w:objective>
+    <w:probe>Compare the average and spread of two small sets of travel times.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write 1–2</w:item>
+    <w:item id="2" answer="Distinguish a mean, a distance from the mean and the mean of those distances.">Write 3</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">Write 4</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="mean=18; MAD=8/5 from mean absolute distances.">
+        <w:prompt>For data [14, 18, 22, 18, 18], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=11; MAD=2 from mean absolute distances.">
+        <w:prompt>For data [6, 11, 16, 11, 11], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=17; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [15, 17, 19, 17, 17], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="mean=11; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [9, 11, 13, 11, 11], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=17; MAD=6/5 from mean absolute distances.">
+        <w:prompt>For data [14, 17, 20, 17, 17], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=6; MAD=2 from mean absolute distances.">
+        <w:prompt>For data [1, 6, 11, 6, 6], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="mean=14; MAD=8/5 from mean absolute distances.">
+        <w:prompt>For data [10, 14, 18, 14, 14], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=3; MAD=2 from mean absolute distances.">
+        <w:prompt>For data [-2, 3, 8, 3, 3], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=3; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [2, 3, 4, 3, 3], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="mean=3; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [1, 3, 5, 3, 3], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=13; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [11, 13, 15, 13, 13], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=10; MAD=2 from mean absolute distances.">
+        <w:prompt>For data [5, 10, 15, 10, 10], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="mean=3; MAD=6/5 from mean absolute distances.">
+        <w:prompt>For data [0, 3, 6, 3, 3], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=20; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [18, 20, 22, 20, 20], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=14; MAD=2 from mean absolute distances.">
+        <w:prompt>For data [9, 14, 19, 14, 14], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="mean=20; MAD=8/5 from mean absolute distances.">
+        <w:prompt>For data [16, 20, 24, 20, 20], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=4; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [3, 4, 5, 4, 4], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=5; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [4, 5, 6, 5, 5], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="mean=8; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [7, 8, 9, 8, 8], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=9; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [8, 9, 10, 9, 9], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=12; MAD=8/5 from mean absolute distances.">
+        <w:prompt>For data [8, 12, 16, 12, 12], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="mean=6; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [5, 6, 7, 6, 6], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=17; MAD=6/5 from mean absolute distances.">
+        <w:prompt>For data [14, 17, 20, 17, 17], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=8; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [6, 8, 10, 8, 8], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="mean=3; MAD=8/5 from mean absolute distances.">
+        <w:prompt>For data [-1, 3, 7, 3, 3], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=18; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [17, 18, 19, 18, 18], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=17; MAD=2/5 from mean absolute distances.">
+        <w:prompt>For data [16, 17, 18, 17, 17], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="mean=5; MAD=8/5 from mean absolute distances.">
+        <w:prompt>For data [1, 5, 9, 5, 5], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=5; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [3, 5, 7, 5, 5], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=17; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [15, 17, 19, 17, 17], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="mean=4; MAD=2 from mean absolute distances.">
+        <w:prompt>For data [-1, 4, 9, 4, 4], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=19; MAD=8/5 from mean absolute distances.">
+        <w:prompt>For data [15, 19, 23, 19, 19], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=19; MAD=6/5 from mean absolute distances.">
+        <w:prompt>For data [16, 19, 22, 19, 19], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="mean=19; MAD=4/5 from mean absolute distances.">
+        <w:prompt>For data [17, 19, 21, 19, 19], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="mean=10; MAD=6/5 from mean absolute distances.">
+        <w:prompt>For data [7, 10, 13, 10, 10], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="mean=3; MAD=2 from mean absolute distances.">
+        <w:prompt>For data [-2, 3, 8, 3, 3], find mean and mean absolute deviation.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

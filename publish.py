@@ -1,8 +1,15 @@
-"""Validate reviewed XML assets and package the existing browser workbooks."""
+"""Generate the Primrose room map and workbooks from reviewed XML assets."""
 import argparse
+from html import escape
 import json
 from pathlib import Path
 import re
+import warnings
+import subprocess
+
+from graph import compile_graph, read_nodes
+from compiler.embedded import CACHE, filename, source_page
+from string import Template
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
@@ -10,6 +17,32 @@ W = '{urn:primrose:worksheet:1}'
 C = '{urn:primrose:curriculum:1}'
 S = '{urn:primrose:source:1}'
 SECONDARY = Path('curricula/bluebonnet-secondary')
+# Complete topics in teaching order. Individual pilot rooms remain selectable below.
+TRANCHES = (
+    '6-m1t1', '6-m1t2', '6-m1t3', '6-m2t1', '6-m2t2', '6-m2t3', '6-m3t1',
+    '6-m3t2', '6-m4t1', '6-m4t2', '6-m4t3', '6-m4t4', '6-m5t1', '6-m5t2',
+    '7-m1t1', '7-m1t2', '7-m1t3', '7-m2t1', '7-m2t2', '7-m3t1', '7-m3t2',
+    '7-m3t3', '7-m4t1', '7-m4t2', '7-m4t3', '7-m5t1', '7-m5t2',
+    '8-m1t1', '8-m1t2', '8-m1t3', '8-m2t1', '8-m2t2', '8-m3t1', '8-m3t2',
+    '8-m4t1', '8-m4t2', '8-m5t1', '8-m5t2', '8-m5t3', '8-m5t4',
+    'AlgI-m1t1', 'AlgI-m1t2', 'AlgI-m2t1', 'AlgI-m2t2', 'AlgI-m3t1', 'AlgI-m3t2',
+    'AlgI-m4t1', 'AlgI-m4t2', 'AlgI-m5t1', 'AlgI-m5t2', 'AlgI-m5t3',
+    'Geometry-m1t1', 'Geometry-m1t2', 'Geometry-m1t3', 'Geometry-m1t4',
+    'Geometry-m2t1', 'Geometry-m2t2', 'Geometry-m2t3', 'Geometry-m3t1', 'Geometry-m3t2',
+    'Geometry-m4t1', 'Geometry-m4t2', 'Geometry-m5t1', 'Geometry-m5t2',
+    'AlgII-m1t1', 'AlgII-m1t2', 'AlgII-m2t1', 'AlgII-m2t2', 'AlgII-m3t1', 'AlgII-m3t2',
+    'AlgII-m3t3', 'AlgII-m4t1', 'AlgII-m4t2', 'AlgII-m4t3', 'AlgII-m5t1', 'AlgII-m5t2',
+)
+ROOM_ALLOWLIST = {
+    'addition': {'small', 'ten', 'bridge'},
+    'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
+    'equations': {'add', 'multiply', 'twostep', 'balance', 'classify'},
+}
+COURSE_PAGES = {
+    'addition': ('Foundations', 'Addition', 'index.html'),
+    'ratios': ('Grade 6', 'Equivalent ratios', 'ratios.html'),
+    'equations': ('Grades 6–8', 'Equations', 'equations.html'),
+}
 
 
 def require(ok, message):
@@ -61,19 +94,12 @@ def references_in(node, field, rooms):
     return keys
 
 
-def read_course(base, name):
-    course = ET.parse(base/'curricula'/f'{name}.xml').getroot()
-    require(course.tag == C+'curriculum' and course.get('id') == name and course.get('version') == '1',
-            f'Invalid curriculum {name}')
-    folder = base/'worksheets'/name
-    nodes = {}
-    for path in sorted(folder.glob('*.xml')):
-        node = ET.parse(path).getroot()
-        require(node.tag == W+'worksheet' and node.get('id') == path.stem and
-                re.fullmatch('[a-z]+', path.stem), f'Invalid worksheet ID or namespace: {path}')
-        nodes[path.stem] = node
-
+def legacy_routes(course, name, nodes, allowed):
+    # Older editions stored the same edges in both worksheets and the course.
     checks = course.findall(C+'room')
+    if allowed is not None:
+        checks = [room for room in checks if room.attrib['id'] in allowed]
+        require(set(nodes) == allowed, f'{name}: missing allowed worksheets {sorted(allowed - set(nodes))}')
     order = [check.attrib['id'] for check in checks]
     require(len(order) == len(nodes) and set(order) == set(nodes) and order,
             f'{name}: duplicate, missing or unlisted room')
@@ -84,7 +110,7 @@ def read_course(base, name):
     for key, check in zip(order,checks):
         node = nodes[key]
         links = one(node,W+'links')
-        record = dict(title=text(one(node,W+'title')), example=text(one(node,W+'example')))
+        record = {}
         for gate in ('pass','repair'):
             targets = ids(links,gate)
             require(targets == ids(check,gate), f'{name}/{key}: {gate} differs from curriculum')
@@ -97,19 +123,9 @@ def read_course(base, name):
                 require(target in nodes and target != key, f'{name}/{key}: invalid target {target}')
                 incoming[target].add(key)
             record[gate] = targets
-        work = one(node,W+'work')
-        require(work.get('kind') == name, f'{name}/{key}: unsupported work kind')
-        record['parent'] = text(one(node,W+'parent'))
-        surface = work.attrib['surface']
-        require(surface == 'blank' or (name != 'addition' and surface in ('grid','table')),
-                f'{name}/{key}: unsupported answer surface')
-        record['surface'] = surface
-        if surface != 'blank':
-            for field in ('columns','rows'):
-                record[field] = int(work.attrib[field])
-                require(1 <= record[field] <= 24, f'{key}: invalid {field}')
+        if name == 'equations':
+            record['prerequisites'] = references_in(links, 'prerequisites', nodes)
         rooms[key] = record
-
     reachable = set()
     queue = [entry]
     while queue:
@@ -121,22 +137,63 @@ def read_course(base, name):
     for key,node in nodes.items():
         require(incoming[key] == set(ids(one(node,W+'links'),'inputs')),
                 f'{name}/{key}: input declarations do not match incoming links')
-    return course, nodes, rooms
+    return rooms
 
 
-def equations(base):
-    course, nodes, rooms = read_course(base,'equations')
+def read_course(base, name, allowed=None):
+    course = ET.parse(base/'curricula'/f'{name}.xml').getroot()
+    require(course.tag == C+'curriculum' and course.get('id') == name and course.get('version') == '1',
+            f'Invalid curriculum {name}')
+    nodes = read_nodes(base, name, allowed)
+    if any(node.find(W+'gate') is not None for node in nodes.values()):
+        require(not course.findall(C+'room') and 'entry' not in course.attrib,
+                f'{name}: worksheet gates conflict with legacy course routes')
+        graph = compile_graph(name, nodes, base)
+        for message in graph['warnings']:
+            warnings.warn(message, stacklevel=2)
+        course.set('entry', graph['entry'])
+        routes = graph['rooms']
+    else:
+        routes = legacy_routes(course, name, nodes, allowed)
+
+    rooms = {}
+    for key, route in routes.items():
+        node = nodes[key]
+        record = dict(title=text(one(node,W+'title')), example=text(one(node,W+'example')))
+        record['pass'] = route['pass']
+        record['repair'] = route['repair']
+        if route.get('remediation'):
+            record['remediation'] = route['remediation']
+        work = one(node,W+'work')
+        require(work.get('kind') == course.get('kind', name), f'{name}/{key}: unsupported work kind')
+        record['parent'] = text(one(node,W+'parent'))
+        surface = work.attrib['surface']
+        require(surface == 'blank' or (name != 'addition' and surface in ('grid','table')),
+                f'{name}/{key}: unsupported answer surface')
+        record['surface'] = surface
+        if surface != 'blank':
+            for field in ('columns','rows'):
+                record[field] = int(work.attrib[field])
+                require(1 <= record[field] <= 24, f'{key}: invalid {field}')
+        rooms[key] = record
+
+    return course, nodes, rooms, routes
+
+
+def equations(base, allowed=None, name='equations'):
+    course, nodes, rooms, routes = read_course(base,name,allowed)
     require(course.get('entry') == next(iter(rooms)), 'Equation entry must be first')
     for key, room in rooms.items():
         node = nodes[key]
         room['direction'] = text(one(node,W+'direction'))
         room['rubric'] = text(one(node,W+'rubric'))
         require(room['rubric'].count('{answer}') == 1, f'{key}: expected one answer placeholder')
-        room['prerequisites'] = references_in(one(node,W+'links'),'prerequisites',rooms)
+        room['prerequisites'] = routes[key]['prerequisites']
         require(key not in room['prerequisites'], f'{key}: self prerequisite')
         source = one(node,S+'student').attrib
         for attr in ('grade','page','reflection'):
-            room[attr] = int(source[attr])
+            if name == 'equations' or attr == 'page' or attr in source:
+                room[attr] = int(source[attr])
         for attr in ('lesson','url','sha256','license'):
             room[attr] = source[attr]
         require(room['url'].startswith('https://') and room['license'].startswith('https://'),
@@ -147,8 +204,140 @@ def equations(base):
                            for item in series(variant,W+'item','id',1,3)] for variant in variants]
     required = references_in(one(course,C+'mastery'),'required',rooms)
     require(required, 'Missing mastery requirements')
-    return dict(entry=course.attrib['entry'],guidance=guidance(course),required=required,
+    book = dict(entry=course.attrib['entry'],guidance=guidance(course),required=required,
                 version=int(course.attrib['version']),credit=text(one(course,S+'credit')),rooms=rooms)
+
+    if name != 'equations':
+        book.update(id=name, level=course.attrib['level'], title=course.attrib['title'])
+    return book
+
+
+def practice_courses(base):
+    courses = []
+    seen = set()
+    for path in sorted((base/'curricula').glob('*.xml')):
+        if path.stem in COURSE_PAGES:
+            continue
+        course = ET.parse(path).getroot()
+        require(re.fullmatch('[a-z]+', path.stem) and course.get('kind') in ('equations', 'placeholder'),
+                f'Unsupported workbook: {path}')
+        tranche = course.get('tranche')
+        if tranche:
+            require(re.fullmatch(r'[a-zA-Z0-9]+-m[0-9]+t[A-Z0-9]+', tranche), f'Invalid tranche {tranche}')
+            require(tranche not in seen, f'Duplicate tranche {tranche}')
+            seen.add(tranche)
+        courses.append((path.stem, course.get('kind'), tranche))
+    return sorted(courses, key=lambda row: TRANCHES.index(row[2]) if row[2] in TRANCHES else len(TRANCHES))
+
+
+def remedy_page(path):
+    node = ET.parse(path).getroot()
+    require(node.tag == W+'worksheet' and node.get('id') == path.stem and
+            re.fullmatch('[a-z]+', path.stem), f'Invalid supporting worksheet {path}')
+    items = series(node, W+'item', 'id', 1, 3)
+    template = Template((ROOT/'templates/remedy.html').read_text())
+    return template.substitute(title=escape(text(one(node,W+'title'))),
+                               example=escape(text(one(node,W+'example'))),
+                               tasks=''.join(f'<li>{escape(text(item))}</li>' for item in items),
+                               answers=' · '.join(escape(item.attrib['answer']) for item in items))
+
+
+def placeholder(base, name, allowed=None):
+    import catalog
+    course = ET.parse(base/'curricula'/f'{name}.xml').getroot()
+    require(course.tag == C+'curriculum' and course.get('id') == name and
+            course.get('version') == '1', f'Invalid placeholder course {name}')
+    nodes = read_nodes(base, name, allowed)
+    graph = compile_graph(name, nodes, base)
+    data = catalog.read(base/'catalogs/math.xml')
+    lessons = {}
+    for group in data['courses']:
+        for book in group['books']:
+            for lesson in book['lessons']:
+                anchor = (book['id'], lesson['page'])
+                require(anchor not in lessons, f'Ambiguous lesson {anchor}')
+                lessons[anchor] = (book, lesson, group['id']+'-'+lesson['topic'])
+
+    entry = graph['entry']
+    require(next(iter(graph['rooms'])) == entry, f'{name}: entry must be first')
+    tranche = course.get('tranche')
+    anchors = set()
+    rooms = {}
+    for key, route in graph['rooms'].items():
+        node = nodes[key]
+        ref = one(node, S+'student')
+        work = one(node, W+'work')
+        native = work.get('kind') == 'native'
+        require(work.get('kind') == 'placeholder' or (native and node.find(W+'variants') is not None),
+                f'{name}/{key}: expected source worksheet or native sets')
+        anchor = (ref.attrib['book'], ref.attrib['page'])
+        require(anchor in lessons and anchor not in anchors, f'{name}/{key}: missing or repeated lesson')
+        anchors.add(anchor)
+        book, lesson, source_topic = lessons[anchor]
+        title = text(one(node, W+'title'))
+        if not native and not ref.get('exercise'):
+            require(len(nodes) == 1 and not tranche, f'{name}/{key}: missing assignment page')
+            return authoring_request(course, key, title, work, book, lesson)
+        require(not tranche or tranche == source_topic, f'{name}/{key}: outside {tranche}')
+        room = dict(title=title, page=int(lesson['page']), opening=int(lesson['page']),
+                    url=book['url'], lesson=lesson['title'],
+                    license='https://creativecommons.org/licenses/by-nc/4.0/',
+                    example=text(one(work,W+'objective')), parent=text(one(work,W+'probe')),
+                    prerequisites=route['prerequisites'], requires=route['repair'], surface='blank',
+                    remediation=route['remediation'])
+        if not native:
+            source, page_number = source_page(base, ref)
+            items = series(work, W+'item', 'id', 1, 3)
+            room.update(page=page_number, image='source-pages/'+filename(source['sha256'],page_number),
+                        sheets=[[[text(item), item.attrib['answer']] for item in items]])
+        room['pass'] = route['pass']
+        variants = node.find(W+'variants')
+        if variants is not None:
+            from compiler.cartesian import read_sets
+            if not native:
+                room['legacy'] = dict(image=room.pop('image'), sheets=room['sheets'])
+            room.update(generated=True, sheets=read_sets(variants), direction=variants.attrib['direction'],
+                        rubric='Check the reasoning and result. {answer}')
+        rooms[key] = room
+    if tranche:
+        expected = {anchor for anchor, (_, _, topic) in lessons.items() if topic == tranche}
+        # A topic may already have native rooms in a cross-grade workbook.
+        for workbook, keys in ROOM_ALLOWLIST.items():
+            for room_id in keys:
+                ref = ET.parse(base/'worksheets'/workbook/(room_id+'.xml')).find(S+'student')
+                if ref is None:
+                    continue
+                for anchor in expected:
+                    if lessons[anchor][0]['url'] == ref.get('url') and anchor[1] == ref.get('page'):
+                        require(anchor not in anchors, f'Duplicate lesson {anchor}')
+                        anchors.add(anchor)
+        require(anchors == expected, f'{tranche}: missing lesson openings {sorted(expected-anchors)}')
+    page = Template((ROOT/'templates/practice.html').read_text()).substitute(
+        course=name, title=escape(course.attrib['title']), level=escape(course.attrib['level']))
+    if len(rooms) == 1 and course.find(C+'guidance') is None:
+        notes = dict(completion='Source worksheet complete.', teacher=room['example'],
+                     parent=title, goal=room['example'], activity=room['parent'],
+                     hint=text(one(work,W+'diagnostic')))
+    else:
+        notes = guidance(course)
+    credit = text(one(course, S+'credit'))
+    return dict(id=name, title=course.attrib['title'], level=course.attrib['level'], entry=entry,
+                rooms=rooms, version=1, required=list(rooms), guidance=notes, credit=credit), page
+
+
+def authoring_request(course, key, title, work, book, lesson):
+    name = course.attrib['id']
+    fields = {field: text(one(work, W+field)) for field in
+              ('question', 'example', 'prompt', 'probe', 'objective', 'diagnostic', 'constraints')}
+    fields.update(id=f'{name}/{key}', name=name, title=title, level=course.attrib['level'],
+                  course=course.attrib['title'], sourceTitle=lesson['title'], book=book['name'],
+                  topic=lesson['topic'], number=lesson['number'], page=lesson['page'],
+                  url=book['url'], digest=book['sha256'])
+    template = Template((ROOT/'templates/placeholder.html').read_text())
+    page = template.substitute({k: escape(v) for k,v in fields.items()})
+    room = dict(title=title, page=int(lesson['page']), url=book['url'], placeholder=True)
+    return dict(title=course.attrib['title'], level=course.attrib['level'], entry=key,
+                rooms={key:room}, placeholder=True), page
 
 
 def references(base, ref):
@@ -166,8 +355,8 @@ def references(base, ref):
     return data
 
 
-def ratios(base):
-    course,nodes,rooms = read_course(base,'ratios')
+def ratios(base, allowed=None):
+    course,nodes,rooms,_ = read_course(base,'ratios',allowed)
     source = references(base,one(course,S+'references').attrib['ref'])
     pairs = [[int(p.attrib['a']),int(p.attrib['b'])] for p in course.findall(C+'pair')]
     require(len(pairs) >= 2 and all(a>0 and b>0 and a!=b for a,b in pairs), 'Invalid ratio pairs')
@@ -192,8 +381,8 @@ def ratios(base):
     return source, dict(guidance=guidance(course),checkpoint=checkpoint,entry=course.attrib['entry'],pairs=pairs,rooms=rooms)
 
 
-def addition(base):
-    course,nodes,rooms = read_course(base,'addition')
+def addition(base, allowed=None):
+    course,nodes,rooms,_ = read_course(base,'addition',allowed)
     for key,room in rooms.items():
         work = one(nodes[key],W+'work')
         low,high = int(work.attrib['minimum']),int(work.attrib['maximum'])
@@ -214,23 +403,180 @@ def script(name, value):
     return f'// Published from assets/ by publish.py\nconst {name} = {payload};\n'
 
 
-def artifacts(base):
-    source, ratio_book = ratios(base)
-    outputs = {
-        'addition-rooms.js':script('additionBook',addition(base))+'const rooms = additionBook.rooms;\n',
-        SECONDARY/'ratios-source.js':script('source',source)+script('ratioBook',ratio_book),
-        SECONDARY/'equations-data.js':script('compiled',equations(base)),
-    }
+def room_map(books):
+    template = Template((ROOT/'templates/map.html').read_text())
+    levels = {name: {} for name in ('Foundations', 'Grade 6', 'Grade 7', 'Grade 8',
+                                    'Algebra 1', 'Geometry', 'Algebra 2')}
+    counts = {}
+    for name, book in books.items():
+        if name in COURSE_PAGES:
+            level, title, url = COURSE_PAGES[name]
+        else:
+            level, title, url = book['level'], book['title'], name+'.html'
+        database = ''
+        if name != 'addition' and not book.get('placeholder'):
+            database = f' data-db="primer.{name}.v{book.get("version", 1)}"'
+        groups = {}
+        for key, room in book['rooms'].items():
+            grade = 'Grade '+str(room['grade']) if room.get('grade') else level
+            groups.setdefault(grade, []).append((key, room))
+        for grade, rooms in groups.items():
+            counts[grade] = counts.get(grade, 0) + len(rooms)
+            module = ''
+            heading = level
+            if book.get('tranche'):
+                module, topic = book['tranche'].split('-m')[1].split('t')
+                heading = f'Topic {topic}'
+            elif name == 'equations' or grade in ('Grade 8', 'Algebra 1'):
+                lesson = re.fullmatch(r'g\d+m(\d+)t(\d+)l\d+', rooms[0][1].get('lesson',''))
+                if lesson:
+                    module, topic = lesson.groups()
+                    heading = f'Topic {topic}'
+            branches = levels.setdefault(grade, {}).setdefault(module, [])
+            ident = name if grade == next(reversed(groups)) else name+'-'+grade.replace(' ', '').lower()
+            children = '\n'.join(
+                f'''      <details class="room" data-key="{key}" data-level="{escape(grade)}">
+        <summary>{escape(room['title'])}<span class="status"></span></summary>
+        <div class="content"></div>
+      </details>''' for key, room in rooms)
+            branches.append((title, f'''    <details class="branch" id="{ident}" data-course="{name}"{database}>
+      <summary><small>{escape(heading)}</small><b>{escape(title)}</b><div class="progress">{len(rooms)} rooms</div></summary>
+      <div class="line"><a class="resume" href="{url}">Start course</a><a class="reports" href="{url}"></a></div>
+{children}
+    </details>'''))
+    branches = []
+    for level, modules in levels.items():
+        attrs = f'class="level" data-level="{escape(level)}"'
+        if not modules:
+            branches.append(f'<div {attrs}>{escape(level)} <span>Planned</span></div>')
+            continue
+        sections = []
+        for number, topics in sorted(modules.items(), key=lambda item: int(item[0] or 0)):
+            labels = ', '.join(escape(title) for title, _ in topics)
+            row = '<div class="topics">' + '\n'.join(html for _, html in topics) + '</div>'
+            if number:
+                row = (f'<details class="module" data-module="{number}">'
+                       f'<summary>Module {number} <span>{labels}</span></summary>{row}</details>')
+            sections.append(row)
+        count = counts[level]
+        detail = f'{len(modules)} modules · ' if all(modules) else ''
+        detail += f'{count} room' + ('s' if count != 1 else '')
+        branches.append(f'<details {attrs}><summary>{escape(level)} <span>{detail}</span></summary>'
+                        + '\n'.join(sections) + '</details>')
+    return template.substitute(count=f'{sum(counts.values())} rooms',
+                               branches='\n'.join(branches))
 
+
+def edition(base, allowlist=None, images=None):
+    # Merge review validates the entire edition, including unpublished rooms.
+    allowed = allowlist if allowlist is not None else {}
+    source, ratio_book = ratios(base, allowed.get('ratios'))
+    books = {
+        'addition': addition(base, allowed.get('addition')),
+        'ratios': ratio_book,
+        'equations': equations(base, allowed.get('equations')),
+    }
+    practice = {}
+    pages = {f'remedy-{path.stem}.html': remedy_page(path)
+             for path in sorted((base/'remediation').glob('*.xml'))}
+    for name, kind, tranche in practice_courses(base):
+        if allowlist is not None and name not in allowed and tranche not in TRANCHES:
+            continue
+        selected = None if tranche in TRANCHES else allowed.get(name)
+        if kind == 'placeholder':
+            book, pages[name+'.html'] = placeholder(base, name, selected)
+            if tranche:
+                book['tranche'] = tranche
+            books[name] = practice[name] = book
+            if images is not None and not book.get('placeholder'):
+                images.update(Path(room.get('legacy', room)['image']) for room in book['rooms'].values()
+                              if 'legacy' in room or 'image' in room)
+            continue
+        book = equations(base, selected, name)
+        if tranche:
+            book['tranche'] = tranche
+        books[name] = practice[name] = book
+        template = Template((ROOT/'templates/practice.html').read_text())
+        pages[name+'.html'] = template.substitute(course=name, title=escape(book['title']),
+                                                  level=escape(book['level']))
+    from compiler.source_index import assignment_runs
+    for target,source_book,opening,numbers,exclusions in assignment_runs(base):
+        course, key = target.split('/')
+        room = books.get(course,{}).get('rooms',{}).get(key)
+        require(room and room.get('url')==source_book['url'] and
+                room.get('opening',room['page'])==opening, f'Assignment source mismatch: {target}')
+        require(not ('legacy' in room or 'image' in room) or room['page'] in numbers, f'Assignment omits selected page: {target}')
+        room['assignment'] = [dict(page=n, image='source-pages/'+filename(source_book['sha256'],n))
+                              for n in numbers]
+        if exclusions:
+            room['excludedPages'] = [dict(page=n,reason=reason) for n,reason in exclusions.items()]
+        if images is not None:
+            images.update(Path(item['image']) for item in room['assignment'])
+    return source, books, practice, pages
+
+
+def artifacts(base, allowlist=None, images=None):
+    source, books, practice, pages = edition(base, allowlist, images)
     path = base/'catalogs/math.xml'
     if path.exists():
         import catalog
-        outputs['math-catalog.js'] = script('mathCatalog',catalog.read(path))
+        from compiler.source_index import resources
+        data = catalog.read(path)
+        _, links = resources(base, data['courses'], practice)
+        for name, entries in links.items():
+            practice[name]['resources'] = [e for e in entries if e['audience'] != 'excluded']
+    outputs = {
+        **pages,
+        'map.html': room_map(books),
+        'addition-rooms.js':script('additionBook',books['addition'])+'const rooms = additionBook.rooms;\n',
+        SECONDARY/'ratios-source.js':script('source',source)+script('ratioBook',books['ratios']),
+        SECONDARY/'equations-data.js':script('equationBook',books['equations'])
+            + script('practiceBooks', practice)
+            + "const compiled = typeof document === 'undefined' ? equationBook : "
+              "practiceBooks[document.currentScript?.dataset.course] || equationBook;\n",
+    }
+
+    if path.exists():
+        links = {}
+        for name, book in {**practice, 'equations': books['equations']}.items():
+            for key, room in book['rooms'].items():
+                target = (room['url'], room.get('opening', room['page']))
+                if room.get('placeholder'):
+                    links[target] = {'placeholder': f'{name}.html'}
+                else:
+                    links[target] = {'practice': f'{name}.html?preview={key}'}
+        for course in data['courses']:
+            for source_book in course['books']:
+                for lesson in source_book['lessons']:
+                    link = links.get((source_book['url'], int(lesson['page'])))
+                    if link:
+                        lesson.update(link)
+        outputs['math-catalog.js'] = script('mathCatalog',data)
     return outputs
 
 
 def publish(base, web, check):
-    outputs = artifacts(base)
+    images = set()
+    outputs = artifacts(base, ROOM_ALLOWLIST, images)
+    static = ROOT/'web'
+    if web.resolve() != static.resolve():
+        require(static.resolve() not in web.resolve().parents, 'Choose an output directory outside web/')
+        generated = {Path(name) for name in outputs} | {Path('math-catalog.js')}
+        for path in static.rglob('*'):
+            relative = path.relative_to(static)
+            if relative not in generated and path.suffix in {'.html', '.css', '.js'}:
+                outputs[relative] = path.read_text()
+    if not check and any(not (CACHE/path.name).is_file() for path in images):
+        subprocess.run(['uv', 'run', '--script', ROOT/'compiler/embedded.py',
+                        '--edition', base, '--missing'], check=True)
+    for image in images:
+        cached = CACHE/image.name
+        dest = web/image
+        if check:
+            require(cached.is_file() and dest.is_file() and dest.read_bytes() == cached.read_bytes(), f'Stale asset: {dest}')
+        else:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(cached.read_bytes())
     for relative, content in outputs.items():
         path = web/relative
         if check:
@@ -243,8 +589,10 @@ def publish(base, web, check):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true')
+    parser.add_argument('--output', type=Path, default=ROOT/'web',
+                        help='build a complete site in this directory (default: web)')
     args = parser.parse_args()
     try:
-        publish(ROOT/'assets', ROOT/'web', args.check)
-    except (ValueError, KeyError, ET.ParseError, OSError) as error:
+        publish(ROOT/'assets', args.output, args.check)
+    except (ValueError, KeyError, ET.ParseError, OSError, subprocess.CalledProcessError) as error:
         raise SystemExit(f'Publication failed: {error}')

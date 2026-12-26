@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="taxes">
+  <w:title>Sales Tax, Income Tax, and Fees</w:title>
+  <w:gate competency="percentchange" level="taxes" after="tips" />
+  <s:student book="21754730" page="262" />
+  <w:work kind="native">
+    <w:objective>A $100 item has 15% sales tax. Find tax and total. Tax $15; total $115.</w:objective>
+    <w:probe>Which quantity is the starting value?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Tax $15; total $90. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $75 item has 20% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$600. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $750; income tax is 20%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80/3%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $75 purchase has a $20 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Tax $10.5; total $40.5. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $30 item has 35% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$195. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $300; income tax is 35%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="350/3%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $30 purchase has a $35 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Tax $1.6; total $21.6. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $20 item has 8% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$184. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $200; income tax is 8%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $20 purchase has a $8 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Tax $14; total $54. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $40 item has 35% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$260. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $400; income tax is 35%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="175/2%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $40 purchase has a $35 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Tax $6; total $46. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $40 item has 15% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$340. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $400; income tax is 15%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75/2%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $40 purchase has a $15 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Tax $15; total $115. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $100 item has 15% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$850. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $1000; income tax is 15%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $100 purchase has a $15 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Tax $70; total $270. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $200 item has 35% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1300. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $2000; income tax is 35%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35/2%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $200 purchase has a $35 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Tax $6; total $66. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $60 item has 10% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$540. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $600; income tax is 10%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50/3%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $60 purchase has a $10 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Tax $7.2; total $47.2. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $40 item has 18% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$328. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $400; income tax is 18%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $40 purchase has a $18 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Tax $28; total $108. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $80 item has 35% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$520. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $800; income tax is 35%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="175/4%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $80 purchase has a $35 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Tax $5; total $105. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $100 item has 5% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$950. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $1000; income tax is 5%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $100 purchase has a $5 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Tax $24; total $104. | Finds tax only. | Adds tax to price.">
+        <w:prompt>A $80 item has 30% sales tax. Find tax and total.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$560. | Finds tax share. | Subtracts from gross.">
+        <w:prompt>A paycheck is $800; income tax is 30%. Find take-home pay.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75/2%. | Divides fee by cost. | Converts to percent.">
+        <w:prompt>A $80 purchase has a $30 fee. What percent is the fee?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="budget">
+  <w:title>Personal Budgets</w:title>
+  <w:gate competency="budgets" level="budget" after="worth" />
+  <s:student book="21754730" page="346" />
+  <w:work kind="native">
+    <w:objective>Monthly income is $2200; expenses are $450. Find monthly savings. $1750.</w:objective>
+    <w:probe>Separate current balances from changes over time.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$300. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1200; expenses are $900. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$180. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1200: save 10%, spend $900. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $900 from $1200 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$950. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1200; expenses are $250. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$830. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1200: save 10%, spend $250. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="125/6%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $250 from $1200 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$950. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1300; expenses are $350. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$820. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1300: save 10%, spend $350. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="350/13%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $350 from $1300 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$350. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1000; expenses are $650. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$250. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1000: save 10%, spend $650. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $650 from $1000 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$850. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $2200; expenses are $1350. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$630. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $2200: save 10%, spend $1350. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="675/11%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $1350 from $2200 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$450. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $2200; expenses are $1750. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$230. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $2200: save 10%, spend $1750. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="875/11%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $1750 from $2200 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$1050. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1200; expenses are $150. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$930. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1200: save 10%, spend $150. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25/2%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $150 from $1200 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$1750. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $2000; expenses are $250. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$1550. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $2000: save 10%, spend $250. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25/2%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $250 from $2000 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$600. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1000; expenses are $400. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$500. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1000: save 10%, spend $400. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $400 from $1000 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$900. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1200; expenses are $300. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$780. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1200: save 10%, spend $300. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $300 from $1200 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$500. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1500; expenses are $1000. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$350. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1500: save 10%, spend $1000. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="200/3%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $1000 from $1500 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$600. | Subtracts expenses. | Keeps dollars.">
+        <w:prompt>Monthly income is $1500; expenses are $900. Find monthly savings.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$450. | Finds savings first. | Subtracts both uses.">
+        <w:prompt>Budget $1500: save 10%, spend $900. How much remains?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60%. | Uses savings/income. | Converts to percent.">
+        <w:prompt>A budget saves $900 from $1500 income. What percent is saved?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

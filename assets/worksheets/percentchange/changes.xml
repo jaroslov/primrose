@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="changes">
+  <w:title>Percent Increase and Percent Decrease</w:title>
+  <w:gate competency="percentchange" level="changes" after="taxes" />
+  <s:student book="21754730" page="276" />
+  <w:work kind="native">
+    <w:objective>Increase 100 by 15%. 115.</w:objective>
+    <w:probe>Which quantity is the starting value?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="90. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 75 by 20%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 75 by 20%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80/3%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 75 to 95. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="40.5. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 30 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19.5. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 30 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="350/3%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 30 to 65. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="21.6. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 20 by 8%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18.4. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 20 by 8%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 20 to 28. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="54. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 40 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="26. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 40 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="175/2%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 40 to 75. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="46. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 40 by 15%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="34. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 40 by 15%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75/2%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 40 to 55. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="115. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 100 by 15%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="85. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 100 by 15%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 100 to 115. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="270. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 200 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="130. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 200 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35/2%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 200 to 235. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="66. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 60 by 10%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="54. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 60 by 10%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50/3%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 60 to 70. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="47.2. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 40 by 18%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32.8. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 40 by 18%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 40 to 58. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="108. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 80 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="52. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 80 by 35%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="175/4%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 80 to 115. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="105. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 100 by 5%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="95. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 100 by 5%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 100 to 105. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="104. | Finds increase factor. | Adds increase.">
+        <w:prompt>Increase 80 by 30%.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="56. | Finds remaining factor. | Subtracts decrease.">
+        <w:prompt>Decrease 80 by 30%.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75/2%. | Finds change over original. | Converts to percent.">
+        <w:prompt>A value changes from 80 to 110. Find percent increase.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

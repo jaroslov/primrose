@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="differences">
+  <w:title>Linear tables</w:title>
+  <w:gate competency="relations" level="differences" after="models" />
+  <s:student book="21754884" page="362" exercise="378" />
+  <w:work kind="placeholder">
+    <w:objective>Divide differences in outputs by differences in inputs. Test whether the line passes through zero.</w:objective>
+    <w:probe>Compare two taxi fares with different starting fees and per-mile charges.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Divide differences in outputs by differences in inputs. Test whether the line passes through zero.">1</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="rate=2; no, since intercept is 2.">
+        <w:prompt>Table has (-1,0) and (1,4). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-4; no, since intercept is 2.">
+        <w:prompt>Table has (-2,10) and (-1,6). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=1; no, since intercept is -3.">
+        <w:prompt>Table has (0,-3) and (2,-1). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="rate=-3; no, since intercept is -1.">
+        <w:prompt>Table has (-3,8) and (0,-1). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-1; no, since intercept is -3.">
+        <w:prompt>Table has (-3,0) and (-1,-2). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=2; no, since intercept is -3.">
+        <w:prompt>Table has (-3,-9) and (-1,-5). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="rate=1; no, since intercept is -3.">
+        <w:prompt>Table has (-3,-6) and (0,-3). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=4; no, since intercept is 2.">
+        <w:prompt>Table has (0,2) and (1,6). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=3; yes, since intercept is 0.">
+        <w:prompt>Table has (-3,-9) and (-2,-6). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="rate=1; no, since intercept is -2.">
+        <w:prompt>Table has (-2,-4) and (0,-2). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-4; no, since intercept is 2.">
+        <w:prompt>Table has (-3,14) and (-2,10). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=1; no, since intercept is -1.">
+        <w:prompt>Table has (-2,-3) and (1,0). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="rate=-2; yes, since intercept is 0.">
+        <w:prompt>Table has (0,0) and (2,-4). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=1; no, since intercept is -1.">
+        <w:prompt>Table has (-2,-3) and (1,0). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=-3; no, since intercept is -3.">
+        <w:prompt>Table has (0,-3) and (1,-6). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="rate=1; no, since intercept is -1.">
+        <w:prompt>Table has (-2,-3) and (0,-1). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-3; no, since intercept is 3.">
+        <w:prompt>Table has (-1,6) and (0,3). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=2; no, since intercept is 3.">
+        <w:prompt>Table has (-3,-3) and (0,3). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="rate=-4; no, since intercept is 1.">
+        <w:prompt>Table has (-2,9) and (0,1). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=3; no, since intercept is 2.">
+        <w:prompt>Table has (0,2) and (3,11). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=3; no, since intercept is -1.">
+        <w:prompt>Table has (-2,-7) and (1,2). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="rate=1; no, since intercept is 3.">
+        <w:prompt>Table has (0,3) and (2,5). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-3; no, since intercept is -1.">
+        <w:prompt>Table has (-1,2) and (1,-4). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=2; yes, since intercept is 0.">
+        <w:prompt>Table has (0,0) and (3,6). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="rate=4; yes, since intercept is 0.">
+        <w:prompt>Table has (-3,-12) and (0,0). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-3; yes, since intercept is 0.">
+        <w:prompt>Table has (-3,9) and (0,0). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=3; no, since intercept is 1.">
+        <w:prompt>Table has (-2,-5) and (1,4). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="rate=-2; no, since intercept is 3.">
+        <w:prompt>Table has (0,3) and (2,-1). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-3; no, since intercept is -3.">
+        <w:prompt>Table has (-1,0) and (2,-9). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=-3; no, since intercept is -2.">
+        <w:prompt>Table has (-3,7) and (-2,4). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="rate=4; yes, since intercept is 0.">
+        <w:prompt>Table has (-3,-12) and (-2,-8). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-4; yes, since intercept is 0.">
+        <w:prompt>Table has (0,0) and (1,-4). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=-1; no, since intercept is -2.">
+        <w:prompt>Table has (-1,-1) and (1,-3). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="rate=-4; no, since intercept is -2.">
+        <w:prompt>Table has (-2,6) and (0,-2). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rate=-4; yes, since intercept is 0.">
+        <w:prompt>Table has (-2,8) and (0,0). Find rate; test if it does pass through origin.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rate=3; no, since intercept is 2.">
+        <w:prompt>Table has (-2,-4) and (1,5). Find rate; test if it does not pass through origin.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

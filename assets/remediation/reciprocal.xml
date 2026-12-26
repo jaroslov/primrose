@@ -1,0 +1,7 @@
+<w:worksheet xmlns:w="urn:primrose:worksheet:1" id="reciprocal">
+  <w:title>Keep the fraction in order</w:title>
+  <w:example>Label the top and bottom before you flip. A negative exponent asks for a reciprocal. For example, (2/3)⁻² = (3/2)² = 9/4.</w:example>
+  <w:item id="1" answer="1/25">5⁻²</w:item>
+  <w:item id="2" answer="5/3">(3/5)⁻¹</w:item>
+  <w:item id="3" answer="9/16">(4/3)⁻²</w:item>
+</w:worksheet>

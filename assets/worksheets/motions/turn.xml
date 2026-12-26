@@ -1,0 +1,230 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="turn">
+  <w:title>Rotations</w:title>
+  <w:gate competency="motions" level="turn" after="mirror" />
+  <s:student book="21754884" page="112" exercise="128" />
+  <w:work kind="placeholder">
+    <w:objective>Track each vertex around the center through the same directed angle.</w:objective>
+    <w:probe>Trace a shape and slide, flip or turn it. Which measurements stay the same?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Track each vertex around the center through the same directed angle.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="P′=(-1,3). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(3,1) 90° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="3,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[1, -2], [0, -2], [1, -3]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[-1, 2], [0, 2], [-1, 3]] 180° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,2 0,2 -1,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(10) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(3,-1) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="P′=(-2,-2). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(-2,2) 90° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[1, 3], [0, 3], [1, 2]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[-1, -3], [0, -3], [-1, -2]] 180° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-3 0,-3 -1,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(17) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(4,1) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="P′=(3,-4). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(-4,-3) 90° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-4,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-2, 1], [-2, 0], [-1, 1]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[-1, -2], [0, -2], [-1, -1]] 270° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 0,-2 -1,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(2) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(1,-1) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="P′=(2,1). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(-1,2) 270° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-1, 2], [-1, 1], [0, 2]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[-2, -1], [-1, -1], [-2, 0]] 270° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 -1,-1 -2,0" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(25) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(4,3) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="P′=(1,-1). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(-1,-1) 90° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-3, -1], [-4, -1], [-3, -2]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[3, 1], [4, 1], [3, 2]] 180° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="3,1 4,1 3,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(13) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(-2,-3) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="P′=(-1,-3). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(1,3) 180° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="1,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[3, -3], [3, -4], [4, -3]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[3, 3], [4, 3], [3, 4]] 270° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="3,3 4,3 3,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(17) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(-4,1) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="P′=(3,-1). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(-3,1) 180° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-3,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[3, -3], [3, -2], [2, -3]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[-3, -3], [-2, -3], [-3, -2]] 90° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-3,-3 -2,-3 -3,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(25) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(4,3) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="P′=(-2,2). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(2,-2) 180° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="2,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[3, 3], [3, 4], [2, 3]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[3, -3], [4, -3], [3, -2]] 90° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="3,-3 4,-3 3,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(10) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(-3,-1) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="P′=(1,1). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(-1,-1) 180° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[-2, 2], [-2, 1], [-1, 2]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[-2, -2], [-1, -2], [-2, -1]] 270° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-2 -1,-2 -2,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(25) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(-4,-3) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="P′=(-4,-2). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(4,2) 180° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="4,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[2, -1], [2, 0], [1, -1]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[-1, -2], [0, -2], [-1, -1]] 90° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 0,-2 -1,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(17) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(-4,-1) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="P′=(4,-1). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(-4,1) 180° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-4,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[3, 2], [3, 3], [2, 2]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[2, -3], [3, -3], [2, -2]] 90° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,-3 3,-3 2,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(17) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(4,1) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="P′=(-4,-2). | Uses the correct rotation rule. | Keeps the directed angle.">
+        <w:prompt>Rotate P=(4,2) 180° counterclockwise about the origin.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="4,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="[[2, -1], [2, -2], [3, -1]] | Rotates each vertex. | Uses one center and angle.">
+        <w:prompt>Rotate triangle [[1, 2], [2, 2], [1, 3]] 270° counterclockwise about the origin; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,2 2,2 1,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="√(5) units; rotations preserve distance from center. | Distance is unchanged. | Uses the origin as center.">
+        <w:prompt>How far from the origin is P=(-1,-2) after a rotation about the origin?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

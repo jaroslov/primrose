@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sums">
+  <w:title>Adding Integers, Part II</w:title>
+  <w:gate competency="integers" level="sums" after="add" />
+  <s:student book="21754627" page="616" />
+  <w:work kind="native">
+    <w:objective>Evaluate (7)+(-8)+(1). 0</w:objective>
+    <w:probe>Predict the sign before computing.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="7 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (5)+(-14)+(16).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-4)+(9)+(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="28 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (10)+(-1)+(19).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-31 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-18)+(-9)+(-4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-8 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (6)+(2)+(-16).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-2 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-9)+(6)+(1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="-10 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (6)+(-6)+(-10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (11)+(-4)+(-4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (16)+(-13)+(13).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="5 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (11)+(6)+(-12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-39 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-17)+(-7)+(-15).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-2 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-14)+(-6)+(18).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-53 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-20)+(-15)+(-18).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-20 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-9)+(7)+(-18).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (18)+(-7)+(4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="39 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (13)+(16)+(10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-31 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-14)+(-5)+(-12).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (2)+(-8)+(9).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="24 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (19)+(-13)+(18).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (20)+(11)+(-12).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-17)+(-4)+(20).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-23 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (9)+(-19)+(-13).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-24 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-13)+(-4)+(-7).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (10)+(-18)+(20).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-16 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-16)+(-16)+(16).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-4 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (15)+(-10)+(-9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-6 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (20)+(-10)+(-16).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="-17 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-20)+(-14)+(17).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-7 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-10)+(-11)+(14).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-2)+(2)+(8).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-9 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-3)+(6)+(-12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-3)+(5)+(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-28 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-14)+(-12)+(-2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="-4 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (0)+(9)+(-13).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-18 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-17)+(-2)+(1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-20 | same signs add magnitudes; unlike signs cancel">
+        <w:prompt>Evaluate (-16)+(-9)+(5).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

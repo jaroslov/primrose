@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="negative">
+  <w:title>Introduction to Negative Numbers</w:title>
+  <w:gate competency="signednumbers" level="negative" entry="yes" />
+  <s:student book="21754627" page="496" />
+  <w:work kind="native">
+    <w:objective>Which is greater: 7 or -9? 7</w:objective>
+    <w:probe>Where is zero and what does each direction mean?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="5 | farther right on number line is greater">
+        <w:prompt>Which is greater: 5 or 1?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | farther right on number line is greater">
+        <w:prompt>Which is greater: -3 or 9?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | farther right on number line is greater">
+        <w:prompt>Which is greater: -4 or 7?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="12 | farther right on number line is greater">
+        <w:prompt>Which is greater: 12 or 2?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2 | farther right on number line is greater">
+        <w:prompt>Which is greater: -12 or -2?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | farther right on number line is greater">
+        <w:prompt>Which is greater: -11 or 10?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="11 | farther right on number line is greater">
+        <w:prompt>Which is greater: -1 or 11?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | farther right on number line is greater">
+        <w:prompt>Which is greater: 9 or 7?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | farther right on number line is greater">
+        <w:prompt>Which is greater: -10 or 10?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="11 | farther right on number line is greater">
+        <w:prompt>Which is greater: 11 or 2?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 | farther right on number line is greater">
+        <w:prompt>Which is greater: 11 or 3?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | farther right on number line is greater">
+        <w:prompt>Which is greater: -4 or 7?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-4 | farther right on number line is greater">
+        <w:prompt>Which is greater: -9 or -4?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | farther right on number line is greater">
+        <w:prompt>Which is greater: -10 or 6?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3 | farther right on number line is greater">
+        <w:prompt>Which is greater: -11 or -3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="10 | farther right on number line is greater">
+        <w:prompt>Which is greater: -8 or 10?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1 | farther right on number line is greater">
+        <w:prompt>Which is greater: -9 or -1?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-8 | farther right on number line is greater">
+        <w:prompt>Which is greater: -11 or -8?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="8 | farther right on number line is greater">
+        <w:prompt>Which is greater: 0 or 8?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 | farther right on number line is greater">
+        <w:prompt>Which is greater: -5 or 10?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0 | farther right on number line is greater">
+        <w:prompt>Which is greater: 0 or -12?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="-4 | farther right on number line is greater">
+        <w:prompt>Which is greater: -4 or -5?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | farther right on number line is greater">
+        <w:prompt>Which is greater: 3 or 9?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | farther right on number line is greater">
+        <w:prompt>Which is greater: 9 or 0?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-4 | farther right on number line is greater">
+        <w:prompt>Which is greater: -4 or -9?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10 | farther right on number line is greater">
+        <w:prompt>Which is greater: -4 or 10?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3 | farther right on number line is greater">
+        <w:prompt>Which is greater: -4 or -3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="11 | farther right on number line is greater">
+        <w:prompt>Which is greater: 11 or 2?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 | farther right on number line is greater">
+        <w:prompt>Which is greater: 4 or 11?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1 | farther right on number line is greater">
+        <w:prompt>Which is greater: -3 or -1?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="11 | farther right on number line is greater">
+        <w:prompt>Which is greater: -11 or 11?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | farther right on number line is greater">
+        <w:prompt>Which is greater: 9 or 1?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-6 | farther right on number line is greater">
+        <w:prompt>Which is greater: -10 or -6?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="3 | farther right on number line is greater">
+        <w:prompt>Which is greater: 2 or 3?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | farther right on number line is greater">
+        <w:prompt>Which is greater: -5 or 3?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | farther right on number line is greater">
+        <w:prompt>Which is greater: 12 or -9?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

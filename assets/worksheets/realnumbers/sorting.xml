@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sorting">
+  <w:title>Sort numbers</w:title>
+  <w:gate competency="realnumbers" level="sorting" entry="yes" />
+  <s:student book="21754882" page="324" exercise="332" />
+  <w:work kind="placeholder">
+    <w:objective>State a consistent grouping rule and test all examples against it.</w:objective>
+    <w:probe>Sort fractions, square roots and decimals on a number line. Explain each placement.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write and 1</w:item>
+    <w:item id="2" answer="State a consistent grouping rule and test all examples against it.">2</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">3</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Integers: −5, 0, 5. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −5, 0, 8/10, 5 and √33 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√25 = 5 and −8/3 are rational. 33 is not a perfect square.">
+        <w:prompt>Which are rational: √33, √25, −8/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−8, 0, 5, √33, 6. Bound the radical using consecutive squares.">
+        <w:prompt>Order √33, −8, 6, 5, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Integers: −9, 0, 9. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −9, 0, 3/10, 9 and √89 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√81 = 9 and −3/3 are rational. 89 is not a perfect square.">
+        <w:prompt>Which are rational: √89, √81, −3/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−3, 0, 9, √89, 10. Bound the radical using consecutive squares.">
+        <w:prompt>Order √89, −3, 10, 9, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Integers: −5, 0, 5. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −5, 0, 5/10, 5 and √30 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√25 = 5 and −5/3 are rational. 30 is not a perfect square.">
+        <w:prompt>Which are rational: √30, √25, −5/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−5, 0, 5, √30, 6. Bound the radical using consecutive squares.">
+        <w:prompt>Order √30, −5, 6, 5, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Integers: −8, 0, 8. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −8, 0, 5/10, 8 and √75 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√64 = 8 and −5/3 are rational. 75 is not a perfect square.">
+        <w:prompt>Which are rational: √75, √64, −5/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−5, 0, 8, √75, 9. Bound the radical using consecutive squares.">
+        <w:prompt>Order √75, −5, 9, 8, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Integers: −10, 0, 10. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −10, 0, 4/10, 10 and √102 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√100 = 10 and −4/3 are rational. 102 is not a perfect square.">
+        <w:prompt>Which are rational: √102, √100, −4/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−4, 0, 10, √102, 11. Bound the radical using consecutive squares.">
+        <w:prompt>Order √102, −4, 11, 10, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Integers: −3, 0, 3. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −3, 0, 5/10, 3 and √13 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√9 = 3 and −5/3 are rational. 13 is not a perfect square.">
+        <w:prompt>Which are rational: √13, √9, −5/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−5, 0, 3, √13, 4. Bound the radical using consecutive squares.">
+        <w:prompt>Order √13, −5, 4, 3, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Integers: −5, 0, 5. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −5, 0, 8/10, 5 and √28 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√25 = 5 and −8/3 are rational. 28 is not a perfect square.">
+        <w:prompt>Which are rational: √28, √25, −8/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−8, 0, 5, √28, 6. Bound the radical using consecutive squares.">
+        <w:prompt>Order √28, −8, 6, 5, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Integers: −8, 0, 8. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −8, 0, 2/10, 8 and √79 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√64 = 8 and −2/3 are rational. 79 is not a perfect square.">
+        <w:prompt>Which are rational: √79, √64, −2/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−2, 0, 8, √79, 9. Bound the radical using consecutive squares.">
+        <w:prompt>Order √79, −2, 9, 8, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Integers: −8, 0, 8. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −8, 0, 7/10, 8 and √78 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√64 = 8 and −7/3 are rational. 78 is not a perfect square.">
+        <w:prompt>Which are rational: √78, √64, −7/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−7, 0, 8, √78, 9. Bound the radical using consecutive squares.">
+        <w:prompt>Order √78, −7, 9, 8, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Integers: −11, 0, 11. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −11, 0, 8/10, 11 and √128 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√121 = 11 and −8/3 are rational. 128 is not a perfect square.">
+        <w:prompt>Which are rational: √128, √121, −8/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−8, 0, 11, √128, 12. Bound the radical using consecutive squares.">
+        <w:prompt>Order √128, −8, 12, 11, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Integers: −12, 0, 12. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −12, 0, 9/10, 12 and √164 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√144 = 12 and −9/3 are rational. 164 is not a perfect square.">
+        <w:prompt>Which are rational: √164, √144, −9/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−9, 0, 12, √164, 13. Bound the radical using consecutive squares.">
+        <w:prompt>Order √164, −9, 13, 12, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Integers: −11, 0, 11. The proper fraction and irrational root are not integers.">
+        <w:prompt>Sort −11, 0, 3/10, 11 and √142 into integers and nonintegers. Explain your rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√121 = 11 and −3/3 are rational. 142 is not a perfect square.">
+        <w:prompt>Which are rational: √142, √121, −3/3? Justify each choice.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="−3, 0, 11, √142, 12. Bound the radical using consecutive squares.">
+        <w:prompt>Order √142, −3, 12, 11, 0 from least to greatest. Show how you placed the radical.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

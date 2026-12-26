@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="modeling">
+  <w:title>Modeling with Exponential Functions</w:title>
+  <w:gate competency="exponentials" level="modeling" after="transformations" />
+  <s:student book="21968586" page="428" />
+  <w:work kind="native">
+    <w:objective>Start at 8; grow 25% each period. Write model and value at t=5. y=8(5/4)^t; y=3125/128</w:objective>
+    <w:probe>Identify the base and the quantities that change by a constant factor.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y=9(3/2)^t; y=2187/32 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 9; grow 50% each period. Write model and value at t=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=8(11/10)^t; y=1331/125 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 10% each period. Write model and value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=8(3/2)^t; y=27 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 50% each period. Write model and value at t=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y=4(5/4)^t; y=625/64 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 4; grow 25% each period. Write model and value at t=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=6(11/10)^t; y=483153/50000 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 6; grow 10% each period. Write model and value at t=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=2(3/2)^t; y=81/8 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 2; grow 50% each period. Write model and value at t=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y=2(5/4)^t; y=3125/512 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 2; grow 25% each period. Write model and value at t=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=8(11/10)^t; y=14641/1250 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 10% each period. Write model and value at t=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=7(11/10)^t; y=9317/1000 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 7; grow 10% each period. Write model and value at t=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y=8(11/10)^t; y=44/5 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 10% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=7(3/2)^t; y=21/2 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 7; grow 50% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=7(3/2)^t; y=1701/32 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 7; grow 50% each period. Write model and value at t=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y=3(3/2)^t; y=9/2 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 3; grow 50% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9(5/4)^t; y=5625/256 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 9; grow 25% each period. Write model and value at t=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=4(11/10)^t; y=14641/2500 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 4; grow 10% each period. Write model and value at t=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y=7(5/4)^t; y=175/16 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 7; grow 25% each period. Write model and value at t=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9(6/5)^t; y=1944/125 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 9; grow 20% each period. Write model and value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=7(11/10)^t; y=1127357/100000 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 7; grow 10% each period. Write model and value at t=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y=3(3/2)^t; y=9/2 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 3; grow 50% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5(6/5)^t; y=216/25 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 5; grow 20% each period. Write model and value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=3(5/4)^t; y=75/16 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 3; grow 25% each period. Write model and value at t=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y=3(6/5)^t; y=23328/3125 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 3; grow 20% each period. Write model and value at t=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=8(5/4)^t; y=10 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 25% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5(6/5)^t; y=1296/125 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 5; grow 20% each period. Write model and value at t=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y=9(3/2)^t; y=27/2 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 9; grow 50% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=6(6/5)^t; y=216/25 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 6; grow 20% each period. Write model and value at t=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=7(6/5)^t; y=252/25 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 7; grow 20% each period. Write model and value at t=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y=4(5/4)^t; y=25/4 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 4; grow 25% each period. Write model and value at t=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=7(3/2)^t; y=189/8 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 7; grow 50% each period. Write model and value at t=3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=8(5/4)^t; y=10 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 25% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y=8(6/5)^t; y=48/5 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 20% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=8(11/10)^t; y=44/5 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 10% each period. Write model and value at t=1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=8(6/5)^t; y=1728/125 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 20% each period. Write model and value at t=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y=8(3/2)^t; y=18 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 50% each period. Write model and value at t=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4(5/4)^t; y=3125/256 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 4; grow 25% each period. Write model and value at t=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=8(5/4)^t; y=625/32 | uses multiplier 1+r | substitutes period">
+        <w:prompt>Start at 8; grow 25% each period. Write model and value at t=4.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

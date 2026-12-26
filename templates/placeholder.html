@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primrose · $title · Placeholder</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff1eb;color:#163f37;font:16px/1.45 system-ui,sans-serif}
+nav,section{max-width:8.5in;margin:18px auto}
+nav,header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:0 16px}
+a{color:#176454;text-underline-offset:3px}
+button{border:0;background:#17483f;color:white;padding:10px 16px;border-radius:7px;font:inherit;cursor:pointer}
+section{padding:6%;background:white}
+header,footer{border-bottom:1px solid #9cb8ae;padding-bottom:12px;font:600 12px/1.4 system-ui;letter-spacing:.07em;text-transform:uppercase}
+header b{font:bold 24px Georgia;text-transform:none;letter-spacing:0}
+footer{border:0;border-top:1px solid #9cb8ae;padding:12px 0 0;margin-top:24px;letter-spacing:0;text-transform:none}
+h1,h2{font:normal 40px/1.1 Georgia;margin:24px 0 12px}
+h2{font-size:25px}
+p{margin:8px 0}
+aside{background:#eaf4ed;padding:14px 18px;border-left:3px solid #287965;margin:18px 0}
+.prompt{font:24px/1.8 Georgia;white-space:pre-wrap}
+.lines{height:105px;background:repeating-linear-gradient(transparent 0 34px,#b4c8c0 34px 35px)}
+.agent{font-size:14px}
+.agent h1{font-size:32px}
+.agent h2{font-size:20px;margin:16px 0 6px}
+code{overflow-wrap:anywhere;font: .94em ui-monospace,monospace}
+.digest{font-size:11px;overflow-wrap:anywhere}
+@page{size:letter;margin:0}
+@media print{
+ body{background:white;print-color-adjust:exact}
+ nav{display:none}
+ section{margin:0;padding:.48in .65in;break-before:page}
+ section:first-of-type{break-before:auto}
+}
+</style>
+<nav><a href="map.html#learner/$id">← Room map</a><button onclick="window.print()">Print / Save PDF</button></nav>
+<section>
+<header><b>Primrose</b><span>$level &nbsp; / &nbsp; $course</span></header>
+<h1>$title</h1>
+<aside><b>This room is waiting for a worksheet.</b> Try the question below if you like. You can leave any part blank. This page is ungraded.</aside>
+<h2>$question</h2>
+<p>$example</p>
+<p class="prompt">$prompt</p>
+<h2>$probe</h2>
+<div class="lines"></div>
+<h2>Where would you like help?</h2>
+<p>Circle a step above or write what you tried.</p>
+<div class="lines"></div>
+<aside><b>To request the lesson</b><br>Save both pages as one PDF. Give it to an adult or a Primrose authoring agent with access to the project. Ask them to build this room using page 2.</aside>
+<footer><span>$id · Placeholder v1</span><span>1 / 2</span></footer>
+</section>
+<section class="agent">
+<header><b>Primrose</b><span>Authoring request &nbsp; / &nbsp; $id</span></header>
+<h1>Build the missing worksheet</h1>
+<p>Replace <code>assets/worksheets/$id.xml</code> in the Primrose checkout. Read any work on page 1 as optional context. Keep learner details out of shared assets. Leave learner progress unchanged.</p>
+<aside><b>$sourceTitle</b><br>$book · $topic · Lesson $number · PDF page $page<br>
+<a href="$url#page=$page">$url#page=$page</a>
+<div class="digest">SHA-256 &nbsp; <code>$digest</code></div></aside>
+<p>Check the source lesson and adjacent material before claiming alignment. The catalog identifies a lesson opening. The teaching plan below is a proposal. Write original exercises and retain source credits.</p>
+<h2>What to teach</h2>
+<p>$objective</p>
+<p>$diagnostic</p>
+<h2>What to build</h2>
+<p>Read <code>docs/assets.md</code> and <code>docs/protocols.md</code>. Preserve the room ID and gate. The pilot has one entry, a pass to finish and no repair target. Retry in place. Use <code>compiler/sequences.py</code> as a generator example. Update <code>assets/curricula/$name.xml</code> with guidance, credit, mastery requirements and the seeded workbook kind <code>equations</code>. Change the work kind too.</p>
+<p>Supply one worked example, directions, a family prompt and 12 reproducible sets of three tasks with keys and two marks each. $constraints</p>
+<h2>How to check the replacement</h2>
+<p>Run <code>python3 graph.py</code>, <code>python3 verify.py</code>, <code>python3 publish.py</code> and <code>python3 publish.py --check</code>. Report existing failures separately. Test the room through the map. Check superscripts, fractions, writing space, print pagination, grading and retry. Fix shared tooling if needed and regenerate.</p>
+<p>Return a reviewable change with test results. After acceptance, run <code>./scripts/update.py</code> and reopen the room. Opening this PDF awards no progress.</p>
+<footer><span>PRIMROSE-PLACEHOLDER-1 · $id</span><span>2 / 2</span></footer>
+</section>
+</html>

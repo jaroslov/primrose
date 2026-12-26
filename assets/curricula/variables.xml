@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="variables" version="1" kind="placeholder" level="Grade 6" title="Variables and graphs" tranche="6-m4t3">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Variables and graphs.</c:completion>
+    <c:teacher>Name the input, output and units of each quantity.</c:teacher>
+    <c:parent>Variables and graphs</c:parent>
+    <c:goal>Practice variables and graphs.</c:goal>
+    <c:activity>Name the input, output and units of each quantity.</c:activity>
+    <c:hint>Name the input, output and units of each quantity.</c:hint>
+  </c:guidance>
+</c:curriculum>

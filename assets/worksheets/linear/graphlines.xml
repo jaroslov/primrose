@@ -1,0 +1,171 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="graphlines">
+  <w:title>Graph linear equations</w:title>
+  <w:gate competency="linear" level="graphlines" after="pointslope" />
+  <s:student book="21754941" page="260" exercise="278" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Locate one point from the given form and use the slope to locate a second point.</w:objective>
+    <w:probe>Compare a fixed fare plus a per-mile fee with a fare charged entirely per mile.</w:probe>
+    <w:item id="1" answer="Explain how each of the three equation forms yields points.">Write</w:item>
+    <w:item id="2" answer="Check intercepts and rise over run for both lines.">1a–b</w:item>
+    <w:item id="3" answer="Check the given points and the signed slopes.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,-1), then rise/run 2; second: (0,1), then rise/run 2. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=2x-1 and y=2x+1 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,2), then rise/run -1; second: (0,-1), then rise/run -2. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=−x+2 and y=-2x-1 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,1), then rise/run -2; second: (0,-1), then rise/run -2. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=-2x+1 and y=-2x-1 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,2), then rise/run -1; second: (0,-2), then rise/run -1. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=−x+2 and y=−x-2 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,2), then rise/run -1; second: (0,2), then rise/run 1. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=−x+2 and y=x+2 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,-2), then rise/run 1; second: (0,2), then rise/run 1. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=x-2 and y=x+2 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,1), then rise/run -2; second: (0,1), then rise/run 2. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=-2x+1 and y=2x+1 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,-2), then rise/run 1; second: (0,-2), then rise/run -1. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=x-2 and y=−x-2 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,-1), then rise/run 2; second: (0,2), then rise/run 1. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=2x-1 and y=x+2 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="14">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,1), then rise/run -2; second: (0,-2), then rise/run -1. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=-2x+1 and y=−x-2 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="16">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,-2), then rise/run 1; second: (0,1), then rise/run 2. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=x-2 and y=2x+1 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="21">
+      <w:item id="1" answer="Slope-intercept: read b,m; point-slope: read point,m; standard: find intercepts. | Correct feature per form. | Uses slope/intercepts.">
+        <w:prompt>How can slope-intercept, point-slope, and standard forms each locate points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="First: (0,2), then rise/run -1; second: (0,1), then rise/run 2. | Both intercepts correct. | Signed slopes used.">
+        <w:prompt>Graph y=−x+2 and y=2x+1 using each y-intercept and slope.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="first" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="second" />
+      </w:item>
+      <w:item id="3" answer="Slope −1; for example, (0,1). | Computes the signed slope from the two points. | Gives a point satisfying the same line.">
+        <w:prompt>A line passes through (−2,3) and (2,−1). Give its slope and another point.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="worth">
+  <w:title>Net Worth Statements</w:title>
+  <w:gate competency="budgets" level="worth" after="interest" />
+  <s:student book="21754730" page="332" />
+  <w:work kind="native">
+    <w:objective>Assets are $1000 and debts are $1500. Find net worth. $-500.</w:objective>
+    <w:probe>Separate current balances from changes over time.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$200. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $700 and debts are $500. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Assets by $100. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $900 assets and $800 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$200. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $700 assets and $500 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$-200. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $300 and debts are $500. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Liabilities by $600. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $200 assets and $800 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$0. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $800 assets and $800 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$-500. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $100 and debts are $600. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Liabilities by $1200. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $300 assets and $1500 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$700. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $1200 assets and $500 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$100. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $400 and debts are $300. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Liabilities by $400. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $600 assets and $1000 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$-400. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $800 assets and $1200 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$-1100. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $400 and debts are $1500. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Liabilities by $100. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $700 assets and $800 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$100. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $300 assets and $200 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$-500. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $1000 and debts are $1500. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Assets by $300. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $1500 assets and $1200 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$800. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $900 assets and $100 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$500. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $1000 and debts are $500. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Equal by $0. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $100 assets and $100 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$-900. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $300 assets and $1200 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$-600. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $600 and debts are $1200. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Liabilities by $100. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $100 assets and $200 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$700. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $900 assets and $200 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$100. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $400 and debts are $300. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Liabilities by $1100. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $400 assets and $1500 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$-100. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $100 assets and $200 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$300. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $800 and debts are $500. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Equal by $0. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $300 assets and $300 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$1100. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $1200 assets and $100 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$200. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $1000 and debts are $800. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Assets by $900. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $1000 assets and $100 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$-400. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $400 assets and $800 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$0. | Uses assets minus debts. | Keeps sign.">
+        <w:prompt>Assets are $800 and debts are $800. Find net worth.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Liabilities by $100. | Compares categories. | Finds difference.">
+        <w:prompt>A statement lists $900 assets and $1000 liabilities. Which is larger and by how much?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$100. | Subtracts liabilities. | Keeps sign.">
+        <w:prompt>Another statement has $400 assets and $300 liabilities. Find net worth.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

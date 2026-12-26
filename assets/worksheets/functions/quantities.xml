@@ -1,0 +1,290 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="quantities">
+  <w:title>Quantities and units</w:title>
+  <w:gate competency="functions" level="quantities" entry="yes" />
+  <s:student book="21754941" page="48" exercise="60" />
+  <w:work kind="placeholder">
+    <w:objective>Identify what varies independently and which quantity depends on it.</w:objective>
+    <w:probe>Draw the height of water in a glass as you pour, pause and pour again.</w:probe>
+    <w:item id="1" answer="Define dependence and give a consistent example.">Write</w:item>
+    <w:item id="2" answer="Identify quantities with units for population and arcade play.">1a–b</w:item>
+    <w:item id="3" answer="Identify quantities with units for commission and cooling.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="For 2–3 match each story to A–D across both rows. Name x and y with units. Graphs show trends only.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Independent: time, in minutes. Dependent: tea temperature, in degrees Fahrenheit. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: Tea starts near 190°F, cools quickly, then more slowly toward a room temperature of 72°F.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. B: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 600 turtles. The population multiplies by 3 each year. A player starts with $24 and each game costs $0.50.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="D: x = sales, in dollars, y = monthly pay, in dollars. A: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $4200 monthly salary plus 12% of sales. Tea starts near 190°F, cools quickly, then more slowly toward a room temperature of 72°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Independent: time, in minutes. Dependent: tea temperature, in degrees Fahrenheit. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: Tea starts near 190°F, cools quickly, then more slowly toward a room temperature of 74°F.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. B: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 360 turtles. The population multiplies by 4 each year. A player starts with $24 and each game costs $0.50.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="D: x = sales, in dollars, y = monthly pay, in dollars. A: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $1800 monthly salary plus 12% of sales. Tea starts near 190°F, cools quickly, then more slowly toward a room temperature of 74°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Independent: games played, in games. Dependent: money remaining, in dollars. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: A player starts with $24 and each game costs $0.50.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. B: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 240 turtles. The population multiplies by 2 each year. A player starts with $24 and each game costs $0.50.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A: x = sales, in dollars, y = monthly pay, in dollars. D: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $2400 monthly salary plus 10% of sales. Tea starts near 180°F, cools quickly, then more slowly toward a room temperature of 76°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Independent: time, in years. Dependent: turtle population, in turtles. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: A conservation group starts with 360 turtles. The population multiplies by 4 each year.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. B: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 360 turtles. The population multiplies by 4 each year. A player starts with $60 and each game costs $0.25.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A: x = sales, in dollars, y = monthly pay, in dollars. D: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $3000 monthly salary plus 15% of sales. Tea starts near 190°F, cools quickly, then more slowly toward a room temperature of 76°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Independent: time, in years. Dependent: turtle population, in turtles. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: A conservation group starts with 360 turtles. The population multiplies by 3 each year.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="D: x = time, in years, y = turtle population, in turtles. C: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 360 turtles. The population multiplies by 3 each year. A player starts with $24 and each game costs $1.00.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="B: x = sales, in dollars, y = monthly pay, in dollars. A: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $3600 monthly salary plus 12% of sales. Tea starts near 170°F, cools quickly, then more slowly toward a room temperature of 68°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Independent: time, in years. Dependent: turtle population, in turtles. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: A conservation group starts with 810 turtles. The population multiplies by 3 each year.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. A: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 810 turtles. The population multiplies by 3 each year. A player starts with $40 and each game costs $1.00.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="D: x = sales, in dollars, y = monthly pay, in dollars. B: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $4200 monthly salary plus 5% of sales. Tea starts near 190°F, cools quickly, then more slowly toward a room temperature of 70°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Independent: time, in minutes. Dependent: tea temperature, in degrees Fahrenheit. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: Tea starts near 170°F, cools quickly, then more slowly toward a room temperature of 76°F.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. D: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 810 turtles. The population multiplies by 2 each year. A player starts with $48 and each game costs $0.50.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A: x = sales, in dollars, y = monthly pay, in dollars. B: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $1800 monthly salary plus 5% of sales. Tea starts near 170°F, cools quickly, then more slowly toward a room temperature of 76°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Independent: sales, in dollars. Dependent: monthly pay, in dollars. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: A salesperson earns a $1800 monthly salary plus 5% of sales.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A: x = time, in years, y = turtle population, in turtles. C: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 450 turtles. The population multiplies by 2 each year. A player starts with $48 and each game costs $1.00.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="B: x = sales, in dollars, y = monthly pay, in dollars. D: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $1800 monthly salary plus 5% of sales. Tea starts near 200°F, cools quickly, then more slowly toward a room temperature of 68°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Independent: games played, in games. Dependent: money remaining, in dollars. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: A player starts with $48 and each game costs $0.25.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B: x = time, in years, y = turtle population, in turtles. C: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 360 turtles. The population multiplies by 3 each year. A player starts with $48 and each game costs $0.25.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A: x = sales, in dollars, y = monthly pay, in dollars. D: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $2400 monthly salary plus 5% of sales. Tea starts near 160°F, cools quickly, then more slowly toward a room temperature of 70°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Independent: time, in minutes. Dependent: tea temperature, in degrees Fahrenheit. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: Tea starts near 160°F, cools quickly, then more slowly toward a room temperature of 72°F.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. B: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 600 turtles. The population multiplies by 4 each year. A player starts with $40 and each game costs $0.50.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A: x = sales, in dollars, y = monthly pay, in dollars. D: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $2400 monthly salary plus 8% of sales. Tea starts near 160°F, cools quickly, then more slowly toward a room temperature of 72°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Independent: time, in minutes. Dependent: tea temperature, in degrees Fahrenheit. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: Tea starts near 170°F, cools quickly, then more slowly toward a room temperature of 74°F.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. D: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 810 turtles. The population multiplies by 2 each year. A player starts with $48 and each game costs $0.50.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="A: x = sales, in dollars, y = monthly pay, in dollars. B: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $4200 monthly salary plus 5% of sales. Tea starts near 170°F, cools quickly, then more slowly toward a room temperature of 74°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Independent: time, in minutes. Dependent: tea temperature, in degrees Fahrenheit. The dependent quantity is determined by the independent quantity.">
+        <w:prompt>Explain the difference between an independent quantity and a dependent quantity. Use this example: Tea starts near 170°F, cools quickly, then more slowly toward a room temperature of 70°F.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="C: x = time, in years, y = turtle population, in turtles. A: x = games played, in games, y = money remaining, in dollars.">
+        <w:prompt>A conservation group starts with 600 turtles. The population multiplies by 4 each year. A player starts with $48 and each game costs $0.50.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="A">
+          <g:line id="0" m="-1" b="9" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="B">
+          <g:exponential id="0" a="7" base="0.64" k="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="D: x = sales, in dollars, y = monthly pay, in dollars. B: x = time, in minutes, y = tea temperature, in degrees Fahrenheit.">
+        <w:prompt>A salesperson earns a $4200 monthly salary plus 15% of sales. Tea starts near 170°F, cools quickly, then more slowly toward a room temperature of 70°F.</w:prompt>
+        <g:plane id="0" bounds="0 10 0 10" label="C">
+          <g:exponential id="0" a="0.5" base="1.35" k="0" />
+        </g:plane>
+        <g:plane id="1" bounds="0 10 0 10" label="D">
+          <g:line id="0" m="0.8" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

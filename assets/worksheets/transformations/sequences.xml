@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sequences">
+  <w:title>Sequences of Multiple Translations</w:title>
+  <w:gate competency="transformations" level="sequences" after="translate" />
+  <s:student book="21970038" page="272" exercise="282" />
+  <w:work kind="placeholder">
+    <w:objective>Track each vertex through the transformations in order.</w:objective>
+    <w:probe>Explain your approach to sequences of multiple translations.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 plot vertices</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 connect and label</w:item>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="applications">
+  <w:title>Volume and Surface Area Problems with Prisms and Pyramids</w:title>
+  <w:gate competency="prisms" level="applications" after="volume" />
+  <s:student book="21754729" page="454" />
+  <w:work kind="native">
+    <w:objective>A box has dimensions 11,6,2. Find volume and surface area. V=132; SA=200.</w:objective>
+    <w:probe>Which faces are exposed? Distinguish square and cubic units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="V=128; SA=192. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 8,8,2. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 64 and volume 128. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="128/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 64 and height 2. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="V=132; SA=178. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 4,11,3. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 44 and volume 132. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="132/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 44 and height 3. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="V=18; SA=42. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 2,3,3. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 6 and volume 18. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 6 and height 3. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="V=550; SA=430. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 5,11,10. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 55 and volume 550. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="550/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 55 and height 10. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="V=90; SA=126. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 5,6,3. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 30 and volume 90. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 30 and height 3. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="V=858; SA=574. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 11,6,13. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 66 and volume 858. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="858/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 66 and height 13. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="V=297; SA=318. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 11,3,9. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 33 and volume 297. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="297/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 33 and height 9. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="V=224; SA=232. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 7,4,8. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 28 and volume 224. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="224/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 28 and height 8. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="V=280; SA=262. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 5,7,8. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 35 and volume 280. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="280/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 35 and height 8. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="V=693; SA=478. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 9,11,7. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 99 and volume 693. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="693/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 99 and height 7. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="V=176; SA=252. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 11,2,8. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 22 and volume 176. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="176/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 22 and height 8. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="V=810; SA=522. | Uses correct formulas. | Labels units by measure.">
+        <w:prompt>A box has dimensions 9,10,9. Find volume and surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9. | Uses V=Bh. | Divides by base area.">
+        <w:prompt>A prism has base area 90 and volume 810. Find height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="810/3. | Uses one-third prism volume. | Uses cubic units.">
+        <w:prompt>A pyramid has base area 90 and height 9. Give volume.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

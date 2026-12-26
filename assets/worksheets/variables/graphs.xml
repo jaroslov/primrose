@@ -1,0 +1,251 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="graphs">
+  <w:title>Using Graphs to Solve Problems</w:title>
+  <w:gate competency="variables" level="graphs" after="dependence" />
+  <s:student book="21754626" page="280" />
+  <w:work kind="native">
+    <w:objective>For graph y=4x+0, find y when x=3. 12</w:objective>
+    <w:probe>Name the input, output and units of each quantity.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="4 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+0, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9 | locate x then read corresponding y">
+        <w:prompt>For graph y=3x+0, find y when x=3.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="8 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+4, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="12 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+4, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="14 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+4, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="22 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+2, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="4 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+0, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="13 | locate x then read corresponding y">
+        <w:prompt>For graph y=3x+4, find y when x=3.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="8 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+4, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="7 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+3, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="19 | locate x then read corresponding y">
+        <w:prompt>For graph y=3x+4, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="8 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+4, find y when x=4.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="24 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+4, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+4, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="6 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+0, find y when x=3.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="5 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+2, find y when x=3.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+1, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="3 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+2, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="12 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+4, find y when x=4.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="11 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+3, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="2 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+0, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+0, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+3, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="7 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+2, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="13 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+1, find y when x=3.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+4, find y when x=4.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="24 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+4, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="8 | locate x then read corresponding y">
+        <w:prompt>For graph y=4x+4, find y when x=1.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="4" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+1, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="6 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+4, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="6 | locate x then read corresponding y">
+        <w:prompt>For graph y=1x+4, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="1" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="15 | locate x then read corresponding y">
+        <w:prompt>For graph y=3x+0, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="14 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+4, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="7 | locate x then read corresponding y">
+        <w:prompt>For graph y=2x+1, find y when x=3.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="2" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="19 | locate x then read corresponding y">
+        <w:prompt>For graph y=3x+4, find y when x=5.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="6 | locate x then read corresponding y">
+        <w:prompt>For graph y=3x+0, find y when x=2.</w:prompt>
+        <g:plane id="0" bounds="0 5 0 25">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

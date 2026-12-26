@@ -1,0 +1,170 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="transform">
+  <w:title>Transform a line</w:title>
+  <w:gate competency="linechanges" level="transform" entry="yes" />
+  <s:student book="21754941" page="312" exercise="328" />
+  <w:work kind="placeholder">
+    <w:objective>Compare output values at the same input to recognize vertical scaling.</w:objective>
+    <w:probe>Take a line through the origin and double every output. What happens to its slope?</w:probe>
+    <w:item id="1" answer="Explain the role of the parent function.">Write</w:item>
+    <w:item id="2" answer="Check the scaled graph, table and equation against the same factor.">1a–c</w:item>
+    <w:item id="3" answer="Verify all lines have slope 2 and pass through their assigned points.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Vertical stretch ×3; g(x)=3x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=3f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(2)=6. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(2)=2, find g(2) for g(x)=3f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and 3. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=3x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Vertical stretch ×1 and x-axis reflection; g(x)=−x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=-1f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(-2)=2. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(-2)=-2, find g(-2) for g(x)=-1f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and -1. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=−x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Vertical stretch ×2 and x-axis reflection; g(x)=-2x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=-2f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(-2)=4. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(-2)=-2, find g(-2) for g(x)=-2f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and -2. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=-2x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Vertical stretch ×1 and x-axis reflection; g(x)=−x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=-1f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(-1)=1. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(-1)=-1, find g(-1) for g(x)=-1f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and -1. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=−x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Vertical stretch ×1 and x-axis reflection; g(x)=−x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=-1f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(1)=-1. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(1)=1, find g(1) for g(x)=-1f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and -1. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=−x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Vertical stretch ×2; g(x)=2x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=2f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(1)=2. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(1)=1, find g(1) for g(x)=2f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and 2. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=2x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Vertical stretch ×2 and x-axis reflection; g(x)=-2x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=-2f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(2)=-4. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(2)=2, find g(2) for g(x)=-2f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and -2. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=-2x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Vertical stretch ×2; g(x)=2x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=2f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(-1)=-2. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(-1)=-1, find g(-1) for g(x)=2f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and 2. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=2x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="Vertical stretch ×3; g(x)=3x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=3f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(1)=3. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(1)=1, find g(1) for g(x)=3f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and 3. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=3x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="14">
+      <w:item id="1" answer="Vertical stretch ×2 and x-axis reflection; g(x)=-2x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=-2f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(-1)=2. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(-1)=-1, find g(-1) for g(x)=-2f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and -2. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=-2x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="16">
+      <w:item id="1" answer="Vertical stretch ×2; g(x)=2x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=2f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(2)=4. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(2)=2, find g(2) for g(x)=2f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and 2. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=2x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="21">
+      <w:item id="1" answer="Vertical stretch ×1 and x-axis reflection; g(x)=−x. | Identifies output factor. | Notes reflection if negative.">
+        <w:prompt>For f(x)=x, define g(x)=-1f(x). What changes in the graph?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="g(2)=-2. | Uses the same input in both functions. | Multiplies the output by the factor.">
+        <w:prompt>If f(2)=2, find g(2) for g(x)=-1f(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Both pass through (0,0); slopes are 1 and -1. | Graphs each line with its correct slope. | Identifies the shared origin.">
+        <w:prompt>Graph f(x)=x and g(x)=−x; give one shared point.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="f" />
+        <g:plane id="1" bounds="-5 5 -10 10" label="g" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

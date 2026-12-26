@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equivalent">
+  <w:title>Equivalent Expressions</w:title>
+  <w:gate competency="expressions" level="equivalent" after="variables" />
+  <s:student book="21754626" page="78" />
+  <w:work kind="native">
+    <w:objective>Simplify 5x+3x+6. 8x+6</w:objective>
+    <w:probe>Which terms can you combine?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="7x+5 | combine like x-terms only">
+        <w:prompt>Simplify 5x+2x+5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10x+8 | combine like x-terms only">
+        <w:prompt>Simplify 5x+5x+8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10x+8 | combine like x-terms only">
+        <w:prompt>Simplify 4x+6x+8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="5x+5 | combine like x-terms only">
+        <w:prompt>Simplify 2x+3x+5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+2 | combine like x-terms only">
+        <w:prompt>Simplify 5x+4x+2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10x+7 | combine like x-terms only">
+        <w:prompt>Simplify 7x+3x+7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="15x+7 | combine like x-terms only">
+        <w:prompt>Simplify 7x+8x+7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6x+8 | combine like x-terms only">
+        <w:prompt>Simplify 3x+3x+8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8x+2 | combine like x-terms only">
+        <w:prompt>Simplify 4x+4x+2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="12x+7 | combine like x-terms only">
+        <w:prompt>Simplify 5x+7x+7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11x+1 | combine like x-terms only">
+        <w:prompt>Simplify 3x+8x+1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14x+4 | combine like x-terms only">
+        <w:prompt>Simplify 7x+7x+4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="10x+2 | combine like x-terms only">
+        <w:prompt>Simplify 8x+2x+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+3 | combine like x-terms only">
+        <w:prompt>Simplify 7x+2x+3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7x+4 | combine like x-terms only">
+        <w:prompt>Simplify 5x+2x+4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="12x+8 | combine like x-terms only">
+        <w:prompt>Simplify 6x+6x+8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10x+4 | combine like x-terms only">
+        <w:prompt>Simplify 2x+8x+4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10x+6 | combine like x-terms only">
+        <w:prompt>Simplify 7x+3x+6.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="13x+2 | combine like x-terms only">
+        <w:prompt>Simplify 6x+7x+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14x+8 | combine like x-terms only">
+        <w:prompt>Simplify 8x+6x+8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5x+5 | combine like x-terms only">
+        <w:prompt>Simplify 3x+2x+5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="7x+2 | combine like x-terms only">
+        <w:prompt>Simplify 5x+2x+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10x+5 | combine like x-terms only">
+        <w:prompt>Simplify 8x+2x+5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8x+1 | combine like x-terms only">
+        <w:prompt>Simplify 3x+5x+1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="4x+3 | combine like x-terms only">
+        <w:prompt>Simplify 2x+2x+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14x+3 | combine like x-terms only">
+        <w:prompt>Simplify 7x+7x+3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16x+3 | combine like x-terms only">
+        <w:prompt>Simplify 8x+8x+3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="4x+3 | combine like x-terms only">
+        <w:prompt>Simplify 2x+2x+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11x+5 | combine like x-terms only">
+        <w:prompt>Simplify 8x+3x+5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9x+7 | combine like x-terms only">
+        <w:prompt>Simplify 4x+5x+7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="9x+3 | combine like x-terms only">
+        <w:prompt>Simplify 4x+5x+3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9x+7 | combine like x-terms only">
+        <w:prompt>Simplify 4x+5x+7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5x+5 | combine like x-terms only">
+        <w:prompt>Simplify 2x+3x+5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="9x+2 | combine like x-terms only">
+        <w:prompt>Simplify 4x+5x+2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6x+6 | combine like x-terms only">
+        <w:prompt>Simplify 2x+4x+6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5x+7 | combine like x-terms only">
+        <w:prompt>Simplify 2x+3x+7.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,194 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rigid">
+  <w:title>Rigid motions</w:title>
+  <w:gate competency="motions" level="rigid" after="congruent" />
+  <s:student book="21754884" page="58" exercise="78" />
+  <w:work kind="placeholder">
+    <w:objective>Label matching vertices and show each point moving the same distance in the same direction.</w:objective>
+    <w:probe>Trace a shape and slide, flip or turn it. Which measurements stay the same?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Label matching vertices and show each point moving the same distance in the same direction.">1a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="[[-1, 0], [2, 0], [0, 3]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (1,1); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(10); direction (-3,-1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (-3,-1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="[[-4, 1], [-1, 1], [-3, 4]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (-2,2); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(10); direction (-3,-1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (-3,-1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="[[-5, -4], [-2, -4], [-4, -1]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (-3,-3); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(10); direction (-3,-1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (-3,-1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="[[-4, 1], [-1, 1], [-3, 4]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (-2,2); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(8); direction (2,-2). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (2,-2)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="[[-4, -2], [-1, -2], [-3, 1]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (-2,-1); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(18); direction (-3,3). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (-3,3)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="[[0, -2], [3, -2], [1, 1]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (2,-1); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(10); direction (3,-1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (3,-1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="[[0, -4], [3, -4], [1, -1]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (2,-3); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(2); direction (1,-1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (1,-1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="[[-3, -3], [0, -3], [-2, 0]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (-1,-2); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(10); direction (1,3). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (1,3)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="[[-4, -2], [-1, -2], [-3, 1]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (-2,-1); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(5); direction (1,-2). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (1,-2)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="[[-1, 1], [2, 1], [0, 4]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (1,2); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(2); direction (-1,-1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (-1,-1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="[[0, -4], [3, -4], [1, -1]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (2,-3); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(2); direction (1,1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (1,1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="[[-1, 1], [2, 1], [0, 4]] | Same vector for each vertex. | Coordinates add the signed shifts.">
+        <w:prompt>Translate vertices [[-2, -1], [1, -1], [-1, 2]] by (1,2); list the image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-1 1,-1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="Distance √(2); direction (1,1). | Uses the same vector. | Distance is its vector magnitude.">
+        <w:prompt>What distance and direction does each point move under vector (1,1)?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; both side lengths and angle measures are preserved. | Lengths are unchanged. | Angles are unchanged.">
+        <w:prompt>Does a translation preserve side lengths and angle measures? State both results.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

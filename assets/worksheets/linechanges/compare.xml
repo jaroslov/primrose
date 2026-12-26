@@ -1,0 +1,218 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="compare">
+  <w:title>Compare two linear functions</w:title>
+  <w:gate competency="linechanges" level="compare" after="perpendicular" />
+  <s:student book="21754941" page="362" exercise="370" />
+  <w:work kind="placeholder">
+    <w:objective>Read the units on a graph and in a table before comparing their slopes.</w:objective>
+    <w:probe>Take a line through the origin and double every output. What happens to its slope?</w:probe>
+    <w:item id="1" answer="Describe how to find rates and initial values from both representations.">Write</w:item>
+    <w:item id="2" answer="Check input and output labels and units.">1a</w:item>
+    <w:item id="3" answer="Check both slopes and the meaning of points per dollar.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 2; B rate 2; rates are equal. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 2 and intercept -2; table B uses points [[-2, -4], [0, 0], [2, 4]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="2" b="-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-4 0,0 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 1; B rate 3; B is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 1 and intercept -2; table B uses points [[-2, -6], [0, 0], [2, 6]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="1" b="-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-6 0,0 2,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 1; B rate 1; rates are equal. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 1 and intercept -2; table B uses points [[-2, -2], [0, 0], [2, 2]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="1" b="-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-2 0,0 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 1; B rate 3; B is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 1 and intercept 2; table B uses points [[-2, -8], [0, -2], [2, 4]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="1" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-8 0,-2 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 1; B rate 2; B is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 1 and intercept -2; table B uses points [[-2, -2], [0, 2], [2, 6]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="1" b="-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-2 0,2 2,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 3; B rate 2; A is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 3 and intercept 2; table B uses points [[-2, -4], [0, 0], [2, 4]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="3" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-4 0,0 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 3; B rate 1; A is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 3 and intercept 0; table B uses points [[-2, -2], [0, 0], [2, 2]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-2 0,0 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 2; B rate 1; A is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 2 and intercept 0; table B uses points [[-2, 0], [0, 2], [2, 4]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,0 0,2 2,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 1; B rate 2; B is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 1 and intercept 0; table B uses points [[-2, -6], [0, -2], [2, 2]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-6 0,-2 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 2; B rate 3; B is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 2 and intercept 0; table B uses points [[-2, -6], [0, 0], [2, 6]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="2" b="0" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-6 0,0 2,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="12">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 2; B rate 2; rates are equal. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 2 and intercept 2; table B uses points [[-2, -2], [0, 2], [2, 6]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="2" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-2 0,2 2,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="14">
+      <w:item id="1" answer="Slope=Δoutput/Δinput; initial value is output at input 0. | Rate per input. | Finds value at 0.">
+        <w:prompt>How do you read a slope and initial value from a graph and a table?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="A rate 1; B rate 3; B is greater. | Reads each slope in output units per input unit. | Compares the rates, not the intercepts.">
+        <w:prompt>Graph A has slope 1 and intercept 2; table B uses points [[-2, -4], [0, 2], [2, 8]]. Compare rates.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="A">
+          <g:line id="0" m="1" b="2" />
+        </g:plane>
+        <g:plane id="1" bounds="-5 5 -10 10" label="B">
+          <g:points id="0" points="-2,-4 0,2 2,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Rides per dollar; rides at $0. | Correct unit order. | Interprets intercept.">
+        <w:prompt>A table gives rides per dollar. State the units of its slope and what its intercept means.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

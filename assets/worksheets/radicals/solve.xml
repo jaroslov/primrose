@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="solve">
+  <w:title>Solving Radical Equations</w:title>
+  <w:gate competency="radicals" level="solve" after="simplify" />
+  <s:student book="21968586" page="314" />
+  <w:work kind="native">
+    <w:objective>Solve √(x−(4))=8. 68</w:objective>
+    <w:probe>Check each candidate in the original equation.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="43 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-6))=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="86 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(5))=9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="58 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-6))=8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="17 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-8))=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(1))=7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(4))=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="67 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(3))=8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="79 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-2))=9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(7))=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="74 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-7))=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(2))=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="88 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(7))=9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="4 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(0))=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-6))=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="33 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(8))=5.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="75 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-6))=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="76 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-5))=9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(7))=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="19 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(3))=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-6))=9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-3))=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="5 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(1))=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="41 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(5))=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-2))=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="40 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(4))=6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="57 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-7))=8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(3))=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-6))=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(1))=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(0))=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="55 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(6))=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="77 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-4))=9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(1))=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="80 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-1))=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="44 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(-5))=7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21 | square both sides | check the original radical equation">
+        <w:prompt>Solve √(x−(5))=4.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

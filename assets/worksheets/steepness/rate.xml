@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rate">
+  <w:title>Steepness and unit rates</w:title>
+  <w:gate competency="steepness" level="rate" after="constant" />
+  <s:student book="21754884" page="288" exercise="306" />
+  <w:work kind="placeholder">
+    <w:objective>Relate vertical change to horizontal change and include units.</w:objective>
+    <w:probe>Draw two different right triangles along the same ramp. Compare their rise over run.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Relate vertical change to horizontal change and include units.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="-3 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -6 over 2 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 12 over 4 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -6 over 2 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="3 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 6 over 2 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-4 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -4 over 1 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -6 over 2 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="4 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 4 over 1 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 4 over 2 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 2 over 1 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="-1 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -5 over 5 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-3 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -12 over 4 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-2 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -4 over 2 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-4 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -20 over 5 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 12 over 3 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -12 over 4 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="4 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 4 over 1 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 3 over 3 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -3 over 3 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-4 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -4 over 1 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 6 over 2 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 2 over 1 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 4 over 2 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 10 over 5 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 12 over 3 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-4 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -20 over 5 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-3 miles per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -6 over 2 horizontally. Give rate in miles per hour.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -2 over 2 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="2 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 2 over 1 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -1 over 1 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3 dollars per hour; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -3 over 1 horizontally. Give rate in dollars per hour.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="3 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 3 over 1 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 1 over 1 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-3 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -15 over 5 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="-2 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -8 over 4 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-1 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by -3 over 3 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 liters per minute; signed rise divided by positive run gives rate.">
+        <w:prompt>A line changes vertically by 6 over 2 horizontally. Give rate in liters per minute.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

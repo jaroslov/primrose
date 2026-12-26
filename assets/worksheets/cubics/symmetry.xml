@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="symmetry">
+  <w:title>Symmetric Functions</w:title>
+  <w:gate competency="cubics" level="symmetry" entry="yes" />
+  <s:student book="23176983" page="521" />
+  <w:work kind="native">
+    <w:objective>Is f(x)=x⁴+7x²+1 even, odd, or neither? Even.</w:objective>
+    <w:probe>Compare the values at opposite inputs.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+4x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+4x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴−1x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³−1x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴−3x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³−3x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+1x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+1x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+7x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+7x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+3x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+3x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+5x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+5x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+2x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+2x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴−2x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³−2x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+6x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+6x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+8x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+8x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="Even. | Checks f(−x). | Uses even powers.">
+        <w:prompt>Is f(x)=x⁴+9x²+1 even, odd, or neither?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Odd. | Checks f(−x)=−f(x). | Uses odd powers.">
+        <w:prompt>Is f(x)=x³+9x odd, even, or neither?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Origin symmetry. | States 180° rotational symmetry. | Relates f(−x) to −f(x).">
+        <w:prompt>What symmetry does an odd function have?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

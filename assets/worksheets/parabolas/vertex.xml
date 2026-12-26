@@ -1,0 +1,159 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="vertex">
+  <w:title>Horizontal shifts and vertex form</w:title>
+  <w:gate competency="parabolas" level="vertex" after="vertical" />
+  <s:student book="21754939" page="252" exercise="274" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Read the input that makes the squared factor zero to locate the vertex.</w:objective>
+    <w:probe>Sketch two parabolas with the same shape but different lowest points. How could their equations differ?</w:probe>
+    <w:item id="1" answer="Relate input scaling to the coefficient of the squared term.">Write</w:item>
+    <w:item id="2" answer="Check the first two equations and corresponding graphs.">1a–b</w:item>
+    <w:item id="3" answer="Check the translations, scale factors and vertex locations.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Vertex (1, 1). Horizontal displacement 1, with positive right.">
+        <w:prompt>Given g(x) = − 2(x − 1)² + 1, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens down. Images (0, -1) and (2, -1).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="9f(x). Horizontal distances multiplied by 1/3.">
+        <w:prompt>For f(x) = x², rewrite f(3x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Vertex (-1, 1). Horizontal displacement -1, with positive right.">
+        <w:prompt>Given g(x) = 2(x +  1)² + 1, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (-2, 3) and (0, 3).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="4f(x). Horizontal distances multiplied by 1/2.">
+        <w:prompt>For f(x) = x², rewrite f(2x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Vertex (1, -1). Horizontal displacement 1, with positive right.">
+        <w:prompt>Given g(x) = (x − 1)² − 1, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (0, 0) and (2, 0).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="9f(x). Horizontal distances multiplied by 1/3.">
+        <w:prompt>For f(x) = x², rewrite f(3x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Vertex (1, 1). Horizontal displacement 1, with positive right.">
+        <w:prompt>Given g(x) = (x − 1)² + 1, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (0, 2) and (2, 2).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="16f(x). Horizontal distances multiplied by 1/4.">
+        <w:prompt>For f(x) = x², rewrite f(4x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Vertex (2, -1). Horizontal displacement 2, with positive right.">
+        <w:prompt>Given g(x) = −(x − 2)² − 1, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens down. Images (1, -2) and (3, -2).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="16f(x). Horizontal distances multiplied by 1/4.">
+        <w:prompt>For f(x) = x², rewrite f(4x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Vertex (3, 2). Horizontal displacement 3, with positive right.">
+        <w:prompt>Given g(x) = (x − 3)² + 2, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (2, 3) and (4, 3).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="9f(x). Horizontal distances multiplied by 1/3.">
+        <w:prompt>For f(x) = x², rewrite f(3x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Vertex (-3, -1). Horizontal displacement -3, with positive right.">
+        <w:prompt>Given g(x) = (x +  3)² − 1, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (-4, 0) and (-2, 0).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="9f(x). Horizontal distances multiplied by 1/3.">
+        <w:prompt>For f(x) = x², rewrite f(3x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Vertex (3, 1). Horizontal displacement 3, with positive right.">
+        <w:prompt>Given g(x) = (x − 3)² + 1, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (2, 2) and (4, 2).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="9f(x). Horizontal distances multiplied by 1/3.">
+        <w:prompt>For f(x) = x², rewrite f(3x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Vertex (1, 2). Horizontal displacement 1, with positive right.">
+        <w:prompt>Given g(x) = (x − 1)² + 2, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (0, 3) and (2, 3).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="9f(x). Horizontal distances multiplied by 1/3.">
+        <w:prompt>For f(x) = x², rewrite f(3x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Vertex (-3, 2). Horizontal displacement -3, with positive right.">
+        <w:prompt>Given g(x) = (x +  3)² + 2, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (-4, 3) and (-2, 3).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="16f(x). Horizontal distances multiplied by 1/4.">
+        <w:prompt>For f(x) = x², rewrite f(4x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Vertex (-1, 2). Horizontal displacement -1, with positive right.">
+        <w:prompt>Given g(x) = (x +  1)² + 2, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens up. Images (-2, 3) and (0, 3).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="9f(x). Horizontal distances multiplied by 1/3.">
+        <w:prompt>For f(x) = x², rewrite f(3x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Vertex (1, 2). Horizontal displacement 1, with positive right.">
+        <w:prompt>Given g(x) = − 2(x − 1)² + 2, find the vertex and name the horizontal translation from y = x².</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opens down. Images (0, 0) and (2, 0).">
+        <w:prompt>Sketch g and mark the images of the parent points (−1, 1) and (1, 1).</w:prompt>
+        <g:plane id="0" bounds="-6 6 -6 6" />
+      </w:item>
+      <w:item id="3" answer="4f(x). Horizontal distances multiplied by 1/2.">
+        <w:prompt>For f(x) = x², rewrite f(2x) as a multiple of f(x). Describe the horizontal scale.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

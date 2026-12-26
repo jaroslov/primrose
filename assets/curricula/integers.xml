@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="integers" version="1" kind="placeholder" level="Grade 6" title="Integer operations" tranche="6-m3t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Integer operations.</c:completion>
+    <c:teacher>Predict the sign before computing.</c:teacher>
+    <c:parent>Integer operations</c:parent>
+    <c:goal>Practice integer operations.</c:goal>
+    <c:activity>Predict the sign before computing.</c:activity>
+    <c:hint>Predict the sign before computing.</c:hint>
+  </c:guidance>
+</c:curriculum>

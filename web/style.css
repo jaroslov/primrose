@@ -28,3 +28,5 @@ header a.map-link { font:600 15px system-ui; margin-right:0 }
   #review p, article p, article ul { margin: 0 0 7pt; }
   article h2 { font-size: 18pt; margin: 0 0 9pt; }
 }
+#assignments a{display:block;margin:8px 0}
+@media print{#assignments{display:none}}

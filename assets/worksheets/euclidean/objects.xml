@@ -1,0 +1,12 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="objects">
+  <w:title>Points, Lines, Planes, Rays, and Line Segments</w:title>
+  <w:gate competency="euclidean" level="objects" entry="yes" />
+  <s:student book="21970038" page="48" exercise="60" />
+  <w:work kind="placeholder">
+    <w:objective>Which statements follow from the definitions?</w:objective>
+    <w:probe>Explain your approach to points, lines, planes, rays, and line segments.</w:probe>
+    <w:item id="1" answer="Check the definition or explanation against the stated geometric relationships.">Write</w:item>
+    <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1</w:item>
+    <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">2</w:item>
+  </w:work>
+</w:worksheet>

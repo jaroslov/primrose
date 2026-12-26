@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="proportions">
+  <w:title>Solving Proportions Using Means and Extremes</w:title>
+  <w:gate competency="proportions" level="proportions" after="fractions" />
+  <s:student book="21754730" page="118" />
+  <w:work kind="native">
+    <w:objective>Solve 5/8=x/(x+8). x=40/3.</w:objective>
+    <w:probe>Keep the units in the same order on both sides.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=72/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 8/9=x/(x+9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=90/8. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 8/9=10/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×40 equals 24×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 24, 5, and 40 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=20/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 4/5=x/(x+5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=65/4. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 4/5=13/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×20 equals 12×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 12, 5, and 20 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=6/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 2/3=x/(x+3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=15/2. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 2/3=5/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×10 equals 6×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 6, 5, and 10 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=30/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 5/6=x/(x+6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=78/5. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 5/6=13/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×25 equals 15×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 15, 5, and 25 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=30/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 5/6=x/(x+6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=48/5. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 5/6=8/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×25 equals 15×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 15, 5, and 25 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=40/3. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 5/8=x/(x+8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=64/5. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 5/8=8/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×25 equals 15×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 15, 5, and 25 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=40/3. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 5/8=x/(x+8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=40/5. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 5/8=5/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×25 equals 15×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 15, 5, and 25 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=56/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 7/8=x/(x+8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=48/7. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 7/8=6/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×35 equals 21×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 21, 5, and 35 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=30/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 5/6=x/(x+6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=54/5. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 5/6=9/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×25 equals 15×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 15, 5, and 25 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=90/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 9/10=x/(x+10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=130/9. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 9/10=13/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×45 equals 27×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 27, 5, and 45 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=40/3. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 5/8=x/(x+8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=32/5. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 5/8=4/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×25 equals 15×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 15, 5, and 25 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=90/1. | Cross multiplies. | Solves for x.">
+        <w:prompt>Solve 9/10=x/(x+10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=120/9. | Uses means-extremes product. | Isolates y.">
+        <w:prompt>Solve 9/10=12/y.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; 3×45 equals 27×5. | Multiplies extremes. | Compares means product.">
+        <w:prompt>Are 3, 27, 5, and 45 proportional means/extremes?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

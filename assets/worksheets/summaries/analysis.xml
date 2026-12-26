@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="analysis">
+  <w:title>Collecting, Displaying, and Analyzing Data</w:title>
+  <w:gate competency="summaries" level="analysis" after="quartiles" />
+  <s:student book="21754626" page="570" />
+  <w:work kind="native">
+    <w:objective>Seven students report walking times in minutes: 24, 23, 23, 25, 31, 20, 28. Make a frequency table. 23 occurs twice, all others once.</w:objective>
+    <w:probe>Sort the data first and check the middle position.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="33 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 51, 47, 33, 38, 43, 33, 29. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 51, 47, 33, 38, 43, 33, 29 minutes. How many exceed 38 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 51, 47, 33, 38, 43, 33, 29, replace 51 by 121. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="11 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 18, 23, 11, 13, 12, 6, 11. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 18, 23, 11, 13, 12, 6, 11 minutes. How many exceed 12 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 18, 23, 11, 13, 12, 6, 11, replace 23 by 93. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="30 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 35, 42, 40, 41, 30, 30, 29. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 35, 42, 40, 41, 30, 30, 29 minutes. How many exceed 35 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 35, 42, 40, 41, 30, 30, 29, replace 42 by 112. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="14 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 14, 23, 28, 9, 16, 18, 14. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 14, 23, 28, 9, 16, 18, 14 minutes. How many exceed 16 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 14, 23, 28, 9, 16, 18, 14, replace 28 by 98. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="12 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 14, 12, 9, 12, 20, 13, 17. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 14, 12, 9, 12, 20, 13, 17 minutes. How many exceed 13 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 14, 12, 9, 12, 20, 13, 17, replace 20 by 90. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="24 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 24, 29, 24, 21, 34, 37, 40. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 24, 29, 24, 21, 34, 37, 40 minutes. How many exceed 29 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 24, 29, 24, 21, 34, 37, 40, replace 40 by 110. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="32 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 39, 32, 44, 34, 27, 32, 33. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 39, 32, 44, 34, 27, 32, 33 minutes. How many exceed 33 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 39, 32, 44, 34, 27, 32, 33, replace 44 by 114. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="14 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 14, 18, 14, 22, 26, 12, 24. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 14, 18, 14, 22, 26, 12, 24 minutes. How many exceed 18 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 14, 18, 14, 22, 26, 12, 24, replace 26 by 96. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="12 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 23, 12, 16, 20, 9, 26, 12. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 23, 12, 16, 20, 9, 26, 12 minutes. How many exceed 16 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 23, 12, 16, 20, 9, 26, 12, replace 26 by 96. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="21 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 24, 37, 27, 16, 32, 21, 21. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 24, 37, 27, 16, 32, 21, 21 minutes. How many exceed 24 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 24, 37, 27, 16, 32, 21, 21, replace 37 by 107. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="21 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 30, 21, 31, 21, 20, 29, 25. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 30, 21, 31, 21, 20, 29, 25 minutes. How many exceed 25 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 30, 21, 31, 21, 20, 29, 25, replace 31 by 101. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="21 occurs twice, all others once. | Label minutes and counts.">
+        <w:prompt>Seven students report walking times in minutes: 21, 39, 16, 21, 34, 29, 25. Make a frequency table.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | Exclude times equal to the threshold.">
+        <w:prompt>Walking times are 21, 39, 16, 21, 34, 29, 25 minutes. How many exceed 25 minutes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Mean increases by 10, median stays fixed. | The sum rises by 70 and the middle rank stays fixed.">
+        <w:prompt>For times 21, 39, 16, 21, 34, 29, 25, replace 39 by 109. Compare the mean and median changes.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

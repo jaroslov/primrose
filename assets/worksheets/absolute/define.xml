@@ -1,0 +1,179 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="define">
+  <w:title>Defining Absolute Value Functions</w:title>
+  <w:gate competency="absolute" level="define" entry="yes" />
+  <s:student book="23176983" page="49" />
+  <w:work kind="native">
+    <w:objective>For f(x)=10|x−(-2)|+(-6), give vertex and range. Vertex (-2,-6); y≥-6.</w:objective>
+    <w:probe>Treat absolute value as distance from a reference point.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Vertex (1,-6); y≥-6. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=7|x−(1)|+(-6), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum 6 at x=-1. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=7|x+(1)|−(-6), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0,4); opens up. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-3,10 0,4 3,10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Vertex (4,-5); y≥-5. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=3|x−(4)|+(-5), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum 5 at x=-4. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=3|x+(4)|−(-5), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0,-3); opens up. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-3,3 0,-3 3,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Vertex (-5,-5); y≥-5. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=1|x−(-5)|+(-5), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum 5 at x=5. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=1|x+(-5)|−(-5), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (1,-2); opens up. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-2,1 1,-2 4,1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Vertex (4,3); y≥3. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=4|x−(4)|+(3), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum -3 at x=-4. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=4|x+(4)|−(3), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (-2,1); opens up. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-5,7 -2,1 1,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Vertex (-2,-5); y≥-5. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=4|x−(-2)|+(-5), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum 5 at x=2. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=4|x+(-2)|−(-5), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (2,3); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-1,0 2,3 5,0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Vertex (-2,6); y≥6. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=10|x−(-2)|+(6), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum -6 at x=2. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=10|x+(-2)|−(6), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (1,4); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-2,-2 1,4 4,-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Vertex (-5,2); y≥2. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=10|x−(-5)|+(2), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum -2 at x=5. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=10|x+(-5)|−(2), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0,-4); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-3,-10 0,-4 3,-10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Vertex (-4,1); y≥1. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=6|x−(-4)|+(1), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum -1 at x=4. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=6|x+(-4)|−(1), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (-4,-3); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-7,-9 -4,-3 -1,-9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Vertex (-1,1); y≥1. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=4|x−(-1)|+(1), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum -1 at x=1. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=4|x+(-1)|−(1), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (-2,-1); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-5,-7 -2,-1 1,-7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Vertex (4,-1); y≥-1. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=8|x−(4)|+(-1), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum 1 at x=-4. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=8|x+(4)|−(-1), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (0,-2); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="-3,-5 0,-2 3,-5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Vertex (-6,1); y≥1. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=10|x−(-6)|+(1), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum -1 at x=6. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=10|x+(-6)|−(1), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (3,-4); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="0,-7 3,-4 6,-7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Vertex (3,2); y≥2. | Locates vertex. | Uses opening direction.">
+        <w:prompt>For f(x)=8|x−(3)|+(2), give vertex and range.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Minimum -2 at x=-3. | Reads vertical shift. | Uses absolute-value vertex.">
+        <w:prompt>For g(x)=8|x+(3)|−(2), where is its minimum?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Vertex (3,4); opens down. | Identifies vertex. | Identifies opening.">
+        <w:prompt>Read the vertex and opening direction from this graph.</w:prompt>
+        <g:plane id="0" bounds="-8 8 -10 10">
+          <g:polyline id="0" points="0,1 3,4 6,1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

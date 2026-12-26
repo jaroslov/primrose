@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="formula">
+  <w:title>Apply the quadratic formula</w:title>
+  <w:gate competency="quadratics" level="formula" after="factor" />
+  <s:student book="21754939" page="408" exercise="427" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Place the equation in standard form and keep each signed coefficient in parentheses during substitution.</w:objective>
+    <w:probe>Sketch a parabola above the horizontal axis. How could moving it down change its number of zeros?</w:probe>
+    <w:item id="1" answer="Check the motion equation with consistent distance, time and velocity units.">2a</w:item>
+    <w:item id="2" answer="Check both roots and select the meaningful time.">2b</w:item>
+    <w:item id="3" answer="Compare the discriminant predictions to the real roots found.">3a–b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="−5t² + 15t + 50 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 50 m high at signed velocity 15 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 1225. Roots −2 and 5, only 5 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 4. There are 2 distinct real roots.">
+        <w:prompt>For x² − 4x + 3 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="−5t² + 15t + 50 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 50 m high at signed velocity 15 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 1225. Roots −2 and 5, only 5 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = -4. There are 0 distinct real roots.">
+        <w:prompt>For x² + 2x + 2 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="−5t² + 20t + 60 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 60 m high at signed velocity 20 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 1600. Roots −2 and 6, only 6 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = -8. There are 0 distinct real roots.">
+        <w:prompt>For x² − 6x + 11 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="−5t² + 10t + 40 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 40 m high at signed velocity 10 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 900. Roots −2 and 4, only 4 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 8. There are 2 distinct real roots.">
+        <w:prompt>For x² + 6x + 7 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="−5t² + 45 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 45 m high at signed velocity 0 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 900. Roots −3 and 3, only 3 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 4. There are 2 distinct real roots.">
+        <w:prompt>For x² − 6x + 8 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="−5t² + 5t + 30 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 30 m high at signed velocity 5 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 625. Roots −2 and 3, only 3 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 8. There are 2 distinct real roots.">
+        <w:prompt>For x² − 6x + 7 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="−5t² + 5t + 60 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 60 m high at signed velocity 5 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 1225. Roots −3 and 4, only 4 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = -8. There are 0 distinct real roots.">
+        <w:prompt>For x² − 6x + 11 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="−5t² + 20t + 60 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 60 m high at signed velocity 20 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 1600. Roots −2 and 6, only 6 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 4. There are 2 distinct real roots.">
+        <w:prompt>For x² + 4x + 3 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="−5t² + 15t + 50 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 50 m high at signed velocity 15 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 1225. Roots −2 and 5, only 5 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 4. There are 2 distinct real roots.">
+        <w:prompt>For x² + 6x + 8 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="−5t² + 10t + 15 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 15 m high at signed velocity 10 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 400. Roots −1 and 3, only 3 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = -8. There are 0 distinct real roots.">
+        <w:prompt>For x² + 2x + 3 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="−5t² + 15t + 20 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 20 m high at signed velocity 15 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 625. Roots −1 and 4, only 4 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 8. There are 2 distinct real roots.">
+        <w:prompt>For x² − 4x + 2 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="−5t² − 5t + 30 = 0. Use height in m and time in s.">
+        <w:prompt>A ball starts 30 m high at signed velocity -5 m/s. Gravity contributes −5t² m after t seconds. Set up the ground equation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Discriminant 625. Roots −3 and 2, only 2 s is after launch.">
+        <w:prompt>Use the quadratic formula. Give both roots and explain which time represents impact.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="D = 8. There are 2 distinct real roots.">
+        <w:prompt>For x² + 6x + 7 = 0, use the discriminant to count real solutions.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

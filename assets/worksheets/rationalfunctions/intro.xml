@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="intro">
+  <w:title>Introduction to Rational Functions</w:title>
+  <w:gate competency="rationalfunctions" level="intro" entry="yes" />
+  <s:student book="21968586" page="40" />
+  <w:work kind="native">
+    <w:objective>For f(x)=(4x+9)/(x−1), state the domain restriction. x≠1</w:objective>
+    <w:probe>Record excluded inputs before simplifying.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x≠8 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(12x+5)/(x−8), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠5 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(8x+3)/(x−5), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠4 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(7x+8)/(x−4), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x≠7 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(4x+3)/(x−7), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠2 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(8x+8)/(x−2), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠2 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(3x+3)/(x−2), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x≠3 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(8x+8)/(x−3), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(12x+6)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(2x+5)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(5x+8)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠6 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(10x+7)/(x−6), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠6 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(2x+6)/(x−6), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x≠2 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(9x+3)/(x−2), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠7 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(8x+3)/(x−7), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠6 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(10x+7)/(x−6), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(12x+8)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(12x+3)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠2 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(9x+1)/(x−2), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x≠6 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(9x+4)/(x−6), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠8 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(7x+2)/(x−8), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠4 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(11x+7)/(x−4), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x≠3 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(10x+9)/(x−3), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠9 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(10x+8)/(x−9), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(6x+6)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x≠9 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(9x+3)/(x−9), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠8 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(9x+7)/(x−8), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠3 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(3x+2)/(x−3), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x≠7 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(8x+1)/(x−7), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(11x+4)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠9 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(7x+4)/(x−9), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x≠9 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(10x+7)/(x−9), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠8 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(5x+4)/(x−8), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(4x+6)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x≠2 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(11x+5)/(x−2), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x≠1 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(6x+7)/(x−1), state the domain restriction.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x≠5 | denominator cannot be zero | exclude only the forbidden input">
+        <w:prompt>For f(x)=(5x+7)/(x−5), state the domain restriction.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

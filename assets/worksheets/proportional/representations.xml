@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="representations">
+  <w:title>Constant of Proportionality in Multiple Representations</w:title>
+  <w:gate competency="proportional" level="representations" after="graphs" />
+  <s:student book="21754730" page="194" />
+  <w:work kind="native">
+    <w:objective>A table has x=5,10 and y=55,110. Give its rule. y=11x.</w:objective>
+    <w:probe>Is the ratio of output to nonzero input constant?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y=8x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=7,14 and y=56,112. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=8x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 8 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=8x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 8 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y=4x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=10,20 and y=40,80. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 4 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=4x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 4 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y=2x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=2,4 and y=4,8. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 2 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=2x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 2 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y=5x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=10,20 and y=50,100. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 5 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 5 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y=5x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=5,10 and y=25,50. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 5 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 5 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y=11x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=5,10 and y=55,110. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 11 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=11x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 11 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y=11x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=2,4 and y=22,44. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 11 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=11x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 11 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y=7x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=3,6 and y=21,42. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=7x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 7 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=7x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 7 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y=5x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=6,12 and y=30,60. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 5 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=5x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 5 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y=9x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=10,20 and y=90,180. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 9 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=9x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 9 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y=11x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=1,2 and y=11,22. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 11 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=11x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 11 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y=9x. | Finds constant ratio. | Writes y=kx.">
+        <w:prompt>A table has x=9,18 and y=81,162. Give its rule.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9x. | Reads slope as k. | Uses origin intercept.">
+        <w:prompt>A graph has slope 9 through the origin. Give the proportional rule.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=9x. | Names variables. | Uses items per box.">
+        <w:prompt>A store sells 9 items per box. Write a rule for boxes x and items y.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

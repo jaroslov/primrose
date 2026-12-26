@@ -1,0 +1,182 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="diagonals">
+  <w:title>Lengths and diagonals</w:title>
+  <w:gate competency="righttriangles" level="diagonals" after="distance" />
+  <s:student book="21754882" page="444" exercise="456" />
+  <w:work kind="placeholder">
+    <w:objective>Identify perpendicular legs for each diagonal and check units.</w:objective>
+    <w:probe>Measure the sides of a rectangular screen. Predict the diagonal and check it.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Identify perpendicular legs for each diagonal and check units.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="√(130) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 9 by 7 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 9,0 9,7 0,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=81+4; d=√(85). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 9 by 2. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 2 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="√(61) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 5 by 6 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 5,0 5,6 0,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=16+81; d=√(97). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 4 by 9. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 3 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="√(25) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 3 by 4 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 3,0 3,4 0,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=16+25; d=√(41). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 4 by 5. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 3 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="√(100) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 6 by 8 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 6,0 6,8 0,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=16+81; d=√(97). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 4 by 9. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 4 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="√(100) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 6 by 8 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 6,0 6,8 0,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=64+36; d=√(100). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 8 by 6. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 3 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="√(97) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 4 by 9 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 4,0 4,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=64+36; d=√(100). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 8 by 6. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 7 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="√(97) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 4 by 9 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 4,0 4,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=16+25; d=√(41). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 4 by 5. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 9 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="√(130) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 7 by 9 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 7,0 7,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=25+36; d=√(61). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 5 by 6. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 8 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="√(100) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 6 by 8 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 6,0 6,8 0,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=49+81; d=√(130). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 7 by 9. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 8 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="√(53) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 2 by 7 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 2,0 2,7 0,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=16+81; d=√(97). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 4 by 9. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 7 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="√(97) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 4 by 9 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 4,0 4,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=9+16; d=√(25). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 3 by 4. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 8 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="√(53) units. | Uses perpendicular side lengths. | Includes length units.">
+        <w:prompt>A rectangle is 2 by 7 units. Find its diagonal.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 2,0 2,7 0,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="d²=9+64; d=√(73). | Uses width and height as legs. | Uses diagonal as hypotenuse.">
+        <w:prompt>A rectangular screen is 3 by 8. What equation gives its diagonal d?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9√2 units. | Uses equal perpendicular sides. | Gives exact radical form.">
+        <w:prompt>A square has side 9 units. Give its exact diagonal.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

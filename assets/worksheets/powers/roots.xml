@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="roots">
+  <w:title>Rewrite square roots</w:title>
+  <w:gate competency="powers" level="roots" after="geometric" />
+  <s:student book="21754939" page="96" exercise="106" />
+  <w:work kind="placeholder">
+    <w:objective>Find a perfect-square factor before simplifying a radical. For example, √45 = √9 · √5 = 3√5.</w:objective>
+    <w:probe>What is the largest square you can factor out of 72?</w:probe>
+    <w:item id="1" answer="Connect side length to the square root of area. Check the explanation and correct use of the radical.">Write</w:item>
+    <w:item id="2" answer="2√3, √30, 3√3, 15√3. Check extracted factors and simplest forms.">1–4</w:item>
+    <w:item id="3" answer="Check multiplication and simplification separately, including all four parts of item 9. Accept equivalent exact forms.">5–9</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="3sqrt(5); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(45).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(15); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(3)sqrt(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5sqrt(5); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(5^2·5).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="4sqrt(7); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(112).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(30); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(5)sqrt(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3sqrt(7); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(3^2·7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="6sqrt(3); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(108).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(15); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(3)sqrt(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4sqrt(3); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(4^2·3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="5sqrt(7); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(175).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(6); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(2)sqrt(3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2sqrt(7); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(2^2·7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3sqrt(2); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(18).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(15); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(3)sqrt(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5sqrt(2); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(5^2·2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="5sqrt(7); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(175).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2sqrt(7); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(4)sqrt(7).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2sqrt(7); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(2^2·7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5sqrt(2); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(50).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(6); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(2)sqrt(3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2sqrt(2); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(2^2·2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2sqrt(7); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(28).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(15); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(3)sqrt(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4sqrt(7); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(4^2·7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="5sqrt(3); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(75).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(15); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(3)sqrt(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2sqrt(3); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(2^2·3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3sqrt(3); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(27).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(30); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(5)sqrt(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4sqrt(3); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(4^2·3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="3sqrt(3); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(27).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(30); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(5)sqrt(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5sqrt(3); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(5^2·3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="6sqrt(5); extract the largest square factor.">
+        <w:prompt>Simplify sqrt(180).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="sqrt(30); combine radicands and extract squares.">
+        <w:prompt>Simplify sqrt(5)sqrt(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5sqrt(5); extract the perfect-square factor.">
+        <w:prompt>Simplify sqrt(5^2·5).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

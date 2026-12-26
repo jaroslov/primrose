@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="products">
+  <w:title>Multiplying and Dividing Integers</w:title>
+  <w:gate competency="integers" level="products" after="subtract" />
+  <s:student book="21754627" page="676" />
+  <w:work kind="native">
+    <w:objective>Evaluate (1)×(5). 5</w:objective>
+    <w:probe>Predict the sign before computing.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="77 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (7)×(11).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-9 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (-72)÷(8).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="32 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (8)×(4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-24 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (2)×(-12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-9 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (81)÷(-9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-40 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (10)×(-4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="0 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (0)×(-9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (54)÷(9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-12 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-4)×(3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="77 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-11)×(-7).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-4 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (-8)÷(2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-11 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-1)×(11).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-88 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (8)×(-11).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (-1)÷(-1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-16 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-4)×(4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="70 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (10)×(7).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-5 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (45)÷(-9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (10)×(6).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-144 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (12)×(-12).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (-120)÷(-10).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-121 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (11)×(-11).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="28 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (4)×(7).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (-27)÷(-9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-60 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (12)×(-5).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="-36 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (9)×(-4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (33)÷(11).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="48 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-4)×(-12).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="22 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-11)×(-2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-10 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (-90)÷(9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (0)×(10).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="100 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-10)×(-10).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (36)÷(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-77 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-7)×(11).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="108 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-12)×(-9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | divide magnitudes and check the signs">
+        <w:prompt>Evaluate (-42)÷(-7).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-48 | multiply signs, then magnitudes">
+        <w:prompt>Evaluate (-8)×(6).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

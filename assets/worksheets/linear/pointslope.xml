@@ -1,0 +1,160 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="pointslope">
+  <w:title>Point-slope form</w:title>
+  <w:gate competency="linear" level="pointslope" after="arithmetic" />
+  <s:student book="21754941" page="244" exercise="258" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:remediation id="reciprocal">A fraction was transcribed upside down after the correct ratio was identified.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Write a line from a known point and rate. Substitute the original point to check the signs.</w:objective>
+    <w:probe>Compare a fixed fare plus a per-mile fee with a fare charged entirely per mile.</w:probe>
+    <w:item id="1" answer="Compare forms and check both point substitutions.">Write and 1–2</w:item>
+    <w:item id="2" answer="Check rates from pairs of points and contextual equations.">3–6</w:item>
+    <w:item id="3" answer="Verify each proposed equation against two data points.">7–8</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y−(-2)=2(x−(2)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope 2 through (2,-2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2x-6. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(-2)=2(x−(2)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (2,-2); another point (3,0). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(-2)=2(x−(2)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y−(1)=-1(x−(-2)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope -1 through (-2,1), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=−x-1. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(1)=-1(x−(-2)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (-2,1); another point (-1,0). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(1)=-1(x−(-2)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y−(-2)=-2(x−(-2)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope -2 through (-2,-2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-2x-6. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(-2)=-2(x−(-2)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (-2,-2); another point (-1,-4). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(-2)=-2(x−(-2)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y−(1)=-1(x−(-1)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope -1 through (-1,1), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=−x+0. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(1)=-1(x−(-1)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (-1,1); another point (0,0). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(1)=-1(x−(-1)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y−(-2)=-1(x−(1)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope -1 through (1,-2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=−x-1. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(-2)=-1(x−(1)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (1,-2); another point (2,-3). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(-2)=-1(x−(1)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y−(-2)=1(x−(1)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope 1 through (1,-2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=x-3. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(-2)=1(x−(1)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (1,-2); another point (2,-1). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(-2)=1(x−(1)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y−(1)=-2(x−(2)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope -2 through (2,1), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-2x+5. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(1)=-2(x−(2)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (2,1); another point (3,-1). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(1)=-2(x−(2)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y−(2)=1(x−(-1)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope 1 through (-1,2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=x+3. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(2)=1(x−(-1)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (-1,2); another point (0,3). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(2)=1(x−(-1)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y−(2)=-1(x−(1)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope -1 through (1,2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=−x+3. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(2)=-1(x−(1)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (1,2); another point (2,1). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(2)=-1(x−(1)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y−(1)=2(x−(1)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope 2 through (1,1), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2x-1. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(1)=2(x−(1)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (1,1); another point (2,3). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(1)=2(x−(1)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y−(2)=-2(x−(2)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope -2 through (2,2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-2x+6. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(2)=-2(x−(2)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (2,2); another point (3,0). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(2)=-2(x−(2)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y−(2)=2(x−(2)); substitution gives 0=0. | Uses the supplied point and slope. | Substitutes the original point successfully.">
+        <w:prompt>Write point-slope form for slope 2 through (2,2), then check the point.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2x-2. | Distributes the slope with correct signs. | Combines constants correctly.">
+        <w:prompt>Convert y−(2)=2(x−(2)) to slope-intercept form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Given point (2,2); another point (3,4). | Given point correct. | Rise/run correct.">
+        <w:prompt>Graph y−(2)=2(x−(2)); mark the given point and one more.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="line" />
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

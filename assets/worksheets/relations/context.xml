@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="context">
+  <w:title>Rates in context</w:title>
+  <w:gate competency="relations" level="context" after="differences" />
+  <s:student book="21754884" page="380" exercise="390" />
+  <w:work kind="placeholder">
+    <w:objective>Identify which quantity depends on the other and report the rate with units.</w:objective>
+    <w:probe>Compare two taxi fares with different starting fees and per-mile charges.</w:probe>
+    <w:item id="1" answer="Check each response and the supporting work where requested.">Write and 1</w:item>
+    <w:item id="2" answer="Identify which quantity depends on the other and report the rate with units.">2</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">3</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$7; cost depends on miles and rate is $1/mile.">
+        <w:prompt>Taxi fare starts $4, then adds $1/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$32; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $5/mile. Cost for 5 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$11; cost depends on miles and rate is $1/mile.">
+        <w:prompt>Taxi fare starts $8, then adds $1/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$13; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $5, then adds $2/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$23; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $3, then adds $5/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$15; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $2/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$17; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $2/mile. Cost for 5 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$24; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $8, then adds $4/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$14; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $6, then adds $4/mile. Cost for 2 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$11; cost depends on miles and rate is $1/mile.">
+        <w:prompt>Taxi fare starts $6, then adds $1/mile. Cost for 5 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$13; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $5, then adds $4/mile. Cost for 2 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$8; cost depends on miles and rate is $1/mile.">
+        <w:prompt>Taxi fare starts $4, then adds $1/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$17; cost depends on miles and rate is $3/mile.">
+        <w:prompt>Taxi fare starts $8, then adds $3/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$19; cost depends on miles and rate is $3/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $3/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$13; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $5, then adds $2/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$20; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $8, then adds $4/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$16; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $6, then adds $2/mile. Cost for 5 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$14; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $6, then adds $2/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$22; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $5/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$10; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $2, then adds $4/mile. Cost for 2 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$17; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $5, then adds $4/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$24; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $4, then adds $4/mile. Cost for 5 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$12; cost depends on miles and rate is $3/mile.">
+        <w:prompt>Taxi fare starts $6, then adds $3/mile. Cost for 2 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$13; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $3, then adds $5/mile. Cost for 2 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$11; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $5, then adds $2/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$23; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $8, then adds $5/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$9; cost depends on miles and rate is $1/mile.">
+        <w:prompt>Taxi fare starts $6, then adds $1/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$12; cost depends on miles and rate is $3/mile.">
+        <w:prompt>Taxi fare starts $3, then adds $3/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$11; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $2/mile. Cost for 2 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$23; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $3, then adds $5/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$28; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $8, then adds $5/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$15; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $5, then adds $2/mile. Cost for 5 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$20; cost depends on miles and rate is $4/mile.">
+        <w:prompt>Taxi fare starts $4, then adds $4/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$25; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $5, then adds $5/mile. Cost for 4 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$17; cost depends on miles and rate is $2/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $2/mile. Cost for 5 miles? State dependent quantity.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$22; cost depends on miles and rate is $5/mile.">
+        <w:prompt>Taxi fare starts $7, then adds $5/mile. Cost for 3 miles? State dependent quantity.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

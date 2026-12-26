@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equivalent">
+  <w:title>Percent, Fraction, and Decimal Equivalence</w:title>
+  <w:gate competency="percents" level="equivalent" entry="yes" />
+  <s:student book="21754627" page="368" />
+  <w:work kind="native">
+    <w:objective>Write 10% as a fraction and decimal. 1/10 and 0.1</w:objective>
+    <w:probe>Identify the quantity that represents 100%.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1/5 and 0.2 | percent means out of 100">
+        <w:prompt>Write 20% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/25 and 0.12 | percent means out of 100">
+        <w:prompt>Write 12% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/5 and 0.6 | percent means out of 100">
+        <w:prompt>Write 60% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="3/4 and 0.75 | percent means out of 100">
+        <w:prompt>Write 75% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/20 and 0.05 | percent means out of 100">
+        <w:prompt>Write 5% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/5 and 0.4 | percent means out of 100">
+        <w:prompt>Write 40% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1/4 and 0.25 | percent means out of 100">
+        <w:prompt>Write 25% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/5 and 0.6 | percent means out of 100">
+        <w:prompt>Write 60% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/25 and 0.12 | percent means out of 100">
+        <w:prompt>Write 12% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="3/5 and 0.6 | percent means out of 100">
+        <w:prompt>Write 60% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/20 and 0.05 | percent means out of 100">
+        <w:prompt>Write 5% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/4 and 0.75 | percent means out of 100">
+        <w:prompt>Write 75% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="1/20 and 0.05 | percent means out of 100">
+        <w:prompt>Write 5% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/4 and 0.25 | percent means out of 100">
+        <w:prompt>Write 25% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/25 and 0.12 | percent means out of 100">
+        <w:prompt>Write 12% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="3/25 and 0.12 | percent means out of 100">
+        <w:prompt>Write 12% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/10 and 0.1 | percent means out of 100">
+        <w:prompt>Write 10% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/5 and 0.4 | percent means out of 100">
+        <w:prompt>Write 40% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="3/5 and 0.6 | percent means out of 100">
+        <w:prompt>Write 60% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/20 and 0.05 | percent means out of 100">
+        <w:prompt>Write 5% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/5 and 0.2 | percent means out of 100">
+        <w:prompt>Write 20% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/4 and 0.25 | percent means out of 100">
+        <w:prompt>Write 25% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/5 and 0.2 | percent means out of 100">
+        <w:prompt>Write 20% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/4 and 0.75 | percent means out of 100">
+        <w:prompt>Write 75% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="1/5 and 0.2 | percent means out of 100">
+        <w:prompt>Write 20% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/20 and 0.05 | percent means out of 100">
+        <w:prompt>Write 5% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/25 and 0.12 | percent means out of 100">
+        <w:prompt>Write 12% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3/4 and 0.75 | percent means out of 100">
+        <w:prompt>Write 75% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/4 and 0.25 | percent means out of 100">
+        <w:prompt>Write 25% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/5 and 0.4 | percent means out of 100">
+        <w:prompt>Write 40% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="1/20 and 0.05 | percent means out of 100">
+        <w:prompt>Write 5% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/5 and 0.6 | percent means out of 100">
+        <w:prompt>Write 60% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/10 and 0.1 | percent means out of 100">
+        <w:prompt>Write 10% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="1/5 and 0.2 | percent means out of 100">
+        <w:prompt>Write 20% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/4 and 0.75 | percent means out of 100">
+        <w:prompt>Write 75% as a fraction and decimal.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/10 and 0.1 | percent means out of 100">
+        <w:prompt>Write 10% as a fraction and decimal.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

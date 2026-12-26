@@ -1,0 +1,290 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="verify">
+  <w:title>Verify congruence</w:title>
+  <w:gate competency="motions" level="verify" after="turn" />
+  <s:student book="21754884" page="130" exercise="144" />
+  <w:work kind="placeholder">
+    <w:objective>Check a proposed rigid motion against all three image coordinates.</w:objective>
+    <w:probe>Trace a shape and slide, flip or turn it. Which measurements stay the same?</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Check a proposed rigid motion against all three image coordinates.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c–d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (2,2) to [[0, 2], [3, 2], [1, 4]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="0,2 3,2 1,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (-2,1) to [[-3, -1], [0, -1], [-2, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-3,-1 0,-1 -2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (-1,-2) to [[-3, -2], [0, -2], [-2, 0]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-3,-2 0,-2 -2,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (1,-2) to [[0, -4], [3, -3], [1, -1]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="0,-4 3,-3 1,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (-2,-2) to [[-4, -2], [-1, -2], [-3, 0]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-4,-2 -1,-2 -3,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (-2,1) to [[-3, 0], [0, -1], [-2, 2]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-3,0 0,-1 -2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (-1,-1) to [[-3, -1], [0, -1], [-2, 1]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-3,-1 0,-1 -2,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (1,2) to [[0, 0], [3, 0], [2, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="0,0 3,0 2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (-1,1) to [[-3, 1], [0, 1], [-2, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-3,1 0,1 -2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (-2,2) to [[-3, 0], [1, 0], [-2, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-3,0 1,0 -2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (3,1) to [[1, 1], [4, 1], [2, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="1,1 4,1 2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (1,-2) to [[0, -4], [4, -4], [1, -1]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="0,-4 4,-4 1,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (3,-2) to [[1, -2], [4, -2], [2, 0]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="1,-2 4,-2 2,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (2,1) to [[2, -1], [4, -1], [2, 2]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="2,-1 4,-1 2,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (1,-1) to [[-1, -1], [2, -1], [0, 1]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-1,-1 2,-1 0,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (2,-2) to [[2, -4], [4, -4], [2, -1]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="2,-4 4,-4 2,-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (-1,1) to [[-3, 1], [0, 1], [-2, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="-3,1 0,1 -2,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (2,-1) to [[2, -3], [4, -3], [2, 0]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="2,-3 4,-3 2,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (2,1) to [[0, 1], [3, 1], [1, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="0,1 3,1 1,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (1,-1) to [[1, -3], [3, -3], [1, 0]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="1,-3 3,-3 1,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (3,-2) to [[1, -2], [4, -2], [2, 0]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="1,-2 4,-2 2,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (2,2) to [[1, 0], [4, 0], [3, 3]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="1,0 4,0 3,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Yes; all three vertices use the same vector. | Checks all coordinates. | Confirms a common shift.">
+        <w:prompt>Does [[-2, 0], [1, 0], [-1, 2]] translate by (2,2) to [[0, 2], [3, 2], [1, 4]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,0 1,0 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="0,2 3,2 1,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No; one vertex fails the common-vector rule. | Checks all three pairs. | Finds the inconsistent vertex.">
+        <w:prompt>Does [[-1, -2], [2, -2], [0, 1]] translate by (2,-1) to [[1, -2], [4, -3], [2, 0]]?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 2,-2 0,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="proposed image">
+          <g:polygon id="0" points="1,-2 4,-3 2,0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No; every point must use the same vector. | Requires all vertices to match. | Rejects the inconsistent shift.">
+        <w:prompt>A proposed image preserves two vertices but moves the third differently. Is it this translation?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

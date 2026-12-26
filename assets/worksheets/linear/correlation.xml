@@ -1,0 +1,158 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="correlation">
+  <w:title>Interpret correlation</w:title>
+  <w:gate competency="linear" level="correlation" after="regression" />
+  <s:student book="21754941" page="208" exercise="220" />
+  <w:work kind="placeholder">
+    <w:objective>Separate the direction and strength of an association from a claim of causation.</w:objective>
+    <w:probe>Compare a fixed fare plus a per-mile fee with a fare charged entirely per mile.</w:probe>
+    <w:item id="1" answer="Distinguish correlation, causation and alternative explanations.">Write 1–4</w:item>
+    <w:item id="2" answer="Identify the two statistics and their meanings.">Write 5–6</w:item>
+    <w:item id="3" answer="Check the model choice and regression using the stated time origin.">1a–b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="positive association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,-3), (-2,-3), (0,0), (2,3), (4,5); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows positive; r²=0.6561 (65.61% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=0.81, interpret its sign and the variance share r²=0.6561.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="negative association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,3), (-2,2), (0,-1), (2,-1), (4,-3); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows negative; r²=0.6561 (65.61% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=-0.81, interpret its sign and the variance share r²=0.6561.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="negative association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,3), (-2,1), (0,0), (2,-2), (4,-4); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows negative; r²=0.6561 (65.61% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=-0.81, interpret its sign and the variance share r²=0.6561.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="negative association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,4), (-2,2), (0,1), (2,-3), (4,-5); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows negative; r²=0.6561 (65.61% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=-0.81, interpret its sign and the variance share r²=0.6561.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="negative association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,4), (-2,1), (0,1), (2,-1), (4,-4); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows negative; r²=0.5184 (51.84% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=-0.72, interpret its sign and the variance share r²=0.5184.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="positive association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,-4), (-2,-3), (0,1), (2,2), (4,3); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows positive; r²=0.5184 (51.84% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=0.72, interpret its sign and the variance share r²=0.5184.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="negative association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,5), (-2,2), (0,-1), (2,-3), (4,-4); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows negative; r²=0.8100 (81% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=-0.90, interpret its sign and the variance share r²=0.8100.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="positive association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,-4), (-2,-1), (0,-1), (2,1), (4,3); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows positive; r²=0.6561 (65.61% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=0.81, interpret its sign and the variance share r²=0.6561.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="negative association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,4), (-2,3), (0,0), (2,-2), (4,-5); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows negative; r²=0.5184 (51.84% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=-0.72, interpret its sign and the variance share r²=0.5184.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="positive association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,-4), (-2,-2), (0,0), (2,2), (4,3); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows positive; r²=0.6561 (65.61% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=0.81, interpret its sign and the variance share r²=0.6561.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="negative association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,5), (-2,3), (0,-1), (2,-2), (4,-3); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows negative; r²=0.6561 (65.61% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=-0.81, interpret its sign and the variance share r²=0.6561.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="positive association. | Plots every supplied pair accurately. | Identifies the overall direction from the scatter.">
+        <w:prompt>Plot (-4,-3), (-2,-1), (0,0), (2,2), (4,5); describe the association's direction.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="observations" />
+      </w:item>
+      <w:item id="2" answer="No; correlation alone is not causation. | Rejects a causal claim. | Names a confounder.">
+        <w:prompt>A strong association appears in a study. Does that alone establish causation?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="r shows positive; r²=0.8100 (81% variance share). | Sign gives direction. | r² gives variance share.">
+        <w:prompt>For r=0.90, interpret its sign and the variance share r²=0.8100.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

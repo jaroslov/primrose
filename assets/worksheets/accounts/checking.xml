@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="checking">
+  <w:title>Checking Accounts</w:title>
+  <w:gate competency="accounts" level="checking" entry="yes" />
+  <s:student book="21754626" page="360" />
+  <w:work kind="native">
+    <w:objective>Account has $480; deposit $154, then spend $107. New balance? $527</w:objective>
+    <w:probe>Track money coming in and money going out separately.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="$857 | add deposits and subtract spending">
+        <w:prompt>Account has $871; deposit $25, then spend $39. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$467 | add deposits and subtract spending">
+        <w:prompt>Account has $351; deposit $182, then spend $66. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$727 | add deposits and subtract spending">
+        <w:prompt>Account has $627; deposit $155, then spend $55. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="$868 | add deposits and subtract spending">
+        <w:prompt>Account has $867; deposit $81, then spend $80. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$495 | add deposits and subtract spending">
+        <w:prompt>Account has $441; deposit $98, then spend $44. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$221 | add deposits and subtract spending">
+        <w:prompt>Account has $115; deposit $143, then spend $37. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="$75 | add deposits and subtract spending">
+        <w:prompt>Account has $125; deposit $22, then spend $72. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$858 | add deposits and subtract spending">
+        <w:prompt>Account has $813; deposit $149, then spend $104. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$191 | add deposits and subtract spending">
+        <w:prompt>Account has $261; deposit $49, then spend $119. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="$153 | add deposits and subtract spending">
+        <w:prompt>Account has $146; deposit $122, then spend $115. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$326 | add deposits and subtract spending">
+        <w:prompt>Account has $162; deposit $191, then spend $27. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$938 | add deposits and subtract spending">
+        <w:prompt>Account has $874; deposit $128, then spend $64. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="$727 | add deposits and subtract spending">
+        <w:prompt>Account has $695; deposit $111, then spend $79. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$854 | add deposits and subtract spending">
+        <w:prompt>Account has $737; deposit $153, then spend $36. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$312 | add deposits and subtract spending">
+        <w:prompt>Account has $325; deposit $65, then spend $78. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="$317 | add deposits and subtract spending">
+        <w:prompt>Account has $228; deposit $173, then spend $84. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$306 | add deposits and subtract spending">
+        <w:prompt>Account has $153; deposit $184, then spend $31. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$316 | add deposits and subtract spending">
+        <w:prompt>Account has $304; deposit $117, then spend $105. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="$753 | add deposits and subtract spending">
+        <w:prompt>Account has $758; deposit $89, then spend $94. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$802 | add deposits and subtract spending">
+        <w:prompt>Account has $763; deposit $57, then spend $18. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$487 | add deposits and subtract spending">
+        <w:prompt>Account has $462; deposit $95, then spend $70. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="$693 | add deposits and subtract spending">
+        <w:prompt>Account has $661; deposit $149, then spend $117. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$152 | add deposits and subtract spending">
+        <w:prompt>Account has $241; deposit $31, then spend $120. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$434 | add deposits and subtract spending">
+        <w:prompt>Account has $367; deposit $102, then spend $35. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="$621 | add deposits and subtract spending">
+        <w:prompt>Account has $500; deposit $152, then spend $31. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$637 | add deposits and subtract spending">
+        <w:prompt>Account has $673; deposit $49, then spend $85. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$569 | add deposits and subtract spending">
+        <w:prompt>Account has $549; deposit $40, then spend $20. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="$464 | add deposits and subtract spending">
+        <w:prompt>Account has $356; deposit $126, then spend $18. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$266 | add deposits and subtract spending">
+        <w:prompt>Account has $316; deposit $55, then spend $105. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$527 | add deposits and subtract spending">
+        <w:prompt>Account has $424; deposit $132, then spend $29. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="$251 | add deposits and subtract spending">
+        <w:prompt>Account has $134; deposit $164, then spend $47. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$437 | add deposits and subtract spending">
+        <w:prompt>Account has $424; deposit $121, then spend $108. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$847 | add deposits and subtract spending">
+        <w:prompt>Account has $758; deposit $142, then spend $53. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="$875 | add deposits and subtract spending">
+        <w:prompt>Account has $782; deposit $171, then spend $78. New balance?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="$290 | add deposits and subtract spending">
+        <w:prompt>Account has $273; deposit $121, then spend $104. New balance?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="$498 | add deposits and subtract spending">
+        <w:prompt>Account has $459; deposit $98, then spend $59. New balance?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

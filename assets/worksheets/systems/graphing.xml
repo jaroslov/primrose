@@ -1,0 +1,242 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="graphing">
+  <w:title>Solve systems by graphing</w:title>
+  <w:gate competency="systems" level="graphing" entry="yes" />
+  <s:student book="21754941" page="438" exercise="453" />
+  <w:work kind="placeholder">
+    <w:objective>Plot both time models on the same axes. Decide whether the intersection makes sense in context.</w:objective>
+    <w:probe>Compare two mobile plans with different starting fees and rates. When do they cost the same?</w:probe>
+    <w:item id="1" answer="Verify both time equations, line placement and scales.">2a–b</w:item>
+    <w:item id="2" answer="Read the intersection and explain both coordinates with units.">2c–d</w:item>
+    <w:item id="3" answer="Discuss whole cows versus a continuous solution and consistency.">2e–f</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(0,2); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="2" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=5; substitution gives equal total minutes.">
+        <w:prompt>Methods take 9+2n and 4+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=1x+(1) and y=1x+(3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="1" />
+          <g:line id="1" m="1" b="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(2,2); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="6" />
+          <g:line id="1" m="3" b="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=2; substitution gives equal total minutes.">
+        <w:prompt>Methods take 9+1n and 7+2n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=3x+(-3) and y=3x+(0).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-3" />
+          <g:line id="1" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(-1,2); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="-1" />
+          <g:line id="1" m="1" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=4; substitution gives equal total minutes.">
+        <w:prompt>Methods take 12+1n and 4+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=-1x+(1) and y=-1x+(-2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="1" />
+          <g:line id="1" m="-1" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(0,1); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="1" />
+          <g:line id="1" m="2" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=3; substitution gives equal total minutes.">
+        <w:prompt>Methods take 8+2n and 5+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=-1x+(-1) and y=-1x+(2).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-1" />
+          <g:line id="1" m="-1" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(-1,0); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-1" />
+          <g:line id="1" m="1" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=2; substitution gives equal total minutes.">
+        <w:prompt>Methods take 8+1n and 4+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=-2x+(-2) and y=-2x+(0).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="-2" />
+          <g:line id="1" m="-2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(-1,1); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="-1" />
+          <g:line id="1" m="-1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=2; substitution gives equal total minutes.">
+        <w:prompt>Methods take 7+2n and 5+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=1x+(0) and y=1x+(-3).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="0" />
+          <g:line id="1" m="1" b="-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(0,1); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="1" />
+          <g:line id="1" m="2" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=3; substitution gives equal total minutes.">
+        <w:prompt>Methods take 8+2n and 5+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=3x+(2) and y=3x+(-1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="2" />
+          <g:line id="1" m="3" b="-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(2,2); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="4" />
+          <g:line id="1" m="2" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=3; substitution gives equal total minutes.">
+        <w:prompt>Methods take 9+1n and 3+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=-1x+(-2) and y=-1x+(-1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-2" />
+          <g:line id="1" m="-1" b="-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(-1,1); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="4" />
+          <g:line id="1" m="2" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=5; substitution gives equal total minutes.">
+        <w:prompt>Methods take 8+2n and 3+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=-1x+(-1) and y=-1x+(0).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-1" />
+          <g:line id="1" m="-1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(-2,2); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="6" />
+          <g:line id="1" m="-2" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=4; substitution gives equal total minutes.">
+        <w:prompt>Methods take 7+2n and 3+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=1x+(-3) and y=1x+(-1).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="-3" />
+          <g:line id="1" m="1" b="-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(-1,0); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="1" />
+          <g:line id="1" m="-1" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=6; substitution gives equal total minutes.">
+        <w:prompt>Methods take 17+1n and 5+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=2x+(1) and y=2x+(0).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="1" />
+          <g:line id="1" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(1,1); one intersection means consistent and independent.">
+        <w:prompt>Find the intersection and classify this line system.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="-1" />
+          <g:line id="1" m="-3" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="n=4; substitution gives equal total minutes.">
+        <w:prompt>Methods take 8+2n and 4+3n min. At what n are times equal?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No solution; distinct parallel lines never intersect.">
+        <w:prompt>Classify y=2x+(3) and y=2x+(0).</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="3" />
+          <g:line id="1" m="2" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

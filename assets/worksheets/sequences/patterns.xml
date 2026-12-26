@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="patterns">
+  <w:title>Recognize a pattern</w:title>
+  <w:example>In 7, 11, 15, each step adds 4. The next term is 19.</w:example>
+  <w:direction>Assume a constant difference. Give the difference and the next term.</w:direction>
+  <w:parent>Count by threes from 8. How can you predict the next number?</w:parent>
+  <w:rubric>Correct result: {answer}. Award the second mark for reasoning that supports the result.</w:rubric>
+  <s:student lesson="AlgI M1 T2 L1" page="126" url="https://tealearn.instructure.com/files/21754941/download" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" license="https://creativecommons.org/licenses/by-nc/4.0/" />
+  <w:gate competency="sequences" level="patterns" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="d = 2, next = 10">2, 4, 6, 8</w:item>
+      <w:item id="2" answer="d = -3, next = -8">4, 1, -2, -5</w:item>
+      <w:item id="3" answer="d = 4, next = 22">6, 10, 14, 18</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="d = 3, next = 15">3, 6, 9, 12</w:item>
+      <w:item id="2" answer="d = -4, next = -11">5, 1, -3, -7</w:item>
+      <w:item id="3" answer="d = 5, next = 27">7, 12, 17, 22</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="d = 4, next = 20">4, 8, 12, 16</w:item>
+      <w:item id="2" answer="d = -5, next = -14">6, 1, -4, -9</w:item>
+      <w:item id="3" answer="d = 2, next = 16">8, 10, 12, 14</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="d = 5, next = 25">5, 10, 15, 20</w:item>
+      <w:item id="2" answer="d = -2, next = -1">7, 5, 3, 1</w:item>
+      <w:item id="3" answer="d = 3, next = 21">9, 12, 15, 18</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="d = 2, next = 14">6, 8, 10, 12</w:item>
+      <w:item id="2" answer="d = -3, next = -4">8, 5, 2, -1</w:item>
+      <w:item id="3" answer="d = 4, next = 26">10, 14, 18, 22</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="d = 3, next = 19">7, 10, 13, 16</w:item>
+      <w:item id="2" answer="d = -4, next = -7">9, 5, 1, -3</w:item>
+      <w:item id="3" answer="d = 5, next = 31">11, 16, 21, 26</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="d = 4, next = 24">8, 12, 16, 20</w:item>
+      <w:item id="2" answer="d = -5, next = -10">10, 5, 0, -5</w:item>
+      <w:item id="3" answer="d = 2, next = 20">12, 14, 16, 18</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="d = 5, next = 29">9, 14, 19, 24</w:item>
+      <w:item id="2" answer="d = -2, next = 3">11, 9, 7, 5</w:item>
+      <w:item id="3" answer="d = 3, next = 25">13, 16, 19, 22</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="d = 2, next = 18">10, 12, 14, 16</w:item>
+      <w:item id="2" answer="d = -3, next = 0">12, 9, 6, 3</w:item>
+      <w:item id="3" answer="d = 4, next = 30">14, 18, 22, 26</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="d = 3, next = 23">11, 14, 17, 20</w:item>
+      <w:item id="2" answer="d = -4, next = -3">13, 9, 5, 1</w:item>
+      <w:item id="3" answer="d = 5, next = 35">15, 20, 25, 30</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="d = 4, next = 28">12, 16, 20, 24</w:item>
+      <w:item id="2" answer="d = -5, next = -6">14, 9, 4, -1</w:item>
+      <w:item id="3" answer="d = 2, next = 24">16, 18, 20, 22</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="d = 5, next = 33">13, 18, 23, 28</w:item>
+      <w:item id="2" answer="d = -2, next = 7">15, 13, 11, 9</w:item>
+      <w:item id="3" answer="d = 3, next = 29">17, 20, 23, 26</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

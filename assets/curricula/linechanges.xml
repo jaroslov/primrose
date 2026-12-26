@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="linechanges" version="1" kind="placeholder" level="Algebra 1" title="Transformations of lines" tranche="AlgI-m2t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Transformations of lines.</c:completion>
+    <c:teacher>Compare the effects of changing inputs and changing outputs.</c:teacher>
+    <c:parent>Transformations of lines</c:parent>
+    <c:goal>Compare the effects of changing inputs and changing outputs.</c:goal>
+    <c:activity>Take a line through the origin and double every output. What happens to its slope?</c:activity>
+    <c:hint>Compare the new and original heights at the same input.</c:hint>
+  </c:guidance>
+</c:curriculum>

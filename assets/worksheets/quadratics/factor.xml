@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="factor">
+  <w:title>Factor and complete the square</w:title>
+  <w:gate competency="quadratics" level="factor" after="vertexform" />
+  <s:student book="21754939" page="384" exercise="404" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Move all terms to one side when factoring. Check whether a common factor or a completed square simplifies the work.</w:objective>
+    <w:probe>Sketch a parabola above the horizontal axis. How could moving it down change its number of zeros?</w:probe>
+    <w:item id="1" answer="Explain the zero product step after factoring.">Write</w:item>
+    <w:item id="2" answer="Check the factorizations and all resulting roots.">1a–e</w:item>
+    <w:item id="3" answer="Check both roots in the original equation.">2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(x)(x − 2) = 0. Roots 0, 2.">
+        <w:prompt>Factor and solve x² − 2x = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 1)² = 3. Roots 1 ± √3.">
+        <w:prompt>Complete the square to solve x² − 2x − 2 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 2x(x − 1). Roots 0 and 1 both give zero.">
+        <w:prompt>Solve 2x² − 2x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(x + 6)(x) = 0. Roots -6, 0.">
+        <w:prompt>Factor and solve x² + 6x = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x + 3)² = 6. Roots -3 ± √6.">
+        <w:prompt>Complete the square to solve x² + 6x + 3 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 4x(x − 1). Roots 0 and 1 both give zero.">
+        <w:prompt>Solve 4x² − 4x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(x − 2)(x − 4) = 0. Roots 2, 4.">
+        <w:prompt>Factor and solve x² − 6x + 8 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 3)² = 5. Roots 3 ± √5.">
+        <w:prompt>Complete the square to solve x² − 6x + 4 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 2x(x − 1). Roots 0 and 1 both give zero.">
+        <w:prompt>Solve 2x² − 2x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(x + 5)(x − 1) = 0. Roots -5, 1.">
+        <w:prompt>Factor and solve x² + 4x − 5 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x + 2)² = 10. Roots -2 ± √10.">
+        <w:prompt>Complete the square to solve x² + 4x − 6 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 4x(x − 2). Roots 0 and 2 both give zero.">
+        <w:prompt>Solve 4x² − 8x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(x − 1)(x − 5) = 0. Roots 1, 5.">
+        <w:prompt>Factor and solve x² − 6x + 5 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 3)² = 7. Roots 3 ± √7.">
+        <w:prompt>Complete the square to solve x² − 6x + 2 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 3x(x + 1). Roots 0 and -1 both give zero.">
+        <w:prompt>Solve 3x² + 3x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(x + 1)(x − 5) = 0. Roots -1, 5.">
+        <w:prompt>Factor and solve x² − 4x − 5 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 2)² = 5. Roots 2 ± √5.">
+        <w:prompt>Complete the square to solve x² − 4x − 1 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 4x(x − 2). Roots 0 and 2 both give zero.">
+        <w:prompt>Solve 4x² − 8x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(x)(x − 4) = 0. Roots 0, 4.">
+        <w:prompt>Factor and solve x² − 4x = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 2)² = 2. Roots 2 ± √2.">
+        <w:prompt>Complete the square to solve x² − 4x + 2 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 3x(x − 2). Roots 0 and 2 both give zero.">
+        <w:prompt>Solve 3x² − 6x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(x − 1)(x − 3) = 0. Roots 1, 3.">
+        <w:prompt>Factor and solve x² − 4x + 3 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 2)² = 5. Roots 2 ± √5.">
+        <w:prompt>Complete the square to solve x² − 4x − 1 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 2x(x + 1). Roots 0 and -1 both give zero.">
+        <w:prompt>Solve 2x² + 2x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(x + 1)(x − 5) = 0. Roots -1, 5.">
+        <w:prompt>Factor and solve x² − 4x − 5 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 2)² = 7. Roots 2 ± √7.">
+        <w:prompt>Complete the square to solve x² − 4x − 3 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 4x(x + 2). Roots 0 and -2 both give zero.">
+        <w:prompt>Solve 4x² + 8x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(x)(x − 6) = 0. Roots 0, 6.">
+        <w:prompt>Factor and solve x² − 6x = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 3)² = 2. Roots 3 ± √2.">
+        <w:prompt>Complete the square to solve x² − 6x + 7 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 4x(x − 2). Roots 0 and 2 both give zero.">
+        <w:prompt>Solve 4x² − 8x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(x − 2)(x − 4) = 0. Roots 2, 4.">
+        <w:prompt>Factor and solve x² − 6x + 8 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 3)² = 5. Roots 3 ± √5.">
+        <w:prompt>Complete the square to solve x² − 6x + 4 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 2x(x − 2). Roots 0 and 2 both give zero.">
+        <w:prompt>Solve 2x² − 4x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(x − 2)(x − 4) = 0. Roots 2, 4.">
+        <w:prompt>Factor and solve x² − 6x + 8 = 0.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="(x − 3)² = 2. Roots 3 ± √2.">
+        <w:prompt>Complete the square to solve x² − 6x + 7 = 0 exactly.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Factor 2x(x + 2). Roots 0 and -2 both give zero.">
+        <w:prompt>Solve 2x² + 4x = 0 by taking out a common factor. Check both roots.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

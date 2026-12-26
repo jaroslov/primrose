@@ -2,7 +2,7 @@
   <w:title>Undo addition</w:title>
   <w:example>Subtract the same number from both sides. If x + 5 = 12, subtract 5 to get x = 7. Check with 7 + 5 = 12.</w:example>
   <s:student grade="6" lesson="g6m4t2l2" page="166" reflection="242" url="https://tealearn.instructure.com/files/21754626/download" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" license="https://creativecommons.org/licenses/by-nc/4.0/" />
-  <w:links inputs="multiply twostep" pass="multiply twostep" repair="" prerequisites="" />
+  <w:gate competency="equations" level="add" entry="yes" after="" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="x = 10">x + 9 = 19</w:item>

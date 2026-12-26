@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inverse">
+  <w:title>Inverses of Linear Functions</w:title>
+  <w:gate competency="matrices" level="inverse" after="matrices" />
+  <s:student book="23176983" page="185" />
+  <w:work kind="native">
+    <w:objective>Find the inverse of f(x)=-4x+(-5). f⁻¹(x)=(x−(-5))/-4.</w:objective>
+    <w:probe>Check solutions against every original constraint.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="f⁻¹(x)=(x−(3))/4. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=4x+(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=4x+(3), evaluate f⁻¹(11).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope 4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="f⁻¹(x)=(x−(3))/-4. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=-4x+(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-3. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=-4x+(3), evaluate f⁻¹(15).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/-4. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope -4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="f⁻¹(x)=(x−(-1))/-3. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=-3x+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-5. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=-3x+(-1), evaluate f⁻¹(14).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/-3. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope -3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="f⁻¹(x)=(x−(5))/1. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=1x+(5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=1x+(5), evaluate f⁻¹(3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/1. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope 1?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="f⁻¹(x)=(x−(3))/2. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=2x+(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=2x+(3), evaluate f⁻¹(-1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/2. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope 2?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="f⁻¹(x)=(x−(-5))/4. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=4x+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=4x+(-5), evaluate f⁻¹(15).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope 4?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="f⁻¹(x)=(x−(-5))/-5. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=-5x+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=-5x+(-5), evaluate f⁻¹(-30).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/-5. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope -5?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="f⁻¹(x)=(x−(-4))/-5. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=-5x+(-4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=-5x+(-4), evaluate f⁻¹(-9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/-5. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope -5?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="f⁻¹(x)=(x−(-5))/-2. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=-2x+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-2. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=-2x+(-5), evaluate f⁻¹(-1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/-2. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope -2?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="f⁻¹(x)=(x−(-3))/-3. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=-3x+(-3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=-3x+(-3), evaluate f⁻¹(-12).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/-3. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope -3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="f⁻¹(x)=(x−(-5))/5. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=5x+(-5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=5x+(-5), evaluate f⁻¹(20).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/5. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope 5?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="f⁻¹(x)=(x−(5))/4. | Swaps x and y. | Solves for y.">
+        <w:prompt>Find the inverse of f(x)=4x+(5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3. | Uses inverse relationship. | Returns original input.">
+        <w:prompt>If f(x)=4x+(5), evaluate f⁻¹(17).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4. | Swaps input/output. | Uses reciprocal slope.">
+        <w:prompt>What is the slope of the inverse of a line with slope 4?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

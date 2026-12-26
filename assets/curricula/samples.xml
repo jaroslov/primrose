@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="samples" version="1" kind="placeholder" level="Grade 8" title="Variability and sampling" tranche="8-m3t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Variability and sampling.</c:completion>
+    <c:teacher>Compare the average and spread of two small sets of travel times.</c:teacher>
+    <c:parent>Variability and sampling</c:parent>
+    <c:goal>Explore variability and sampling.</c:goal>
+    <c:activity>Compare the average and spread of two small sets of travel times.</c:activity>
+    <c:hint>Distinguish a mean, a distance from the mean and the mean of those distances.</c:hint>
+  </c:guidance>
+</c:curriculum>

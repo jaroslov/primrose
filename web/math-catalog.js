@@ -8864,7 +8864,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Writing Equivalent Expressions Using the Distributive Property"
+              "title": "Writing Equivalent Expressions Using the Distributive Property",
+              "practice": "fractions.html?preview=distribute"
             },
             {
               "id": "56",
@@ -8872,7 +8873,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Identifying Common Factors and Common Multiples"
+              "title": "Identifying Common Factors and Common Multiples",
+              "practice": "fractions.html?preview=factors"
             },
             {
               "id": "74",
@@ -8880,7 +8882,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Dividing a Whole into Fractional Parts"
+              "title": "Dividing a Whole into Fractional Parts",
+              "practice": "fractions.html?preview=parts"
             },
             {
               "id": "88",
@@ -8888,7 +8891,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Benchmark Fractions"
+              "title": "Benchmark Fractions",
+              "practice": "fractions.html?preview=benchmarks"
             },
             {
               "id": "100",
@@ -8896,7 +8900,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Multiplying Fractions"
+              "title": "Multiplying Fractions",
+              "practice": "fractions.html?preview=products"
             },
             {
               "id": "110",
@@ -8904,7 +8909,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Fraction by Fraction Division"
+              "title": "Fraction by Fraction Division",
+              "practice": "fractions.html?preview=division"
             },
             {
               "id": "140",
@@ -8912,7 +8918,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Constructing Triangles Given Sides"
+              "title": "Constructing Triangles Given Sides",
+              "practice": "measures.html?preview=sides"
             },
             {
               "id": "152",
@@ -8920,7 +8927,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Triangle Sum Theorem"
+              "title": "Triangle Sum Theorem",
+              "practice": "measures.html?preview=angles"
             },
             {
               "id": "162",
@@ -8928,7 +8936,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Area of Triangles and Quadrilaterals"
+              "title": "Area of Triangles and Quadrilaterals",
+              "practice": "measures.html?preview=area"
             },
             {
               "id": "182",
@@ -8936,7 +8945,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Volume of Rectangular Prisms"
+              "title": "Volume of Rectangular Prisms",
+              "practice": "measures.html?preview=volume"
             },
             {
               "id": "204",
@@ -8944,7 +8954,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Plotting, Comparing, and Ordering Rational Numbers"
+              "title": "Plotting, Comparing, and Ordering Rational Numbers",
+              "practice": "decimals.html?preview=order"
             },
             {
               "id": "214",
@@ -8952,7 +8963,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Multiplying Decimals"
+              "title": "Multiplying Decimals",
+              "practice": "decimals.html?preview=multiply"
             },
             {
               "id": "226",
@@ -8960,7 +8972,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Dividing Decimals"
+              "title": "Dividing Decimals",
+              "practice": "decimals.html?preview=divide"
             },
             {
               "id": "254",
@@ -8968,7 +8981,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Introduction to Ratio and Ratio Reasoning"
+              "title": "Introduction to Ratio and Ratio Reasoning",
+              "practice": "ratioreasoning.html?preview=intro"
             },
             {
               "id": "272",
@@ -8976,7 +8990,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Comparing Ratios and Rates to Solve Problems"
+              "title": "Comparing Ratios and Rates to Solve Problems",
+              "practice": "ratioreasoning.html?preview=compare"
             },
             {
               "id": "284",
@@ -8984,7 +8999,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Determining Equivalent Ratios and Rates"
+              "title": "Determining Equivalent Ratios and Rates",
+              "practice": "ratioreasoning.html?preview=equivalent"
             },
             {
               "id": "306",
@@ -8992,7 +9008,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Using Tables to Represent Equivalent Ratios and Rates"
+              "title": "Using Tables to Represent Equivalent Ratios and Rates",
+              "practice": "ratioreasoning.html?preview=tables"
             },
             {
               "id": "322",
@@ -9000,7 +9017,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Graphs of Ratios and Rates"
+              "title": "Graphs of Ratios and Rates",
+              "practice": "ratioreasoning.html?preview=graphs"
             },
             {
               "id": "342",
@@ -9008,7 +9026,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Using and Comparing Ratio and Rate Representations"
+              "title": "Using and Comparing Ratio and Rate Representations",
+              "practice": "ratioreasoning.html?preview=representations"
             },
             {
               "id": "368",
@@ -9016,7 +9035,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Percent, Fraction, and Decimal Equivalence"
+              "title": "Percent, Fraction, and Decimal Equivalence",
+              "practice": "percents.html?preview=equivalent"
             },
             {
               "id": "390",
@@ -9024,7 +9044,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Using Estimation and Benchmark Percents"
+              "title": "Using Estimation and Benchmark Percents",
+              "practice": "percents.html?preview=estimate"
             },
             {
               "id": "406",
@@ -9032,7 +9053,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Determining the Part and the Whole in Percent Problems"
+              "title": "Determining the Part and the Whole in Percent Problems",
+              "practice": "percents.html?preview=whole"
             },
             {
               "id": "436",
@@ -9040,7 +9062,8 @@ const mathCatalog = {
               "topic": "m2t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Using Ratio Reasoning to Convert Units"
+              "title": "Using Ratio Reasoning to Convert Units",
+              "practice": "unitrates.html?preview=convert"
             },
             {
               "id": "458",
@@ -9048,7 +9071,8 @@ const mathCatalog = {
               "topic": "m2t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Introduction to Unit Rates"
+              "title": "Introduction to Unit Rates",
+              "practice": "unitrates.html?preview=unit"
             },
             {
               "id": "476",
@@ -9056,7 +9080,8 @@ const mathCatalog = {
               "topic": "m2t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Multiple Representations of Unit Rates"
+              "title": "Multiple Representations of Unit Rates",
+              "practice": "unitrates.html?preview=represent"
             },
             {
               "id": "496",
@@ -9064,7 +9089,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Introduction to Negative Numbers"
+              "title": "Introduction to Negative Numbers",
+              "practice": "signednumbers.html?preview=negative"
             },
             {
               "id": "516",
@@ -9072,7 +9098,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Absolute Value"
+              "title": "Absolute Value",
+              "practice": "signednumbers.html?preview=distance"
             },
             {
               "id": "536",
@@ -9080,7 +9107,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Rational Number System"
+              "title": "Rational Number System",
+              "practice": "signednumbers.html?preview=rational"
             },
             {
               "id": "552",
@@ -9088,7 +9116,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Extending the Coordinate Plane"
+              "title": "Extending the Coordinate Plane",
+              "practice": "signednumbers.html?preview=plane"
             },
             {
               "id": "586",
@@ -9096,7 +9125,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Using Models to Understand Integer Addition"
+              "title": "Using Models to Understand Integer Addition",
+              "practice": "integers.html?preview=models"
             },
             {
               "id": "600",
@@ -9104,7 +9134,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Adding Integers, Part I"
+              "title": "Adding Integers, Part I",
+              "practice": "integers.html?preview=add"
             },
             {
               "id": "616",
@@ -9112,7 +9143,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Adding Integers, Part II"
+              "title": "Adding Integers, Part II",
+              "practice": "integers.html?preview=sums"
             },
             {
               "id": "642",
@@ -9120,7 +9152,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Subtracting Integers"
+              "title": "Subtracting Integers",
+              "practice": "integers.html?preview=subtract"
             },
             {
               "id": "676",
@@ -9128,7 +9161,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Multiplying and Dividing Integers"
+              "title": "Multiplying and Dividing Integers",
+              "practice": "integers.html?preview=products"
             }
           ]
         },
@@ -9173,7 +9207,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Evaluating Numeric Expressions"
+              "title": "Evaluating Numeric Expressions",
+              "practice": "expressions.html?preview=numeric"
             },
             {
               "id": "62",
@@ -9181,7 +9216,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Introduction to Algebraic Expressions"
+              "title": "Introduction to Algebraic Expressions",
+              "practice": "expressions.html?preview=variables"
             },
             {
               "id": "78",
@@ -9189,7 +9225,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Equivalent Expressions"
+              "title": "Equivalent Expressions",
+              "practice": "expressions.html?preview=equivalent"
             },
             {
               "id": "106",
@@ -9197,7 +9234,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Verifying Equivalent Expressions"
+              "title": "Verifying Equivalent Expressions",
+              "practice": "expressions.html?preview=verify"
             },
             {
               "id": "138",
@@ -9205,7 +9243,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Reasoning with Equal Expressions"
+              "title": "Reasoning with Equal Expressions",
+              "practice": "inverse.html?preview=balance"
             },
             {
               "id": "166",
@@ -9213,7 +9252,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "2",
               "status": "add",
-              "title": "Solving One-Step Addition Equations"
+              "title": "Solving One-Step Addition Equations",
+              "practice": "equations.html?preview=add"
             },
             {
               "id": "182",
@@ -9221,7 +9261,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "3",
               "status": "multiply",
-              "title": "Solving One-Step Multiplication Equations"
+              "title": "Solving One-Step Multiplication Equations",
+              "practice": "equations.html?preview=multiply"
             },
             {
               "id": "206",
@@ -9229,7 +9270,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Solving Equations to Solve Problems"
+              "title": "Solving Equations to Solve Problems",
+              "practice": "inverse.html?preview=stories"
             },
             {
               "id": "218",
@@ -9237,7 +9279,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Solving Inequalities with Inverse Operations"
+              "title": "Solving Inequalities with Inverse Operations",
+              "practice": "inverse.html?preview=inequalities"
             },
             {
               "id": "254",
@@ -9245,7 +9288,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Independent and Dependent Variables"
+              "title": "Independent and Dependent Variables",
+              "practice": "variables.html?preview=dependence"
             },
             {
               "id": "280",
@@ -9253,7 +9297,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Using Graphs to Solve Problems"
+              "title": "Using Graphs to Solve Problems",
+              "practice": "variables.html?preview=graphs"
             },
             {
               "id": "294",
@@ -9261,7 +9306,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Multiple Representations of Equations"
+              "title": "Multiple Representations of Equations",
+              "practice": "variables.html?preview=equations"
             },
             {
               "id": "314",
@@ -9269,7 +9315,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "4",
               "status": "no-generator",
-              "title": "Relating Distance, Rate, and Time"
+              "title": "Relating Distance, Rate, and Time",
+              "practice": "variables.html?preview=speed"
             },
             {
               "id": "332",
@@ -9277,7 +9324,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "5",
               "status": "no-generator",
-              "title": "Problem Solving on the Coordinate Plane"
+              "title": "Problem Solving on the Coordinate Plane",
+              "practice": "variables.html?preview=coordinates"
             },
             {
               "id": "360",
@@ -9285,7 +9333,8 @@ const mathCatalog = {
               "topic": "m4t4",
               "number": "1",
               "status": "no-generator",
-              "title": "Checking Accounts"
+              "title": "Checking Accounts",
+              "practice": "accounts.html?preview=checking"
             },
             {
               "id": "380",
@@ -9293,7 +9342,8 @@ const mathCatalog = {
               "topic": "m4t4",
               "number": "2",
               "status": "no-generator",
-              "title": "Debit Cards vs. Credit Cards"
+              "title": "Debit Cards vs. Credit Cards",
+              "practice": "accounts.html?preview=cards"
             },
             {
               "id": "396",
@@ -9301,7 +9351,8 @@ const mathCatalog = {
               "topic": "m4t4",
               "number": "3",
               "status": "no-generator",
-              "title": "Understanding Credit Reports"
+              "title": "Understanding Credit Reports",
+              "practice": "accounts.html?preview=reports"
             },
             {
               "id": "410",
@@ -9309,7 +9360,8 @@ const mathCatalog = {
               "topic": "m4t4",
               "number": "4",
               "status": "no-generator",
-              "title": "Career Exploration"
+              "title": "Career Exploration",
+              "practice": "accounts.html?preview=careers"
             },
             {
               "id": "426",
@@ -9317,7 +9369,8 @@ const mathCatalog = {
               "topic": "m4t4",
               "number": "5",
               "status": "no-generator",
-              "title": "Paying for College"
+              "title": "Paying for College",
+              "practice": "accounts.html?preview=college"
             },
             {
               "id": "454",
@@ -9325,7 +9378,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Understanding the Statistical Process"
+              "title": "Understanding the Statistical Process",
+              "practice": "displays.html?preview=questions"
             },
             {
               "id": "474",
@@ -9333,7 +9387,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Analyzing Numerical Data Displays"
+              "title": "Analyzing Numerical Data Displays",
+              "practice": "displays.html?preview=plots"
             },
             {
               "id": "498",
@@ -9341,7 +9396,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Using Histograms to Display Data"
+              "title": "Using Histograms to Display Data",
+              "practice": "displays.html?preview=histograms"
             },
             {
               "id": "528",
@@ -9349,7 +9405,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Analyzing Data Using Measures of Center"
+              "title": "Analyzing Data Using Measures of Center",
+              "practice": "summaries.html?preview=center"
             },
             {
               "id": "548",
@@ -9357,7 +9414,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Displaying the Five-Number Summary"
+              "title": "Displaying the Five-Number Summary",
+              "practice": "summaries.html?preview=quartiles"
             },
             {
               "id": "570",
@@ -9365,7 +9423,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Collecting, Displaying, and Analyzing Data"
+              "title": "Collecting, Displaying, and Analyzing Data",
+              "practice": "summaries.html?preview=analysis"
             }
           ]
         },
@@ -9713,7 +9772,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Exploring the Ratio of Circle Circumference to Diameter"
+              "title": "Exploring the Ratio of Circle Circumference to Diameter",
+              "practice": "circles.html?preview=circumference"
             },
             {
               "id": "60",
@@ -9721,7 +9781,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Area of Circles"
+              "title": "Area of Circles",
+              "practice": "circles.html?preview=area"
             },
             {
               "id": "76",
@@ -9729,7 +9790,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Solving Area and Circumference Problems"
+              "title": "Solving Area and Circumference Problems",
+              "practice": "circles.html?preview=applications"
             },
             {
               "id": "94",
@@ -9737,7 +9799,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Unit Rate Representations"
+              "title": "Unit Rate Representations",
+              "practice": "proportions.html?preview=rates"
             },
             {
               "id": "104",
@@ -9745,7 +9808,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Solving Problems with Ratios of Fractions"
+              "title": "Solving Problems with Ratios of Fractions",
+              "practice": "proportions.html?preview=fractions"
             },
             {
               "id": "118",
@@ -9753,7 +9817,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Solving Proportions Using Means and Extremes"
+              "title": "Solving Proportions Using Means and Extremes",
+              "practice": "proportions.html?preview=proportions"
             },
             {
               "id": "140",
@@ -9761,7 +9826,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Proportional Relationships"
+              "title": "Proportional Relationships",
+              "practice": "proportional.html?preview=identify"
             },
             {
               "id": "160",
@@ -9769,7 +9835,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Constant of Proportionality"
+              "title": "Constant of Proportionality",
+              "practice": "proportional.html?preview=constant"
             },
             {
               "id": "178",
@@ -9777,7 +9844,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Identifying the Constant of Proportionality in Graphs"
+              "title": "Identifying the Constant of Proportionality in Graphs",
+              "practice": "proportional.html?preview=graphs"
             },
             {
               "id": "194",
@@ -9785,7 +9853,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "4",
               "status": "no-generator",
-              "title": "Constant of Proportionality in Multiple Representations"
+              "title": "Constant of Proportionality in Multiple Representations",
+              "practice": "proportional.html?preview=representations"
             },
             {
               "id": "220",
@@ -9793,7 +9862,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Introducing Proportions to Solve Percent Problems"
+              "title": "Introducing Proportions to Solve Percent Problems",
+              "practice": "percentchange.html?preview=proportions"
             },
             {
               "id": "240",
@@ -9801,7 +9871,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Calculating Tips, Commissions, and Simple Interest"
+              "title": "Calculating Tips, Commissions, and Simple Interest",
+              "practice": "percentchange.html?preview=tips"
             },
             {
               "id": "262",
@@ -9809,7 +9880,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Sales Tax, Income Tax, and Fees"
+              "title": "Sales Tax, Income Tax, and Fees",
+              "practice": "percentchange.html?preview=taxes"
             },
             {
               "id": "276",
@@ -9817,7 +9889,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Percent Increase and Percent Decrease"
+              "title": "Percent Increase and Percent Decrease",
+              "practice": "percentchange.html?preview=changes"
             },
             {
               "id": "288",
@@ -9825,7 +9898,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Scale and Scale Drawings"
+              "title": "Scale and Scale Drawings",
+              "practice": "percentchange.html?preview=scale"
             },
             {
               "id": "318",
@@ -9833,7 +9907,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Simple and Compound Interest"
+              "title": "Simple and Compound Interest",
+              "practice": "budgets.html?preview=interest"
             },
             {
               "id": "332",
@@ -9841,7 +9916,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Net Worth Statements"
+              "title": "Net Worth Statements",
+              "practice": "budgets.html?preview=worth"
             },
             {
               "id": "346",
@@ -9849,7 +9925,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Personal Budgets"
+              "title": "Personal Budgets",
+              "practice": "budgets.html?preview=budget"
             },
             {
               "id": "370",
@@ -9857,7 +9934,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Adding and Subtracting Rational Numbers"
+              "title": "Adding and Subtracting Rational Numbers",
+              "practice": "rationaloperations.html?preview=sums"
             },
             {
               "id": "382",
@@ -9865,7 +9943,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Quotients of Integers"
+              "title": "Quotients of Integers",
+              "practice": "rationaloperations.html?preview=quotients"
             },
             {
               "id": "392",
@@ -9873,7 +9952,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Simplifying Expressions to Solve Problems"
+              "title": "Simplifying Expressions to Solve Problems",
+              "practice": "rationaloperations.html?preview=simplify"
             },
             {
               "id": "406",
@@ -9881,7 +9961,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Using Number Properties to Interpret Expressions with Signed Numbers"
+              "title": "Using Number Properties to Interpret Expressions with Signed Numbers",
+              "practice": "rationaloperations.html?preview=properties"
             },
             {
               "id": "416",
@@ -9889,7 +9970,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Evaluating Algebraic Expressions"
+              "title": "Evaluating Algebraic Expressions",
+              "practice": "rationaloperations.html?preview=evaluate"
             },
             {
               "id": "428",
@@ -9897,7 +9979,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Rewriting Expressions Using the Distributive Property"
+              "title": "Rewriting Expressions Using the Distributive Property",
+              "practice": "rationaloperations.html?preview=distribute"
             },
             {
               "id": "456",
@@ -9905,7 +9988,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Modeling Equations as Equal Expressions"
+              "title": "Modeling Equations as Equal Expressions",
+              "practice": "equationmodels.html?preview=equal"
             },
             {
               "id": "470",
@@ -9913,7 +9997,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Solving Equations Using Algebra Tiles"
+              "title": "Solving Equations Using Algebra Tiles",
+              "practice": "equationmodels.html?preview=tiles"
             },
             {
               "id": "498",
@@ -9921,7 +10006,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Solving Equations on a Double Number Line"
+              "title": "Solving Equations on a Double Number Line",
+              "practice": "equationmodels.html?preview=numberline"
             },
             {
               "id": "510",
@@ -9929,7 +10015,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "4",
               "status": "twostep",
-              "title": "Using Inverse Operations to Solve Equations"
+              "title": "Using Inverse Operations to Solve Equations",
+              "practice": "equations.html?preview=twostep"
             },
             {
               "id": "530",
@@ -9937,7 +10024,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Using Inverse Operations to Solve Inequalities"
+              "title": "Using Inverse Operations to Solve Inequalities",
+              "practice": "equationmodels.html?preview=inequalities"
             },
             {
               "id": "558",
@@ -9945,7 +10033,8 @@ const mathCatalog = {
               "topic": "m3t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Representing Equations with Tables and Graphs"
+              "title": "Representing Equations with Tables and Graphs",
+              "practice": "relationships.html?preview=tables"
             },
             {
               "id": "584",
@@ -9953,7 +10042,8 @@ const mathCatalog = {
               "topic": "m3t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Building Inequalities and Equations to Solve Problems"
+              "title": "Building Inequalities and Equations to Solve Problems",
+              "practice": "relationships.html?preview=modeling"
             },
             {
               "id": "602",
@@ -9961,7 +10051,8 @@ const mathCatalog = {
               "topic": "m3t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Using Multiple Representations to Solve Problems"
+              "title": "Using Multiple Representations to Solve Problems",
+              "practice": "relationships.html?preview=representations"
             }
           ]
         },
@@ -10006,7 +10097,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Defining and Representing Probability"
+              "title": "Defining and Representing Probability",
+              "practice": "chance.html?preview=events"
             },
             {
               "id": "64",
@@ -10014,7 +10106,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Probability Models"
+              "title": "Probability Models",
+              "practice": "chance.html?preview=models"
             },
             {
               "id": "78",
@@ -10022,7 +10115,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Determining Experimental Probability of Simple Events"
+              "title": "Determining Experimental Probability of Simple Events",
+              "practice": "chance.html?preview=experimental"
             },
             {
               "id": "100",
@@ -10030,7 +10124,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Simulating Simple Experiments"
+              "title": "Simulating Simple Experiments",
+              "practice": "chance.html?preview=simulation"
             },
             {
               "id": "128",
@@ -10038,7 +10133,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Using Arrays to Organize Outcomes"
+              "title": "Using Arrays to Organize Outcomes",
+              "practice": "compoundchance.html?preview=arrays"
             },
             {
               "id": "148",
@@ -10046,7 +10142,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Using Tree Diagrams"
+              "title": "Using Tree Diagrams",
+              "practice": "compoundchance.html?preview=trees"
             },
             {
               "id": "164",
@@ -10054,7 +10151,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Determining Compound Probability"
+              "title": "Determining Compound Probability",
+              "practice": "compoundchance.html?preview=probability"
             },
             {
               "id": "182",
@@ -10062,7 +10160,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Simulating Probability of Compound Events"
+              "title": "Simulating Probability of Compound Events",
+              "practice": "compoundchance.html?preview=simulation"
             },
             {
               "id": "212",
@@ -10070,7 +10169,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Collecting Random Samples"
+              "title": "Collecting Random Samples",
+              "practice": "populations.html?preview=random"
             },
             {
               "id": "236",
@@ -10078,7 +10178,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Using Random Samples to Draw Inferences"
+              "title": "Using Random Samples to Draw Inferences",
+              "practice": "populations.html?preview=inference"
             },
             {
               "id": "260",
@@ -10086,7 +10187,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Bar Graphs"
+              "title": "Bar Graphs",
+              "practice": "populations.html?preview=bars"
             },
             {
               "id": "288",
@@ -10094,7 +10196,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "4",
               "status": "no-generator",
-              "title": "Comparing Two Populations"
+              "title": "Comparing Two Populations",
+              "practice": "populations.html?preview=compare"
             },
             {
               "id": "304",
@@ -10102,7 +10205,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "5",
               "status": "no-generator",
-              "title": "Using Random Samples from Two Populations to Draw Conclusions"
+              "title": "Using Random Samples from Two Populations to Draw Conclusions",
+              "practice": "populations.html?preview=conclusions"
             },
             {
               "id": "346",
@@ -10110,7 +10214,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Solving Equations Using the Triangle Sum Theorem"
+              "title": "Solving Equations Using the Triangle Sum Theorem",
+              "practice": "angles.html?preview=triangles"
             },
             {
               "id": "358",
@@ -10118,7 +10223,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Relationships Between 90° and 180° Angles"
+              "title": "Relationships Between 90° and 180° Angles",
+              "practice": "angles.html?preview=pairs"
             },
             {
               "id": "374",
@@ -10126,7 +10232,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Special Angle Relationships"
+              "title": "Special Angle Relationships",
+              "practice": "angles.html?preview=special"
             },
             {
               "id": "402",
@@ -10134,7 +10241,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Composite Figures"
+              "title": "Composite Figures",
+              "practice": "prisms.html?preview=composite"
             },
             {
               "id": "412",
@@ -10142,7 +10250,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Total Surface Area of Prisms and Pyramids"
+              "title": "Total Surface Area of Prisms and Pyramids",
+              "practice": "prisms.html?preview=surface"
             },
             {
               "id": "434",
@@ -10150,7 +10259,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Volume of Prisms and Pyramids"
+              "title": "Volume of Prisms and Pyramids",
+              "practice": "prisms.html?preview=volume"
             },
             {
               "id": "454",
@@ -10158,7 +10268,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Volume and Surface Area Problems with Prisms and Pyramids"
+              "title": "Volume and Surface Area Problems with Prisms and Pyramids",
+              "practice": "prisms.html?preview=applications"
             }
           ]
         },
@@ -10506,7 +10617,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Introduction to Congruent Figures"
+              "title": "Introduction to Congruent Figures",
+              "practice": "motions.html?preview=congruent"
             },
             {
               "id": "58",
@@ -10514,7 +10626,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Introduction to Rigid Motions"
+              "title": "Introduction to Rigid Motions",
+              "practice": "motions.html?preview=rigid"
             },
             {
               "id": "82",
@@ -10522,7 +10635,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Translations of Figures on the Coordinate Plane"
+              "title": "Translations of Figures on the Coordinate Plane",
+              "practice": "motions.html?preview=slide"
             },
             {
               "id": "96",
@@ -10530,7 +10644,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Reflections of Figures on the Coordinate Plane"
+              "title": "Reflections of Figures on the Coordinate Plane",
+              "practice": "motions.html?preview=mirror"
             },
             {
               "id": "112",
@@ -10538,7 +10653,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Rotations of Figures on the Coordinate Plane"
+              "title": "Rotations of Figures on the Coordinate Plane",
+              "practice": "motions.html?preview=turn"
             },
             {
               "id": "130",
@@ -10546,7 +10662,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Congruence and Rigid Motions"
+              "title": "Congruence and Rigid Motions",
+              "practice": "motions.html?preview=verify"
             },
             {
               "id": "158",
@@ -10554,7 +10671,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Dilations of Figures"
+              "title": "Dilations of Figures",
+              "practice": "dilations.html?preview=scale"
             },
             {
               "id": "176",
@@ -10562,7 +10680,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Dilating Figures on the Coordinate Plane"
+              "title": "Dilating Figures on the Coordinate Plane",
+              "practice": "dilations.html?preview=coordinates"
             },
             {
               "id": "190",
@@ -10570,7 +10689,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Mapping Similar Figures Using Dilations"
+              "title": "Mapping Similar Figures Using Dilations",
+              "practice": "dilations.html?preview=similar"
             },
             {
               "id": "210",
@@ -10578,7 +10698,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Exploring Angle Theorems"
+              "title": "Exploring Angle Theorems",
+              "practice": "anglefacts.html?preview=triangles"
             },
             {
               "id": "224",
@@ -10586,7 +10707,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Exploring the Angles Formed by Lines Intersected by a Transversal"
+              "title": "Exploring the Angles Formed by Lines Intersected by a Transversal",
+              "practice": "anglefacts.html?preview=transversal"
             },
             {
               "id": "246",
@@ -10594,7 +10716,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Exploring the Angle-Angle Similarity Theorem"
+              "title": "Exploring the Angle-Angle Similarity Theorem",
+              "practice": "anglefacts.html?preview=similarity"
             },
             {
               "id": "266",
@@ -10602,7 +10725,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Representations of Proportional Relationships"
+              "title": "Representations of Proportional Relationships",
+              "practice": "steepness.html?preview=constant"
             },
             {
               "id": "288",
@@ -10610,7 +10734,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Using Similar Triangles to Describe the Steepness of a Line"
+              "title": "Using Similar Triangles to Describe the Steepness of a Line",
+              "practice": "steepness.html?preview=rate"
             },
             {
               "id": "310",
@@ -10618,7 +10743,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Exploring Slopes Using Similar Triangles"
+              "title": "Exploring Slopes Using Similar Triangles",
+              "practice": "steepness.html?preview=triangles"
             },
             {
               "id": "320",
@@ -10626,7 +10752,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Transformations of Lines"
+              "title": "Transformations of Lines",
+              "practice": "steepness.html?preview=changes"
             },
             {
               "id": "348",
@@ -10634,7 +10761,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Using Tables, Graphs, and Equations"
+              "title": "Using Tables, Graphs, and Equations",
+              "practice": "relations.html?preview=models"
             },
             {
               "id": "362",
@@ -10642,7 +10770,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Linear Relationships in Tables"
+              "title": "Linear Relationships in Tables",
+              "practice": "relations.html?preview=differences"
             },
             {
               "id": "380",
@@ -10650,7 +10779,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Linear Relationships in Context"
+              "title": "Linear Relationships in Context",
+              "practice": "relations.html?preview=context"
             },
             {
               "id": "394",
@@ -10658,7 +10788,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Slope-Intercept Form of a Line"
+              "title": "Slope-Intercept Form of a Line",
+              "practice": "relations.html?preview=intercept"
             },
             {
               "id": "414",
@@ -10666,7 +10797,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Defining Functional Relationships"
+              "title": "Defining Functional Relationships",
+              "practice": "relations.html?preview=functions"
             }
           ]
         },
@@ -10702,7 +10834,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Analyzing Patterns in Scatterplots"
+              "title": "Analyzing Patterns in Scatterplots",
+              "practice": "scatter.html?preview=patterns"
             },
             {
               "id": "66",
@@ -10710,7 +10843,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Drawing Trend Lines"
+              "title": "Drawing Trend Lines",
+              "practice": "scatter.html?preview=fit"
             },
             {
               "id": "86",
@@ -10718,7 +10852,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Analyzing Trend Lines"
+              "title": "Analyzing Trend Lines",
+              "practice": "scatter.html?preview=rates"
             },
             {
               "id": "104",
@@ -10726,7 +10861,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Comparing Slopes and Intercepts of Data from Experiments"
+              "title": "Comparing Slopes and Intercepts of Data from Experiments",
+              "practice": "scatter.html?preview=experiment"
             },
             {
               "id": "122",
@@ -10734,7 +10870,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Mean Absolute Deviation"
+              "title": "Mean Absolute Deviation",
+              "practice": "samples.html?preview=deviation"
             },
             {
               "id": "138",
@@ -10742,7 +10879,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Collecting Random Samples"
+              "title": "Collecting Random Samples",
+              "practice": "samples.html?preview=random"
             },
             {
               "id": "174",
@@ -10750,7 +10888,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Sample Populations"
+              "title": "Sample Populations",
+              "practice": "samples.html?preview=population"
             },
             {
               "id": "206",
@@ -10758,7 +10897,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "1",
               "status": "balance",
-              "title": "Equations with Variables on Both Sides"
+              "title": "Equations with Variables on Both Sides",
+              "practice": "equations.html?preview=balance"
             },
             {
               "id": "222",
@@ -10766,7 +10906,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "2",
               "status": "classify",
-              "title": "Analyzing and Solving Linear Equations"
+              "title": "Analyzing and Solving Linear Equations",
+              "practice": "equations.html?preview=classify"
             },
             {
               "id": "238",
@@ -10774,7 +10915,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Solving Linear Inequalities"
+              "title": "Solving Linear Inequalities",
+              "practice": "inequalities.html?preview=solve"
             },
             {
               "id": "256",
@@ -10782,7 +10924,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Point of Intersection of Linear Graphs"
+              "title": "Point of Intersection of Linear Graphs",
+              "practice": "intersections.html?preview=crossing"
             },
             {
               "id": "276",
@@ -10790,7 +10933,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Systems of Linear Equations"
+              "title": "Systems of Linear Equations",
+              "practice": "intersections.html?preview=tanks"
             },
             {
               "id": "300",
@@ -10798,7 +10942,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Multiple Representations of Systems of Linear Equations"
+              "title": "Multiple Representations of Systems of Linear Equations",
+              "practice": "intersections.html?preview=rental"
             },
             {
               "id": "324",
@@ -10806,7 +10951,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Sorting Numbers"
+              "title": "Sorting Numbers",
+              "practice": "realnumbers.html?preview=sorting"
             },
             {
               "id": "334",
@@ -10814,7 +10960,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Rational and Irrational Numbers"
+              "title": "Rational and Irrational Numbers",
+              "practice": "realnumbers.html?preview=rational"
             },
             {
               "id": "350",
@@ -10822,7 +10969,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "3",
               "status": "no-generator",
-              "title": "The Real Numbers"
+              "title": "The Real Numbers",
+              "practice": "realnumbers.html?preview=sets"
             },
             {
               "id": "364",
@@ -10830,7 +10978,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Scientific Notation"
+              "title": "Scientific Notation",
+              "practice": "realnumbers.html?preview=notation"
             },
             {
               "id": "394",
@@ -10838,7 +10987,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "1",
               "status": "no-generator",
-              "title": "The Pythagorean Theorem"
+              "title": "The Pythagorean Theorem",
+              "practice": "righttriangles.html?preview=missing"
             },
             {
               "id": "418",
@@ -10846,7 +10996,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "2",
               "status": "no-generator",
-              "title": "The Converse of the Pythagorean Theorem"
+              "title": "The Converse of the Pythagorean Theorem",
+              "practice": "righttriangles.html?preview=converse"
             },
             {
               "id": "432",
@@ -10854,7 +11005,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Distances in a Coordinate System"
+              "title": "Distances in a Coordinate System",
+              "practice": "righttriangles.html?preview=distance"
             },
             {
               "id": "444",
@@ -10862,7 +11014,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Side Lengths in Two and Three Dimensions"
+              "title": "Side Lengths in Two and Three Dimensions",
+              "practice": "righttriangles.html?preview=diagonals"
             },
             {
               "id": "468",
@@ -10870,7 +11023,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Simple and Compound Interest"
+              "title": "Simple and Compound Interest",
+              "practice": "finance.html?preview=interest"
             },
             {
               "id": "482",
@@ -10878,7 +11032,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Terms of a Loan"
+              "title": "Terms of a Loan",
+              "practice": "finance.html?preview=loans"
             },
             {
               "id": "496",
@@ -10886,7 +11041,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Online Calculators"
+              "title": "Online Calculators",
+              "practice": "finance.html?preview=calculators"
             },
             {
               "id": "516",
@@ -10894,7 +11050,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "4",
               "status": "no-generator",
-              "title": "Financing Your Education"
+              "title": "Financing Your Education",
+              "practice": "finance.html?preview=education"
             },
             {
               "id": "544",
@@ -10902,7 +11059,8 @@ const mathCatalog = {
               "topic": "m5t4",
               "number": "1",
               "status": "no-generator",
-              "title": "Volume, Lateral, and Total Surface Area of a Cylinder"
+              "title": "Volume, Lateral, and Total Surface Area of a Cylinder",
+              "practice": "solids.html?preview=cylinders"
             },
             {
               "id": "560",
@@ -10910,7 +11068,8 @@ const mathCatalog = {
               "topic": "m5t4",
               "number": "2",
               "status": "no-generator",
-              "title": "Volume of a Cone"
+              "title": "Volume of a Cone",
+              "practice": "solids.html?preview=cones"
             },
             {
               "id": "578",
@@ -10918,7 +11077,8 @@ const mathCatalog = {
               "topic": "m5t4",
               "number": "3",
               "status": "no-generator",
-              "title": "Volume of a Sphere"
+              "title": "Volume of a Sphere",
+              "practice": "solids.html?preview=spheres"
             },
             {
               "id": "590",
@@ -10926,7 +11086,8 @@ const mathCatalog = {
               "topic": "m5t4",
               "number": "4",
               "status": "no-generator",
-              "title": "Volume and Surface Area Problems with Prisms, Cylinders, Cones, and Spheres"
+              "title": "Volume and Surface Area Problems with Prisms, Cylinders, Cones, and Spheres",
+              "practice": "solids.html?preview=composite"
             }
           ]
         },
@@ -11274,7 +11435,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Understanding Quantities and Their Relationships"
+              "title": "Understanding Quantities and Their Relationships",
+              "practice": "functions.html?preview=quantities"
             },
             {
               "id": "64",
@@ -11282,7 +11444,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Analyzing and Sorting Graphs"
+              "title": "Analyzing and Sorting Graphs",
+              "practice": "functions.html?preview=sorting"
             },
             {
               "id": "80",
@@ -11290,7 +11453,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Recognizing Functions and Function Families"
+              "title": "Recognizing Functions and Function Families",
+              "practice": "functions.html?preview=families"
             },
             {
               "id": "102",
@@ -11298,7 +11462,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Recognizing Functions by Characteristics"
+              "title": "Recognizing Functions by Characteristics",
+              "practice": "functions.html?preview=features"
             },
             {
               "id": "126",
@@ -11306,7 +11471,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Recognizing Patterns and Sequences"
+              "title": "Recognizing Patterns and Sequences",
+              "practice": "sequences.html?preview=patterns"
             },
             {
               "id": "138",
@@ -11314,7 +11480,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Arithmetic and Geometric Sequences"
+              "title": "Arithmetic and Geometric Sequences",
+              "practice": "sequences.html?preview=families"
             },
             {
               "id": "162",
@@ -11322,7 +11489,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Determining Recursive and Explicit Expressions from Contexts"
+              "title": "Determining Recursive and Explicit Expressions from Contexts",
+              "practice": "sequences.html?preview=rules"
             },
             {
               "id": "190",
@@ -11330,7 +11498,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Least Squares Regression"
+              "title": "Least Squares Regression",
+              "practice": "linear.html?preview=regression"
             },
             {
               "id": "208",
@@ -11338,7 +11507,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Correlation"
+              "title": "Correlation",
+              "practice": "linear.html?preview=correlation"
             },
             {
               "id": "224",
@@ -11346,7 +11516,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Making Connections Between Arithmetic Sequences and Linear Functions"
+              "title": "Making Connections Between Arithmetic Sequences and Linear Functions",
+              "practice": "linear.html?preview=arithmetic"
             },
             {
               "id": "244",
@@ -11354,7 +11525,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Point-Slope Form of a Line"
+              "title": "Point-Slope Form of a Line",
+              "practice": "linear.html?preview=pointslope"
             },
             {
               "id": "260",
@@ -11362,7 +11534,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Using Linear Equations"
+              "title": "Using Linear Equations",
+              "practice": "linear.html?preview=graphlines"
             },
             {
               "id": "282",
@@ -11370,7 +11543,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Making Sense of Different Analyzing and Sorting Representations of a Graphs Linear Function LEARNING"
+              "title": "Making Sense of Different Representations of a Linear Function",
+              "practice": "linear.html?preview=represent"
             },
             {
               "id": "312",
@@ -11378,7 +11552,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Transforming Linear Functions"
+              "title": "Transforming Linear Functions",
+              "practice": "linechanges.html?preview=transform"
             },
             {
               "id": "330",
@@ -11386,7 +11561,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Vertical and Horizontal Transformations of Linear Functions"
+              "title": "Vertical and Horizontal Transformations of Linear Functions",
+              "practice": "linechanges.html?preview=translations"
             },
             {
               "id": "348",
@@ -11394,7 +11570,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Determining Slopes Understanding Perpendicular and Quantities of Their Relationships Lines"
+              "title": "Determining Slopes of Perpendicular Lines",
+              "practice": "linechanges.html?preview=perpendicular"
             },
             {
               "id": "362",
@@ -11402,7 +11579,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Comparing Linear Functions in Different Forms"
+              "title": "Comparing Linear Functions in Different Forms",
+              "practice": "linechanges.html?preview=compare"
             },
             {
               "id": "388",
@@ -11410,7 +11588,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Solving Linear Equations"
+              "title": "Solving Linear Equations",
+              "practice": "solving.html?preview=linear"
             },
             {
               "id": "402",
@@ -11418,7 +11597,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Literal Equations"
+              "title": "Literal Equations",
+              "practice": "solving.html?preview=literal"
             },
             {
               "id": "416",
@@ -11426,7 +11606,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Modeling Linear Inequalities"
+              "title": "Modeling Linear Inequalities",
+              "practice": "solving.html?preview=limits"
             },
             {
               "id": "438",
@@ -11434,7 +11615,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Using Graphing to Solve Solving Linear Equations Systems of Equations"
+              "title": "Using Graphing to Solve Systems of Equations",
+              "practice": "systems.html?preview=graphing"
             },
             {
               "id": "456",
@@ -11442,7 +11624,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Using Substitution Recognizing and Linear Patterns Sequences Systems to Solve"
+              "title": "Using Substitution to Solve Linear Systems",
+              "practice": "systems.html?preview=substitution"
             },
             {
               "id": "478",
@@ -11450,7 +11633,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Using Linear Combinations Recognizing Patterns to Solve a System of and Sequences Linear Equations"
+              "title": "Using Linear Combinations to Solve a System of Linear Equations",
+              "practice": "systems.html?preview=eliminate"
             },
             {
               "id": "494",
@@ -11458,7 +11642,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Graphing Inequalities in Two Variables"
+              "title": "Graphing Inequalities in Two Variables",
+              "practice": "systems.html?preview=halfplanes"
             },
             {
               "id": "512",
@@ -11466,7 +11651,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Systems of Linear Solving Linear Equations Inequalities"
+              "title": "Systems of Linear Inequalities",
+              "practice": "systems.html?preview=constraints"
             },
             {
               "id": "530",
@@ -11474,7 +11660,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "6",
               "status": "no-generator",
-              "title": "Solving Systems of Solving Linear Equations Equations and Inequalities"
+              "title": "Solving Systems of Equations and Inequalities",
+              "practice": "systems.html?preview=decisions"
             }
           ]
         },
@@ -11519,7 +11706,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Properties of Powers with Integer Exponents"
+              "title": "Properties of Powers with Integer Exponents",
+              "practice": "powers.html?preview=integer"
             },
             {
               "id": "66",
@@ -11527,7 +11715,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Properties Analyzing and of Powers Sorting Graphs"
+              "title": "Analyzing Properties of Powers",
+              "practice": "powers.html?preview=properties"
             },
             {
               "id": "80",
@@ -11535,7 +11724,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Geometric Sequences and Solving Linear Equations Exponential Functions"
+              "title": "Geometric Sequences and Exponential Functions",
+              "practice": "powers.html?preview=geometric"
             },
             {
               "id": "96",
@@ -11543,7 +11733,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Rewriting Square Roots"
+              "title": "Rewriting Square Roots",
+              "practice": "powers.html?preview=roots"
             },
             {
               "id": "108",
@@ -11551,7 +11742,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Rational Exponents and Graphs of Exponential Functions"
+              "title": "Rational Exponents and Graphs of Exponential Functions",
+              "practice": "powers.html?preview=rational"
             },
             {
               "id": "138",
@@ -11559,7 +11751,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Exponential Equations for Growth and Decay"
+              "title": "Exponential Equations for Growth and Decay",
+              "practice": "growth.html?preview=interest"
             },
             {
               "id": "152",
@@ -11567,7 +11760,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Interpreting Parameters in Contextt"
+              "title": "Interpreting Parameters in Context",
+              "practice": "growth.html?preview=parameters"
             },
             {
               "id": "166",
@@ -11575,7 +11769,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Modeling Using Exponential Functions"
+              "title": "Modeling Using Exponential Functions",
+              "practice": "growth.html?preview=fit"
             },
             {
               "id": "188",
@@ -11583,7 +11778,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Exploring Transforming Functions Linear Quadratic Functions"
+              "title": "Exploring Quadratic Functions",
+              "practice": "parabolas.html?preview=explore"
             },
             {
               "id": "204",
@@ -11591,7 +11787,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Key Characteristics Exponential Quadratic Growth and Equations Functions Decay of for"
+              "title": "Key Characteristics of Quadratic Functions",
+              "practice": "parabolas.html?preview=features"
             },
             {
               "id": "232",
@@ -11599,7 +11796,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Quadratic Function Solving Linear Equations Transformations"
+              "title": "Quadratic Function Transformations",
+              "practice": "parabolas.html?preview=vertical"
             },
             {
               "id": "252",
@@ -11607,7 +11805,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Horizontal Transformations Transformations and Quadratic of Vertex Functions Form"
+              "title": "Horizontal Transformations and Vertex Form",
+              "practice": "parabolas.html?preview=vertex"
             },
             {
               "id": "288",
@@ -11615,7 +11814,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Adding and Subtracting Literal Equations Polynomials"
+              "title": "Adding and Subtracting Polynomials",
+              "practice": "polynomials.html?preview=combine"
             },
             {
               "id": "310",
@@ -11623,7 +11823,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Solving Linear Multiplying Equations Polynomials"
+              "title": "Multiplying Polynomials",
+              "practice": "polynomials.html?preview=products"
             },
             {
               "id": "330",
@@ -11631,7 +11832,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Polynomial Solving Linear Division Equations"
+              "title": "Polynomial Division",
+              "practice": "polynomials.html?preview=divide"
             },
             {
               "id": "356",
@@ -11639,7 +11841,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "1",
               "status": "no-generator",
-              "title": "RepresentingEquations Exponential Quadratic Growth and Solutionsfor Equations Decay to"
+              "title": "Representing Solutions to Quadratic Equations",
+              "practice": "quadratics.html?preview=solutions"
             },
             {
               "id": "372",
@@ -11647,7 +11850,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Solutions to Quadratic Equations in Vertex Form"
+              "title": "Solutions to Quadratic Equations in Vertex Form",
+              "practice": "quadratics.html?preview=vertexform"
             },
             {
               "id": "384",
@@ -11655,7 +11859,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Factoring and Completing the Square"
+              "title": "Factoring and Completing the Square",
+              "practice": "quadratics.html?preview=factor"
             },
             {
               "id": "408",
@@ -11663,7 +11868,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "4",
               "status": "no-generator",
-              "title": "The Quadratic Formula"
+              "title": "The Quadratic Formula",
+              "practice": "quadratics.html?preview=formula"
             },
             {
               "id": "430",
@@ -11671,7 +11877,8 @@ const mathCatalog = {
               "topic": "m5t3",
               "number": "5",
               "status": "no-generator",
-              "title": "Using Quadratic Functions Literal Equations to Model Data"
+              "title": "Using Quadratic Functions to Model Data",
+              "practice": "quadratics.html?preview=model"
             }
           ]
         },
@@ -12037,7 +12244,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Points, Lines, Planes, Rays, and Line Segments"
+              "title": "Points, Lines, Planes, Rays, and Line Segments",
+              "practice": "euclidean.html?preview=objects"
             },
             {
               "id": "64",
@@ -12045,7 +12253,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Formal Reasoning in Euclidean Geometry"
+              "title": "Formal Reasoning in Euclidean Geometry",
+              "practice": "euclidean.html?preview=logic"
             },
             {
               "id": "82",
@@ -12053,7 +12262,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Making Conjectures and Deductive Reasoning"
+              "title": "Making Conjectures and Deductive Reasoning",
+              "practice": "euclidean.html?preview=conjectures"
             },
             {
               "id": "108",
@@ -12061,7 +12271,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Constructing a Coordinate Plane"
+              "title": "Constructing a Coordinate Plane",
+              "practice": "coordinategeometry.html?preview=plane"
             },
             {
               "id": "130",
@@ -12069,7 +12280,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Parallel and Perpendicular Lines"
+              "title": "Parallel and Perpendicular Lines",
+              "practice": "coordinategeometry.html?preview=lines"
             },
             {
               "id": "152",
@@ -12077,7 +12289,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Classifying Quadrilaterals on the Coordinate Plane"
+              "title": "Classifying Quadrilaterals on the Coordinate Plane",
+              "practice": "coordinategeometry.html?preview=quadrilaterals"
             },
             {
               "id": "182",
@@ -12085,7 +12298,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Classifying Triangles on the Coordinate Plane"
+              "title": "Classifying Triangles on the Coordinate Plane",
+              "practice": "coordinategeometry.html?preview=triangles"
             },
             {
               "id": "200",
@@ -12093,7 +12307,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Area and Perimeter on the Coordinate Plane"
+              "title": "Area and Perimeter on the Coordinate Plane",
+              "practice": "coordinategeometry.html?preview=measurement"
             },
             {
               "id": "256",
@@ -12101,7 +12316,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Translations On and Off the Coordinate Plane"
+              "title": "Translations On and Off the Coordinate Plane",
+              "practice": "transformations.html?preview=translate"
             },
             {
               "id": "272",
@@ -12109,7 +12325,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Sequences of Multiple Translations"
+              "title": "Sequences of Multiple Translations",
+              "practice": "transformations.html?preview=sequences"
             },
             {
               "id": "286",
@@ -12117,7 +12334,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Reflections On and Off the Coordinate Plane"
+              "title": "Reflections On and Off the Coordinate Plane",
+              "practice": "transformations.html?preview=reflect"
             },
             {
               "id": "312",
@@ -12125,7 +12343,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "4",
               "status": "no-generator",
-              "title": "Rotations On and Off the Coordinate Plane"
+              "title": "Rotations On and Off the Coordinate Plane",
+              "practice": "transformations.html?preview=rotate"
             },
             {
               "id": "336",
@@ -12133,7 +12352,8 @@ const mathCatalog = {
               "topic": "m1t3",
               "number": "5",
               "status": "no-generator",
-              "title": "Compositions of Functions"
+              "title": "Compositions of Functions",
+              "practice": "transformations.html?preview=compose"
             },
             {
               "id": "364",
@@ -12141,7 +12361,8 @@ const mathCatalog = {
               "topic": "m1t4",
               "number": "1",
               "status": "no-generator",
-              "title": "Reflectional and Rotational Symmetry"
+              "title": "Reflectional and Rotational Symmetry",
+              "practice": "congruence.html?preview=symmetry"
             },
             {
               "id": "378",
@@ -12149,7 +12370,8 @@ const mathCatalog = {
               "topic": "m1t4",
               "number": "2",
               "status": "no-generator",
-              "title": "Proving Triangle Congruence Theorems"
+              "title": "Proving Triangle Congruence Theorems",
+              "practice": "congruence.html?preview=theorems"
             },
             {
               "id": "404",
@@ -12157,7 +12379,8 @@ const mathCatalog = {
               "topic": "m1t4",
               "number": "3",
               "status": "no-generator",
-              "title": "Using Triangle Congruence to Solve Problems"
+              "title": "Using Triangle Congruence to Solve Problems",
+              "practice": "congruence.html?preview=applications"
             },
             {
               "id": "432",
@@ -12165,7 +12388,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Using Circles to Make Conjectures"
+              "title": "Using Circles to Make Conjectures",
+              "practice": "conjectures.html?preview=circles"
             },
             {
               "id": "450",
@@ -12173,7 +12397,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Conjectures About Quadrilaterals"
+              "title": "Conjectures About Quadrilaterals",
+              "practice": "conjectures.html?preview=quadrilaterals"
             },
             {
               "id": "474",
@@ -12181,7 +12406,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Constructing an Inscribed Regular Polygon"
+              "title": "Constructing an Inscribed Regular Polygon",
+              "practice": "conjectures.html?preview=polygons"
             },
             {
               "id": "488",
@@ -12189,7 +12415,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Conjectures About Triangles"
+              "title": "Conjectures About Triangles",
+              "practice": "conjectures.html?preview=triangles"
             },
             {
               "id": "506",
@@ -12197,7 +12424,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Points of Concurrency"
+              "title": "Points of Concurrency",
+              "practice": "conjectures.html?preview=concurrency"
             },
             {
               "id": "538",
@@ -12205,7 +12433,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Forms of Proof"
+              "title": "Forms of Proof",
+              "practice": "proofs.html?preview=forms"
             },
             {
               "id": "564",
@@ -12213,7 +12442,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Proving Parallel Line Theorems"
+              "title": "Proving Parallel Line Theorems",
+              "practice": "proofs.html?preview=parallel"
             },
             {
               "id": "592",
@@ -12221,7 +12451,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Interior and Exterior Angles of Polygons"
+              "title": "Interior and Exterior Angles of Polygons",
+              "practice": "proofs.html?preview=polygons"
             },
             {
               "id": "610",
@@ -12229,7 +12460,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Perpendicular Bisector and Isosceles Triangle Theorems"
+              "title": "Perpendicular Bisector and Isosceles Triangle Theorems",
+              "practice": "proofs.html?preview=bisectors"
             },
             {
               "id": "636",
@@ -12237,7 +12469,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Inverse, Contrapositive, Direct Proof, and Indirect Proof"
+              "title": "Inverse, Contrapositive, Direct Proof, and Indirect Proof",
+              "practice": "proofs.html?preview=logic"
             },
             {
               "id": "660",
@@ -12245,7 +12478,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "6",
               "status": "no-generator",
-              "title": "Angle Relationships Inside and Outside Circles"
+              "title": "Angle Relationships Inside and Outside Circles",
+              "practice": "proofs.html?preview=circles"
             },
             {
               "id": "710",
@@ -12253,7 +12487,8 @@ const mathCatalog = {
               "topic": "m2t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Using Triangle Congruence to Determine Relationships Between Segments"
+              "title": "Using Triangle Congruence to Determine Relationships Between Segments",
+              "practice": "triangleproofs.html?preview=segments"
             },
             {
               "id": "722",
@@ -12261,7 +12496,8 @@ const mathCatalog = {
               "topic": "m2t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Using Congruent Triangles to Determine Relationships Between Chords and Tangents"
+              "title": "Using Congruent Triangles to Determine Relationships Between Chords and Tangents",
+              "practice": "triangleproofs.html?preview=chords"
             },
             {
               "id": "744",
@@ -12269,7 +12505,8 @@ const mathCatalog = {
               "topic": "m2t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Properties of Quadrilaterals"
+              "title": "Properties of Quadrilaterals",
+              "practice": "triangleproofs.html?preview=quadrilaterals"
             }
           ]
         },
@@ -12305,7 +12542,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Dilating Figures to Create Similar Figures"
+              "title": "Dilating Figures to Create Similar Figures",
+              "practice": "similarity.html?preview=dilate"
             },
             {
               "id": "68",
@@ -12313,7 +12551,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Establishing Triangle Similarity Criteria"
+              "title": "Establishing Triangle Similarity Criteria",
+              "practice": "similarity.html?preview=criteria"
             },
             {
               "id": "86",
@@ -12321,7 +12560,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Theorems About Proportionality"
+              "title": "Theorems About Proportionality",
+              "practice": "similarity.html?preview=proportions"
             },
             {
               "id": "120",
@@ -12329,7 +12569,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "4",
               "status": "no-generator",
-              "title": "More Similar Triangles"
+              "title": "More Similar Triangles",
+              "practice": "similarity.html?preview=means"
             },
             {
               "id": "134",
@@ -12337,7 +12578,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Application of Similar Triangles"
+              "title": "Application of Similar Triangles",
+              "practice": "similarity.html?preview=indirect"
             },
             {
               "id": "150",
@@ -12345,7 +12587,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Partitioning Segments in Given Ratios"
+              "title": "Partitioning Segments in Given Ratios",
+              "practice": "similarity.html?preview=partition"
             },
             {
               "id": "184",
@@ -12353,7 +12596,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Introduction to Trigonometry"
+              "title": "Introduction to Trigonometry",
+              "practice": "trigonometry.html?preview=ratios"
             },
             {
               "id": "200",
@@ -12361,7 +12605,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Tangent Ratio and Inverse Tangent"
+              "title": "Tangent Ratio and Inverse Tangent",
+              "practice": "trigonometry.html?preview=tangent"
             },
             {
               "id": "220",
@@ -12369,7 +12614,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Exploring Sine and Cosine Ratios"
+              "title": "Exploring Sine and Cosine Ratios",
+              "practice": "trigonometry.html?preview=sine"
             },
             {
               "id": "248",
@@ -12377,7 +12623,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Complement Angle Relationships"
+              "title": "Complement Angle Relationships",
+              "practice": "trigonometry.html?preview=complements"
             },
             {
               "id": "282",
@@ -12385,7 +12632,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Tangents, Secants, and More Chords"
+              "title": "Tangents, Secants, and More Chords",
+              "practice": "circlegeometry.html?preview=chords"
             },
             {
               "id": "298",
@@ -12393,7 +12641,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Similarity Relationships in Circles"
+              "title": "Similarity Relationships in Circles",
+              "practice": "circlegeometry.html?preview=similarity"
             },
             {
               "id": "318",
@@ -12401,7 +12650,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Sectors and Segments of a Circle"
+              "title": "Sectors and Segments of a Circle",
+              "practice": "circlegeometry.html?preview=sectors"
             },
             {
               "id": "342",
@@ -12409,7 +12659,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Deriving the Equation of a Circle"
+              "title": "Deriving the Equation of a Circle",
+              "practice": "circlegeometry.html?preview=equations"
             },
             {
               "id": "360",
@@ -12417,7 +12668,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Determining Points on a Circle"
+              "title": "Determining Points on a Circle",
+              "practice": "circlegeometry.html?preview=points"
             },
             {
               "id": "384",
@@ -12425,7 +12677,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Building Three-Dimensional Figures"
+              "title": "Building Three-Dimensional Figures",
+              "practice": "spatial.html?preview=rotate"
             },
             {
               "id": "402",
@@ -12433,7 +12686,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Cross-Sections"
+              "title": "Cross-Sections",
+              "practice": "spatial.html?preview=sections"
             },
             {
               "id": "420",
@@ -12441,7 +12695,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Building Volume Formulas for Pyramids, Cones, and Spheres"
+              "title": "Building Volume Formulas for Pyramids, Cones, and Spheres",
+              "practice": "spatial.html?preview=volume"
             },
             {
               "id": "442",
@@ -12449,7 +12704,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Building Lateral and Surface Area Formulas for Pyramids, Cones, and Spheres"
+              "title": "Building Lateral and Surface Area Formulas for Pyramids, Cones, and Spheres",
+              "practice": "spatial.html?preview=surface"
             },
             {
               "id": "480",
@@ -12457,7 +12713,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Compound Sample Spaces"
+              "title": "Compound Sample Spaces",
+              "practice": "events.html?preview=spaces"
             },
             {
               "id": "512",
@@ -12465,7 +12722,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Compound Probability with And"
+              "title": "Compound Probability with And",
+              "practice": "events.html?preview=andevents"
             },
             {
               "id": "532",
@@ -12473,7 +12731,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Compound Probability with Or"
+              "title": "Compound Probability with Or",
+              "practice": "events.html?preview=orevents"
             },
             {
               "id": "554",
@@ -12481,7 +12740,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Calculating Compound Probability"
+              "title": "Calculating Compound Probability",
+              "practice": "events.html?preview=compound"
             },
             {
               "id": "578",
@@ -12489,7 +12749,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Compound Probability for Data Displayed in Two-Way Tables"
+              "title": "Compound Probability for Data Displayed in Two-Way Tables",
+              "practice": "conditional.html?preview=tables"
             },
             {
               "id": "598",
@@ -12497,7 +12758,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Conditional Probability"
+              "title": "Conditional Probability",
+              "practice": "conditional.html?preview=conditional"
             },
             {
               "id": "618",
@@ -12505,7 +12767,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Permutations and Combinations"
+              "title": "Permutations and Combinations",
+              "practice": "conditional.html?preview=counting"
             },
             {
               "id": "646",
@@ -12513,7 +12776,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Independent Trials"
+              "title": "Independent Trials",
+              "practice": "conditional.html?preview=trials"
             },
             {
               "id": "666",
@@ -12521,7 +12785,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Expected Value"
+              "title": "Expected Value",
+              "practice": "conditional.html?preview=expected"
             }
           ]
         },
@@ -12869,7 +13134,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Defining Absolute Value Functions"
+              "title": "Defining Absolute Value Functions",
+              "practice": "absolute.html?preview=define"
             },
             {
               "id": "63",
@@ -12877,7 +13143,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Transformations of Absolute Value Functions"
+              "title": "Transformations of Absolute Value Functions",
+              "practice": "absolute.html?preview=transform"
             },
             {
               "id": "85",
@@ -12885,7 +13152,8 @@ const mathCatalog = {
               "topic": "m1t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Absolute Value Equations and Inequalities"
+              "title": "Absolute Value Equations and Inequalities",
+              "practice": "absolute.html?preview=solve"
             },
             {
               "id": "113",
@@ -12893,7 +13161,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Solving Systems of Equations"
+              "title": "Solving Systems of Equations",
+              "practice": "matrices.html?preview=systems"
             },
             {
               "id": "141",
@@ -12901,7 +13170,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Optimization"
+              "title": "Optimization",
+              "practice": "matrices.html?preview=optimize"
             },
             {
               "id": "163",
@@ -12909,7 +13179,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Solving Systems with Matrices"
+              "title": "Solving Systems with Matrices",
+              "practice": "matrices.html?preview=matrices"
             },
             {
               "id": "185",
@@ -12917,7 +13188,8 @@ const mathCatalog = {
               "topic": "m1t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Inverses of Linear Functions"
+              "title": "Inverses of Linear Functions",
+              "practice": "matrices.html?preview=inverse"
             },
             {
               "id": "219",
@@ -12925,7 +13197,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Forms of Quadratic Functions"
+              "title": "Forms of Quadratic Functions",
+              "practice": "quadraticforms.html?preview=forms"
             },
             {
               "id": "249",
@@ -12933,7 +13206,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Writing Quadratic Functions"
+              "title": "Writing Quadratic Functions",
+              "practice": "quadraticforms.html?preview=write"
             },
             {
               "id": "267",
@@ -12941,7 +13215,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Solving Quadratic Equations"
+              "title": "Solving Quadratic Equations",
+              "practice": "quadraticforms.html?preview=solve"
             },
             {
               "id": "283",
@@ -12949,7 +13224,8 @@ const mathCatalog = {
               "topic": "m2t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Imaginary and Complex Numbers"
+              "title": "Imaginary and Complex Numbers",
+              "practice": "quadraticforms.html?preview=complex"
             },
             {
               "id": "329",
@@ -12957,7 +13233,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Solving Quadratic Inequalities"
+              "title": "Solving Quadratic Inequalities",
+              "practice": "conics.html?preview=inequalities"
             },
             {
               "id": "343",
@@ -12965,7 +13242,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Systems of Linear and Quadratic Equations"
+              "title": "Systems of Linear and Quadratic Equations",
+              "practice": "conics.html?preview=systems"
             },
             {
               "id": "363",
@@ -12973,7 +13251,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Modeling with Linear and Quadratic Functions"
+              "title": "Modeling with Linear and Quadratic Functions",
+              "practice": "conics.html?preview=modeling"
             },
             {
               "id": "393",
@@ -12981,7 +13260,8 @@ const mathCatalog = {
               "topic": "m2t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Equation of a Parabola"
+              "title": "Equation of a Parabola",
+              "practice": "conics.html?preview=parabola"
             },
             {
               "id": "435",
@@ -12989,7 +13269,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Modeling with Functions"
+              "title": "Modeling with Functions",
+              "practice": "cubicmodels.html?preview=model"
             },
             {
               "id": "451",
@@ -12997,7 +13278,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Transforming Function Shapes"
+              "title": "Transforming Function Shapes",
+              "practice": "cubicmodels.html?preview=shapes"
             },
             {
               "id": "471",
@@ -13005,7 +13287,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Exploring Cubic Functions"
+              "title": "Exploring Cubic Functions",
+              "practice": "cubicmodels.html?preview=cubic"
             },
             {
               "id": "491",
@@ -13013,7 +13296,8 @@ const mathCatalog = {
               "topic": "m3t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Decomposing Cubic Functions"
+              "title": "Decomposing Cubic Functions",
+              "practice": "cubicmodels.html?preview=decompose"
             },
             {
               "id": "521",
@@ -13021,7 +13305,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Symmetric Functions"
+              "title": "Symmetric Functions",
+              "practice": "cubics.html?preview=symmetry"
             },
             {
               "id": "535",
@@ -13029,7 +13314,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Transformations of Cubic Functions"
+              "title": "Transformations of Cubic Functions",
+              "practice": "cubics.html?preview=transformations"
             },
             {
               "id": "571",
@@ -13037,7 +13323,8 @@ const mathCatalog = {
               "topic": "m3t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Key Attributes of Cubic Functions"
+              "title": "Key Attributes of Cubic Functions",
+              "practice": "cubics.html?preview=attributes"
             },
             {
               "id": "603",
@@ -13045,7 +13332,8 @@ const mathCatalog = {
               "topic": "m3t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Adding, Subtracting, and Multiplying Polynomials"
+              "title": "Adding, Subtracting, and Multiplying Polynomials",
+              "practice": "polynomialroots.html?preview=operations"
             },
             {
               "id": "617",
@@ -13053,7 +13341,8 @@ const mathCatalog = {
               "topic": "m3t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Factoring Polynomials to Identify Zeros"
+              "title": "Factoring Polynomials to Identify Zeros",
+              "practice": "polynomialroots.html?preview=factor"
             },
             {
               "id": "641",
@@ -13061,7 +13350,8 @@ const mathCatalog = {
               "topic": "m3t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Polynomial Division"
+              "title": "Polynomial Division",
+              "practice": "polynomialroots.html?preview=division"
             },
             {
               "id": "669",
@@ -13069,7 +13359,8 @@ const mathCatalog = {
               "topic": "m3t3",
               "number": "4",
               "status": "no-generator",
-              "title": "Rational Root Theorem"
+              "title": "Rational Root Theorem",
+              "practice": "polynomialroots.html?preview=roots"
             }
           ]
         },
@@ -13114,7 +13405,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Introduction to Rational Functions"
+              "title": "Introduction to Rational Functions",
+              "practice": "rationalfunctions.html?preview=intro"
             },
             {
               "id": "62",
@@ -13122,7 +13414,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Transformations of Rational Functions"
+              "title": "Transformations of Rational Functions",
+              "practice": "rationalfunctions.html?preview=transformations"
             },
             {
               "id": "88",
@@ -13130,7 +13423,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Exploring Asymptotes"
+              "title": "Exploring Asymptotes",
+              "practice": "rationalfunctions.html?preview=asymptotes"
             },
             {
               "id": "108",
@@ -13138,7 +13432,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Operations with Rational Expressions"
+              "title": "Operations with Rational Expressions",
+              "practice": "rationalfunctions.html?preview=operations"
             },
             {
               "id": "132",
@@ -13146,7 +13441,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Solving Problems with Rational Equations"
+              "title": "Solving Problems with Rational Equations",
+              "practice": "rationalfunctions.html?preview=equations"
             },
             {
               "id": "156",
@@ -13154,7 +13450,8 @@ const mathCatalog = {
               "topic": "m4t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Solving Work, Mixture, Distance, and Cost Problems"
+              "title": "Solving Work, Mixture, Distance, and Cost Problems",
+              "practice": "rationalfunctions.html?preview=applications"
             },
             {
               "id": "188",
@@ -13162,7 +13459,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Inverses of Power Functions"
+              "title": "Inverses of Power Functions",
+              "practice": "powerfunctions.html?preview=inverse"
             },
             {
               "id": "206",
@@ -13170,7 +13468,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Radical Functions"
+              "title": "Radical Functions",
+              "practice": "powerfunctions.html?preview=radicals"
             },
             {
               "id": "238",
@@ -13178,7 +13477,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Transformations of Radical Functions"
+              "title": "Transformations of Radical Functions",
+              "practice": "powerfunctions.html?preview=transformations"
             },
             {
               "id": "260",
@@ -13186,7 +13486,8 @@ const mathCatalog = {
               "topic": "m4t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Compositions of Functions"
+              "title": "Compositions of Functions",
+              "practice": "powerfunctions.html?preview=composition"
             },
             {
               "id": "288",
@@ -13194,7 +13495,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "1",
               "status": "no-generator",
-              "title": "Rewriting Radical Expressions"
+              "title": "Rewriting Radical Expressions",
+              "practice": "radicals.html?preview=simplify"
             },
             {
               "id": "314",
@@ -13202,7 +13504,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "2",
               "status": "no-generator",
-              "title": "Solving Radical Equations"
+              "title": "Solving Radical Equations",
+              "practice": "radicals.html?preview=solve"
             },
             {
               "id": "332",
@@ -13210,7 +13513,8 @@ const mathCatalog = {
               "topic": "m4t3",
               "number": "3",
               "status": "no-generator",
-              "title": "Modeling with Radical Functions"
+              "title": "Modeling with Radical Functions",
+              "practice": "radicals.html?preview=model"
             },
             {
               "id": "356",
@@ -13218,7 +13522,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "1",
               "status": "no-generator",
-              "title": "Comparing Linear and Exponential Functions"
+              "title": "Comparing Linear and Exponential Functions",
+              "practice": "exponentials.html?preview=compare"
             },
             {
               "id": "376",
@@ -13226,7 +13531,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "2",
               "status": "no-generator",
-              "title": "Properties of Exponential Graphs"
+              "title": "Properties of Exponential Graphs",
+              "practice": "exponentials.html?preview=properties"
             },
             {
               "id": "402",
@@ -13234,7 +13540,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "3",
               "status": "no-generator",
-              "title": "Transformations of Exponential Functions"
+              "title": "Transformations of Exponential Functions",
+              "practice": "exponentials.html?preview=transformations"
             },
             {
               "id": "428",
@@ -13242,7 +13549,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "4",
               "status": "no-generator",
-              "title": "Modeling with Exponential Functions"
+              "title": "Modeling with Exponential Functions",
+              "practice": "exponentials.html?preview=modeling"
             },
             {
               "id": "444",
@@ -13250,7 +13558,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "5",
               "status": "no-generator",
-              "title": "Logarithmic Functions"
+              "title": "Logarithmic Functions",
+              "practice": "exponentials.html?preview=logs"
             },
             {
               "id": "464",
@@ -13258,7 +13567,8 @@ const mathCatalog = {
               "topic": "m5t1",
               "number": "6",
               "status": "no-generator",
-              "title": "Transformations Logarithmic Functions"
+              "title": "Transformations Logarithmic Functions",
+              "practice": "exponentials.html?preview=shifts"
             },
             {
               "id": "512",
@@ -13266,7 +13576,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "1",
               "status": "no-generator",
-              "title": "Logarithmic Expressions"
+              "title": "Logarithmic Expressions",
+              "practice": "logarithms.html?preview=expressions"
             },
             {
               "id": "530",
@@ -13274,7 +13585,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "2",
               "status": "no-generator",
-              "title": "Solving Exponential Equations"
+              "title": "Solving Exponential Equations",
+              "practice": "logarithms.html?preview=exponential"
             },
             {
               "id": "546",
@@ -13282,7 +13594,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "3",
               "status": "no-generator",
-              "title": "Solving Logarithmic Equations"
+              "title": "Solving Logarithmic Equations",
+              "practice": "logarithms.html?preview=logarithmic"
             },
             {
               "id": "560",
@@ -13290,7 +13603,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "4",
               "status": "no-generator",
-              "title": "Applications of Exponential and Logarithmic Equations"
+              "title": "Applications of Exponential and Logarithmic Equations",
+              "practice": "logarithms.html?preview=applications"
             },
             {
               "id": "580",
@@ -13298,7 +13612,8 @@ const mathCatalog = {
               "topic": "m5t2",
               "number": "5",
               "status": "no-generator",
-              "title": "Modeling with Linear, Quadratic, and Exponential Functions"
+              "title": "Modeling with Linear, Quadratic, and Exponential Functions",
+              "practice": "logarithms.html?preview=models"
             }
           ]
         },

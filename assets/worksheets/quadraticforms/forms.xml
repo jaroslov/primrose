@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="forms">
+  <w:title>Forms of Quadratic Functions</w:title>
+  <w:gate competency="quadraticforms" level="forms" entry="yes" />
+  <s:student book="23176983" page="219" />
+  <w:work kind="native">
+    <w:objective>For y=5(x−(1))²+(-5), give vertex and opening. (1,-5); up.</w:objective>
+    <w:probe>Which form makes the vertex or zeros easiest to see?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(3,-5); up. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=2(x−(3))²+(-5), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2x²−12x+13. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=2(x−(3))²+(-5) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-3. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=2x²+12x+18, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(-3,-1); down. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=-3(x−(-3))²+(-1), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-3x²−18x−28. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=-3(x−(-3))²+(-1) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=-3x²+18x−27, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(-3,-4); down. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=-5(x−(-3))²+(-4), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-5x²−30x−49. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=-5(x−(-3))²+(-4) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=-5x²+30x−45, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(-2,1); down. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=-2(x−(-2))²+(1), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-2x²−8x−7. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=-2(x−(-2))²+(1) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=-2x²+8x−8, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(1,-4); down. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=-2(x−(1))²+(-4), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-2x²+4x−6. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=-2(x−(1))²+(-4) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-1. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=-2x²−4x−2, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(1,1); up. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=5(x−(1))²+(1), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x²−10x+6. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=5(x−(1))²+(1) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-1. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=5x²+10x+5, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(-3,3); up. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=5(x−(-3))²+(3), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x²+30x+48. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=5(x−(-3))²+(3) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=3. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=5x²−30x+45, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(-2,2); up. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=1(x−(-2))²+(2), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=1x²+4x+6. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=1(x−(-2))²+(2) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=1x²−4x+4, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(2,2); down. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=-2(x−(2))²+(2), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=-2x²+8x−6. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=-2(x−(2))²+(2) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-2. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=-2x²−8x−8, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(2,-1); up. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=3(x−(2))²+(-1), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=3x²−12x+11. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=3(x−(2))²+(-1) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-2. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=3x²+12x+12, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(-4,2); up. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=5(x−(-4))²+(2), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x²+40x+82. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=5(x−(-4))²+(2) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=4. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=5x²−40x+80, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(4,3); up. | Reads vertex form. | Uses sign of a.">
+        <w:prompt>For y=3(x−(4))²+(3), give vertex and opening.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=3x²−24x+51. | Expands square. | Combines coefficients.">
+        <w:prompt>Rewrite y=3(x−(4))²+(3) in standard form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-4. | Uses −b/2a. | Finds vertical axis.">
+        <w:prompt>For y=3x²+24x+48, give axis of symmetry.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

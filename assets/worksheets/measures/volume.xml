@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="volume">
+  <w:title>Volume of Rectangular Prisms</w:title>
+  <w:gate competency="measures" level="volume" after="area" />
+  <s:student book="21754627" page="182" />
+  <w:work kind="native">
+    <w:objective>Find volume of a prism 5 cm by 9 cm by 8 cm. 360 cm³</w:objective>
+    <w:probe>Which lengths are perpendicular? Label the units.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="132 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 11 cm by 2 cm by 6 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="200 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 5 cm by 10 cm by 4 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="420 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 5 cm by 7 cm by 12 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="48 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 2 cm by 2 cm by 12 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="880 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 8 cm by 10 cm by 11 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="231 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 11 cm by 3 cm by 7 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="240 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 8 cm by 10 cm by 3 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="270 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 5 cm by 9 cm by 6 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="36 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 3 cm by 2 cm by 6 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="88 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 11 cm by 4 cm by 2 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="150 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 3 cm by 10 cm by 5 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="144 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 3 cm by 8 cm by 6 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="252 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 6 cm by 7 cm by 6 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="162 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 2 cm by 9 cm by 9 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="880 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 8 cm by 11 cm by 10 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="660 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 6 cm by 10 cm by 11 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="176 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 4 cm by 11 cm by 4 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 2 cm by 4 cm by 2 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="616 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 7 cm by 11 cm by 8 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="165 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 11 cm by 3 cm by 5 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="336 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 6 cm by 7 cm by 8 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="72 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 3 cm by 6 cm by 4 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="400 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 4 cm by 10 cm by 10 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="126 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 3 cm by 6 cm by 7 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="81 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 3 cm by 9 cm by 3 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="252 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 3 cm by 7 cm by 12 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="440 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 8 cm by 11 cm by 5 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="256 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 4 cm by 8 cm by 8 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 5 cm by 3 cm by 3 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 6 cm by 3 cm by 5 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="198 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 2 cm by 11 cm by 9 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1100 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 10 cm by 10 cm by 11 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="504 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 7 cm by 9 cm by 8 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="880 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 10 cm by 11 cm by 8 cm.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="288 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 6 cm by 8 cm by 6 cm.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="96 cm³ | multiply length, width, and height">
+        <w:prompt>Find volume of a prism 8 cm by 4 cm by 3 cm.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

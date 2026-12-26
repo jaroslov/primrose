@@ -2,7 +2,8 @@
   <w:title>Collect the variables</w:title>
   <w:example>Subtract the smaller x term from both sides. For 5x + 3 = 2x + 15, this gives 3x + 3 = 15, so x = 4.</w:example>
   <s:student grade="8" lesson="g8m4t1l1" page="206" reflection="248" url="https://tealearn.instructure.com/files/21754882/download" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" license="https://creativecommons.org/licenses/by-nc/4.0/" />
-  <w:links inputs="twostep classify" pass="classify" repair="twostep" prerequisites="twostep" />
+  <w:gate competency="equations" level="balance" after="twostep" />
+  <w:remediation id="signs">A minus sign disappeared when copying an otherwise valid step.</w:remediation>
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="x = 7">8x + 4 = 5x + 25</w:item>

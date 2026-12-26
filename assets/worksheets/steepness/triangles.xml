@@ -1,0 +1,254 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="triangles">
+  <w:title>Slope and similar triangles</w:title>
+  <w:gate competency="steepness" level="triangles" after="rate" />
+  <s:student book="21754884" page="310" exercise="318" />
+  <w:work kind="placeholder">
+    <w:objective>Compare signed rise over run using different points on the line.</w:objective>
+    <w:probe>Draw two different right triangles along the same ramp. Compare their rise over run.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Compare signed rise over run using different points on the line.">1a–b</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1c and 2</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Both slopes -4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, 0), (1, -8), (3, -16). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes 4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, -2), (4, 10), (10, 34). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes 1; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, 1), (1, 3), (5, 7). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Both slopes 4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, -1), (4, 11), (10, 35). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, -2), (1, -8), (3, -14). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="-5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes 3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (0, 0), (3, 9), (9, 27). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Both slopes -2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, 0), (1, -4), (5, -12). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes 4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (0, -1), (1, 3), (4, 15). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes -4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (0, -2), (3, -14), (6, -26). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Both slopes 2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 1), (4, 7), (10, 19). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes 3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 1), (1, 10), (10, 37). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes -4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, 1), (2, -11), (5, -23). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Both slopes 4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (0, -1), (1, 3), (3, 11). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="-1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 1), (1, -11), (4, -23). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes 2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 0), (-1, 2), (2, 8). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Both slopes 3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 1), (4, 10), (10, 28). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, 0), (0, -4), (1, -8). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes 2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 0), (4, 6), (7, 12). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Both slopes -2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (0, 1), (2, -3), (4, -7). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 0), (4, -9), (13, -36). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes 2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 1), (2, 3), (3, 5). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="-1" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Both slopes -3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, -1), (4, -10), (13, -37). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes 4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, -1), (2, 11), (8, 35). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes -1; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (0, 0), (3, -3), (6, -6). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="0" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Both slopes 3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 0), (-1, 3), (2, 12). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, -2), (2, -4), (5, -10). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-2" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes 3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 1), (2, 4), (3, 7). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Both slopes 1; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 1), (4, 4), (7, 7). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="1" b="0" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 0), (2, -4), (3, -8). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes -1; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-1, -1), (2, -4), (11, -13). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="-2" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Both slopes 3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, -1), (3, 5), (9, 23). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="3" b="-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -3; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 0), (-1, -3), (1, -9). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-3" b="-6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes -4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 1), (0, -7), (2, -15). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-4" b="-7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Both slopes 4; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 0), (-1, 4), (2, 16). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="4" b="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Both slopes -1; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (1, 0), (2, -1), (4, -3). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="-1" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Both slopes 2; signed rise/run is invariant along a line.">
+        <w:prompt>On one line, compare points (-2, 0), (1, 6), (10, 24). Find slope from first-to-second and first-to-third.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -5 5">
+          <g:line id="0" m="2" b="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

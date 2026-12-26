@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="model">
+  <w:title>Modeling with Radical Functions</w:title>
+  <w:gate competency="radicals" level="model" after="solve" />
+  <s:student book="21968586" page="332" />
+  <w:work kind="native">
+    <w:objective>Model y²=6x for x≥0,y≥0. Find y when x=7. y=√(42)</w:objective>
+    <w:probe>Check each candidate in the original equation.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="y=√(72) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=8x for x≥0,y≥0. Find y when x=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(80) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=8x for x≥0,y≥0. Find y when x=10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(63) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=7x for x≥0,y≥0. Find y when x=9.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="y=√(15) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=5x for x≥0,y≥0. Find y when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(35) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=5x for x≥0,y≥0. Find y when x=7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(2) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=1x for x≥0,y≥0. Find y when x=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="y=√(6) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=6x for x≥0,y≥0. Find y when x=1.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(63) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=7x for x≥0,y≥0. Find y when x=9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(16) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=8x for x≥0,y≥0. Find y when x=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="y=√(7) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=1x for x≥0,y≥0. Find y when x=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(12) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=6x for x≥0,y≥0. Find y when x=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(14) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=2x for x≥0,y≥0. Find y when x=7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="y=√(35) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=7x for x≥0,y≥0. Find y when x=5.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(36) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=6x for x≥0,y≥0. Find y when x=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(15) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=5x for x≥0,y≥0. Find y when x=3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="y=√(60) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=6x for x≥0,y≥0. Find y when x=10.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(20) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=4x for x≥0,y≥0. Find y when x=5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(24) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=3x for x≥0,y≥0. Find y when x=8.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="y=√(9) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=1x for x≥0,y≥0. Find y when x=9.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(30) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=3x for x≥0,y≥0. Find y when x=10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(1) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=1x for x≥0,y≥0. Find y when x=1.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="y=√(8) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=4x for x≥0,y≥0. Find y when x=2.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(70) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=7x for x≥0,y≥0. Find y when x=10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(50) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=5x for x≥0,y≥0. Find y when x=10.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="y=√(64) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=8x for x≥0,y≥0. Find y when x=8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(10) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=5x for x≥0,y≥0. Find y when x=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(12) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=3x for x≥0,y≥0. Find y when x=4.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="y=√(18) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=6x for x≥0,y≥0. Find y when x=3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(24) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=6x for x≥0,y≥0. Find y when x=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(42) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=6x for x≥0,y≥0. Find y when x=7.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="y=√(28) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=4x for x≥0,y≥0. Find y when x=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(7) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=7x for x≥0,y≥0. Find y when x=1.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(2) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=1x for x≥0,y≥0. Find y when x=2.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="y=√(56) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=8x for x≥0,y≥0. Find y when x=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=√(12) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=3x for x≥0,y≥0. Find y when x=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=√(35) | take principal square root | use nonnegative branch">
+        <w:prompt>Model y²=7x for x≥0,y≥0. Find y when x=5.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

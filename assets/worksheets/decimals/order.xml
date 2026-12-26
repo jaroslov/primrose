@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="order">
+  <w:title>Plotting, Comparing, and Ordering Rational Numbers</w:title>
+  <w:gate competency="decimals" level="order" entry="yes" />
+  <s:student book="21754627" page="204" />
+  <w:work kind="native">
+    <w:objective>Order [9.0, -7.0, 5.5, -9.0] from least to greatest. [-9.0, -7.0, 5.5, 9.0]</w:objective>
+    <w:probe>Estimate the size first, then check the decimal point.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="[-2.0, -1.0, 3.0, 7.5] | negative values lie left of zero">
+        <w:prompt>Order [7.5, 3.0, -1.0, -2.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[0.5, 1.5, 6.5, 9.0] | negative values lie left of zero">
+        <w:prompt>Order [9.0, 1.5, 6.5, 0.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-6.0, -2.5, 4.5, 6.5] | negative values lie left of zero">
+        <w:prompt>Order [4.5, 6.5, -2.5, -6.0] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="[-9.5, -8.5, 0.5, 4.5] | negative values lie left of zero">
+        <w:prompt>Order [4.5, -9.5, 0.5, -8.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-8.5, -5.0, -4.5, -0.5] | negative values lie left of zero">
+        <w:prompt>Order [-0.5, -5.0, -4.5, -8.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-8.5, -5.5, -2.5, -0.5] | negative values lie left of zero">
+        <w:prompt>Order [-8.5, -0.5, -5.5, -2.5] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="[-8.0, -6.5, 1.0, 9.5] | negative values lie left of zero">
+        <w:prompt>Order [1.0, 9.5, -8.0, -6.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-5.5, -2.0, 2.0, 9.5] | negative values lie left of zero">
+        <w:prompt>Order [9.5, -2.0, 2.0, -5.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-9.0, -8.0, -3.5, 0.5] | negative values lie left of zero">
+        <w:prompt>Order [-9.0, 0.5, -8.0, -3.5] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="[-1.5, 4.5, 5.5, 9.5] | negative values lie left of zero">
+        <w:prompt>Order [4.5, 5.5, -1.5, 9.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-9.5, 0.0, 3.0, 4.5] | negative values lie left of zero">
+        <w:prompt>Order [3.0, -9.5, 4.5, 0.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-10.0, -1.5, -0.5, 5.0] | negative values lie left of zero">
+        <w:prompt>Order [5.0, -10.0, -1.5, -0.5] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="[-8.0, -6.5, -1.5, 8.0] | negative values lie left of zero">
+        <w:prompt>Order [-6.5, -1.5, -8.0, 8.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-8.5, -6.0, -5.5, -0.5] | negative values lie left of zero">
+        <w:prompt>Order [-8.5, -0.5, -5.5, -6.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-9.5, -5.0, -3.0, -1.0] | negative values lie left of zero">
+        <w:prompt>Order [-3.0, -1.0, -9.5, -5.0] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="[-9.0, -6.5, -5.5, 1.0] | negative values lie left of zero">
+        <w:prompt>Order [-5.5, -6.5, 1.0, -9.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-6.0, -5.5, -4.0, 7.5] | negative values lie left of zero">
+        <w:prompt>Order [-6.0, 7.5, -4.0, -5.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-8.0, -3.5, -2.5, -1.0] | negative values lie left of zero">
+        <w:prompt>Order [-2.5, -8.0, -3.5, -1.0] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="[-9.5, -2.5, 2.0, 10.0] | negative values lie left of zero">
+        <w:prompt>Order [2.0, 10.0, -2.5, -9.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-10.0, -2.5, 1.0, 7.5] | negative values lie left of zero">
+        <w:prompt>Order [-2.5, 7.5, -10.0, 1.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[2.0, 5.5, 7.0, 8.5] | negative values lie left of zero">
+        <w:prompt>Order [2.0, 5.5, 7.0, 8.5] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="[-3.0, -1.5, 2.5, 5.0] | negative values lie left of zero">
+        <w:prompt>Order [-1.5, -3.0, 5.0, 2.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-7.5, -5.5, -4.0, -3.5] | negative values lie left of zero">
+        <w:prompt>Order [-3.5, -5.5, -4.0, -7.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-9.0, -8.0, 6.5, 8.5] | negative values lie left of zero">
+        <w:prompt>Order [-8.0, 6.5, 8.5, -9.0] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="[-6.5, -2.0, -1.5, -0.5] | negative values lie left of zero">
+        <w:prompt>Order [-2.0, -6.5, -1.5, -0.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[1.5, 2.5, 3.5, 7.5] | negative values lie left of zero">
+        <w:prompt>Order [3.5, 7.5, 2.5, 1.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-1.5, 2.0, 4.5, 5.5] | negative values lie left of zero">
+        <w:prompt>Order [2.0, 4.5, -1.5, 5.5] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="[-0.5, 1.0, 4.0, 6.5] | negative values lie left of zero">
+        <w:prompt>Order [4.0, 6.5, -0.5, 1.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-9.0, -7.5, 5.5, 6.5] | negative values lie left of zero">
+        <w:prompt>Order [5.5, -7.5, 6.5, -9.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-4.5, -1.0, 7.5, 9.5] | negative values lie left of zero">
+        <w:prompt>Order [7.5, 9.5, -4.5, -1.0] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="[-8.5, -7.5, -4.0, 3.5] | negative values lie left of zero">
+        <w:prompt>Order [-8.5, 3.5, -7.5, -4.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-3.0, 1.5, 3.5, 4.5] | negative values lie left of zero">
+        <w:prompt>Order [3.5, -3.0, 4.5, 1.5] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-2.5, 0.0, 2.0, 9.0] | negative values lie left of zero">
+        <w:prompt>Order [9.0, 2.0, -2.5, 0.0] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="[-3.0, 4.5, 5.0, 5.5] | negative values lie left of zero">
+        <w:prompt>Order [4.5, 5.5, -3.0, 5.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="[-7.5, -7.0, 5.0, 6.5] | negative values lie left of zero">
+        <w:prompt>Order [-7.0, 6.5, -7.5, 5.0] from least to greatest.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="[-7.0, 0.0, 1.5, 9.0] | negative values lie left of zero">
+        <w:prompt>Order [9.0, 0.0, 1.5, -7.0] from least to greatest.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rational">
+  <w:title>Rational exponents and radicals</w:title>
+  <w:gate competency="powers" level="rational" after="roots" />
+  <s:student book="21754939" page="108" exercise="126" />
+  <w:remediation id="reciprocal">The root index and power were transcribed in reverse order.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Convert between radical notation and fractional powers. For a positive base, the denominator gives the root and the numerator gives the power.</w:objective>
+    <w:probe>Why is 8 raised to the two-thirds power equal to 4?</w:probe>
+    <w:item id="1" answer="Check the index and numerator explanation, then the exponents 1/4, 1/10, 1/6 and 1/2.">Write and 1–4</w:item>
+    <w:item id="2" answer="Check radical notation and correspondence of indices 3, 2, 5 and 8 to the four bases.">5–8</w:item>
+    <w:item id="3" answer="Check conversion and exact simplification. Results include 64 for item 9 and 16 for item 12.">9–12</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x^(1/2); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the fourth root of x^2 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9; take the square root first, then square.">
+        <w:prompt>Evaluate 9^(2/2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x^(1/2); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the square root of x^1 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16; take the cube root first, then square.">
+        <w:prompt>Evaluate 64^(2/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the fourth root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/4) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x^(1/4); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the fourth root of x^1 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9; take the square root first, then square.">
+        <w:prompt>Evaluate 9^(2/2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x^(1/4); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the fourth root of x^1 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4; take the square root first, then square.">
+        <w:prompt>Evaluate 4^(2/2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x^(3/2); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the square root of x^3 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25; take the fifth root first, then square.">
+        <w:prompt>Evaluate 3125^(2/5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the square root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/2) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x^(1/2); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the fourth root of x^2 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4; take the fifth root first, then square.">
+        <w:prompt>Evaluate 32^(2/5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x^(2/5); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the fifth root of x^2 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25; take the fourth root first, then square.">
+        <w:prompt>Evaluate 625^(2/4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the square root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/2) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x^(2/3); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the cube root of x^2 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25; take the fourth root first, then square.">
+        <w:prompt>Evaluate 625^(2/4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x^(2/5); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the fifth root of x^2 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25; take the cube root first, then square.">
+        <w:prompt>Evaluate 125^(2/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the fourth root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/4) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x^(3/2); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the square root of x^3 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4; take the cube root first, then square.">
+        <w:prompt>Evaluate 8^(2/3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x^(3/4); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the fourth root of x^3 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25; take the square root first, then square.">
+        <w:prompt>Evaluate 25^(2/2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x^(3/2); root index is denominator, power is numerator.">
+        <w:prompt>For x≥0, rewrite the square root of x^3 as a rational power.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9; take the fifth root first, then square.">
+        <w:prompt>Evaluate 243^(2/5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="the cube root of a; denominator gives radical index.">
+        <w:prompt>For a≥0, write a^(1/3) in radical form.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

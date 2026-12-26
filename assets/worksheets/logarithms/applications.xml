@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="applications">
+  <w:title>Applications of Exponential and Logarithmic Equations</w:title>
+  <w:gate competency="logarithms" level="applications" after="logarithmic" />
+  <s:student book="21968586" page="560" />
+  <w:work kind="native">
+    <w:objective>A quantity starts at 1 and multiplies by 3 each period. When does it reach 81? 4 periods</w:objective>
+    <w:probe>Rewrite in equivalent exponential form and check the domain.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="2 periods | 2^2=4 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 4?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 periods | 5^6=15625 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 5 each period. When does it reach 15625?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 periods | 4^3=64 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 64?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="5 periods | 3^5=243 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 243?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 periods | 2^2=4 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 4?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 periods | 3^3=27 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 27?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="3 periods | 5^3=125 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 5 each period. When does it reach 125?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 periods | 4^3=64 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 64?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 periods | 2^4=16 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 16?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2 periods | 4^2=16 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 16?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 periods | 5^3=125 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 5 each period. When does it reach 125?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 periods | 2^4=16 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 16?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="4 periods | 2^4=16 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 16?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 periods | 3^5=243 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 243?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 periods | 4^4=256 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 256?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="6 periods | 4^6=4096 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 4096?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 periods | 3^5=243 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 243?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 periods | 4^2=16 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 16?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="6 periods | 3^6=729 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 729?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 periods | 5^5=3125 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 5 each period. When does it reach 3125?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 periods | 3^2=9 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 9?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2 periods | 3^2=9 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 9?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 periods | 2^6=64 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 64?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 periods | 2^5=32 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 32?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="4 periods | 4^4=256 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 256?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 periods | 3^6=729 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 729?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 periods | 4^2=16 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 16?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="4 periods | 5^4=625 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 5 each period. When does it reach 625?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 periods | 4^5=1024 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 1024?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 periods | 2^3=8 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 8?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="2 periods | 4^2=16 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 16?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 periods | 5^6=15625 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 5 each period. When does it reach 15625?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 periods | 5^5=3125 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 5 each period. When does it reach 3125?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="6 periods | 3^6=729 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 3 each period. When does it reach 729?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 periods | 2^3=8 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 2 each period. When does it reach 8?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 periods | 4^4=256 | solve by matching exponential growth">
+        <w:prompt>A quantity starts at 1 and multiplies by 4 each period. When does it reach 256?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

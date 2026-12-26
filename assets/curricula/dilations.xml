@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="dilations" version="1" kind="placeholder" level="Grade 8" title="Dilations and similarity" tranche="8-m1t2">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Dilations and similarity.</c:completion>
+    <c:teacher>Double the size of a drawing on graph paper. What happens to each angle?</c:teacher>
+    <c:parent>Dilations and similarity</c:parent>
+    <c:goal>Explore dilations and similarity.</c:goal>
+    <c:activity>Double the size of a drawing on graph paper. What happens to each angle?</c:activity>
+    <c:hint>Multiply each distance from the center by the scale factor along its ray.</c:hint>
+  </c:guidance>
+</c:curriculum>

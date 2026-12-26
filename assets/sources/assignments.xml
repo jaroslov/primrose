@@ -1,0 +1,317 @@
+<s:assignments xmlns:s="urn:primrose:source:1">
+  <s:assignment id="functions/quantities" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="48" first="60" last="63" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="functions/sorting" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="64" first="78" last="79" />
+  <s:assignment id="functions/families" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="80" first="100" last="101" />
+  <s:assignment id="functions/features" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="102" first="112" last="115" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="sequences/patterns" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="126" first="136" last="137" />
+  <s:assignment id="sequences/families" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="138" first="158" last="161" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="sequences/rules" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="162" first="178" last="181" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="linear/regression" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="190" first="202" last="207" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="linear/correlation" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="208" first="220" last="222" />
+  <s:assignment id="linear/arithmetic" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="224" first="240" last="243" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="linear/pointslope" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="244" first="258" last="259" />
+  <s:assignment id="linear/graphlines" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="260" first="278" last="281" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="linear/represent" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="282" first="298" last="299" />
+  <s:assignment id="linechanges/transform" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="312" first="328" last="329" />
+  <s:assignment id="linechanges/translations" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="330" first="346" last="347" />
+  <s:assignment id="linechanges/perpendicular" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="348" first="358" last="361" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="linechanges/compare" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="362" first="370" last="373" />
+  <s:assignment id="solving/linear" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="388" first="400" last="401" />
+  <s:assignment id="solving/literal" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="402" first="414" last="415" />
+  <s:assignment id="solving/limits" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="416" first="428" last="431" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="systems/graphing" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="438" first="452" last="455" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="systems/substitution" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="456" first="472" last="477" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="systems/eliminate" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="478" first="490" last="493" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="systems/halfplanes" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="494" first="508" last="511" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="systems/constraints" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="512" first="524" last="529" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="systems/decisions" book="21754941" sha256="3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3" opening="530" first="538" last="541" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="powers/integer" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="40" first="60" last="65" />
+  <s:assignment id="powers/properties" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="66" first="78" last="79" />
+  <s:assignment id="powers/geometric" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="80" first="94" last="95" />
+  <s:assignment id="powers/roots" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="96" first="106" last="107" />
+  <s:assignment id="powers/rational" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="108" first="126" last="127" />
+  <s:assignment id="growth/interest" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="138" first="148" last="151" />
+  <s:assignment id="growth/parameters" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="152" first="162" last="165" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="growth/fit" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="166" first="174" last="175" />
+  <s:assignment id="parabolas/explore" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="188" first="202" last="203" />
+  <s:assignment id="parabolas/features" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="204" first="228" last="231" />
+  <s:assignment id="parabolas/vertical" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="232" first="248" last="251" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="parabolas/vertex" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="252" first="274" last="275" />
+  <s:assignment id="polynomials/combine" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="288" first="306" last="309" />
+  <s:assignment id="polynomials/products" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="310" first="328" last="329" />
+  <s:assignment id="polynomials/divide" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="330" first="342" last="345" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="quadratics/solutions" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="356" first="370" last="371" />
+  <s:assignment id="quadratics/vertexform" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="372" first="382" last="383" />
+  <s:assignment id="quadratics/factor" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="384" first="404" last="407" />
+  <s:assignment id="quadratics/formula" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="408" first="426" last="429" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="quadratics/model" book="21754939" sha256="c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a" opening="430" first="438" last="441" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="motions/congruent" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="48" first="56" last="57" />
+  <s:assignment id="motions/rigid" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="58" first="78" last="81" />
+  <s:assignment id="motions/slide" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="82" first="94" last="95" />
+  <s:assignment id="motions/mirror" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="96" first="108" last="111" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="motions/turn" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="112" first="128" last="129" />
+  <s:assignment id="motions/verify" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="130" first="144" last="147" />
+  <s:assignment id="dilations/scale" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="158" first="172" last="175" />
+  <s:assignment id="dilations/coordinates" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="176" first="186" last="189" />
+  <s:assignment id="dilations/similar" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="190" first="200" last="201" />
+  <s:assignment id="anglefacts/triangles" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="210" first="220" last="223" />
+  <s:assignment id="anglefacts/transversal" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="224" first="242" last="245" />
+  <s:assignment id="anglefacts/similarity" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="246" first="254" last="255" />
+  <s:assignment id="steepness/constant" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="266" first="280" last="287" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="steepness/rate" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="288" first="306" last="309" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="steepness/triangles" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="310" first="318" last="319" />
+  <s:assignment id="steepness/changes" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="320" first="338" last="339" />
+  <s:assignment id="relations/models" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="348" first="358" last="361" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="relations/differences" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="362" first="378" last="379" />
+  <s:assignment id="relations/context" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="380" first="390" last="393" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="relations/intercept" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="394" first="408" last="413" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="relations/functions" book="21754884" sha256="9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6" opening="414" first="434" last="439" />
+  <s:assignment id="scatter/patterns" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="40" first="58" last="65" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="scatter/fit" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="66" first="80" last="85" />
+  <s:assignment id="scatter/rates" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="86" first="96" last="103" />
+  <s:assignment id="scatter/experiment" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="104" first="110" last="113" />
+  <s:assignment id="samples/deviation" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="122" first="134" last="137" />
+  <s:assignment id="samples/random" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="138" first="166" last="171" />
+  <s:assignment id="samples/population" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="174" first="192" last="195" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="equations/balance" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="206" first="220" last="221" />
+  <s:assignment id="equations/classify" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="222" first="234" last="237" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="inequalities/solve" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="238" first="246" last="247" />
+  <s:assignment id="intersections/crossing" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="256" first="270" last="275" />
+  <s:assignment id="intersections/tanks" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="276" first="296" last="299" />
+  <s:assignment id="intersections/rental" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="300" first="310" last="313" />
+  <s:assignment id="realnumbers/sorting" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="324" first="332" last="333" />
+  <s:assignment id="realnumbers/rational" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="334" first="346" last="349" />
+  <s:assignment id="realnumbers/sets" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="350" first="362" last="363" />
+  <s:assignment id="realnumbers/notation" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="364" first="382" last="385" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="righttriangles/missing" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="394" first="414" last="417" />
+  <s:assignment id="righttriangles/converse" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="418" first="428" last="431" />
+  <s:assignment id="righttriangles/distance" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="432" first="442" last="443" />
+  <s:assignment id="righttriangles/diagonals" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="444" first="456" last="459" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="finance/interest" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="468" first="478" last="481" />
+  <s:assignment id="finance/loans" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="482" first="492" last="495" />
+  <s:assignment id="finance/calculators" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="496" first="510" last="515" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="finance/education" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="516" first="528" last="533" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="solids/cylinders" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="544" first="556" last="559" />
+  <s:assignment id="solids/cones" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="560" first="574" last="577" />
+  <s:assignment id="solids/spheres" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="578" first="586" last="589" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="solids/composite" book="21754882" sha256="9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2" opening="590" first="604" last="607" />
+  <s:assignment id="fractions/distribute" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="48" first="54" last="55" />
+  <s:assignment id="fractions/factors" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="56" first="70" last="73" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="fractions/parts" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="74" first="86" last="87" />
+  <s:assignment id="fractions/benchmarks" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="88" first="96" last="99" />
+  <s:assignment id="fractions/products" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="100" first="108" last="109" />
+  <s:assignment id="fractions/division" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="110" first="126" last="127" />
+  <s:assignment id="measures/sides" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="140" first="150" last="151" />
+  <s:assignment id="measures/angles" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="152" first="158" last="161" />
+  <s:assignment id="measures/area" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="162" first="178" last="181" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="measures/volume" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="182" first="192" last="195" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="decimals/order" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="204" first="212" last="213" />
+  <s:assignment id="decimals/multiply" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="214" first="222" last="225" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="decimals/divide" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="226" first="240" last="243" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="ratioreasoning/intro" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="254" first="270" last="271" />
+  <s:assignment id="ratioreasoning/compare" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="272" first="282" last="283" />
+  <s:assignment id="ratioreasoning/equivalent" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="284" first="302" last="305" />
+  <s:assignment id="ratioreasoning/tables" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="306" first="320" last="321" />
+  <s:assignment id="ratioreasoning/graphs" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="322" first="338" last="341" />
+  <s:assignment id="ratioreasoning/representations" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="342" first="356" last="357" />
+  <s:assignment id="percents/equivalent" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="368" first="386" last="389" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="percents/estimate" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="390" first="404" last="405" />
+  <s:assignment id="percents/whole" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="406" first="424" last="427" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="unitrates/convert" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="436" first="454" last="457" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="unitrates/unit" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="458" first="472" last="475" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="unitrates/represent" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="476" first="484" last="485" />
+  <s:assignment id="signednumbers/negative" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="496" first="512" last="515" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="signednumbers/distance" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="516" first="528" last="535" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="signednumbers/rational" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="536" first="548" last="551" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="signednumbers/plane" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="552" first="568" last="571" />
+  <s:assignment id="integers/models" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="586" first="596" last="599" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="integers/add" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="600" first="612" last="615" />
+  <s:assignment id="integers/sums" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="616" first="638" last="641" />
+  <s:assignment id="integers/subtract" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="642" first="670" last="675" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="integers/products" book="21754627" sha256="394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318" opening="676" first="694" last="699" />
+  <s:assignment id="expressions/numeric" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="40" first="60" last="61" />
+  <s:assignment id="expressions/variables" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="62" first="74" last="77" />
+  <s:assignment id="expressions/equivalent" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="78" first="102" last="105" />
+  <s:assignment id="expressions/verify" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="106" first="124" last="129" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="inverse/balance" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="138" first="162" last="165" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="equations/add" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="166" first="178" last="181" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="equations/multiply" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="182" first="202" last="205" />
+  <s:assignment id="inverse/stories" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="206" first="214" last="217" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="inverse/inequalities" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="218" first="238" last="241" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="variables/dependence" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="254" first="276" last="279" />
+  <s:assignment id="variables/graphs" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="280" first="290" last="293" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="variables/equations" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="294" first="310" last="313" />
+  <s:assignment id="variables/speed" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="314" first="326" last="331" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="variables/coordinates" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="332" first="342" last="349" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="accounts/checking" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="360" first="374" last="379" />
+  <s:assignment id="accounts/cards" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="380" first="392" last="395" />
+  <s:assignment id="accounts/reports" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="396" first="406" last="409" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="accounts/careers" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="410" first="422" last="425" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="accounts/college" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="426" first="434" last="437" />
+  <s:assignment id="displays/questions" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="454" first="468" last="473" />
+  <s:assignment id="displays/plots" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="474" first="494" last="497" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="displays/histograms" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="498" first="514" last="517" />
+  <s:assignment id="summaries/center" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="528" first="542" last="547" />
+  <s:assignment id="summaries/quartiles" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="548" first="564" last="569" />
+  <s:assignment id="summaries/analysis" book="21754626" sha256="83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727" opening="570" first="582" last="587" />
+  <s:assignment id="circles/circumference" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="48" first="58" last="59" />
+  <s:assignment id="circles/area" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="60" first="72" last="75" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="circles/applications" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="76" first="84" last="85" />
+  <s:assignment id="proportions/rates" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="94" first="100" last="103" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="proportions/fractions" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="104" first="116" last="117" />
+  <s:assignment id="proportions/proportions" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="118" first="130" last="131" />
+  <s:assignment id="proportional/identify" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="140" first="156" last="159" />
+  <s:assignment id="proportional/constant" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="160" first="174" last="177" />
+  <s:assignment id="proportional/graphs" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="178" first="190" last="193" />
+  <s:assignment id="proportional/representations" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="194" first="206" last="209" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="percentchange/proportions" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="220" first="236" last="238" />
+  <s:assignment id="percentchange/tips" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="240" first="256" last="261" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="percentchange/taxes" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="262" first="272" last="275" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="percentchange/changes" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="276" first="286" last="287" />
+  <s:assignment id="percentchange/scale" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="288" first="302" last="305" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="budgets/interest" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="318" first="328" last="331" />
+  <s:assignment id="budgets/worth" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="332" first="340" last="345" />
+  <s:assignment id="budgets/budget" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="346" first="356" last="359" />
+  <s:assignment id="rationaloperations/sums" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="370" first="380" last="381" />
+  <s:assignment id="rationaloperations/quotients" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="382" first="388" last="391" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="rationaloperations/simplify" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="392" first="402" last="405" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="rationaloperations/properties" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="406" first="414" last="415" />
+  <s:assignment id="rationaloperations/evaluate" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="416" first="426" last="427" />
+  <s:assignment id="rationaloperations/distribute" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="428" first="442" last="445" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="equationmodels/equal" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="456" first="468" last="469" />
+  <s:assignment id="equationmodels/tiles" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="470" first="492" last="497" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="equationmodels/numberline" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="498" first="508" last="509" />
+  <s:assignment id="equations/twostep" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="510" first="524" last="529" />
+  <s:assignment id="equationmodels/inequalities" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="530" first="544" last="547" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="relationships/tables" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="558" first="574" last="583" />
+  <s:assignment id="relationships/modeling" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="584" first="598" last="601" />
+  <s:assignment id="relationships/representations" book="21754730" sha256="753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404" opening="602" first="616" last="619" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="chance/events" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="40" first="58" last="63" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="chance/models" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="64" first="74" last="77" />
+  <s:assignment id="chance/experimental" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="78" first="96" last="99" />
+  <s:assignment id="chance/simulation" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="100" first="116" last="119" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="compoundchance/arrays" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="128" first="144" last="147" />
+  <s:assignment id="compoundchance/trees" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="148" first="160" last="163" />
+  <s:assignment id="compoundchance/probability" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="164" first="178" last="181" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="compoundchance/simulation" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="182" first="196" last="203" />
+  <s:assignment id="populations/random" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="212" first="230" last="235" />
+  <s:assignment id="populations/inference" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="236" first="252" last="259" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="populations/bars" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="260" first="282" last="287" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="populations/compare" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="288" first="300" last="303" />
+  <s:assignment id="populations/conclusions" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="304" first="328" last="333" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="angles/triangles" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="346" first="354" last="357" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="angles/pairs" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="358" first="369" last="373" excludeFirst="Assignment heading and page number only" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="angles/special" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="374" first="387" last="393" excludeFirst="Assignment heading and page number only" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="prisms/composite" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="402" first="410" last="411" />
+  <s:assignment id="prisms/surface" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="412" first="430" last="433" />
+  <s:assignment id="prisms/volume" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="434" first="452" last="453" />
+  <s:assignment id="prisms/applications" book="21754729" sha256="ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779" opening="454" first="466" last="467" />
+  <s:assignment id="euclidean/objects" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="48" first="60" last="63" />
+  <s:assignment id="euclidean/logic" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="64" first="78" last="81" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="euclidean/conjectures" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="82" first="96" last="97" />
+  <s:assignment id="coordinategeometry/plane" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="108" first="126" last="129" />
+  <s:assignment id="coordinategeometry/lines" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="130" first="146" last="151" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="coordinategeometry/quadrilaterals" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="152" first="176" last="181" />
+  <s:assignment id="coordinategeometry/triangles" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="182" first="196" last="199" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="coordinategeometry/measurement" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="200" first="234" last="237" />
+  <s:assignment id="transformations/translate" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="256" first="268" last="271" />
+  <s:assignment id="transformations/sequences" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="272" first="282" last="285" />
+  <s:assignment id="transformations/reflect" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="286" first="308" last="311" />
+  <s:assignment id="transformations/rotate" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="312" first="332" last="335" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="transformations/compose" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="336" first="346" last="348" />
+  <s:assignment id="congruence/symmetry" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="364" first="374" last="377" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="congruence/theorems" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="378" first="400" last="403" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="congruence/applications" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="404" first="414" last="419" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="conjectures/circles" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="432" first="446" last="449" />
+  <s:assignment id="conjectures/quadrilaterals" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="450" first="470" last="473" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="conjectures/polygons" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="474" first="484" last="487" />
+  <s:assignment id="conjectures/triangles" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="488" first="502" last="505" />
+  <s:assignment id="conjectures/concurrency" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="506" first="522" last="525" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="proofs/forms" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="538" first="560" last="563" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="proofs/parallel" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="564" first="588" last="591" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="proofs/polygons" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="592" first="606" last="609" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="proofs/bisectors" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="610" first="630" last="635" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="proofs/logic" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="636" first="654" last="659" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="proofs/circles" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="660" first="690" last="693" />
+  <s:assignment id="triangleproofs/segments" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="710" first="718" last="721" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="triangleproofs/chords" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="722" first="738" last="743" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="triangleproofs/quadrilaterals" book="21970038" sha256="a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4" opening="744" first="772" last="775" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="similarity/dilate" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="40" first="62" last="67" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="similarity/criteria" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="68" first="80" last="84" />
+  <s:assignment id="similarity/proportions" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="86" first="114" last="119" />
+  <s:assignment id="similarity/means" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="120" first="130" last="133" />
+  <s:assignment id="similarity/indirect" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="134" first="148" last="149" />
+  <s:assignment id="similarity/partition" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="150" first="166" last="171" />
+  <s:assignment id="trigonometry/ratios" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="184" first="196" last="199" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="trigonometry/tangent" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="200" first="214" last="219" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="trigonometry/sine" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="220" first="242" last="247" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="trigonometry/complements" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="248" first="264" last="269" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="circlegeometry/chords" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="282" first="294" last="297" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="circlegeometry/similarity" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="298" first="314" last="317" />
+  <s:assignment id="circlegeometry/sectors" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="318" first="338" last="341" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="circlegeometry/equations" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="342" first="354" last="359" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="circlegeometry/points" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="360" first="370" last="373" />
+  <s:assignment id="spatial/rotate" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="384" first="400" last="401" />
+  <s:assignment id="spatial/sections" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="402" first="416" last="419" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="spatial/volume" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="420" first="438" last="441" />
+  <s:assignment id="spatial/surface" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="442" first="462" last="467" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="events/spaces" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="480" first="506" last="511" />
+  <s:assignment id="events/andevents" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="512" first="528" last="531" />
+  <s:assignment id="events/orevents" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="532" first="550" last="553" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="events/compound" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="554" first="564" last="567" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="conditional/tables" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="578" first="594" last="597" />
+  <s:assignment id="conditional/conditional" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="598" first="614" last="617" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="conditional/counting" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="618" first="642" last="645" />
+  <s:assignment id="conditional/trials" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="646" first="664" last="665" />
+  <s:assignment id="conditional/expected" book="21979368" sha256="5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348" opening="666" first="680" last="683" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="absolute/define" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="49" first="59" last="62" />
+  <s:assignment id="absolute/transform" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="63" first="83" last="84" />
+  <s:assignment id="absolute/solve" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="85" first="101" last="104" />
+  <s:assignment id="matrices/systems" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="113" first="137" last="140" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="matrices/optimize" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="141" first="157" last="162" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="matrices/matrices" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="163" first="181" last="184" />
+  <s:assignment id="matrices/inverse" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="185" first="203" last="206" />
+  <s:assignment id="quadraticforms/forms" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="219" first="245" last="248" />
+  <s:assignment id="quadraticforms/write" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="249" first="263" last="266" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="quadraticforms/solve" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="267" first="279" last="282" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="quadraticforms/complex" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="283" first="309" last="314" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="conics/inequalities" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="329" first="339" last="342" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="conics/systems" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="343" first="355" last="362" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="conics/modeling" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="363" first="383" last="392" />
+  <s:assignment id="conics/parabola" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="393" first="419" last="422" />
+  <s:assignment id="cubicmodels/model" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="435" first="447" last="450" />
+  <s:assignment id="cubicmodels/shapes" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="451" first="467" last="470" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="cubicmodels/cubic" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="471" first="487" last="490" />
+  <s:assignment id="cubicmodels/decompose" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="491" first="507" last="510" />
+  <s:assignment id="cubics/symmetry" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="521" first="531" last="534" />
+  <s:assignment id="cubics/transformations" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="535" first="563" last="570" />
+  <s:assignment id="cubics/attributes" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="571" first="589" last="592" excludeLast="Marked blank" />
+  <s:assignment id="polynomialroots/operations" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="603" first="613" last="616" />
+  <s:assignment id="polynomialroots/factor" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="617" first="637" last="640" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="polynomialroots/division" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="641" first="665" last="668" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="polynomialroots/roots" book="23176983" sha256="192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba" opening="669" first="681" last="684" />
+  <s:assignment id="rationalfunctions/intro" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="40" first="58" last="61" />
+  <s:assignment id="rationalfunctions/transformations" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="62" first="84" last="87" />
+  <s:assignment id="rationalfunctions/asymptotes" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="88" first="104" last="107" />
+  <s:assignment id="rationalfunctions/operations" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="108" first="128" last="131" />
+  <s:assignment id="rationalfunctions/equations" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="132" first="152" last="155" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="rationalfunctions/applications" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="156" first="172" last="175" />
+  <s:assignment id="powerfunctions/inverse" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="188" first="202" last="205" />
+  <s:assignment id="powerfunctions/radicals" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="206" first="232" last="237" />
+  <s:assignment id="powerfunctions/transformations" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="238" first="254" last="259" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="powerfunctions/composition" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="260" first="274" last="277" />
+  <s:assignment id="radicals/simplify" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="288" first="310" last="313" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="radicals/solve" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="314" first="328" last="331" />
+  <s:assignment id="radicals/model" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="332" first="342" last="345" />
+  <s:assignment id="exponentials/compare" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="356" first="372" last="375" />
+  <s:assignment id="exponentials/properties" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="376" first="394" last="401" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="exponentials/transformations" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="402" first="422" last="427" />
+  <s:assignment id="exponentials/modeling" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="428" first="438" last="443" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="exponentials/logs" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="444" first="456" last="463" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="exponentials/shifts" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="464" first="492" last="497" />
+  <s:assignment id="logarithms/expressions" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="512" first="526" last="529" />
+  <s:assignment id="logarithms/exponential" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="530" first="542" last="545" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="logarithms/logarithmic" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="546" first="556" last="559" />
+  <s:assignment id="logarithms/applications" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="560" first="574" last="579" excludeLast="Assignment heading and page number only" />
+  <s:assignment id="logarithms/models" book="21968586" sha256="9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598" opening="580" first="598" last="601" />
+</s:assignments>

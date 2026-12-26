@@ -1,0 +1,147 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="divide">
+  <w:title>Divide polynomials</w:title>
+  <w:gate competency="polynomials" level="divide" after="products" />
+  <s:student book="21754939" page="330" exercise="343" />
+  <w:remediation id="signs">A minus sign changed while copying an otherwise correct step.</w:remediation>
+  <w:work kind="placeholder">
+    <w:objective>Use zero coefficients for missing powers. Check that divisor times quotient plus remainder recovers the dividend.</w:objective>
+    <w:probe>Multiply a binomial by a linear factor and divide the product back by that factor.</w:probe>
+    <w:item id="1" answer="Check leading terms and the two linear-divisor results.">2a–b</w:item>
+    <w:item id="2" answer="Verify the division and remainder by multiplication.">2c</w:item>
+    <w:item id="3" answer="Compare degrees and check the remainder against the quadratic divisor.">2d</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="First term −x. Quotient −x + 5, remainder 0.">
+        <w:prompt>Divide −x² + 7x − 10 by x − 2. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 2, remainder 1. Multiply and add the remainder.">
+        <w:prompt>Divide x² + 3x + 3 by x + 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient −x + 3, remainder 2. Its degree is less than two.">
+        <w:prompt>Divide −x³ + 3x² − 5x + 17 by x² + 5. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="First term −x. Quotient −x + 7, remainder 0.">
+        <w:prompt>Divide −x² + 4x + 21 by x + 3. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x − 3, remainder 2. Multiply and add the remainder.">
+        <w:prompt>Divide x² − 2x − 1 by x + 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient −x + 6, remainder -3. Its degree is less than two.">
+        <w:prompt>Divide −x³ + 6x² − 7x + 39 by x² + 7. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="First term −x. Quotient −x + 2, remainder 0.">
+        <w:prompt>Divide −x² − x + 6 by x + 3. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x − 3, remainder 2. Multiply and add the remainder.">
+        <w:prompt>Divide x² − x − 4 by x + 2. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient −x + 3, remainder -3. Its degree is less than two.">
+        <w:prompt>Divide −x³ + 3x² − 2x + 3 by x² + 2. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="First term −x. Quotient −x + 6, remainder 0.">
+        <w:prompt>Divide −x² + 8x − 12 by x − 2. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 2, remainder 3. Multiply and add the remainder.">
+        <w:prompt>Divide x² + x + 1 by x − 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient −x + 5, remainder 2. Its degree is less than two.">
+        <w:prompt>Divide −x³ + 5x² − 6x + 32 by x² + 6. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="First term 2x. Quotient 2x + 2, remainder 0.">
+        <w:prompt>Divide 2x² − 4x − 6 by x − 3. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 3, remainder 1. Multiply and add the remainder.">
+        <w:prompt>Divide x² + x − 5 by x − 2. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient 2x + 3, remainder 3. Its degree is less than two.">
+        <w:prompt>Divide 2x³ + 3x² + 4x + 9 by x² + 2. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="First term x. Quotient x + 6, remainder 0.">
+        <w:prompt>Divide x² + 3x − 18 by x − 3. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 3, remainder 3. Multiply and add the remainder.">
+        <w:prompt>Divide x² + 5x + 9 by x + 2. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient x + 6, remainder 3. Its degree is less than two.">
+        <w:prompt>Divide x³ + 6x² + 6x + 39 by x² + 6. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="First term −2x. Quotient −2x + 2, remainder 0.">
+        <w:prompt>Divide −2x² + 8x − 6 by x − 3. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 3, remainder 2. Multiply and add the remainder.">
+        <w:prompt>Divide x² + 2x − 1 by x − 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient −2x + 5, remainder 3. Its degree is less than two.">
+        <w:prompt>Divide −2x³ + 5x² − 4x + 13 by x² + 2. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="First term 2x. Quotient 2x + 3, remainder 0.">
+        <w:prompt>Divide 2x² + 5x + 3 by x + 1. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x − 1, remainder 1. Multiply and add the remainder.">
+        <w:prompt>Divide x² by x + 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient 2x + 8, remainder -1. Its degree is less than two.">
+        <w:prompt>Divide 2x³ + 8x² + 6x + 23 by x² + 3. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="First term x. Quotient x + 2, remainder 0.">
+        <w:prompt>Divide x² − x − 6 by x − 3. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 3, remainder 2. Multiply and add the remainder.">
+        <w:prompt>Divide x² + 4x + 5 by x + 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient x + 6, remainder 3. Its degree is less than two.">
+        <w:prompt>Divide x³ + 6x² + 2x + 15 by x² + 2. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="First term x. Quotient x + 6, remainder 0.">
+        <w:prompt>Divide x² + 3x − 18 by x − 3. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 3, remainder 2. Multiply and add the remainder.">
+        <w:prompt>Divide x² + x − 4 by x − 2. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient x + 7, remainder 3. Its degree is less than two.">
+        <w:prompt>Divide x³ + 7x² + 6x + 45 by x² + 6. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="First term −2x. Quotient −2x + 6, remainder 0.">
+        <w:prompt>Divide −2x² + 10x − 12 by x − 2. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 2, remainder 3. Multiply and add the remainder.">
+        <w:prompt>Divide x² + x + 1 by x − 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient −2x + 6, remainder 2. Its degree is less than two.">
+        <w:prompt>Divide −2x³ + 6x² − 12x + 38 by x² + 6. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="First term x. Quotient x + 5, remainder 0.">
+        <w:prompt>Divide x² + 3x − 10 by x − 2. Show the leading term step.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Quotient x + 2, remainder 3. Multiply and add the remainder.">
+        <w:prompt>Divide x² + x + 1 by x − 1. Verify by multiplication.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Quotient x + 2, remainder 2. Its degree is less than two.">
+        <w:prompt>Divide x³ + 2x² + 5x + 12 by x² + 5. Why can you stop?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

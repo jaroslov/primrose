@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tiles">
+  <w:title>Solving Equations Using Algebra Tiles</w:title>
+  <w:gate competency="equationmodels" level="tiles" after="equal" />
+  <s:student book="21754730" page="470" />
+  <w:work kind="native">
+    <w:objective>Use tiles to solve 3x−9=-15. x=-2.</w:objective>
+    <w:probe>Show the same operation on both sides.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=1. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−9=-6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-2. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+1)=-2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 8 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=4. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−8=4.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-2. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+8)=12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 8 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=-5. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−8=-23.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-1. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+7)=12.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=6. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 24 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=4. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−1=11.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-4. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+4)=0.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=4. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 16 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=-2. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−8=-14.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=6. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+3)=18.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=2. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 8 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=-2. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x+3=-3.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-1. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x−3)=-8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=6. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 24 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=-5. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−2=-17.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-2. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+9)=14.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-6. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to -24 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=-4. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−3=-15.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=5. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+9)=28.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-5. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to -20 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=-1. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−3=-6.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-4. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+6)=4.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=6. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 24 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=4. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−4=8.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=-2. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+7)=10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-4. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to -16 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=-6. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−3=-21.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x−1)=2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=-6. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to -24 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=3. | Undoes addition. | Divides by 3.">
+        <w:prompt>Use tiles to solve 3x−2=7.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=2. | Uses inverse operations. | Checks both sides.">
+        <w:prompt>Solve 2(x+1)=6.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="x=4. | Represents equality. | Divides equally.">
+        <w:prompt>A tile model has 4x tiles equal to 16 units. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

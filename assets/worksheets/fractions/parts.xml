@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="parts">
+  <w:title>Dividing a Whole into Fractional Parts</w:title>
+  <w:gate competency="fractions" level="parts" after="factors" />
+  <s:student book="21754627" page="74" />
+  <w:work kind="native">
+    <w:objective>Share 7 whole units equally among 4 people. Amount each? 7/4</w:objective>
+    <w:probe>Use equal parts to explain each fraction.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="12/7 | whole divided into equal parts">
+        <w:prompt>Share 12 whole units equally among 7 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 | whole divided into equal parts">
+        <w:prompt>Share 8 whole units equally among 4 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 | whole divided into equal parts">
+        <w:prompt>Share 4 whole units equally among 4 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="7/5 | whole divided into equal parts">
+        <w:prompt>Share 7 whole units equally among 5 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/5 | whole divided into equal parts">
+        <w:prompt>Share 8 whole units equally among 5 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/4 | whole divided into equal parts">
+        <w:prompt>Share 10 whole units equally among 8 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="12/5 | whole divided into equal parts">
+        <w:prompt>Share 12 whole units equally among 5 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/7 | whole divided into equal parts">
+        <w:prompt>Share 5 whole units equally among 7 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/6 | whole divided into equal parts">
+        <w:prompt>Share 7 whole units equally among 6 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="6/5 | whole divided into equal parts">
+        <w:prompt>Share 6 whole units equally among 5 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11/8 | whole divided into equal parts">
+        <w:prompt>Share 11 whole units equally among 8 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 | whole divided into equal parts">
+        <w:prompt>Share 5 whole units equally among 5 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="5/6 | whole divided into equal parts">
+        <w:prompt>Share 5 whole units equally among 6 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/5 | whole divided into equal parts">
+        <w:prompt>Share 8 whole units equally among 5 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 | whole divided into equal parts">
+        <w:prompt>Share 8 whole units equally among 8 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="5/3 | whole divided into equal parts">
+        <w:prompt>Share 10 whole units equally among 6 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/3 | whole divided into equal parts">
+        <w:prompt>Share 2 whole units equally among 3 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/3 | whole divided into equal parts">
+        <w:prompt>Share 2 whole units equally among 6 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="5/3 | whole divided into equal parts">
+        <w:prompt>Share 10 whole units equally among 6 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/2 | whole divided into equal parts">
+        <w:prompt>Share 4 whole units equally among 8 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/2 | whole divided into equal parts">
+        <w:prompt>Share 12 whole units equally among 8 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/2 | whole divided into equal parts">
+        <w:prompt>Share 2 whole units equally among 4 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11/7 | whole divided into equal parts">
+        <w:prompt>Share 11 whole units equally among 7 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/2 | whole divided into equal parts">
+        <w:prompt>Share 10 whole units equally among 4 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="11/7 | whole divided into equal parts">
+        <w:prompt>Share 11 whole units equally among 7 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 | whole divided into equal parts">
+        <w:prompt>Share 10 whole units equally among 2 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/3 | whole divided into equal parts">
+        <w:prompt>Share 5 whole units equally among 3 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="4 | whole divided into equal parts">
+        <w:prompt>Share 12 whole units equally among 3 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11/7 | whole divided into equal parts">
+        <w:prompt>Share 11 whole units equally among 7 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/7 | whole divided into equal parts">
+        <w:prompt>Share 2 whole units equally among 7 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="5 | whole divided into equal parts">
+        <w:prompt>Share 10 whole units equally among 2 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/2 | whole divided into equal parts">
+        <w:prompt>Share 5 whole units equally among 2 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11/8 | whole divided into equal parts">
+        <w:prompt>Share 11 whole units equally among 8 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="1 | whole divided into equal parts">
+        <w:prompt>Share 4 whole units equally among 4 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/2 | whole divided into equal parts">
+        <w:prompt>Share 9 whole units equally among 2 people. Amount each?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 | whole divided into equal parts">
+        <w:prompt>Share 8 whole units equally among 8 people. Amount each?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="radicals">
+  <w:title>Radical Functions</w:title>
+  <w:gate competency="powerfunctions" level="radicals" after="inverse" />
+  <s:student book="21968586" page="206" />
+  <w:work kind="native">
+    <w:objective>For g(x)=√(3x+4), find g(3). √(13)</w:objective>
+    <w:probe>Check the input and output restrictions at each step.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="√(46) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(7x+11), find g(5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(7) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(3x+1), find g(2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(35) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(4x+3), find g(8).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="√(10) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(2x+4), find g(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(30) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(4x+6), find g(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(22) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(2x+12), find g(5).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="√(16) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(8x+0), find g(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(6) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(2x+0), find g(3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(15) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(3x+6), find g(3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="√(52) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(8x+4), find g(6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(21) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(4x+1), find g(5).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(24) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(3x+6), find g(6).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="√(37) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(4x+5), find g(8).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(46) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(6x+10), find g(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(15) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(3x+3), find g(4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="√(10) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(2x+8), find g(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(14) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(5x+9), find g(1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(57) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(8x+1), find g(7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="√(25) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(6x+1), find g(4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(36) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(7x+8), find g(4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(26) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(7x+5), find g(3).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="√(31) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(8x+7), find g(3).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(14) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(2x+12), find g(1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(30) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(5x+10), find g(4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="√(9) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(4x+1), find g(2).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(12) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(6x+0), find g(2).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(13) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(2x+5), find g(4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="√(6) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(1x+1), find g(5).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(4) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(1x+0), find g(4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(46) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(5x+6), find g(8).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="√(12) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(3x+0), find g(4).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(6) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(3x+3), find g(1).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(28) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(8x+12), find g(2).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="√(10) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(2x+8), find g(1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="√(17) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(4x+1), find g(4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="√(33) | substitute x | use principal nonnegative root">
+        <w:prompt>For g(x)=√(8x+1), find g(4).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

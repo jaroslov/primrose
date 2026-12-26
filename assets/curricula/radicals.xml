@@ -1,0 +1,11 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="radicals" version="1" kind="placeholder" level="Algebra 2" title="Radical equations" tranche="AlgII-m4t3">
+  <s:credit>This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.</s:credit>
+  <c:guidance>
+    <c:completion>You completed Radical equations.</c:completion>
+    <c:teacher>Check each candidate in the original equation.</c:teacher>
+    <c:parent>Radical equations</c:parent>
+    <c:goal>Practice radical equations.</c:goal>
+    <c:activity>Check each candidate in the original equation.</c:activity>
+    <c:hint>Check each candidate in the original equation.</c:hint>
+  </c:guidance>
+</c:curriculum>

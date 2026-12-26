@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="identify">
+  <w:title>Proportional Relationships</w:title>
+  <w:gate competency="proportional" level="identify" entry="yes" />
+  <s:student book="21754730" page="140" />
+  <w:work kind="native">
+    <w:objective>Does the table x=5,10,15; y=55,110,165 show a proportional relation? Yes; y/x is constant.</w:objective>
+    <w:probe>Is the ratio of output to nonzero input constant?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=7,14,21; y=56,112,168 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=8 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=8x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=8x−3 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=10,20,30; y=40,80,120 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=4 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=4x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=4x−3 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=2,4,6; y=4,8,12 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=2 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=2x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=2x−3 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=10,20,30; y=50,100,150 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=5 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=5x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=5x+2 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=5,10,15; y=25,50,75 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=5 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=5x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=5x−3 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=5,10,15; y=55,110,165 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=11 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=11x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=11x+3 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=2,4,6; y=22,44,66 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=11 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=11x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=11x+1 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=3,6,9; y=21,42,63 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=7 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=7x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=7x+1 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=6,12,18; y=30,60,90 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=5 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=5x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=5x+1 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=10,20,30; y=90,180,270 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=9 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=9x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=9x−1 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=1,2,3; y=11,22,33 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=11 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=11x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=11x+1 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Yes; y/x is constant. | Checks equal ratios. | Uses zero-origin scaling.">
+        <w:prompt>Does the table x=9,18,27; y=81,162,243 show a proportional relation?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes; y/x=9 for x≠0 and the graph passes through (0,0). | Constant ratio. | Zero intercept.">
+        <w:prompt>Is y=9x proportional?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a nonzero intercept breaks y=kx. | Checks form y=kx. | Notes intercept.">
+        <w:prompt>Is y=9x+1 proportional?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

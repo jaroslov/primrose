@@ -1,0 +1,194 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="represent">
+  <w:title>Represent a linear function</w:title>
+  <w:gate competency="linear" level="represent" after="graphlines" />
+  <s:student book="21754941" page="282" exercise="298" />
+  <w:work kind="placeholder">
+    <w:objective>Compare rates across intervals of different sizes. Use a zero to write a factored form.</w:objective>
+    <w:probe>Compare a fixed fare plus a per-mile fee with a fare charged entirely per mile.</w:probe>
+    <w:item id="1" answer="Connect a zero to both an input and an x-intercept.">Write</w:item>
+    <w:item id="2" answer="Check rates over each interval and the equation for any linear table.">1–2</w:item>
+    <w:item id="3" answer="Check revenue less cost, both forms and labeled intercepts.">3</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=2; f(x)=2(x−(2)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=2x-4, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=-2; f(x)=-1(x−(-2)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=−x-2, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=-2; f(x)=-2(x−(-2)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=-2x-4, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=-1; f(x)=-1(x−(-1)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=−x-1, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=1; f(x)=-1(x−(1)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=−x+1, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=1; f(x)=1(x−(1)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=x-1, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=2; f(x)=-2(x−(2)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=-2x+4, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=-1; f(x)=1(x−(-1)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=x+1, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=1; f(x)=2(x−(1)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=2x-2, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="14">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=-1; f(x)=-2(x−(-1)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=-2x-2, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="16">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=2; f(x)=1(x−(2)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=x-2, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="21">
+      <w:item id="1" answer="2 output units per input unit. | Uses change in output over change in input. | Includes the rate's units.">
+        <w:prompt>A linear model changes 6 units over 3 input units. What is its rate per input unit?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Zero x=2; f(x)=-1(x−(2)). | Solves f(x)=0 correctly. | Writes the equivalent factored form.">
+        <w:prompt>For f(x)=−x+2, give its zero and factored form.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="f(x)=2x+1; the rate is 2. | Checks equal rates across intervals. | Gives a rule containing all three points.">
+        <w:prompt>A table has points (−2,−3), (0,1), and (2,5). Find its linear rule.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -10 10" label="table">
+          <g:line id="0" m="2" b="1" />
+          <g:points id="1" points="-2,-3 0,1 2,5" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

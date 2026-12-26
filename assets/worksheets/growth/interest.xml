@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="interest">
+  <w:title>Growth and decay</w:title>
+  <w:gate competency="growth" level="interest" entry="yes" />
+  <s:student book="21754939" page="138" exercise="148" />
+  <w:work kind="placeholder">
+    <w:objective>Determine whether the yearly change depends on the initial amount or the current balance.</w:objective>
+    <w:probe>Compare adding 10 each year to starting at 100 and growing by 10 percent each year.</w:probe>
+    <w:item id="1" answer="Explain how the interest base changes.">Write</w:item>
+    <w:item id="2" answer="Check the starting amount and constant annual increase.">1a simple</w:item>
+    <w:item id="3" answer="Check the initial amount, yearly multiplier and exponential classification.">1a compound</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="B(t)=2000(1+6t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2000 earns 6% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2000(1+5/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2000 earns 5% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2480.00; compound $2431.01; compare rounded balances.">
+        <w:prompt>Simple 6% vs compound 5%: larger balance after 4 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="B(t)=2000(1+5t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2000 earns 5% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2000(1+2/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2000 earns 2% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2300.00; compound $2122.42; compare rounded balances.">
+        <w:prompt>Simple 5% vs compound 2%: larger balance after 3 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="B(t)=2500(1+4t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2500 earns 4% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2500(1+3/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2500 earns 3% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2800.00; compound $2731.82; compare rounded balances.">
+        <w:prompt>Simple 4% vs compound 3%: larger balance after 3 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="B(t)=2000(1+5t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2000 earns 5% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2000(1+5/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2000 earns 5% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2400.00; compound $2431.01; compare rounded balances.">
+        <w:prompt>Simple 5% vs compound 5%: larger balance after 4 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="B(t)=2000(1+4t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2000 earns 4% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2000(1+2/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2000 earns 2% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2320.00; compound $2164.86; compare rounded balances.">
+        <w:prompt>Simple 4% vs compound 2%: larger balance after 4 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="B(t)=1500(1+3t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$1500 earns 3% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=1500(1+2/100)^t; balance is multiplied yearly.">
+        <w:prompt>$1500 earns 2% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $1680.00; compound $1623.65; compare rounded balances.">
+        <w:prompt>Simple 3% vs compound 2%: larger balance after 4 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="B(t)=2000(1+6t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2000 earns 6% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2000(1+4/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2000 earns 4% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2480.00; compound $2339.72; compare rounded balances.">
+        <w:prompt>Simple 6% vs compound 4%: larger balance after 4 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="B(t)=2500(1+3t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2500 earns 3% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2500(1+4/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2500 earns 4% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2725.00; compound $2812.16; compare rounded balances.">
+        <w:prompt>Simple 3% vs compound 4%: larger balance after 3 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="B(t)=2500(1+5t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2500 earns 5% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2500(1+5/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2500 earns 5% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2875.00; compound $2894.06; compare rounded balances.">
+        <w:prompt>Simple 5% vs compound 5%: larger balance after 3 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="B(t)=2000(1+6t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2000 earns 6% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2000(1+3/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2000 earns 3% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2240.00; compound $2121.80; compare rounded balances.">
+        <w:prompt>Simple 6% vs compound 3%: larger balance after 2 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="B(t)=1000(1+5t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$1000 earns 5% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=1000(1+5/100)^t; balance is multiplied yearly.">
+        <w:prompt>$1000 earns 5% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $1150.00; compound $1157.63; compare rounded balances.">
+        <w:prompt>Simple 5% vs compound 5%: larger balance after 3 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="B(t)=2500(1+4t/100); fixed yearly interest makes a linear model.">
+        <w:prompt>$2500 earns 4% annual simple interest. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="B(t)=2500(1+5/100)^t; balance is multiplied yearly.">
+        <w:prompt>$2500 earns 5% compounded yearly. Write B(t).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Simple $2700.00; compound $2756.25; compare rounded balances.">
+        <w:prompt>Simple 4% vs compound 5%: larger balance after 2 years, to cents?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

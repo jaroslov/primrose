@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="add">
+  <w:title>Adding Integers, Part I</w:title>
+  <w:gate competency="integers" level="add" after="models" />
+  <s:student book="21754627" page="600" />
+  <w:work kind="native">
+    <w:objective>Evaluate (15)+(18). 33</w:objective>
+    <w:probe>Predict the sign before computing.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="17 | combine signed integers">
+        <w:prompt>Evaluate (11)+(6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-29 | combine signed integers">
+        <w:prompt>Evaluate (-12)+(-17).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-22 | combine signed integers">
+        <w:prompt>Evaluate (-7)+(-15).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-9 | combine signed integers">
+        <w:prompt>Evaluate (5)+(-14).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | combine signed integers">
+        <w:prompt>Evaluate (16)+(-4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 | combine signed integers">
+        <w:prompt>Evaluate (9)+(5).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="-2 | combine signed integers">
+        <w:prompt>Evaluate (18)+(-20).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 | combine signed integers">
+        <w:prompt>Evaluate (2)+(13).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 | combine signed integers">
+        <w:prompt>Evaluate (-3)+(7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="0 | combine signed integers">
+        <w:prompt>Evaluate (6)+(-6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1 | combine signed integers">
+        <w:prompt>Evaluate (-10)+(11).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-8 | combine signed integers">
+        <w:prompt>Evaluate (-4)+(-4).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-10 | combine signed integers">
+        <w:prompt>Evaluate (9)+(-19).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-26 | combine signed integers">
+        <w:prompt>Evaluate (-13)+(-13).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-11 | combine signed integers">
+        <w:prompt>Evaluate (-4)+(-7).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="-35 | combine signed integers">
+        <w:prompt>Evaluate (-20)+(-15).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-27 | combine signed integers">
+        <w:prompt>Evaluate (-18)+(-9).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-11 | combine signed integers">
+        <w:prompt>Evaluate (7)+(-18).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-27 | combine signed integers">
+        <w:prompt>Evaluate (-18)+(-9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 | combine signed integers">
+        <w:prompt>Evaluate (-4)+(6).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-14 | combine signed integers">
+        <w:prompt>Evaluate (2)+(-16).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="6 | combine signed integers">
+        <w:prompt>Evaluate (19)+(-13).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="38 | combine signed integers">
+        <w:prompt>Evaluate (18)+(20).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1 | combine signed integers">
+        <w:prompt>Evaluate (11)+(-12).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="9 | combine signed integers">
+        <w:prompt>Evaluate (0)+(9).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-30 | combine signed integers">
+        <w:prompt>Evaluate (-13)+(-17).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1 | combine signed integers">
+        <w:prompt>Evaluate (-2)+(1).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="-32 | combine signed integers">
+        <w:prompt>Evaluate (-16)+(-16).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="31 | combine signed integers">
+        <w:prompt>Evaluate (16)+(15).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-19 | combine signed integers">
+        <w:prompt>Evaluate (-10)+(-9).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-18 | combine signed integers">
+        <w:prompt>Evaluate (-17)+(-1).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-15 | combine signed integers">
+        <w:prompt>Evaluate (-11)+(-4).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | combine signed integers">
+        <w:prompt>Evaluate (19)+(-9).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="3 | combine signed integers">
+        <w:prompt>Evaluate (-3)+(6).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="-15 | combine signed integers">
+        <w:prompt>Evaluate (-12)+(-3).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11 | combine signed integers">
+        <w:prompt>Evaluate (5)+(6).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

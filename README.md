@@ -30,6 +30,11 @@ You can also open [equivalent ratios](http://127.0.0.1:8123/ratios.html) for the
 teacher and parent views, or [addition](http://127.0.0.1:8123/) for a shorter
 example. Stop the server with Ctrl+C.
 
+On the Mac hosting [ha-mbp.local](http://ha-mbp.local/primrose/map.html),
+run `./scripts/update.py` to serve the working checkout, including changes
+to the XML assets. `./scripts/update.py --install-hooks` also enables
+automatic refreshes after Git merges, checkouts, rebases and commits.
+
 1. Write with a stylus or mouse. Print both pages to PDF and check the ink.
 2. Give the file to a visual model that can return PDFs. Ask it to grade
    page one using page two and return a PDF with the requested text line.

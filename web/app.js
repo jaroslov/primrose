@@ -44,6 +44,11 @@ function save() {
 
 function render() {
   events?.abort();
+  document.querySelector('#assignments')?.remove();
+  const assignments = document.createElement('div');
+  assignments.id='assignments';
+  practiceLinks(assignments,page.assignments,rooms);
+  statusLine.after(assignments);
   events = new AbortController();
   if (page.complete) {
     select('main').hidden = true;
@@ -66,6 +71,7 @@ function render() {
   }
   const room = rooms[page.room];
   graderReview('Addition v1 · room '+page.room+' · '+page.sums.map(pair=>pair.join('+')).join(', ')+'.', room.title+'.');
+  remediationDirectory(room);
   select('#grading').textContent = guidance.grading;
   select('h1').textContent = room.title;
   select('#example').textContent = room.example;
@@ -92,15 +98,19 @@ select('input').onchange = async event => {
   event.target.value = '';
   if (!file) return;
   try {
-    const response = await fetch('/grade', {
+    const response = await fetch('grade', {
       method: 'POST', headers: {'Content-Type': 'application/pdf'}, body: file,
     });
     if (!response.ok) throw Error('Cannot read the final page. Check the PRIMER1 line.');
-    const [id, marks, exit] = (await response.text()).split(' ');
+    const [id, marks, exit, ...suffix] = (await response.text()).split(' ');
     if (page.complete || id !== page.id) throw Error('This grade belongs to a different version of the worksheet.');
+    const assignment = assignedPractice(rooms[page.room], marks, suffix);
+    if (assignment && !['advance','finish'].includes(exit)) throw Error('C* requires a passing exit.');
+    const assignments = {...page.assignments};
+    if (assignment) assignments[assignment]=page.room;
     const next = destination(rooms[page.room], marks, exit);
     if (next === undefined) throw Error('That exit is unavailable for these marks.');
-    if (!preview) localStorage.setItem('primer.trace.' + id, JSON.stringify({...page, marks, exit, gradedAt: Date.now()}));
+    if (!preview) localStorage.setItem('primer.trace.' + id, JSON.stringify({...page, marks, exit, assignment, gradedAt: Date.now()}));
     if (exit === 'defect') {
       page.previous = id;
       save();
@@ -108,12 +118,12 @@ select('input').onchange = async event => {
       return;
     }
     if (!next) {
-      page = {complete: true, previous: id};
+      page = {complete: true, previous: id, assignments};
       if (!preview) localStorage.setItem(storageKey, JSON.stringify(page));
       render();
       return;
     }
-    page = {...makePage(next), previous: id};
+    page = {...makePage(next), previous: id, assignments};
     render();
     statusLine.textContent = 'Grade received. Your next worksheet is ready.';
   } catch (error) {

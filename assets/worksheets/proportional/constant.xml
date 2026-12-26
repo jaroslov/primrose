@@ -1,0 +1,143 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="constant">
+  <w:title>Constant of Proportionality</w:title>
+  <w:gate competency="proportional" level="constant" after="identify" />
+  <s:student book="21754730" page="160" />
+  <w:work kind="native">
+    <w:objective>For y=11x, state the constant of proportionality. k=11.</w:objective>
+    <w:probe>Is the ratio of output to nonzero input constant?</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="k=8. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=8x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=8x; k=8 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 8 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=56; k=8. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=8x and x=7, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="k=4. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=4x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=4x; k=4 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 4 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=40; k=4. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=4x and x=10, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="k=2. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=2x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=2x; k=2 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 2 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=4; k=2. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=2x and x=2, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="k=5. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=5x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x; k=5 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 5 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=50; k=5. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=5x and x=10, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="k=5. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=5x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x; k=5 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 5 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=25; k=5. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=5x and x=5, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="k=11. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=11x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x; k=11 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 11 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=55; k=11. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=11x and x=5, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="k=11. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=11x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x; k=11 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 11 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=22; k=11. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=11x and x=2, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="k=7. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=7x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=7x; k=7 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 7 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=21; k=7. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=7x and x=3, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="k=5. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=5x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=5x; k=5 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 5 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=30; k=5. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=5x and x=6, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="k=9. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=9x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9x; k=9 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 9 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=90; k=9. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=9x and x=10, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="k=11. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=11x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=11x; k=11 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 11 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=11; k=11. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=11x and x=1, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="k=9. | Identifies coefficient. | Relates y to x.">
+        <w:prompt>For y=9x, state the constant of proportionality.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="y=9x; k=9 cups/serving. | Writes proportional rule. | Includes rate units.">
+        <w:prompt>A recipe uses 9 cups for each serving. Write y=kx and name k.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="y=81; k=9. | Evaluates rule. | States constant rate.">
+        <w:prompt>If y=9x and x=9, find y and the unit rate.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

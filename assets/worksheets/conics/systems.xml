@@ -1,0 +1,191 @@
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="systems">
+  <w:title>Systems of Linear and Quadratic Equations</w:title>
+  <w:gate competency="conics" level="systems" after="inequalities" />
+  <s:student book="23176983" page="343" />
+  <w:work kind="native">
+    <w:objective>Solve y=x² and y=1. Give intersection x-values. x=±1.</w:objective>
+    <w:probe>Sketch the curves and label the points that satisfy the conditions.</w:probe>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="x=±3. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=9. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(1,1) and (6,36). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=7x−6 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="None. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=-3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="x=±3. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=9. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-4,16) and (4,16). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=0x+16 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="None. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=-3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="x=±3. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=9. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-6,36) and (-5,25). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=-11x−30 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="None. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=-3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="x=±2. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=4. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-3,9) and (4,16). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=1x+12 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Two. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=2?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="x=±4. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=16. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="16" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-3,9) and (-2,4). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=-5x−6 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="None. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=-3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="x=±3. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=9. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-2,4) and (4,16). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=2x+8 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Two. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=3?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="x=±3. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=9. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-5,25) and (4,16). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=-1x+20 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Two. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=1?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="x=±1. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=1. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-4,16) and (-1,1). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=-5x−4 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Two. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=1?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="x=±2. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=4. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-3,9) and (-1,1). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=-4x−3 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Two. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=1?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="x=±3. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=9. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,4) and (4,16). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=6x−8 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="None. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=-1?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="x=±4. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=16. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="16" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-6,36) and (4,16). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=-2x+24 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Two. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=1?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="x=±4. | Sets equations equal. | Solves both roots.">
+        <w:prompt>Solve y=x² and y=16. Give intersection x-values.</w:prompt>
+        <g:plane id="0" bounds="-5 5 -2 18">
+          <g:quadratic id="0" a="1" h="0" k="0" />
+          <g:line id="1" m="0" b="16" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(2,4) and (3,9). | Finds both roots. | Reports coordinate pairs.">
+        <w:prompt>Where do y=x² and y=5x−6 intersect?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Two. | Compares with minimum. | Counts real solutions.">
+        <w:prompt>How many times does y=x² intersect y=1?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>

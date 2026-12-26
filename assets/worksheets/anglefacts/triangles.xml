@@ -1,0 +1,146 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="triangles">
+  <w:title>Angle theorems</w:title>
+  <w:gate competency="anglefacts" level="triangles" entry="yes" />
+  <s:student book="21754884" page="210" exercise="220" />
+  <w:work kind="placeholder">
+    <w:objective>Use the triangle angle sum and identify which angles form a straight line.</w:objective>
+    <w:probe>Draw two parallel lines and a crossing line. Label the angles from one known measure.</w:probe>
+    <w:item id="1" answer="Check the explanation and its mathematical accuracy.">Write</w:item>
+    <w:item id="2" answer="Use the triangle angle sum and identify which angles form a straight line.">1a</w:item>
+    <w:item id="3" answer="Check each response and the supporting work where requested.">1b</w:item>
+  </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="55°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 65° and 60°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="115°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 65° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="125°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 65° and 60°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="85°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 45° and 50°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="135°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 45° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="95°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 45° and 50°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="115°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 35° and 30°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="145°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 35° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 35° and 30°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="80°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 50° and 50°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="130°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 50° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 50° and 50°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="90°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 50° and 40°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="130°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 50° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 50° and 40°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="70°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 55° and 55°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="125°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 55° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="110°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 55° and 55°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="95°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 40° and 45°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="140°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 40° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="85°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 40° and 45°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="85°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 60° and 35°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="120°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 60° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="95°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 60° and 35°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="9">
+      <w:item id="1" answer="60°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 70° and 50°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="110°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 70° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="120°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 70° and 50°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="10">
+      <w:item id="1" answer="100°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 35° and 45°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="145°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 35° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 35° and 45°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="50°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 70° and 60°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="110°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 70° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="130°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 70° and 60°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="70°. | Uses 180° sum. | Subtracts known angles.">
+        <w:prompt>A triangle has angles 70° and 40°. Find the third angle.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="110°. | Recognizes a linear pair. | Sums to 180°.">
+        <w:prompt>A straight-line angle is split into 70° and x°. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="110°. | Uses exterior angle theorem. | Adds the two remote angles.">
+        <w:prompt>A triangle has remote interior angles 70° and 40°. Find the exterior angle at the third vertex.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
+</w:worksheet>
