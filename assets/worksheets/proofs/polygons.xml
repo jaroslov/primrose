@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c–d</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="2880° | Triangulate from one vertex into 16 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 18-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 8-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 135°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2340° | Triangulate from one vertex into 13 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 15-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="72° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 5-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 108°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="720° | Triangulate from one vertex into 4 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 6-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 18-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 160°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2340° | Triangulate from one vertex into 13 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 15-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 15-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 156°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="1260° | Triangulate from one vertex into 7 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 9-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 12-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 150°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="2340° | Triangulate from one vertex into 13 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 15-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 24-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 165°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="4140° | Triangulate from one vertex into 23 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 25-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 10-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 144°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="4860° | Triangulate from one vertex into 27 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 29-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 10-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 144°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="3600° | Triangulate from one vertex into 20 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 22-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 15-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 156°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="3420° | Triangulate from one vertex into 19 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 21-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 12-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 150°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="4320° | Triangulate from one vertex into 24 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 26-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 8-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 135°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="4500° | Triangulate from one vertex into 25 triangles. | Check the conclusion against the givens.">
+        <w:prompt>Justify the interior angle sum of a convex 27-gon.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40° | Use the 360° exterior sum. | Check the conclusion against the givens.">
+        <w:prompt>Find each exterior angle of a regular 9-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | Divide 360° by the exterior angle. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has interior angles of 140°. How many sides?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="dilate">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="dilate">
   <w:title>Dilating Figures to Create Similar Figures</w:title>
   <w:gate competency="similarity" level="dilate" entry="yes" />
   <s:student book="21979368" page="40" exercise="62" />
@@ -9,4 +9,186 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="[[0, 0], [24, 0], [0, 56]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [3, 0], [0, 7]] from origin by factor 8. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 3,0 0,7" />
+        </g:plane>
+        <g:plane id="1" bounds="0 57 0 57" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="8. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 3 dilates to 24. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 8. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="[[0, 0], [8, 0], [0, 28]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [2, 0], [0, 7]] from origin by factor 4. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,7" />
+        </g:plane>
+        <g:plane id="1" bounds="0 29 0 29" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="4. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 2 dilates to 8. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 4. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="[[0, 0], [6, 0], [0, 8]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [3, 0], [0, 4]] from origin by factor 2. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 3,0 0,4" />
+        </g:plane>
+        <g:plane id="1" bounds="0 9 0 9" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="2. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 3 dilates to 6. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 2. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="[[0, 0], [10, 0], [0, 35]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [2, 0], [0, 7]] from origin by factor 5. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,7" />
+        </g:plane>
+        <g:plane id="1" bounds="0 36 0 36" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="5. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 2 dilates to 10. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 5. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="[[0, 0], [30, 0], [0, 35]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [6, 0], [0, 7]] from origin by factor 5. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 6,0 0,7" />
+        </g:plane>
+        <g:plane id="1" bounds="0 36 0 36" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="5. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 6 dilates to 30. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 5. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="[[0, 0], [66, 0], [0, 77]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [6, 0], [0, 7]] from origin by factor 11. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 6,0 0,7" />
+        </g:plane>
+        <g:plane id="1" bounds="0 78 0 78" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="11. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 6 dilates to 66. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 11. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="[[0, 0], [33, 0], [0, 44]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [3, 0], [0, 4]] from origin by factor 11. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 3,0 0,4" />
+        </g:plane>
+        <g:plane id="1" bounds="0 45 0 45" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="11. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 3 dilates to 33. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 11. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="[[0, 0], [28, 0], [0, 35]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [4, 0], [0, 5]] from origin by factor 7. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 4,0 0,5" />
+        </g:plane>
+        <g:plane id="1" bounds="0 36 0 36" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="7. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 4 dilates to 28. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 7. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="[[0, 0], [10, 0], [0, 25]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [2, 0], [0, 5]] from origin by factor 5. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,5" />
+        </g:plane>
+        <g:plane id="1" bounds="0 26 0 26" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="5. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 2 dilates to 10. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 5. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="[[0, 0], [18, 0], [0, 63]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [2, 0], [0, 7]] from origin by factor 9. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,7" />
+        </g:plane>
+        <g:plane id="1" bounds="0 64 0 64" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="9. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 2 dilates to 18. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 9. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="[[0, 0], [22, 0], [0, 33]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [2, 0], [0, 3]] from origin by factor 11. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 2,0 0,3" />
+        </g:plane>
+        <g:plane id="1" bounds="0 34 0 34" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="11. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 2 dilates to 22. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 11. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="[[0, 0], [45, 0], [0, 63]] | Scales coordinates from center. | Keeps rays from origin.">
+        <w:prompt>Dilate triangle [[0, 0], [5, 0], [0, 7]] from origin by factor 9. Give image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="0,0 5,0 0,7" />
+        </g:plane>
+        <g:plane id="1" bounds="0 64 0 64" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="9. | Divides image by preimage. | Uses corresponding sides.">
+        <w:prompt>A side of length 5 dilates to 45. Find scale factor.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They stay equal. | Uses similarity property. | Does not scale angles.">
+        <w:prompt>A dilation has factor 9. What happens to angle measures?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

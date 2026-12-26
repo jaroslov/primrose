@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">2a</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="45°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=45°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(45°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 45°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(45°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="30°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=60°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(30°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 30°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(60°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="70°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=20°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(70°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 70°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="70°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(20°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="4">
+      <w:item id="1" answer="55°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=35°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(55°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 55°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="55°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(35°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="7">
+      <w:item id="1" answer="65°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=25°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(65°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 65°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="65°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(25°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="8">
+      <w:item id="1" answer="50°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=40°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(50°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 50°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(40°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="10">
+      <w:item id="1" answer="75°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=15°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(75°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 75°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(15°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="11">
+      <w:item id="1" answer="35°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=55°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(35°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 35°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(55°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="16">
+      <w:item id="1" answer="40°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=50°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(40°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 40°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(50°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="20">
+      <w:item id="1" answer="25°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=65°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(25°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 25°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(65°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="22">
+      <w:item id="1" answer="60°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=30°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(60°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 60°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(30°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="28">
+      <w:item id="1" answer="20°. | Uses A+B=90°. | Subtracts from 90.">
+        <w:prompt>If acute angles A and B are complementary and A=70°, find B.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cos(20°). | Uses cofunction identity. | Matches complementary angle.">
+        <w:prompt>For complementary θ and 20°, what is sin θ equal to?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20°. | Uses cofunction identity. | Chooses acute complement.">
+        <w:prompt>If cos θ=sin(70°) for acute θ, find θ.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3–4</w:item>
     <w:item id="3" answer="Check the definition or explanation against the stated geometric relationships.">Write 5–6</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 38. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 2. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 12 lies 8 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 70. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 20. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 120 lies 80 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 54. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 16. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 96 lies 64 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 32. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 11. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="55 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 66 lies 44 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 46. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 9. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 54 lies 36 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 20. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 4. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 24 lies 16 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 60. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 6. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 36 lies 24 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 22. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 14. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="70 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 84 lies 56 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 57. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 16. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 96 lies 64 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 37. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 5. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 30 lies 20 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 31. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 12. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 72 lies 48 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, equal chords AB and CD have AB = 42. Prove △AOB ≅ △COD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.">
+        <w:prompt>PA and PB are tangents to circle O. PA = 15. Prove PB has the same length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.">
+        <w:prompt>A chord of length 90 lies 60 from the center. Find the radius.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

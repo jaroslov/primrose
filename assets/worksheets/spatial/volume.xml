@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 2</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="52/3 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 2, height 13. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="168π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 6, height 14. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="704/3 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 8, height 11. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="20/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 2, height 5. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="256/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 4. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 5, height 6. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="378π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 9, height 14. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="539/3 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 7, height 11. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="32/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 2. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="256/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 8, height 4. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1372/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 7. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="44/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 2, height 11. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 2. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2048/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 8. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="56/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 2, height 14. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="325/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 5, height 13. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="400/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 10, height 4. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="2048/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 8. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="275/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 5, height 11. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="256/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 4. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="39π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 3, height 13. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="686/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 7, height 14. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="27π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 3, height 9. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="98 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 7, height 6. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="500/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 5. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="256/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 4. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="81π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 9, height 3. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="192 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 8, height 9. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="500/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 5. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="175/3 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 5, height 7. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Cone radius 5, height 9. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="972π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 9. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="256/3π cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Sphere radius 4. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="156 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 6, height 13. Find volume.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100 cubic units | use correct solid volume formula | include cubic units">
+        <w:prompt>Square pyramid side 5, height 12. Find volume.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

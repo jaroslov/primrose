@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b–c</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="5/16 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 1/2, find P(exactly 3 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1792/6561 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 2/3, find P(exactly 5 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15/64 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 1/2, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="32/81 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=4 independent trials with success chance 2/3, find P(exactly 3 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=5 independent trials with success chance 2/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35/128 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 1/2, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="10/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=5 independent trials with success chance 2/3, find P(exactly 1 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/9 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=3 independent trials with success chance 1/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 1/3, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="7/64 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 1/2, find P(exactly 6 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/4 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=4 independent trials with success chance 1/2, find P(exactly 1 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/32 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 1/2, find P(exactly 5 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="2/9 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=3 independent trials with success chance 1/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/4 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=4 independent trials with success chance 1/2, find P(exactly 1 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/64 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 1/2, find P(exactly 6 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="1792/6561 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 1/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/32 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=5 independent trials with success chance 1/2, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 1/3, find P(exactly 5 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="3/8 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=3 independent trials with success chance 1/2, find P(exactly 1 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="112/6561 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 1/3, find P(exactly 6 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=4 independent trials with success chance 1/2, find P(exactly 1 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="40/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=5 independent trials with success chance 2/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="64/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 2/3, find P(exactly 5 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 2/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2/9 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=3 independent trials with success chance 1/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/8 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=3 independent trials with success chance 1/2, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/32 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=8 independent trials with success chance 1/2, find P(exactly 1 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="560/2187 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=7 independent trials with success chance 1/3, find P(exactly 3 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/128 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=7 independent trials with success chance 1/2, find P(exactly 6 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="560/2187 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=7 independent trials with success chance 2/3, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="80/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=5 independent trials with success chance 2/3, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28/729 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=7 independent trials with success chance 2/3, find P(exactly 2 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 1/3, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="20/243 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=6 independent trials with success chance 1/3, find P(exactly 4 successes).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="14/2187 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=7 independent trials with success chance 1/3, find P(exactly 6 successes).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/4 | choose success positions | multiply p^k(1−p)^(n−k)">
+        <w:prompt>For n=4 independent trials with success chance 1/2, find P(exactly 3 successes).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

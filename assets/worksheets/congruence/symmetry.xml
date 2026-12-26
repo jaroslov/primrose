@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c–d</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="20 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 20-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 15-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 24°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="15 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 15-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 9-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 40°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="5 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 5-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="90° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 4-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 90°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="18 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 18-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 20-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 18°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="19 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 19-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 18-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 20°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="17 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 17-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 20-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 18°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="10 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 10-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="72° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 5-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 72°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="4 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 4-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 10-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 36°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="5 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 5-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 8-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 45°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="4 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 4-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="72° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 5-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 72°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="18 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 18-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="120° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 3-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 120°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="16 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.">
+        <w:prompt>How many reflection axes does a regular 16-gon have? Describe one.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40° | Divide 360° by the number of vertices. | Check the conclusion against the givens.">
+        <w:prompt>Find the least positive rotation preserving a regular 9-gon.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 of each | One reflection axis per side in the count. | Check the conclusion against the givens.">
+        <w:prompt>A regular polygon has least rotational angle 40°. How many sides and reflection axes?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

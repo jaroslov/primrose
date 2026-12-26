@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3–4</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 15° and 35°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 3,7 and 24,56. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 8 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 8, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 10° and 35°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 2,7 and 8,28. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 4 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 4, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 15° and 20°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 3,4 and 6,8. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 2 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 2, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 10° and 35°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 2,7 and 10,35. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 5 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 5, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 30° and 35°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 6,7 and 30,35. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 5 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 5, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 30° and 35°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 6,7 and 66,77. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 11 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 11, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 15° and 20°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 3,4 and 33,44. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 11 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 11, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 20° and 25°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 4,5 and 28,35. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 7 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 7, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 10° and 25°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 2,5 and 10,25. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 5 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 5, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 10° and 35°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 2,7 and 18,63. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 9 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 9, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 10° and 15°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 2,3 and 22,33. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 11 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 11, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="AA. | Matches two angles. | Names AA.">
+        <w:prompt>Triangles have two equal corresponding angles, 25° and 35°. What criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9. | Divides corresponding sides. | Confirms equal ratios.">
+        <w:prompt>Corresponding sides are 5,7 and 45,63. Find common ratio.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Image perimeter is 9 times preimage perimeter. | Uses linear scale. | Applies to perimeter.">
+        <w:prompt>If two similar triangles have scale 9, how do their perimeters compare?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

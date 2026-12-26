@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="segments">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="segments">
   <w:title>Using Triangle Congruence to Determine Relationships Between Segments</w:title>
   <w:gate competency="triangleproofs" level="segments" entry="yes" />
   <s:student book="21970038" page="710" exercise="718" />
@@ -9,4 +9,210 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="DE | △BAC ≅ △DFE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches BC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="AC BA" arcs="" right="B" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="FE DF" arcs="" right="D" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="19 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 38, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="19 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 44 and DF = 2x+6. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="FE | △ABC ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches AC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="BC AB" arcs="" right="A" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="DE FD" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="7 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 14, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 69 and DF = 2x+55. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="DF | △BAC ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches BC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="AC BA" arcs="" right="B" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="EF DE" arcs="" right="D" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="17 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 34, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 20 and DF = 2x−14. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="FE | △BCA ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches BA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="CA BC" arcs="" right="B" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="DE FD" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="14 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 28, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 71 and DF = 2x+43. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="FD | △ACB ≅ △FED. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches AB?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="CB AC" arcs="" right="A" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="ED FE" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="7 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 14, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 64 and DF = 2x+50. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="EF | △CAB ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches CB?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="AB CA" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="DF ED" arcs="" right="E" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="16 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 32, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 42 and DF = 2x+10. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="FE | △CBA ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches CA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="BA CB" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="DE FD" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="19 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 38, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="19 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 63 and DF = 2x+25. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="EF | △CBA ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches CA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="BA CB" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="DF ED" arcs="" right="E" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="5 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 10, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 39 and DF = 2x+29. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="DE | △ABC ≅ △DFE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches AC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="BC AB" arcs="" right="A" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="FE DF" arcs="" right="D" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 24, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 25 and DF = 2x+1. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="FE | △ACB ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches AB?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="CB AC" arcs="" right="A" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="DE FD" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 18, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 33 and DF = 2x+15. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="EF | △BCA ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches BA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="CA BC" arcs="" right="B" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="DF ED" arcs="" right="E" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 12, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 35 and DF = 2x+23. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="ED | △CAB ≅ △EFD. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use HL to prove congruence. Which leg matches CB?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="AB CA" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EFD" ticks="FD EF" arcs="" right="E" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 18, find BM.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AC = 39 and DF = 2x+21. Solve x.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

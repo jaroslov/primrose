@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c–d</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 26. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="54° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 63°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="26 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 104, PB = 3x+26. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 18. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="84° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 48°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 72, PB = 3x+18. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 16. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="106° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 37°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 64, PB = 3x+16. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 9. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 50°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 36, PB = 3x+9. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 5. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="38° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 71°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 20, PB = 3x+5. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 23. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 82°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 92, PB = 3x+23. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 13. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="76° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 52°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 52, PB = 3x+13. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 22. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="112° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 34°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 88, PB = 3x+22. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 25. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 65°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 100, PB = 3x+25. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 24. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="94° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 43°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 96, PB = 3x+24. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 16. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 79°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 64, PB = 3x+16. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.">
+        <w:prompt>PA = PB = 23. Where must P lie relative to segment AB? Justify.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="92° | The base angles at B and C agree. | Check the conclusion against the givens.">
+        <w:prompt>AB = AC in △ABC and ∠B = 44°. Find and justify ∠A.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23 | Equidistance gives PA = PB. | Check the conclusion against the givens.">
+        <w:prompt>P lies on the perpendicular bisector of AB. PA = 92, PB = 3x+23. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

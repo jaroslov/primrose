@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="13/18 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/6, P(B)=4/6. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="73/100 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/10, P(B)=7/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="95/144 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=5/12, P(B)=5/12. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="37/100 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/10, P(B)=3/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="29/32 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=7/8, P(B)=2/8. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11/32 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=2/8, P(B)=1/8. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="21/25 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=8/10, P(B)=2/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="61/64 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=5/8, P(B)=7/8. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="91/100 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=9/10, P(B)=1/10. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="8/9 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=4/6, P(B)=4/6. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="67/72 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=2/12, P(B)=11/12. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18/25 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=6/10, P(B)=3/10. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="91/100 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/10, P(B)=9/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="31/36 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/6, P(B)=5/6. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35/36 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=8/12, P(B)=11/12. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="16/25 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/10, P(B)=6/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/8 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=6/8, P(B)=4/8. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/3 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=3/6, P(B)=2/6. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="13/18 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=7/12, P(B)=4/12. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13/16 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=4/8, P(B)=5/8. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17/20 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=5/10, P(B)=7/10. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="17/18 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=5/6, P(B)=4/6. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="41/50 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/10, P(B)=8/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24/25 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=6/10, P(B)=9/10. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2/3 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=3/6, P(B)=2/6. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13/16 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=2/8, P(B)=6/8. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="31/32 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=7/8, P(B)=6/8. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="41/50 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=8/10, P(B)=1/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/9 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=4/6, P(B)=4/6. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9/16 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/8, P(B)=4/8. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="17/32 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=2/8, P(B)=3/8. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="41/50 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=4/10, P(B)=7/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17/18 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=11/12, P(B)=4/12. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="25/32 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=6/8, P(B)=1/8. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="23/50 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/10, P(B)=4/10. Find P(A or B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="31/36 | add individual probabilities | subtract overlap once">
+        <w:prompt>Two independent picks have P(A)=1/6, P(B)=5/6. Find P(A or B).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

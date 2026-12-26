@@ -36,11 +36,29 @@ same publisher for the Bonjour site.
 
 ## Generate Geometry and Algebra 2
 
-Geometry has 58 source worksheets in 13 topics. Each graded sheet uses one
-selected page with three groups of questions. The Bluebonnet assignment
-link opens the complete set of practice pages with separate ink.
-Algebra 2 has 50 native worksheets in 12 topics. Each has 12 sets of three
-questions plus the link to the original assignment.
+Geometry has 58 native worksheets in 13 topics. Algebra 2 has 50 in 12 topics.
+Each worksheet has 12 sets of three questions and links to the complete
+Bluebonnet assignment. Saved Geometry attempts from the source edition
+reopen on their original page with the original grading groups. A new
+attempt uses a native set.
+
+Geometry uses `geo_coordinate.py`, `geo_proofs.py` and `geo_applied.py` in
+`compiler/proposals_algebra/`. The `triangle` plot in a square Cartesian
+plane hides the axes and uses three named vertices in coordinate order.
+For example, the following figure marks a hypotenuse, a leg and a right angle.
+
+```xml
+<g:plane id="0" bounds="-10 10 -10 10" xmlns:g="urn:primrose:graph:1">
+  <g:triangle id="0" vertices="ABC" points="-7,-6 7,-6 -7,7"
+              ticks="BC AB" arcs="" right="A"/>
+</g:plane>
+```
+
+Within a question, sides listed first receive one tick, sides listed second
+receive two, and so on. Vertex letters in `arcs` work the same way for angles.
+The compiler compares lengths and angle cosines for matching marks and
+checks right angles, point names, scale and nondegeneracy. Students use
+only the marked facts when reasoning about congruence.
 
 Run `./scripts/highschool.py` for proposals under `.runtime/proposals`.
 Add `--course Geometry` or `--course AlgII` to select one course. The write

@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 2</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="44 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 22. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="109° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 71°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="44 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 44. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="38 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 19. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="115° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 65°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="57 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 57. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="36 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 18. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="119° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 61°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="59 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 59. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="52 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 26. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="141° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 39°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="62 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 62. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="24 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 12. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="117° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 63°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="29 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 29. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="6 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 3. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="120° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 60°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 45. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="4 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 2. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="142° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 38°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="74 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 74. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="44 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 22. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="114° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 66°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 50. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="48 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 24. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="111° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 69°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="27 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 27. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="48 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 24. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="123° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 57°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="68 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 68. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="6 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 3. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="118° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 62°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="32 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 32. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="30 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.">
+        <w:prompt>M bisects AB. AM = 15. Give a two-column proof of the length of AB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="118° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.">
+        <w:prompt>∠1 and ∠2 form a linear pair. ∠1 = 62°. Give a paragraph proof for ∠2.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="59 | Use transitivity and substitution. | Check the conclusion against the givens.">
+        <w:prompt>AB = CD, CD = EF and EF = 59. Draw a flow proof for AB.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

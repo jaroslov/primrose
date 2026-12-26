@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c–d</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="3/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 3 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 2 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/3 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 6 outcomes are B and 3 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="3/4 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 6 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/2 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 5 outcomes are B and 5 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/13 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 5 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="7/16 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 7 outcomes are B and 9 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/9 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 7 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/3 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 4 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="1/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 2 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/10 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 3 outcomes are B and 7 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/15 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 7 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="3/4 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 6 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/17 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 8 outcomes are B and 9 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 6 outcomes are B and 9 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="7/9 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 7 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/11 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 8 outcomes are B and 3 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 9 outcomes are B and 6 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="1/2 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 8 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/15 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 8 outcomes are B and 7 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/3 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 3 outcomes are B and 6 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 2 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 9 outcomes are B and 6 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/2 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 3 outcomes are B and 3 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2/9 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 2 outcomes are B and 7 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/9 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 5 outcomes are B and 4 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4/11 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 4 outcomes are B and 7 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="7/16 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 7 outcomes are B and 9 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/2 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 8 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4/5 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 8 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="1/2 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 5 outcomes are B and 5 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/13 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 5 outcomes are B and 8 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/2 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 9 outcomes are B and 9 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="2/3 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 4 outcomes are B and 2 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/8 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 5 outcomes are B and 3 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/11 | restrict denominator to A row | conditional count over row total">
+        <w:prompt>Given A, 7 outcomes are B and 4 are not B. Find P(B|A).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

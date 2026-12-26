@@ -83362,26 +83362,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-60.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
             ],
             [
-              "1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
             ],
             [
-              "2",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "M is between A and B. AM = 8, AB = 25. Find MB.",
+              "17. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 4, AB = 13. Find MB.",
+              "9. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 2, AB = 7. Find MB.",
+              "5. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 5, AB = 16. Find MB.",
+              "11. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 11, AB = 34. Find MB.",
+              "23. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 7, AB = 22. Find MB.",
+              "15. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 9, AB = 28. Find MB.",
+              "19. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 6, AB = 19. Find MB.",
+              "13. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 3, AB = 10. Find MB.",
+              "7. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 10, AB = 31. Find MB.",
+              "21. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 12, AB = 37. Find MB.",
+              "25. | Uses segment addition. | Subtracts lengths.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many lines pass through two distinct points?",
+              "Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.",
+              []
+            ],
+            [
+              "How many endpoints do a line, ray and segment have, respectively?",
+              "0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.",
+              []
+            ],
+            [
+              "M is between A and B. AM = 13, AB = 40. Find MB.",
+              "27. | Uses segment addition. | Subtracts lengths.",
+              []
             ]
           ]
         ],
         "pass": [
           "logic"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-60.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "2",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 60,
@@ -83418,26 +83629,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-78.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "One angle at an intersection measures 55°. What is the vertically opposite angle?",
+              "55°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
             ],
             [
-              "Practice 2",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 70°. What is the vertically opposite angle?",
+              "70°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 30°. What is the vertically opposite angle?",
+              "30°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 45°. What is the vertically opposite angle?",
+              "45°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 35°. What is the vertically opposite angle?",
+              "35°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 50°. What is the vertically opposite angle?",
+              "50°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 25°. What is the vertically opposite angle?",
+              "25°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 65°. What is the vertically opposite angle?",
+              "65°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 60°. What is the vertically opposite angle?",
+              "60°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 75°. What is the vertically opposite angle?",
+              "75°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 40°. What is the vertically opposite angle?",
+              "40°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
+            ]
+          ],
+          [
+            [
+              "If A=B and B=C, what conclusion follows?",
+              "A=C; transitive property. | Links equal quantities. | Names valid deduction.",
+              []
+            ],
+            [
+              "One angle at an intersection measures 80°. What is the vertically opposite angle?",
+              "80°. | Uses vertical angle theorem. | Keeps equal measure.",
+              []
+            ],
+            [
+              "Is the converse of ‘if a figure is a square, it is a rectangle’ true?",
+              "No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.",
+              []
             ]
           ]
         ],
         "pass": [
           "conjectures"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-78.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "Practice 2",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 78,
@@ -83476,26 +83898,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-96.png",
         "sheets": [
           [
             [
-              "Write 1–2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A pattern holds for the first 8 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
             ],
             [
-              "Write 3–4",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A conjecture says all triangles with sides 8,8,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 4 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 4,4,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 2 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 2,2,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 5 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 5,5,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 11 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 11,11,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 7 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 7,7,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 9 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 9,9,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 6 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 6,6,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 3 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 3,3,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 10 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 10,10,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 12 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 12,12,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
+            ]
+          ],
+          [
+            [
+              "A pattern holds for the first 13 examples. Does that prove it for all integers?",
+              "No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.",
+              []
+            ],
+            [
+              "Give a counterexample to ‘every integer square is even.’",
+              "1²=1 is odd. | Provides a valid case. | Disproves universal claim.",
+              []
+            ],
+            [
+              "A conjecture says all triangles with sides 13,13,1 are equilateral. Is it true?",
+              "No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-96.png",
+          "sheets": [
+            [
+              [
+                "Write 1–2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3–4",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 96,
@@ -83544,26 +84177,489 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-126.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Point P=(-2,-2) is in which quadrant?",
+              "Quadrant III. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
             ],
             [
-              "1 construction",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "What are the coordinates of a point 2 left and 2 up from origin?",
+              "(-2,2). | Uses signed coordinates. | Labels x before y.",
+              []
             ],
             [
-              "1 justification",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For Q=(-2,-2), give its horizontal and vertical distances from axes.",
+              "2 and 2 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-6,2) is in which quadrant?",
+              "Quadrant II. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -6,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 6 left and 2 up from origin?",
+              "(-6,2). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-6,2), give its horizontal and vertical distances from axes.",
+              "6 and 2 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-8,-7) is in which quadrant?",
+              "Quadrant III. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -8,
+                          -7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 8 left and 7 up from origin?",
+              "(-8,7). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-8,-7), give its horizontal and vertical distances from axes.",
+              "8 and 7 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-5,2) is in which quadrant?",
+              "Quadrant II. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -5,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 5 left and 2 up from origin?",
+              "(-5,2). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-5,2), give its horizontal and vertical distances from axes.",
+              "5 and 2 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-5,-4) is in which quadrant?",
+              "Quadrant III. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -5,
+                          -4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 5 left and 4 up from origin?",
+              "(-5,4). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-5,-4), give its horizontal and vertical distances from axes.",
+              "5 and 4 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(2,-4) is in which quadrant?",
+              "Quadrant IV. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          -4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 2 left and 4 up from origin?",
+              "(-2,4). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(2,-4), give its horizontal and vertical distances from axes.",
+              "2 and 4 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(2,-7) is in which quadrant?",
+              "Quadrant IV. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          -7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 2 left and 7 up from origin?",
+              "(-2,7). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(2,-7), give its horizontal and vertical distances from axes.",
+              "2 and 7 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-3,-6) is in which quadrant?",
+              "Quadrant III. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -3,
+                          -6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 3 left and 6 up from origin?",
+              "(-3,6). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-3,-6), give its horizontal and vertical distances from axes.",
+              "3 and 6 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-5,-3) is in which quadrant?",
+              "Quadrant III. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -5,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 5 left and 3 up from origin?",
+              "(-5,3). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-5,-3), give its horizontal and vertical distances from axes.",
+              "5 and 3 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-1,2) is in which quadrant?",
+              "Quadrant II. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 1 left and 2 up from origin?",
+              "(-1,2). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-1,2), give its horizontal and vertical distances from axes.",
+              "1 and 2 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(2,-8) is in which quadrant?",
+              "Quadrant IV. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          -8
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 2 left and 8 up from origin?",
+              "(-2,8). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(2,-8), give its horizontal and vertical distances from axes.",
+              "2 and 8 units. | Uses absolute values. | Matches each axis.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P=(-1,1) is in which quadrant?",
+              "Quadrant II. | Uses signs of x,y. | Applies quadrant order.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "point P"
+                }
+              ]
+            ],
+            [
+              "What are the coordinates of a point 1 left and 1 up from origin?",
+              "(-1,1). | Uses signed coordinates. | Labels x before y.",
+              []
+            ],
+            [
+              "For Q=(-1,1), give its horizontal and vertical distances from axes.",
+              "1 and 1 units. | Uses absolute values. | Matches each axis.",
+              []
             ]
           ]
         ],
         "pass": [
           "lines"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-126.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1 construction",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1 justification",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 126,
@@ -83600,26 +84696,537 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-146.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Find slope through (0,0) and (-2,-2).",
+              "1. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
             ],
             [
-              "1 slopes",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A line has slope -5. Give slope of a perpendicular line.",
+              "1/5. | Uses negative reciprocal. | Product is −1.",
+              []
             ],
             [
-              "1 parallelism and explanation",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Are y=-5x+2 and y=-5x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-6,2).",
+              "-1/3. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -6,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope -4. Give slope of a perpendicular line.",
+              "1/4. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=-4x+2 and y=-4x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-8,-7).",
+              "7/8. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -8,
+                          -7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope -4. Give slope of a perpendicular line.",
+              "1/4. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=-4x+2 and y=-4x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-5,2).",
+              "-2/5. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -5,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 4. Give slope of a perpendicular line.",
+              "-1/4. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=4x+2 and y=4x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-5,-4).",
+              "4/5. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -5,
+                          -4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope -4. Give slope of a perpendicular line.",
+              "1/4. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=-4x+2 and y=-4x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (2,-4).",
+              "-2. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          -4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 1. Give slope of a perpendicular line.",
+              "-1. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=1x+2 and y=1x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (2,-7).",
+              "-7/2. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          -7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 3. Give slope of a perpendicular line.",
+              "-1/3. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=3x+2 and y=3x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-3,-6).",
+              "2. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -3,
+                          -6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 2. Give slope of a perpendicular line.",
+              "-1/2. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=2x+2 and y=2x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-5,-3).",
+              "3/5. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -5,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 2. Give slope of a perpendicular line.",
+              "-1/2. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=2x+2 and y=2x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-1,2).",
+              "-2. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 1. Give slope of a perpendicular line.",
+              "-1. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=1x+2 and y=1x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (2,-8).",
+              "-4. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          -8
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 2. Give slope of a perpendicular line.",
+              "-1/2. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=2x+2 and y=2x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
+            ]
+          ],
+          [
+            [
+              "Find slope through (0,0) and (-1,1).",
+              "-1. | Uses Δy/Δx. | Keeps signs.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          -1,
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "points"
+                }
+              ]
+            ],
+            [
+              "A line has slope 3. Give slope of a perpendicular line.",
+              "-1/3. | Uses negative reciprocal. | Product is −1.",
+              []
+            ],
+            [
+              "Are y=3x+2 and y=3x−3 parallel?",
+              "Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.",
+              []
             ]
           ]
         ],
         "pass": [
           "quadrilaterals"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-146.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1 slopes",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1 parallelism and explanation",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 146,
@@ -83666,26 +85273,633 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-176.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Classify vertices (0,0),(2,0),(2,6),(0,6).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          2,
+                          6
+                        ],
+                        [
+                          0,
+                          6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For this rectangle, give side lengths.",
+              "2,6,2,6. | Uses coordinate differences. | Pairs opposite sides.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A rectangle has width 2 and height 6. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(3,0),(3,6),(0,6).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          3,
+                          6
+                        ],
+                        [
+                          0,
+                          6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "3,6,3,6. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 3 and height 6. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(3,0),(3,7),(0,7).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          3,
+                          7
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "3,7,3,7. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 3 and height 7. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(4,0),(4,7),(0,7).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          4,
+                          0
+                        ],
+                        [
+                          4,
+                          7
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "4,7,4,7. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 4 and height 7. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(3,0),(3,8),(0,8).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          3,
+                          8
+                        ],
+                        [
+                          0,
+                          8
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "3,8,3,8. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 3 and height 8. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(7,0),(7,2),(0,2).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          7,
+                          0
+                        ],
+                        [
+                          7,
+                          2
+                        ],
+                        [
+                          0,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "7,2,7,2. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 7 and height 2. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(9,0),(9,6),(0,6).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          9,
+                          0
+                        ],
+                        [
+                          9,
+                          6
+                        ],
+                        [
+                          0,
+                          6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "9,6,9,6. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 9 and height 6. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(8,0),(8,2),(0,2).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          8,
+                          0
+                        ],
+                        [
+                          8,
+                          2
+                        ],
+                        [
+                          0,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "8,2,8,2. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 8 and height 2. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(8,0),(8,4),(0,4).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          8,
+                          0
+                        ],
+                        [
+                          8,
+                          4
+                        ],
+                        [
+                          0,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "8,4,8,4. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 8 and height 4. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(7,0),(7,6),(0,6).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          7,
+                          0
+                        ],
+                        [
+                          7,
+                          6
+                        ],
+                        [
+                          0,
+                          6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "7,6,7,6. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 7 and height 6. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(8,0),(8,9),(0,9).",
+              "Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          8,
+                          0
+                        ],
+                        [
+                          8,
+                          9
+                        ],
+                        [
+                          0,
+                          9
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "8,9,8,9. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 8 and height 9. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify vertices (0,0),(9,0),(9,9),(0,9).",
+              "Square; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          9,
+                          0
+                        ],
+                        [
+                          9,
+                          9
+                        ],
+                        [
+                          0,
+                          9
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "vertices"
+                }
+              ]
+            ],
+            [
+              "For this rectangle, give side lengths.",
+              "9,9,9,9. | Uses coordinate differences. | Pairs opposite sides.",
+              []
+            ],
+            [
+              "A rectangle has width 9 and height 9. Are all sides congruent?",
+              "Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.",
+              []
             ]
           ]
         ],
         "pass": [
           "triangles"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-176.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 176,
@@ -83730,26 +85944,585 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-196.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Classify triangle (0,0),(2,0),(0,3) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          0,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
             ],
             [
-              "1a side lengths",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For legs 2,3, find hypotenuse exactly.",
+              "√(13). | Uses Pythagorean theorem. | Takes positive root.",
+              []
             ],
             [
-              "1a classification",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A triangle has side lengths 2,3, and √(13). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(3,0),(0,4) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          0,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 3,4, find hypotenuse exactly.",
+              "√(25). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 3,4, and √(25). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(2,0),(0,7) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 2,7, find hypotenuse exactly.",
+              "√(53). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 2,7, and √(53). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(6,0),(0,3) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          6,
+                          0
+                        ],
+                        [
+                          0,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 6,3, find hypotenuse exactly.",
+              "√(45). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 6,3, and √(45). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(9,0),(0,5) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          9,
+                          0
+                        ],
+                        [
+                          0,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 9,5, find hypotenuse exactly.",
+              "√(106). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 9,5, and √(106). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(8,0),(0,9) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          8,
+                          0
+                        ],
+                        [
+                          0,
+                          9
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 8,9, find hypotenuse exactly.",
+              "√(145). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 8,9, and √(145). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(7,0),(0,8) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          7,
+                          0
+                        ],
+                        [
+                          0,
+                          8
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 7,8, find hypotenuse exactly.",
+              "√(113). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 7,8, and √(113). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(4,0),(0,9) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          4,
+                          0
+                        ],
+                        [
+                          0,
+                          9
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 4,9, find hypotenuse exactly.",
+              "√(97). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 4,9, and √(97). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(6,0),(0,7) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          6,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 6,7, find hypotenuse exactly.",
+              "√(85). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 6,7, and √(85). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(4,0),(0,5) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          4,
+                          0
+                        ],
+                        [
+                          0,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 4,5, find hypotenuse exactly.",
+              "√(41). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 4,5, and √(41). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(3,0),(0,8) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          0,
+                          8
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 3,8, find hypotenuse exactly.",
+              "√(73). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 3,8, and √(73). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
+            ]
+          ],
+          [
+            [
+              "Classify triangle (0,0),(5,0),(0,6) by angle.",
+              "Right triangle. | Finds perpendicular horizontal/vertical legs. | Recognizes 90° angle.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          5,
+                          0
+                        ],
+                        [
+                          0,
+                          6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "triangle"
+                }
+              ]
+            ],
+            [
+              "For legs 5,6, find hypotenuse exactly.",
+              "√(61). | Uses Pythagorean theorem. | Takes positive root.",
+              []
+            ],
+            [
+              "A triangle has side lengths 5,6, and √(61). Classify by side lengths.",
+              "Scalene unless the two legs are equal. | Compares all three lengths. | Uses side classification.",
+              []
             ]
           ]
         ],
         "pass": [
           "measurement"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-196.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a side lengths",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1a classification",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 196,
@@ -83788,26 +86561,633 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-234.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A rectangle has vertices (0,0),(2,0),(2,3),(0,3). Find perimeter.",
+              "2(2+3)=10. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          2,
+                          3
+                        ],
+                        [
+                          0,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For the same 2 by 3 rectangle, find area.",
+              "6 square units. | Uses length×width. | Uses square units.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A square has side 2. Find area and perimeter.",
+              "Area 4; perimeter 8. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(3,0),(3,4),(0,4). Find perimeter.",
+              "2(3+4)=14. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          3,
+                          4
+                        ],
+                        [
+                          0,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 3 by 4 rectangle, find area.",
+              "12 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 3. Find area and perimeter.",
+              "Area 9; perimeter 12. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(3,0),(3,7),(0,7). Find perimeter.",
+              "2(3+7)=20. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          3,
+                          7
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 3 by 7 rectangle, find area.",
+              "21 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 3. Find area and perimeter.",
+              "Area 9; perimeter 12. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(6,0),(6,10),(0,10). Find perimeter.",
+              "2(6+10)=32. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          6,
+                          0
+                        ],
+                        [
+                          6,
+                          10
+                        ],
+                        [
+                          0,
+                          10
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 6 by 10 rectangle, find area.",
+              "60 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 6. Find area and perimeter.",
+              "Area 36; perimeter 24. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(9,0),(9,10),(0,10). Find perimeter.",
+              "2(9+10)=38. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          9,
+                          0
+                        ],
+                        [
+                          9,
+                          10
+                        ],
+                        [
+                          0,
+                          10
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 9 by 10 rectangle, find area.",
+              "90 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 9. Find area and perimeter.",
+              "Area 81; perimeter 36. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(8,0),(8,9),(0,9). Find perimeter.",
+              "2(8+9)=34. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          8,
+                          0
+                        ],
+                        [
+                          8,
+                          9
+                        ],
+                        [
+                          0,
+                          9
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 8 by 9 rectangle, find area.",
+              "72 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 8. Find area and perimeter.",
+              "Area 64; perimeter 32. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(7,0),(7,8),(0,8). Find perimeter.",
+              "2(7+8)=30. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          7,
+                          0
+                        ],
+                        [
+                          7,
+                          8
+                        ],
+                        [
+                          0,
+                          8
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 7 by 8 rectangle, find area.",
+              "56 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 7. Find area and perimeter.",
+              "Area 49; perimeter 28. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(5,0),(5,9),(0,9). Find perimeter.",
+              "2(5+9)=28. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          5,
+                          0
+                        ],
+                        [
+                          5,
+                          9
+                        ],
+                        [
+                          0,
+                          9
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 5 by 9 rectangle, find area.",
+              "45 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 5. Find area and perimeter.",
+              "Area 25; perimeter 20. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(6,0),(6,7),(0,7). Find perimeter.",
+              "2(6+7)=26. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          6,
+                          0
+                        ],
+                        [
+                          6,
+                          7
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 6 by 7 rectangle, find area.",
+              "42 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 6. Find area and perimeter.",
+              "Area 36; perimeter 24. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(4,0),(4,5),(0,5). Find perimeter.",
+              "2(4+5)=18. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          4,
+                          0
+                        ],
+                        [
+                          4,
+                          5
+                        ],
+                        [
+                          0,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 4 by 5 rectangle, find area.",
+              "20 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 4. Find area and perimeter.",
+              "Area 16; perimeter 16. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(4,0),(4,8),(0,8). Find perimeter.",
+              "2(4+8)=24. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          4,
+                          0
+                        ],
+                        [
+                          4,
+                          8
+                        ],
+                        [
+                          0,
+                          8
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 4 by 8 rectangle, find area.",
+              "32 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 4. Find area and perimeter.",
+              "Area 16; perimeter 16. | Uses square formula. | Labels both measures.",
+              []
+            ]
+          ],
+          [
+            [
+              "A rectangle has vertices (0,0),(5,0),(5,6),(0,6). Find perimeter.",
+              "2(5+6)=22. | Adds side lengths. | Uses linear units.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          5,
+                          0
+                        ],
+                        [
+                          5,
+                          6
+                        ],
+                        [
+                          0,
+                          6
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "rectangle"
+                }
+              ]
+            ],
+            [
+              "For the same 5 by 6 rectangle, find area.",
+              "30 square units. | Uses length×width. | Uses square units.",
+              []
+            ],
+            [
+              "A square has side 5. Find area and perimeter.",
+              "Area 25; perimeter 20. | Uses square formula. | Labels both measures.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-234.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 234,
@@ -83866,26 +87246,1077 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-268.png",
         "sheets": [
           [
             [
-              "Write 1–2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Translate P=(3,3) by vector (-4,1).",
+              "P′=(-1,4). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          3,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
             ],
             [
-              "Write 3",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Translate triangle [[3, 3], [4, 3], [3, 4]] by (-4,1); list image vertices.",
+              "[[-1, 4], [0, 4], [-1, 5]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          3,
+                          3
+                        ],
+                        [
+                          4,
+                          3
+                        ],
+                        [
+                          3,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Translate point (3,3) left 4 and up 1. Give image.",
+              "(-1,4). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(-2,-3) by vector (1,-3).",
+              "P′=(-1,-6). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -2,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[-2, -3], [-1, -3], [-2, -2]] by (1,-3); list image vertices.",
+              "[[-1, -6], [0, -6], [-1, -5]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -2,
+                          -3
+                        ],
+                        [
+                          -1,
+                          -3
+                        ],
+                        [
+                          -2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (-2,-3) left 1 and up 3. Give image.",
+              "(-3,0). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(-4,-3) by vector (-3,2).",
+              "P′=(-7,-1). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -4,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[-4, -3], [-3, -3], [-4, -2]] by (-3,2); list image vertices.",
+              "[[-7, -1], [-6, -1], [-7, 0]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -4,
+                          -3
+                        ],
+                        [
+                          -3,
+                          -3
+                        ],
+                        [
+                          -4,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (-4,-3) left 3 and up 2. Give image.",
+              "(-7,-1). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(-1,-2) by vector (2,4).",
+              "P′=(1,2). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[-1, -2], [0, -2], [-1, -1]] by (2,4); list image vertices.",
+              "[[1, 2], [2, 2], [1, 3]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          -2
+                        ],
+                        [
+                          0,
+                          -2
+                        ],
+                        [
+                          -1,
+                          -1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (-1,-2) left 2 and up 4. Give image.",
+              "(-3,2). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(-1,1) by vector (-3,3).",
+              "P′=(-4,4). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[-1, 1], [0, 1], [-1, 2]] by (-3,3); list image vertices.",
+              "[[-4, 4], [-3, 4], [-4, 5]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (-1,1) left 3 and up 3. Give image.",
+              "(-4,4). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(1,2) by vector (-4,4).",
+              "P′=(-3,6). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[1, 2], [2, 2], [1, 3]] by (-4,4); list image vertices.",
+              "[[-3, 6], [-2, 6], [-3, 7]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          1,
+                          2
+                        ],
+                        [
+                          2,
+                          2
+                        ],
+                        [
+                          1,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (1,2) left 4 and up 4. Give image.",
+              "(-3,6). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(-3,4) by vector (1,-4).",
+              "P′=(-2,0). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -3,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[-3, 4], [-2, 4], [-3, 5]] by (1,-4); list image vertices.",
+              "[[-2, 0], [-1, 0], [-2, 1]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -3,
+                          4
+                        ],
+                        [
+                          -2,
+                          4
+                        ],
+                        [
+                          -3,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (-3,4) left 1 and up 4. Give image.",
+              "(-4,8). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(2,-2) by vector (3,-4).",
+              "P′=(5,-6). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[2, -2], [3, -2], [2, -1]] by (3,-4); list image vertices.",
+              "[[5, -6], [6, -6], [5, -5]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          2,
+                          -2
+                        ],
+                        [
+                          3,
+                          -2
+                        ],
+                        [
+                          2,
+                          -1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (2,-2) left 3 and up 4. Give image.",
+              "(-1,2). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(-1,2) by vector (3,-2).",
+              "P′=(2,0). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[-1, 2], [0, 2], [-1, 3]] by (3,-2); list image vertices.",
+              "[[2, 0], [3, 0], [2, 1]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          2
+                        ],
+                        [
+                          0,
+                          2
+                        ],
+                        [
+                          -1,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (-1,2) left 3 and up 2. Give image.",
+              "(-4,4). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(4,2) by vector (1,-2).",
+              "P′=(5,0). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[4, 2], [5, 2], [4, 3]] by (1,-2); list image vertices.",
+              "[[5, 0], [6, 0], [5, 1]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          4,
+                          2
+                        ],
+                        [
+                          5,
+                          2
+                        ],
+                        [
+                          4,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (4,2) left 1 and up 2. Give image.",
+              "(3,4). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(-4,3) by vector (4,-4).",
+              "P′=(0,-1). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -4,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[-4, 3], [-3, 3], [-4, 4]] by (4,-4); list image vertices.",
+              "[[0, -1], [1, -1], [0, 0]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -4,
+                          3
+                        ],
+                        [
+                          -3,
+                          3
+                        ],
+                        [
+                          -4,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (-4,3) left 4 and up 4. Give image.",
+              "(-8,7). | Interprets directions. | Adds signed shifts.",
+              []
+            ]
+          ],
+          [
+            [
+              "Translate P=(4,4) by vector (4,-1).",
+              "P′=(8,3). | Adds Δx. | Adds Δy.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate triangle [[4, 4], [5, 4], [4, 5]] by (4,-1); list image vertices.",
+              "[[8, 3], [9, 3], [8, 4]] | Uses same vector. | Moves every vertex equally.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          4,
+                          4
+                        ],
+                        [
+                          5,
+                          4
+                        ],
+                        [
+                          4,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Translate point (4,4) left 4 and up 1. Give image.",
+              "(0,5). | Interprets directions. | Adds signed shifts.",
+              []
             ]
           ]
         ],
         "pass": [
           "sequences"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-268.png",
+          "sheets": [
+            [
+              [
+                "Write 1–2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 268,
@@ -83922,26 +88353,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-282.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Apply translation (-4,1) then (2,1) to P=(3,3).",
+              "(1,5). | Adds both vectors. | Keeps order-independent sum.",
+              []
             ],
             [
-              "1 plot vertices",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "What single vector equals translations (-4,1) then (2,1)?",
+              "(-2,2). | Adds horizontal components. | Adds vertical components.",
+              []
             ],
             [
-              "1 connect and label",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A point moves from (3,3) to (-1,4), then shifts by (2,1). Final point?",
+              "(1,5). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (1,-3) then (1,1) to P=(-2,-3).",
+              "(0,-5). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (1,-3) then (1,1)?",
+              "(2,-2). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (-2,-3) to (-1,-6), then shifts by (1,1). Final point?",
+              "(0,-5). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (-3,2) then (-2,3) to P=(-4,-3).",
+              "(-9,2). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (-3,2) then (-2,3)?",
+              "(-5,5). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (-4,-3) to (-7,-1), then shifts by (-2,3). Final point?",
+              "(-9,2). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (2,4) then (3,2) to P=(-1,-2).",
+              "(4,4). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (2,4) then (3,2)?",
+              "(5,6). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (-1,-2) to (1,2), then shifts by (3,2). Final point?",
+              "(4,4). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (-3,3) then (1,-2) to P=(-1,1).",
+              "(-3,2). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (-3,3) then (1,-2)?",
+              "(-2,1). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (-1,1) to (-4,4), then shifts by (1,-2). Final point?",
+              "(-3,2). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (-4,4) then (-2,3) to P=(1,2).",
+              "(-5,9). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (-4,4) then (-2,3)?",
+              "(-6,7). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (1,2) to (-3,6), then shifts by (-2,3). Final point?",
+              "(-5,9). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (1,-4) then (-3,-2) to P=(-3,4).",
+              "(-5,-2). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (1,-4) then (-3,-2)?",
+              "(-2,-6). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (-3,4) to (-2,0), then shifts by (-3,-2). Final point?",
+              "(-5,-2). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (3,-4) then (-3,2) to P=(2,-2).",
+              "(2,-4). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (3,-4) then (-3,2)?",
+              "(0,-2). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (2,-2) to (5,-6), then shifts by (-3,2). Final point?",
+              "(2,-4). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (3,-2) then (-2,3) to P=(-1,2).",
+              "(0,3). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (3,-2) then (-2,3)?",
+              "(1,1). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (-1,2) to (2,0), then shifts by (-2,3). Final point?",
+              "(0,3). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (1,-2) then (-2,3) to P=(4,2).",
+              "(3,3). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (1,-2) then (-2,3)?",
+              "(-1,1). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (4,2) to (5,0), then shifts by (-2,3). Final point?",
+              "(3,3). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (4,-4) then (-2,1) to P=(-4,3).",
+              "(-2,0). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (4,-4) then (-2,1)?",
+              "(2,-3). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (-4,3) to (0,-1), then shifts by (-2,1). Final point?",
+              "(-2,0). | Tracks first image. | Applies second shift.",
+              []
+            ]
+          ],
+          [
+            [
+              "Apply translation (4,-1) then (-2,2) to P=(4,4).",
+              "(6,5). | Adds both vectors. | Keeps order-independent sum.",
+              []
+            ],
+            [
+              "What single vector equals translations (4,-1) then (-2,2)?",
+              "(2,1). | Adds horizontal components. | Adds vertical components.",
+              []
+            ],
+            [
+              "A point moves from (4,4) to (8,3), then shifts by (-2,2). Final point?",
+              "(6,5). | Tracks first image. | Applies second shift.",
+              []
             ]
           ]
         ],
         "pass": [
           "reflect"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-282.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1 plot vertices",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1 connect and label",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 282,
@@ -83978,26 +88620,1077 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-308.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Reflect P=(3,3) across the y-axis.",
+              "(-3,3). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          3,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Reflect triangle [[3, 3], [4, 3], [3, 4]] across y-axis; list image vertices.",
+              "[[-3, 3], [-4, 3], [-3, 4]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          3,
+                          3
+                        ],
+                        [
+                          4,
+                          3
+                        ],
+                        [
+                          3,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A reflection across y-axis maps (3,3) to what point?",
+              "(-3,3). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(-2,-3) across the y-axis.",
+              "(2,-3). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -2,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[-2, -3], [-1, -3], [-2, -2]] across y-axis; list image vertices.",
+              "[[2, -3], [1, -3], [2, -2]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -2,
+                          -3
+                        ],
+                        [
+                          -1,
+                          -3
+                        ],
+                        [
+                          -2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (-2,-3) to what point?",
+              "(2,-3). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(-4,-3) across the x-axis.",
+              "(-4,3). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -4,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[-4, -3], [-3, -3], [-4, -2]] across x-axis; list image vertices.",
+              "[[-4, 3], [-3, 3], [-4, 2]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -4,
+                          -3
+                        ],
+                        [
+                          -3,
+                          -3
+                        ],
+                        [
+                          -4,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (-4,-3) to what point?",
+              "(4,-3). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(-1,-2) across the x-axis.",
+              "(-1,2). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[-1, -2], [0, -2], [-1, -1]] across x-axis; list image vertices.",
+              "[[-1, 2], [0, 2], [-1, 1]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          -2
+                        ],
+                        [
+                          0,
+                          -2
+                        ],
+                        [
+                          -1,
+                          -1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (-1,-2) to what point?",
+              "(1,-2). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(-1,1) across the y-axis.",
+              "(1,1). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[-1, 1], [0, 1], [-1, 2]] across y-axis; list image vertices.",
+              "[[1, 1], [0, 1], [1, 2]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (-1,1) to what point?",
+              "(1,1). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(1,2) across the x-axis.",
+              "(1,-2). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[1, 2], [2, 2], [1, 3]] across x-axis; list image vertices.",
+              "[[1, -2], [2, -2], [1, -3]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          1,
+                          2
+                        ],
+                        [
+                          2,
+                          2
+                        ],
+                        [
+                          1,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (1,2) to what point?",
+              "(-1,2). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(-3,4) across the x-axis.",
+              "(-3,-4). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -3,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[-3, 4], [-2, 4], [-3, 5]] across x-axis; list image vertices.",
+              "[[-3, -4], [-2, -4], [-3, -5]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -3,
+                          4
+                        ],
+                        [
+                          -2,
+                          4
+                        ],
+                        [
+                          -3,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (-3,4) to what point?",
+              "(3,4). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(2,-2) across the x-axis.",
+              "(2,2). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[2, -2], [3, -2], [2, -1]] across x-axis; list image vertices.",
+              "[[2, 2], [3, 2], [2, 1]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          2,
+                          -2
+                        ],
+                        [
+                          3,
+                          -2
+                        ],
+                        [
+                          2,
+                          -1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (2,-2) to what point?",
+              "(-2,-2). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(-1,2) across the x-axis.",
+              "(-1,-2). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[-1, 2], [0, 2], [-1, 3]] across x-axis; list image vertices.",
+              "[[-1, -2], [0, -2], [-1, -3]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          2
+                        ],
+                        [
+                          0,
+                          2
+                        ],
+                        [
+                          -1,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (-1,2) to what point?",
+              "(1,2). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(4,2) across the x-axis.",
+              "(4,-2). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[4, 2], [5, 2], [4, 3]] across x-axis; list image vertices.",
+              "[[4, -2], [5, -2], [4, -3]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          4,
+                          2
+                        ],
+                        [
+                          5,
+                          2
+                        ],
+                        [
+                          4,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (4,2) to what point?",
+              "(-4,2). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(-4,3) across the x-axis.",
+              "(-4,-3). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -4,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[-4, 3], [-3, 3], [-4, 4]] across x-axis; list image vertices.",
+              "[[-4, -3], [-3, -3], [-4, -4]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -4,
+                          3
+                        ],
+                        [
+                          -3,
+                          3
+                        ],
+                        [
+                          -4,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (-4,3) to what point?",
+              "(4,3). | Changes x sign. | Preserves y.",
+              []
+            ]
+          ],
+          [
+            [
+              "Reflect P=(4,4) across the x-axis.",
+              "(4,-4). | Negates perpendicular coordinate. | Keeps parallel coordinate.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Reflect triangle [[4, 4], [5, 4], [4, 5]] across x-axis; list image vertices.",
+              "[[4, -4], [5, -4], [4, -5]] | Applies rule to all vertices. | Uses one axis consistently.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          4,
+                          4
+                        ],
+                        [
+                          5,
+                          4
+                        ],
+                        [
+                          4,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A reflection across y-axis maps (4,4) to what point?",
+              "(-4,4). | Changes x sign. | Preserves y.",
+              []
             ]
           ]
         ],
         "pass": [
           "rotate"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-308.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 308,
@@ -84034,26 +89727,1077 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-332.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Rotate P=(3,3) 270° counterclockwise about origin.",
+              "(3, -3). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          3,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Rotate [[3, 3], [4, 3], [3, 4]] 270° counterclockwise about origin; list image vertices.",
+              "[(3, -3), (3, -4), (4, -3)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          3,
+                          3
+                        ],
+                        [
+                          4,
+                          3
+                        ],
+                        [
+                          3,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
             ],
             [
-              "1c–d",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A 180° rotation sends (3,3) to what point?",
+              "(-3,-3). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(-2,-3) 180° counterclockwise about origin.",
+              "(2, 3). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -2,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[-2, -3], [-1, -3], [-2, -2]] 180° counterclockwise about origin; list image vertices.",
+              "[(2, 3), (1, 3), (2, 2)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -2,
+                          -3
+                        ],
+                        [
+                          -1,
+                          -3
+                        ],
+                        [
+                          -2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (-2,-3) to what point?",
+              "(2,3). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(-4,-3) 90° counterclockwise about origin.",
+              "(3, -4). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -4,
+                          -3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[-4, -3], [-3, -3], [-4, -2]] 90° counterclockwise about origin; list image vertices.",
+              "[(3, -4), (3, -3), (2, -4)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -4,
+                          -3
+                        ],
+                        [
+                          -3,
+                          -3
+                        ],
+                        [
+                          -4,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (-4,-3) to what point?",
+              "(4,3). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(-1,-2) 270° counterclockwise about origin.",
+              "(-2, 1). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[-1, -2], [0, -2], [-1, -1]] 270° counterclockwise about origin; list image vertices.",
+              "[(-2, 1), (-2, 0), (-1, 1)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          -2
+                        ],
+                        [
+                          0,
+                          -2
+                        ],
+                        [
+                          -1,
+                          -1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (-1,-2) to what point?",
+              "(1,2). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(-1,1) 180° counterclockwise about origin.",
+              "(1, -1). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[-1, 1], [0, 1], [-1, 2]] 180° counterclockwise about origin; list image vertices.",
+              "[(1, -1), (0, -1), (1, -2)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (-1,1) to what point?",
+              "(1,-1). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(1,2) 90° counterclockwise about origin.",
+              "(-2, 1). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[1, 2], [2, 2], [1, 3]] 90° counterclockwise about origin; list image vertices.",
+              "[(-2, 1), (-2, 2), (-3, 1)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          1,
+                          2
+                        ],
+                        [
+                          2,
+                          2
+                        ],
+                        [
+                          1,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (1,2) to what point?",
+              "(-1,-2). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(-3,4) 90° counterclockwise about origin.",
+              "(-4, -3). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -3,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[-3, 4], [-2, 4], [-3, 5]] 90° counterclockwise about origin; list image vertices.",
+              "[(-4, -3), (-4, -2), (-5, -3)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -3,
+                          4
+                        ],
+                        [
+                          -2,
+                          4
+                        ],
+                        [
+                          -3,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (-3,4) to what point?",
+              "(3,-4). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(2,-2) 90° counterclockwise about origin.",
+              "(2, 2). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          -2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[2, -2], [3, -2], [2, -1]] 90° counterclockwise about origin; list image vertices.",
+              "[(2, 2), (2, 3), (1, 2)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          2,
+                          -2
+                        ],
+                        [
+                          3,
+                          -2
+                        ],
+                        [
+                          2,
+                          -1
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (2,-2) to what point?",
+              "(-2,2). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(-1,2) 90° counterclockwise about origin.",
+              "(-2, -1). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -1,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[-1, 2], [0, 2], [-1, 3]] 90° counterclockwise about origin; list image vertices.",
+              "[(-2, -1), (-2, 0), (-3, -1)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -1,
+                          2
+                        ],
+                        [
+                          0,
+                          2
+                        ],
+                        [
+                          -1,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (-1,2) to what point?",
+              "(1,-2). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(4,2) 90° counterclockwise about origin.",
+              "(-2, 4). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          2
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[4, 2], [5, 2], [4, 3]] 90° counterclockwise about origin; list image vertices.",
+              "[(-2, 4), (-2, 5), (-3, 4)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          4,
+                          2
+                        ],
+                        [
+                          5,
+                          2
+                        ],
+                        [
+                          4,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (4,2) to what point?",
+              "(-4,-2). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(-4,3) 90° counterclockwise about origin.",
+              "(-3, -4). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          -4,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[-4, 3], [-3, 3], [-4, 4]] 90° counterclockwise about origin; list image vertices.",
+              "[(-3, -4), (-3, -3), (-4, -4)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          -4,
+                          3
+                        ],
+                        [
+                          -3,
+                          3
+                        ],
+                        [
+                          -4,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (-4,3) to what point?",
+              "(4,-3). | Negates both coordinates. | Keeps distance from center.",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate P=(4,4) 90° counterclockwise about origin.",
+              "(-4, 4). | Uses correct rotation rule. | Keeps center at origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "P"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "Rotate [[4, 4], [5, 4], [4, 5]] 90° counterclockwise about origin; list image vertices.",
+              "[(-4, 4), (-4, 5), (-5, 4)] | Rotates every vertex. | Uses same angle and center.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          4,
+                          4
+                        ],
+                        [
+                          5,
+                          4
+                        ],
+                        [
+                          4,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A 180° rotation sends (4,4) to what point?",
+              "(-4,-4). | Negates both coordinates. | Keeps distance from center.",
+              []
             ]
           ]
         ],
         "pass": [
           "compose"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-332.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c–d",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 332,
@@ -84092,26 +90836,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-346.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "If f(x)=x+3 and g(x)=2x, find (g∘f)(x).",
+              "2x+6. | Applies f first. | Substitutes into g.",
+              []
             ],
             [
-              "1 first sequence",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For f(x)=x+3, g(x)=x², find (f∘g)(x).",
+              "x²+3. | Applies g first. | Adds shift afterward.",
+              []
             ],
             [
-              "1 second sequence",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+3, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+2 and g(x)=2x, find (g∘f)(x).",
+              "2x+4. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+2, g(x)=x², find (f∘g)(x).",
+              "x²+2. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+2, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+-4 and g(x)=2x, find (g∘f)(x).",
+              "2x+-8. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+-4, g(x)=x², find (f∘g)(x).",
+              "x²+-4. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-4, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+5 and g(x)=2x, find (g∘f)(x).",
+              "2x+10. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+5, g(x)=x², find (f∘g)(x).",
+              "x²+5. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+5, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+-3 and g(x)=2x, find (g∘f)(x).",
+              "2x+-6. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+-3, g(x)=x², find (f∘g)(x).",
+              "x²+-3. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-3, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+-6 and g(x)=2x, find (g∘f)(x).",
+              "2x+-12. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+-6, g(x)=x², find (f∘g)(x).",
+              "x²+-6. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-6, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+-5 and g(x)=2x, find (g∘f)(x).",
+              "2x+-10. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+-5, g(x)=x², find (f∘g)(x).",
+              "x²+-5. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-5, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+1 and g(x)=2x, find (g∘f)(x).",
+              "2x+2. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+1, g(x)=x², find (f∘g)(x).",
+              "x²+1. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+1, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+-2 and g(x)=2x, find (g∘f)(x).",
+              "2x+-4. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+-2, g(x)=x², find (f∘g)(x).",
+              "x²+-2. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-2, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+-1 and g(x)=2x, find (g∘f)(x).",
+              "2x+-2. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+-1, g(x)=x², find (f∘g)(x).",
+              "x²+-1. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-1, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+4 and g(x)=2x, find (g∘f)(x).",
+              "2x+8. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+4, g(x)=x², find (f∘g)(x).",
+              "x²+4. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+4, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
+            ]
+          ],
+          [
+            [
+              "If f(x)=x+6 and g(x)=2x, find (g∘f)(x).",
+              "2x+12. | Applies f first. | Substitutes into g.",
+              []
+            ],
+            [
+              "For f(x)=x+6, g(x)=x², find (f∘g)(x).",
+              "x²+6. | Applies g first. | Adds shift afterward.",
+              []
+            ],
+            [
+              "Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+6, g(x)=2x?",
+              "No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-346.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1 first sequence",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1 second sequence",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 346,
@@ -84166,26 +91121,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-374.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "How many reflection axes does a regular 20-gon have? Describe one.",
+              "20 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Find the least positive rotation preserving a regular 15-gon.",
+              "24° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1c–d",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A regular polygon has least rotational angle 24°. How many sides and reflection axes?",
+              "15 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 15-gon have? Describe one.",
+              "15 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 9-gon.",
+              "40° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 40°. How many sides and reflection axes?",
+              "9 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 5-gon have? Describe one.",
+              "5 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 4-gon.",
+              "90° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 90°. How many sides and reflection axes?",
+              "4 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 18-gon have? Describe one.",
+              "18 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 20-gon.",
+              "18° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 18°. How many sides and reflection axes?",
+              "20 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 19-gon have? Describe one.",
+              "19 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 18-gon.",
+              "20° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 20°. How many sides and reflection axes?",
+              "18 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 17-gon have? Describe one.",
+              "17 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 20-gon.",
+              "18° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 18°. How many sides and reflection axes?",
+              "20 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 10-gon have? Describe one.",
+              "10 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 5-gon.",
+              "72° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 72°. How many sides and reflection axes?",
+              "5 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 4-gon have? Describe one.",
+              "4 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 10-gon.",
+              "36° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 36°. How many sides and reflection axes?",
+              "10 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 5-gon have? Describe one.",
+              "5 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 8-gon.",
+              "45° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 45°. How many sides and reflection axes?",
+              "8 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 4-gon have? Describe one.",
+              "4 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 5-gon.",
+              "72° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 72°. How many sides and reflection axes?",
+              "5 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 18-gon have? Describe one.",
+              "18 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 3-gon.",
+              "120° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 120°. How many sides and reflection axes?",
+              "3 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "How many reflection axes does a regular 16-gon have? Describe one.",
+              "16 | A symmetry axis goes through the center and a vertex. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find the least positive rotation preserving a regular 9-gon.",
+              "40° | Divide 360° by the number of vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has least rotational angle 40°. How many sides and reflection axes?",
+              "9 of each | One reflection axis per side in the count. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "theorems"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-374.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c–d",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 374,
@@ -84224,26 +91390,2505 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-401.png",
         "sheets": [
           [
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "ABC",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "FDE",
+                      "points": [
+                        [
+                          5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          -5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          2.31,
+                          5.390000000000001
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "SSS. △CAB ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CA AB BC",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED DF FE",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "2a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Can you prove congruence from the marks alone? Explain.",
+              "SAS. △BCA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "B",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC BA",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FD FE",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "HL. △CAB ≅ △EFD. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "AB CA",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "E",
+                      "ticks": "FD EF",
+                      "vertices": "EFD"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "SAS. △CAB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "C",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CA CB",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FE FD",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "A",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BA BC",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DF DE",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "AAS. △BCA ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "BC",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CA",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "FE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "CBA",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "FDE",
+                      "points": [
+                        [
+                          5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          -5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          2.31,
+                          5.390000000000001
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "HL. △CBA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "BA CB",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "DE FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "ACB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DFE",
+                      "points": [
+                        [
+                          5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          -5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          2.31,
+                          5.390000000000001
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "SSS. △BCA ≅ △EFD. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC CA AB",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "EF FD DE",
+                      "vertices": "EFD"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "AAS. △ABC ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "FE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "SSS. △CAB ≅ △EFD. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CA AB BC",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "EF FD DE",
+                      "vertices": "EFD"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "BCA",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DEF",
+                      "points": [
+                        [
+                          5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          -5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          2.31,
+                          5.390000000000001
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "ASA. △ACB ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AC",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AC",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "ED",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "A",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CA CB",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "E",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DE DF",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "SAS. △BCA ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "B",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC BA",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FE FD",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "SSS. △BAC ≅ △DEF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BA AC CB",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DE EF FD",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "A",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BA BC",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DF DE",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "ASA. △CBA ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "CB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CB",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "FE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FE",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "SSS. △CAB ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CA AB BC",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FD DE EF",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "ACB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DFE",
+                      "points": [
+                        [
+                          5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          -5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          2.31,
+                          5.390000000000001
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "SSS. △BCA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC CA AB",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FD DE EF",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "SAS. △ACB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "A",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AC AB",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FE FD",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "B",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CB CA",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "D",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FD FE",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "ASA. △CBA ≅ △DFE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "CB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CB",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DF",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DF",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "SSS. △BAC ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BA AC CB",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED DF FE",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "B",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AB AC",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DF DE",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "HL. △ACB ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "A",
+                      "ticks": "CB AC",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "DE FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "SAS. △CAB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "C",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CA CB",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FE FD",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "C",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC BA",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "D",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED EF",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "ASA. △ABC ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AB",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "ED",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "HL. △CBA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "BA CB",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "DE FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Can you prove congruence from the marks alone? Explain.",
+              "HL. △CAB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "AB CA",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "ED FE",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Do the givens prove congruence? Cite a criterion or explain the gap.",
+              "No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "BAC",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "EDF",
+                      "points": [
+                        [
+                          5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          -5.390000000000001,
+                          -4.62
+                        ],
+                        [
+                          2.31,
+                          5.390000000000001
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Are these triangles congruent by the markings? Justify your answer.",
+              "ASA. △BAC ≅ △DFE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "BA",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BA",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DF",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DF",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
             ]
           ]
         ],
         "pass": [
           "applications"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-401.png",
+          "sheets": [
+            [
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "2a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 400,
@@ -84282,26 +93927,993 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-414.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Use the marks to prove congruence. Which side matches AC?",
+              "FE | △BAC ≅ △DFE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "BA",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BA",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DF",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DF",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "△BAC ≅ △DFE. BA = 3x+2 and DF = 23. Find x.",
+              "7 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1c–d",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "△BAC ≅ △DFE. ∠B = 73° and AC = 26. Find ∠D and FE.",
+              "73°, 26 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches BC?",
+              "EF | △ABC ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AB",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DE",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△ABC ≅ △DEF. AB = 3x+2 and DE = 41. Find x.",
+              "13 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. ∠A = 45° and BC = 22. Find ∠D and EF.",
+              "45°, 22 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches BA?",
+              "ED | △CBA ≅ △FED. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "C",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CB CA",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FE FD",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△CBA ≅ △FED. CB = 3x+2 and FE = 20. Find x.",
+              "6 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△CBA ≅ △FED. ∠C = 56° and BA = 64. Find ∠F and ED.",
+              "56°, 64 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches BA?",
+              "DE | △CBA ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "C",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CB CA",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FD FE",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△CBA ≅ △FDE. CB = 3x+2 and FD = 44. Find x.",
+              "14 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△CBA ≅ △FDE. ∠C = 82° and BA = 64. Find ∠F and DE.",
+              "82°, 64 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches BA?",
+              "EF | △CBA ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "CB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "CB",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DE",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△CBA ≅ △DEF. CB = 3x+2 and DE = 8. Find x.",
+              "2 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△CBA ≅ △DEF. ∠C = 68° and BA = 62. Find ∠D and EF.",
+              "68°, 62 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches CB?",
+              "DE | △ACB ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AC",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AC",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "FD",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△ACB ≅ △FDE. AC = 3x+2 and FD = 35. Find x.",
+              "11 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ACB ≅ △FDE. ∠A = 43° and CB = 19. Find ∠F and DE.",
+              "43°, 19 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches BC?",
+              "EF | △ABC ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "EF",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△ABC ≅ △DEF. AB = 3x+2 and DE = 23. Find x.",
+              "7 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. ∠A = 58° and BC = 22. Find ∠D and EF.",
+              "58°, 22 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches CB?",
+              "EF | △ACB ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AC",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AC",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DE",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△ACB ≅ △DEF. AC = 3x+2 and DE = 23. Find x.",
+              "7 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ACB ≅ △DEF. ∠A = 46° and CB = 25. Find ∠D and EF.",
+              "46°, 25 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches CA?",
+              "DF | △BCA ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "B",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "BC BA",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "E",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "ED EF",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△BCA ≅ △EDF. BC = 3x+2 and ED = 26. Find x.",
+              "8 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△BCA ≅ △EDF. ∠B = 52° and CA = 49. Find ∠E and DF.",
+              "52°, 49 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches CB?",
+              "EF | △ACB ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AC",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AC",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "DE",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "DE",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△ACB ≅ △DEF. AC = 3x+2 and DE = 20. Find x.",
+              "6 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ACB ≅ △DEF. ∠A = 73° and CB = 53. Find ∠D and EF.",
+              "73°, 53 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches BC?",
+              "DE | △ABC ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "AB",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AB",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "FD",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△ABC ≅ △FDE. AB = 3x+2 and FD = 47. Find x.",
+              "15 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △FDE. ∠A = 51° and BC = 24. Find ∠F and DE.",
+              "51°, 24 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use the marks to prove congruence. Which side matches BC?",
+              "ED | △ABC ≅ △FED. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "A",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "AB AC",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "F",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          3,
+                          7
+                        ]
+                      ],
+                      "right": "",
+                      "ticks": "FE FD",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "△ABC ≅ △FED. AB = 3x+2 and FE = 35. Find x.",
+              "11 | Equate the corresponding sides. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △FED. ∠A = 53° and BC = 53. Find ∠F and ED.",
+              "53°, 53 | Use the order in the congruence statement. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-414.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c–d",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 414,
@@ -84368,26 +94980,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-446.png",
         "sheets": [
           [
             [
-              "Write 1–3",
-              "Check the definition or explanation against the stated geometric relationships."
+              "In circle O, OA and OB are radii and ∠AOB = 80°. Find ∠OAB.",
+              "50° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 4–6",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A chord is 36 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "18 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 7–10",
-              "Check the definition or explanation against the stated geometric relationships."
+              "From P, tangents PA and PB have lengths x+18 and 54. Solve for x.",
+              "36 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 50°. Find ∠OAB.",
+              "65° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 38 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "19 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+19 and 57. Solve for x.",
+              "38 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 108°. Find ∠OAB.",
+              "36° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 22 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "11 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+11 and 33. Solve for x.",
+              "22 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 152°. Find ∠OAB.",
+              "14° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 18 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "9 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+9 and 27. Solve for x.",
+              "18 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 66°. Find ∠OAB.",
+              "57° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 44 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "22 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+22 and 66. Solve for x.",
+              "44 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 106°. Find ∠OAB.",
+              "37° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 6 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "3 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+3 and 9. Solve for x.",
+              "6 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 52°. Find ∠OAB.",
+              "64° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 22 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "11 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+11 and 33. Solve for x.",
+              "22 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 98°. Find ∠OAB.",
+              "41° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 24 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "12 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+12 and 36. Solve for x.",
+              "24 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 64°. Find ∠OAB.",
+              "58° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 24 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "12 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+12 and 36. Solve for x.",
+              "24 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 152°. Find ∠OAB.",
+              "14° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 32 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "16 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+16 and 48. Solve for x.",
+              "32 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 142°. Find ∠OAB.",
+              "19° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 12 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "6 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+6 and 18. Solve for x.",
+              "12 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, OA and OB are radii and ∠AOB = 76°. Find ∠OAB.",
+              "52° | The two base angles are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord is 22 cm long. A diameter crosses it at right angles. Find both pieces.",
+              "11 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "From P, tangents PA and PB have lengths x+11 and 33. Solve for x.",
+              "22 | Tangent lengths from the same point agree. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "quadrilaterals"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-446.png",
+          "sheets": [
+            [
+              [
+                "Write 1–3",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 4–6",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 7–10",
+                "Check the definition or explanation against the stated geometric relationships."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 446,
@@ -84424,26 +95247,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-470.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "ABCD is a parallelogram. ∠A = 49°. Find ∠B and ∠C.",
+              "131°, 49° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "ABCD is a rectangle and AC = 19. Find BD and justify.",
+              "19 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Practice 2a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A rhombus has diagonals 114 and 152. Find one side.",
+              "95 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 58°. Find ∠B and ∠C.",
+              "122°, 58° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 15. Find BD and justify.",
+              "15 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 90 and 120. Find one side.",
+              "75 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 37°. Find ∠B and ∠C.",
+              "143°, 37° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 25. Find BD and justify.",
+              "25 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 150 and 200. Find one side.",
+              "125 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 66°. Find ∠B and ∠C.",
+              "114°, 66° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 11. Find BD and justify.",
+              "11 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 66 and 88. Find one side.",
+              "55 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 59°. Find ∠B and ∠C.",
+              "121°, 59° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 8. Find BD and justify.",
+              "8 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 48 and 64. Find one side.",
+              "40 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 69°. Find ∠B and ∠C.",
+              "111°, 69° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 16. Find BD and justify.",
+              "16 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 96 and 128. Find one side.",
+              "80 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 26°. Find ∠B and ∠C.",
+              "154°, 26° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 7. Find BD and justify.",
+              "7 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 42 and 56. Find one side.",
+              "35 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 67°. Find ∠B and ∠C.",
+              "113°, 67° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 5. Find BD and justify.",
+              "5 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 30 and 40. Find one side.",
+              "25 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 78°. Find ∠B and ∠C.",
+              "102°, 78° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 9. Find BD and justify.",
+              "9 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 54 and 72. Find one side.",
+              "45 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 51°. Find ∠B and ∠C.",
+              "129°, 51° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 12. Find BD and justify.",
+              "12 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 72 and 96. Find one side.",
+              "60 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 65°. Find ∠B and ∠C.",
+              "115°, 65° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 20. Find BD and justify.",
+              "20 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 120 and 160. Find one side.",
+              "100 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "ABCD is a parallelogram. ∠A = 75°. Find ∠B and ∠C.",
+              "105°, 75° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "ABCD is a rectangle and AC = 15. Find BD and justify.",
+              "15 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A rhombus has diagonals 90 and 120. Find one side.",
+              "75 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "polygons"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-470.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "Practice 2a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 470,
@@ -84482,26 +95516,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-484.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "To inscribe a regular 5-gon, what central angle separates adjacent vertices?",
+              "72° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Construct a regular hexagon in a circle of radius 16 cm. Explain the compass setting.",
+              "16 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Inscribe a square in a circle of diameter 32. Describe the construction and find the side.",
+              "16√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 3-gon, what central angle separates adjacent vertices?",
+              "120° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 2 cm. Explain the compass setting.",
+              "2 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 4. Describe the construction and find the side.",
+              "2√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 5-gon, what central angle separates adjacent vertices?",
+              "72° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 5 cm. Explain the compass setting.",
+              "5 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 10. Describe the construction and find the side.",
+              "5√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 3-gon, what central angle separates adjacent vertices?",
+              "120° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 12 cm. Explain the compass setting.",
+              "12 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 24. Describe the construction and find the side.",
+              "12√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 6-gon, what central angle separates adjacent vertices?",
+              "60° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 23 cm. Explain the compass setting.",
+              "23 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 46. Describe the construction and find the side.",
+              "23√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 10-gon, what central angle separates adjacent vertices?",
+              "36° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 7 cm. Explain the compass setting.",
+              "7 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 14. Describe the construction and find the side.",
+              "7√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 15-gon, what central angle separates adjacent vertices?",
+              "24° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 18 cm. Explain the compass setting.",
+              "18 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 36. Describe the construction and find the side.",
+              "18√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 18-gon, what central angle separates adjacent vertices?",
+              "20° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 21 cm. Explain the compass setting.",
+              "21 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 42. Describe the construction and find the side.",
+              "21√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 8-gon, what central angle separates adjacent vertices?",
+              "45° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 8 cm. Explain the compass setting.",
+              "8 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 16. Describe the construction and find the side.",
+              "8√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 4-gon, what central angle separates adjacent vertices?",
+              "90° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 8 cm. Explain the compass setting.",
+              "8 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 16. Describe the construction and find the side.",
+              "8√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 3-gon, what central angle separates adjacent vertices?",
+              "120° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 15 cm. Explain the compass setting.",
+              "15 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 30. Describe the construction and find the side.",
+              "15√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "To inscribe a regular 9-gon, what central angle separates adjacent vertices?",
+              "40° | Divide a full turn equally. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Construct a regular hexagon in a circle of radius 17 cm. Explain the compass setting.",
+              "17 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Inscribe a square in a circle of diameter 34. Describe the construction and find the side.",
+              "17√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "triangles"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-484.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 484,
@@ -84538,26 +95783,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-502.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "In △ABC, ∠A = 44° and ∠B = 53°. Find the exterior angle at C.",
+              "97° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Can 12, 13, 25 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "An isosceles triangle has vertex angle 106°. State and justify both base angles.",
+              "37° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 29° and ∠B = 48°. Find the exterior angle at C.",
+              "77° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 14, 15, 29 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 96°. State and justify both base angles.",
+              "42° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 45° and ∠B = 35°. Find the exterior angle at C.",
+              "80° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 25, 26, 51 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 70°. State and justify both base angles.",
+              "55° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 31° and ∠B = 60°. Find the exterior angle at C.",
+              "91° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 10, 11, 21 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 120°. State and justify both base angles.",
+              "30° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 68° and ∠B = 60°. Find the exterior angle at C.",
+              "128° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 21, 22, 43 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 120°. State and justify both base angles.",
+              "30° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 46° and ∠B = 40°. Find the exterior angle at C.",
+              "86° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 23, 24, 47 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 80°. State and justify both base angles.",
+              "50° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 25° and ∠B = 48°. Find the exterior angle at C.",
+              "73° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 19, 20, 39 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 96°. State and justify both base angles.",
+              "42° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 74° and ∠B = 31°. Find the exterior angle at C.",
+              "105° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 12, 13, 25 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 62°. State and justify both base angles.",
+              "59° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 60° and ∠B = 64°. Find the exterior angle at C.",
+              "124° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 14, 15, 29 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 128°. State and justify both base angles.",
+              "26° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 46° and ∠B = 51°. Find the exterior angle at C.",
+              "97° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 3, 4, 7 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 102°. State and justify both base angles.",
+              "39° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 44° and ∠B = 51°. Find the exterior angle at C.",
+              "95° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 15, 16, 31 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 102°. State and justify both base angles.",
+              "39° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In △ABC, ∠A = 47° and ∠B = 56°. Find the exterior angle at C.",
+              "103° | Add remote interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Can 22, 23, 45 be triangle side lengths? Explain.",
+              "No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "An isosceles triangle has vertex angle 112°. State and justify both base angles.",
+              "34° each | Equal sides face equal angles. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "concurrency"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-502.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 502,
@@ -84594,26 +96050,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-522.png",
         "sheets": [
           [
             [
-              "Write 1–2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A median has length 60. How far is the centroid from the vertex?",
+              "40 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 3–4",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Perpendicular bisectors meet at P in △ABC. PA = 64. Name P and find PC.",
+              "Circumcenter, PC = 64 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Practice 1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Angle bisectors meet at I, 20 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 20 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 33. How far is the centroid from the vertex?",
+              "22 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 65. Name P and find PC.",
+              "Circumcenter, PC = 65 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 11 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 11 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 39. How far is the centroid from the vertex?",
+              "26 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 75. Name P and find PC.",
+              "Circumcenter, PC = 75 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 13 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 13 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 33. How far is the centroid from the vertex?",
+              "22 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 33. Name P and find PC.",
+              "Circumcenter, PC = 33 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 11 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 11 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 48. How far is the centroid from the vertex?",
+              "32 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 29. Name P and find PC.",
+              "Circumcenter, PC = 29 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 16 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 16 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 63. How far is the centroid from the vertex?",
+              "42 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 28. Name P and find PC.",
+              "Circumcenter, PC = 28 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 21 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 21 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 66. How far is the centroid from the vertex?",
+              "44 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 33. Name P and find PC.",
+              "Circumcenter, PC = 33 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 22 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 22 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 54. How far is the centroid from the vertex?",
+              "36 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 38. Name P and find PC.",
+              "Circumcenter, PC = 38 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 18 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 18 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 21. How far is the centroid from the vertex?",
+              "14 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 36. Name P and find PC.",
+              "Circumcenter, PC = 36 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 7 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 7 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 15. How far is the centroid from the vertex?",
+              "10 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 49. Name P and find PC.",
+              "Circumcenter, PC = 49 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 5 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 5 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 45. How far is the centroid from the vertex?",
+              "30 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 46. Name P and find PC.",
+              "Circumcenter, PC = 46 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 15 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 15 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A median has length 36. How far is the centroid from the vertex?",
+              "24 | Use the 2:1 division of the median. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Perpendicular bisectors meet at P in △ABC. PA = 29. Name P and find PC.",
+              "Circumcenter, PC = 29 | P is equidistant from all vertices. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Angle bisectors meet at I, 12 cm from line AB. Name I and find its distance to line BC.",
+              "Incenter, 12 cm | I is equidistant from the sides. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-522.png",
+          "sheets": [
+            [
+              [
+                "Write 1–2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3–4",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 522,
@@ -84674,26 +96341,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-560.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "M bisects AB. AM = 22. Give a two-column proof of the length of AB.",
+              "44 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "∠1 and ∠2 form a linear pair. ∠1 = 71°. Give a paragraph proof for ∠2.",
+              "109° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Practice 2",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "AB = CD, CD = EF and EF = 44. Draw a flow proof for AB.",
+              "44 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 19. Give a two-column proof of the length of AB.",
+              "38 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 65°. Give a paragraph proof for ∠2.",
+              "115° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 57. Draw a flow proof for AB.",
+              "57 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 18. Give a two-column proof of the length of AB.",
+              "36 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 61°. Give a paragraph proof for ∠2.",
+              "119° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 59. Draw a flow proof for AB.",
+              "59 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 26. Give a two-column proof of the length of AB.",
+              "52 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 39°. Give a paragraph proof for ∠2.",
+              "141° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 62. Draw a flow proof for AB.",
+              "62 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 12. Give a two-column proof of the length of AB.",
+              "24 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 63°. Give a paragraph proof for ∠2.",
+              "117° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 29. Draw a flow proof for AB.",
+              "29 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 3. Give a two-column proof of the length of AB.",
+              "6 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 60°. Give a paragraph proof for ∠2.",
+              "120° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 45. Draw a flow proof for AB.",
+              "45 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 2. Give a two-column proof of the length of AB.",
+              "4 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 38°. Give a paragraph proof for ∠2.",
+              "142° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 74. Draw a flow proof for AB.",
+              "74 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 22. Give a two-column proof of the length of AB.",
+              "44 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 66°. Give a paragraph proof for ∠2.",
+              "114° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 50. Draw a flow proof for AB.",
+              "50 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 24. Give a two-column proof of the length of AB.",
+              "48 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 69°. Give a paragraph proof for ∠2.",
+              "111° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 27. Draw a flow proof for AB.",
+              "27 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 24. Give a two-column proof of the length of AB.",
+              "48 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 57°. Give a paragraph proof for ∠2.",
+              "123° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 68. Draw a flow proof for AB.",
+              "68 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 3. Give a two-column proof of the length of AB.",
+              "6 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 62°. Give a paragraph proof for ∠2.",
+              "118° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 32. Draw a flow proof for AB.",
+              "32 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "M bisects AB. AM = 15. Give a two-column proof of the length of AB.",
+              "30 | Use AM = MB by bisection, then segment addition. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "∠1 and ∠2 form a linear pair. ∠1 = 62°. Give a paragraph proof for ∠2.",
+              "118° | Use the linear pair postulate, then subtraction. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = CD, CD = EF and EF = 59. Draw a flow proof for AB.",
+              "59 | Use transitivity and substitution. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "parallel"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-560.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "Practice 2",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 560,
@@ -84732,26 +96610,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-588.png",
         "sheets": [
           [
             [
-              "Write 1",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A transversal crosses parallel lines. One angle is 45°. Prove its corresponding angle measure.",
+              "45° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Same-side interior angles are 32° and 148°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 3–4",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Alternate interior angles on parallel lines are 2x+5 and 31 degrees. Find x.",
+              "13 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 86°. Prove its corresponding angle measure.",
+              "86° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 69° and 111°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 23 degrees. Find x.",
+              "9 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 65°. Prove its corresponding angle measure.",
+              "65° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 34° and 146°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 19 degrees. Find x.",
+              "7 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 80°. Prove its corresponding angle measure.",
+              "80° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 64° and 116°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 49 degrees. Find x.",
+              "22 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 66°. Prove its corresponding angle measure.",
+              "66° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 28° and 152°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 39 degrees. Find x.",
+              "17 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 52°. Prove its corresponding angle measure.",
+              "52° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 43° and 137°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 19 degrees. Find x.",
+              "7 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 80°. Prove its corresponding angle measure.",
+              "80° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 50° and 130°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 43 degrees. Find x.",
+              "19 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 53°. Prove its corresponding angle measure.",
+              "53° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 32° and 148°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 33 degrees. Find x.",
+              "14 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 46°. Prove its corresponding angle measure.",
+              "46° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 65° and 115°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 57 degrees. Find x.",
+              "26 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 51°. Prove its corresponding angle measure.",
+              "51° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 54° and 126°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 55 degrees. Find x.",
+              "25 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 46°. Prove its corresponding angle measure.",
+              "46° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 52° and 128°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 45 degrees. Find x.",
+              "20 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "A transversal crosses parallel lines. One angle is 82°. Prove its corresponding angle measure.",
+              "82° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Same-side interior angles are 62° and 118°. Are the lines parallel? Why?",
+              "Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Alternate interior angles on parallel lines are 2x+5 and 57 degrees. Find x.",
+              "26 | Equate alternate interior angles. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "polygons"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-588.png",
+          "sheets": [
+            [
+              [
+                "Write 1",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3–4",
+                "Check the definition or explanation against the stated geometric relationships."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 588,
@@ -84790,26 +96879,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-606.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Justify the interior angle sum of a convex 18-gon.",
+              "2880° | Triangulate from one vertex into 16 triangles. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Find each exterior angle of a regular 8-gon.",
+              "45° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1c–d",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A regular polygon has interior angles of 135°. How many sides?",
+              "8 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 15-gon.",
+              "2340° | Triangulate from one vertex into 13 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 5-gon.",
+              "72° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 108°. How many sides?",
+              "5 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 6-gon.",
+              "720° | Triangulate from one vertex into 4 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 18-gon.",
+              "20° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 160°. How many sides?",
+              "18 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 15-gon.",
+              "2340° | Triangulate from one vertex into 13 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 15-gon.",
+              "24° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 156°. How many sides?",
+              "15 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 9-gon.",
+              "1260° | Triangulate from one vertex into 7 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 12-gon.",
+              "30° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 150°. How many sides?",
+              "12 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 15-gon.",
+              "2340° | Triangulate from one vertex into 13 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 24-gon.",
+              "15° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 165°. How many sides?",
+              "24 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 25-gon.",
+              "4140° | Triangulate from one vertex into 23 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 10-gon.",
+              "36° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 144°. How many sides?",
+              "10 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 29-gon.",
+              "4860° | Triangulate from one vertex into 27 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 10-gon.",
+              "36° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 144°. How many sides?",
+              "10 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 22-gon.",
+              "3600° | Triangulate from one vertex into 20 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 15-gon.",
+              "24° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 156°. How many sides?",
+              "15 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 21-gon.",
+              "3420° | Triangulate from one vertex into 19 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 12-gon.",
+              "30° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 150°. How many sides?",
+              "12 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 26-gon.",
+              "4320° | Triangulate from one vertex into 24 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 8-gon.",
+              "45° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 135°. How many sides?",
+              "8 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Justify the interior angle sum of a convex 27-gon.",
+              "4500° | Triangulate from one vertex into 25 triangles. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Find each exterior angle of a regular 9-gon.",
+              "40° | Use the 360° exterior sum. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A regular polygon has interior angles of 140°. How many sides?",
+              "9 | Divide 360° by the exterior angle. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "bisectors"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-606.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c–d",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 606,
@@ -84848,26 +97148,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-630.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "PA = PB = 26. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "AB = AC in △ABC and ∠B = 63°. Find and justify ∠A.",
+              "54° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1c–d",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "P lies on the perpendicular bisector of AB. PA = 104, PB = 3x+26. Solve for x.",
+              "26 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 18. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 48°. Find and justify ∠A.",
+              "84° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 72, PB = 3x+18. Solve for x.",
+              "18 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 16. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 37°. Find and justify ∠A.",
+              "106° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 64, PB = 3x+16. Solve for x.",
+              "16 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 9. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 50°. Find and justify ∠A.",
+              "80° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 36, PB = 3x+9. Solve for x.",
+              "9 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 5. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 71°. Find and justify ∠A.",
+              "38° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 20, PB = 3x+5. Solve for x.",
+              "5 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 23. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 82°. Find and justify ∠A.",
+              "16° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 92, PB = 3x+23. Solve for x.",
+              "23 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 13. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 52°. Find and justify ∠A.",
+              "76° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 52, PB = 3x+13. Solve for x.",
+              "13 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 22. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 34°. Find and justify ∠A.",
+              "112° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 88, PB = 3x+22. Solve for x.",
+              "22 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 25. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 65°. Find and justify ∠A.",
+              "50° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 100, PB = 3x+25. Solve for x.",
+              "25 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 24. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 43°. Find and justify ∠A.",
+              "94° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 96, PB = 3x+24. Solve for x.",
+              "24 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 16. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 79°. Find and justify ∠A.",
+              "22° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 64, PB = 3x+16. Solve for x.",
+              "16 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "PA = PB = 23. Where must P lie relative to segment AB? Justify.",
+              "On the perpendicular bisector | Use the converse of the perpendicular bisector theorem. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "AB = AC in △ABC and ∠B = 44°. Find and justify ∠A.",
+              "92° | The base angles at B and C agree. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "P lies on the perpendicular bisector of AB. PA = 92, PB = 3x+23. Solve for x.",
+              "23 | Equidistance gives PA = PB. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "logic"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-630.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c–d",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 630,
@@ -84914,26 +97425,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-655.png",
         "sheets": [
           [
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Write the contrapositive: If an integer is divisible by 20, it is even.",
+              "An odd integer is not divisible by 20. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1b–c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Give the inverse of “a square of side 10 has area 100” for squares. Is it true?",
+              "If its side differs from 10, its area differs from 100. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1d–e",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Prove by contradiction that a triangle cannot have two angles of 100° each.",
+              "They sum to 200°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 44, it is even.",
+              "An odd integer is not divisible by 44. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 22 has area 484” for squares. Is it true?",
+              "If its side differs from 22, its area differs from 484. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 112° each.",
+              "They sum to 224°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 16, it is even.",
+              "An odd integer is not divisible by 16. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 8 has area 64” for squares. Is it true?",
+              "If its side differs from 8, its area differs from 64. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 98° each.",
+              "They sum to 196°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 12, it is even.",
+              "An odd integer is not divisible by 12. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 6 has area 36” for squares. Is it true?",
+              "If its side differs from 6, its area differs from 36. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 96° each.",
+              "They sum to 192°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 50, it is even.",
+              "An odd integer is not divisible by 50. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 25 has area 625” for squares. Is it true?",
+              "If its side differs from 25, its area differs from 625. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 115° each.",
+              "They sum to 230°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 40, it is even.",
+              "An odd integer is not divisible by 40. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 20 has area 400” for squares. Is it true?",
+              "If its side differs from 20, its area differs from 400. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 110° each.",
+              "They sum to 220°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 10, it is even.",
+              "An odd integer is not divisible by 10. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 5 has area 25” for squares. Is it true?",
+              "If its side differs from 5, its area differs from 25. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 95° each.",
+              "They sum to 190°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 36, it is even.",
+              "An odd integer is not divisible by 36. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 18 has area 324” for squares. Is it true?",
+              "If its side differs from 18, its area differs from 324. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 108° each.",
+              "They sum to 216°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 52, it is even.",
+              "An odd integer is not divisible by 52. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 26 has area 676” for squares. Is it true?",
+              "If its side differs from 26, its area differs from 676. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 116° each.",
+              "They sum to 232°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 32, it is even.",
+              "An odd integer is not divisible by 32. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 16 has area 256” for squares. Is it true?",
+              "If its side differs from 16, its area differs from 256. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 106° each.",
+              "They sum to 212°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 48, it is even.",
+              "An odd integer is not divisible by 48. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 24 has area 576” for squares. Is it true?",
+              "If its side differs from 24, its area differs from 576. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 114° each.",
+              "They sum to 228°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Write the contrapositive: If an integer is divisible by 46, it is even.",
+              "An odd integer is not divisible by 46. | Reverse and negate both clauses. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Give the inverse of “a square of side 23 has area 529” for squares. Is it true?",
+              "If its side differs from 23, its area differs from 529. True. | Side lengths are positive. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Prove by contradiction that a triangle cannot have two angles of 113° each.",
+              "They sum to 226°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "circles"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-655.png",
+          "sheets": [
+            [
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b–c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1d–e",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 654,
@@ -84980,26 +97702,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-690.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "An inscribed angle intercepts an arc of 68°. Find and justify its measure.",
+              "34° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1a–c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 34° and 42°. Find it.",
+              "38° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1d–f",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Two secants meet outside a circle, intercepting far and near arcs 214° and 42°. Find the angle.",
+              "86° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 160°. Find and justify its measure.",
+              "80° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 80° and 27°. Find it.",
+              "53.5° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 260° and 27°. Find the angle.",
+              "116.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 152°. Find and justify its measure.",
+              "76° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 76° and 59°. Find it.",
+              "67.5° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 256° and 59°. Find the angle.",
+              "98.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 120°. Find and justify its measure.",
+              "60° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 60° and 66°. Find it.",
+              "63° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 240° and 66°. Find the angle.",
+              "87° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 98°. Find and justify its measure.",
+              "49° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 49° and 37°. Find it.",
+              "43° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 229° and 37°. Find the angle.",
+              "96° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 100°. Find and justify its measure.",
+              "50° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 50° and 28°. Find it.",
+              "39° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 230° and 28°. Find the angle.",
+              "101° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 170°. Find and justify its measure.",
+              "85° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 85° and 61°. Find it.",
+              "73° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 265° and 61°. Find the angle.",
+              "102° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 70°. Find and justify its measure.",
+              "35° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 35° and 41°. Find it.",
+              "38° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 215° and 41°. Find the angle.",
+              "87° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 98°. Find and justify its measure.",
+              "49° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 49° and 62°. Find it.",
+              "55.5° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 229° and 62°. Find the angle.",
+              "83.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 124°. Find and justify its measure.",
+              "62° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 62° and 56°. Find it.",
+              "59° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 242° and 56°. Find the angle.",
+              "93° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 112°. Find and justify its measure.",
+              "56° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 56° and 55°. Find it.",
+              "55.5° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 236° and 55°. Find the angle.",
+              "90.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "An inscribed angle intercepts an arc of 144°. Find and justify its measure.",
+              "72° | Take half the intercepted arc. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Chords intersect inside a circle. An angle and its vertical angle intercept arcs 72° and 48°. Find it.",
+              "60° | Half the sum of the arcs. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "Two secants meet outside a circle, intercepting far and near arcs 252° and 48°. Find the angle.",
+              "102° | Half the difference of intercepted arcs. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-690.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1d–f",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 690,
@@ -85059,26 +97992,993 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-718.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Use HL to prove congruence. Which leg matches BC?",
+              "DE | △BAC ≅ △DFE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "B",
+                      "ticks": "AC BA",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "D",
+                      "ticks": "FE DF",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 38, find BM.",
+              "19 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "△ABC ≅ △DEF. AC = 44 and DF = 2x+6. Solve x.",
+              "19 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches AC?",
+              "FE | △ABC ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "A",
+                      "ticks": "BC AB",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "DE FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 14, find BM.",
+              "7 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 69 and DF = 2x+55. Solve x.",
+              "7 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches BC?",
+              "DF | △BAC ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "B",
+                      "ticks": "AC BA",
+                      "vertices": "BAC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "D",
+                      "ticks": "EF DE",
+                      "vertices": "DEF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 34, find BM.",
+              "17 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 20 and DF = 2x−14. Solve x.",
+              "17 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches BA?",
+              "FE | △BCA ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "B",
+                      "ticks": "CA BC",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "DE FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 28, find BM.",
+              "14 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 71 and DF = 2x+43. Solve x.",
+              "14 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches AB?",
+              "FD | △ACB ≅ △FED. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "A",
+                      "ticks": "CB AC",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "ED FE",
+                      "vertices": "FED"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 14, find BM.",
+              "7 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 64 and DF = 2x+50. Solve x.",
+              "7 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches CB?",
+              "EF | △CAB ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "AB CA",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "E",
+                      "ticks": "DF ED",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 32, find BM.",
+              "16 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 42 and DF = 2x+10. Solve x.",
+              "16 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches CA?",
+              "FE | △CBA ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "BA CB",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "DE FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 38, find BM.",
+              "19 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 63 and DF = 2x+25. Solve x.",
+              "19 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches CA?",
+              "EF | △CBA ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "BA CB",
+                      "vertices": "CBA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "E",
+                      "ticks": "DF ED",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 10, find BM.",
+              "5 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 39 and DF = 2x+29. Solve x.",
+              "5 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches AC?",
+              "DE | △ABC ≅ △DFE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "A",
+                      "ticks": "BC AB",
+                      "vertices": "ABC"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "D",
+                      "ticks": "FE DF",
+                      "vertices": "DFE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 24, find BM.",
+              "12 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 25 and DF = 2x+1. Solve x.",
+              "12 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches AB?",
+              "FE | △ACB ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "A",
+                      "ticks": "CB AC",
+                      "vertices": "ACB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "F",
+                      "ticks": "DE FD",
+                      "vertices": "FDE"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 18, find BM.",
+              "9 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 33 and DF = 2x+15. Solve x.",
+              "9 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches BA?",
+              "EF | △BCA ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "B",
+                      "ticks": "CA BC",
+                      "vertices": "BCA"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "E",
+                      "ticks": "DF ED",
+                      "vertices": "EDF"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 12, find BM.",
+              "6 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 35 and DF = 2x+23. Solve x.",
+              "6 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Use HL to prove congruence. Which leg matches CB?",
+              "ED | △CAB ≅ △EFD. Use corresponding parts. | Check the conclusion against the givens.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          7
+                        ]
+                      ],
+                      "right": "C",
+                      "ticks": "AB CA",
+                      "vertices": "CAB"
+                    }
+                  ]
+                },
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "triangle",
+                      "arcs": "",
+                      "points": [
+                        [
+                          7,
+                          -6
+                        ],
+                        [
+                          -7,
+                          -6
+                        ],
+                        [
+                          7,
+                          7
+                        ]
+                      ],
+                      "right": "E",
+                      "ticks": "FD EF",
+                      "vertices": "EFD"
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "AB = AC and M is midpoint of BC. Prove AM ⟂ BC. If BC = 18, find BM.",
+              "9 | SSS gives congruent adjacent angles on a line. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "△ABC ≅ △DEF. AC = 39 and DF = 2x+21. Solve x.",
+              "9 | Use corresponding parts. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "chords"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-718.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 718,
@@ -85117,26 +99017,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-738.png",
         "sheets": [
           [
             [
-              "Write 1–2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "In circle O, equal chords AB and CD have AB = 38. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 3–4",
-              "Check the definition or explanation against the stated geometric relationships."
+              "PA and PB are tangents to circle O. PA = 2. Prove PB has the same length.",
+              "2 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 5–6",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A chord of length 12 lies 8 from the center. Find the radius.",
+              "10 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 70. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 20. Prove PB has the same length.",
+              "20 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 120 lies 80 from the center. Find the radius.",
+              "100 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 54. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 16. Prove PB has the same length.",
+              "16 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 96 lies 64 from the center. Find the radius.",
+              "80 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 32. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 11. Prove PB has the same length.",
+              "11 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 66 lies 44 from the center. Find the radius.",
+              "55 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 46. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 9. Prove PB has the same length.",
+              "9 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 54 lies 36 from the center. Find the radius.",
+              "45 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 20. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 4. Prove PB has the same length.",
+              "4 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 24 lies 16 from the center. Find the radius.",
+              "20 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 60. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 6. Prove PB has the same length.",
+              "6 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 36 lies 24 from the center. Find the radius.",
+              "30 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 22. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 14. Prove PB has the same length.",
+              "14 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 84 lies 56 from the center. Find the radius.",
+              "70 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 57. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 16. Prove PB has the same length.",
+              "16 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 96 lies 64 from the center. Find the radius.",
+              "80 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 37. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 5. Prove PB has the same length.",
+              "5 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 30 lies 20 from the center. Find the radius.",
+              "25 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 31. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 12. Prove PB has the same length.",
+              "12 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 72 lies 48 from the center. Find the radius.",
+              "60 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "In circle O, equal chords AB and CD have AB = 42. Prove △AOB ≅ △COD.",
+              "SSS | Two radius pairs agree and the chords are equal. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "PA and PB are tangents to circle O. PA = 15. Prove PB has the same length.",
+              "15 | Right triangles OAP and OBP share OP and have equal radii. Use HL. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "A chord of length 90 lies 60 from the center. Find the radius.",
+              "75 | Bisect the chord with a perpendicular and use Pythagoras. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "quadrilaterals"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-738.png",
+          "sheets": [
+            [
+              [
+                "Write 1–2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3–4",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 5–6",
+                "Check the definition or explanation against the stated geometric relationships."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 738,
@@ -85183,26 +99294,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-772.png",
         "sheets": [
           [
             [
-              "Write 1–2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 48, find CD.",
+              "48 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Write 3",
-              "Check the definition or explanation against the stated geometric relationships."
+              "The diagonals of a rectangle meet at M. If AM = 16, find BD and justify.",
+              "32 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "In rhombus ABCD, ∠A = 96°. Find ∠BAC and justify.",
+              "48° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 54, find CD.",
+              "54 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 13, find BD and justify.",
+              "26 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 108°. Find ∠BAC and justify.",
+              "54° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 54, find CD.",
+              "54 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 16, find BD and justify.",
+              "32 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 108°. Find ∠BAC and justify.",
+              "54° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 61, find CD.",
+              "61 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 2, find BD and justify.",
+              "4 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 122°. Find ∠BAC and justify.",
+              "61° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 36, find CD.",
+              "36 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 14, find BD and justify.",
+              "28 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 72°. Find ∠BAC and justify.",
+              "36° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 47, find CD.",
+              "47 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 14, find BD and justify.",
+              "28 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 94°. Find ∠BAC and justify.",
+              "47° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 46, find CD.",
+              "46 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 11, find BD and justify.",
+              "22 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 92°. Find ∠BAC and justify.",
+              "46° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 69, find CD.",
+              "69 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 15, find BD and justify.",
+              "30 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 138°. Find ∠BAC and justify.",
+              "69° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 35, find CD.",
+              "35 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 20, find BD and justify.",
+              "40 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 70°. Find ∠BAC and justify.",
+              "35° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 24, find CD.",
+              "24 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 18, find BD and justify.",
+              "36 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 48°. Find ∠BAC and justify.",
+              "24° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 49, find CD.",
+              "49 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 17, find BD and justify.",
+              "34 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 98°. Find ∠BAC and justify.",
+              "49° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
+            ]
+          ],
+          [
+            [
+              "Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 35, find CD.",
+              "35 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "The diagonals of a rectangle meet at M. If AM = 19, find BD and justify.",
+              "38 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.",
+              []
+            ],
+            [
+              "In rhombus ABCD, ∠A = 70°. Find ∠BAC and justify.",
+              "35° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-772.png",
+          "sheets": [
+            [
+              [
+                "Write 1–2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 772,
@@ -85261,26 +99583,705 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-62.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Dilate triangle [[0, 0], [3, 0], [0, 7]] from origin by factor 8. Give image vertices.",
+              "[[0, 0], [24, 0], [0, 56]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    57,
+                    0,
+                    57
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A side of length 3 dilates to 24. Find scale factor.",
+              "8. | Divides image by preimage. | Uses corresponding sides.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A dilation has factor 8. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [2, 0], [0, 7]] from origin by factor 4. Give image vertices.",
+              "[[0, 0], [8, 0], [0, 28]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    29,
+                    0,
+                    29
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 2 dilates to 8. Find scale factor.",
+              "4. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 4. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [3, 0], [0, 4]] from origin by factor 2. Give image vertices.",
+              "[[0, 0], [6, 0], [0, 8]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          0,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    9,
+                    0,
+                    9
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 3 dilates to 6. Find scale factor.",
+              "2. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 2. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [2, 0], [0, 7]] from origin by factor 5. Give image vertices.",
+              "[[0, 0], [10, 0], [0, 35]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    36,
+                    0,
+                    36
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 2 dilates to 10. Find scale factor.",
+              "5. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 5. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [6, 0], [0, 7]] from origin by factor 5. Give image vertices.",
+              "[[0, 0], [30, 0], [0, 35]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          6,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    36,
+                    0,
+                    36
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 6 dilates to 30. Find scale factor.",
+              "5. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 5. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [6, 0], [0, 7]] from origin by factor 11. Give image vertices.",
+              "[[0, 0], [66, 0], [0, 77]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          6,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    78,
+                    0,
+                    78
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 6 dilates to 66. Find scale factor.",
+              "11. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 11. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [3, 0], [0, 4]] from origin by factor 11. Give image vertices.",
+              "[[0, 0], [33, 0], [0, 44]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          3,
+                          0
+                        ],
+                        [
+                          0,
+                          4
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    45,
+                    0,
+                    45
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 3 dilates to 33. Find scale factor.",
+              "11. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 11. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [4, 0], [0, 5]] from origin by factor 7. Give image vertices.",
+              "[[0, 0], [28, 0], [0, 35]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          4,
+                          0
+                        ],
+                        [
+                          0,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    36,
+                    0,
+                    36
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 4 dilates to 28. Find scale factor.",
+              "7. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 7. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [2, 0], [0, 5]] from origin by factor 5. Give image vertices.",
+              "[[0, 0], [10, 0], [0, 25]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          0,
+                          5
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    26,
+                    0,
+                    26
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 2 dilates to 10. Find scale factor.",
+              "5. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 5. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [2, 0], [0, 7]] from origin by factor 9. Give image vertices.",
+              "[[0, 0], [18, 0], [0, 63]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    64,
+                    0,
+                    64
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 2 dilates to 18. Find scale factor.",
+              "9. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 9. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [2, 0], [0, 3]] from origin by factor 11. Give image vertices.",
+              "[[0, 0], [22, 0], [0, 33]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          2,
+                          0
+                        ],
+                        [
+                          0,
+                          3
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    34,
+                    0,
+                    34
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 2 dilates to 22. Find scale factor.",
+              "11. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 11. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
+            ]
+          ],
+          [
+            [
+              "Dilate triangle [[0, 0], [5, 0], [0, 7]] from origin by factor 9. Give image vertices.",
+              "[[0, 0], [45, 0], [0, 63]] | Scales coordinates from center. | Keeps rays from origin.",
+              [
+                {
+                  "bounds": [
+                    -10,
+                    10,
+                    -10,
+                    10
+                  ],
+                  "plots": [
+                    {
+                      "kind": "polygon",
+                      "points": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          5,
+                          0
+                        ],
+                        [
+                          0,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "label": "preimage"
+                },
+                {
+                  "bounds": [
+                    0,
+                    64,
+                    0,
+                    64
+                  ],
+                  "plots": [],
+                  "label": "image grid"
+                }
+              ]
+            ],
+            [
+              "A side of length 5 dilates to 45. Find scale factor.",
+              "9. | Divides image by preimage. | Uses corresponding sides.",
+              []
+            ],
+            [
+              "A dilation has factor 9. What happens to angle measures?",
+              "They stay equal. | Uses similarity property. | Does not scale angles.",
+              []
             ]
           ]
         ],
         "pass": [
           "criteria"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-62.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 62,
@@ -85327,26 +100328,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-80.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Triangles have angles 30°, 50° and 30°, 50°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Corresponding sides are (3,7) and (24,56); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 90°, 35° and 90°, 35°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (2,7) and (8,28); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 35°, 55° and 35°, 55°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (3,4) and (6,8); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 70°, 40° and 70°, 40°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (2,7) and (10,35); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 35°, 85° and 35°, 85°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (6,7) and (30,35); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 85°, 55° and 85°, 55°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (6,7) and (66,77); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 65°, 90° and 65°, 90°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (3,4) and (33,44); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 60°, 80° and 60°, 80°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (4,5) and (28,35); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 60°, 40° and 60°, 40°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (2,5) and (10,25); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 55°, 50° and 55°, 50°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (2,7) and (18,63); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 60°, 65° and 60°, 65°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (2,3) and (22,33); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have angles 90°, 65° and 90°, 65°. Are they similar?",
+              "Yes by AA. | Matches two angle pairs. | Uses AA criterion.",
+              []
+            ],
+            [
+              "Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?",
+              "SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.",
+              []
+            ],
+            [
+              "Corresponding sides are (5,7) and (45,63); included angles match. Similar?",
+              "Yes by SAS. | Checks two side ratios. | Uses included angle.",
+              []
             ]
           ]
         ],
         "pass": [
           "proportions"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-80.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 80,
@@ -85387,26 +100599,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-114.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A line parallel to one side cuts triangle sides in lengths 3,7 and 24,56. State ratio relation.",
+              "3/24=7/56=1/8. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "In a triangle, a parallel segment divides one side into 3 and 7. The corresponding side is 24 and x. Find x.",
+              "x=56. | Sets segment ratios equal. | Solves proportion.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 2,7 and 8,28. State ratio relation.",
+              "2/8=7/28=1/4. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 2 and 7. The corresponding side is 8 and x. Find x.",
+              "x=28. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 3,4 and 6,8. State ratio relation.",
+              "3/6=4/8=1/2. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 3 and 4. The corresponding side is 6 and x. Find x.",
+              "x=8. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 2,7 and 10,35. State ratio relation.",
+              "2/10=7/35=1/5. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 2 and 7. The corresponding side is 10 and x. Find x.",
+              "x=35. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 6,7 and 30,35. State ratio relation.",
+              "6/30=7/35=1/5. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 6 and 7. The corresponding side is 30 and x. Find x.",
+              "x=35. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 6,7 and 66,77. State ratio relation.",
+              "6/66=7/77=1/11. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 6 and 7. The corresponding side is 66 and x. Find x.",
+              "x=77. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 3,4 and 33,44. State ratio relation.",
+              "3/33=4/44=1/11. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 3 and 4. The corresponding side is 33 and x. Find x.",
+              "x=44. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 4,5 and 28,35. State ratio relation.",
+              "4/28=5/35=1/7. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 4 and 5. The corresponding side is 28 and x. Find x.",
+              "x=35. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 2,5 and 10,25. State ratio relation.",
+              "2/10=5/25=1/5. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 2 and 5. The corresponding side is 10 and x. Find x.",
+              "x=25. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 2,7 and 18,63. State ratio relation.",
+              "2/18=7/63=1/9. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 2 and 7. The corresponding side is 18 and x. Find x.",
+              "x=63. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 2,3 and 22,33. State ratio relation.",
+              "2/22=3/33=1/11. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 2 and 3. The corresponding side is 22 and x. Find x.",
+              "x=33. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
+            ]
+          ],
+          [
+            [
+              "A line parallel to one side cuts triangle sides in lengths 5,7 and 45,63. State ratio relation.",
+              "5/45=7/63=1/9. | Pairs corresponding segments. | Uses parallel-line proportionality.",
+              []
+            ],
+            [
+              "In a triangle, a parallel segment divides one side into 5 and 7. The corresponding side is 45 and x. Find x.",
+              "x=63. | Sets segment ratios equal. | Solves proportion.",
+              []
+            ],
+            [
+              "If two sides are divided proportionally by a segment, what is its relation to the third side?",
+              "It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.",
+              []
             ]
           ]
         ],
         "pass": [
           "means"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-114.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 114,
@@ -85451,26 +100874,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-130.png",
         "sheets": [
           [
             [
-              "Write 1–2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Triangles have two equal corresponding angles, 15° and 35°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
             ],
             [
-              "Write 3–4",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Corresponding sides are 3,7 and 24,56. Find common ratio.",
+              "8. | Divides corresponding sides. | Confirms equal ratios.",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "If two similar triangles have scale 8, how do their perimeters compare?",
+              "Image perimeter is 8 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 10° and 35°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 2,7 and 8,28. Find common ratio.",
+              "4. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 4, how do their perimeters compare?",
+              "Image perimeter is 4 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 15° and 20°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 3,4 and 6,8. Find common ratio.",
+              "2. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 2, how do their perimeters compare?",
+              "Image perimeter is 2 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 10° and 35°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 2,7 and 10,35. Find common ratio.",
+              "5. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 5, how do their perimeters compare?",
+              "Image perimeter is 5 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 30° and 35°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 6,7 and 30,35. Find common ratio.",
+              "5. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 5, how do their perimeters compare?",
+              "Image perimeter is 5 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 30° and 35°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 6,7 and 66,77. Find common ratio.",
+              "11. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 11, how do their perimeters compare?",
+              "Image perimeter is 11 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 15° and 20°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 3,4 and 33,44. Find common ratio.",
+              "11. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 11, how do their perimeters compare?",
+              "Image perimeter is 11 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 20° and 25°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 4,5 and 28,35. Find common ratio.",
+              "7. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 7, how do their perimeters compare?",
+              "Image perimeter is 7 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 10° and 25°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 2,5 and 10,25. Find common ratio.",
+              "5. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 5, how do their perimeters compare?",
+              "Image perimeter is 5 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 10° and 35°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 2,7 and 18,63. Find common ratio.",
+              "9. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 9, how do their perimeters compare?",
+              "Image perimeter is 9 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 10° and 15°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 2,3 and 22,33. Find common ratio.",
+              "11. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 11, how do their perimeters compare?",
+              "Image perimeter is 11 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
+            ]
+          ],
+          [
+            [
+              "Triangles have two equal corresponding angles, 25° and 35°. What criterion proves similarity?",
+              "AA. | Matches two angles. | Names AA.",
+              []
+            ],
+            [
+              "Corresponding sides are 5,7 and 45,63. Find common ratio.",
+              "9. | Divides corresponding sides. | Confirms equal ratios.",
+              []
+            ],
+            [
+              "If two similar triangles have scale 9, how do their perimeters compare?",
+              "Image perimeter is 9 times preimage perimeter. | Uses linear scale. | Applies to perimeter.",
+              []
             ]
           ]
         ],
         "pass": [
           "indirect"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-130.png",
+          "sheets": [
+            [
+              [
+                "Write 1–2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3–4",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 130,
@@ -85507,26 +101141,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-148.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A 3 m pole casts a 7 m shadow. A tree casts 56 m. Find tree height.",
+              "24 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
             ],
             [
-              "1 diagram",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A 1.5 m person casts a 7 m shadow. A building shadow is 56 m. Find building height.",
+              "12 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
             ],
             [
-              "1 tree height",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Eyes 1.5 m high see a wall top in a ground mirror 3 m away. Mirror to wall: 56 m. Find height.",
+              "28 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 2 m pole casts a 7 m shadow. A tree casts 28 m. Find tree height.",
+              "8 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 7 m shadow. A building shadow is 28 m. Find building height.",
+              "6 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 28 m. Find height.",
+              "21 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 3 m pole casts a 4 m shadow. A tree casts 8 m. Find tree height.",
+              "6 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 4 m shadow. A building shadow is 8 m. Find building height.",
+              "3 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 3 m away. Mirror to wall: 8 m. Find height.",
+              "4 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 2 m pole casts a 7 m shadow. A tree casts 35 m. Find tree height.",
+              "10 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 7 m shadow. A building shadow is 35 m. Find building height.",
+              "7.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 35 m. Find height.",
+              "105/4 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 6 m pole casts a 7 m shadow. A tree casts 35 m. Find tree height.",
+              "30 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 7 m shadow. A building shadow is 35 m. Find building height.",
+              "7.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 6 m away. Mirror to wall: 35 m. Find height.",
+              "35/4 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 6 m pole casts a 7 m shadow. A tree casts 77 m. Find tree height.",
+              "66 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 7 m shadow. A building shadow is 77 m. Find building height.",
+              "16.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 6 m away. Mirror to wall: 77 m. Find height.",
+              "77/4 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 3 m pole casts a 4 m shadow. A tree casts 44 m. Find tree height.",
+              "33 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 4 m shadow. A building shadow is 44 m. Find building height.",
+              "16.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 3 m away. Mirror to wall: 44 m. Find height.",
+              "22 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 4 m pole casts a 5 m shadow. A tree casts 35 m. Find tree height.",
+              "28 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 5 m shadow. A building shadow is 35 m. Find building height.",
+              "10.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 4 m away. Mirror to wall: 35 m. Find height.",
+              "105/8 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 2 m pole casts a 5 m shadow. A tree casts 25 m. Find tree height.",
+              "10 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 5 m shadow. A building shadow is 25 m. Find building height.",
+              "7.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 25 m. Find height.",
+              "75/4 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 2 m pole casts a 7 m shadow. A tree casts 63 m. Find tree height.",
+              "18 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 7 m shadow. A building shadow is 63 m. Find building height.",
+              "13.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 63 m. Find height.",
+              "189/4 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 2 m pole casts a 3 m shadow. A tree casts 33 m. Find tree height.",
+              "22 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 3 m shadow. A building shadow is 33 m. Find building height.",
+              "16.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 33 m. Find height.",
+              "99/4 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
+            ]
+          ],
+          [
+            [
+              "A 5 m pole casts a 7 m shadow. A tree casts 63 m. Find tree height.",
+              "45 m. | Uses similar triangles. | Matches height/shadow ratio.",
+              []
+            ],
+            [
+              "A 1.5 m person casts a 7 m shadow. A building shadow is 63 m. Find building height.",
+              "13.5 m. | Uses same sun angle. | Scales corresponding sides.",
+              []
+            ],
+            [
+              "Eyes 1.5 m high see a wall top in a ground mirror 5 m away. Mirror to wall: 63 m. Find height.",
+              "189/10 m. | Sets similar-triangle ratio. | Solves for height.",
+              []
             ]
           ]
         ],
         "pass": [
           "partition"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-148.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1 diagram",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1 tree height",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 148,
@@ -85555,26 +101400,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-166.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Point P divides A=(-5,-1) to B=(4,3) in ratio 1:8. Find P.",
+              "((-36)/9,(-5)/9). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
             ],
             [
-              "1a describe locations",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A segment of length 10 is divided in ratio 3:7. Find the two parts.",
+              "3 and 7 units. | Uses ratio parts. | Checks sum.",
+              []
             ],
             [
-              "1a plot A and B",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Divide the segment from 0 to 27 internally in ratio 1:8. Find point coordinate.",
+              "3. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(-4,-1) to B=(-4,3) in ratio 1:4. Find P.",
+              "((-20)/5,(-1)/5). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 9 is divided in ratio 2:7. Find the two parts.",
+              "2 and 7 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 10 internally in ratio 1:4. Find point coordinate.",
+              "2. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(-4,1) to B=(-3,-1) in ratio 1:2. Find P.",
+              "((-11)/3,(1)/3). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 7 is divided in ratio 3:4. Find the two parts.",
+              "3 and 4 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 9 internally in ratio 1:2. Find point coordinate.",
+              "3. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(4,-3) to B=(1,5) in ratio 1:5. Find P.",
+              "((21)/6,(-10)/6). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 9 is divided in ratio 2:7. Find the two parts.",
+              "2 and 7 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 12 internally in ratio 1:5. Find point coordinate.",
+              "2. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(-4,2) to B=(3,-3) in ratio 1:5. Find P.",
+              "((-17)/6,(7)/6). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 13 is divided in ratio 6:7. Find the two parts.",
+              "6 and 7 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 36 internally in ratio 1:5. Find point coordinate.",
+              "6. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(1,4) to B=(-5,3) in ratio 1:11. Find P.",
+              "((6)/12,(47)/12). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 13 is divided in ratio 6:7. Find the two parts.",
+              "6 and 7 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 72 internally in ratio 1:11. Find point coordinate.",
+              "6. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(3,-1) to B=(-5,-5) in ratio 1:11. Find P.",
+              "((28)/12,(-16)/12). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 7 is divided in ratio 3:4. Find the two parts.",
+              "3 and 4 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 36 internally in ratio 1:11. Find point coordinate.",
+              "3. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(2,-5) to B=(-4,4) in ratio 1:7. Find P.",
+              "((10)/8,(-31)/8). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 9 is divided in ratio 4:5. Find the two parts.",
+              "4 and 5 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 32 internally in ratio 1:7. Find point coordinate.",
+              "4. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(2,-3) to B=(-2,-5) in ratio 1:5. Find P.",
+              "((8)/6,(-20)/6). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 7 is divided in ratio 2:5. Find the two parts.",
+              "2 and 5 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 12 internally in ratio 1:5. Find point coordinate.",
+              "2. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(1,-1) to B=(-3,-3) in ratio 1:9. Find P.",
+              "((6)/10,(-12)/10). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 9 is divided in ratio 2:7. Find the two parts.",
+              "2 and 7 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 20 internally in ratio 1:9. Find point coordinate.",
+              "2. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(2,3) to B=(5,-5) in ratio 1:11. Find P.",
+              "((27)/12,(28)/12). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 5 is divided in ratio 2:3. Find the two parts.",
+              "2 and 3 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 24 internally in ratio 1:11. Find point coordinate.",
+              "2. | Uses section ratio. | Checks relative distances.",
+              []
+            ]
+          ],
+          [
+            [
+              "Point P divides A=(3,3) to B=(4,5) in ratio 1:9. Find P.",
+              "((31)/10,(32)/10). | Weights endpoints oppositely. | Uses internal section formula.",
+              []
+            ],
+            [
+              "A segment of length 12 is divided in ratio 5:7. Find the two parts.",
+              "5 and 7 units. | Uses ratio parts. | Checks sum.",
+              []
+            ],
+            [
+              "Divide the segment from 0 to 50 internally in ratio 1:9. Find point coordinate.",
+              "5. | Uses section ratio. | Checks relative distances.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-166.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a describe locations",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1a plot A and B",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 166,
@@ -85642,26 +101698,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-196.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A right triangle has opposite=20, adjacent=21, hypotenuse=29. Find sin θ.",
+              "20/29. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For opposite 20, adjacent 21, write tan θ.",
+              "20/21. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For adjacent 21 and hypotenuse 29, write cos θ.",
+              "21/29. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=8, adjacent=15, hypotenuse=17. Find sin θ.",
+              "8/17. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 8, adjacent 15, write tan θ.",
+              "8/15. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 15 and hypotenuse 17, write cos θ.",
+              "15/17. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=3, adjacent=4, hypotenuse=5. Find sin θ.",
+              "3/5. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 3, adjacent 4, write tan θ.",
+              "3/4. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 4 and hypotenuse 5, write cos θ.",
+              "4/5. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=7, adjacent=24, hypotenuse=25. Find sin θ.",
+              "7/25. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 7, adjacent 24, write tan θ.",
+              "7/24. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 24 and hypotenuse 25, write cos θ.",
+              "24/25. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=10, adjacent=24, hypotenuse=26. Find sin θ.",
+              "10/26. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 10, adjacent 24, write tan θ.",
+              "10/24. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 24 and hypotenuse 26, write cos θ.",
+              "24/26. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=12, adjacent=16, hypotenuse=20. Find sin θ.",
+              "12/20. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 12, adjacent 16, write tan θ.",
+              "12/16. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 16 and hypotenuse 20, write cos θ.",
+              "16/20. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=12, adjacent=35, hypotenuse=37. Find sin θ.",
+              "12/37. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 12, adjacent 35, write tan θ.",
+              "12/35. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 35 and hypotenuse 37, write cos θ.",
+              "35/37. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=9, adjacent=12, hypotenuse=15. Find sin θ.",
+              "9/15. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 9, adjacent 12, write tan θ.",
+              "9/12. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 12 and hypotenuse 15, write cos θ.",
+              "12/15. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=5, adjacent=12, hypotenuse=13. Find sin θ.",
+              "5/13. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 5, adjacent 12, write tan θ.",
+              "5/12. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 12 and hypotenuse 13, write cos θ.",
+              "12/13. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=15, adjacent=20, hypotenuse=25. Find sin θ.",
+              "15/25. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 15, adjacent 20, write tan θ.",
+              "15/20. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 20 and hypotenuse 25, write cos θ.",
+              "20/25. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=6, adjacent=8, hypotenuse=10. Find sin θ.",
+              "6/10. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 6, adjacent 8, write tan θ.",
+              "6/8. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 8 and hypotenuse 10, write cos θ.",
+              "8/10. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
+            ]
+          ],
+          [
+            [
+              "A right triangle has opposite=9, adjacent=40, hypotenuse=41. Find sin θ.",
+              "9/41. | Uses opposite/hypotenuse. | Labels ratio correctly.",
+              []
+            ],
+            [
+              "For opposite 9, adjacent 40, write tan θ.",
+              "9/40. | Uses opposite/adjacent. | Keeps reference angle.",
+              []
+            ],
+            [
+              "For adjacent 40 and hypotenuse 41, write cos θ.",
+              "40/41. | Uses adjacent/hypotenuse. | Names cosine.",
+              []
             ]
           ]
         ],
         "pass": [
           "tangent"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-196.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 196,
@@ -85700,26 +101967,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-214.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "If opposite=20 and adjacent=21, give tan θ and θ to nearest degree.",
+              "tanθ=20/21; θ≈44°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A right triangle has tan θ=20/21. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
             ],
             [
-              "1c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=8 and adjacent=15, give tan θ and θ to nearest degree.",
+              "tanθ=8/15; θ≈28°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=8/15. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=3 and adjacent=4, give tan θ and θ to nearest degree.",
+              "tanθ=3/4; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=3/4. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=7 and adjacent=24, give tan θ and θ to nearest degree.",
+              "tanθ=7/24; θ≈16°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=7/24. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=10 and adjacent=24, give tan θ and θ to nearest degree.",
+              "tanθ=10/24; θ≈23°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=10/24. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=12 and adjacent=16, give tan θ and θ to nearest degree.",
+              "tanθ=12/16; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=12/16. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=12 and adjacent=35, give tan θ and θ to nearest degree.",
+              "tanθ=12/35; θ≈19°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=12/35. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=9 and adjacent=12, give tan θ and θ to nearest degree.",
+              "tanθ=9/12; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=9/12. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=5 and adjacent=12, give tan θ and θ to nearest degree.",
+              "tanθ=5/12; θ≈23°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=5/12. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=15 and adjacent=20, give tan θ and θ to nearest degree.",
+              "tanθ=15/20; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=15/20. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=6 and adjacent=8, give tan θ and θ to nearest degree.",
+              "tanθ=6/8; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=6/8. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
+            ]
+          ],
+          [
+            [
+              "If opposite=9 and adjacent=40, give tan θ and θ to nearest degree.",
+              "tanθ=9/40; θ≈13°. | Uses opposite/adjacent. | Uses inverse tangent.",
+              []
+            ],
+            [
+              "A right triangle has tan θ=9/40. What ratio is this?",
+              "Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.",
+              []
+            ],
+            [
+              "If tan θ=1, find acute θ.",
+              "45°. | Uses inverse tangent. | Chooses acute angle.",
+              []
             ]
           ]
         ],
         "pass": [
           "sine"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-214.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 214,
@@ -85766,26 +102244,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-242.png",
         "sheets": [
           [
             [
-              "Write 1",
-              "Check the definition or explanation against the stated geometric relationships."
+              "For opposite 20, adjacent 21, hypotenuse 29, find sin θ and cos θ.",
+              "sinθ=20/29; cosθ=21/29. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
             ],
             [
-              "Write 2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A right triangle has hypotenuse 29 and sin θ=20/29. Find the opposite side.",
+              "20. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
             ],
             [
-              "Practice 1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "In a right triangle, sin θ is 20/29. Give cos of complementary angle.",
+              "20/29. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 8, adjacent 15, hypotenuse 17, find sin θ and cos θ.",
+              "sinθ=8/17; cosθ=15/17. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 17 and sin θ=8/17. Find the opposite side.",
+              "8. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 8/17. Give cos of complementary angle.",
+              "8/17. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 3, adjacent 4, hypotenuse 5, find sin θ and cos θ.",
+              "sinθ=3/5; cosθ=4/5. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 5 and sin θ=3/5. Find the opposite side.",
+              "3. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 3/5. Give cos of complementary angle.",
+              "3/5. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 7, adjacent 24, hypotenuse 25, find sin θ and cos θ.",
+              "sinθ=7/25; cosθ=24/25. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 25 and sin θ=7/25. Find the opposite side.",
+              "7. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 7/25. Give cos of complementary angle.",
+              "7/25. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 10, adjacent 24, hypotenuse 26, find sin θ and cos θ.",
+              "sinθ=10/26; cosθ=24/26. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 26 and sin θ=10/26. Find the opposite side.",
+              "10. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 10/26. Give cos of complementary angle.",
+              "10/26. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 12, adjacent 16, hypotenuse 20, find sin θ and cos θ.",
+              "sinθ=12/20; cosθ=16/20. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 20 and sin θ=12/20. Find the opposite side.",
+              "12. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 12/20. Give cos of complementary angle.",
+              "12/20. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 12, adjacent 35, hypotenuse 37, find sin θ and cos θ.",
+              "sinθ=12/37; cosθ=35/37. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 37 and sin θ=12/37. Find the opposite side.",
+              "12. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 12/37. Give cos of complementary angle.",
+              "12/37. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 9, adjacent 12, hypotenuse 15, find sin θ and cos θ.",
+              "sinθ=9/15; cosθ=12/15. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 15 and sin θ=9/15. Find the opposite side.",
+              "9. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 9/15. Give cos of complementary angle.",
+              "9/15. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 5, adjacent 12, hypotenuse 13, find sin θ and cos θ.",
+              "sinθ=5/13; cosθ=12/13. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 13 and sin θ=5/13. Find the opposite side.",
+              "5. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 5/13. Give cos of complementary angle.",
+              "5/13. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 15, adjacent 20, hypotenuse 25, find sin θ and cos θ.",
+              "sinθ=15/25; cosθ=20/25. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 25 and sin θ=15/25. Find the opposite side.",
+              "15. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 15/25. Give cos of complementary angle.",
+              "15/25. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 6, adjacent 8, hypotenuse 10, find sin θ and cos θ.",
+              "sinθ=6/10; cosθ=8/10. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 10 and sin θ=6/10. Find the opposite side.",
+              "6. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 6/10. Give cos of complementary angle.",
+              "6/10. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
+            ]
+          ],
+          [
+            [
+              "For opposite 9, adjacent 40, hypotenuse 41, find sin θ and cos θ.",
+              "sinθ=9/41; cosθ=40/41. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.",
+              []
+            ],
+            [
+              "A right triangle has hypotenuse 41 and sin θ=9/41. Find the opposite side.",
+              "9. | Uses opposite/hypotenuse. | Solves for opposite side.",
+              []
+            ],
+            [
+              "In a right triangle, sin θ is 9/41. Give cos of complementary angle.",
+              "9/41. | Uses cofunction relationship. | Keeps ratio equal.",
+              []
             ]
           ]
         ],
         "pass": [
           "complements"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-242.png",
+          "sheets": [
+            [
+              [
+                "Write 1",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 242,
@@ -85832,26 +102521,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-264.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "If acute angles A and B are complementary and A=45°, find B.",
+              "45°. | Uses A+B=90°. | Subtracts from 90.",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For complementary θ and 45°, what is sin θ equal to?",
+              "cos(45°). | Uses cofunction identity. | Matches complementary angle.",
+              []
             ],
             [
-              "2a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "If cos θ=sin(45°) for acute θ, find θ.",
+              "45°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=60°, find B.",
+              "30°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 30°, what is sin θ equal to?",
+              "cos(30°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(60°) for acute θ, find θ.",
+              "30°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=20°, find B.",
+              "70°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 70°, what is sin θ equal to?",
+              "cos(70°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(20°) for acute θ, find θ.",
+              "70°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=35°, find B.",
+              "55°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 55°, what is sin θ equal to?",
+              "cos(55°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(35°) for acute θ, find θ.",
+              "55°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=25°, find B.",
+              "65°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 65°, what is sin θ equal to?",
+              "cos(65°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(25°) for acute θ, find θ.",
+              "65°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=40°, find B.",
+              "50°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 50°, what is sin θ equal to?",
+              "cos(50°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(40°) for acute θ, find θ.",
+              "50°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=15°, find B.",
+              "75°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 75°, what is sin θ equal to?",
+              "cos(75°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(15°) for acute θ, find θ.",
+              "75°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=55°, find B.",
+              "35°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 35°, what is sin θ equal to?",
+              "cos(35°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(55°) for acute θ, find θ.",
+              "35°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=50°, find B.",
+              "40°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 40°, what is sin θ equal to?",
+              "cos(40°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(50°) for acute θ, find θ.",
+              "40°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=65°, find B.",
+              "25°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 25°, what is sin θ equal to?",
+              "cos(25°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(65°) for acute θ, find θ.",
+              "25°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=30°, find B.",
+              "60°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 60°, what is sin θ equal to?",
+              "cos(60°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(30°) for acute θ, find θ.",
+              "60°. | Uses cofunction identity. | Chooses acute complement.",
+              []
+            ]
+          ],
+          [
+            [
+              "If acute angles A and B are complementary and A=70°, find B.",
+              "20°. | Uses A+B=90°. | Subtracts from 90.",
+              []
+            ],
+            [
+              "For complementary θ and 20°, what is sin θ equal to?",
+              "cos(20°). | Uses cofunction identity. | Matches complementary angle.",
+              []
+            ],
+            [
+              "If cos θ=sin(70°) for acute θ, find θ.",
+              "20°. | Uses cofunction identity. | Chooses acute complement.",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-264.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "2a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 264,
@@ -85919,26 +102819,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-294.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Intersecting chords have segments 3,7 and 7,x. Find x.",
+              "3 | multiply segments on each chord | set the products equal",
+              []
             ],
             [
-              "1 chord equation",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.",
+              "6 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
             ],
             [
-              "1 length and explanation",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "From P two secants have (external, internal) lengths (7,2) and (5,x). Find x.",
+              "38/5 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 5,3 and 5,x. Find x.",
+              "3 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.",
+              "4 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (4,7) and (2,x). Find x.",
+              "20 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 8,9 and 12,x. Find x.",
+              "6 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.",
+              "6 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (7,5) and (2,x). Find x.",
+              "40 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 6,2 and 10,x. Find x.",
+              "6/5 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.",
+              "6 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (7,6) and (5,x). Find x.",
+              "66/5 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 11,2 and 6,x. Find x.",
+              "11/3 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 9 and inside 7. Find tangent length.",
+              "12 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (4,7) and (4,x). Find x.",
+              "7 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 5,3 and 9,x. Find x.",
+              "5/3 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.",
+              "6 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (5,5) and (4,x). Find x.",
+              "17/2 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 3,4 and 9,x. Find x.",
+              "4/3 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 3 and inside 9. Find tangent length.",
+              "6 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (3,3) and (3,x). Find x.",
+              "3 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 2,2 and 12,x. Find x.",
+              "1/3 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.",
+              "4 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (6,8) and (3,x). Find x.",
+              "25 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 12,5 and 2,x. Find x.",
+              "30 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.",
+              "4 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (7,5) and (2,x). Find x.",
+              "40 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 5,4 and 9,x. Find x.",
+              "20/9 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 8 and inside 10. Find tangent length.",
+              "12 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (5,5) and (3,x). Find x.",
+              "41/3 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 12,11 and 3,x. Find x.",
+              "44 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.",
+              "6 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (2,2) and (1,x). Find x.",
+              "7 | external×whole products match | subtract external segment from whole",
+              []
+            ]
+          ],
+          [
+            [
+              "Intersecting chords have segments 2,6 and 4,x. Find x.",
+              "3 | multiply segments on each chord | set the products equal",
+              []
+            ],
+            [
+              "From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.",
+              "4 | use t²=external×whole secant | whole secant is outside plus inside",
+              []
+            ],
+            [
+              "From P two secants have (external, internal) lengths (8,7) and (1,x). Find x.",
+              "119 | external×whole products match | subtract external segment from whole",
+              []
             ]
           ]
         ],
         "pass": [
           "similarity"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-294.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1 chord equation",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1 length and explanation",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 294,
@@ -85977,26 +103088,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-314.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A circle has radius 11 cm and central angle 120°. Find arc length in terms of π.",
+              "22/3π cm | use angle/360 of circumference | retain exact π",
+              []
             ],
             [
-              "1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A circle has radius 12 cm and central angle 72°. Find arc length in terms of π.",
+              "24/5π cm | use angle/360 of circumference | retain exact π",
+              []
             ],
             [
-              "2",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A circle has radius 5 cm and central angle 135°. Find arc length in terms of π.",
+              "15/4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 9 cm and central angle 72°. Find arc length in terms of π.",
+              "18/5π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 12 cm and central angle 45°. Find arc length in terms of π.",
+              "3π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 2 cm and central angle 45°. Find arc length in terms of π.",
+              "1/2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 3 cm and central angle 30°. Find arc length in terms of π.",
+              "1/2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 9 cm and central angle 180°. Find arc length in terms of π.",
+              "9π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 8 cm and central angle 90°. Find arc length in terms of π.",
+              "4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 5 cm and central angle 72°. Find arc length in terms of π.",
+              "2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 4 cm and central angle 180°. Find arc length in terms of π.",
+              "4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 6 cm and central angle 90°. Find arc length in terms of π.",
+              "3π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 4 cm and central angle 180°. Find arc length in terms of π.",
+              "4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 8 cm and central angle 90°. Find arc length in terms of π.",
+              "4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 8 cm and central angle 180°. Find arc length in terms of π.",
+              "8π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 10 cm and central angle 135°. Find arc length in terms of π.",
+              "15/2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 6 cm and central angle 120°. Find arc length in terms of π.",
+              "4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 10 cm and central angle 180°. Find arc length in terms of π.",
+              "10π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 2 cm and central angle 60°. Find arc length in terms of π.",
+              "2/3π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 7 cm and central angle 135°. Find arc length in terms of π.",
+              "21/4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 12 cm and central angle 135°. Find arc length in terms of π.",
+              "9π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 7 cm and central angle 135°. Find arc length in terms of π.",
+              "21/4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 3 cm and central angle 90°. Find arc length in terms of π.",
+              "3/2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 7 cm and central angle 72°. Find arc length in terms of π.",
+              "14/5π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 6 cm and central angle 60°. Find arc length in terms of π.",
+              "2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 12 cm and central angle 30°. Find arc length in terms of π.",
+              "2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 8 cm and central angle 90°. Find arc length in terms of π.",
+              "4π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 5 cm and central angle 30°. Find arc length in terms of π.",
+              "5/6π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 10 cm and central angle 135°. Find arc length in terms of π.",
+              "15/2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 12 cm and central angle 135°. Find arc length in terms of π.",
+              "9π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 6 cm and central angle 30°. Find arc length in terms of π.",
+              "1π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 12 cm and central angle 150°. Find arc length in terms of π.",
+              "10π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 11 cm and central angle 90°. Find arc length in terms of π.",
+              "11/2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ]
+          ],
+          [
+            [
+              "A circle has radius 2 cm and central angle 60°. Find arc length in terms of π.",
+              "2/3π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 7 cm and central angle 90°. Find arc length in terms of π.",
+              "7/2π cm | use angle/360 of circumference | retain exact π",
+              []
+            ],
+            [
+              "A circle has radius 10 cm and central angle 60°. Find arc length in terms of π.",
+              "10/3π cm | use angle/360 of circumference | retain exact π",
+              []
             ]
           ]
         ],
         "pass": [
           "sectors"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-314.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "2",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 314,
@@ -86033,26 +103355,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-338.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Find sector area for radius 6 and central angle 120°.",
+              "12π square units | use angle/360 of circle area | square the radius",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "At 3:00, clock hands form 90°. Find sector area for radius 8.",
+              "16π square units | 90° is one-fourth turn | use πr² fraction",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For radius 3 and angle 60°, give segment area in terms of π and √3.",
+              "(3/2π − (9√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 3 and central angle 90°.",
+              "9/4π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 5.",
+              "25/4π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 8 and angle 60°, give segment area in terms of π and √3.",
+              "(32/3π − (64√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 12 and central angle 60°.",
+              "24π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 10.",
+              "25π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 9 and angle 60°, give segment area in terms of π and √3.",
+              "(27/2π − (81√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 5 and central angle 60°.",
+              "25/6π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 3.",
+              "9/4π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 9 and angle 60°, give segment area in terms of π and √3.",
+              "(27/2π − (81√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 8 and central angle 150°.",
+              "80/3π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 10.",
+              "25π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 4 and angle 60°, give segment area in terms of π and √3.",
+              "(8/3π − (16√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 6 and central angle 150°.",
+              "15π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 10.",
+              "25π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 7 and angle 60°, give segment area in terms of π and √3.",
+              "(49/6π − (49√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 11 and central angle 150°.",
+              "605/12π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 8.",
+              "16π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 2 and angle 60°, give segment area in terms of π and √3.",
+              "(2/3π − (4√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 12 and central angle 180°.",
+              "72π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 9.",
+              "81/4π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 2 and angle 60°, give segment area in terms of π and √3.",
+              "(2/3π − (4√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 10 and central angle 60°.",
+              "50/3π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 3.",
+              "9/4π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 4 and angle 60°, give segment area in terms of π and √3.",
+              "(8/3π − (16√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 11 and central angle 180°.",
+              "121/2π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 8.",
+              "16π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 2 and angle 60°, give segment area in terms of π and √3.",
+              "(2/3π − (4√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 6 and central angle 150°.",
+              "15π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 5.",
+              "25/4π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 4 and angle 60°, give segment area in terms of π and √3.",
+              "(8/3π − (16√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
+            ]
+          ],
+          [
+            [
+              "Find sector area for radius 9 and central angle 90°.",
+              "81/4π square units | use angle/360 of circle area | square the radius",
+              []
+            ],
+            [
+              "At 3:00, clock hands form 90°. Find sector area for radius 7.",
+              "49/4π square units | 90° is one-fourth turn | use πr² fraction",
+              []
+            ],
+            [
+              "For radius 7 and angle 60°, give segment area in terms of π and √3.",
+              "(49/6π − (49√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4",
+              []
             ]
           ]
         ],
         "pass": [
           "equations"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-338.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 338,
@@ -86091,26 +103624,885 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-355.png",
         "sheets": [
           [
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Write the standard equation of a circle centered (-5,-8) with radius 8.",
+              "(x−(-5))²+(y−(-8))²=64 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -5,
+                      "cy": -8,
+                      "rx": 8,
+                      "ry": 8
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Write the standard equation of a circle centered (0,-7) with radius 8.",
+              "(x−(0))²+(y−(-7))²=64 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 0,
+                      "cy": -7,
+                      "rx": 8,
+                      "ry": 8
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "1c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Write the standard equation of a circle centered (7,0) with radius 6.",
+              "(x−(7))²+(y−(0))²=36 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 7,
+                      "cy": 0,
+                      "rx": 6,
+                      "ry": 6
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (1,-8) with radius 4.",
+              "(x−(1))²+(y−(-8))²=16 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": -8,
+                      "rx": 4,
+                      "ry": 4
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (8,-4) with radius 5.",
+              "(x−(8))²+(y−(-4))²=25 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 8,
+                      "cy": -4,
+                      "rx": 5,
+                      "ry": 5
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-2,-2) with radius 3.",
+              "(x−(-2))²+(y−(-2))²=9 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": -2,
+                      "rx": 3,
+                      "ry": 3
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (3,7) with radius 3.",
+              "(x−(3))²+(y−(7))²=9 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": 7,
+                      "rx": 3,
+                      "ry": 3
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-3,3) with radius 2.",
+              "(x−(-3))²+(y−(3))²=4 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": 3,
+                      "rx": 2,
+                      "ry": 2
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-8,-6) with radius 4.",
+              "(x−(-8))²+(y−(-6))²=16 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -8,
+                      "cy": -6,
+                      "rx": 4,
+                      "ry": 4
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (-8,5) with radius 8.",
+              "(x−(-8))²+(y−(5))²=64 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -8,
+                      "cy": 5,
+                      "rx": 8,
+                      "ry": 8
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (5,-6) with radius 7.",
+              "(x−(5))²+(y−(-6))²=49 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 5,
+                      "cy": -6,
+                      "rx": 7,
+                      "ry": 7
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (3,-3) with radius 7.",
+              "(x−(3))²+(y−(-3))²=49 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": -3,
+                      "rx": 7,
+                      "ry": 7
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (0,-7) with radius 2.",
+              "(x−(0))²+(y−(-7))²=4 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 0,
+                      "cy": -7,
+                      "rx": 2,
+                      "ry": 2
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-7,4) with radius 9.",
+              "(x−(-7))²+(y−(4))²=81 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -7,
+                      "cy": 4,
+                      "rx": 9,
+                      "ry": 9
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (6,4) with radius 6.",
+              "(x−(6))²+(y−(4))²=36 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 6,
+                      "cy": 4,
+                      "rx": 6,
+                      "ry": 6
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (2,-7) with radius 7.",
+              "(x−(2))²+(y−(-7))²=49 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 2,
+                      "cy": -7,
+                      "rx": 7,
+                      "ry": 7
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-1,5) with radius 3.",
+              "(x−(-1))²+(y−(5))²=9 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": 5,
+                      "rx": 3,
+                      "ry": 3
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (3,-3) with radius 9.",
+              "(x−(3))²+(y−(-3))²=81 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": -3,
+                      "rx": 9,
+                      "ry": 9
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (4,4) with radius 5.",
+              "(x−(4))²+(y−(4))²=25 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 4,
+                      "cy": 4,
+                      "rx": 5,
+                      "ry": 5
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-4,5) with radius 7.",
+              "(x−(-4))²+(y−(5))²=49 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -4,
+                      "cy": 5,
+                      "rx": 7,
+                      "ry": 7
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (0,4) with radius 3.",
+              "(x−(0))²+(y−(4))²=9 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 0,
+                      "cy": 4,
+                      "rx": 3,
+                      "ry": 3
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (-8,4) with radius 7.",
+              "(x−(-8))²+(y−(4))²=49 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -8,
+                      "cy": 4,
+                      "rx": 7,
+                      "ry": 7
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-7,6) with radius 6.",
+              "(x−(-7))²+(y−(6))²=36 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -7,
+                      "cy": 6,
+                      "rx": 6,
+                      "ry": 6
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (3,8) with radius 7.",
+              "(x−(3))²+(y−(8))²=49 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": 8,
+                      "rx": 7,
+                      "ry": 7
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (-7,3) with radius 5.",
+              "(x−(-7))²+(y−(3))²=25 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -7,
+                      "cy": 3,
+                      "rx": 5,
+                      "ry": 5
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-1,-2) with radius 4.",
+              "(x−(-1))²+(y−(-2))²=16 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": -2,
+                      "rx": 4,
+                      "ry": 4
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-8,2) with radius 4.",
+              "(x−(-8))²+(y−(2))²=16 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -8,
+                      "cy": 2,
+                      "rx": 4,
+                      "ry": 4
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (2,6) with radius 2.",
+              "(x−(2))²+(y−(6))²=4 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 2,
+                      "cy": 6,
+                      "rx": 2,
+                      "ry": 2
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-7,4) with radius 8.",
+              "(x−(-7))²+(y−(4))²=64 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -7,
+                      "cy": 4,
+                      "rx": 8,
+                      "ry": 8
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-1,-7) with radius 8.",
+              "(x−(-1))²+(y−(-7))²=64 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": -7,
+                      "rx": 8,
+                      "ry": 8
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (-2,-2) with radius 6.",
+              "(x−(-2))²+(y−(-2))²=36 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": -2,
+                      "rx": 6,
+                      "ry": 6
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (1,-2) with radius 8.",
+              "(x−(1))²+(y−(-2))²=64 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": -2,
+                      "rx": 8,
+                      "ry": 8
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (6,-2) with radius 9.",
+              "(x−(6))²+(y−(-2))²=81 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 6,
+                      "cy": -2,
+                      "rx": 9,
+                      "ry": 9
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Write the standard equation of a circle centered (-3,-7) with radius 6.",
+              "(x−(-3))²+(y−(-7))²=36 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": -7,
+                      "rx": 6,
+                      "ry": 6
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-8,-1) with radius 3.",
+              "(x−(-8))²+(y−(-1))²=9 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -8,
+                      "cy": -1,
+                      "rx": 3,
+                      "ry": 3
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Write the standard equation of a circle centered (-8,1) with radius 7.",
+              "(x−(-8))²+(y−(1))²=49 | use center-radius form | square radius",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -8,
+                      "cy": 1,
+                      "rx": 7,
+                      "ry": 7
+                    }
+                  ]
+                }
+              ]
             ]
           ]
         ],
         "pass": [
           "points"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-355.png",
+          "sheets": [
+            [
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 354,
@@ -86157,26 +104549,1209 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-370.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Does (1,1) lie on the circle (x−(-2))²+(y−(-3))²=25? Give three symmetric points.",
+              "Yes. (-5,1), (1,-7), (-5,-7) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": -3,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          1,
+                          1
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Does (5,7) lie on the circle (x−(-1))²+(y−(-1))²=100? Give three symmetric points.",
+              "Yes. (-7,7), (5,-9), (-7,-9) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": -1,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          5,
+                          7
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
             ],
             [
-              "1b–c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Does (0,3) lie on the circle (x−(-3))²+(y−(-1))²=25? Give three symmetric points.",
+              "Yes. (-6,3), (0,-5), (-6,-5) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": -1,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          3
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (5,11) lie on the circle (x−(-1))²+(y−(3))²=100? Give three symmetric points.",
+              "Yes. (-7,11), (5,-5), (-7,-5) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": 3,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          5,
+                          11
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (8,13) lie on the circle (x−(3))²+(y−(1))²=169? Give three symmetric points.",
+              "Yes. (-2,13), (8,-11), (-2,-11) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": 1,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          8,
+                          13
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (2,11) lie on the circle (x−(-3))²+(y−(-1))²=169? Give three symmetric points.",
+              "Yes. (-8,11), (2,-13), (-8,-13) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": -1,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          11
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (3,8) lie on the circle (x−(-3))²+(y−(0))²=100? Give three symmetric points.",
+              "Yes. (-9,8), (3,-8), (-9,-8) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": 0,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          3,
+                          8
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (4,10) lie on the circle (x−(-2))²+(y−(2))²=100? Give three symmetric points.",
+              "Yes. (-8,10), (4,-6), (-8,-6) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": 2,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (5,11) lie on the circle (x−(0))²+(y−(-1))²=169? Give three symmetric points.",
+              "Yes. (-5,11), (5,-13), (-5,-13) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 0,
+                      "cy": -1,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          5,
+                          11
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (4,7) lie on the circle (x−(1))²+(y−(3))²=25? Give three symmetric points.",
+              "Yes. (-2,7), (4,-1), (-2,-1) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": 3,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          7
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (4,10) lie on the circle (x−(-1))²+(y−(-2))²=169? Give three symmetric points.",
+              "Yes. (-6,10), (4,-14), (-6,-14) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": -2,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (0,4) lie on the circle (x−(-3))²+(y−(0))²=25? Give three symmetric points.",
+              "Yes. (-6,4), (0,-4), (-6,-4) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": 0,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          4
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (6,13) lie on the circle (x−(1))²+(y−(1))²=169? Give three symmetric points.",
+              "Yes. (-4,13), (6,-11), (-4,-11) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": 1,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          6,
+                          13
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (2,15) lie on the circle (x−(-3))²+(y−(3))²=169? Give three symmetric points.",
+              "Yes. (-8,15), (2,-9), (-8,-9) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": 3,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          15
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (4,6) lie on the circle (x−(-2))²+(y−(-2))²=100? Give three symmetric points.",
+              "Yes. (-8,6), (4,-10), (-8,-10) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": -2,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          6
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (7,11) lie on the circle (x−(1))²+(y−(3))²=100? Give three symmetric points.",
+              "Yes. (-5,11), (7,-5), (-5,-5) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": 3,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          7,
+                          11
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (7,14) lie on the circle (x−(2))²+(y−(2))²=169? Give three symmetric points.",
+              "Yes. (-3,14), (7,-10), (-3,-10) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 2,
+                      "cy": 2,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          7,
+                          14
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (7,11) lie on the circle (x−(2))²+(y−(-1))²=169? Give three symmetric points.",
+              "Yes. (-3,11), (7,-13), (-3,-13) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 2,
+                      "cy": -1,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          7,
+                          11
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (1,6) lie on the circle (x−(-2))²+(y−(2))²=25? Give three symmetric points.",
+              "Yes. (-5,6), (1,-2), (-5,-2) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": 2,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          1,
+                          6
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (2,5) lie on the circle (x−(-1))²+(y−(1))²=25? Give three symmetric points.",
+              "Yes. (-4,5), (2,-3), (-4,-3) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": 1,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          2,
+                          5
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (8,13) lie on the circle (x−(3))²+(y−(1))²=169? Give three symmetric points.",
+              "Yes. (-2,13), (8,-11), (-2,-11) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": 1,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          8,
+                          13
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (6,4) lie on the circle (x−(3))²+(y−(0))²=25? Give three symmetric points.",
+              "Yes. (0,4), (6,-4), (0,-4) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": 0,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          6,
+                          4
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (3,9) lie on the circle (x−(-2))²+(y−(-3))²=169? Give three symmetric points.",
+              "Yes. (-7,9), (3,-15), (-7,-15) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": -3,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          3,
+                          9
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (4,10) lie on the circle (x−(-2))²+(y−(2))²=100? Give three symmetric points.",
+              "Yes. (-8,10), (4,-6), (-8,-6) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": 2,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (4,10) lie on the circle (x−(-2))²+(y−(2))²=100? Give three symmetric points.",
+              "Yes. (-8,10), (4,-6), (-8,-6) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": 2,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (5,4) lie on the circle (x−(2))²+(y−(0))²=25? Give three symmetric points.",
+              "Yes. (-1,4), (5,-4), (-1,-4) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 2,
+                      "cy": 0,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          5,
+                          4
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (7,11) lie on the circle (x−(1))²+(y−(3))²=100? Give three symmetric points.",
+              "Yes. (-5,11), (7,-5), (-5,-5) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": 3,
+                      "rx": 10,
+                      "ry": 10
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          7,
+                          11
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (0,1) lie on the circle (x−(-3))²+(y−(-3))²=25? Give three symmetric points.",
+              "Yes. (-6,1), (0,-7), (-6,-7) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -3,
+                      "cy": -3,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          0,
+                          1
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (4,5) lie on the circle (x−(1))²+(y−(1))²=25? Give three symmetric points.",
+              "Yes. (-2,5), (4,-3), (-2,-3) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": 1,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          5
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (6,10) lie on the circle (x−(1))²+(y−(-2))²=169? Give three symmetric points.",
+              "Yes. (-4,10), (6,-14), (-4,-14) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": -2,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          6,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (3,14) lie on the circle (x−(-2))²+(y−(2))²=169? Give three symmetric points.",
+              "Yes. (-7,14), (3,-10), (-7,-10) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -2,
+                      "cy": 2,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          3,
+                          14
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (4,13) lie on the circle (x−(-1))²+(y−(1))²=169? Give three symmetric points.",
+              "Yes. (-6,13), (4,-11), (-6,-11) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": -1,
+                      "cy": 1,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          13
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (4,3) lie on the circle (x−(1))²+(y−(-1))²=25? Give three symmetric points.",
+              "Yes. (-2,3), (4,-5), (-2,-5) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 1,
+                      "cy": -1,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          4,
+                          3
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              "Does (6,5) lie on the circle (x−(3))²+(y−(1))²=25? Give three symmetric points.",
+              "Yes. (0,5), (6,-3), (0,-3) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 3,
+                      "cy": 1,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          6,
+                          5
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (5,1) lie on the circle (x−(2))²+(y−(-3))²=25? Give three symmetric points.",
+              "Yes. (-1,1), (5,-7), (-1,-7) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 2,
+                      "cy": -3,
+                      "rx": 5,
+                      "ry": 5
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          5,
+                          1
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            ],
+            [
+              "Does (7,15) lie on the circle (x−(2))²+(y−(3))²=169? Give three symmetric points.",
+              "Yes. (-3,15), (7,-9), (-3,-9) | substitute into circle equation | reflect across center axes",
+              [
+                {
+                  "bounds": [
+                    -20,
+                    20,
+                    -20,
+                    20
+                  ],
+                  "plots": [
+                    {
+                      "kind": "ellipse",
+                      "cx": 2,
+                      "cy": 3,
+                      "rx": 13,
+                      "ry": 13
+                    },
+                    {
+                      "kind": "points",
+                      "points": [
+                        [
+                          7,
+                          15
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-370.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b–c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 370,
@@ -86235,26 +105810,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-400.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Rotate a 11×8 rectangle around a vertical axis along its 11-cm side. Name solid, r, h.",
+              "cylinder; r=8 cm, h=11 cm | side on axis is height | other side is radius",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Rotate a 12×14 rectangle around an axis along the 14-cm side. Name dimensions.",
+              "cylinder; r=12 cm, h=14 cm | axis side becomes height | perpendicular side becomes radius",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 9×6 rectangle around a vertical axis along its 9-cm side. Name solid, r, h.",
+              "cylinder; r=6 cm, h=9 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 12×4 rectangle around an axis along the 4-cm side. Name dimensions.",
+              "cylinder; r=12 cm, h=4 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 3×14 rectangle around a vertical axis along its 3-cm side. Name solid, r, h.",
+              "cylinder; r=14 cm, h=3 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 12×3 rectangle around an axis along the 3-cm side. Name dimensions.",
+              "cylinder; r=12 cm, h=3 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 5×6 rectangle around a vertical axis along its 5-cm side. Name solid, r, h.",
+              "cylinder; r=6 cm, h=5 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 4×11 rectangle around an axis along the 11-cm side. Name dimensions.",
+              "cylinder; r=4 cm, h=11 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 4×11 rectangle around a vertical axis along its 4-cm side. Name solid, r, h.",
+              "cylinder; r=11 cm, h=4 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 8×7 rectangle around an axis along the 7-cm side. Name dimensions.",
+              "cylinder; r=8 cm, h=7 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 10×12 rectangle around a vertical axis along its 10-cm side. Name solid, r, h.",
+              "cylinder; r=12 cm, h=10 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 8×7 rectangle around an axis along the 7-cm side. Name dimensions.",
+              "cylinder; r=8 cm, h=7 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 2×5 rectangle around a vertical axis along its 2-cm side. Name solid, r, h.",
+              "cylinder; r=5 cm, h=2 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 7×14 rectangle around an axis along the 14-cm side. Name dimensions.",
+              "cylinder; r=7 cm, h=14 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 7×12 rectangle around a vertical axis along its 7-cm side. Name solid, r, h.",
+              "cylinder; r=12 cm, h=7 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 8×4 rectangle around an axis along the 4-cm side. Name dimensions.",
+              "cylinder; r=8 cm, h=4 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 6×12 rectangle around a vertical axis along its 6-cm side. Name solid, r, h.",
+              "cylinder; r=12 cm, h=6 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 4×15 rectangle around an axis along the 15-cm side. Name dimensions.",
+              "cylinder; r=4 cm, h=15 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 5×3 rectangle around a vertical axis along its 5-cm side. Name solid, r, h.",
+              "cylinder; r=3 cm, h=5 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 10×9 rectangle around an axis along the 9-cm side. Name dimensions.",
+              "cylinder; r=10 cm, h=9 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 6×3 rectangle around a vertical axis along its 6-cm side. Name solid, r, h.",
+              "cylinder; r=3 cm, h=6 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 12×12 rectangle around an axis along the 12-cm side. Name dimensions.",
+              "cylinder; r=12 cm, h=12 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
+            ]
+          ],
+          [
+            [
+              "Rotate a 2×5 rectangle around a vertical axis along its 2-cm side. Name solid, r, h.",
+              "cylinder; r=5 cm, h=2 cm | side on axis is height | other side is radius",
+              []
+            ],
+            [
+              "Rotate a 7×12 rectangle around an axis along the 12-cm side. Name dimensions.",
+              "cylinder; r=7 cm, h=12 cm | axis side becomes height | perpendicular side becomes radius",
+              []
+            ],
+            [
+              "Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.",
+              "rectangular prism | parallel congruent faces form bases | translation preserves shape",
+              []
             ]
           ]
         ],
         "pass": [
           "sections"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-400.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 400,
@@ -86283,26 +106069,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-416.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A plane through the center of a sphere of radius 6 makes what cross-section?",
+              "circle of radius 6 | plane passes through center | section matches great circle",
+              []
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A cylinder has radius 6, height 7. Give the shape and dimensions of an axial section.",
+              "rectangle 12 by 7 | parallel cut spans diameter | height matches cylinder",
+              []
             ],
             [
-              "1c–d",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A cone has radius 6, height 7. A plane through vertex and axis makes what section?",
+              "triangle; base 12, height 7 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 3 makes what cross-section?",
+              "circle of radius 3 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 3, height 6. Give the shape and dimensions of an axial section.",
+              "rectangle 6 by 6 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 3, height 6. A plane through vertex and axis makes what section?",
+              "triangle; base 6, height 6 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 3 makes what cross-section?",
+              "circle of radius 3 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 3, height 10. Give the shape and dimensions of an axial section.",
+              "rectangle 6 by 10 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 3, height 10. A plane through vertex and axis makes what section?",
+              "triangle; base 6, height 10 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 5 makes what cross-section?",
+              "circle of radius 5 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 5, height 14. Give the shape and dimensions of an axial section.",
+              "rectangle 10 by 14 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 5, height 14. A plane through vertex and axis makes what section?",
+              "triangle; base 10, height 14 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 8 makes what cross-section?",
+              "circle of radius 8 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 8, height 13. Give the shape and dimensions of an axial section.",
+              "rectangle 16 by 13 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 8, height 13. A plane through vertex and axis makes what section?",
+              "triangle; base 16, height 13 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 6 makes what cross-section?",
+              "circle of radius 6 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 6, height 10. Give the shape and dimensions of an axial section.",
+              "rectangle 12 by 10 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 6, height 10. A plane through vertex and axis makes what section?",
+              "triangle; base 12, height 10 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 8 makes what cross-section?",
+              "circle of radius 8 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 8, height 11. Give the shape and dimensions of an axial section.",
+              "rectangle 16 by 11 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 8, height 11. A plane through vertex and axis makes what section?",
+              "triangle; base 16, height 11 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 10 makes what cross-section?",
+              "circle of radius 10 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 10, height 9. Give the shape and dimensions of an axial section.",
+              "rectangle 20 by 9 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 10, height 9. A plane through vertex and axis makes what section?",
+              "triangle; base 20, height 9 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 10 makes what cross-section?",
+              "circle of radius 10 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 10, height 3. Give the shape and dimensions of an axial section.",
+              "rectangle 20 by 3 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 10, height 3. A plane through vertex and axis makes what section?",
+              "triangle; base 20, height 3 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 7 makes what cross-section?",
+              "circle of radius 7 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 7, height 3. Give the shape and dimensions of an axial section.",
+              "rectangle 14 by 3 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 7, height 3. A plane through vertex and axis makes what section?",
+              "triangle; base 14, height 3 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 9 makes what cross-section?",
+              "circle of radius 9 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 9, height 6. Give the shape and dimensions of an axial section.",
+              "rectangle 18 by 6 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 9, height 6. A plane through vertex and axis makes what section?",
+              "triangle; base 18, height 6 | plane includes cone axis | base is a diameter",
+              []
+            ]
+          ],
+          [
+            [
+              "A plane through the center of a sphere of radius 3 makes what cross-section?",
+              "circle of radius 3 | plane passes through center | section matches great circle",
+              []
+            ],
+            [
+              "A cylinder has radius 3, height 8. Give the shape and dimensions of an axial section.",
+              "rectangle 6 by 8 | parallel cut spans diameter | height matches cylinder",
+              []
+            ],
+            [
+              "A cone has radius 3, height 8. A plane through vertex and axis makes what section?",
+              "triangle; base 6, height 8 | plane includes cone axis | base is a diameter",
+              []
             ]
           ]
         ],
         "pass": [
           "volume"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-416.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c–d",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 416,
@@ -86341,26 +106338,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-438.png",
         "sheets": [
           [
             [
-              "Write 1",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Square pyramid side 2, height 13. Find volume.",
+              "52/3 cubic units | use correct solid volume formula | include cubic units",
+              []
             ],
             [
-              "Write 2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Cone radius 6, height 14. Find volume.",
+              "168π cubic units | use correct solid volume formula | include cubic units",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Square pyramid side 8, height 11. Find volume.",
+              "704/3 cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 2, height 5. Find volume.",
+              "20/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 4. Find volume.",
+              "256/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Square pyramid side 5, height 6. Find volume.",
+              "50 cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 9, height 14. Find volume.",
+              "378π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 3. Find volume.",
+              "36π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Square pyramid side 7, height 11. Find volume.",
+              "539/3 cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Sphere radius 2. Find volume.",
+              "32/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Cone radius 8, height 4. Find volume.",
+              "256/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 7. Find volume.",
+              "1372/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 2, height 11. Find volume.",
+              "44/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 2. Find volume.",
+              "32/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 8. Find volume.",
+              "2048/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 2, height 14. Find volume.",
+              "56/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Cone radius 5, height 13. Find volume.",
+              "325/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Cone radius 10, height 4. Find volume.",
+              "400/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Sphere radius 8. Find volume.",
+              "2048/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Cone radius 5, height 11. Find volume.",
+              "275/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 4. Find volume.",
+              "256/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 3, height 13. Find volume.",
+              "39π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Cone radius 7, height 14. Find volume.",
+              "686/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Cone radius 3, height 9. Find volume.",
+              "27π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Square pyramid side 7, height 6. Find volume.",
+              "98 cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 5. Find volume.",
+              "500/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 4. Find volume.",
+              "256/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 9, height 3. Find volume.",
+              "81π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Square pyramid side 8, height 9. Find volume.",
+              "192 cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 5. Find volume.",
+              "500/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Square pyramid side 5, height 7. Find volume.",
+              "175/3 cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Cone radius 5, height 9. Find volume.",
+              "75π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Sphere radius 9. Find volume.",
+              "972π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ]
+          ],
+          [
+            [
+              "Sphere radius 4. Find volume.",
+              "256/3π cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Square pyramid side 6, height 13. Find volume.",
+              "156 cubic units | use correct solid volume formula | include cubic units",
+              []
+            ],
+            [
+              "Square pyramid side 5, height 12. Find volume.",
+              "100 cubic units | use correct solid volume formula | include cubic units",
+              []
             ]
           ]
         ],
         "pass": [
           "surface"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-438.png",
+          "sheets": [
+            [
+              [
+                "Write 1",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 438,
@@ -86397,26 +106605,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-462.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Square pyramid side 4, slant height 5. Find lateral and total area.",
+              "lateral 40; total 56 square units | use half perimeter times slant height | add square base area",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Cone radius 6, slant height 12. Find lateral and total area.",
+              "lateral 72π; total 108π square units | use lateral plus base(s) | add the circular base area",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Square pyramid side 3, slant height 8. Find lateral and total area.",
+              "lateral 48; total 57 square units | use half perimeter times slant height | add square base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 7, slant height 16. Find lateral and total area.",
+              "lateral 112π; total 161π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ],
+            [
+              "Sphere radius 3. Find total surface area.",
+              "total 36π square units | use 4πr² | sphere has no separate base area",
+              []
+            ],
+            [
+              "Square pyramid side 10, slant height 16. Find lateral and total area.",
+              "lateral 320; total 420 square units | use half perimeter times slant height | add square base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 3, slant height 11. Find lateral and total area.",
+              "lateral 33π; total 42π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ],
+            [
+              "Cone radius 5, slant height 16. Find lateral and total area.",
+              "lateral 80π; total 105π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ],
+            [
+              "Sphere radius 8. Find total surface area.",
+              "total 256π square units | use 4πr² | sphere has no separate base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Square pyramid side 7, slant height 10. Find lateral and total area.",
+              "lateral 140; total 189 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Square pyramid side 3, slant height 11. Find lateral and total area.",
+              "lateral 66; total 75 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Cone radius 10, slant height 12. Find lateral and total area.",
+              "lateral 120π; total 220π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Sphere radius 2. Find total surface area.",
+              "total 16π square units | use 4πr² | sphere has no separate base area",
+              []
+            ],
+            [
+              "Cone radius 5, slant height 8. Find lateral and total area.",
+              "lateral 40π; total 65π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ],
+            [
+              "Square pyramid side 3, slant height 6. Find lateral and total area.",
+              "lateral 36; total 45 square units | use half perimeter times slant height | add square base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 10, slant height 15. Find lateral and total area.",
+              "lateral 150π; total 250π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ],
+            [
+              "Sphere radius 6. Find total surface area.",
+              "total 144π square units | use 4πr² | sphere has no separate base area",
+              []
+            ],
+            [
+              "Cone radius 7, slant height 10. Find lateral and total area.",
+              "lateral 70π; total 119π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Square pyramid side 4, slant height 15. Find lateral and total area.",
+              "lateral 120; total 136 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Square pyramid side 7, slant height 16. Find lateral and total area.",
+              "lateral 224; total 273 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Sphere radius 10. Find total surface area.",
+              "total 400π square units | use 4πr² | sphere has no separate base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Square pyramid side 8, slant height 12. Find lateral and total area.",
+              "lateral 192; total 256 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Square pyramid side 7, slant height 11. Find lateral and total area.",
+              "lateral 154; total 203 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Sphere radius 8. Find total surface area.",
+              "total 256π square units | use 4πr² | sphere has no separate base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Cone radius 4, slant height 15. Find lateral and total area.",
+              "lateral 60π; total 76π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ],
+            [
+              "Square pyramid side 8, slant height 13. Find lateral and total area.",
+              "lateral 208; total 272 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Sphere radius 7. Find total surface area.",
+              "total 196π square units | use 4πr² | sphere has no separate base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Square pyramid side 2, slant height 3. Find lateral and total area.",
+              "lateral 12; total 16 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Square pyramid side 10, slant height 15. Find lateral and total area.",
+              "lateral 300; total 400 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Sphere radius 5. Find total surface area.",
+              "total 100π square units | use 4πr² | sphere has no separate base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Sphere radius 5. Find total surface area.",
+              "total 100π square units | use 4πr² | sphere has no separate base area",
+              []
+            ],
+            [
+              "Cone radius 3, slant height 12. Find lateral and total area.",
+              "lateral 36π; total 45π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ],
+            [
+              "Cone radius 3, slant height 7. Find lateral and total area.",
+              "lateral 21π; total 30π square units | use lateral plus base(s) | add the circular base area",
+              []
+            ]
+          ],
+          [
+            [
+              "Square pyramid side 10, slant height 11. Find lateral and total area.",
+              "lateral 220; total 320 square units | use half perimeter times slant height | add square base area",
+              []
+            ],
+            [
+              "Sphere radius 3. Find total surface area.",
+              "total 36π square units | use 4πr² | sphere has no separate base area",
+              []
+            ],
+            [
+              "Sphere radius 8. Find total surface area.",
+              "total 256π square units | use 4πr² | sphere has no separate base area",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-462.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 462,
@@ -86484,26 +106903,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-506.png",
         "sheets": [
           [
             [
-              "Write 1–3",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A meal has 3 mains and 6 drinks. How many outcomes?",
+              "18 | one choice from each set | multiply stage counts",
+              []
             ],
             [
-              "Write 4–6",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A meal has 6 mains and 3 drinks. How many outcomes?",
+              "18 | one choice from each set | multiply stage counts",
+              []
             ],
             [
-              "Write 7–8",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A meal has 8 mains and 4 drinks. How many outcomes?",
+              "32 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 7 mains and 9 drinks. How many outcomes?",
+              "63 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 3 mains and 3 drinks. How many outcomes?",
+              "9 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 2 mains and 3 drinks. How many outcomes?",
+              "6 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 2 mains and 2 drinks. How many outcomes?",
+              "4 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 5 mains and 8 drinks. How many outcomes?",
+              "40 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 4 mains and 5 drinks. How many outcomes?",
+              "20 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 3 mains and 5 drinks. How many outcomes?",
+              "15 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 3 mains and 6 drinks. How many outcomes?",
+              "18 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 7 mains and 6 drinks. How many outcomes?",
+              "42 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 3 mains and 8 drinks. How many outcomes?",
+              "24 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 4 mains and 8 drinks. How many outcomes?",
+              "32 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 6 mains and 2 drinks. How many outcomes?",
+              "12 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 6 mains and 8 drinks. How many outcomes?",
+              "48 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 4 mains and 7 drinks. How many outcomes?",
+              "28 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 6 mains and 3 drinks. How many outcomes?",
+              "18 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 8 mains and 2 drinks. How many outcomes?",
+              "16 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 3 mains and 7 drinks. How many outcomes?",
+              "21 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 7 mains and 8 drinks. How many outcomes?",
+              "56 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 8 mains and 7 drinks. How many outcomes?",
+              "56 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 6 mains and 8 drinks. How many outcomes?",
+              "48 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 2 mains and 6 drinks. How many outcomes?",
+              "12 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 4 mains and 4 drinks. How many outcomes?",
+              "16 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 8 mains and 2 drinks. How many outcomes?",
+              "16 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 5 mains and 6 drinks. How many outcomes?",
+              "30 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 3 mains and 2 drinks. How many outcomes?",
+              "6 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 6 mains and 8 drinks. How many outcomes?",
+              "48 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 7 mains and 8 drinks. How many outcomes?",
+              "56 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 4 mains and 2 drinks. How many outcomes?",
+              "8 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 7 mains and 9 drinks. How many outcomes?",
+              "63 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 6 mains and 6 drinks. How many outcomes?",
+              "36 | one choice from each set | multiply stage counts",
+              []
+            ]
+          ],
+          [
+            [
+              "A meal has 8 mains and 2 drinks. How many outcomes?",
+              "16 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 3 mains and 7 drinks. How many outcomes?",
+              "21 | one choice from each set | multiply stage counts",
+              []
+            ],
+            [
+              "A meal has 6 mains and 6 drinks. How many outcomes?",
+              "36 | one choice from each set | multiply stage counts",
+              []
             ]
           ]
         ],
         "pass": [
           "andevents"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-506.png",
+          "sheets": [
+            [
+              [
+                "Write 1–3",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 4–6",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 7–8",
+                "Check the definition or explanation against the stated geometric relationships."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 506,
@@ -86548,26 +107178,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-528.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Independent events have P(A)=3/6, P(B)=1/6. Find P(A and B).",
+              "1/12 | multiply independent probabilities | reduce the fraction",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Independent events have P(A)=5/7, P(B)=4/7. Find P(A and B).",
+              "20/49 | multiply independent probabilities | reduce the fraction",
+              []
             ],
             [
-              "1b–c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Independent events have P(A)=4/7, P(B)=3/7. Find P(A and B).",
+              "12/49 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=1/3, P(B)=4/5. Find P(A and B).",
+              "4/15 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=4/5, P(B)=1/2. Find P(A and B).",
+              "2/5 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=3/3, P(B)=3/8. Find P(A and B).",
+              "3/8 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=2/3, P(B)=2/9. Find P(A and B).",
+              "4/27 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=4/9, P(B)=4/6. Find P(A and B).",
+              "8/27 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=4/9, P(B)=4/5. Find P(A and B).",
+              "16/45 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=5/5, P(B)=1/2. Find P(A and B).",
+              "1/2 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=4/9, P(B)=1/6. Find P(A and B).",
+              "2/27 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=5/5, P(B)=2/6. Find P(A and B).",
+              "1/3 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=8/8, P(B)=3/8. Find P(A and B).",
+              "3/8 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=1/2, P(B)=5/6. Find P(A and B).",
+              "5/12 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=2/8, P(B)=4/8. Find P(A and B).",
+              "1/8 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=6/6, P(B)=8/9. Find P(A and B).",
+              "8/9 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=2/7, P(B)=1/2. Find P(A and B).",
+              "1/7 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=1/9, P(B)=4/6. Find P(A and B).",
+              "2/27 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=1/8, P(B)=1/7. Find P(A and B).",
+              "1/56 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=4/8, P(B)=3/3. Find P(A and B).",
+              "1/2 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=4/5, P(B)=3/7. Find P(A and B).",
+              "12/35 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=6/8, P(B)=2/2. Find P(A and B).",
+              "3/4 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=7/7, P(B)=2/4. Find P(A and B).",
+              "1/2 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=6/9, P(B)=2/5. Find P(A and B).",
+              "4/15 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=1/2, P(B)=1/2. Find P(A and B).",
+              "1/4 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=2/9, P(B)=4/5. Find P(A and B).",
+              "8/45 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=3/6, P(B)=3/5. Find P(A and B).",
+              "3/10 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=7/7, P(B)=1/2. Find P(A and B).",
+              "1/2 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=6/7, P(B)=8/9. Find P(A and B).",
+              "16/21 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=2/7, P(B)=2/3. Find P(A and B).",
+              "4/21 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=6/6, P(B)=3/9. Find P(A and B).",
+              "1/3 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=1/4, P(B)=5/7. Find P(A and B).",
+              "5/28 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=5/8, P(B)=2/3. Find P(A and B).",
+              "5/12 | multiply independent probabilities | reduce the fraction",
+              []
+            ]
+          ],
+          [
+            [
+              "Independent events have P(A)=5/9, P(B)=5/5. Find P(A and B).",
+              "5/9 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=7/7, P(B)=1/5. Find P(A and B).",
+              "1/5 | multiply independent probabilities | reduce the fraction",
+              []
+            ],
+            [
+              "Independent events have P(A)=3/4, P(B)=6/6. Find P(A and B).",
+              "3/4 | multiply independent probabilities | reduce the fraction",
+              []
             ]
           ]
         ],
         "pass": [
           "orevents"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-528.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b–c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 528,
@@ -86604,26 +107445,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-550.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Two independent picks have P(A)=1/6, P(B)=4/6. Find P(A or B).",
+              "13/18 | add individual probabilities | subtract overlap once",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Two independent picks have P(A)=1/10, P(B)=7/10. Find P(A or B).",
+              "73/100 | add individual probabilities | subtract overlap once",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Two independent picks have P(A)=5/12, P(B)=5/12. Find P(A or B).",
+              "95/144 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=1/10, P(B)=3/10. Find P(A or B).",
+              "37/100 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=7/8, P(B)=2/8. Find P(A or B).",
+              "29/32 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=2/8, P(B)=1/8. Find P(A or B).",
+              "11/32 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=8/10, P(B)=2/10. Find P(A or B).",
+              "21/25 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=5/8, P(B)=7/8. Find P(A or B).",
+              "61/64 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=9/10, P(B)=1/10. Find P(A or B).",
+              "91/100 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=4/6, P(B)=4/6. Find P(A or B).",
+              "8/9 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=2/12, P(B)=11/12. Find P(A or B).",
+              "67/72 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=6/10, P(B)=3/10. Find P(A or B).",
+              "18/25 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=1/10, P(B)=9/10. Find P(A or B).",
+              "91/100 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=1/6, P(B)=5/6. Find P(A or B).",
+              "31/36 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=8/12, P(B)=11/12. Find P(A or B).",
+              "35/36 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=1/10, P(B)=6/10. Find P(A or B).",
+              "16/25 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=6/8, P(B)=4/8. Find P(A or B).",
+              "7/8 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=3/6, P(B)=2/6. Find P(A or B).",
+              "2/3 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=7/12, P(B)=4/12. Find P(A or B).",
+              "13/18 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=4/8, P(B)=5/8. Find P(A or B).",
+              "13/16 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=5/10, P(B)=7/10. Find P(A or B).",
+              "17/20 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=5/6, P(B)=4/6. Find P(A or B).",
+              "17/18 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=1/10, P(B)=8/10. Find P(A or B).",
+              "41/50 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=6/10, P(B)=9/10. Find P(A or B).",
+              "24/25 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=3/6, P(B)=2/6. Find P(A or B).",
+              "2/3 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=2/8, P(B)=6/8. Find P(A or B).",
+              "13/16 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=7/8, P(B)=6/8. Find P(A or B).",
+              "31/32 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=8/10, P(B)=1/10. Find P(A or B).",
+              "41/50 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=4/6, P(B)=4/6. Find P(A or B).",
+              "8/9 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=1/8, P(B)=4/8. Find P(A or B).",
+              "9/16 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=2/8, P(B)=3/8. Find P(A or B).",
+              "17/32 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=4/10, P(B)=7/10. Find P(A or B).",
+              "41/50 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=11/12, P(B)=4/12. Find P(A or B).",
+              "17/18 | add individual probabilities | subtract overlap once",
+              []
+            ]
+          ],
+          [
+            [
+              "Two independent picks have P(A)=6/8, P(B)=1/8. Find P(A or B).",
+              "25/32 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=1/10, P(B)=4/10. Find P(A or B).",
+              "23/50 | add individual probabilities | subtract overlap once",
+              []
+            ],
+            [
+              "Two independent picks have P(A)=1/6, P(B)=5/6. Find P(A or B).",
+              "31/36 | add individual probabilities | subtract overlap once",
+              []
             ]
           ]
         ],
         "pass": [
           "compound"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-550.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 550,
@@ -86662,26 +107714,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-564.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "A bag has 1 red,3 blue tiles. Find P(red then blue), no replacement.",
+              "1/4 | second denominator decreases | multiply dependent probabilities",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A bag has 1 red,5 blue tiles. Find P(red then blue), no replacement.",
+              "1/6 | second denominator decreases | multiply dependent probabilities",
+              []
             ],
             [
-              "1b–c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "A bag has 5 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "3/11 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 7 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "7/26 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 2 red,5 blue tiles. Find P(red then blue), no replacement.",
+              "5/21 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 1 red,2 blue tiles. Find P(red then blue), no replacement.",
+              "1/3 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 6 red,2 blue tiles. Find P(red then blue), no replacement.",
+              "3/14 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 8 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "24/91 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 4 red,7 blue tiles. Find P(red then blue), no replacement.",
+              "14/55 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 3 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "1/4 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 3 red,3 blue tiles. Find P(red then blue), no replacement.",
+              "3/10 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 2 red,8 blue tiles. Find P(red then blue), no replacement.",
+              "8/45 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 1 red,7 blue tiles. Find P(red then blue), no replacement.",
+              "1/8 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 4 red,3 blue tiles. Find P(red then blue), no replacement.",
+              "2/7 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 3 red,2 blue tiles. Find P(red then blue), no replacement.",
+              "3/10 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 8 red,5 blue tiles. Find P(red then blue), no replacement.",
+              "10/39 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 8 red,7 blue tiles. Find P(red then blue), no replacement.",
+              "4/15 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 6 red,3 blue tiles. Find P(red then blue), no replacement.",
+              "1/4 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 1 red,3 blue tiles. Find P(red then blue), no replacement.",
+              "1/4 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 1 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "1/7 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 6 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "3/11 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 2 red,7 blue tiles. Find P(red then blue), no replacement.",
+              "7/36 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 4 red,1 blue tiles. Find P(red then blue), no replacement.",
+              "1/5 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 6 red,4 blue tiles. Find P(red then blue), no replacement.",
+              "4/15 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 6 red,3 blue tiles. Find P(red then blue), no replacement.",
+              "1/4 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 2 red,7 blue tiles. Find P(red then blue), no replacement.",
+              "7/36 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 5 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "3/11 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 3 red,1 blue tiles. Find P(red then blue), no replacement.",
+              "1/4 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 1 red,1 blue tiles. Find P(red then blue), no replacement.",
+              "1/2 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 4 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "4/15 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 4 red,5 blue tiles. Find P(red then blue), no replacement.",
+              "5/18 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 2 red,6 blue tiles. Find P(red then blue), no replacement.",
+              "3/14 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 2 red,4 blue tiles. Find P(red then blue), no replacement.",
+              "4/15 | second denominator decreases | multiply dependent probabilities",
+              []
+            ]
+          ],
+          [
+            [
+              "A bag has 1 red,1 blue tiles. Find P(red then blue), no replacement.",
+              "1/2 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 2 red,7 blue tiles. Find P(red then blue), no replacement.",
+              "7/36 | second denominator decreases | multiply dependent probabilities",
+              []
+            ],
+            [
+              "A bag has 1 red,3 blue tiles. Find P(red then blue), no replacement.",
+              "1/4 | second denominator decreases | multiply dependent probabilities",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-564.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b–c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 564,
@@ -86741,26 +108004,237 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-594.png",
         "sheets": [
           [
             [
-              "Write 1–2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Table counts: A&B 4, A&notB 4, notA&B 4, neither 8. Find P(A and B).",
+              "1/5 | joint count over grand total | identify requested table cell",
+              []
             ],
             [
-              "Write 3–5",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Table counts: A&B 8, A&notB 2, notA&B 6, neither 4. Find P(A and B).",
+              "2/5 | joint count over grand total | identify requested table cell",
+              []
             ],
             [
-              "Practice 1",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Table counts: A&B 6, A&notB 6, notA&B 4, neither 6. Find P(A and B).",
+              "3/11 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 8, A&notB 2, notA&B 3, neither 3. Find P(A and B).",
+              "1/2 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 5, A&notB 3, notA&B 6, neither 2. Find P(A and B).",
+              "5/16 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 5, A&notB 8, notA&B 6, neither 2. Find P(A and B).",
+              "5/21 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 7, A&notB 2, notA&B 5, neither 5. Find P(A and B).",
+              "7/19 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 2, A&notB 5, notA&B 6, neither 8. Find P(A and B).",
+              "2/21 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 6, A&notB 8, notA&B 4, neither 8. Find P(A and B).",
+              "3/13 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 3, A&notB 7, notA&B 7, neither 7. Find P(A and B).",
+              "1/8 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 2, A&notB 6, notA&B 2, neither 5. Find P(A and B).",
+              "2/15 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 7, A&notB 4, notA&B 3, neither 2. Find P(A and B).",
+              "7/16 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 5, A&notB 7, notA&B 7, neither 5. Find P(A and B).",
+              "5/24 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 5, A&notB 3, notA&B 2, neither 8. Find P(A and B).",
+              "5/18 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 4, A&notB 2, notA&B 8, neither 6. Find P(A and B).",
+              "1/5 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 4, A&notB 5, notA&B 8, neither 7. Find P(A and B).",
+              "1/6 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 8, A&notB 5, notA&B 8, neither 4. Find P(A and B).",
+              "8/25 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 2, A&notB 3, notA&B 2, neither 5. Find P(A and B).",
+              "1/6 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 6, A&notB 5, notA&B 6, neither 4. Find P(A and B).",
+              "2/7 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 2, A&notB 2, notA&B 6, neither 5. Find P(A and B).",
+              "2/15 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 2, A&notB 3, notA&B 7, neither 3. Find P(A and B).",
+              "2/15 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 7, A&notB 7, notA&B 7, neither 7. Find P(A and B).",
+              "1/4 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 6, A&notB 5, notA&B 7, neither 2. Find P(A and B).",
+              "3/10 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 4, A&notB 5, notA&B 7, neither 4. Find P(A and B).",
+              "1/5 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 6, A&notB 2, notA&B 2, neither 3. Find P(A and B).",
+              "6/13 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 6, A&notB 3, notA&B 5, neither 3. Find P(A and B).",
+              "6/17 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 2, A&notB 5, notA&B 4, neither 3. Find P(A and B).",
+              "1/7 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 6, A&notB 6, notA&B 4, neither 2. Find P(A and B).",
+              "1/3 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 8, A&notB 8, notA&B 7, neither 8. Find P(A and B).",
+              "8/31 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 2, A&notB 8, notA&B 4, neither 8. Find P(A and B).",
+              "1/11 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 4, A&notB 5, notA&B 7, neither 3. Find P(A and B).",
+              "4/19 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 8, A&notB 7, notA&B 3, neither 6. Find P(A and B).",
+              "1/3 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 4, A&notB 6, notA&B 2, neither 6. Find P(A and B).",
+              "2/9 | joint count over grand total | identify requested table cell",
+              []
+            ]
+          ],
+          [
+            [
+              "Table counts: A&B 5, A&notB 3, notA&B 4, neither 6. Find P(A and B).",
+              "5/18 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 8, A&notB 6, notA&B 7, neither 8. Find P(A and B).",
+              "8/29 | joint count over grand total | identify requested table cell",
+              []
+            ],
+            [
+              "Table counts: A&B 8, A&notB 4, notA&B 3, neither 8. Find P(A and B).",
+              "8/23 | joint count over grand total | identify requested table cell",
+              []
             ]
           ]
         ],
         "pass": [
           "conditional"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-594.png",
+          "sheets": [
+            [
+              [
+                "Write 1–2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 3–5",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 594,
@@ -86797,26 +108271,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-614.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Given A, 3 outcomes are B and 2 are not B. Find P(B|A).",
+              "3/5 | restrict denominator to A row | conditional count over row total",
+              []
             ],
             [
-              "1a–b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Given A, 2 outcomes are B and 8 are not B. Find P(B|A).",
+              "1/5 | restrict denominator to A row | conditional count over row total",
+              []
             ],
             [
-              "1c–d",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Given A, 6 outcomes are B and 3 are not B. Find P(B|A).",
+              "2/3 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 6 outcomes are B and 2 are not B. Find P(B|A).",
+              "3/4 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 5 outcomes are B and 5 are not B. Find P(B|A).",
+              "1/2 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 5 outcomes are B and 8 are not B. Find P(B|A).",
+              "5/13 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 7 outcomes are B and 9 are not B. Find P(B|A).",
+              "7/16 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 7 outcomes are B and 2 are not B. Find P(B|A).",
+              "7/9 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 4 outcomes are B and 2 are not B. Find P(B|A).",
+              "2/3 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 2 outcomes are B and 8 are not B. Find P(B|A).",
+              "1/5 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 3 outcomes are B and 7 are not B. Find P(B|A).",
+              "3/10 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 7 outcomes are B and 8 are not B. Find P(B|A).",
+              "7/15 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 6 outcomes are B and 2 are not B. Find P(B|A).",
+              "3/4 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 8 outcomes are B and 9 are not B. Find P(B|A).",
+              "8/17 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 6 outcomes are B and 9 are not B. Find P(B|A).",
+              "2/5 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 7 outcomes are B and 2 are not B. Find P(B|A).",
+              "7/9 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 8 outcomes are B and 3 are not B. Find P(B|A).",
+              "8/11 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 9 outcomes are B and 6 are not B. Find P(B|A).",
+              "3/5 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 8 outcomes are B and 8 are not B. Find P(B|A).",
+              "1/2 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 8 outcomes are B and 7 are not B. Find P(B|A).",
+              "8/15 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 3 outcomes are B and 6 are not B. Find P(B|A).",
+              "1/3 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 2 outcomes are B and 8 are not B. Find P(B|A).",
+              "1/5 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 9 outcomes are B and 6 are not B. Find P(B|A).",
+              "3/5 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 3 outcomes are B and 3 are not B. Find P(B|A).",
+              "1/2 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 2 outcomes are B and 7 are not B. Find P(B|A).",
+              "2/9 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 5 outcomes are B and 4 are not B. Find P(B|A).",
+              "5/9 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 4 outcomes are B and 7 are not B. Find P(B|A).",
+              "4/11 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 7 outcomes are B and 9 are not B. Find P(B|A).",
+              "7/16 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 8 outcomes are B and 8 are not B. Find P(B|A).",
+              "1/2 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 8 outcomes are B and 2 are not B. Find P(B|A).",
+              "4/5 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 5 outcomes are B and 5 are not B. Find P(B|A).",
+              "1/2 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 5 outcomes are B and 8 are not B. Find P(B|A).",
+              "5/13 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 9 outcomes are B and 9 are not B. Find P(B|A).",
+              "1/2 | restrict denominator to A row | conditional count over row total",
+              []
+            ]
+          ],
+          [
+            [
+              "Given A, 4 outcomes are B and 2 are not B. Find P(B|A).",
+              "2/3 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 5 outcomes are B and 3 are not B. Find P(B|A).",
+              "5/8 | restrict denominator to A row | conditional count over row total",
+              []
+            ],
+            [
+              "Given A, 7 outcomes are B and 4 are not B. Find P(B|A).",
+              "7/11 | restrict denominator to A row | conditional count over row total",
+              []
             ]
           ]
         ],
         "pass": [
           "counting"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-614.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a–b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1c–d",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 614,
@@ -86855,26 +108540,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-642.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Choose 3 officers in order from 6 students. Find number of outcomes.",
+              "120 | order matters: permutation | n!/(n−k)!",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "How many committees of 4 can be formed from 6 students?",
+              "15 | order does not matter | use the combination formula",
+              []
             ],
             [
-              "1b",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Choose 4 officers in order from 10 students. Find number of outcomes.",
+              "5040 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 4 officers in order from 12 students. Find number of outcomes.",
+              "11880 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 2 can be formed from 14 students?",
+              "91 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 2 officers in order from 10 students. Find number of outcomes.",
+              "90 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 2 officers in order from 11 students. Find number of outcomes.",
+              "110 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 4 can be formed from 13 students?",
+              "715 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 5 officers in order from 9 students. Find number of outcomes.",
+              "15120 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 4 officers in order from 8 students. Find number of outcomes.",
+              "1680 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 3 can be formed from 8 students?",
+              "56 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 5 officers in order from 7 students. Find number of outcomes.",
+              "2520 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 2 officers in order from 14 students. Find number of outcomes.",
+              "182 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 3 can be formed from 12 students?",
+              "220 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 3 officers in order from 8 students. Find number of outcomes.",
+              "336 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 4 officers in order from 13 students. Find number of outcomes.",
+              "17160 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 5 can be formed from 13 students?",
+              "1287 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 3 officers in order from 11 students. Find number of outcomes.",
+              "990 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 3 officers in order from 6 students. Find number of outcomes.",
+              "120 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 4 can be formed from 6 students?",
+              "15 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 4 officers in order from 14 students. Find number of outcomes.",
+              "24024 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 5 officers in order from 7 students. Find number of outcomes.",
+              "2520 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 2 can be formed from 9 students?",
+              "36 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 3 officers in order from 11 students. Find number of outcomes.",
+              "990 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 3 officers in order from 11 students. Find number of outcomes.",
+              "990 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 5 can be formed from 7 students?",
+              "21 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 4 officers in order from 10 students. Find number of outcomes.",
+              "5040 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 2 officers in order from 8 students. Find number of outcomes.",
+              "56 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 2 can be formed from 6 students?",
+              "15 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 3 officers in order from 14 students. Find number of outcomes.",
+              "2184 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 4 officers in order from 9 students. Find number of outcomes.",
+              "3024 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 4 can be formed from 7 students?",
+              "35 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 3 officers in order from 7 students. Find number of outcomes.",
+              "210 | order matters: permutation | n!/(n−k)!",
+              []
+            ]
+          ],
+          [
+            [
+              "Choose 2 officers in order from 6 students. Find number of outcomes.",
+              "30 | order matters: permutation | n!/(n−k)!",
+              []
+            ],
+            [
+              "How many committees of 5 can be formed from 7 students?",
+              "21 | order does not matter | use the combination formula",
+              []
+            ],
+            [
+              "Choose 3 officers in order from 6 students. Find number of outcomes.",
+              "120 | order matters: permutation | n!/(n−k)!",
+              []
             ]
           ]
         ],
         "pass": [
           "trials"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-642.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 642,
@@ -86911,26 +108807,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-664.png",
         "sheets": [
           [
             [
-              "Write",
-              "Check the definition or explanation against the stated geometric relationships."
+              "For n=6 independent trials with success chance 1/2, find P(exactly 3 successes).",
+              "5/16 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
             ],
             [
-              "1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For n=8 independent trials with success chance 2/3, find P(exactly 5 successes).",
+              "1792/6561 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
             ],
             [
-              "1b–c",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "For n=6 independent trials with success chance 1/2, find P(exactly 4 successes).",
+              "15/64 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=4 independent trials with success chance 2/3, find P(exactly 3 successes).",
+              "32/81 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=5 independent trials with success chance 2/3, find P(exactly 2 successes).",
+              "40/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=8 independent trials with success chance 1/2, find P(exactly 4 successes).",
+              "35/128 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=5 independent trials with success chance 2/3, find P(exactly 1 successes).",
+              "10/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=3 independent trials with success chance 1/3, find P(exactly 2 successes).",
+              "2/9 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=6 independent trials with success chance 1/3, find P(exactly 4 successes).",
+              "20/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=8 independent trials with success chance 1/2, find P(exactly 6 successes).",
+              "7/64 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=4 independent trials with success chance 1/2, find P(exactly 1 successes).",
+              "1/4 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=8 independent trials with success chance 1/2, find P(exactly 5 successes).",
+              "7/32 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=3 independent trials with success chance 1/3, find P(exactly 2 successes).",
+              "2/9 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=4 independent trials with success chance 1/2, find P(exactly 1 successes).",
+              "1/4 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=8 independent trials with success chance 1/2, find P(exactly 6 successes).",
+              "7/64 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=8 independent trials with success chance 1/3, find P(exactly 2 successes).",
+              "1792/6561 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=5 independent trials with success chance 1/2, find P(exactly 4 successes).",
+              "5/32 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=6 independent trials with success chance 1/3, find P(exactly 5 successes).",
+              "4/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=3 independent trials with success chance 1/2, find P(exactly 1 successes).",
+              "3/8 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=8 independent trials with success chance 1/3, find P(exactly 6 successes).",
+              "112/6561 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=4 independent trials with success chance 1/2, find P(exactly 1 successes).",
+              "1/4 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=5 independent trials with success chance 2/3, find P(exactly 2 successes).",
+              "40/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=6 independent trials with success chance 2/3, find P(exactly 5 successes).",
+              "64/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=6 independent trials with success chance 2/3, find P(exactly 2 successes).",
+              "20/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=3 independent trials with success chance 1/3, find P(exactly 2 successes).",
+              "2/9 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=3 independent trials with success chance 1/2, find P(exactly 2 successes).",
+              "3/8 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=8 independent trials with success chance 1/2, find P(exactly 1 successes).",
+              "1/32 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=7 independent trials with success chance 1/3, find P(exactly 3 successes).",
+              "560/2187 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=7 independent trials with success chance 1/2, find P(exactly 6 successes).",
+              "7/128 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=7 independent trials with success chance 2/3, find P(exactly 4 successes).",
+              "560/2187 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=5 independent trials with success chance 2/3, find P(exactly 4 successes).",
+              "80/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=7 independent trials with success chance 2/3, find P(exactly 2 successes).",
+              "28/729 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=6 independent trials with success chance 1/3, find P(exactly 4 successes).",
+              "20/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ]
+          ],
+          [
+            [
+              "For n=6 independent trials with success chance 1/3, find P(exactly 4 successes).",
+              "20/243 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=7 independent trials with success chance 1/3, find P(exactly 6 successes).",
+              "14/2187 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
+            ],
+            [
+              "For n=4 independent trials with success chance 1/2, find P(exactly 3 successes).",
+              "1/4 | choose success positions | multiply p^k(1−p)^(n−k)",
+              []
             ]
           ]
         ],
         "pass": [
           "expected"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-664.png",
+          "sheets": [
+            [
+              [
+                "Write",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ],
+              [
+                "1b–c",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 664,
@@ -86959,26 +109066,237 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
-        "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-680.png",
         "sheets": [
           [
             [
-              "Write 1",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Payoffs [-4, -1, 4] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "-1/2 | multiply each value by probability | add weighted values",
+              []
             ],
             [
-              "Write 2",
-              "Check the definition or explanation against the stated geometric relationships."
+              "Payoffs [-2, 8, 1] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "15/4 | multiply each value by probability | add weighted values",
+              []
             ],
             [
-              "Practice 1a",
-              "Check the result and the reasoning or diagram requested on the source page."
+              "Payoffs [-3, 2, -3] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "-1/2 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [-4, 1, 2] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "0 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-4, 4, 4] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "2 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-4, 0, 7] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "3/4 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [-3, 10, 3] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "5 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [10, 7, 10] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "17/2 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [3, 4, 1] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "3 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [3, -2, 10] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "9/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [10, 10, 9] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "39/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [4, 6, -5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "11/4 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [-3, 2, -5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "-1 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [9, -2, -4] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "1/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [9, 10, -3] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "13/2 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [-1, 5, 5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "7/2 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [8, 4, -5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "11/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-4, -5, 3] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "-11/4 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [2, 0, 9] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "11/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [1, 3, -5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "1/2 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [1, 8, 0] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "17/4 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [8, 4, 9] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "25/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-2, 9, 1] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "17/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-1, -4, -1] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "-5/2 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [-2, 10, 2] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "5 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [0, -2, 4] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "0 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-1, 7, 2] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "15/4 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [8, 9, -1] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "25/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-4, 6, 9] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "17/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [-1, 10, 9] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "7 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [3, -5, -5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "-3 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [2, 6, 5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "19/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [0, 8, 9] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "25/4 | multiply each value by probability | add weighted values",
+              []
+            ]
+          ],
+          [
+            [
+              "Payoffs [-4, -4, 0] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "-3 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [4, 9, -3] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "19/4 | multiply each value by probability | add weighted values",
+              []
+            ],
+            [
+              "Payoffs [3, -4, 5] have probabilities 1/4,1/2,1/4. Find expected value.",
+              "0 | multiply each value by probability | add weighted values",
+              []
             ]
           ]
         ],
         "pass": [
           "finish"
         ],
+        "legacy": {
+          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-680.png",
+          "sheets": [
+            [
+              [
+                "Write 1",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Write 2",
+                "Check the definition or explanation against the stated geometric relationships."
+              ],
+              [
+                "Practice 1a",
+                "Check the result and the reasoning or diagram requested on the source page."
+              ]
+            ]
+          ]
+        },
+        "generated": true,
+        "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
+        "rubric": "Check the reasoning and result. {answer}",
         "assignment": [
           {
             "page": 680,

@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a describe locations</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1a plot A and B</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="((-36)/9,(-5)/9). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(-5,-1) to B=(4,3) in ratio 1:8. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 and 7 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 10 is divided in ratio 3:7. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 27 internally in ratio 1:8. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="((-20)/5,(-1)/5). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(-4,-1) to B=(-4,3) in ratio 1:4. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 and 7 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 9 is divided in ratio 2:7. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 10 internally in ratio 1:4. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="((-11)/3,(1)/3). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(-4,1) to B=(-3,-1) in ratio 1:2. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 and 4 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 7 is divided in ratio 3:4. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 9 internally in ratio 1:2. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="((21)/6,(-10)/6). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(4,-3) to B=(1,5) in ratio 1:5. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 and 7 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 9 is divided in ratio 2:7. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 12 internally in ratio 1:5. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="((-17)/6,(7)/6). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(-4,2) to B=(3,-3) in ratio 1:5. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 and 7 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 13 is divided in ratio 6:7. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 36 internally in ratio 1:5. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="((6)/12,(47)/12). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(1,4) to B=(-5,3) in ratio 1:11. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 and 7 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 13 is divided in ratio 6:7. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 72 internally in ratio 1:11. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="((28)/12,(-16)/12). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(3,-1) to B=(-5,-5) in ratio 1:11. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 and 4 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 7 is divided in ratio 3:4. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 36 internally in ratio 1:11. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="((10)/8,(-31)/8). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(2,-5) to B=(-4,4) in ratio 1:7. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 and 5 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 9 is divided in ratio 4:5. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 32 internally in ratio 1:7. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="((8)/6,(-20)/6). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(2,-3) to B=(-2,-5) in ratio 1:5. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 and 5 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 7 is divided in ratio 2:5. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 12 internally in ratio 1:5. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="((6)/10,(-12)/10). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(1,-1) to B=(-3,-3) in ratio 1:9. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 and 7 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 9 is divided in ratio 2:7. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 20 internally in ratio 1:9. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="((27)/12,(28)/12). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(2,3) to B=(5,-5) in ratio 1:11. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 and 3 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 5 is divided in ratio 2:3. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 24 internally in ratio 1:11. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="((31)/10,(32)/10). | Weights endpoints oppositely. | Uses internal section formula.">
+        <w:prompt>Point P divides A=(3,3) to B=(4,5) in ratio 1:9. Find P.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 and 7 units. | Uses ratio parts. | Checks sum.">
+        <w:prompt>A segment of length 12 is divided in ratio 5:7. Find the two parts.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5. | Uses section ratio. | Checks relative distances.">
+        <w:prompt>Divide the segment from 0 to 50 internally in ratio 1:9. Find point coordinate.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

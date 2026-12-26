@@ -15,6 +15,47 @@ function cartesian(parent,{bounds,plots,label,xLabel='x',yLabel='y'}){
     'aria-label':(label||'Cartesian grid')+' · '+xLabel+' '+lo+' to '+hi+', '+yLabel+' '+bottom+' to '+top});
   const line=(x1,y1,x2,y2,stroke,width=1)=>draw(svg,'line',{x1,y1,x2,y2,stroke,'stroke-width':width});
   const note=(x,y,text,size=13)=>draw(svg,'text',{x,y,fill:ink,'font-size':size,'font-family':'system-ui','text-anchor':'middle'},text);
+  // Geometry diagrams use equal scales and no axes. Mark order encodes equality.
+  if(plots[0]?.kind==='triangle'){
+    const {vertices,points,ticks,arcs,right}=plots[0];
+    const pts=points.map(([x,y])=>[X(x),Y(y)]);
+    const at=name=>pts[vertices.indexOf(name)];
+    const unit=([x,y],[u,v])=>{
+      const d=Math.hypot(u-x,v-y);
+      return [(u-x)/d,(v-y)/d];
+    };
+    const stroke={fill:'none',stroke:'#124997','stroke-width':4,'stroke-linejoin':'round'};
+    draw(svg,'polygon',{points:pts.map(p=>p.join(',')).join(' '),...stroke});
+    const descriptions=['Triangle '+vertices];
+    const sideMarks=ticks.split(' ').filter(Boolean);
+    sideMarks.forEach((edge,i)=>{
+      const a=at(edge[0]), b=at(edge[1]), [dx,dy]=unit(a,b);
+      descriptions.push(edge+' has '+(i+1)+' ticks');
+      for(let j=0;j<=i;j++){
+        const x=(a[0]+b[0])/2+(j-i/2)*10*dx, y=(a[1]+b[1])/2+(j-i/2)*10*dy;
+        line(x-10*dy,y+10*dx,x+10*dy,y-10*dx,ink,4);
+      }
+    });
+    pts.forEach((p,i)=>{
+      const name=vertices[i], [x,y]=p;
+      const [a,b]=unit(p,pts[(i+1)%3]),[c,d]=unit(p,pts[(i+2)%3]);
+      const [dx,dy]=unit([0,0],[a+c,b+d]);
+      note(x-dx*24,y-dy*24+9,name,30).setAttribute('font-weight','600');
+      if(name===right){
+        const square=[[a,b],[a+c,b+d],[c,d]].map(([u,v])=>[x+22*u,y+22*v]);
+        draw(svg,'polyline',{...stroke,points:square.map(q=>q.join(',')).join(' ')});
+        descriptions.push('right angle at '+name);
+      }
+      const count=arcs.indexOf(name)+1;
+      if(count) descriptions.push(name+' has '+count+' arcs');
+      for(let j=0;j<count;j++){
+        const r=30+9*j, sweep=a*d-b*c>0?1:0;
+        draw(svg,'path',{...stroke,d:'M '+[x+r*a,y+r*b]+' A '+r+' '+r+' 0 0 '+sweep+' '+[x+r*c,y+r*d]});
+      }
+    });
+    svg.setAttribute('aria-label',descriptions.join(', '));
+    return;
+  }
   if(label) note(W/2,-10,label,20).setAttribute('font-weight','bold');
   for(const horizontal of [false,true]){
     const min=horizontal?bottom:lo,max=horizontal?top:hi;

@@ -1,11 +1,12 @@
 """Typed Cartesian worksheet vocabulary. No expressions are evaluated."""
+from compiler.geometry import validate_figures
 import math
 import xml.etree.ElementTree as ET
 
 G = '{urn:primrose:graph:1}'
 W = '{urn:primrose:worksheet:1}'
 ET.register_namespace('g', G[1:-1])
-FIELDS = dict(line='m b', quadratic='a h k', ellipse='cx cy rx ry',
+FIELDS = dict(triangle='vertices points ticks arcs right', line='m b', quadratic='a h k', ellipse='cx cy rx ry',
               radical='a h k', sideways='h k', cubic='a b c d',
               exponential='a base k', segment='x1 y1 x2 y2', ray='x1 y1 x2 y2',
               point='x y', points='points', polygon='points', polyline='points')
@@ -40,9 +41,11 @@ def read_plane(el):
         for key in sorted(fields):
             if key=='points':
                 pts = [[number(x) for x in pair.split(',')] for pair in node.get(key).split()]
-                if len(pts)<dict(points=1,polygon=3,polyline=2)[kind] or any(len(q)!=2 for q in pts):
+                if len(pts)<dict(points=1,polygon=3,polyline=2,triangle=3)[kind] or any(len(q)!=2 for q in pts):
                     raise ValueError('Malformed point list')
                 plot[key]=pts
+            elif key in ("vertices","ticks","arcs","right"):
+                plot[key]=node.get(key)
             else:
                 plot[key]=number(node.get(key))
         if kind=='ellipse' and min(plot['rx'],plot['ry'])<=0:
@@ -54,6 +57,7 @@ def read_plane(el):
         if kind in ('segment','ray') and plot['x1']==plot['x2'] and plot['y1']==plot['y2']:
             raise ValueError('Coincident endpoints')
         out['plots'].append(plot)
+    validate_figures([out])
     return out
 
 
@@ -80,7 +84,9 @@ def read_sets(node):
             prompt, answer = item[0].text, item.get('answer')
             if not (prompt or '').strip() or not (answer or '').strip() or len(item[0]):
                 raise ValueError('Missing prompt or answer')
-            tasks.append([prompt, answer, [read_plane(g) for g in item[1:]]])
+            planes = [read_plane(g) for g in item[1:]]
+            validate_figures(planes)
+            tasks.append([prompt, answer, planes])
         sets.append(tasks)
     if len(sets)<2:
         raise ValueError('Expected multiple variants')

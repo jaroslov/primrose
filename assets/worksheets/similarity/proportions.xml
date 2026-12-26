@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="3/24=7/56=1/8. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 3,7 and 24,56. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=56. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 3 and 7. The corresponding side is 24 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2/8=7/28=1/4. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 2,7 and 8,28. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=28. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 2 and 7. The corresponding side is 8 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="3/6=4/8=1/2. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 3,4 and 6,8. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=8. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 3 and 4. The corresponding side is 6 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2/10=7/35=1/5. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 2,7 and 10,35. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=35. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 2 and 7. The corresponding side is 10 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="6/30=7/35=1/5. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 6,7 and 30,35. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=35. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 6 and 7. The corresponding side is 30 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="6/66=7/77=1/11. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 6,7 and 66,77. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=77. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 6 and 7. The corresponding side is 66 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="3/33=4/44=1/11. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 3,4 and 33,44. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=44. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 3 and 4. The corresponding side is 33 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="4/28=5/35=1/7. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 4,5 and 28,35. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=35. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 4 and 5. The corresponding side is 28 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2/10=5/25=1/5. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 2,5 and 10,25. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=25. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 2 and 5. The corresponding side is 10 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="2/18=7/63=1/9. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 2,7 and 18,63. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=63. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 2 and 7. The corresponding side is 18 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="2/22=3/33=1/11. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 2,3 and 22,33. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=33. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 2 and 3. The corresponding side is 22 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="5/45=7/63=1/9. | Pairs corresponding segments. | Uses parallel-line proportionality.">
+        <w:prompt>A line parallel to one side cuts triangle sides in lengths 5,7 and 45,63. State ratio relation.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x=63. | Sets segment ratios equal. | Solves proportion.">
+        <w:prompt>In a triangle, a parallel segment divides one side into 5 and 7. The corresponding side is 45 and x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="It is parallel to the third side (converse proportionality theorem). | Recognizes converse. | States parallel conclusion.">
+        <w:prompt>If two sides are divided proportionally by a segment, what is its relation to the third side?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

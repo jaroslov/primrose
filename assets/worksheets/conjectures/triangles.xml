@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="97° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 44° and ∠B = 53°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 12, 13, 25 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="37° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 106°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="77° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 29° and ∠B = 48°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 14, 15, 29 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="42° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 96°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="80° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 45° and ∠B = 35°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 25, 26, 51 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="55° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 70°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="91° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 31° and ∠B = 60°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 10, 11, 21 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 120°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="128° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 68° and ∠B = 60°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 21, 22, 43 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 120°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="86° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 46° and ∠B = 40°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 23, 24, 47 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="50° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 80°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="73° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 25° and ∠B = 48°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 19, 20, 39 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="42° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 96°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="105° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 74° and ∠B = 31°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 12, 13, 25 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="59° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 62°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="124° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 60° and ∠B = 64°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 14, 15, 29 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="26° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 128°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="97° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 46° and ∠B = 51°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 3, 4, 7 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="39° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 102°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="95° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 44° and ∠B = 51°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 15, 16, 31 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="39° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 102°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="103° | Add remote interior angles. | Check the conclusion against the givens.">
+        <w:prompt>In △ABC, ∠A = 47° and ∠B = 56°. Find the exterior angle at C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="No | The two shorter sides must sum to more than the third. | Check the conclusion against the givens.">
+        <w:prompt>Can 22, 23, 45 be triangle side lengths? Explain.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="34° each | Equal sides face equal angles. | Check the conclusion against the givens.">
+        <w:prompt>An isosceles triangle has vertex angle 112°. State and justify both base angles.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

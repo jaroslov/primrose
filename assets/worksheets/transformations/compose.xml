@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 first sequence</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 second sequence</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="2x+6. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+3 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+3. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+3, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+3, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2x+4. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+2 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+2. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+2, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+2, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="2x+-8. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+-4 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+-4. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+-4, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-4, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2x+10. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+5 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+5. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+5, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+5, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="2x+-6. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+-3 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+-3. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+-3, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-3, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="6">
+      <w:item id="1" answer="2x+-12. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+-6 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+-6. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+-6, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-6, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="7">
+      <w:item id="1" answer="2x+-10. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+-5 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+-5. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+-5, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-5, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="12">
+      <w:item id="1" answer="2x+2. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+1 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+1. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+1, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+1, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="2x+-4. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+-2 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+-2. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+-2, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-2, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="19">
+      <w:item id="1" answer="2x+-2. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+-1 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+-1. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+-1, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+-1, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="20">
+      <w:item id="1" answer="2x+8. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+4 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+4. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+4, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+4, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="32">
+      <w:item id="1" answer="2x+12. | Applies f first. | Substitutes into g.">
+        <w:prompt>If f(x)=x+6 and g(x)=2x, find (g∘f)(x).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="x²+6. | Applies g first. | Adds shift afterward.">
+        <w:prompt>For f(x)=x+6, g(x)=x², find (f∘g)(x).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; compositions give 2x+2a and 2x+a. | Computes both orders. | Notes order matters.">
+        <w:prompt>Is (f∘g)(x) always equal to (g∘f)(x) for f(x)=x+6, g(x)=2x?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

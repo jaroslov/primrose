@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–c</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1d–f</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="34° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 68°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="38° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 34° and 42°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="86° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 214° and 42°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="80° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 160°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="53.5° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 80° and 27°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="116.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 260° and 27°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="76° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 152°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="67.5° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 76° and 59°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="98.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 256° and 59°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="60° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 120°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="63° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 60° and 66°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="87° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 240° and 66°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="49° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 98°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="43° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 49° and 37°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="96° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 229° and 37°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="50° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 100°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="39° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 50° and 28°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="101° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 230° and 28°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="85° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 170°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="73° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 85° and 61°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="102° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 265° and 61°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="35° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 70°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="38° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 35° and 41°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="87° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 215° and 41°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="49° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 98°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55.5° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 49° and 62°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="83.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 229° and 62°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="62° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 124°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="59° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 62° and 56°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="93° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 242° and 56°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="56° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 112°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55.5° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 56° and 55°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90.5° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 236° and 55°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="72° | Take half the intercepted arc. | Check the conclusion against the givens.">
+        <w:prompt>An inscribed angle intercepts an arc of 144°. Find and justify its measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60° | Half the sum of the arcs. | Check the conclusion against the givens.">
+        <w:prompt>Chords intersect inside a circle. An angle and its vertical angle intercept arcs 72° and 48°. Find it.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="102° | Half the difference of intercepted arcs. | Check the conclusion against the givens.">
+        <w:prompt>Two secants meet outside a circle, intercepting far and near arcs 252° and 48°. Find the angle.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

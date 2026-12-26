@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="lines">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="lines">
   <w:title>Parallel and Perpendicular Lines</w:title>
   <w:gate competency="coordinategeometry" level="lines" after="plane" />
   <s:student book="21970038" page="130" exercise="146" />
@@ -9,4 +9,174 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 slopes</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 parallelism and explanation</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-2,-2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -2,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="1/5. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope -5. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=-5x+2 and y=-5x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="-1/3. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-6,2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -6,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="1/4. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope -4. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=-4x+2 and y=-4x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="7/8. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-8,-7).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -8,-7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="1/4. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope -4. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=-4x+2 and y=-4x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="-2/5. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-5,2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -5,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1/4. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 4. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=4x+2 and y=4x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="4/5. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-5,-4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -5,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="1/4. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope -4. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=-4x+2 and y=-4x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="-2. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (2,-4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 1. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=1x+2 and y=1x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="-7/2. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (2,-7).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,-7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1/3. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 3. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=3x+2 and y=3x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-3,-6).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -3,-6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1/2. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 2. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=2x+2 and y=2x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="3/5. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-5,-3).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -5,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1/2. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 2. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=2x+2 and y=2x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="-2. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-1,2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -1,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 1. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=1x+2 and y=1x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-4. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (2,-8).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 2,-8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1/2. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 2. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=2x+2 and y=2x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="-1. | Uses Δy/Δx. | Keeps signs.">
+        <w:prompt>Find slope through (0,0) and (-1,1).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="points">
+          <g:points id="0" points="0,0 -1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="-1/3. | Uses negative reciprocal. | Product is −1.">
+        <w:prompt>A line has slope 3. Give slope of a perpendicular line.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes; equal slopes, different intercepts. | Compares slopes. | Distinguishes lines.">
+        <w:prompt>Are y=3x+2 and y=3x−3 parallel?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">2</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="22/3π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 11 cm and central angle 120°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="24/5π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 12 cm and central angle 72°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15/4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 5 cm and central angle 135°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="18/5π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 9 cm and central angle 72°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 12 cm and central angle 45°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 2 cm and central angle 45°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="1/2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 3 cm and central angle 30°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 9 cm and central angle 180°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 8 cm and central angle 90°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 5 cm and central angle 72°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 4 cm and central angle 180°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 6 cm and central angle 90°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 4 cm and central angle 180°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 8 cm and central angle 90°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 8 cm and central angle 180°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="15/2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 10 cm and central angle 135°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 6 cm and central angle 120°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 10 cm and central angle 180°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="2/3π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 2 cm and central angle 60°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21/4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 7 cm and central angle 135°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 12 cm and central angle 135°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="21/4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 7 cm and central angle 135°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 3 cm and central angle 90°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14/5π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 7 cm and central angle 72°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 6 cm and central angle 60°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 12 cm and central angle 30°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 8 cm and central angle 90°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="5/6π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 5 cm and central angle 30°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15/2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 10 cm and central angle 135°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 12 cm and central angle 135°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="1π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 6 cm and central angle 30°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 12 cm and central angle 150°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11/2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 11 cm and central angle 90°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="2/3π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 2 cm and central angle 60°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/2π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 7 cm and central angle 90°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/3π cm | use angle/360 of circumference | retain exact π">
+        <w:prompt>A circle has radius 10 cm and central angle 60°. Find arc length in terms of π.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

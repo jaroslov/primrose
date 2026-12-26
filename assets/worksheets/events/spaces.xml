@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 4–6</w:item>
     <w:item id="3" answer="Check the definition or explanation against the stated geometric relationships.">Write 7–8</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="18 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 6 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 3 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="32 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 8 mains and 4 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="63 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 7 mains and 9 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 3 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 2 mains and 3 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="4 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 2 mains and 2 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 5 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 4 mains and 5 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="15 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 5 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 6 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="42 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 7 mains and 6 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="24 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 4 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 2 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="48 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 4 mains and 7 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 3 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="16 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 8 mains and 2 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 7 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="56 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 7 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="56 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 8 mains and 7 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="48 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 2 mains and 6 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="16 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 4 mains and 4 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 8 mains and 2 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="30 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 5 mains and 6 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="6 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 2 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="48 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="56 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 7 mains and 8 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="8 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 4 mains and 2 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="63 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 7 mains and 9 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="36 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 6 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="16 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 8 mains and 2 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 3 mains and 7 drinks. How many outcomes?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="36 | one choice from each set | multiply stage counts">
+        <w:prompt>A meal has 6 mains and 6 drinks. How many outcomes?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

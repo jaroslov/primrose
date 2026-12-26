@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 2</w:item>
     <w:item id="3" answer="Check the definition or explanation against the stated geometric relationships.">Write 3–4</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="45° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 45°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 32° and 148°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 31 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="86° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 86°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 69° and 111°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 23 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="65° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 65°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 34° and 146°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 19 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="80° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 80°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 64° and 116°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 49 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="66° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 66°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 28° and 152°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 39 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="52° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 52°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 43° and 137°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 19 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="80° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 80°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 50° and 130°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="19 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 43 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="53° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 53°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 32° and 148°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="14 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 33 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="46° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 46°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 65° and 115°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="26 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 57 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="51° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 51°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 54° and 126°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 55 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="46° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 46°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 52° and 128°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 45 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="82° | Use vertical angles and alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>A transversal crosses parallel lines. One angle is 82°. Prove its corresponding angle measure.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Yes | Converse of the same-side interior angle theorem. | Check the conclusion against the givens.">
+        <w:prompt>Same-side interior angles are 62° and 118°. Are the lines parallel? Why?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="26 | Equate alternate interior angles. | Check the conclusion against the givens.">
+        <w:prompt>Alternate interior angles on parallel lines are 2x+5 and 57 degrees. Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

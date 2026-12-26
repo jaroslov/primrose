@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Geometry source worksheets and Algebra 2 native practice."""
+"""Generate Geometry and Algebra 2 native practice."""
 import argparse
 import xml.etree.ElementTree as ET
 
@@ -77,7 +77,10 @@ def geometry_page(row, node, student, hint):
 
 def model(level,topic):
     if level=='Geometry':
-        return None
+        from compiler.proposals_algebra import geo_applied, geo_coordinate, geo_proofs
+        if topic in geo_coordinate.ROOMS:
+            return geo_coordinate
+        return geo_applied if topic.startswith(('m4','m5')) else geo_proofs
     from compiler.proposals_algebra import algii_first, algii_last
     return algii_first if topic.startswith(('m1','m2','m3')) else algii_last
 
@@ -89,4 +92,4 @@ if __name__=='__main__':
     mode.add_argument('--check',action='store_true')
     mode.add_argument('--write',action='store_true')
     args=parser.parse_args()
-    emit(generate_topics(TOPICS,args.course,LEVELS,model,geometry_page),args,parser)
+    emit(generate_topics(TOPICS,args.course,LEVELS,model,{"Geometry":geometry_page}),args,parser)

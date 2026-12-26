@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3–5</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="1/5 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 4, A&amp;notB 4, notA&amp;B 4, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/5 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 8, A&amp;notB 2, notA&amp;B 6, neither 4. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/11 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 6, A&amp;notB 6, notA&amp;B 4, neither 6. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="1/2 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 8, A&amp;notB 2, notA&amp;B 3, neither 3. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/16 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 5, A&amp;notB 3, notA&amp;B 6, neither 2. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/21 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 5, A&amp;notB 8, notA&amp;B 6, neither 2. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="7/19 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 7, A&amp;notB 2, notA&amp;B 5, neither 5. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/21 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 2, A&amp;notB 5, notA&amp;B 6, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/13 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 6, A&amp;notB 8, notA&amp;B 4, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="1/8 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 3, A&amp;notB 7, notA&amp;B 7, neither 7. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/15 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 2, A&amp;notB 6, notA&amp;B 2, neither 5. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/16 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 7, A&amp;notB 4, notA&amp;B 3, neither 2. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="5/24 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 5, A&amp;notB 7, notA&amp;B 7, neither 5. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/18 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 5, A&amp;notB 3, notA&amp;B 2, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/5 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 4, A&amp;notB 2, notA&amp;B 8, neither 6. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="1/6 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 4, A&amp;notB 5, notA&amp;B 8, neither 7. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/25 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 8, A&amp;notB 5, notA&amp;B 8, neither 4. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/6 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 2, A&amp;notB 3, notA&amp;B 2, neither 5. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="2/7 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 6, A&amp;notB 5, notA&amp;B 6, neither 4. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2/15 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 2, A&amp;notB 2, notA&amp;B 6, neither 5. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/15 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 2, A&amp;notB 3, notA&amp;B 7, neither 3. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/4 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 7, A&amp;notB 7, notA&amp;B 7, neither 7. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/10 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 6, A&amp;notB 5, notA&amp;B 7, neither 2. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/5 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 4, A&amp;notB 5, notA&amp;B 7, neither 4. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="6/13 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 6, A&amp;notB 2, notA&amp;B 2, neither 3. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6/17 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 6, A&amp;notB 3, notA&amp;B 5, neither 3. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/7 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 2, A&amp;notB 5, notA&amp;B 4, neither 3. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="1/3 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 6, A&amp;notB 6, notA&amp;B 4, neither 2. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/31 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 8, A&amp;notB 8, notA&amp;B 7, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1/11 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 2, A&amp;notB 8, notA&amp;B 4, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="4/19 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 4, A&amp;notB 5, notA&amp;B 7, neither 3. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/3 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 8, A&amp;notB 7, notA&amp;B 3, neither 6. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2/9 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 4, A&amp;notB 6, notA&amp;B 2, neither 6. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="5/18 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 5, A&amp;notB 3, notA&amp;B 4, neither 6. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/29 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 8, A&amp;notB 6, notA&amp;B 7, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8/23 | joint count over grand total | identify requested table cell">
+        <w:prompt>Table counts: A&amp;B 8, A&amp;notB 4, notA&amp;B 3, neither 8. Find P(A and B).</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

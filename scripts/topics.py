@@ -36,14 +36,14 @@ def generate_topics(topics, grade, labels, models, embedded=None):
             prev = key
             student = ET.SubElement(node,S+'student',book=row['book_id'],page=str(row['opening']))
             path = ROOT/'assets/worksheets'/name/(key+'.xml')
-            if model is None:
-                embedded(row, node, student, hint)
-                files[path] = xml(node)
-                continue
-            work = ET.SubElement(node,W+'work',kind='native')
-            sample, answer, _ = model.generate(topic,row['lesson'],10000)[0]
-            ET.SubElement(work,W+'objective').text = sample+' '+answer.split(' | ')[0]
-            ET.SubElement(work,W+'probe').text = hint
+            if embedded and level in embedded:
+                # Preserve the source page and its rubric for earlier saved attempts.
+                embedded[level](row,node,student,hint)
+            else:
+                work = ET.SubElement(node,W+'work',kind='native')
+                sample, answer, _ = model.generate(topic,row['lesson'],10000)[0]
+                ET.SubElement(work,W+'objective').text = sample+' '+answer.split(' | ')[0]
+                ET.SubElement(work,W+'probe').text = hint
             files[path] = build(path,lambda _,__,seed: model.generate(topic,row['lesson'],seed),node)
     return files
 

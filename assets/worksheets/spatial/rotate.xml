@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="cylinder; r=8 cm, h=11 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 11×8 rectangle around a vertical axis along its 11-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=12 cm, h=14 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 12×14 rectangle around an axis along the 14-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="cylinder; r=6 cm, h=9 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 9×6 rectangle around a vertical axis along its 9-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=12 cm, h=4 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 12×4 rectangle around an axis along the 4-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="cylinder; r=14 cm, h=3 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 3×14 rectangle around a vertical axis along its 3-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=12 cm, h=3 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 12×3 rectangle around an axis along the 3-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="cylinder; r=6 cm, h=5 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 5×6 rectangle around a vertical axis along its 5-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=4 cm, h=11 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 4×11 rectangle around an axis along the 11-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="cylinder; r=11 cm, h=4 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 4×11 rectangle around a vertical axis along its 4-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=8 cm, h=7 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 8×7 rectangle around an axis along the 7-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="cylinder; r=12 cm, h=10 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 10×12 rectangle around a vertical axis along its 10-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=8 cm, h=7 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 8×7 rectangle around an axis along the 7-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="cylinder; r=5 cm, h=2 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 2×5 rectangle around a vertical axis along its 2-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=7 cm, h=14 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 7×14 rectangle around an axis along the 14-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="cylinder; r=12 cm, h=7 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 7×12 rectangle around a vertical axis along its 7-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=8 cm, h=4 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 8×4 rectangle around an axis along the 4-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="cylinder; r=12 cm, h=6 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 6×12 rectangle around a vertical axis along its 6-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=4 cm, h=15 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 4×15 rectangle around an axis along the 15-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="cylinder; r=3 cm, h=5 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 5×3 rectangle around a vertical axis along its 5-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=10 cm, h=9 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 10×9 rectangle around an axis along the 9-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="cylinder; r=3 cm, h=6 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 6×3 rectangle around a vertical axis along its 6-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=12 cm, h=12 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 12×12 rectangle around an axis along the 12-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="cylinder; r=5 cm, h=2 cm | side on axis is height | other side is radius">
+        <w:prompt>Rotate a 2×5 rectangle around a vertical axis along its 2-cm side. Name solid, r, h.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="cylinder; r=7 cm, h=12 cm | axis side becomes height | perpendicular side becomes radius">
+        <w:prompt>Rotate a 7×12 rectangle around an axis along the 12-cm side. Name dimensions.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="rectangular prism | parallel congruent faces form bases | translation preserves shape">
+        <w:prompt>Translate a rectangle perpendicular to its plane and connect corresponding vertices. Name the solid.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

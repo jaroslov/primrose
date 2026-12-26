@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 30°, 50° and 30°, 50°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (3,7) and (24,56); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 90°, 35° and 90°, 35°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (2,7) and (8,28); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 35°, 55° and 35°, 55°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (3,4) and (6,8); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 70°, 40° and 70°, 40°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (2,7) and (10,35); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 35°, 85° and 35°, 85°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (6,7) and (30,35); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 85°, 55° and 85°, 55°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (6,7) and (66,77); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 65°, 90° and 65°, 90°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (3,4) and (33,44); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 60°, 80° and 60°, 80°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (4,5) and (28,35); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 60°, 40° and 60°, 40°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (2,5) and (10,25); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 55°, 50° and 55°, 50°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (2,7) and (18,63); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 60°, 65° and 60°, 65°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (2,3) and (22,33); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Yes by AA. | Matches two angle pairs. | Uses AA criterion.">
+        <w:prompt>Triangles have angles 90°, 65° and 90°, 65°. Are they similar?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="SSS; all corresponding sides have ratio 2. | Checks all side ratios. | Names SSS.">
+        <w:prompt>Sides are 3,4,5 and 6,8,10. Which criterion proves similarity?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Yes by SAS. | Checks two side ratios. | Uses included angle.">
+        <w:prompt>Corresponding sides are (5,7) and (45,63); included angles match. Similar?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

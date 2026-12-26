@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3–4</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 8 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 8,8,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 4 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 4,4,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 2 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 2,2,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 5 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 5,5,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 11 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 11,11,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 7 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 7,7,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 9 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 9,9,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 6 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 6,6,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 3 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 3,3,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 10 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 10,10,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 12 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 12,12,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="No; examples suggest a conjecture, not proof. | Distinguishes induction pattern. | Requires deductive proof.">
+        <w:prompt>A pattern holds for the first 13 examples. Does that prove it for all integers?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1²=1 is odd. | Provides a valid case. | Disproves universal claim.">
+        <w:prompt>Give a counterexample to ‘every integer square is even.’</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No unless n=1; equal sides alone do not make all three equal. | Tests all side lengths. | Uses a counterexample when n≠1.">
+        <w:prompt>A conjecture says all triangles with sides 13,13,1 are equilateral. Is it true?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

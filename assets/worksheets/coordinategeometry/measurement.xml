@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="measurement">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="measurement">
   <w:title>Area and Perimeter on the Coordinate Plane</w:title>
   <w:gate competency="coordinategeometry" level="measurement" after="triangles" />
   <s:student book="21970038" page="200" exercise="234" />
@@ -9,4 +9,174 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="2(2+3)=10. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(2,0),(2,3),(0,3). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 2,0 2,3 0,3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 2 by 3 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 4; perimeter 8. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 2. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="2(3+4)=14. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(3,0),(3,4),(0,4). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 3,0 3,4 0,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="12 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 3 by 4 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 9; perimeter 12. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 3. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="3">
+      <w:item id="1" answer="2(3+7)=20. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(3,0),(3,7),(0,7). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 3,0 3,7 0,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="21 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 3 by 7 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 9; perimeter 12. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 3. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="5">
+      <w:item id="1" answer="2(6+10)=32. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(6,0),(6,10),(0,10). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 6,0 6,10 0,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="60 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 6 by 10 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 36; perimeter 24. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 6. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="6">
+      <w:item id="1" answer="2(9+10)=38. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(9,0),(9,10),(0,10). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 9,0 9,10 0,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="90 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 9 by 10 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 81; perimeter 36. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 9. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="2(8+9)=34. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(8,0),(8,9),(0,9). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 8,0 8,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="72 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 8 by 9 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 64; perimeter 32. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 8. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="2(7+8)=30. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(7,0),(7,8),(0,8). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 7,0 7,8 0,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="56 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 7 by 8 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 49; perimeter 28. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 7. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="12">
+      <w:item id="1" answer="2(5+9)=28. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(5,0),(5,9),(0,9). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 5,0 5,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="45 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 5 by 9 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 25; perimeter 20. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 5. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="17">
+      <w:item id="1" answer="2(6+7)=26. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(6,0),(6,7),(0,7). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 6,0 6,7 0,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="42 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 6 by 7 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 36; perimeter 24. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 6. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="20">
+      <w:item id="1" answer="2(4+5)=18. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(4,0),(4,5),(0,5). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 4,0 4,5 0,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="20 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 4 by 5 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 16; perimeter 16. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 4. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="24">
+      <w:item id="1" answer="2(4+8)=24. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(4,0),(4,8),(0,8). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 4,0 4,8 0,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="32 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 4 by 8 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 16; perimeter 16. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 4. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="25">
+      <w:item id="1" answer="2(5+6)=22. | Adds side lengths. | Uses linear units.">
+        <w:prompt>A rectangle has vertices (0,0),(5,0),(5,6),(0,6). Find perimeter.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="rectangle">
+          <g:polygon id="0" points="0,0 5,0 5,6 0,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="30 square units. | Uses length×width. | Uses square units.">
+        <w:prompt>For the same 5 by 6 rectangle, find area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Area 25; perimeter 20. | Uses square formula. | Labels both measures.">
+        <w:prompt>A square has side 5. Find area and perimeter.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

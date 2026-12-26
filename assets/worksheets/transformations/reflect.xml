@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reflect">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reflect">
   <w:title>Reflections On and Off the Coordinate Plane</w:title>
   <w:gate competency="transformations" level="reflect" after="sequences" />
   <s:student book="21970038" page="286" exercise="308" />
@@ -9,4 +9,234 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(-3,3). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(3,3) across the y-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="3,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-3, 3], [-4, 3], [-3, 4]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[3, 3], [4, 3], [3, 4]] across y-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="3,3 4,3 3,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-3,3). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (3,3) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(2,-3). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(-2,-3) across the y-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-2,-3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[2, -3], [1, -3], [2, -2]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[-2, -3], [-1, -3], [-2, -2]] across y-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-3 -1,-3 -2,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(2,-3). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (-2,-3) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(-4,3). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(-4,-3) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-4,-3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-4, 3], [-3, 3], [-4, 2]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[-4, -3], [-3, -3], [-4, -2]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-4,-3 -3,-3 -4,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(4,-3). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (-4,-3) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(-1,2). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(-1,-2) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-1, 2], [0, 2], [-1, 1]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[-1, -2], [0, -2], [-1, -1]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 0,-2 -1,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(1,-2). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (-1,-2) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(1,1). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(-1,1) across the y-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[1, 1], [0, 1], [1, 2]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[-1, 1], [0, 1], [-1, 2]] across y-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,1 0,1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(1,1). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (-1,1) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(1,-2). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(1,2) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[1, -2], [2, -2], [1, -3]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[1, 2], [2, 2], [1, 3]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,2 2,2 1,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-1,2). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (1,2) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(-3,-4). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(-3,4) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-3,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-3, -4], [-2, -4], [-3, -5]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[-3, 4], [-2, 4], [-3, 5]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-3,4 -2,4 -3,5" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(3,4). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (-3,4) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(2,2). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(2,-2) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="2,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[2, 2], [3, 2], [2, 1]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[2, -2], [3, -2], [2, -1]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,-2 3,-2 2,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-2,-2). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (2,-2) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(-1,-2). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(-1,2) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-1, -2], [0, -2], [-1, -3]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[-1, 2], [0, 2], [-1, 3]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,2 0,2 -1,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(1,2). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (-1,2) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(4,-2). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(4,2) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="4,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[4, -2], [5, -2], [4, -3]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[4, 2], [5, 2], [4, 3]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="4,2 5,2 4,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,2). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (4,2) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(-4,-3). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(-4,3) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-4,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-4, -3], [-3, -3], [-4, -4]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[-4, 3], [-3, 3], [-4, 4]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-4,3 -3,3 -4,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(4,3). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (-4,3) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(4,-4). | Negates perpendicular coordinate. | Keeps parallel coordinate.">
+        <w:prompt>Reflect P=(4,4) across the x-axis.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="4,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[4, -4], [5, -4], [4, -5]] | Applies rule to all vertices. | Uses one axis consistently.">
+        <w:prompt>Reflect triangle [[4, 4], [5, 4], [4, 5]] across x-axis; list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="4,4 5,4 4,5" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,4). | Changes x sign. | Preserves y.">
+        <w:prompt>A reflection across y-axis maps (4,4) to what point?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

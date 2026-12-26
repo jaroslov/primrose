@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="72° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 5-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 16 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 32. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="120° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 3-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 2 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 4. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="72° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 5-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 5 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 10. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="120° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 3-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 12 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 24. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="60° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 6-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="23 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 23 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 46. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="36° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 10-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 7 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 14. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="24° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 15-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 18 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 36. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="20° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 18-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 21 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 42. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="45° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 8-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 8 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 16. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="90° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 4-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 8 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 16. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="120° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 3-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 15 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 30. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="40° | Divide a full turn equally. | Check the conclusion against the givens.">
+        <w:prompt>To inscribe a regular 9-gon, what central angle separates adjacent vertices?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17 cm | Step the radius around the circle six times, forming equilateral triangles. | Check the conclusion against the givens.">
+        <w:prompt>Construct a regular hexagon in a circle of radius 17 cm. Explain the compass setting.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17√2 | Join endpoints of perpendicular diameters. Use the diagonal. | Check the conclusion against the givens.">
+        <w:prompt>Inscribe a square in a circle of diameter 34. Describe the construction and find the side.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

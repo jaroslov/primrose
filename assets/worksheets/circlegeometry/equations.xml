@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equations">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equations">
   <w:title>Deriving the Equation of a Circle</w:title>
   <w:gate competency="circlegeometry" level="equations" after="sectors" />
   <s:student book="21979368" page="342" exercise="355" />
@@ -9,4 +9,246 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="(x−(-5))²+(y−(-8))²=64 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-5,-8) with radius 8.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-5" cy="-8" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(0))²+(y−(-7))²=64 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (0,-7) with radius 8.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="0" cy="-7" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(7))²+(y−(0))²=36 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (7,0) with radius 6.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="7" cy="0" rx="6" ry="6" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="(x−(1))²+(y−(-8))²=16 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (1,-8) with radius 4.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="-8" rx="4" ry="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(8))²+(y−(-4))²=25 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (8,-4) with radius 5.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="8" cy="-4" rx="5" ry="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(-2))²+(y−(-2))²=9 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-2,-2) with radius 3.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="-2" rx="3" ry="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="(x−(3))²+(y−(7))²=9 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (3,7) with radius 3.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="7" rx="3" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-3))²+(y−(3))²=4 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-3,3) with radius 2.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="3" rx="2" ry="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(-8))²+(y−(-6))²=16 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-8,-6) with radius 4.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-8" cy="-6" rx="4" ry="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="(x−(-8))²+(y−(5))²=64 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-8,5) with radius 8.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-8" cy="5" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(5))²+(y−(-6))²=49 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (5,-6) with radius 7.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="5" cy="-6" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(3))²+(y−(-3))²=49 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (3,-3) with radius 7.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="-3" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="(x−(0))²+(y−(-7))²=4 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (0,-7) with radius 2.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="0" cy="-7" rx="2" ry="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-7))²+(y−(4))²=81 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-7,4) with radius 9.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-7" cy="4" rx="9" ry="9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(6))²+(y−(4))²=36 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (6,4) with radius 6.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="6" cy="4" rx="6" ry="6" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="(x−(2))²+(y−(-7))²=49 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (2,-7) with radius 7.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="2" cy="-7" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-1))²+(y−(5))²=9 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-1,5) with radius 3.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="5" rx="3" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(3))²+(y−(-3))²=81 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (3,-3) with radius 9.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="-3" rx="9" ry="9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="(x−(4))²+(y−(4))²=25 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (4,4) with radius 5.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="4" cy="4" rx="5" ry="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-4))²+(y−(5))²=49 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-4,5) with radius 7.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-4" cy="5" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(0))²+(y−(4))²=9 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (0,4) with radius 3.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="0" cy="4" rx="3" ry="3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="(x−(-8))²+(y−(4))²=49 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-8,4) with radius 7.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-8" cy="4" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-7))²+(y−(6))²=36 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-7,6) with radius 6.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-7" cy="6" rx="6" ry="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(3))²+(y−(8))²=49 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (3,8) with radius 7.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="8" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="(x−(-7))²+(y−(3))²=25 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-7,3) with radius 5.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-7" cy="3" rx="5" ry="5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-1))²+(y−(-2))²=16 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-1,-2) with radius 4.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="-2" rx="4" ry="4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(-8))²+(y−(2))²=16 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-8,2) with radius 4.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-8" cy="2" rx="4" ry="4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="(x−(2))²+(y−(6))²=4 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (2,6) with radius 2.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="2" cy="6" rx="2" ry="2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-7))²+(y−(4))²=64 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-7,4) with radius 8.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-7" cy="4" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(-1))²+(y−(-7))²=64 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-1,-7) with radius 8.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="-7" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="(x−(-2))²+(y−(-2))²=36 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-2,-2) with radius 6.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="-2" rx="6" ry="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(1))²+(y−(-2))²=64 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (1,-2) with radius 8.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="-2" rx="8" ry="8" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(6))²+(y−(-2))²=81 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (6,-2) with radius 9.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="6" cy="-2" rx="9" ry="9" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="(x−(-3))²+(y−(-7))²=36 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-3,-7) with radius 6.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="-7" rx="6" ry="6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(x−(-8))²+(y−(-1))²=9 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-8,-1) with radius 3.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-8" cy="-1" rx="3" ry="3" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="(x−(-8))²+(y−(1))²=49 | use center-radius form | square radius">
+        <w:prompt>Write the standard equation of a circle centered (-8,1) with radius 7.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-8" cy="1" rx="7" ry="7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

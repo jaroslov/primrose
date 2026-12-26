@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 diagram</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 tree height</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="24 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 3 m pole casts a 7 m shadow. A tree casts 56 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 7 m shadow. A building shadow is 56 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="28 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 3 m away. Mirror to wall: 56 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="8 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 2 m pole casts a 7 m shadow. A tree casts 28 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 7 m shadow. A building shadow is 28 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 28 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="6 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 3 m pole casts a 4 m shadow. A tree casts 8 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 4 m shadow. A building shadow is 8 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 3 m away. Mirror to wall: 8 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="10 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 2 m pole casts a 7 m shadow. A tree casts 35 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 7 m shadow. A building shadow is 35 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="105/4 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 35 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="30 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 6 m pole casts a 7 m shadow. A tree casts 35 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 7 m shadow. A building shadow is 35 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35/4 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 6 m away. Mirror to wall: 35 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="66 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 6 m pole casts a 7 m shadow. A tree casts 77 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 7 m shadow. A building shadow is 77 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="77/4 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 6 m away. Mirror to wall: 77 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="33 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 3 m pole casts a 4 m shadow. A tree casts 44 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 4 m shadow. A building shadow is 44 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 3 m away. Mirror to wall: 44 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="28 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 4 m pole casts a 5 m shadow. A tree casts 35 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 5 m shadow. A building shadow is 35 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="105/8 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 4 m away. Mirror to wall: 35 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="10 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 2 m pole casts a 5 m shadow. A tree casts 25 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 5 m shadow. A building shadow is 25 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75/4 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 25 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="18 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 2 m pole casts a 7 m shadow. A tree casts 63 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 7 m shadow. A building shadow is 63 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="189/4 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 63 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="22 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 2 m pole casts a 3 m shadow. A tree casts 33 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 3 m shadow. A building shadow is 33 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="99/4 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 2 m away. Mirror to wall: 33 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="45 m. | Uses similar triangles. | Matches height/shadow ratio.">
+        <w:prompt>A 5 m pole casts a 7 m shadow. A tree casts 63 m. Find tree height.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="13.5 m. | Uses same sun angle. | Scales corresponding sides.">
+        <w:prompt>A 1.5 m person casts a 7 m shadow. A building shadow is 63 m. Find building height.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="189/10 m. | Sets similar-triangle ratio. | Solves for height.">
+        <w:prompt>Eyes 1.5 m high see a wall top in a ground mirror 5 m away. Mirror to wall: 63 m. Find height.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

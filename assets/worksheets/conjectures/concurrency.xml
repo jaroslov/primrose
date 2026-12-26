@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3–4</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1a</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="40 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 60. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 64 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 64. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 20 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 20 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="22 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 33. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 65 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 65. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 11 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 11 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="26 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 39. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 75 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 75. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 13 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 13 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="22 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 33. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 33 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 33. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 11 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 11 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="32 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 48. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 29 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 29. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 16 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 16 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="42 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 63. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 28 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 28. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 21 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 21 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="44 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 66. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 33 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 33. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 22 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 22 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="36 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 54. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 38 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 38. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 18 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 18 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="14 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 21. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 36 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 36. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 7 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 7 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="10 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 15. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 49 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 49. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 5 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 5 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="30 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 45. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 46 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 46. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 15 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 15 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="24 | Use the 2:1 division of the median. | Check the conclusion against the givens.">
+        <w:prompt>A median has length 36. How far is the centroid from the vertex?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Circumcenter, PC = 29 | P is equidistant from all vertices. | Check the conclusion against the givens.">
+        <w:prompt>Perpendicular bisectors meet at P in △ABC. PA = 29. Name P and find PC.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Incenter, 12 cm | I is equidistant from the sides. | Check the conclusion against the givens.">
+        <w:prompt>Angle bisectors meet at I, 12 cm from line AB. Name I and find its distance to line BC.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

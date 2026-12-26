@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 2</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1a</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="-1/2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-4, -1, 4] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-2, 8, 1] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-1/2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-3, 2, -3] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="0 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-4, 1, 2] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-4, 4, 4] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-4, 0, 7] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="5 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-3, 10, 3] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17/2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [10, 7, 10] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [3, 4, 1] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="9/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [3, -2, 10] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="39/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [10, 10, 9] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [4, 6, -5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="-1 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-3, 2, -5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [9, -2, -4] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13/2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [9, 10, -3] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="7/2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-1, 5, 5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [8, 4, -5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-11/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-4, -5, 3] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="11/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [2, 0, 9] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1/2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [1, 3, -5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [1, 8, 0] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="25/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [8, 4, 9] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-2, 9, 1] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="-5/2 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-1, -4, -1] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="5 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-2, 10, 2] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [0, -2, 4] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-1, 7, 2] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="25/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [8, 9, -1] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="17/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-4, 6, 9] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-1, 10, 9] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="-3 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [3, -5, -5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [2, 6, 5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [0, 8, 9] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="-3 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [-4, -4, 0] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19/4 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [4, 9, -3] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="0 | multiply each value by probability | add weighted values">
+        <w:prompt>Payoffs [3, -4, 5] have probabilities 1/4,1/2,1/4. Find expected value.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

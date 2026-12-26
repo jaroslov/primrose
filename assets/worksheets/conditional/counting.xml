@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="120 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 6 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 4 can be formed from 6 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5040 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 4 officers in order from 10 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="11880 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 4 officers in order from 12 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="91 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 2 can be formed from 14 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="90 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 2 officers in order from 10 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="110 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 2 officers in order from 11 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="715 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 4 can be formed from 13 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15120 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 5 officers in order from 9 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="1680 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 4 officers in order from 8 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="56 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 3 can be formed from 8 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2520 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 5 officers in order from 7 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="182 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 2 officers in order from 14 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="220 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 3 can be formed from 12 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="336 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 8 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="17160 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 4 officers in order from 13 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="1287 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 5 can be formed from 13 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="990 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 11 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="120 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 6 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 4 can be formed from 6 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24024 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 4 officers in order from 14 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="2520 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 5 officers in order from 7 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 2 can be formed from 9 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="990 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 11 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="990 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 11 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 5 can be formed from 7 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5040 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 4 officers in order from 10 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="56 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 2 officers in order from 8 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 2 can be formed from 6 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2184 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 14 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="3024 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 4 officers in order from 9 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 4 can be formed from 7 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="210 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 7 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="30 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 2 officers in order from 6 students. Find number of outcomes.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="21 | order does not matter | use the combination formula">
+        <w:prompt>How many committees of 5 can be formed from 7 students?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="120 | order matters: permutation | n!/(n−k)!">
+        <w:prompt>Choose 3 officers in order from 6 students. Find number of outcomes.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

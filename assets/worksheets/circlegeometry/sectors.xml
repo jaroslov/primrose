@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="12π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 6 and central angle 120°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(3/2π − (9√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 3 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="9/4π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 3 and central angle 90°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25/4π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(32/3π − (64√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 8 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="24π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 12 and central angle 60°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(27/2π − (81√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 9 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="25/6π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 5 and central angle 60°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/4π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(27/2π − (81√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 9 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="80/3π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 8 and central angle 150°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(8/3π − (16√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 4 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="15π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 6 and central angle 150°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 10.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(49/6π − (49√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 7 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="605/12π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 11 and central angle 150°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2/3π − (4√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 2 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="72π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 12 and central angle 180°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="81/4π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 9.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2/3π − (4√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 2 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="50/3π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 10 and central angle 60°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/4π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 3.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(8/3π − (16√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 4 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="121/2π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 11 and central angle 180°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 8.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(2/3π − (4√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 2 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="15π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 6 and central angle 150°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25/4π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 5.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(8/3π − (16√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 4 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="81/4π square units | use angle/360 of circle area | square the radius">
+        <w:prompt>Find sector area for radius 9 and central angle 90°.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="49/4π square units | 90° is one-fourth turn | use πr² fraction">
+        <w:prompt>At 3:00, clock hands form 90°. Find sector area for radius 7.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="(49/6π − (49√3)/4) | segment = sector − triangle | equilateral triangle area is r²√3/4">
+        <w:prompt>For radius 7 and angle 60°, give segment area in terms of π and √3.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

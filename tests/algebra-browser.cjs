@@ -8,8 +8,8 @@ const origin=process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
  const errors=[];
  page.on('pageerror',err=>errors.push(err));
  await page.goto(origin+'/map.html');
- const courses=await page.evaluate(()=>Object.keys(practiceBooks).filter(id=>['Algebra 2','Algebra 1','Grade 8','Grade 7','Grade 6'].includes(practiceBooks[id].level)));
- assert.equal(courses.length,63);
+ const courses=await page.evaluate(()=>Object.keys(practiceBooks).filter(id=>['Geometry','Algebra 2','Algebra 1','Grade 8','Grade 7','Grade 6'].includes(practiceBooks[id].level)));
+ assert.equal(courses.length,76);
  let rooms=0,total=0;
  for(const course of courses){
    const key=await page.evaluate(id=>practiceBooks[id].entry,course);
@@ -47,6 +47,6 @@ const origin=process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
    }
  }
  console.log(rooms,total);
- assert.equal(rooms,252);assert.equal(total,3024);assert.deepEqual(errors,[]);
+ assert.equal(rooms,310);assert.equal(total,3720);assert.deepEqual(errors,[]);
  }finally{await browser.close()}
 })();

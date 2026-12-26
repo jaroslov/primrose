@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="translate">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="translate">
   <w:title>Translations On and Off the Coordinate Plane</w:title>
   <w:gate competency="transformations" level="translate" entry="yes" />
   <s:student book="21970038" page="256" exercise="268" />
@@ -9,4 +9,234 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="P′=(-1,4). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(3,3) by vector (-4,1).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="3,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-1, 4], [0, 4], [-1, 5]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[3, 3], [4, 3], [3, 4]] by (-4,1); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="3,3 4,3 3,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-1,4). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (3,3) left 4 and up 1. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="P′=(-1,-6). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(-2,-3) by vector (1,-3).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-2,-3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-1, -6], [0, -6], [-1, -5]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[-2, -3], [-1, -3], [-2, -2]] by (1,-3); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-2,-3 -1,-3 -2,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-3,0). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (-2,-3) left 1 and up 3. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="P′=(-7,-1). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(-4,-3) by vector (-3,2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-4,-3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-7, -1], [-6, -1], [-7, 0]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[-4, -3], [-3, -3], [-4, -2]] by (-3,2); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-4,-3 -3,-3 -4,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-7,-1). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (-4,-3) left 3 and up 2. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="P′=(1,2). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(-1,-2) by vector (2,4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[1, 2], [2, 2], [1, 3]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[-1, -2], [0, -2], [-1, -1]] by (2,4); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,-2 0,-2 -1,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-3,2). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (-1,-2) left 2 and up 4. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="P′=(-4,4). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(-1,1) by vector (-3,3).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-4, 4], [-3, 4], [-4, 5]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[-1, 1], [0, 1], [-1, 2]] by (-3,3); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,1 0,1 -1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,4). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (-1,1) left 3 and up 3. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="P′=(-3,6). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(1,2) by vector (-4,4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-3, 6], [-2, 6], [-3, 7]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[1, 2], [2, 2], [1, 3]] by (-4,4); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="1,2 2,2 1,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-3,6). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (1,2) left 4 and up 4. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="P′=(-2,0). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(-3,4) by vector (1,-4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-3,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[-2, 0], [-1, 0], [-2, 1]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[-3, 4], [-2, 4], [-3, 5]] by (1,-4); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-3,4 -2,4 -3,5" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,8). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (-3,4) left 1 and up 4. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="P′=(5,-6). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(2,-2) by vector (3,-4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="2,-2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[5, -6], [6, -6], [5, -5]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[2, -2], [3, -2], [2, -1]] by (3,-4); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="2,-2 3,-2 2,-1" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-1,2). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (2,-2) left 3 and up 4. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="P′=(2,0). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(-1,2) by vector (3,-2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-1,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[2, 0], [3, 0], [2, 1]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[-1, 2], [0, 2], [-1, 3]] by (3,-2); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-1,2 0,2 -1,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-4,4). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (-1,2) left 3 and up 2. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="P′=(5,0). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(4,2) by vector (1,-2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="4,2" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[5, 0], [6, 0], [5, 1]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[4, 2], [5, 2], [4, 3]] by (1,-2); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="4,2 5,2 4,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(3,4). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (4,2) left 1 and up 2. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="P′=(0,-1). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(-4,3) by vector (4,-4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="-4,3" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[0, -1], [1, -1], [0, 0]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[-4, 3], [-3, 3], [-4, 4]] by (4,-4); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="-4,3 -3,3 -4,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(-8,7). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (-4,3) left 4 and up 4. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="P′=(8,3). | Adds Δx. | Adds Δy.">
+        <w:prompt>Translate P=(4,4) by vector (4,-1).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="P">
+          <g:points id="0" points="4,4" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="2" answer="[[8, 3], [9, 3], [8, 4]] | Uses same vector. | Moves every vertex equally.">
+        <w:prompt>Translate triangle [[4, 4], [5, 4], [4, 5]] by (4,-1); list image vertices.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="preimage">
+          <g:polygon id="0" points="4,4 5,4 4,5" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10" label="image grid" />
+      </w:item>
+      <w:item id="3" answer="(0,5). | Interprets directions. | Adds signed shifts.">
+        <w:prompt>Translate point (4,4) left 4 and up 1. Give image.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1b–c</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1d–e</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="An odd integer is not divisible by 20. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 20, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 10, its area differs from 100. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 10 has area 100” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 200°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 100° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="An odd integer is not divisible by 44. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 44, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 22, its area differs from 484. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 22 has area 484” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 224°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 112° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="An odd integer is not divisible by 16. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 16, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 8, its area differs from 64. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 8 has area 64” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 196°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 98° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="An odd integer is not divisible by 12. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 12, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 6, its area differs from 36. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 6 has area 36” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 192°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 96° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="An odd integer is not divisible by 50. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 50, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 25, its area differs from 625. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 25 has area 625” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 230°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 115° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="An odd integer is not divisible by 40. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 40, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 20, its area differs from 400. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 20 has area 400” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 220°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 110° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="An odd integer is not divisible by 10. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 10, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 5, its area differs from 25. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 5 has area 25” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 190°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 95° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="An odd integer is not divisible by 36. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 36, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 18, its area differs from 324. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 18 has area 324” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 216°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 108° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="An odd integer is not divisible by 52. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 52, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 26, its area differs from 676. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 26 has area 676” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 232°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 116° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="An odd integer is not divisible by 32. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 32, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 16, its area differs from 256. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 16 has area 256” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 212°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 106° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="An odd integer is not divisible by 48. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 48, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 24, its area differs from 576. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 24 has area 576” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 228°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 114° each.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="An odd integer is not divisible by 46. | Reverse and negate both clauses. | Check the conclusion against the givens.">
+        <w:prompt>Write the contrapositive: If an integer is divisible by 46, it is even.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="If its side differs from 23, its area differs from 529. True. | Side lengths are positive. | Check the conclusion against the givens.">
+        <w:prompt>Give the inverse of “a square of side 23 has area 529” for squares. Is it true?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="They sum to 226°, above 180°. | Assume both exist and apply the triangle sum. | Check the conclusion against the givens.">
+        <w:prompt>Prove by contradiction that a triangle cannot have two angles of 113° each.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

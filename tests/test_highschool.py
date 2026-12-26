@@ -21,11 +21,9 @@ class HighSchoolTests(unittest.TestCase):
                 pages[course] += len(runs[target])
                 node = ET.parse(tranches.ASSETS/'worksheets'/(target+'.xml'))
                 if course=='Geometry':
-                    self.assertEqual(row['status'],'embedded')
                     self.assertIn(int(row['exercise_pages']), runs[target])
                     items = node.findall(W+'work/'+W+'item')
                     self.assertEqual(len({item.text for item in items}),3)
-                    continue
                 self.assertEqual(row['status'],'native')
                 sets = read_sets(node.find(W+'variants'))
                 self.assertEqual(len(sets),12,target)

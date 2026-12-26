@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 2</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="55°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 55°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="70°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 70°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 30°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="4">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="45°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 45°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="7">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="35°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 35°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="8">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="50°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 50°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="10">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 25°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="11">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="65°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 65°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="16">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="60°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 60°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="20">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="75°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 75°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="22">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 40°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="28">
+      <w:item id="1" answer="A=C; transitive property. | Links equal quantities. | Names valid deduction.">
+        <w:prompt>If A=B and B=C, what conclusion follows?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="80°. | Uses vertical angle theorem. | Keeps equal measure.">
+        <w:prompt>One angle at an intersection measures 80°. What is the vertically opposite angle?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="No; a non-square rectangle is a counterexample. | Reverses hypothesis/conclusion. | Checks a rectangle that is not square.">
+        <w:prompt>Is the converse of ‘if a figure is a square, it is a rectangle’ true?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

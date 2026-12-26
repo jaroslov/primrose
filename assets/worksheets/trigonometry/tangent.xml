@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="tanθ=20/21; θ≈44°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=20 and adjacent=21, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=20/21. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="tanθ=8/15; θ≈28°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=8 and adjacent=15, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=8/15. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="tanθ=3/4; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=3 and adjacent=4, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=3/4. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="tanθ=7/24; θ≈16°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=7 and adjacent=24, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=7/24. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="tanθ=10/24; θ≈23°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=10 and adjacent=24, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=10/24. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="tanθ=12/16; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=12 and adjacent=16, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=12/16. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="tanθ=12/35; θ≈19°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=12 and adjacent=35, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=12/35. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="tanθ=9/12; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=9 and adjacent=12, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=9/12. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="tanθ=5/12; θ≈23°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=5 and adjacent=12, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=5/12. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="tanθ=15/20; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=15 and adjacent=20, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=15/20. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="tanθ=6/8; θ≈37°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=6 and adjacent=8, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=6/8. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="tanθ=9/40; θ≈13°. | Uses opposite/adjacent. | Uses inverse tangent.">
+        <w:prompt>If opposite=9 and adjacent=40, give tan θ and θ to nearest degree.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="Opposite/adjacent. | Identifies tangent. | Names sides relative to θ.">
+        <w:prompt>A right triangle has tan θ=9/40. What ratio is this?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°. | Uses inverse tangent. | Chooses acute angle.">
+        <w:prompt>If tan θ=1, find acute θ.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

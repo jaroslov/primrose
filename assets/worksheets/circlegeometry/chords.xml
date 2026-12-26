@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 chord equation</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 length and explanation</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="3 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 3,7 and 7,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="38/5 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (7,2) and (5,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="3 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 5,3 and 5,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (4,7) and (2,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="6 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 8,9 and 12,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (7,5) and (2,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="6/5 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 6,2 and 10,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="66/5 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (7,6) and (5,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="11/3 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 11,2 and 6,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 9 and inside 7. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (4,7) and (4,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="5/3 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 5,3 and 9,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17/2 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (5,5) and (4,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="4/3 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 3,4 and 9,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 3 and inside 9. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (3,3) and (3,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="1/3 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 2,2 and 12,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (6,8) and (3,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="30 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 12,5 and 2,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (7,5) and (2,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="20/9 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 5,4 and 9,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 8 and inside 10. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="41/3 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (5,5) and (3,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="44 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 12,11 and 3,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 4 and inside 5. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (2,2) and (1,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="3 | multiply segments on each chord | set the products equal">
+        <w:prompt>Intersecting chords have segments 2,6 and 4,x. Find x.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | use t²=external×whole secant | whole secant is outside plus inside">
+        <w:prompt>From P draw a tangent and a secant with outside 2 and inside 6. Find tangent length.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="119 | external×whole products match | subtract external segment from whole">
+        <w:prompt>From P two secants have (external, internal) lengths (8,7) and (1,x). Find x.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="theorems">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="theorems">
   <w:title>Proving Triangle Congruence Theorems</w:title>
   <w:gate competency="congruence" level="theorems" after="symmetry" />
   <s:student book="21970038" page="378" exercise="401" />
@@ -9,4 +9,354 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">2a–b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="" arcs="ABC" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="" arcs="FDE" right="" points="5.390000000000001,-4.62 -5.390000000000001,-4.62 2.31,5.390000000000001" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="SSS. △CAB ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="CA AB BC" arcs="" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="ED DF FE" arcs="" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="SAS. △BCA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="BC BA" arcs="B" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="FD FE" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="HL. △CAB ≅ △EFD. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="AB CA" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EFD" ticks="FD EF" arcs="" right="E" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="SAS. △CAB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="CA CB" arcs="C" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="FE FD" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="BA BC" arcs="A" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="DF DE" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="AAS. △BCA ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="CA" arcs="BC" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="ED" arcs="FE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="" arcs="CBA" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="" arcs="FDE" right="" points="5.390000000000001,-4.62 -5.390000000000001,-4.62 2.31,5.390000000000001" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="HL. △CBA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="BA CB" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="DE FD" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="" arcs="ACB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="" arcs="DFE" right="" points="5.390000000000001,-4.62 -5.390000000000001,-4.62 2.31,5.390000000000001" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="SSS. △BCA ≅ △EFD. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="BC CA AB" arcs="" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EFD" ticks="EF FD DE" arcs="" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="AAS. △ABC ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="BC" arcs="AB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="ED" arcs="FE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="SSS. △CAB ≅ △EFD. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="CA AB BC" arcs="" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EFD" ticks="EF FD DE" arcs="" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="" arcs="BCA" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="" arcs="DEF" right="" points="5.390000000000001,-4.62 -5.390000000000001,-4.62 2.31,5.390000000000001" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="ASA. △ACB ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="AC" arcs="AC" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="ED" arcs="ED" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="CA CB" arcs="A" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="DE DF" arcs="E" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="SAS. △BCA ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="BC BA" arcs="B" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="FE FD" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="SSS. △BAC ≅ △DEF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="BA AC CB" arcs="" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="DE EF FD" arcs="" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="BA BC" arcs="A" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="DF DE" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="ASA. △CBA ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="CB" arcs="CB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="FE" arcs="FE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="SSS. △CAB ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="CA AB BC" arcs="" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="FD DE EF" arcs="" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="" arcs="ACB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="" arcs="DFE" right="" points="5.390000000000001,-4.62 -5.390000000000001,-4.62 2.31,5.390000000000001" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="SSS. △BCA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="BC CA AB" arcs="" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="FD DE EF" arcs="" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="SAS. △ACB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="AC AB" arcs="A" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="FE FD" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="CB CA" arcs="B" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="FD FE" arcs="D" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="ASA. △CBA ≅ △DFE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="CB" arcs="CB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="DF" arcs="DF" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="SSS. △BAC ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="BA AC CB" arcs="" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="ED DF FE" arcs="" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="AB AC" arcs="B" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="DF DE" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="HL. △ACB ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="CB AC" arcs="" right="A" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="DE FD" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="SAS. △CAB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="CA CB" arcs="C" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="FE FD" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="No. SSA does not guarantee congruence. | The given angle is not included. Two triangles can be possible. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="BC BA" arcs="C" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="ED EF" arcs="D" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="ASA. △ABC ≅ △EDF. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="AB" arcs="AB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="ED" arcs="ED" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="HL. △CBA ≅ △FDE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="BA CB" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="DE FD" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="HL. △CAB ≅ △FED. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Can you prove congruence from the marks alone? Explain.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CAB" ticks="AB CA" arcs="" right="C" points="-7,-6 7,-6 -7,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="ED FE" arcs="" right="F" points="7,-6 -7,-6 7,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="No. AAA does not guarantee congruence. | The scale can differ. | Check the conclusion against the givens.">
+        <w:prompt>Do the givens prove congruence? Cite a criterion or explain the gap.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="" arcs="BAC" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="" arcs="EDF" right="" points="5.390000000000001,-4.62 -5.390000000000001,-4.62 2.31,5.390000000000001" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="ASA. △BAC ≅ △DFE. | Match each marked part and justify the criterion. | Check the conclusion against the givens.">
+        <w:prompt>Are these triangles congruent by the markings? Justify your answer.</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="BA" arcs="BA" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="DF" arcs="DF" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

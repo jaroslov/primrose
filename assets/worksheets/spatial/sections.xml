@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c–d</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="circle of radius 6 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 6 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 12 by 7 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 6, height 7. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 12, height 7 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 6, height 7. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="circle of radius 3 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 3 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 6 by 6 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 3, height 6. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 6, height 6 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 3, height 6. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="circle of radius 3 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 3 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 6 by 10 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 3, height 10. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 6, height 10 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 3, height 10. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="circle of radius 5 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 5 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 10 by 14 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 5, height 14. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 10, height 14 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 5, height 14. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="circle of radius 8 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 8 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 16 by 13 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 8, height 13. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 16, height 13 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 8, height 13. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="circle of radius 6 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 6 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 12 by 10 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 6, height 10. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 12, height 10 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 6, height 10. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="circle of radius 8 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 8 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 16 by 11 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 8, height 11. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 16, height 11 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 8, height 11. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="circle of radius 10 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 10 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 20 by 9 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 10, height 9. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 20, height 9 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 10, height 9. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="circle of radius 10 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 10 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 20 by 3 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 10, height 3. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 20, height 3 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 10, height 3. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="circle of radius 7 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 7 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 14 by 3 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 7, height 3. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 14, height 3 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 7, height 3. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="11">
+      <w:item id="1" answer="circle of radius 9 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 9 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 18 by 6 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 9, height 6. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 18, height 6 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 9, height 6. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="circle of radius 3 | plane passes through center | section matches great circle">
+        <w:prompt>A plane through the center of a sphere of radius 3 makes what cross-section?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="rectangle 6 by 8 | parallel cut spans diameter | height matches cylinder">
+        <w:prompt>A cylinder has radius 3, height 8. Give the shape and dimensions of an axial section.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="triangle; base 6, height 8 | plane includes cone axis | base is a diameter">
+        <w:prompt>A cone has radius 3, height 8. A plane through vertex and axis makes what section?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

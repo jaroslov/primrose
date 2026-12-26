@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">2</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="17. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 8, AB = 25. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 4, AB = 13. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 2, AB = 7. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="11. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 5, AB = 16. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="23. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 11, AB = 34. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 7, AB = 22. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="19. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 9, AB = 28. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="13. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 6, AB = 19. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 3, AB = 10. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 10, AB = 31. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 12, AB = 37. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="Exactly one. | Uses two-point postulate. | Distinguishes a line from a segment.">
+        <w:prompt>How many lines pass through two distinct points?</w:prompt>
+      </w:item>
+      <w:item id="2" answer="0, 1, 2. | Identifies the line and ray. | Identifies segment endpoints.">
+        <w:prompt>How many endpoints do a line, ray and segment have, respectively?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="27. | Uses segment addition. | Subtracts lengths.">
+        <w:prompt>M is between A and B. AM = 13, AB = 40. Find MB.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

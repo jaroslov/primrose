@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="lateral 40; total 56 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 4, slant height 5. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 72π; total 108π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 6, slant height 12. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="lateral 48; total 57 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 3, slant height 8. Find lateral and total area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="lateral 112π; total 161π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 7, slant height 16. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="total 36π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 3. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="lateral 320; total 420 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 10, slant height 16. Find lateral and total area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="lateral 33π; total 42π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 3, slant height 11. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 80π; total 105π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 5, slant height 16. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="total 256π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 8. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="lateral 140; total 189 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 7, slant height 10. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 66; total 75 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 3, slant height 11. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="lateral 120π; total 220π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 10, slant height 12. Find lateral and total area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="total 16π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 2. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 40π; total 65π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 5, slant height 8. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="lateral 36; total 45 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 3, slant height 6. Find lateral and total area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="lateral 150π; total 250π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 10, slant height 15. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="total 144π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 6. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="lateral 70π; total 119π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 7, slant height 10. Find lateral and total area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="lateral 120; total 136 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 4, slant height 15. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 224; total 273 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 7, slant height 16. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="total 400π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 10. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="lateral 192; total 256 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 8, slant height 12. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 154; total 203 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 7, slant height 11. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="total 256π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 8. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="lateral 60π; total 76π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 4, slant height 15. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 208; total 272 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 8, slant height 13. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="total 196π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 7. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="lateral 12; total 16 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 2, slant height 3. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 300; total 400 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 10, slant height 15. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="total 100π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 5. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="total 100π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 5. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="lateral 36π; total 45π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 3, slant height 12. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="lateral 21π; total 30π square units | use lateral plus base(s) | add the circular base area">
+        <w:prompt>Cone radius 3, slant height 7. Find lateral and total area.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="lateral 220; total 320 square units | use half perimeter times slant height | add square base area">
+        <w:prompt>Square pyramid side 10, slant height 11. Find lateral and total area.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="total 36π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 3. Find total surface area.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="total 256π square units | use 4πr² | sphere has no separate base area">
+        <w:prompt>Sphere radius 8. Find total surface area.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="quadrilaterals">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="quadrilaterals">
   <w:title>Classifying Quadrilaterals on the Coordinate Plane</w:title>
   <w:gate competency="coordinategeometry" level="quadrilaterals" after="lines" />
   <s:student book="21970038" page="152" exercise="176" />
@@ -9,4 +9,174 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(2,0),(2,6),(0,6).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 2,0 2,6 0,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2,6,2,6. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 2 and height 6. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(3,0),(3,6),(0,6).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 3,0 3,6 0,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3,6,3,6. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 3 and height 6. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(3,0),(3,7),(0,7).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 3,0 3,7 0,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3,7,3,7. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 3 and height 7. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(4,0),(4,7),(0,7).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 4,0 4,7 0,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="4,7,4,7. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 4 and height 7. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(3,0),(3,8),(0,8).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 3,0 3,8 0,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="3,8,3,8. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 3 and height 8. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(7,0),(7,2),(0,2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 7,0 7,2 0,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="7,2,7,2. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 7 and height 2. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(9,0),(9,6),(0,6).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 9,0 9,6 0,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9,6,9,6. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 9 and height 6. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(8,0),(8,2),(0,2).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 8,0 8,2 0,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="8,2,8,2. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 8 and height 2. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(8,0),(8,4),(0,4).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 8,0 8,4 0,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="8,4,8,4. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 8 and height 4. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(7,0),(7,6),(0,6).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 7,0 7,6 0,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="7,6,7,6. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 7 and height 6. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Rectangle; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(8,0),(8,9),(0,9).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 8,0 8,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="8,9,8,9. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 8 and height 9. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Square; opposite sides equal and adjacent sides perpendicular. | Checks slopes/lengths. | Uses quadrilateral properties.">
+        <w:prompt>Classify vertices (0,0),(9,0),(9,9),(0,9).</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="vertices">
+          <g:polygon id="0" points="0,0 9,0 9,9 0,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="9,9,9,9. | Uses coordinate differences. | Pairs opposite sides.">
+        <w:prompt>For this rectangle, give side lengths.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="Only if width equals height; then it is a square. | Compares dimensions. | Distinguishes square.">
+        <w:prompt>A rectangle has width 9 and height 9. Are all sides congruent?</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

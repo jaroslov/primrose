@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="20/29. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=20, adjacent=21, hypotenuse=29. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20/21. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 20, adjacent 21, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="21/29. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 21 and hypotenuse 29, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="8/17. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=8, adjacent=15, hypotenuse=17. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8/15. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 8, adjacent 15, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15/17. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 15 and hypotenuse 17, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="3/5. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=3, adjacent=4, hypotenuse=5. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3/4. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 3, adjacent 4, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="4/5. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 4 and hypotenuse 5, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="7/25. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=7, adjacent=24, hypotenuse=25. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7/24. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 7, adjacent 24, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24/25. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 24 and hypotenuse 25, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="10/26. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=10, adjacent=24, hypotenuse=26. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10/24. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 10, adjacent 24, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24/26. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 24 and hypotenuse 26, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="12/20. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=12, adjacent=16, hypotenuse=20. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12/16. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 12, adjacent 16, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="16/20. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 16 and hypotenuse 20, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="12/37. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=12, adjacent=35, hypotenuse=37. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12/35. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 12, adjacent 35, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35/37. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 35 and hypotenuse 37, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="9/15. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=9, adjacent=12, hypotenuse=15. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/12. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 9, adjacent 12, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12/15. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 12 and hypotenuse 15, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="5/13. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=5, adjacent=12, hypotenuse=13. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5/12. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 5, adjacent 12, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12/13. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 12 and hypotenuse 13, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="15/25. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=15, adjacent=20, hypotenuse=25. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15/20. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 15, adjacent 20, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20/25. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 20 and hypotenuse 25, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="6/10. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=6, adjacent=8, hypotenuse=10. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6/8. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 6, adjacent 8, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8/10. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 8 and hypotenuse 10, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="9/41. | Uses opposite/hypotenuse. | Labels ratio correctly.">
+        <w:prompt>A right triangle has opposite=9, adjacent=40, hypotenuse=41. Find sin θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9/40. | Uses opposite/adjacent. | Keeps reference angle.">
+        <w:prompt>For opposite 9, adjacent 40, write tan θ.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40/41. | Uses adjacent/hypotenuse. | Names cosine.">
+        <w:prompt>For adjacent 40 and hypotenuse 41, write cos θ.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

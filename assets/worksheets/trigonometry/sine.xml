@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 2</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1a</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="sinθ=20/29; cosθ=21/29. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 20, adjacent 21, hypotenuse 29, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 29 and sin θ=20/29. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="20/29. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 20/29. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="sinθ=8/17; cosθ=15/17. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 8, adjacent 15, hypotenuse 17, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 17 and sin θ=8/17. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8/17. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 8/17. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="sinθ=3/5; cosθ=4/5. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 3, adjacent 4, hypotenuse 5, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 5 and sin θ=3/5. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3/5. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 3/5. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="sinθ=7/25; cosθ=24/25. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 7, adjacent 24, hypotenuse 25, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 25 and sin θ=7/25. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="7/25. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 7/25. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="5">
+      <w:item id="1" answer="sinθ=10/26; cosθ=24/26. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 10, adjacent 24, hypotenuse 26, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="10. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 26 and sin θ=10/26. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="10/26. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 10/26. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="7">
+      <w:item id="1" answer="sinθ=12/20; cosθ=16/20. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 12, adjacent 16, hypotenuse 20, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 20 and sin θ=12/20. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12/20. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 12/20. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="9">
+      <w:item id="1" answer="sinθ=12/37; cosθ=35/37. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 12, adjacent 35, hypotenuse 37, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 37 and sin θ=12/37. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12/37. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 12/37. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="13">
+      <w:item id="1" answer="sinθ=9/15; cosθ=12/15. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 9, adjacent 12, hypotenuse 15, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 15 and sin θ=9/15. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9/15. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 9/15. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="14">
+      <w:item id="1" answer="sinθ=5/13; cosθ=12/13. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 5, adjacent 12, hypotenuse 13, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 13 and sin θ=5/13. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5/13. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 5/13. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="17">
+      <w:item id="1" answer="sinθ=15/25; cosθ=20/25. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 15, adjacent 20, hypotenuse 25, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 25 and sin θ=15/25. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="15/25. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 15/25. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="19">
+      <w:item id="1" answer="sinθ=6/10; cosθ=8/10. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 6, adjacent 8, hypotenuse 10, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 10 and sin θ=6/10. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6/10. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 6/10. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="20">
+      <w:item id="1" answer="sinθ=9/41; cosθ=40/41. | Uses opposite/hypotenuse. | Uses adjacent/hypotenuse.">
+        <w:prompt>For opposite 9, adjacent 40, hypotenuse 41, find sin θ and cos θ.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9. | Uses opposite/hypotenuse. | Solves for opposite side.">
+        <w:prompt>A right triangle has hypotenuse 41 and sin θ=9/41. Find the opposite side.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="9/41. | Uses cofunction relationship. | Keeps ratio equal.">
+        <w:prompt>In a right triangle, sin θ is 9/41. Give cos of complementary angle.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

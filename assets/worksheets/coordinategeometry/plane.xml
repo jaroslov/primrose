@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="plane">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="plane">
   <w:title>Constructing a Coordinate Plane</w:title>
   <w:gate competency="coordinategeometry" level="plane" entry="yes" />
   <s:student book="21970038" page="108" exercise="126" />
@@ -9,4 +9,174 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1 construction</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1 justification</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Quadrant III. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-2,-2) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-2,-2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-2,2). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 2 left and 2 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 and 2 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-2,-2), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Quadrant II. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-6,2) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-6,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-6,2). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 6 left and 2 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 and 2 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-6,2), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Quadrant III. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-8,-7) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-8,-7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-8,7). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 8 left and 7 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="8 and 7 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-8,-7), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Quadrant II. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-5,2) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-5,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-5,2). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 5 left and 2 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 and 2 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-5,2), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Quadrant III. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-5,-4) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-5,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-5,4). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 5 left and 4 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 and 4 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-5,-4), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Quadrant IV. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(2,-4) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="2,-4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-2,4). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 2 left and 4 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 and 4 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(2,-4), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Quadrant IV. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(2,-7) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="2,-7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-2,7). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 2 left and 7 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 and 7 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(2,-7), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Quadrant III. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-3,-6) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-3,-6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-3,6). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 3 left and 6 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="3 and 6 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-3,-6), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Quadrant III. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-5,-3) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-5,-3" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-5,3). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 5 left and 3 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="5 and 3 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-5,-3), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Quadrant II. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-1,2) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-1,2" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-1,2). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 1 left and 2 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 and 2 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-1,2), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Quadrant IV. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(2,-8) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="2,-8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-2,8). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 2 left and 8 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="2 and 8 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(2,-8), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Quadrant II. | Uses signs of x,y. | Applies quadrant order.">
+        <w:prompt>Point P=(-1,1) is in which quadrant?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10" label="point P">
+          <g:points id="0" points="-1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="(-1,1). | Uses signed coordinates. | Labels x before y.">
+        <w:prompt>What are the coordinates of a point 1 left and 1 up from origin?</w:prompt>
+      </w:item>
+      <w:item id="3" answer="1 and 1 units. | Uses absolute values. | Matches each axis.">
+        <w:prompt>For Q=(-1,1), give its horizontal and vertical distances from axes.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

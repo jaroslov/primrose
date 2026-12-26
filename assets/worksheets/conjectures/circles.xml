@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 4–6</w:item>
     <w:item id="3" answer="Check the definition or explanation against the stated geometric relationships.">Write 7–10</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="50° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 80°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="18 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 36 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="36 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+18 and 54. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="65° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 50°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 38 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="38 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+19 and 57. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="36° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 108°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 22 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+11 and 33. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="14° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 152°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 18 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="18 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+9 and 27. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="57° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 66°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 44 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="44 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+22 and 66. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="37° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 106°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="3 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 6 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="6 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+3 and 9. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="64° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 52°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 22 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+11 and 33. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="41° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 98°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 24 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+12 and 36. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="58° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 64°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 24 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+12 and 36. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="14° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 152°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 32 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="32 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+16 and 48. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="19° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 142°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="6 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 12 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="12 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+6 and 18. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="52° | The two base angles are equal. | Check the conclusion against the givens.">
+        <w:prompt>In circle O, OA and OB are radii and ∠AOB = 76°. Find ∠OAB.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 cm each | A perpendicular diameter bisects the chord. | Check the conclusion against the givens.">
+        <w:prompt>A chord is 22 cm long. A diameter crosses it at right angles. Find both pieces.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="22 | Tangent lengths from the same point agree. | Check the conclusion against the givens.">
+        <w:prompt>From P, tangents PA and PB have lengths x+11 and 33. Solve for x.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

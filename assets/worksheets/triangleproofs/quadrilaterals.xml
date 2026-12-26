@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the definition or explanation against the stated geometric relationships.">Write 3</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="48 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 48, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 16, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="48° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 96°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="54 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 54, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="26 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 13, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="54° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 108°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="54 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 54, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="32 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 16, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="54° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 108°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="61 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 61, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="4 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 2, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="61° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 122°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="36 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 36, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 14, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="36° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 72°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="47 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 47, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="28 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 14, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="47° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 94°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="46 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 46, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="22 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 11, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="46° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 92°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="69 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 69, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="30 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 15, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="69° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 138°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="35 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 35, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="40 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 20, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 70°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="24 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 24, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="36 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 18, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="24° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 48°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="49 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 49, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="34 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 17, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="49° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 98°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="35 | Parallel sides give equal alternate interior angles and AC is shared. Use ASA. | Check the conclusion against the givens.">
+        <w:prompt>Diagonal AC splits parallelogram ABCD. Prove △ABC ≅ △CDA. If AB = 35, find CD.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="38 | The diagonals are congruent and bisect each other. | Check the conclusion against the givens.">
+        <w:prompt>The diagonals of a rectangle meet at M. If AM = 19, find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35° | SSS across AC shows that AC bisects the angle. | Check the conclusion against the givens.">
+        <w:prompt>In rhombus ABCD, ∠A = 70°. Find ∠BAC and justify.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

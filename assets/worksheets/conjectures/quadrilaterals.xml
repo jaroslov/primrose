@@ -9,4 +9,138 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 1</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">Practice 2a</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="131°, 49° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 49°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="19 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 19. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="95 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 114 and 152. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="122°, 58° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 58°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 15. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 90 and 120. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="143°, 37° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 37°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="25 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 25. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="125 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 150 and 200. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="114°, 66° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 66°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="11 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 11. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="55 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 66 and 88. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="121°, 59° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 59°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="8 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 8. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="40 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 48 and 64. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="111°, 69° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 69°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="16 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 16. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="80 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 96 and 128. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="154°, 26° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 26°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="7 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 7. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="35 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 42 and 56. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="113°, 67° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 67°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="5 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 5. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="25 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 30 and 40. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="102°, 78° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 78°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="9 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 9. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 54 and 72. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="129°, 51° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 51°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="12 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 12. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="60 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 72 and 96. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="115°, 65° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 65°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="20 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 20. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="100 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 120 and 160. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="12">
+      <w:item id="1" answer="105°, 75° | Consecutive angles supplement and opposite angles agree. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a parallelogram. ∠A = 75°. Find ∠B and ∠C.</w:prompt>
+      </w:item>
+      <w:item id="2" answer="15 | Diagonals of a rectangle are congruent. | Check the conclusion against the givens.">
+        <w:prompt>ABCD is a rectangle and AC = 15. Find BD and justify.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="75 | Use perpendicular half-diagonals as legs. | Check the conclusion against the givens.">
+        <w:prompt>A rhombus has diagonals 90 and 120. Find one side.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="points">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="points">
   <w:title>Determining Points on a Circle</w:title>
   <w:gate competency="circlegeometry" level="points" after="equations" />
   <s:student book="21979368" page="360" exercise="370" />
@@ -9,4 +9,282 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1b–c</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="Yes. (-5,1), (1,-7), (-5,-7) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (1,1) lie on the circle (x−(-2))²+(y−(-3))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="-3" rx="5" ry="5" />
+          <g:points id="1" points="1,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-7,7), (5,-9), (-7,-9) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (5,7) lie on the circle (x−(-1))²+(y−(-1))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="-1" rx="10" ry="10" />
+          <g:points id="1" points="5,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-6,3), (0,-5), (-6,-5) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (0,3) lie on the circle (x−(-3))²+(y−(-1))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="-1" rx="5" ry="5" />
+          <g:points id="1" points="0,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="Yes. (-7,11), (5,-5), (-7,-5) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (5,11) lie on the circle (x−(-1))²+(y−(3))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="3" rx="10" ry="10" />
+          <g:points id="1" points="5,11" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-2,13), (8,-11), (-2,-11) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (8,13) lie on the circle (x−(3))²+(y−(1))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="1" rx="13" ry="13" />
+          <g:points id="1" points="8,13" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-8,11), (2,-13), (-8,-13) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (2,11) lie on the circle (x−(-3))²+(y−(-1))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="-1" rx="13" ry="13" />
+          <g:points id="1" points="2,11" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="Yes. (-9,8), (3,-8), (-9,-8) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (3,8) lie on the circle (x−(-3))²+(y−(0))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="0" rx="10" ry="10" />
+          <g:points id="1" points="3,8" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-8,10), (4,-6), (-8,-6) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,10) lie on the circle (x−(-2))²+(y−(2))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="2" rx="10" ry="10" />
+          <g:points id="1" points="4,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-5,11), (5,-13), (-5,-13) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (5,11) lie on the circle (x−(0))²+(y−(-1))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="0" cy="-1" rx="13" ry="13" />
+          <g:points id="1" points="5,11" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="Yes. (-2,7), (4,-1), (-2,-1) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,7) lie on the circle (x−(1))²+(y−(3))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="3" rx="5" ry="5" />
+          <g:points id="1" points="4,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-6,10), (4,-14), (-6,-14) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,10) lie on the circle (x−(-1))²+(y−(-2))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="-2" rx="13" ry="13" />
+          <g:points id="1" points="4,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-6,4), (0,-4), (-6,-4) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (0,4) lie on the circle (x−(-3))²+(y−(0))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="0" rx="5" ry="5" />
+          <g:points id="1" points="0,4" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="Yes. (-4,13), (6,-11), (-4,-11) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (6,13) lie on the circle (x−(1))²+(y−(1))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="1" rx="13" ry="13" />
+          <g:points id="1" points="6,13" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-8,15), (2,-9), (-8,-9) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (2,15) lie on the circle (x−(-3))²+(y−(3))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="3" rx="13" ry="13" />
+          <g:points id="1" points="2,15" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-8,6), (4,-10), (-8,-10) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,6) lie on the circle (x−(-2))²+(y−(-2))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="-2" rx="10" ry="10" />
+          <g:points id="1" points="4,6" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="Yes. (-5,11), (7,-5), (-5,-5) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (7,11) lie on the circle (x−(1))²+(y−(3))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="3" rx="10" ry="10" />
+          <g:points id="1" points="7,11" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-3,14), (7,-10), (-3,-10) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (7,14) lie on the circle (x−(2))²+(y−(2))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="2" cy="2" rx="13" ry="13" />
+          <g:points id="1" points="7,14" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-3,11), (7,-13), (-3,-13) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (7,11) lie on the circle (x−(2))²+(y−(-1))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="2" cy="-1" rx="13" ry="13" />
+          <g:points id="1" points="7,11" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="Yes. (-5,6), (1,-2), (-5,-2) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (1,6) lie on the circle (x−(-2))²+(y−(2))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="2" rx="5" ry="5" />
+          <g:points id="1" points="1,6" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-4,5), (2,-3), (-4,-3) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (2,5) lie on the circle (x−(-1))²+(y−(1))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="1" rx="5" ry="5" />
+          <g:points id="1" points="2,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-2,13), (8,-11), (-2,-11) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (8,13) lie on the circle (x−(3))²+(y−(1))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="1" rx="13" ry="13" />
+          <g:points id="1" points="8,13" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="Yes. (0,4), (6,-4), (0,-4) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (6,4) lie on the circle (x−(3))²+(y−(0))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="0" rx="5" ry="5" />
+          <g:points id="1" points="6,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-7,9), (3,-15), (-7,-15) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (3,9) lie on the circle (x−(-2))²+(y−(-3))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="-3" rx="13" ry="13" />
+          <g:points id="1" points="3,9" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-8,10), (4,-6), (-8,-6) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,10) lie on the circle (x−(-2))²+(y−(2))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="2" rx="10" ry="10" />
+          <g:points id="1" points="4,10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="Yes. (-8,10), (4,-6), (-8,-6) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,10) lie on the circle (x−(-2))²+(y−(2))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="2" rx="10" ry="10" />
+          <g:points id="1" points="4,10" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-1,4), (5,-4), (-1,-4) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (5,4) lie on the circle (x−(2))²+(y−(0))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="2" cy="0" rx="5" ry="5" />
+          <g:points id="1" points="5,4" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-5,11), (7,-5), (-5,-5) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (7,11) lie on the circle (x−(1))²+(y−(3))²=100? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="3" rx="10" ry="10" />
+          <g:points id="1" points="7,11" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="Yes. (-6,1), (0,-7), (-6,-7) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (0,1) lie on the circle (x−(-3))²+(y−(-3))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-3" cy="-3" rx="5" ry="5" />
+          <g:points id="1" points="0,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-2,5), (4,-3), (-2,-3) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,5) lie on the circle (x−(1))²+(y−(1))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="1" rx="5" ry="5" />
+          <g:points id="1" points="4,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-4,10), (6,-14), (-4,-14) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (6,10) lie on the circle (x−(1))²+(y−(-2))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="-2" rx="13" ry="13" />
+          <g:points id="1" points="6,10" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="Yes. (-7,14), (3,-10), (-7,-10) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (3,14) lie on the circle (x−(-2))²+(y−(2))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-2" cy="2" rx="13" ry="13" />
+          <g:points id="1" points="3,14" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-6,13), (4,-11), (-6,-11) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,13) lie on the circle (x−(-1))²+(y−(1))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="-1" cy="1" rx="13" ry="13" />
+          <g:points id="1" points="4,13" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-2,3), (4,-5), (-2,-5) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (4,3) lie on the circle (x−(1))²+(y−(-1))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="1" cy="-1" rx="5" ry="5" />
+          <g:points id="1" points="4,3" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="Yes. (0,5), (6,-3), (0,-3) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (6,5) lie on the circle (x−(3))²+(y−(1))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="3" cy="1" rx="5" ry="5" />
+          <g:points id="1" points="6,5" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="Yes. (-1,1), (5,-7), (-1,-7) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (5,1) lie on the circle (x−(2))²+(y−(-3))²=25? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="2" cy="-3" rx="5" ry="5" />
+          <g:points id="1" points="5,1" />
+        </g:plane>
+      </w:item>
+      <w:item id="3" answer="Yes. (-3,15), (7,-9), (-3,-9) | substitute into circle equation | reflect across center axes">
+        <w:prompt>Does (7,15) lie on the circle (x−(2))²+(y−(3))²=169? Give three symmetric points.</w:prompt>
+        <g:plane id="0" bounds="-20 20 -20 20">
+          <g:ellipse id="0" cx="2" cy="3" rx="13" ry="13" />
+          <g:points id="1" points="7,15" />
+        </g:plane>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>

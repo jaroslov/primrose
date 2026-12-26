@@ -1,4 +1,4 @@
-<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="applications">
+<w:worksheet xmlns:g="urn:primrose:graph:1" xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="applications">
   <w:title>Using Triangle Congruence to Solve Problems</w:title>
   <w:gate competency="congruence" level="applications" after="theorems" />
   <s:student book="21970038" page="404" exercise="414" />
@@ -9,4 +9,210 @@
     <w:item id="2" answer="Check the result and the reasoning or diagram requested on the source page.">1a–b</w:item>
     <w:item id="3" answer="Check the result and the reasoning or diagram requested on the source page.">1c–d</w:item>
   </w:work>
+  <w:variants direction="Show your reasoning. Give exact answers unless asked to estimate.">
+    <w:variant seed="0" draw="0">
+      <w:item id="1" answer="FE | △BAC ≅ △DFE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches AC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BAC" ticks="BA" arcs="BA" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DFE" ticks="DF" arcs="DF" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="7 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△BAC ≅ △DFE. BA = 3x+2 and DF = 23. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="73°, 26 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△BAC ≅ △DFE. ∠B = 73° and AC = 26. Find ∠D and FE.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="1" draw="1">
+      <w:item id="1" answer="EF | △ABC ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches BC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="AB" arcs="AB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="DE" arcs="DE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="13 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AB = 3x+2 and DE = 41. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="45°, 22 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. ∠A = 45° and BC = 22. Find ∠D and EF.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="2" draw="2">
+      <w:item id="1" answer="ED | △CBA ≅ △FED. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches BA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="CB CA" arcs="C" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="FE FD" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△CBA ≅ △FED. CB = 3x+2 and FE = 20. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="56°, 64 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△CBA ≅ △FED. ∠C = 56° and BA = 64. Find ∠F and ED.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="3" draw="3">
+      <w:item id="1" answer="DE | △CBA ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches BA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="CB CA" arcs="C" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="FD FE" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="14 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△CBA ≅ △FDE. CB = 3x+2 and FD = 44. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="82°, 64 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△CBA ≅ △FDE. ∠C = 82° and BA = 64. Find ∠F and DE.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="4" draw="4">
+      <w:item id="1" answer="EF | △CBA ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches BA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="CBA" ticks="CB" arcs="CB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="DE" arcs="DE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="2 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△CBA ≅ △DEF. CB = 3x+2 and DE = 8. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="68°, 62 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△CBA ≅ △DEF. ∠C = 68° and BA = 62. Find ∠D and EF.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="5" draw="5">
+      <w:item id="1" answer="DE | △ACB ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches CB?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="AC" arcs="AC" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="FD" arcs="FD" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="11 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△ACB ≅ △FDE. AC = 3x+2 and FD = 35. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="43°, 19 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△ACB ≅ △FDE. ∠A = 43° and CB = 19. Find ∠F and DE.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="6" draw="6">
+      <w:item id="1" answer="EF | △ABC ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches BC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="BC" arcs="AB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="EF" arcs="DE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="7 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. AB = 3x+2 and DE = 23. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="58°, 22 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △DEF. ∠A = 58° and BC = 22. Find ∠D and EF.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="7" draw="7">
+      <w:item id="1" answer="EF | △ACB ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches CB?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="AC" arcs="AC" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="DE" arcs="DE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="7 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△ACB ≅ △DEF. AC = 3x+2 and DE = 23. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="46°, 25 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△ACB ≅ △DEF. ∠A = 46° and CB = 25. Find ∠D and EF.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="8" draw="8">
+      <w:item id="1" answer="DF | △BCA ≅ △EDF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches CA?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="BCA" ticks="BC BA" arcs="B" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="EDF" ticks="ED EF" arcs="E" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="8 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△BCA ≅ △EDF. BC = 3x+2 and ED = 26. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="52°, 49 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△BCA ≅ △EDF. ∠B = 52° and CA = 49. Find ∠E and DF.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="9" draw="9">
+      <w:item id="1" answer="EF | △ACB ≅ △DEF. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches CB?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ACB" ticks="AC" arcs="AC" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="DEF" ticks="DE" arcs="DE" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="6 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△ACB ≅ △DEF. AC = 3x+2 and DE = 20. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="73°, 53 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△ACB ≅ △DEF. ∠A = 73° and CB = 53. Find ∠D and EF.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="10" draw="10">
+      <w:item id="1" answer="DE | △ABC ≅ △FDE. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches BC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="AB" arcs="AB" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FDE" ticks="FD" arcs="FD" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="15 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △FDE. AB = 3x+2 and FD = 47. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="51°, 24 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △FDE. ∠A = 51° and BC = 24. Find ∠F and DE.</w:prompt>
+      </w:item>
+    </w:variant>
+    <w:variant seed="11" draw="11">
+      <w:item id="1" answer="ED | △ABC ≅ △FED. Use corresponding parts. | Check the conclusion against the givens.">
+        <w:prompt>Use the marks to prove congruence. Which side matches BC?</w:prompt>
+        <g:plane id="0" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="ABC" ticks="AB AC" arcs="A" right="" points="-7,-6 7,-6 -3,7" />
+        </g:plane>
+        <g:plane id="1" bounds="-10 10 -10 10">
+          <g:triangle id="0" vertices="FED" ticks="FE FD" arcs="F" right="" points="7,-6 -7,-6 3,7" />
+        </g:plane>
+      </w:item>
+      <w:item id="2" answer="11 | Equate the corresponding sides. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △FED. AB = 3x+2 and FE = 35. Find x.</w:prompt>
+      </w:item>
+      <w:item id="3" answer="53°, 53 | Use the order in the congruence statement. | Check the conclusion against the givens.">
+        <w:prompt>△ABC ≅ △FED. ∠A = 53° and BC = 53. Find ∠F and ED.</w:prompt>
+      </w:item>
+    </w:variant>
+  </w:variants>
 </w:worksheet>
