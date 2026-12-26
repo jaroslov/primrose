@@ -1,0 +1,344 @@
+[
+  {
+    "id": 7010,
+    "title": "Graded Lessons in English",
+    "edition": "revised 1896",
+    "status": "existing",
+    "sha256_lf": "d8a597de0e4d79be3017e41d451c97a506c93a351eeb7047d467a329d160c590",
+    "passages": [
+      {
+        "skill": "teaching",
+        "lines": [
+          295,
+          325
+        ],
+        "label": "Diagram use and composition sequence"
+      },
+      {
+        "skill": "sentence",
+        "lines": [
+          687,
+          868
+        ],
+        "label": "Lessons 7–9, diagrams and completions"
+      },
+      {
+        "skill": "composition",
+        "lines": [
+          8685,
+          8702
+        ],
+        "label": "Supplement, Darwin passage opening"
+      }
+    ]
+  },
+  {
+    "id": 7188,
+    "title": "Higher Lessons in English",
+    "edition": "revised 1896",
+    "status": "existing",
+    "sha256_lf": "734ff63b7317cb95eb5952aa604de096ab5ae668c5fdafd9833f06714ed528c5",
+    "passages": [
+      {
+        "skill": "clause",
+        "lines": [
+          5879,
+          6019
+        ],
+        "label": "Lesson 76, independent clauses"
+      },
+      {
+        "skill": "comma-splice",
+        "lines": [
+          6021,
+          6142
+        ],
+        "label": "Lesson 77, punctuation and construction"
+      },
+      {
+        "skill": "argument",
+        "lines": [
+          7092,
+          7194
+        ],
+        "label": "Beecher analysis and debate after lesson 84"
+      }
+    ]
+  },
+  {
+    "id": 30294,
+    "title": "The Century Handbook of Writing",
+    "edition": "1927 printing",
+    "status": "candidate",
+    "sha256_lf": "ed9dd2e58f3b196f521b40d4324ddc3d1aa04cde6e91030ef6ed48857888b32f",
+    "passages": [
+      {
+        "skill": "comma-splice",
+        "lines": [
+          1475,
+          1534
+        ],
+        "label": "§18, model, exception and five exercises"
+      },
+      {
+        "skill": "comma-splice",
+        "lines": [
+          1536,
+          1592
+        ],
+        "label": "§19A, fifteen revisions"
+      },
+      {
+        "skill": "comma-splice",
+        "lines": [
+          9359,
+          9388
+        ],
+        "label": "§91, comma rules"
+      }
+    ]
+  },
+  {
+    "id": 75117,
+    "title": "Writing and Rewriting",
+    "edition": "1923",
+    "status": "candidate",
+    "sha256_lf": "9d8ba5bdbc7c80b4b3b4d0b0e290e3c3cc8b3011a581207fcb88e3db2d443fa2",
+    "passages": [
+      {
+        "skill": "comma-splice",
+        "lines": [
+          4243,
+          4269
+        ],
+        "label": "§380, main clauses"
+      },
+      {
+        "skill": "comma-splice",
+        "lines": [
+          7160,
+          7191
+        ],
+        "label": "§§807–810, contrast cases"
+      },
+      {
+        "skill": "comma-splice",
+        "lines": [
+          7332,
+          7355
+        ],
+        "label": "§§828–830, boundaries and adverbs"
+      }
+    ]
+  },
+  {
+    "id": 28097,
+    "title": "English: Composition and Literature",
+    "edition": "copyright 1900 and 1902",
+    "status": "candidate",
+    "sha256_lf": "f489d84b25a68874600e1702fc03bf667ab362ee4642e82d91bac73a87e10034",
+    "passages": [
+      {
+        "skill": "composition",
+        "lines": [
+          3670,
+          3692
+        ],
+        "label": "The Old Manse, topic and transitions"
+      }
+    ]
+  },
+  {
+    "id": 13089,
+    "title": "The Making of Arguments",
+    "edition": "1912",
+    "status": "candidate",
+    "sha256_lf": "51eea82fcf73251c3153d25035c7299b5c62146fe1c687497845cc1cb87a200a",
+    "passages": [
+      {
+        "skill": "argument",
+        "lines": [
+          1629,
+          1653
+        ],
+        "label": "§16, burden of proof"
+      },
+      {
+        "skill": "argument",
+        "lines": [
+          1747,
+          1772
+        ],
+        "label": "§17, brief"
+      },
+      {
+        "skill": "argument",
+        "lines": [
+          3089,
+          3107
+        ],
+        "label": "Representing refutation"
+      }
+    ]
+  },
+  {
+    "id": 31796,
+    "title": "Logic, Inductive and Deductive",
+    "edition": "1915 reprint",
+    "status": "candidate",
+    "sha256_lf": "2211ddd58b69dd9e4e11168363606c7d35197851c9b50bf7fa6098c1ce284770",
+    "passages": [
+      {
+        "skill": "causation",
+        "lines": [
+          9025,
+          9075
+        ],
+        "label": "Post hoc reasoning"
+      }
+    ]
+  },
+  {
+    "id": 19346,
+    "title": "New Word-Analysis",
+    "edition": "copyright 1879",
+    "status": "candidate",
+    "sha256_lf": "8145f5a8450ef75b33bd3f47cecb268e3952de65431c9f1a5deaf0c8eb152189",
+    "passages": [
+      {
+        "skill": "morphology",
+        "lines": [
+          4583,
+          4589
+        ],
+        "label": "Root 164, portare"
+      }
+    ]
+  },
+  {
+    "id": 10073,
+    "title": "The Century Vocabulary Builder",
+    "edition": "print date unconfirmed",
+    "status": "hold",
+    "sha256_lf": "57fa97d740fe8a16432d1bbca28f296e9f27128abc20050c17ff48ca8c91f7a8",
+    "passages": [
+      {
+        "skill": "vocabulary",
+        "lines": [
+          6505,
+          6517
+        ],
+        "label": "Synonym distinctions"
+      },
+      {
+        "skill": "vocabulary",
+        "lines": [
+          6557,
+          6576
+        ],
+        "label": "Acquiring synonyms"
+      }
+    ]
+  },
+  {
+    "id": 74345,
+    "title": "The Aldine Speller, Part Two",
+    "edition": "1916",
+    "status": "candidate",
+    "sha256_lf": "6af90077cb76906b20fffb09ff6aa01c816d3b2b9e6fdc9d1ea46cbba56cc25a",
+    "passages": [
+      {
+        "skill": "spelling",
+        "lines": [
+          181,
+          232
+        ],
+        "label": "Personal words and homophones"
+      },
+      {
+        "skill": "spelling",
+        "lines": [
+          326,
+          341
+        ],
+        "label": "Review word teaching directions"
+      }
+    ]
+  },
+  {
+    "id": 65441,
+    "title": "Learning to Spell",
+    "edition": "copyright 1921",
+    "status": "candidate",
+    "sha256_lf": "1f12601621f5ceb0e3d4b3fd2d9476114c0921af05c9cea33a89052a77425bc4",
+    "passages": [
+      {
+        "skill": "spelling",
+        "lines": [
+          1067,
+          1096
+        ],
+        "label": "Phonetic review and follow-up"
+      }
+    ]
+  },
+  {
+    "id": 58461,
+    "title": "Reading: How to Teach It",
+    "edition": "copyright 1899",
+    "status": "candidate",
+    "sha256_lf": "f72ffcf93214cf9f5a907222807613fdba4985295e350771b7791761f8c40534",
+    "passages": [
+      {
+        "skill": "reading",
+        "lines": [
+          1409,
+          1429
+        ],
+        "label": "Robin sentence, grammar and meaning"
+      },
+      {
+        "skill": "reading",
+        "lines": [
+          1472,
+          1487
+        ],
+        "label": "Silent reading and recall"
+      }
+    ]
+  },
+  {
+    "id": 24974,
+    "title": "Ontario Teachers' Manuals: Literature",
+    "edition": "copyright 1916",
+    "status": "candidate",
+    "sha256_lf": "1e03b61d8f03b127226b623af06b4dd15405bad1ce28fa6095c7bdde3fd83269",
+    "passages": [
+      {
+        "skill": "reading",
+        "lines": [
+          2108,
+          2170
+        ],
+        "label": "The Brook, questions and evidence"
+      }
+    ]
+  },
+  {
+    "id": 9106,
+    "title": "The Elson Readers, Book Five",
+    "edition": "print date unconfirmed",
+    "status": "hold",
+    "sha256_lf": "b94f4d9dd9b57f1d68cfa6c60acd9fb269614d020bf685c2f38aa91b34266453",
+    "passages": [
+      {
+        "skill": "reading",
+        "lines": [
+          908,
+          934
+        ],
+        "label": "Turk, retelling and inference"
+      }
+    ]
+  }
+]

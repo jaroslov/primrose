@@ -1,0 +1,74 @@
+# Public-domain sources for English language arts
+
+Start with **sentence boundaries**. A learner can enter through punctuation, sentence construction, or a passage in their own essay. Each route tests a different ability. Someone who can spot a splice may still struggle to combine ideas, and a strong writer may need only a quick edit.
+
+## First pilot — the comma splice
+
+[The Century Handbook of Writing, §§18–19A](https://www.gutenberg.org/files/30294/30294-h/30294-h.htm) gives us a worked example, five focused items, then fifteen longer revision items. Its example starts with two claims.
+
+> The winters were long and cold, nothing could live without shelter.
+
+Cover the comma. Can each side stand alone? Yes. Now decide how much of the relationship the reader should have to infer. These are the book's four repairs, shown as editing instructions.
+
+| Intended effect | Edit |
+| --- | --- |
+| Give each observation its own sentence | Replace the comma with a period and capitalize *Nothing*. |
+| Add a second observation | Keep the comma and insert *and*. |
+| Invite the reader to connect closely related observations | Replace the comma with a semicolon. |
+| Make the consequence explicit | Use *so long and cold that* to make the second clause depend on the first. |
+
+The last edit makes a stronger claim. A learner who objects that the evidence only supports two observations has made an editorial decision worth discussing. A grader matching a single answer string would lose it.
+
+### Proposed Primrose sequence
+
+1. **Read.** Mark the two statements and explain what each asserts. If the learner cannot find both, branch to [Higher Lessons, lesson 76](https://www.gutenberg.org/ebooks/7188) for clause analysis. If they can, go straight to editing.
+2. **Choose and execute.** Model the winter example. Use §18's key and lock item for guided practice. Ask for two defensible versions and a reason to choose one. Score boundary, meaning and execution separately.
+3. **Reverse the task.** Start with the two statements from a different §18 item on separate lines. Ask for a single sentence. Have a reader recover both statements and explain their relationship. A period alone would satisfy an editing task but would miss this construction goal.
+4. **Discriminate.** Mix §19A items with legitimate commas from [Writing and Rewriting, §§807–810](https://www.gutenberg.org/files/75117/75117-h/75117-h.htm). Allow “leave it alone.” Include a dependent opener, a coordinated pair and a deliberate parallel series. Use §§829–830 to contrast a conjunction with *nevertheless*. A learner who removes every comma should fail this check.
+5. **Return.** Reopen the actual essay at the flagged sentence. Preserve credit for the argument when it still holds. A provisional C* can carry the original passage and the specific practice link. Record the revision, then check an unprompted boundary in later writing. Keep prompted correction and independent use as separate evidence.
+
+The sequence, reverse task and C* routing are Primrose proposals. The historical sources supply the examples, explanations and exercises. Do not infer a learning disorder from a punctuation error.
+
+**Guard against false alarms.** Lesson 77 describes short, closely connected clauses broadly. Its first example includes a conjunction. Century §18 explicitly allows short parallel clauses that form one impression. Writing and Rewriting §809 allows parallel clauses even though §828 states a categorical prohibition. For formal exercises, teach the ordinary boundary rule and show the exception alongside it. In free writing, ask about the effect of a plausible deliberate series before assigning remediation. When uncertain, leave the grade open for review.
+
+## Source survey
+
+Links lead to catalog records. The [passage index](elar-sources.json) identifies the specific text, edition evidence and inclusive line ranges. The middle column describes source material. The last column proposes how to use it.
+
+| Source | What the book provides | Primrose use |
+| --- | --- | --- |
+| Reed & Kellogg, [Graded Lessons](https://www.gutenberg.org/ebooks/7010) | Lessons 7–9 introduce analysis and missing subjects and predicates. The preface discusses reducing diagram use. A separate composition supplement opens with Darwin. | Analyze a sentence, fill a diagram, compose a different sentence from the structure, then write unaided. Accept many word choices. |
+| Reed & Kellogg, [Higher Lessons](https://www.gutenberg.org/ebooks/7188) | Lessons 76–77 combine clause relations, punctuation, justification and construction. The Beecher selection after 84 asks for three supporting ideas and the proposition they establish, then suggests debate. | Use the same relation in reading and writing. Index interludes independently of lesson numbers. |
+| Greever & Jones, [Century Handbook](https://www.gutenberg.org/ebooks/30294) | §91b points back to §18. §19A expands revision practice. | Route a specific editing error to its explanation, exercise and return point. |
+| Carver, Knott & Maulsby, [Writing and Rewriting](https://www.gutenberg.org/ebooks/75117) | §380 models revision. §§807–810 and 828–830 contain contrasting punctuation cases. | Test whether the learner knows when to keep a comma. |
+| Webster, [English: Composition and Literature](https://www.gutenberg.org/ebooks/28097) | The Old Manse questions ask for a topic sentence and trace links between paragraphs. | Recover the transitions, then write a new paragraph that continues an existing idea. |
+| Gardiner, [The Making of Arguments](https://www.gutenberg.org/ebooks/13089) | §§16–17 address burden of proof and briefs. The later refutation directions separate objections from supporting reasons. | Reconstruct a brief from Beecher. Build the strongest opposing brief before choosing a thesis. This ordering is our adaptation. |
+| Minto, [Logic, Inductive and Deductive](https://www.gutenberg.org/ebooks/31796) | Discussion of post hoc reasoning and causal inference. | Offer targeted help when an essay treats sequence as proof of cause. Return to the disputed inference. |
+| Swinton, [New Word-Analysis](https://www.gutenberg.org/ebooks/19346) | Root 164 groups words derived from Latin *portare*. | Move from word to family and from intended meaning to word. Check current sense in context before scoring. |
+| Greever & Bachelor, [Century Vocabulary Builder](https://www.gutenberg.org/ebooks/10073) | Distinguishes near synonyms and develops vocabulary from known words. | **Hold.** Later pair word selection with an explanation of what a substitution changes. |
+| Bryce & Sherman, [Aldine Speller, Part Two](https://www.gutenberg.org/ebooks/74345) | Private difficulty lists, separate practice for homophones and observation in other writing. | Use each learner's own spelling history and revisit it during composition. |
+| Bryce, Kallom & Sherman, [Learning to Spell](https://www.gutenberg.org/ebooks/65441) | Teacher manual dictates unfamiliar family members, cues a family after an error and checks again later. | Keep track of hints and unaided recall. Check volume correspondence before linking page numbers. |
+| Arnold, [Reading: How to Teach It](https://www.gutenberg.org/ebooks/58461) | The robin example connects grammar to meaning. Silent reading leads to recall and pupil questions. | Let a reader retell first and use syntax to resolve a specific misunderstanding. |
+| Ontario Department of Education, [Literature](https://www.gutenberg.org/ebooks/24974) | The Brook lesson moves from familiar experience to the words that suggest movement and speed. | Ask for textual evidence. Keep suggested answers in teacher guidance and allow other supported readings. |
+| Elson & Keck, [Elson Readers, Book Five](https://www.gutenberg.org/ebooks/9106) | Questions on Turk distinguish intelligence from fidelity and organize a retelling. | **Hold.** A possible second test of inference and evidence. Check individual selections. |
+
+## What to compile next
+
+After the boundary pilot, try **argument in both directions**. Give one group the Beecher passage and another its reconstructed brief. Can the first group recover the reasons? Can the second write a paragraph from which a reader can recover them? Then let both challenge the case using Gardiner. The historical author's position is open to dispute. Grade the quality of the reconstruction independently of agreement.
+
+For each published activity, retain its exact source passage, its role (model, exercise, contrast or teacher guidance), the transformation applied and the competency assessed. In reverse, account for each source section as used, deferred or excluded with a reason. Keep remediation optional and preserve the return location. A reference to a teacher manual does not count as learner practice. This survey indexes selected passages only. Whole-book coverage remains unmeasured.
+
+## Editions and reproduction
+
+Scope is the United States. All fourteen linked Gutenberg records list US public-domain status. Two Reed & Kellogg works are existing sources. Ten are candidates with historical publication or copyright evidence. The two holds lack a confirmed print edition in this review. No CC BY-SA material is proposed. Check the exact edition, selections, illustrations and later additions before import. Keep modern editorial matter and service branding out of learner assets. See [Duke's 2026 public-domain guide](https://web.law.duke.edu/cspd/publicdomainday/2026/) and [Project Gutenberg's terms](https://www.gutenberg.org/policy/license).
+
+Run from the repository root. The first two queries work without the books.
+
+```sh
+./scripts/elar.py --skill comma-splice
+./scripts/elar.py --book 7188
+./scripts/elar.py --book 30294 --skill comma-splice --show
+./scripts/elar.py --check
+```
+
+For the last two commands, save the plain UTF-8 texts from the printed URLs as `.runtime/elar/<number>.txt` or specify a directory with `--cache`. The tool verifies SHA-256 after normalizing line endings. A changed transcription requires review of line references. The tool reads local files only and does not modify the site.
