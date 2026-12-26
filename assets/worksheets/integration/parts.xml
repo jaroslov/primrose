@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Use ∫ u dv = uv − ∫ v du. For x sin x, choose u = x and dv = sin x dx.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" focus="parts" />
   <w:gate competency="integration" level="parts" after="means" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

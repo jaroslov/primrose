@@ -4,7 +4,7 @@
   <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
   <w:parent>Try the example together. Factor the denominator. Find the coefficients of the simpler fractions and check by recombining.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 integratefractions XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 integratefractions XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" focus="integratefractions" />
   <w:gate competency="setup" level="fractions" after="substitute" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

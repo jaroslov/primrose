@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Expand (x + 1)² to x² + 2x + 1. Integrate each term separately.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="expand XVII-9 XVII-10" />
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="expand XVII-9 XVII-10" focus="expand" />
   <w:gate competency="integration" level="expand" after="reverse" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

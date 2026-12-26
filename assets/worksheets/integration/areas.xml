@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Under y = 2x from 1 to 3, the area is 3² − 1² = 8 square units.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="areas XVIII-1 XVIII-2 XVIII-3 XVIII-4 XVIII-5 XVIII-14" />
+  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="areas XVIII-1 XVIII-2 XVIII-3 XVIII-4 XVIII-5 XVIII-14" focus="areas" />
   <w:gate competency="integration" level="areas" after="standard" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

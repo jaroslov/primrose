@@ -143,8 +143,10 @@ def check(base,practice):
         raise ValueError('Incomplete, repeated or out-of-order Thompson segments')
     for target,node in nodes.items():
         keys = reverse[target]
-        if keys!=node.get('segments') or not any('Chapter '+sections[k]['chapter']==node['lesson']
-                                               and not sections[k]['skill'] for k in keys):
+        if node.get('focus') not in keys or sections[node['focus']]['skill'] or (
+                'Chapter '+sections[node['focus']]['chapter']!=node['lesson']):
+            raise ValueError(f'Thompson source mismatch for {target} focus')
+        if keys!=node.get('segments'):
             raise ValueError(f'Thompson source mismatch for {target}')
     return sections,reverse
 
@@ -167,7 +169,7 @@ def render(base,practice):
         label = book['title']+' · '+book['rooms'][key]['title']
         return f'<a href="map.html#learner/{target}">{escape(label)}</a>'
     def source_link(s):
-        return f'<a href="{PAGE}{s["page"]}">{escape(s["title"])} · p. {s["page"]}</a>'
+        return f'<a href="thompson/{s["id"]}.html">{escape(s["title"])}</a>'
     chapters = inventory()
     content = []
     for ch in chapters:
@@ -177,7 +179,7 @@ def render(base,practice):
             if int(s['chapter'])!=n:
                 continue
             if ref.startswith('ex') and ref[2:].isupper():
-                content.append(f'<h3>{source_link(s)}</h3>')
+                content.append(f'<h3 id="{ref}">{source_link(s)}</h3>')
                 continue
             first,last = s['first'],s['last']
             links = ' · '.join(map(room_link,s['targets'])) or 'Reading only'

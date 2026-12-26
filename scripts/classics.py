@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from compiler.proposals import C, S, W, xml
-from compiler import integration, thompson_index
+from compiler import integration, thompson_index, thompson_reader
 
 BOOKS = {
     'thompson': ('Calculus Made Easy', 'Silvanus P. Thompson', 'thompson/33283-t.tex'),
@@ -80,6 +80,7 @@ def workbook(name, rows, book):
         reading = ET.SubElement(node,S+'reading', lesson=label, url=row['source'])
         if 'segments' in row:
             reading.set('segments',' '.join(row['segments']))
+            reading.set('focus',thompson_reader.focus(row))
         ET.SubElement(node,W+'gate', competency=name, level=key, after=previous,
                       **({} if previous else {'entry':'yes'}))
         previous = key

@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Average a function by dividing its integral by interval length. For RMS, average its square and take the square root.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="means XVIII-10 XVIII-11 XVIII-12 XVIII-13" />
+  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="means XVIII-10 XVIII-11 XVIII-12 XVIII-13" focus="means" />
   <w:gate competency="integration" level="means" after="volume" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

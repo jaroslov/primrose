@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Use radians. The derivative of sin(3x) is 3 cos(3x). The derivative of cos(3x) is −3 sin(3x).</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 15" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV" segments="trigonometric secondtrig trigchain XIV-1 XIV-3 XIV-4 XIV-6 XIV-9 XIV-10 XIV-11 XIV-12 XIV-13 XIV-14" />
+  <s:reading lesson="Chapter 15" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XV" segments="trigonometric secondtrig trigchain XIV-1 XIV-3 XIV-4 XIV-6 XIV-9 XIV-10 XIV-11 XIV-12 XIV-13 XIV-14" focus="trigonometric" />
   <w:gate competency="calculus" level="trigonometric" after="decay" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

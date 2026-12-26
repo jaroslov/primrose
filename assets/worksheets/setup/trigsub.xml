@@ -4,7 +4,7 @@
   <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
   <w:parent>Try the example together. Primrose extension. Choose an angle range so the radical has the correct sign. Work in radians.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="radical XIX-1" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="radical XIX-1" focus="radical" />
   <w:gate competency="setup" level="trigsub" after="fractions" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

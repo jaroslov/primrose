@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. If y′ = −2y, then y = C exp(−2x). The initial value y(0) gives C.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" segments="solutions" />
+  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" segments="solutions" focus="solutions" />
   <w:gate competency="integration" level="solutions" after="trigsub" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

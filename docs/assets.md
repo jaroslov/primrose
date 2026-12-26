@@ -430,8 +430,8 @@ The compiler reads the checked-in Gutenberg sources in `assets/sources/thompson/
 and `assets/sources/reed/`. The source files include their distribution terms.
 The reading inventory in `assets/catalogs/classics.xml` records their hashes,
 Thompson's numbered exercise counts and the line spans of the numbered English
-lessons. Appendices are outside those spans. The reading links open Gutenberg
-online. English links use browser text fragments, so browsers without fragment
+lessons. Appendices are outside those spans. The English reading links open Gutenberg
+online and use browser text fragments, so browsers without fragment
 support may open at the beginning of the book.
 
 `compiler/thompson.py` and `compiler/differentiation.py` supply chapter practice.
@@ -485,3 +485,26 @@ Use the printed page numbers of the Gutenberg edition.
 
 Strict mode fails while any narrative section or numbered item has no related room.
 The generated `thompson.html` is accessible from the reading index and room map.
+
+### Local Thompson passages
+
+`python3 publish.py` builds `web/thompson/` from the pinned Gutenberg HTML
+archive in `assets/sources/thompson/pg33283-h.zip`. The source is
+[Project Gutenberg eBook 33283](https://www.gutenberg.org/cache/epub/33283/pg33283-h.zip).
+The archive contains the complete edition, its license, diagrams and SVG
+equations. No download or TeX installation is needed at publication time.
+The output directory is ignored by Git. Rebuild it after checkout.
+
+Use `./scripts/thompson.py --source substitute` or the source outline to find
+a local reading. The outline ID gives the path, for example
+`thompson/substitute.html` or `thompson/XIX-9.html`. Each ¶ links to a
+paragraph within that edition. Section IDs remain the reference keys when
+refreshing a source. Paragraph numbers depend on the edition.
+
+The worksheet reading's `focus` selects a linked narrative section in its
+primary chapter. Other references remain available through the source outline.
+Change the defaults in `compiler/thompson_reader.py` and regenerate with
+`./scripts/classics.py --write` when changing the generator. Refreshing the
+archive requires reviewing BREAKS against its HTML line numbers, checking
+exercise alignment and updating the digest. The TeX and HTML editions use
+different page numbering. Their readings are matched by topic and exercise ID.

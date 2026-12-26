@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For y = x³, the second derivative 6x changes sign at 0. The curve changes concavity there.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 12" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII" segments="concavity" />
+  <s:reading lesson="Chapter 12" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XII" segments="concavity" focus="concavity" />
   <w:gate competency="calculus" level="concavity" after="extrema" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

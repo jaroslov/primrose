@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For y = 8 exp(−2t), the rate is −2y. After half a time unit the value is 8/e.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="XII-7 decay timeconstant XIII-1 XIII-2 XIII-4 XIII-6 XIII-7 XIII-8 XIII-9 XIII-10" />
+  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="XII-7 decay timeconstant XIII-1 XIII-2 XIII-4 XIII-6 XIII-7 XIII-8 XIII-9 XIII-10" focus="decay" />
   <w:gate competency="calculus" level="decay" after="logarithms" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

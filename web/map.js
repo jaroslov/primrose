@@ -84,7 +84,8 @@ function describe(el,id,key){
   const actions=add(body,'div','','actions');
   const preview=link(actions,role==='learner'?'Try worksheet':'Preview worksheet',
     course.url+'?preview='+key+'&from='+role,'cta');
-  if(books[id].textbook) link(actions,'Read '+node.lesson+' ↗',node.url);
+  if(node.reading) link(actions,'Read · '+node.reading.title,node.reading.url,'reading');
+  else if(books[id].textbook) link(actions,'Read '+node.lesson+' ↗',node.url,'reading');
   if(node.segments) link(actions,'Source outline','thompson.html#'+id+'/'+key);
   if(['strategy','setup','execute'].includes(id)){
     for(const other of ['strategy','setup','execute']){

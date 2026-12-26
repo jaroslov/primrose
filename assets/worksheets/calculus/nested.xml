@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. If y depends on u, u on v and v on x, multiply dy/du, du/dv and dv/dx at the same point.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 9" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX" segments="nested VII-1 VII-2 VII-3" />
+  <s:reading lesson="Chapter 9" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IX" segments="nested VII-1 VII-2 VII-3" focus="nested" />
   <w:gate competency="calculus" level="nested" after="chain" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

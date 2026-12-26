@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For u/v use (u′v − uv′)/v² where v ≠ 0. Keep the subtraction in order.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" segments="quotient III-7 III-8 III-9 III-10 XII-11" />
+  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" segments="quotient III-7 III-8 III-9 III-10 XII-11" focus="quotient" />
   <w:gate competency="calculus" level="quotient" after="productrule" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

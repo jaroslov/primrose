@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For uv the rate is u′v + uv′. Both factors get a turn.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" segments="products III-3 III-4 III-5 III-6 XII-8 XII-10 XII-12 XIV-8" />
+  <s:reading lesson="Chapter 6" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VI" segments="products III-3 III-4 III-5 III-6 XII-8 XII-10 XII-12 XIV-8" focus="products" />
   <w:gate competency="calculus" level="productrule" after="products" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

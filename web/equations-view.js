@@ -71,7 +71,7 @@ function advance(state,marks,exit) {
     passed:[...passed], excluded};
 }
 function credits() {
-  $('#original').href = rooms[sequence[0]].url;
+  $('#original').href = rooms[sequence[0]].reading?.url || rooms[sequence[0]].url;
   if(compiled.textbook) return;
   $('#credit').textContent = compiled.credit;
   $('#terms').href = $('#terms').textContent = rooms[sequence[0]].license;
@@ -81,9 +81,9 @@ function decorate(section,{room,seed,native}) {
   if(section.closest('main')){
     document.getElementById('extra-practice')?.remove();
     if(compiled.textbook){
-      const reading=add($('#tools'),'a','Read '+node.lesson+' ↗');
+      const reading=add($('#tools'),'a','Read · '+(node.reading?.title || node.lesson)+' ↗');
       reading.id='extra-practice';
-      reading.href=node.url;
+      reading.href=node.reading?.url || node.url;
       reading.target='_blank';
       reading.rel='noopener';
     }
@@ -116,7 +116,7 @@ function decorate(section,{room,seed,native}) {
   if (section.closest('main')) {
     const reading=compiled.textbook ? node.lesson : node.lesson+' · PDF p. '+node.page;
     graderReview(courseTitle+' v'+compiled.version+' · '+reading+' · room '+room+' · seed '+seed+'.', node.title+'.');
-    $('#original').href = compiled.textbook ? node.url : node.url+'#page='+node.page;
+    $('#original').href = compiled.textbook ? (node.reading?.url || node.url) : node.url+'#page='+node.page;
   }
 }
 function teacherHeading(history) {
@@ -130,7 +130,7 @@ function teacherSources() {
   for (const node of Object.values(rooms)) {
     const line = add(report,'p',(node.grade ? 'Grade '+node.grade : courseLevel)+' · '+node.title+' · ');
     if(compiled.textbook){
-      add(line,'a',node.lesson+' ↗').href=node.url;
+      add(line,'a',(node.reading?.title || node.lesson)+' ↗').href=node.reading?.url || node.url;
       continue;
     }
     for (const [label,page] of [['Lesson',node.page],['Self-reflection',node.reflection]]) {

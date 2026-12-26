@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Write 3/[x(x + 3)] as A/x + B/(x + 3). Clearing denominators gives 3 = A(x + 3) + Bx.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="linear XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8" />
+  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="linear XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8" focus="linear" />
   <w:gate competency="calculus" level="decompose" after="inverse" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

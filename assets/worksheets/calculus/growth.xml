@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For y = 3e^(2t), the rate is 6e^(2t), twice the current value. A negative exponent coefficient gives decay.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="growth logarithms XII-1 XII-2 XII-3 XII-4 XII-5 XII-6 XII-7 XII-9 XII-15 XII-16 decay XIII-1 XIII-2 XIII-3 XIII-4 XIII-5 XIII-6 XIII-7 XIII-8 XIII-9 XIII-10 XIV-5" />
+  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="growth logarithms XII-1 XII-2 XII-3 XII-4 XII-5 XII-6 XII-7 XII-9 XII-15 XII-16 decay XIII-1 XIII-2 XIII-3 XIII-4 XIII-5 XIII-6 XIII-7 XIII-8 XIII-9 XIII-10 XIV-5" focus="growth" />
   <w:gate competency="calculus" level="growth" after="denominators" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

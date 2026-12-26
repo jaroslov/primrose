@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For x &gt; 0, √x = x^(1/2). Its derivative is 1/(2√x).</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 4" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" segments="fractional I-2 I-4 I-5 I-6 I-7 I-9 I-10 II-2 II-3 II-4" />
+  <s:reading lesson="Chapter 4" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" segments="fractional I-2 I-4 I-5 I-6 I-7 I-9 I-10 II-2 II-3 II-4" focus="fractional" />
   <w:gate competency="calculus" level="fractional" after="powers" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

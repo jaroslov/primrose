@@ -200,6 +200,7 @@ def equations(base, allowed=None, name='equations'):
             room.update(generated=True, lesson=source['lesson'], url=source['url'])
             if 'segments' in source:
                 room['segments'] = ids(one(node,S+'reading'),'segments')
+                room['focus'] = source['focus']
             require(room['url'].startswith('https://www.gutenberg.org/'), f'{key}: invalid reading link')
         else:
             for attr in ('grade','page','reflection'):
@@ -577,6 +578,8 @@ def readings(base, practice):
                         f'Reading mismatch for {target}')
                 seen.add(target)
                 actions.append(f'<a href="map.html#learner/{target}">Practice · {escape(node["title"])}</a>')
+            if key=='thompson':
+                url = 'thompson/pg33283-images.html#'+url.split('#')[-1]
             reading = f'<a href="{escape(url)}">{label} · {escape(item["title"])}</a>'
             if key=='thompson':
                 reading += f' · <a href="thompson.html#chapter-{number}">Outline</a>'
@@ -598,6 +601,9 @@ def artifacts(base, allowlist=None, images=None):
         _, links = resources(base, data['courses'], practice)
         for name, entries in links.items():
             practice[name]['resources'] = [e for e in entries if e['audience'] != 'excluded']
+    if any('segments' in r for b in practice.values() for r in b['rooms'].values()):
+        from compiler.thompson_reader import render as reader
+        pages.update(reader(base,practice))
     outputs = {
         **pages,
         'map.html': room_map(books),
@@ -643,6 +649,8 @@ def publish(base, web, check):
         generated = {Path(name) for name in outputs} | {Path('math-catalog.js')}
         for path in static.rglob('*'):
             relative = path.relative_to(static)
+            if relative.parts[0]=='thompson':
+                continue
             if relative not in generated and path.suffix in {'.html', '.css', '.js'}:
                 outputs[relative] = path.read_text()
     if not check and any(not (CACHE/path.name).is_file() for path in images):
@@ -658,11 +666,12 @@ def publish(base, web, check):
             dest.write_bytes(cached.read_bytes())
     for relative, content in outputs.items():
         path = web/relative
+        data = content if isinstance(content,bytes) else content.encode('utf-8')
         if check:
-            require(path.exists() and path.read_text() == content, f'Stale asset: {path}')
+            require(path.exists() and path.read_bytes()==data, f'Stale asset: {path}')
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(content)
+            path.write_bytes(data)
 
 
 if __name__ == '__main__':

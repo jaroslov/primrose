@@ -4,7 +4,7 @@
   <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
   <w:parent>Try the example together. Move constant factors outside and separate sums. Check for the special power −1.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-16 XVII-17 XVII-18" />
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-16 XVII-17 XVII-18" focus="powersint" />
   <w:gate competency="setup" level="direct" after="" entry="yes" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

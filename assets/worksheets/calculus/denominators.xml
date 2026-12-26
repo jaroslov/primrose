@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Include a term for each power of a repeated factor. Over an irreducible quadratic use a linear numerator.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="quadratic repeatedfactor XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18" />
+  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="quadratic repeatedfactor XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18" focus="quadratic" />
   <w:gate competency="calculus" level="denominators" after="decompose" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

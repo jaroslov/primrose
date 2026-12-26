@@ -4,7 +4,7 @@
   <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
   <w:parent>Try the example together. Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" focus="parts" />
   <w:gate competency="setup" level="parts" after="direct" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

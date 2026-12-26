@@ -4,7 +4,7 @@
   <w:direction>Write the transformed integral. For repeated parts, set up both steps. Stop before evaluating.</w:direction>
   <w:parent>Try the example together. In radians, sin² t = (1 − cos(2t))/2 and cos² t = (1 + cos(2t))/2.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="XVII-13 XVII-14 XVII-15 squares" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="XVII-13 XVII-14 XVII-15 squares" focus="squares" />
   <w:gate competency="setup" level="identity" after="parts" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

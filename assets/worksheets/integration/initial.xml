@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. If y′ = 2x, then y = x² + C. Passing through (1, 4) fixes C = 3.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 17" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" segments="initial XVI-4 XVI-5" />
+  <s:reading lesson="Chapter 17" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" segments="initial XVI-4 XVI-5" focus="initial" />
   <w:gate competency="integration" level="initial" after="accumulation" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

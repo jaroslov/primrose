@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. When x grows by 2 and y grows by 8, the average rate is 8/2 = 4.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 3" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III" segments="rates" />
+  <s:reading lesson="Chapter 3" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_III" segments="rates" focus="rates" />
   <w:gate competency="calculus" level="rates" after="smallness" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

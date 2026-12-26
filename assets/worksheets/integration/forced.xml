@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For y′ = 6 − 2y, the equilibrium is 3. The difference y − 3 decays exponentially.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" segments="forced" />
+  <s:reading lesson="Chapter 21" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XXI" segments="forced" focus="forced" />
   <w:gate competency="integration" level="forced" after="solutions" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. If position is s = 2t² metres at t seconds, velocity is 4t m/s and acceleration is 4 m/s².</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 8" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII" segments="motion acceleration V-1 V-2 V-3 V-4 V-5 V-7 V-8 V-9 V-10" />
+  <s:reading lesson="Chapter 8" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VIII" segments="motion acceleration V-1 V-2 V-3 V-4 V-5 V-7 V-8 V-9 V-10" focus="motion" />
   <w:gate competency="calculus" level="motion" after="successive" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

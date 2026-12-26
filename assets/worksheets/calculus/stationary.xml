@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For z = x² + y² both partial derivatives vanish at (0, 0). The sum of squares proves a minimum.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 16" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" segments="stationary XV-7 XV-8 XV-9 XV-10 XV-11 XV-12" />
+  <s:reading lesson="Chapter 16" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVI" segments="stationary XV-7 XV-8 XV-9 XV-10 XV-11 XV-12" focus="stationary" />
   <w:gate competency="calculus" level="stationary" after="partial" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

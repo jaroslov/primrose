@@ -7,7 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import publish
-from compiler.thompson_index import check, describe, PAGE
+from compiler.thompson_index import check, describe
 
 
 def main():
@@ -31,13 +31,13 @@ def main():
         parser.error('Unknown source')
     found = gaps = 0
     for key,s in sections.items():
-        if key.startswith('ex') and key[2:].isupper():
+        if key.startswith('ex') and key[2:].isupper() and args.source!=key:
             continue
         gaps += not s['targets']
         if ((args.room and key in reverse[args.room]) or key==args.source or
             (args.gaps and not s['targets']) or
             (args.page is not None and int(s['page'])<=args.page<=int(s['endpage']))):
-            print(key,s['title'],f"lines {s['first']}–{s['last']}",PAGE+s['page'],
+            print(key,s['title'],f"lines {s['first']}–{s['last']}",f'thompson/{key}.html',
                   ' '.join(s['targets']) or 'Reading only')
             found += 1
     if args.page is not None and not found:

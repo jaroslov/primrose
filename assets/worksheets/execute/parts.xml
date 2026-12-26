@@ -4,7 +4,7 @@
   <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
   <w:parent>Try the example together. Use ∫ u dv = uv − ∫ v du. Pick a u that gets simpler when differentiated.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="parts XIX-2 XIX-3" focus="parts" />
   <w:gate competency="execute" level="parts" after="direct" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Differentiate x³ once to get 3x², twice to get 6x, and three times to get 6.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 7" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII" segments="successive IV-1 IV-2 IV-3 IV-4" />
+  <s:reading lesson="Chapter 7" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_VII" segments="successive IV-1 IV-2 IV-3 IV-4" focus="successive" />
   <w:gate competency="calculus" level="successive" after="quotient" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

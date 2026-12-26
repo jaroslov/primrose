@@ -4,7 +4,7 @@
   <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
   <w:parent>Try the example together. Use the supplied transformation. Check the result by differentiating with respect to x.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-13 XVII-14 XVII-15 XVII-16 XVII-17 XVII-18 methods parts squares repeated radical substitute integratefractions XIX-1 XIX-2 XIX-3 XIX-4 XIX-5 XIX-6 XIX-7 XIX-8 XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="linear quadratic repeatedfactor XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 XI-9 XI-11 XI-12 XI-13 XI-14 XI-15 XI-16 XI-17 XI-18 powersint standard XVII-1 XVII-2 XVII-3 XVII-5 XVII-11 XVII-12 XVII-13 XVII-14 XVII-15 XVII-16 XVII-17 XVII-18 methods parts squares repeated radical substitute integratefractions XIX-1 XIX-2 XIX-3 XIX-4 XIX-5 XIX-6 XIX-7 XIX-8 XIX-9 XIX-10 XIX-11 XIX-12 XIX-13" focus="methods" />
   <w:gate competency="execute" level="mixed" after="trigsub" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

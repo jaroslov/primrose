@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For f(x) = 2x + 1, f(3) = 7. At 7 the inverse has slope 1/2, the reciprocal of the original slope at 3.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="linear XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 inverse" />
+  <s:reading lesson="Chapter 13" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIII" segments="linear XI-1 XI-2 XI-3 XI-4 XI-5 XI-6 XI-7 XI-8 inverse" focus="inverse" />
   <w:gate competency="calculus" level="inverse" after="concavity" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For circular slices of radius r(x), add the disk areas πr(x)² times the thickness dx.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="volume XVIII-6 XVIII-8 XVIII-9 XVIII-16" />
+  <s:reading lesson="Chapter 19" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIX" segments="volume XVIII-6 XVIII-8 XVIII-9 XVIII-16" focus="volume" />
   <w:gate competency="integration" level="volume" after="areas" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

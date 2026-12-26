@@ -35,7 +35,7 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
       const target = course+'/'+key;
       await page.goto(origin+'/map.html#learner/'+target);
       const room = page.locator('#'+course+' [data-key="'+key+'"]');
-      const reading = await room.locator('a[href^="https://www.gutenberg"]').getAttribute('href');
+      const reading = await room.locator('a.reading').getAttribute('href');
       await room.locator('.cta').click();
       await page.waitForSelector('section.generated canvas');
       assert.equal(await page.locator('#extra-practice').getAttribute('href'),reading);

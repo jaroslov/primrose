@@ -125819,6 +125819,7 @@ const practiceBooks = {
         "segments": [
           "symbols"
         ],
+        "focus": "symbols",
         "requires": [],
         "sheets": [
           [
@@ -125989,7 +125990,11 @@ const practiceBooks = {
               "Total water delivered, 39 L. · 1) Accumulates tiny volumes. 2) Multiplies rate by duration."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Differentials and the integral sign",
+          "url": "thompson/symbols.html"
+        }
       },
       "smallness": {
         "title": "Degrees of smallness",
@@ -126010,6 +126015,7 @@ const practiceBooks = {
         "segments": [
           "smallness"
         ],
+        "focus": "smallness",
         "requires": [
           "symbols"
         ],
@@ -126182,7 +126188,11 @@ const practiceBooks = {
               "26. · 1) Cancels h for h ≠ 0. 2) Lets the remaining h approach zero."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Orders of smallness",
+          "url": "thompson/smallness.html"
+        }
       },
       "rates": {
         "title": "Relative change",
@@ -126203,6 +126213,7 @@ const practiceBooks = {
         "segments": [
           "rates"
         ],
+        "focus": "rates",
         "requires": [
           "smallness"
         ],
@@ -126375,7 +126386,11 @@ const practiceBooks = {
               "29. · 1) Subtracts endpoint values. 2) Divides by interval length."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Relative rates",
+          "url": "thompson/rates.html"
+        }
       },
       "powers": {
         "title": "Differentiating powers",
@@ -126399,6 +126414,7 @@ const practiceBooks = {
           "I-1",
           "I-3"
         ],
+        "focus": "powers",
         "requires": [
           "rates"
         ],
@@ -126571,7 +126587,11 @@ const practiceBooks = {
               "507. · 1) Differentiates before substitution. 2) Evaluates at the given x."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Deriving the power rule",
+          "url": "thompson/powers.html"
+        }
       },
       "fractional": {
         "title": "Fractional powers",
@@ -126602,6 +126622,7 @@ const practiceBooks = {
           "II-3",
           "II-4"
         ],
+        "focus": "fractional",
         "requires": [
           "powers"
         ],
@@ -126774,7 +126795,11 @@ const practiceBooks = {
               "11x^(−3/4). · 1) Multiplies by the exponent. 2) Subtracts one from it."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Fractional powers",
+          "url": "thompson/fractional.html"
+        }
       },
       "constants": {
         "title": "Constants and powers",
@@ -126800,6 +126825,7 @@ const practiceBooks = {
           "II-5",
           "II-6"
         ],
+        "focus": "constants",
         "requires": [
           "fractional"
         ],
@@ -126972,7 +126998,11 @@ const practiceBooks = {
               "−13/x². · 1) Uses a negative power or quotient rule. 2) Gets the sign and power."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Adding a constant",
+          "url": "thompson/constants.html"
+        }
       },
       "products": {
         "title": "Sums, products and quotients",
@@ -127010,6 +127040,7 @@ const practiceBooks = {
           "XII-12",
           "XIV-8"
         ],
+        "focus": "products",
         "requires": [
           "constants"
         ],
@@ -127182,7 +127213,11 @@ const practiceBooks = {
               "21/(x + 8)². · 1) Subtracts numerator times denominator derivative. 2) Squares denominator and simplifies."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Products",
+          "url": "thompson/products.html"
+        }
       },
       "productrule": {
         "title": "The product rule",
@@ -127211,6 +127246,7 @@ const practiceBooks = {
           "XII-12",
           "XIV-8"
         ],
+        "focus": "products",
         "requires": [
           "products"
         ],
@@ -127383,7 +127419,11 @@ const practiceBooks = {
               "x^4 − 12 + 4x^3(x + 11). · 1) Keeps each undifferentiated factor. 2) Adds both terms."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Products",
+          "url": "thompson/products.html"
+        }
       },
       "quotient": {
         "title": "The quotient rule",
@@ -127409,6 +127449,7 @@ const practiceBooks = {
           "III-10",
           "XII-11"
         ],
+        "focus": "quotient",
         "requires": [
           "productrule"
         ],
@@ -127581,7 +127622,11 @@ const practiceBooks = {
               "47/(x + 12)². · 1) Subtracts in order. 2) Squares denominator and simplifies."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Quotients",
+          "url": "thompson/quotient.html"
+        }
       },
       "successive": {
         "title": "Successive derivatives",
@@ -127606,6 +127651,7 @@ const practiceBooks = {
           "IV-3",
           "IV-4"
         ],
+        "focus": "successive",
         "requires": [
           "quotient"
         ],
@@ -127778,7 +127824,11 @@ const practiceBooks = {
               "26. · 1) Finds −13/x² first. 2) Gets positive second derivative at 1."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Higher derivatives",
+          "url": "thompson/successive.html"
+        }
       },
       "motion": {
         "title": "When time varies",
@@ -127809,6 +127859,7 @@ const practiceBooks = {
           "V-9",
           "V-10"
         ],
+        "focus": "motion",
         "requires": [
           "successive"
         ],
@@ -127981,7 +128032,11 @@ const practiceBooks = {
               "13 s. · 1) Sets velocity to zero. 2) Finds time and checks sign change."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Position and velocity",
+          "url": "thompson/motion.html"
+        }
       },
       "chain": {
         "title": "The chain rule",
@@ -128011,6 +128066,7 @@ const practiceBooks = {
           "VI-8",
           "VI-9"
         ],
+        "focus": "chain",
         "requires": [
           "motion"
         ],
@@ -128183,7 +128239,11 @@ const practiceBooks = {
               "13/8. · 1) Uses derivative of square root. 2) Includes inner slope and evaluates."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Change of variable in differentiation",
+          "url": "thompson/chain.html"
+        }
       },
       "nested": {
         "title": "Nested changes",
@@ -128207,6 +128267,7 @@ const practiceBooks = {
           "VII-2",
           "VII-3"
         ],
+        "focus": "nested",
         "requires": [
           "chain"
         ],
@@ -128379,7 +128440,11 @@ const practiceBooks = {
               "968x(121x² + 1)^3. · 1) Includes all three factors. 2) Replaces both inner variables."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Several successive changes of variable",
+          "url": "thompson/nested.html"
+        }
       },
       "tangents": {
         "title": "Tangent and normal lines",
@@ -128409,6 +128474,7 @@ const practiceBooks = {
           "VIII-9",
           "VIII-10"
         ],
+        "focus": "tangents",
         "requires": [
           "nested"
         ],
@@ -128581,7 +128647,11 @@ const practiceBooks = {
               "(13, 177). · 1) Equates slopes. 2) Finds both coordinates."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Interpreting a derivative as slope",
+          "url": "thompson/tangents.html"
+        }
       },
       "extrema": {
         "title": "Maxima and minima",
@@ -128632,6 +128702,7 @@ const practiceBooks = {
           "XIII-13",
           "XIV-15"
         ],
+        "focus": "extrema",
         "requires": [
           "tangents"
         ],
@@ -128804,7 +128875,11 @@ const practiceBooks = {
               "13 cm by 13 cm. · 1) Uses area x(26 − x). 2) Justifies maximum."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Stationary points and extrema",
+          "url": "thompson/extrema.html"
+        }
       },
       "concavity": {
         "title": "How the slope changes",
@@ -128825,6 +128900,7 @@ const practiceBooks = {
         "segments": [
           "concavity"
         ],
+        "focus": "concavity",
         "requires": [
           "extrema"
         ],
@@ -128997,7 +129073,11 @@ const practiceBooks = {
               "No. Second derivative 12(x − 13)². · 1) Finds second derivative. 2) Checks no sign change."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Change of slope and tests for extrema",
+          "url": "thompson/concavity.html"
+        }
       },
       "inverse": {
         "title": "Partial fractions and inverse functions",
@@ -129027,6 +129107,7 @@ const practiceBooks = {
           "XI-8",
           "inverse"
         ],
+        "focus": "inverse",
         "requires": [
           "concavity"
         ],
@@ -129199,7 +129280,11 @@ const practiceBooks = {
               "1/104. · 1) Locates x = 4 on f. 2) Uses reciprocal slope."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Derivative of an inverse function",
+          "url": "thompson/inverse.html"
+        }
       },
       "decompose": {
         "title": "Distinct linear factors",
@@ -129228,6 +129313,7 @@ const practiceBooks = {
           "XI-7",
           "XI-8"
         ],
+        "focus": "linear",
         "requires": [
           "inverse"
         ],
@@ -129400,7 +129486,11 @@ const practiceBooks = {
               "11/x + 4/(x + 12). · 1) Clears both factors. 2) Coefficients reproduce numerator."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Partial fractions with distinct linear factors",
+          "url": "thompson/linear.html"
+        }
       },
       "denominators": {
         "title": "Repeated and quadratic factors",
@@ -129431,6 +129521,7 @@ const practiceBooks = {
           "XI-17",
           "XI-18"
         ],
+        "focus": "quadratic",
         "requires": [
           "decompose"
         ],
@@ -129603,7 +129694,11 @@ const practiceBooks = {
               "A/(x + 11) + B/(x + 11)² + C/(x + 11)³ + (Dx + E)/(x² + 12). · 1) Includes each repeated power. 2) Uses a linear numerator over the quadratic."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Irreducible quadratic factors",
+          "url": "thompson/quadratic.html"
+        }
       },
       "growth": {
         "title": "Growth and decay",
@@ -129647,6 +129742,7 @@ const practiceBooks = {
           "XIII-10",
           "XIV-5"
         ],
+        "focus": "growth",
         "requires": [
           "denominators"
         ],
@@ -129819,7 +129915,11 @@ const practiceBooks = {
               "2x/(x² + 13). · 1) Uses reciprocal of argument. 2) Includes inner derivative."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "The exponential function",
+          "url": "thompson/growth.html"
+        }
       },
       "logarithms": {
         "title": "Natural logarithms",
@@ -129845,6 +129945,7 @@ const practiceBooks = {
           "XII-16",
           "XIV-5"
         ],
+        "focus": "logarithms",
         "requires": [
           "growth"
         ],
@@ -130017,7 +130118,11 @@ const practiceBooks = {
               "4x^3/(x^4 + 11). · 1) Differentiates argument. 2) Divides by argument."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Natural logarithms",
+          "url": "thompson/logarithms.html"
+        }
       },
       "decay": {
         "title": "Exponential decay",
@@ -130048,6 +130153,7 @@ const practiceBooks = {
           "XIII-9",
           "XIII-10"
         ],
+        "focus": "decay",
         "requires": [
           "logarithms"
         ],
@@ -130220,7 +130326,11 @@ const practiceBooks = {
               "−44 and 1/4. · 1) Negative initial rate. 2) Sets exponent to −1."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Exponential decay",
+          "url": "thompson/decay.html"
+        }
       },
       "trigonometric": {
         "title": "Sines and cosines",
@@ -130253,6 +130363,7 @@ const practiceBooks = {
           "XIV-13",
           "XIV-14"
         ],
+        "focus": "trigonometric",
         "requires": [
           "decay"
         ],
@@ -130425,7 +130536,11 @@ const practiceBooks = {
               "−169y. · 1) Applies chain rule twice. 2) Reports negative multiple of y."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Derivatives of sine and cosine",
+          "url": "thompson/trigonometric.html"
+        }
       },
       "partial": {
         "title": "Partial derivatives",
@@ -130449,6 +130564,7 @@ const practiceBooks = {
           "XV-2",
           "XV-3"
         ],
+        "focus": "partial",
         "requires": [
           "trigonometric"
         ],
@@ -130621,7 +130737,11 @@ const practiceBooks = {
               "208. · 1) Holds y fixed. 2) Evaluates at given point."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "One variable at a time",
+          "url": "thompson/partial.html"
+        }
       },
       "stationary": {
         "title": "Two-variable minima",
@@ -130648,6 +130768,7 @@ const practiceBooks = {
           "XV-11",
           "XV-12"
         ],
+        "focus": "stationary",
         "requires": [
           "partial"
         ],
@@ -130820,7 +130941,11 @@ const practiceBooks = {
               "At (11, −4), z = −137. · 1) Sets both partials to zero. 2) Proves minimum and evaluates."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Extrema with two variables",
+          "url": "thompson/stationary.html"
+        }
       }
     },
     "textbook": "Calculus Made Easy",
@@ -130881,6 +131006,7 @@ const practiceBooks = {
           "XVI-4",
           "XVI-5"
         ],
+        "focus": "accumulation",
         "requires": [],
         "sheets": [
           [
@@ -131051,7 +131177,11 @@ const practiceBooks = {
               "13x² + 3x + C. · 1) Reverses each derivative. 2) Includes an arbitrary constant."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Summation and limiting totals",
+          "url": "thompson/accumulation.html"
+        }
       },
       "initial": {
         "title": "Recovering a curve from a slope",
@@ -131074,6 +131204,7 @@ const practiceBooks = {
           "XVI-4",
           "XVI-5"
         ],
+        "focus": "initial",
         "requires": [
           "accumulation"
         ],
@@ -131246,7 +131377,11 @@ const practiceBooks = {
               "y = 11x² + 12x + 3. · 1) Recovers both terms. 2) Uses point to fix constant."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Recovering curves from slopes",
+          "url": "thompson/initial.html"
+        }
       },
       "reverse": {
         "title": "Reversing differentiation",
@@ -131277,6 +131412,7 @@ const practiceBooks = {
           "XVII-7",
           "XVII-11"
         ],
+        "focus": "powersint",
         "requires": [
           "initial"
         ],
@@ -131449,7 +131585,11 @@ const practiceBooks = {
               "F(x) = 13x² + 3x + 3. · 1) Integrates both terms. 2) Uses F(1) to fix the constant."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Reversing the power rule",
+          "url": "thompson/powersint.html"
+        }
       },
       "expand": {
         "title": "Expand before integrating",
@@ -131472,6 +131612,7 @@ const practiceBooks = {
           "XVII-9",
           "XVII-10"
         ],
+        "focus": "expand",
         "requires": [
           "reverse"
         ],
@@ -131644,7 +131785,11 @@ const practiceBooks = {
               "x³/3 + 14x²/2 + 33x + C. · 1) Expands product. 2) Integrates termwise with C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Expanding products",
+          "url": "thompson/expand.html"
+        }
       },
       "standard": {
         "title": "Standard antiderivatives",
@@ -131670,6 +131815,7 @@ const practiceBooks = {
           "XVII-18",
           "pitfalls"
         ],
+        "focus": "standard",
         "requires": [
           "expand"
         ],
@@ -131842,7 +131988,11 @@ const practiceBooks = {
               "exp(11x)/11 + C. · 1) Keeps exponential. 2) Scales and adds C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Logarithmic, exponential and trigonometric forms",
+          "url": "thompson/standard.html"
+        }
       },
       "areas": {
         "title": "Finding areas by integration",
@@ -131869,6 +132019,7 @@ const practiceBooks = {
           "XVIII-5",
           "XVIII-14"
         ],
+        "focus": "areas",
         "requires": [
           "standard"
         ],
@@ -132041,7 +132192,11 @@ const practiceBooks = {
               "32 square units. · 1) Subtracts lower from upper. 2) Accumulates over the interval."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Definite integrals and areas",
+          "url": "thompson/areas.html"
+        }
       },
       "volume": {
         "title": "Volumes by slicing",
@@ -132066,6 +132221,7 @@ const practiceBooks = {
           "XVIII-9",
           "XVIII-16"
         ],
+        "focus": "volume",
         "requires": [
           "areas"
         ],
@@ -132238,7 +132394,11 @@ const practiceBooks = {
               "121π/7. · 1) Integrates πy². 2) Applies bounds."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Volumes by integration",
+          "url": "thompson/volume.html"
+        }
       },
       "means": {
         "title": "Mean and root mean square",
@@ -132263,6 +132423,7 @@ const practiceBooks = {
           "XVIII-12",
           "XVIII-13"
         ],
+        "focus": "means",
         "requires": [
           "volume"
         ],
@@ -132435,7 +132596,11 @@ const practiceBooks = {
               "11/4 and 11/√7. · 1) Finds ordinary mean. 2) Takes root of mean square."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Quadratic means",
+          "url": "thompson/means.html"
+        }
       },
       "parts": {
         "title": "Integration by parts",
@@ -132458,6 +132623,7 @@ const practiceBooks = {
           "XIX-2",
           "XIX-3"
         ],
+        "focus": "parts",
         "requires": [
           "means"
         ],
@@ -132630,7 +132796,11 @@ const practiceBooks = {
               "13(x − 1)eˣ + C. · 1) Applies integration by parts and includes C. 2) Verifies with the product rule."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Integration by parts",
+          "url": "thompson/parts.html"
+        }
       },
       "identity": {
         "title": "Trigonometric identities",
@@ -132654,6 +132824,7 @@ const practiceBooks = {
           "XVII-15",
           "squares"
         ],
+        "focus": "squares",
         "requires": [
           "parts"
         ],
@@ -132826,7 +132997,11 @@ const practiceBooks = {
               "x/2 − sin(74x)/148 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Squared cosine by parts and identities",
+          "url": "thompson/squares.html"
+        }
       },
       "repeated": {
         "title": "Repeated integration by parts",
@@ -132848,6 +133023,7 @@ const practiceBooks = {
           "repeated",
           "XIX-6"
         ],
+        "focus": "repeated",
         "requires": [
           "identity"
         ],
@@ -133020,7 +133196,11 @@ const practiceBooks = {
               "37(−x² cos x + 2x sin x + 2 cos x) + C · 1) Valid transformation. 2) Antiderivative in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Repeating integration by parts",
+          "url": "thompson/repeated.html"
+        }
       },
       "substitute": {
         "title": "u-substitution",
@@ -133045,6 +133225,7 @@ const practiceBooks = {
           "XIX-7",
           "XIX-8"
         ],
+        "focus": "substitute",
         "requires": [
           "repeated"
         ],
@@ -133217,7 +133398,11 @@ const practiceBooks = {
               "(ln x + 13)³/3 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Substitution and standard forms",
+          "url": "thompson/substitute.html"
+        }
       },
       "fractions": {
         "title": "Partial fractions",
@@ -133263,6 +133448,7 @@ const practiceBooks = {
           "XIX-12",
           "XIX-13"
         ],
+        "focus": "integratefractions",
         "requires": [
           "substitute"
         ],
@@ -133435,7 +133621,11 @@ const practiceBooks = {
               "ln|x| + 13 arctan x + C · 1) Valid transformation. 2) Antiderivative in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Integrating partial fractions",
+          "url": "thompson/integratefractions.html"
+        }
       },
       "trigsub": {
         "title": "Trig substitution · supplement",
@@ -133457,6 +133647,7 @@ const practiceBooks = {
           "radical",
           "XIX-1"
         ],
+        "focus": "radical",
         "requires": [
           "fractions"
         ],
@@ -133629,7 +133820,11 @@ const practiceBooks = {
               "arccos(13/x)/13 + C · 1) Valid transformation. 2) Antiderivative in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "A radical by parts and inverse sine",
+          "url": "thompson/radical.html"
+        }
       },
       "solutions": {
         "title": "Solving differential equations",
@@ -133650,6 +133845,7 @@ const practiceBooks = {
         "segments": [
           "solutions"
         ],
+        "focus": "solutions",
         "requires": [
           "trigsub"
         ],
@@ -133822,7 +134018,11 @@ const practiceBooks = {
               "1300e cells. · 1) Models N(t) with exponential growth. 2) Evaluates at the specified time."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Homogeneous first-order equations",
+          "url": "thompson/solutions.html"
+        }
       },
       "forced": {
         "title": "Approaching equilibrium",
@@ -133843,6 +134043,7 @@ const practiceBooks = {
         "segments": [
           "forced"
         ],
+        "focus": "forced",
         "requires": [
           "solutions"
         ],
@@ -134015,7 +134216,11 @@ const practiceBooks = {
               "y = 11 + 12 exp(−4t). · 1) Finds equilibrium. 2) Matches initial gap and decay rate."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Constant forcing and equilibrium",
+          "url": "thompson/forced.html"
+        }
       }
     },
     "textbook": "Calculus Made Easy",
@@ -136432,6 +136637,7 @@ const practiceBooks = {
           "XIX-12",
           "XIX-13"
         ],
+        "focus": "methods",
         "requires": [],
         "sheets": [
           [
@@ -136602,7 +136808,11 @@ const practiceBooks = {
               "Direct integration. Two standard derivatives. · 1) Any viable method. 2) Justifies it with a specific feature."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Choosing a transformation",
+          "url": "thompson/methods.html"
+        }
       }
     },
     "textbook": "Calculus Made Easy",
@@ -136661,6 +136871,7 @@ const practiceBooks = {
           "XVII-17",
           "XVII-18"
         ],
+        "focus": "powersint",
         "requires": [],
         "sheets": [
           [
@@ -136831,7 +137042,11 @@ const practiceBooks = {
               "13∫ cos x dx + 14∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Reversing the power rule",
+          "url": "thompson/powersint.html"
+        }
       },
       "parts": {
         "title": "Integration by parts",
@@ -136854,6 +137069,7 @@ const practiceBooks = {
           "XIX-2",
           "XIX-3"
         ],
+        "focus": "parts",
         "requires": [
           "direct"
         ],
@@ -137026,7 +137242,11 @@ const practiceBooks = {
               "u = ln x, dv = 13 dx → 13x ln x − 13∫ 1 dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Integration by parts",
+          "url": "thompson/parts.html"
+        }
       },
       "identity": {
         "title": "Trigonometric identities",
@@ -137050,6 +137270,7 @@ const practiceBooks = {
           "XVII-15",
           "squares"
         ],
+        "focus": "squares",
         "requires": [
           "parts"
         ],
@@ -137222,7 +137443,11 @@ const practiceBooks = {
               "½ ∫ (1 − cos(74x)) dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Squared cosine by parts and identities",
+          "url": "thompson/squares.html"
+        }
       },
       "repeated": {
         "title": "Repeated integration by parts",
@@ -137244,6 +137469,7 @@ const practiceBooks = {
           "repeated",
           "XIX-6"
         ],
+        "focus": "repeated",
         "requires": [
           "identity"
         ],
@@ -137416,7 +137642,11 @@ const practiceBooks = {
               "u = 37x², dv = sin x dx → −37x² cos x + 74(x sin x − ∫ sin x dx) · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Repeating integration by parts",
+          "url": "thompson/repeated.html"
+        }
       },
       "substitute": {
         "title": "u-substitution",
@@ -137441,6 +137671,7 @@ const practiceBooks = {
           "XIX-7",
           "XIX-8"
         ],
+        "focus": "substitute",
         "requires": [
           "repeated"
         ],
@@ -137613,7 +137844,11 @@ const practiceBooks = {
               "u = ln x + 13, du = dx/x → ∫ u² du · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Substitution and standard forms",
+          "url": "thompson/substitute.html"
+        }
       },
       "fractions": {
         "title": "Partial fractions",
@@ -137659,6 +137894,7 @@ const practiceBooks = {
           "XIX-12",
           "XIX-13"
         ],
+        "focus": "integratefractions",
         "requires": [
           "substitute"
         ],
@@ -137831,7 +138067,11 @@ const practiceBooks = {
               "∫ [1/x + 13/(x² + 1)] dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Integrating partial fractions",
+          "url": "thompson/integratefractions.html"
+        }
       },
       "trigsub": {
         "title": "Trig substitution · supplement",
@@ -137853,6 +138093,7 @@ const practiceBooks = {
           "radical",
           "XIX-1"
         ],
+        "focus": "radical",
         "requires": [
           "fractions"
         ],
@@ -138025,7 +138266,11 @@ const practiceBooks = {
               "x = 13 sec θ, 0 < θ < π/2 → (1/13)∫ 1 dθ · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "A radical by parts and inverse sine",
+          "url": "thompson/radical.html"
+        }
       },
       "mixed": {
         "title": "Mixed integrals",
@@ -138099,6 +138344,7 @@ const practiceBooks = {
           "XIX-12",
           "XIX-13"
         ],
+        "focus": "methods",
         "requires": [
           "trigsub"
         ],
@@ -138271,7 +138517,11 @@ const practiceBooks = {
               "13∫ cos x dx + 14∫ eˣ dx · 1) Valid first transformation. 2) Equivalent integral with correct factors. No evaluation required."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Choosing a transformation",
+          "url": "thompson/methods.html"
+        }
       }
     },
     "textbook": "Calculus Made Easy",
@@ -138330,6 +138580,7 @@ const practiceBooks = {
           "XVII-17",
           "XVII-18"
         ],
+        "focus": "powersint",
         "requires": [],
         "sheets": [
           [
@@ -138500,7 +138751,11 @@ const practiceBooks = {
               "13 sin x + 14eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Reversing the power rule",
+          "url": "thompson/powersint.html"
+        }
       },
       "parts": {
         "title": "Integration by parts",
@@ -138523,6 +138778,7 @@ const practiceBooks = {
           "XIX-2",
           "XIX-3"
         ],
+        "focus": "parts",
         "requires": [
           "direct"
         ],
@@ -138695,7 +138951,11 @@ const practiceBooks = {
               "13x(ln x − 1) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Integration by parts",
+          "url": "thompson/parts.html"
+        }
       },
       "identity": {
         "title": "Trigonometric identities",
@@ -138719,6 +138979,7 @@ const practiceBooks = {
           "XVII-15",
           "squares"
         ],
+        "focus": "squares",
         "requires": [
           "parts"
         ],
@@ -138891,7 +139152,11 @@ const practiceBooks = {
               "x/2 − sin(74x)/148 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Squared cosine by parts and identities",
+          "url": "thompson/squares.html"
+        }
       },
       "repeated": {
         "title": "Repeated integration by parts",
@@ -138913,6 +139178,7 @@ const practiceBooks = {
           "repeated",
           "XIX-6"
         ],
+        "focus": "repeated",
         "requires": [
           "identity"
         ],
@@ -139085,7 +139351,11 @@ const practiceBooks = {
               "37(−x² cos x + 2x sin x + 2 cos x) + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Repeating integration by parts",
+          "url": "thompson/repeated.html"
+        }
       },
       "substitute": {
         "title": "u-substitution",
@@ -139110,6 +139380,7 @@ const practiceBooks = {
           "XIX-7",
           "XIX-8"
         ],
+        "focus": "substitute",
         "requires": [
           "repeated"
         ],
@@ -139282,7 +139553,11 @@ const practiceBooks = {
               "(ln x + 13)³/3 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Substitution and standard forms",
+          "url": "thompson/substitute.html"
+        }
       },
       "fractions": {
         "title": "Partial fractions",
@@ -139328,6 +139603,7 @@ const practiceBooks = {
           "XIX-12",
           "XIX-13"
         ],
+        "focus": "integratefractions",
         "requires": [
           "substitute"
         ],
@@ -139500,7 +139776,11 @@ const practiceBooks = {
               "ln|x| + 13 arctan x + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Integrating partial fractions",
+          "url": "thompson/integratefractions.html"
+        }
       },
       "trigsub": {
         "title": "Trig substitution · supplement",
@@ -139522,6 +139802,7 @@ const practiceBooks = {
           "radical",
           "XIX-1"
         ],
+        "focus": "radical",
         "requires": [
           "fractions"
         ],
@@ -139694,7 +139975,11 @@ const practiceBooks = {
               "arccos(13/x)/13 + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "A radical by parts and inverse sine",
+          "url": "thompson/radical.html"
+        }
       },
       "mixed": {
         "title": "Mixed integrals",
@@ -139768,6 +140053,7 @@ const practiceBooks = {
           "XIX-12",
           "XIX-13"
         ],
+        "focus": "methods",
         "requires": [
           "trigsub"
         ],
@@ -139940,7 +140226,11 @@ const practiceBooks = {
               "13 sin x + 14eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
           ]
-        ]
+        ],
+        "reading": {
+          "title": "Choosing a transformation",
+          "url": "thompson/methods.html"
+        }
       }
     },
     "textbook": "Calculus Made Easy",

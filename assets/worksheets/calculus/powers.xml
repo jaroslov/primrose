@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For y = x³, bring down 3 and lower the exponent to get 3x².</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 4" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" segments="powers negative I-1 I-3" />
+  <s:reading lesson="Chapter 4" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_IV" segments="powers negative I-1 I-3" focus="powers" />
   <w:gate competency="calculus" level="powers" after="rates" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

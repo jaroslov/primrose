@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. The power rule for integration excludes −1. On an interval away from zero, ∫ dx/x = ln|x| + C.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="standard XVII-12 XVII-16 XVII-17 XVII-18 pitfalls" />
+  <s:reading lesson="Chapter 18" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVIII" segments="standard XVII-12 XVII-16 XVII-17 XVII-18 pitfalls" focus="standard" />
   <w:gate competency="integration" level="standard" after="expand" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

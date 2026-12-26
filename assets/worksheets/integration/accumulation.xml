@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. Adding 1 + 1/2 + 1/4 + … approaches 2. An integral also takes a limit of sums.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 17" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" segments="accumulation initial XVI-1 XVI-4 XVI-5" />
+  <s:reading lesson="Chapter 17" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XVII" segments="accumulation initial XVI-1 XVI-4 XVI-5" focus="accumulation" />
   <w:gate competency="integration" level="accumulation" after="" entry="yes" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

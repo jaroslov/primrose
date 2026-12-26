@@ -4,7 +4,7 @@
   <w:direction>Show the setup and finish each integral. Include the constant of integration.</w:direction>
   <w:parent>Try the example together. Differentiate the polynomial once per step. Keep the minus sign on the entire remaining integral.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="repeated XIX-6" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="repeated XIX-6" focus="repeated" />
   <w:gate competency="integration" level="repeated" after="identity" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

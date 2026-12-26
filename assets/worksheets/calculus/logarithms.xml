@@ -4,7 +4,7 @@
   <w:direction>Show your reasoning. Give exact answers.</w:direction>
   <w:parent>Try the example together. For positive f, the derivative of ln f is f′/f. For ln(3x), this gives 3/(3x) = 1/x.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="logarithms XII-6 XII-9 XII-15 XII-16 XIV-5" />
+  <s:reading lesson="Chapter 14" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XIV" segments="logarithms XII-6 XII-9 XII-15 XII-16 XIV-5" focus="logarithms" />
   <w:gate competency="calculus" level="logarithms" after="growth" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">

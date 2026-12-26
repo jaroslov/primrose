@@ -4,7 +4,7 @@
   <w:direction>Finish from the given setup. Return to x and include the integration constant.</w:direction>
   <w:parent>Try the example together. Look for a function and its derivative. Replace every occurrence of x, including the differential.</w:parent>
   <w:rubric>{answer}</w:rubric>
-  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="substitute XIX-4 XIX-5 XIX-7 XIX-8" />
+  <s:reading lesson="Chapter 20" url="https://www.gutenberg.org/files/33283/33283-h/33283-h.htm#CHAPTER_XX" segments="substitute XIX-4 XIX-5 XIX-7 XIX-8" focus="substitute" />
   <w:gate competency="execute" level="substitute" after="repeated" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
