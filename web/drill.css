@@ -1,0 +1,38 @@
+/* Only loaded inside an AutoTutor frame opened by Primrose. */
+:root {
+  --bg: white;
+  --card: white;
+  --ink: #183e34;
+  --muted: #475950;
+  --accent: #18594b;
+  --good: #18594b;
+  --bad: #905038;
+  --line: #ccd5cb;
+}
+html, body { font: 16px/1.5 system-ui; }
+#app { max-width: none; min-height: 0; padding: 16px; }
+.hdr { margin-bottom: 12px; }
+/* Each drill presents one problem, with no cumulative score. */
+.pips, .hdr .score { display: none; }
+.prompt, .fm-q, .reveal .step, button.choice, .showmore button { border-radius: 8px; }
+.prompt { padding: 18px 12px; margin-bottom: 14px; background: #f1f6f2; overflow-x: auto; }
+.prompt math { font-size: clamp(1.25em, 6vw, 1.65em); }
+.choices { gap: 9px; }
+button.choice { font: inherit; padding: 10px 12px; min-height: 52px; }
+button.choice .body { min-width: 0; overflow-x: auto; }
+button.choice .label { font: inherit; }
+button.choice .tag { text-align: center; }
+button.choice.dead { background: #eeefe9; color: var(--muted); opacity: 1; }
+button.choice.dead .tag { color: var(--bad); }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (hover:hover) {
+  button.choice:not(.dead):hover { border-color: var(--accent); background: #f1f6f2; }
+}
+.showmore:empty, .reveal:empty { display: none; }
+.showmore button { border: 1px solid var(--line); color: var(--accent); font-family: inherit; }
+table.ftab tr.match td, code { background: #e4f1e7; }
+.function-graph { background: white; }
+.function-graph g:first-child { stroke: #dbe5df; }
+.function-graph g:nth-child(2) { stroke: var(--muted); }
+.function-graph polyline { stroke: var(--accent); }
+.function-graph circle, .function-graph text { fill: #904710; }

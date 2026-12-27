@@ -15,6 +15,9 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
       const frame=page.frames().find(f=>f.url().includes('/autotutor/'));
       await frame.waitForSelector('button.choice');
       assert.equal(await frame.locator('.choice').count(),4);
+      assert.equal(await frame.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(255, 255, 255)');
+      assert.equal(await frame.locator('.choice').first().evaluate(el=>getComputedStyle(el).color),
+        await dialog.evaluate(el=>getComputedStyle(el).color));
       assert.equal(await frame.evaluate(()=>S.quiz[0].family),family);
       return frame;
     }
@@ -41,9 +44,10 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
     for(let i=0;i<=6;i++)await cdp.send('Input.dispatchTouchEvent',{type:i?'touchMove':'touchStart',touchPoints:[{x:x-i*20,y}]});
     await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
     let frame=await card('linear_solve');
-    assert.equal(await dialog.locator('b').textContent(),'Question 2 · Drill');
+    assert.equal(await dialog.locator('b').textContent(),'Question 2');
     const printed=require('./printed-pages.cjs')(await page.pdf({preferCSSPageSize:true})).join('');
     assert(printed.includes('PRIMER1')&&!/AutoTutor|Swipe left|Back to worksheet/.test(printed));
+    if(process.env.SNAP) await page.screenshot({path:process.env.SNAP});
     const id=await frame.evaluate(()=>S.quiz[0].id);
     await choose(frame,false);
     assert.equal(await frame.locator('.choice.dead').count(),2);

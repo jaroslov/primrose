@@ -8,11 +8,13 @@ function drillBox(route,number,signal,eligible) {
   dialog.innerHTML='<div><b></b><button>Back to worksheet</button></div><p role="status">Opening AutoTutor…</p><iframe title="AutoTutor practice" hidden></iframe><button hidden>Another problem</button>';
   const [back,again]=dialog.querySelectorAll('button');
   const frame=dialog.querySelector('iframe'), status=dialog.querySelector('p');
-  dialog.querySelector('b').textContent='Question '+number+' · Drill';
+  dialog.querySelector('b').textContent='Question '+number;
   back.onclick=()=>dialog.close();
   const close=()=>dialog.close();
   signal.addEventListener('abort',close,{once:true});
+  let size;
   dialog.onclose=()=>{
+    size?.disconnect();
     signal.removeEventListener('abort',close);
     dialog.remove();
   };
@@ -51,12 +53,25 @@ function drillBox(route,number,signal,eligible) {
           };
           again.hidden=status.hidden=true;
           frame.hidden=false;
-          tutor.startQuiz('AutoTutor',1,true,families);
+          tutor.startQuiz('AutoTutor · Drill',1,true,families);
           tutor.scrollTo(0,0);
         } catch { unavailable() }
       }
       again.onclick=next;
-      next();
+      const theme=tutor.document.createElement('link');
+      theme.rel='stylesheet';
+      theme.href=new URL('drill.css',document.baseURI).href;
+      theme.onload=()=>{
+        if(!dialog.open) return;
+        const app=tutor.document.getElementById('app');
+        size=new ResizeObserver(()=>{
+          if(app.offsetHeight) frame.height=app.offsetHeight;
+        });
+        size.observe(app);
+        next();
+      };
+      theme.onerror=unavailable;
+      tutor.document.head.append(theme);
     } catch { unavailable() }
   };
   frame.onerror=unavailable;
