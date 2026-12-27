@@ -43,7 +43,9 @@ def deploy(folder):
     if git(ROOT,'status','--porcelain','--untracked-files=normal','--','web','assets','compiler','templates','publish.py'):
         raise ValueError('Commit the site inputs first.')
     remote = git(ROOT,'remote','get-url','origin')
-    git(folder,'init','--quiet','-b','gh-pages')
+    # The system default for a new repository can differ from the checkout.
+    object_format = git(ROOT,'rev-parse','--show-object-format')
+    git(folder,'init','--quiet','--object-format='+object_format,'-b','gh-pages')
     git(folder,'remote','add','origin',remote)
     if git(folder,'ls-remote','--heads','origin','gh-pages'):
         git(folder,'fetch','--depth=1','origin','gh-pages')
