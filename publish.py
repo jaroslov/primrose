@@ -677,6 +677,8 @@ def attach_drills(base, books):
 def artifacts(base, allowlist=None, images=None):
     source, books, practice, pages = edition(base, allowlist, images)
     attach_drills(base, books)
+    from compiler.algebra_drills import compile_links
+    drills, _, _ = compile_links(base, books)
     path = base/'catalogs/math.xml'
     if path.exists():
         import catalog
@@ -699,6 +701,8 @@ def artifacts(base, allowlist=None, images=None):
               "practiceBooks[document.currentScript?.dataset.course] || equationBook;\n",
     }
 
+    if drills:
+        outputs['algebra-drills.js'] = 'export default ' + json.dumps(drills,ensure_ascii=False,indent=2) + ';\n'
     if any(book.get('textbook') for book in practice.values()):
         from compiler.thompson_index import render
         outputs['readings.html'] = readings(base, practice)

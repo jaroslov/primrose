@@ -29,7 +29,7 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
       assert(i>=0);
       await frame.locator('button.choice').nth(i).tap();
     }
-    await page.goto(origin+'/solving.html?preview=linear');
+    await page.goto(origin+'/equations.html?preview=twostep');
     const routes=await page.evaluate(()=>{
       const books=[equationBook,...Object.values(practiceBooks)];
       return [...new Set(books.flatMap(book=>Object.values(book.rooms)

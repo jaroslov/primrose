@@ -88,7 +88,8 @@ function attachDrills(section,room,state,signal){
   controls.textContent='← Swipe left for a drill or choose a question';
   const target=room.drillSets?.[state.seed] ?? room.drill;
   const routes=rows.map((row,i)=>Array.isArray(target)?target[i]:target);
-  if(!routes.some(Boolean)) return;
+  const practice=room.practiceSets?.[state.seed] ?? room.practice;
+  if(!practice && !routes.some(Boolean)) return;
   function eligible(card){
     if(!state.sums) return true;
     // Addition rooms share a deck but have different number ranges.
@@ -97,9 +98,14 @@ function attachDrills(section,room,state,signal){
     const a=Number(match[1]), b=Number(match[2]);
     return a+b>=room.minimum && a+b<=room.maximum && !state.sums.some(([x,y])=>x===a && y===b);
   }
-  function open(i){drillBox(routes[i],i+1,signal,eligible)}
+  function available(i){return practice?.[i] || routes[i]}
+  function open(i){
+    const tutor=routes[i] && (()=>drillBox(routes[i],i+1,signal,eligible));
+    if(practice?.[i]) practiceBox(practice[i],i+1,signal,tutor && {open:tutor,deck:routes[i].split('/')[0]});
+    else tutor();
+  }
   routes.forEach((route,i)=>{
-    if(!route) return;
+    if(!available(i)) return;
     const button=document.createElement('button');
     button.textContent=String(i+1);
     button.setAttribute('aria-label','Drill for question '+(i+1));
@@ -108,5 +114,100 @@ function attachDrills(section,room,state,signal){
   });
   section.before(controls);
   signal.addEventListener('abort',()=>controls.remove(),{once:true});
-  answerSwipe(section,rows,(row,i,y)=>routes[i] && y>row.getBoundingClientRect().top+row.clientHeight*.2,open,signal);
+  answerSwipe(section,rows,(row,i,y)=>available(i) && y>row.getBoundingClientRect().top+row.clientHeight*.2,open,signal);
+}
+
+// Primrose-generated cards run from the worksheet origin. No external deck,
+// grade transaction or worksheet state is needed to play them.
+async function practiceBox(route,number,signal,extra){
+  const dialog=document.createElement('dialog');
+  dialog.className='drill';
+  dialog.innerHTML='<div><b></b><button>Back to worksheet</button></div><div class="practice-card"></div>';
+  const title='Question '+number;
+  dialog.setAttribute('aria-label',title+' practice');
+  dialog.querySelector('b').textContent=title;
+  const body=dialog.querySelector('.practice-card');
+  const close=()=>dialog.close();
+  dialog.querySelector('button').onclick=close;
+  signal.addEventListener('abort',close,{once:true});
+  dialog.onclose=()=>{
+    signal.removeEventListener('abort',close);
+    dialog.remove();
+  };
+  document.body.append(dialog);
+  dialog.showModal();
+  body.textContent='Opening practice…';
+  const review=route.startsWith('review/');
+  let deck;
+  try {
+    const module=await import('./algebra-drills.js');
+    deck=module.default[route.split('/').pop()];
+    if(!deck?.length) throw Error('Missing drill');
+  } catch {
+    body.textContent='Could not load the practice cards. Reload the worksheet to try again.';
+    return;
+  }
+  if(!dialog.open) return;
+  function shuffle(items){
+    for(let i=items.length-1;i>0;i--){
+      const j=Math.floor(Math.random()*(i+1));
+      [items[i],items[j]]=[items[j],items[i]];
+    }
+    return items;
+  }
+  const cards=shuffle([...deck]);
+  let index=0;
+  function next(){
+    const card=cards[index++%cards.length];
+    body.replaceChildren();
+    add(body,'div',review?'Prerequisite review':'Practice','practice-caption');
+    const prompt=add(body,'div',card.prompt,'practice-prompt');
+    if(card.graph) cartesian(prompt,card.graph);
+    const choices=add(body,'div','','practice-choices');
+    const feedback=add(body,'div','','practice-feedback');
+    feedback.setAttribute('role','status');
+    const hints=add(body,'div','','practice-hints');
+    const help=add(hints,'button','Show a hint');
+    let level=0, misses=0;
+    help.onclick=()=>{
+      const step=document.createElement('p');
+      step.textContent=level===0?card.hint:card.work+' Answer: '+card.answers[0]+'.';
+      help.before(step);
+      if(++level===2) help.remove();
+      else help.textContent='Show worked answer';
+      step.scrollIntoView({block:'nearest'});
+    };
+    const buttons=[];
+    shuffle([0,1,2,3]).forEach((id,i)=>{
+      const button=add(choices,'button','');
+      add(button,'b','ABCD'[i]);
+      button.append(card.answers[id]);
+      buttons[id]=button;
+      button.onclick=()=>{
+        if(id!==0){
+          button.disabled=true;
+          if(++misses===1) buttons.slice(1).find(b=>!b.disabled).disabled=true;
+          feedback.textContent=misses===1?'Try one of the two remaining choices.':'Select the remaining answer to finish.';
+          return;
+        }
+        for(const b of buttons) b.disabled=true;
+        button.className='correct';
+        feedback.textContent='Correct. '+card.work;
+        hints.replaceChildren();
+        const again=add(hints,'button','Another problem');
+        again.onclick=next;
+        if(extra){
+          // An independent static edition can omit the sibling AutoTutor site.
+          fetch('/autotutor/'+extra.deck+'/',{method:'HEAD',signal}).then(response=>{
+            if(!response.ok || !again.isConnected) return;
+            const more=add(hints,'button','AutoTutor review');
+            more.onclick=()=>{close();extra.open()};
+          }).catch(()=>{});
+        }
+        again.focus();
+      };
+    });
+    body.scrollTop=0;
+  }
+  next();
 }

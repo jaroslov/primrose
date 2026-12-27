@@ -3,7 +3,10 @@ import argparse
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-from proposals import W, S, propose, xml
+if __package__:
+    from .proposals import W, S, propose, xml
+else:
+    from proposals import W, S, propose, xml
 
 ROOT = Path(__file__).resolve().parents[1]
 LESSONS = [
@@ -22,10 +25,14 @@ LESSONS = [
 ]
 
 
+def is_geometric(key, seed, index):
+    return key != 'patterns' and (seed + index) % 2 == 1
+
+
 def item(key, seed, index):
     first = 2 + seed + 2 * index
     step = 2 + (seed + index) % 4
-    geometric = key != 'patterns' and (seed + index) % 2 == 1
+    geometric = is_geometric(key, seed, index)
     if geometric:
         step = 2 + (seed + index) % 3
         terms = [first * step**i for i in range(4)]

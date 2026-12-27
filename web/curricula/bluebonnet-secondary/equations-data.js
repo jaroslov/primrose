@@ -65058,6 +65058,11 @@ const practiceBooks = {
             "page": 63,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "practice": [
+          "input",
+          "model",
+          "output"
         ]
       },
       "sorting": {
@@ -66373,6 +66378,11 @@ const practiceBooks = {
             "page": 79,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-79.png"
           }
+        ],
+        "practice": [
+          "symmetry",
+          "quadrant",
+          "quadrants"
         ]
       },
       "families": {
@@ -66633,7 +66643,12 @@ const practiceBooks = {
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-101.png"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practice": [
+          "classify",
+          "classify",
+          "classify"
+        ]
       },
       "features": {
         "title": "Recognize functions by behavior",
@@ -66903,7 +66918,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practice": [
+          "review/classify",
+          "review/classify",
+          "review/model"
+        ]
       }
     },
     "version": 1,
@@ -67303,7 +67323,12 @@ const practiceBooks = {
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-137.png"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practice": [
+          "difference",
+          "decreasing",
+          "difference"
+        ]
       },
       "families": {
         "title": "Arithmetic or geometric?",
@@ -67516,7 +67541,69 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practiceSets": [
+          [
+            "arithmetic_family",
+            "family",
+            "arithmetic_family"
+          ],
+          [
+            "family",
+            "arithmetic_family",
+            "family"
+          ],
+          [
+            "arithmetic_family",
+            "family",
+            "arithmetic_family"
+          ],
+          [
+            "family",
+            "arithmetic_family",
+            "family"
+          ],
+          [
+            "arithmetic_family",
+            "family",
+            "arithmetic_family"
+          ],
+          [
+            "family",
+            "arithmetic_family",
+            "family"
+          ],
+          [
+            "arithmetic_family",
+            "family",
+            "arithmetic_family"
+          ],
+          [
+            "family",
+            "arithmetic_family",
+            "family"
+          ],
+          [
+            "arithmetic_family",
+            "family",
+            "arithmetic_family"
+          ],
+          [
+            "family",
+            "arithmetic_family",
+            "family"
+          ],
+          [
+            "arithmetic_family",
+            "family",
+            "arithmetic_family"
+          ],
+          [
+            "family",
+            "arithmetic_family",
+            "family"
+          ]
+        ]
       },
       "rules": {
         "title": "Write two sequence rules",
@@ -67729,7 +67816,69 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practiceSets": [
+          [
+            "arithmetic",
+            "geometric",
+            "arithmetic"
+          ],
+          [
+            "geometric",
+            "arithmetic",
+            "geometric"
+          ],
+          [
+            "arithmetic",
+            "geometric",
+            "arithmetic"
+          ],
+          [
+            "geometric",
+            "arithmetic",
+            "geometric"
+          ],
+          [
+            "arithmetic",
+            "geometric",
+            "arithmetic"
+          ],
+          [
+            "geometric",
+            "arithmetic",
+            "geometric"
+          ],
+          [
+            "arithmetic",
+            "geometric",
+            "arithmetic"
+          ],
+          [
+            "geometric",
+            "arithmetic",
+            "geometric"
+          ],
+          [
+            "arithmetic",
+            "geometric",
+            "arithmetic"
+          ],
+          [
+            "geometric",
+            "arithmetic",
+            "geometric"
+          ],
+          [
+            "arithmetic",
+            "geometric",
+            "arithmetic"
+          ],
+          [
+            "geometric",
+            "arithmetic",
+            "geometric"
+          ]
+        ]
       }
     },
     "id": "sequences",
@@ -69190,6 +69339,11 @@ const practiceBooks = {
             "page": 207,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "practice": [
+          "plot",
+          "trend",
+          "residual"
         ]
       },
       "correlation": {
@@ -69585,6 +69739,11 @@ const practiceBooks = {
             "page": 222,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-222.png"
           }
+        ],
+        "practice": [
+          "trend",
+          "causation",
+          "variance"
         ]
       },
       "arithmetic": {
@@ -69987,7 +70146,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/slope_two_points"
+        "drill": "algebra/slope_two_points",
+        "practice": [
+          "difference",
+          "arithmetic",
+          "review/plot"
+        ]
       },
       "pointslope": {
         "title": "Point-slope form",
@@ -70390,7 +70554,12 @@ const practiceBooks = {
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-259.png"
           }
         ],
-        "drill": "algebra/slope_two_points"
+        "drill": "algebra/slope_two_points",
+        "practice": [
+          "point_slope",
+          "review/literal",
+          "point_slope"
+        ]
       },
       "graphlines": {
         "title": "Graph linear equations",
@@ -70918,7 +71087,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/slope_two_points"
+        "drill": "algebra/slope_two_points",
+        "practice": [
+          "review/slope",
+          "parallel",
+          "slope"
+        ]
       },
       "represent": {
         "title": "Represent a linear function",
@@ -71590,6 +71764,11 @@ const practiceBooks = {
           "algebra/slope_two_points",
           "algebra/linear_solve",
           "algebra/slope_two_points"
+        ],
+        "practice": [
+          "slope",
+          "linear",
+          "slope"
         ]
       }
     },
@@ -72124,6 +72303,11 @@ const practiceBooks = {
             "page": 329,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-329.png"
           }
+        ],
+        "practice": [
+          "stretch",
+          "scale",
+          "crossing"
         ]
       },
       "translations": {
@@ -72383,6 +72567,11 @@ const practiceBooks = {
             "page": 347,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-347.png"
           }
+        ],
+        "practice": [
+          "shift",
+          "intercept",
+          "domain"
         ]
       },
       "perpendicular": {
@@ -72916,7 +73105,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/slope_two_points"
+        "drill": "algebra/slope_two_points",
+        "practice": [
+          "perpendicular",
+          "perpendicular",
+          "point_slope"
+        ]
       },
       "compare": {
         "title": "Compare two linear functions",
@@ -73724,7 +73918,12 @@ const practiceBooks = {
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-373.png"
           }
         ],
-        "drill": "algebra/slope_two_points"
+        "drill": "algebra/slope_two_points",
+        "practice": [
+          "slope",
+          "parallel",
+          "review/slope"
+        ]
       }
     },
     "version": 1,
@@ -74020,6 +74219,11 @@ const practiceBooks = {
           "algebra/linear_solve",
           "algebra/linear_solve",
           "algebra/equation_strategy_numeric"
+        ],
+        "practice": [
+          "linear",
+          "linear",
+          "equivalence"
         ]
       },
       "literal": {
@@ -74286,7 +74490,12 @@ const practiceBooks = {
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-415.png"
           }
         ],
-        "drill": "algebra/equation_strategy_symbolic"
+        "drill": "algebra/equation_strategy_symbolic",
+        "practice": [
+          "literal",
+          "literal",
+          "literal"
+        ]
       },
       "limits": {
         "title": "Model a linear inequality",
@@ -74556,7 +74765,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "numeracy/isolate"
+        "drill": "numeracy/isolate",
+        "practice": [
+          "inequality",
+          "limit",
+          "limit"
+        ]
       }
     },
     "version": 1,
@@ -75354,6 +75568,11 @@ const practiceBooks = {
           "algebra/slope_two_points",
           "algebra/logical_translation",
           "algebra/slope_two_points"
+        ],
+        "practice": [
+          "intersection",
+          "breakeven",
+          "parallel"
         ]
       },
       "substitution": {
@@ -75636,6 +75855,11 @@ const practiceBooks = {
           "algebra/logical_translation",
           "algebra/linear_solve",
           "algebra/linear_solve"
+        ],
+        "practice": [
+          "substitute",
+          "substitute",
+          "substitute"
         ]
       },
       "eliminate": {
@@ -75912,7 +76136,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/combine_like_terms"
+        "drill": "algebra/combine_like_terms",
+        "practice": [
+          "eliminate",
+          "eliminate",
+          "eliminate"
+        ]
       },
       "halfplanes": {
         "title": "Graph inequalities",
@@ -76307,6 +76536,11 @@ const practiceBooks = {
             "page": 511,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "practice": [
+          "boundary",
+          "feasible",
+          "feasible"
         ]
       },
       "constraints": {
@@ -76585,7 +76819,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/logical_translation"
+        "drill": "algebra/logical_translation",
+        "practice": [
+          "review/limit",
+          "feasible",
+          "review/limit"
+        ]
       },
       "decisions": {
         "title": "Choose a model for a decision",
@@ -76854,6 +77093,11 @@ const practiceBooks = {
             "page": 541,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "practice": [
+          "breakeven",
+          "price",
+          "cheaper"
         ]
       }
     },
@@ -77164,7 +77408,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-65.png"
           }
         ],
-        "drill": "algebra/exponent_rules"
+        "drill": "algebra/exponent_rules",
+        "practice": [
+          "negative",
+          "negative",
+          "review/product"
+        ]
       },
       "properties": {
         "title": "Analyze properties of powers",
@@ -77430,7 +77679,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-79.png"
           }
         ],
-        "drill": "algebra/exponent_rules"
+        "drill": "algebra/exponent_rules",
+        "practice": [
+          "power",
+          "product",
+          "product"
+        ]
       },
       "geometric": {
         "title": "Geometric sequences and exponential functions",
@@ -77696,7 +77950,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-95.png"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practice": [
+          "family",
+          "model",
+          "arithmetic_family"
+        ]
       },
       "roots": {
         "title": "Rewrite square roots",
@@ -77956,7 +78215,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-107.png"
           }
         ],
-        "drill": "numeracy/factorize"
+        "drill": "numeracy/factorize",
+        "practice": [
+          "root",
+          "root",
+          "root"
+        ]
       },
       "rational": {
         "title": "Rational exponents and radicals",
@@ -78222,7 +78486,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-127.png"
           }
         ],
-        "drill": "algebra/exponent_rules"
+        "drill": "algebra/exponent_rules",
+        "practice": [
+          "rational",
+          "rational",
+          "rational"
+        ]
       }
     },
     "version": 1,
@@ -78512,7 +78781,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-151.png"
           }
         ],
-        "drill": "numeracy/percent"
+        "drill": "numeracy/percent",
+        "practice": [
+          "simple",
+          "compound",
+          "compound"
+        ]
       },
       "parameters": {
         "title": "Interpret exponential parameters",
@@ -78782,7 +79056,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practice": [
+          "decay",
+          "decay",
+          "review/decay"
+        ]
       },
       "fit": {
         "title": "Model exponential data",
@@ -79042,7 +79321,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-175.png"
           }
         ],
-        "drill": "algebra/growth_type"
+        "drill": "algebra/growth_type",
+        "practice": [
+          "family",
+          "model",
+          "classify"
+        ]
       }
     },
     "version": 1,
@@ -79322,7 +79606,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-203.png"
           }
         ],
-        "drill": "algebra/quadratic_table"
+        "drill": "algebra/quadratic_table",
+        "practice": [
+          "parabola",
+          "parabola",
+          "review/vertex"
+        ]
       },
       "features": {
         "title": "Read quadratic features",
@@ -79716,7 +80005,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-231.png"
           }
         ],
-        "drill": "algebra/quadratic_evaluate"
+        "drill": "algebra/quadratic_evaluate",
+        "practice": [
+          "review/collect",
+          "square",
+          "vertex"
+        ]
       },
       "vertical": {
         "title": "Transform a parabola",
@@ -80106,7 +80400,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/function_transform_graph"
+        "drill": "algebra/function_transform_graph",
+        "practice": [
+          "vertical",
+          "vertical",
+          "vertical"
+        ]
       },
       "vertex": {
         "title": "Horizontal shifts and vertex form",
@@ -80492,7 +80791,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-275.png"
           }
         ],
-        "drill": "algebra/function_transform_graph"
+        "drill": "algebra/function_transform_graph",
+        "practice": [
+          "vertex",
+          "vertex",
+          "review/power"
+        ]
       }
     },
     "version": 1,
@@ -80787,7 +81091,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-309.png"
           }
         ],
-        "drill": "algebra/combine_like_terms"
+        "drill": "algebra/combine_like_terms",
+        "practice": [
+          "collect",
+          "collect",
+          "review/expand"
+        ]
       },
       "products": {
         "title": "Multiply polynomials",
@@ -81053,7 +81362,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-329.png"
           }
         ],
-        "drill": "algebra/multiply_binomials"
+        "drill": "algebra/multiply_binomials",
+        "practice": [
+          "expand",
+          "expand",
+          "review/expand"
+        ]
       },
       "divide": {
         "title": "Divide polynomials",
@@ -81328,6 +81642,11 @@ const practiceBooks = {
             "page": 345,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "practice": [
+          "quotient",
+          "remainder",
+          "cubic"
         ]
       }
     },
@@ -81812,7 +82131,12 @@ const practiceBooks = {
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-371.png"
           }
         ],
-        "drill": "algebra/solve_quadratic"
+        "drill": "algebra/solve_quadratic",
+        "practice": [
+          "zeros",
+          "zeros",
+          "discriminant"
+        ]
       },
       "vertexform": {
         "title": "Solve in vertex form",
@@ -82202,6 +82526,11 @@ const practiceBooks = {
           "algebra/function_transform_graph",
           "algebra/solve_quadratic",
           "algebra/quadratic_zero_discriminant"
+        ],
+        "practice": [
+          "vertex",
+          "zeros",
+          "review/vertex"
         ]
       },
       "factor": {
@@ -82480,6 +82809,11 @@ const practiceBooks = {
           "algebra/factor_trinomial",
           "algebra/quadratic_complete_square",
           "algebra/factor_method"
+        ],
+        "practice": [
+          "factor",
+          "square",
+          "factor"
         ]
       },
       "formula": {
@@ -82760,6 +83094,11 @@ const practiceBooks = {
           "algebra/solve_quadratic",
           "algebra/solve_quadratic",
           "algebra/quadratic_recognition"
+        ],
+        "practice": [
+          "review/zeros",
+          "review/discriminant",
+          "discriminant"
         ]
       },
       "model": {
@@ -83462,7 +83801,12 @@ const practiceBooks = {
             "reason": "Assignment heading and page number only"
           }
         ],
-        "drill": "algebra/quadratic_recognition"
+        "drill": "algebra/quadratic_recognition",
+        "practice": [
+          "second_difference",
+          "vertex",
+          "review/second_difference"
+        ]
       }
     },
     "version": 1,

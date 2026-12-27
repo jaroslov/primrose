@@ -53,17 +53,24 @@ network, supply the computer's LAN address as the first argument to
 
 ## Swipe left for a math drill
 
-On linked math worksheets, swipe left with a finger in an answer area or tap
-the question number above the worksheet. AutoTutor opens a related practice
-card with four choices. A miss narrows the choices to two, then one. Some
-cards have hints or a follow-up. **Another problem** stays on the same skill.
-**Back to worksheet** leaves the worksheet, grading ID and progress untouched.
+Swipe left with a finger in the answer area or tap a question number
+above the worksheet. A miss narrows four choices to two, then one.
+**Another problem** stays on the same skill. **Back to worksheet**
+leaves the worksheet, grading ID and progress untouched.
 
-This optional integration opens the separately hosted AutoTutor app by
-Jacob Smith (CC BY-SA 4.0) at `/autotutor/<deck>/` on the same origin.
-Use a trusted deployment since both apps share browser storage access.
-Primrose does not bundle the decks. A standalone Primrose site needs the
-sibling AutoTutor site to run drills.
+Algebra 1 has its own static deck. Edit the generators in
+`compiler/algebra_drills.py` and the question links in
+`assets/catalogs/algebra-drills.json`. Each array follows question order.
+The `review/` prefix marks prerequisite practice. Sequence links use the
+same arithmetic/geometric selection as the worksheet generator.
+Run `python3 scripts/drills.py --links` to check coverage in both directions,
+then `./scripts/update.py` to publish. The counts reflect editorial mappings.
+They do not measure how well a learner has mastered each skill.
+
+Other linked worksheets and the optional **AutoTutor review** action
+use Jacob Smith's separately hosted AutoTutor (CC BY-SA 4.0) at
+`/autotutor/<deck>/` on the same origin. Use a trusted deployment since
+both apps share browser storage access. Primrose does not bundle those decks.
 
 Edit `assets/catalogs/drills.json` and run `./scripts/update.py`. A course
 can specify a single deck/family or map room keys to families. A three-entry

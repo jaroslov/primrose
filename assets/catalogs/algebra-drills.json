@@ -1,0 +1,70 @@
+{
+  "functions": {
+    "quantities": ["input", "model", "output"],
+    "sorting": ["symmetry", "quadrant", "quadrants"],
+    "families": ["classify", "classify", "classify"],
+    "features": ["review/classify", "review/classify", "review/model"]
+  },
+  "sequences": {
+    "patterns": ["difference", "decreasing", "difference"],
+    "families": {"arithmetic":"arithmetic_family", "geometric":"family"},
+    "rules": {"arithmetic":"arithmetic", "geometric":"geometric"}
+  },
+  "linear": {
+    "regression": ["plot", "trend", "residual"],
+    "correlation": ["trend", "causation", "variance"],
+    "arithmetic": ["difference", "arithmetic", "review/plot"],
+    "pointslope": ["point_slope", "review/literal", "point_slope"],
+    "graphlines": ["review/slope", "parallel", "slope"],
+    "represent": ["slope", "linear", "slope"]
+  },
+  "linechanges": {
+    "transform": ["stretch", "scale", "crossing"],
+    "translations": ["shift", "intercept", "domain"],
+    "perpendicular": ["perpendicular", "perpendicular", "point_slope"],
+    "compare": ["slope", "parallel", "review/slope"]
+  },
+  "solving": {
+    "linear": ["linear", "linear", "equivalence"],
+    "literal": ["literal", "literal", "literal"],
+    "limits": ["inequality", "limit", "limit"]
+  },
+  "systems": {
+    "graphing": ["intersection", "breakeven", "parallel"],
+    "substitution": ["substitute", "substitute", "substitute"],
+    "eliminate": ["eliminate", "eliminate", "eliminate"],
+    "halfplanes": ["boundary", "feasible", "feasible"],
+    "constraints": ["review/limit", "feasible", "review/limit"],
+    "decisions": ["breakeven", "price", "cheaper"]
+  },
+  "powers": {
+    "integer": ["negative", "negative", "review/product"],
+    "properties": ["power", "product", "product"],
+    "geometric": ["family", "model", "arithmetic_family"],
+    "roots": ["root", "root", "root"],
+    "rational": ["rational", "rational", "rational"]
+  },
+  "growth": {
+    "interest": ["simple", "compound", "compound"],
+    "parameters": ["decay", "decay", "review/decay"],
+    "fit": ["family", "model", "classify"]
+  },
+  "parabolas": {
+    "explore": ["parabola", "parabola", "review/vertex"],
+    "features": ["review/collect", "square", "vertex"],
+    "vertical": ["vertical", "vertical", "vertical"],
+    "vertex": ["vertex", "vertex", "review/power"]
+  },
+  "polynomials": {
+    "combine": ["collect", "collect", "review/expand"],
+    "products": ["expand", "expand", "review/expand"],
+    "divide": ["quotient", "remainder", "cubic"]
+  },
+  "quadratics": {
+    "solutions": ["zeros", "zeros", "discriminant"],
+    "vertexform": ["vertex", "zeros", "review/vertex"],
+    "factor": ["factor", "square", "factor"],
+    "formula": ["review/zeros", "review/discriminant", "discriminant"],
+    "model": ["second_difference", "vertex", "review/second_difference"]
+  }
+}
