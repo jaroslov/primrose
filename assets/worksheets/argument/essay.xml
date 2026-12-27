@@ -1,0 +1,77 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="essay">
+  <w:title>A short essay for a skeptic</w:title>
+  <w:example>A good objection can change a proposal. “Close the street” might become “Try one car-free hour with emergency access.”</w:example>
+  <w:direction>Use the suggestion or your own topic. Write by hand or type below. Choose your own form.</w:direction>
+  <w:parent>Read the objection as its strongest supporter would. You may defend, narrow or abandon the idea. Choose your own form.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 3" url="https://www.gutenberg.org/cache/epub/13089/pg13089-images.html" guide="argument-3" />
+  <w:writing>
+    <w:level id="Starting out">Use everyday language. A few connected sentences and a concrete example can be enough.</w:level>
+    <w:level id="Developing">Connect ideas across a paragraph or more. Show how a specific detail supports the point.</w:level>
+    <w:level id="Stretch">Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect.</w:level>
+  </w:writing>
+  <w:remediation id="splice" course="punctuation">Repeated accidental comma splices. Check for deliberate rhythm first.</w:remediation>
+  <w:gate competency="argument" level="essay" after="fairness" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should kids choose all their own reading? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a quiet street close for games on Saturdays? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a school trade some parking for a playground? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should students design their own classes? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should team practice count as schoolwork? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a school day begin later? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a library lend tools as well as books? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a park have a space just for dogs? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a team give everyone equal playing time? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a class keep a pet? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should a town turn an empty lot into a garden? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason.">Should the school paper publish anonymous letters? Before choosing, sketch the best reason on each side.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim.">Write a short essay to someone who might disagree. Use an example and show why it matters.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off.">In the essay or a note, answer the strongest objection. Where would your answer stop working?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

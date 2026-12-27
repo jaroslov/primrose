@@ -1,0 +1,77 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="fairness">
+  <w:title>Make both cases</w:title>
+  <w:example>A longer lunch gives friends time together. It might also make someone miss the last bus. What would you check?</w:example>
+  <w:direction>Use the suggestion or your own topic. Write by hand or type below. Choose your own form.</w:direction>
+  <w:parent>Give each side a reason its supporters would recognize. You can leave the question open.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 2" url="https://www.gutenberg.org/cache/epub/13089/pg13089-images.html" guide="argument-2" />
+  <w:writing>
+    <w:level id="Starting out">Use everyday language. A few connected sentences and a concrete example can be enough.</w:level>
+    <w:level id="Developing">Connect ideas across a paragraph or more. Show how a specific detail supports the point.</w:level>
+    <w:level id="Stretch">Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect.</w:level>
+  </w:writing>
+  <w:remediation id="splice" course="punctuation">Repeated accidental comma splices. Check for deliberate rhythm first.</w:remediation>
+  <w:gate competency="argument" level="fairness" after="audience" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should kids choose all their own reading? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a quiet street close for games on Saturdays? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a school trade some parking for a playground? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should students design their own classes? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should team practice count as schoolwork? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a school day begin later? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a library lend tools as well as books? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a park have a space just for dogs? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a team give everyone equal playing time? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a class keep a pet? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should a town turn an empty lot into a garden? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty.">Should the school paper publish anonymous letters? What could both sides agree on? What is still uncertain?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases.">Make the strongest case you can for each side. Give each a real example or a clearly imagined one.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate.">What could you find out that might change your mind? How would you check?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

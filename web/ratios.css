@@ -72,3 +72,17 @@ img.sentence{display:block;width:36cqw;height:16cqw;object-fit:contain}
 .diagram-model h1{max-width:52cqw;font-size:3.45cqw}
 .diagram-model .direction{margin-right:46cqw}
 .diagram-model .task .sentence{width:45cqw;height:20cqw;margin:0 auto}
+#writing-level{color:#183e34;background:white}
+#writing-level select{font:inherit;border:0;color:inherit;background:white}
+#writing{background:white;margin-top:14px;padding:1rem 6% 2rem}
+#writing .expectation{padding:12px 16px;background:#edf4ee;border-left:3px solid #18594b}
+#writing textarea,.draft{font:19px/1.6 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere}
+#writing textarea{border:1px solid #97b1a4;box-sizing:border-box;padding:16px;min-height:24rem;width:100%;resize:vertical;color:#183e34}
+#writing .printed{display:none}
+@media print{
+  #writing{margin:0;padding:0}
+  #writing .editor,#writing .expectation{display:none}
+  #writing .printed:not([hidden]){display:block;break-before:page;font:12pt/1.5 Georgia,serif}
+  main:has(#writing) article{font:9.5pt/1.2 system-ui}
+  main:has(#writing) article p{margin-bottom:5pt}
+}

@@ -130496,6 +130496,1284 @@ const practiceBooks = {
     "level": "Precalculus",
     "title": "Algebra for calculus"
   },
+  "composition": {
+    "entry": "viewpoint",
+    "guidance": {
+      "completion": "You completed writing with detail.",
+      "teacher": "Name the detail that shaped your impression. Invite a different reading.",
+      "parent": "Writing with detail",
+      "goal": "Choose what a reader will notice.",
+      "activity": "Describe your kitchen to a mouse. What suddenly looks enormous?",
+      "hint": "Try changing the height of the observer."
+    },
+    "required": [
+      "viewpoint",
+      "impression",
+      "revision"
+    ],
+    "version": 1,
+    "credit": "W. F. Webster · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "viewpoint": {
+        "title": "One scene, two observers",
+        "example": "A skater sees smooth ice. The caretaker sees a crack. What did each person hope to find?",
+        "pass": [
+          "impression"
+        ],
+        "remediation": {
+          "splice": {
+            "title": "The comma splice",
+            "trigger": "Repeated accidental comma splices. Check for deliberate rhythm first.",
+            "url": "map.html#learner/punctuation/splice"
+          }
+        },
+        "parent": "Keep the facts steady. Change what the observer notices and what they leave out.",
+        "surface": "blank",
+        "direction": "Use the suggestion or your own topic. Write by hand or type below. Choose your own form.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Lesson 1",
+        "url": "https://www.gutenberg.org/files/28097/28097-h/28097-h.htm",
+        "writing": {
+          "Starting out": "Use everyday language. A few connected sentences and a concrete example can be enough.",
+          "Developing": "Connect ideas across a paragraph or more. Show how a specific detail supports the point.",
+          "Stretch": "Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect."
+        },
+        "reading": {
+          "title": "Lesson 1",
+          "url": "readings.html#composition-1"
+        },
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Imagine an empty playground. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a bus stop in the rain. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a kitchen before a party. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine the last day of camp. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a noisy lunchroom. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a quiet street after a storm. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a game with one minute left. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a dog waiting by the door. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a library after dark. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a backstage curtain. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a crowded skating rink. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ],
+          [
+            [
+              "Imagine a long walk home. Pick two observers. What does each want?",
+              "Use evidence from the response. · 1) Two distinct observers. 2) A motive for each."
+            ],
+            [
+              "Show the moment through one pair of eyes, then the other.",
+              "Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details."
+            ],
+            [
+              "Point to one difference. What does it tell us about the observer?",
+              "Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive."
+            ]
+          ]
+        ]
+      },
+      "impression": {
+        "title": "A paragraph with a hidden feeling",
+        "example": "Meredith makes the stars tremble and retreat. What feeling do those verbs suggest to you?",
+        "pass": [
+          "revision"
+        ],
+        "remediation": {
+          "splice": {
+            "title": "The comma splice",
+            "trigger": "Repeated accidental comma splices. Check for deliberate rhythm first.",
+            "url": "map.html#learner/punctuation/splice"
+          }
+        },
+        "parent": "Read the moon passage. A reader can feel a change in the scene without being told what to feel.",
+        "surface": "blank",
+        "direction": "Use the suggestion or your own topic. Write by hand or type below. Choose your own form.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "viewpoint"
+        ],
+        "generated": true,
+        "lesson": "Lesson 2",
+        "url": "https://www.gutenberg.org/files/28097/28097-h/28097-h.htm",
+        "writing": {
+          "Starting out": "Use everyday language. A few connected sentences and a concrete example can be enough.",
+          "Developing": "Connect ideas across a paragraph or more. Show how a specific detail supports the point.",
+          "Stretch": "Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect."
+        },
+        "reading": {
+          "title": "Lesson 2",
+          "url": "readings.html#composition-2"
+        },
+        "requires": [
+          "viewpoint"
+        ],
+        "sheets": [
+          [
+            [
+              "Pick a feeling for an empty playground. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a bus stop in the rain. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a kitchen before a party. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for the last day of camp. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a noisy lunchroom. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a quiet street after a storm. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a game with one minute left. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a dog waiting by the door. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a library after dark. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a backstage curtain. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a crowded skating rink. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ],
+          [
+            [
+              "Pick a feeling for a long walk home. Jot down two clues a reader might notice.",
+              "Use evidence from the response. · 1) An intended effect. 2) Two concrete clues."
+            ],
+            [
+              "Write a paragraph that lets us guess the feeling. Leave its name out.",
+              "Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together."
+            ],
+            [
+              "Name the feeling in a note. Which words give it away? What else might a reader feel?",
+              "Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading."
+            ]
+          ]
+        ]
+      },
+      "revision": {
+        "title": "Change what the reader sees",
+        "example": "“She walked in” could become “She edged in” or “She burst in.” Which version makes you expect trouble?",
+        "pass": [
+          "finish"
+        ],
+        "remediation": {
+          "splice": {
+            "title": "The comma splice",
+            "trigger": "Repeated accidental comma splices. Check for deliberate rhythm first.",
+            "url": "map.html#learner/punctuation/splice"
+          }
+        },
+        "parent": "Read both versions aloud. Keep the version that better serves your purpose, even if it is the first one.",
+        "surface": "blank",
+        "direction": "Use the suggestion or your own topic. Write by hand or type below. Choose your own form.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "impression"
+        ],
+        "generated": true,
+        "lesson": "Lesson 3",
+        "url": "https://www.gutenberg.org/files/28097/28097-h/28097-h.htm",
+        "writing": {
+          "Starting out": "Use everyday language. A few connected sentences and a concrete example can be enough.",
+          "Developing": "Connect ideas across a paragraph or more. Show how a specific detail supports the point.",
+          "Stretch": "Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect."
+        },
+        "reading": {
+          "title": "Lesson 3",
+          "url": "readings.html#composition-3"
+        },
+        "requires": [
+          "impression"
+        ],
+        "sheets": [
+          [
+            [
+              "Bring a paragraph of your own or draft one about an empty playground. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a bus stop in the rain. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a kitchen before a party. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about the last day of camp. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a noisy lunchroom. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a quiet street after a storm. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a game with one minute left. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a dog waiting by the door. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a library after dark. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a backstage curtain. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a crowded skating rink. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ],
+          [
+            [
+              "Bring a paragraph of your own or draft one about a long walk home. Include the original.",
+              "Use evidence from the response. · 1) A complete moment. 2) An identifiable focus."
+            ],
+            [
+              "Try a new version. Change a verb and cut or move a detail.",
+              "Use evidence from the response. · 1) Purposeful verb choice. 2) Meaningful change to detail or order."
+            ],
+            [
+              "Which version would you keep? Point to a change and tell us what it does.",
+              "Use evidence from the response. · 1) Compares versions. 2) Explains a reader effect."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "English: Composition and Literature",
+    "subject": "Language Arts",
+    "id": "composition",
+    "level": "Rhetoric and composition",
+    "title": "Writing with detail"
+  },
+  "argument": {
+    "entry": "audience",
+    "guidance": {
+      "completion": "You completed rhetoric and argument.",
+      "teacher": "Assess reasoning independently of your own view. Reward honest changes of mind.",
+      "parent": "Rhetoric and argument",
+      "goal": "Make a case a thoughtful skeptic can take seriously.",
+      "activity": "What could make a fair person disagree with you?",
+      "hint": "Try to make their case so well they would accept your account."
+    },
+    "required": [
+      "audience",
+      "fairness",
+      "essay"
+    ],
+    "version": 1,
+    "credit": "J. H. Gardiner · Project Gutenberg. Practice by Primrose.",
+    "rooms": {
+      "audience": {
+        "title": "One request, two readers",
+        "example": "“We could play here” and “We could keep balls away from traffic” might win over different people.",
+        "pass": [
+          "fairness"
+        ],
+        "remediation": {
+          "splice": {
+            "title": "The comma splice",
+            "trigger": "Repeated accidental comma splices. Check for deliberate rhythm first.",
+            "url": "map.html#learner/punctuation/splice"
+          }
+        },
+        "parent": "Gardiner asks what would change if the same argument went to students and teachers. Try it with your own readers.",
+        "surface": "blank",
+        "direction": "Use the suggestion or your own topic. Write by hand or type below. Choose your own form.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Lesson 1",
+        "url": "https://www.gutenberg.org/cache/epub/13089/pg13089-images.html",
+        "writing": {
+          "Starting out": "Use everyday language. A few connected sentences and a concrete example can be enough.",
+          "Developing": "Connect ideas across a paragraph or more. Show how a specific detail supports the point.",
+          "Stretch": "Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect."
+        },
+        "reading": {
+          "title": "Lesson 1",
+          "url": "readings.html#argument-1"
+        },
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Should kids choose all their own reading? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a quiet street close for games on Saturdays? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a school trade some parking for a playground? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should students design their own classes? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should team practice count as schoolwork? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a school day begin later? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a library lend tools as well as books? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a park have a space just for dogs? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a team give everyone equal playing time? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a class keep a pet? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should a town turn an empty lot into a garden? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ],
+          [
+            [
+              "Should the school paper publish anonymous letters? Pick a position to try. Who could help and who might hesitate?",
+              "Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests."
+            ],
+            [
+              "Write a short pitch to each reader. Keep the request the same.",
+              "Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader."
+            ],
+            [
+              "Quote a change you made. Why might it matter to that reader?",
+              "Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect."
+            ]
+          ]
+        ]
+      },
+      "fairness": {
+        "title": "Make both cases",
+        "example": "A longer lunch gives friends time together. It might also make someone miss the last bus. What would you check?",
+        "pass": [
+          "essay"
+        ],
+        "remediation": {
+          "splice": {
+            "title": "The comma splice",
+            "trigger": "Repeated accidental comma splices. Check for deliberate rhythm first.",
+            "url": "map.html#learner/punctuation/splice"
+          }
+        },
+        "parent": "Give each side a reason its supporters would recognize. You can leave the question open.",
+        "surface": "blank",
+        "direction": "Use the suggestion or your own topic. Write by hand or type below. Choose your own form.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "audience"
+        ],
+        "generated": true,
+        "lesson": "Lesson 2",
+        "url": "https://www.gutenberg.org/cache/epub/13089/pg13089-images.html",
+        "writing": {
+          "Starting out": "Use everyday language. A few connected sentences and a concrete example can be enough.",
+          "Developing": "Connect ideas across a paragraph or more. Show how a specific detail supports the point.",
+          "Stretch": "Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect."
+        },
+        "reading": {
+          "title": "Lesson 2",
+          "url": "readings.html#argument-2"
+        },
+        "requires": [
+          "audience"
+        ],
+        "sheets": [
+          [
+            [
+              "Should kids choose all their own reading? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a quiet street close for games on Saturdays? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a school trade some parking for a playground? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should students design their own classes? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should team practice count as schoolwork? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a school day begin later? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a library lend tools as well as books? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a park have a space just for dogs? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a team give everyone equal playing time? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a class keep a pet? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should a town turn an empty lot into a garden? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ],
+          [
+            [
+              "Should the school paper publish anonymous letters? What could both sides agree on? What is still uncertain?",
+              "Use evidence from the response. · 1) Identifies common ground. 2) Distinguishes uncertainty."
+            ],
+            [
+              "Make the strongest case you can for each side. Give each a real example or a clearly imagined one.",
+              "Use evidence from the response. · 1) A plausible case for each. 2) Examples support both cases."
+            ],
+            [
+              "What could you find out that might change your mind? How would you check?",
+              "Use evidence from the response. · 1) A relevant question. 2) A feasible way to investigate."
+            ]
+          ]
+        ]
+      },
+      "essay": {
+        "title": "A short essay for a skeptic",
+        "example": "A good objection can change a proposal. “Close the street” might become “Try one car-free hour with emergency access.”",
+        "pass": [
+          "finish"
+        ],
+        "remediation": {
+          "splice": {
+            "title": "The comma splice",
+            "trigger": "Repeated accidental comma splices. Check for deliberate rhythm first.",
+            "url": "map.html#learner/punctuation/splice"
+          }
+        },
+        "parent": "Read the objection as its strongest supporter would. You may defend, narrow or abandon the idea. Choose your own form.",
+        "surface": "blank",
+        "direction": "Use the suggestion or your own topic. Write by hand or type below. Choose your own form.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "fairness"
+        ],
+        "generated": true,
+        "lesson": "Lesson 3",
+        "url": "https://www.gutenberg.org/cache/epub/13089/pg13089-images.html",
+        "writing": {
+          "Starting out": "Use everyday language. A few connected sentences and a concrete example can be enough.",
+          "Developing": "Connect ideas across a paragraph or more. Show how a specific detail supports the point.",
+          "Stretch": "Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect."
+        },
+        "reading": {
+          "title": "Lesson 3",
+          "url": "readings.html#argument-3"
+        },
+        "requires": [
+          "fairness"
+        ],
+        "sheets": [
+          [
+            [
+              "Should kids choose all their own reading? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a quiet street close for games on Saturdays? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a school trade some parking for a playground? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should students design their own classes? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should team practice count as schoolwork? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a school day begin later? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a library lend tools as well as books? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a park have a space just for dogs? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a team give everyone equal playing time? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a class keep a pet? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should a town turn an empty lot into a garden? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ],
+          [
+            [
+              "Should the school paper publish anonymous letters? Before choosing, sketch the best reason on each side.",
+              "Use evidence from the response. · 1) A fair reason for one side. 2) A credible competing reason."
+            ],
+            [
+              "Write a short essay to someone who might disagree. Use an example and show why it matters.",
+              "Use evidence from the response. · 1) A discernible position with support. 2) Explains how the example supports the claim."
+            ],
+            [
+              "In the essay or a note, answer the strongest objection. Where would your answer stop working?",
+              "Use evidence from the response. · 1) Engages the real objection. 2) Acknowledges a limit or trade-off."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "The Making of Arguments",
+    "subject": "Language Arts",
+    "id": "argument",
+    "level": "Rhetoric and composition",
+    "title": "Rhetoric and argument"
+  },
   "calculus": {
     "entry": "symbols",
     "guidance": {

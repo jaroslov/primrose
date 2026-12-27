@@ -1,0 +1,77 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="impression">
+  <w:title>A paragraph with a hidden feeling</w:title>
+  <w:example>Meredith makes the stars tremble and retreat. What feeling do those verbs suggest to you?</w:example>
+  <w:direction>Use the suggestion or your own topic. Write by hand or type below. Choose your own form.</w:direction>
+  <w:parent>Read the moon passage. A reader can feel a change in the scene without being told what to feel.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 2" url="https://www.gutenberg.org/files/28097/28097-h/28097-h.htm" guide="composition-2" />
+  <w:writing>
+    <w:level id="Starting out">Use everyday language. A few connected sentences and a concrete example can be enough.</w:level>
+    <w:level id="Developing">Connect ideas across a paragraph or more. Show how a specific detail supports the point.</w:level>
+    <w:level id="Stretch">Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect.</w:level>
+  </w:writing>
+  <w:remediation id="splice" course="punctuation">Repeated accidental comma splices. Check for deliberate rhythm first.</w:remediation>
+  <w:gate competency="composition" level="impression" after="viewpoint" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for an empty playground. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a bus stop in the rain. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a kitchen before a party. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for the last day of camp. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a noisy lunchroom. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a quiet street after a storm. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a game with one minute left. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a dog waiting by the door. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a library after dark. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a backstage curtain. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a crowded skating rink. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Use evidence from the response. · 1) An intended effect. 2) Two concrete clues.">Pick a feeling for a long walk home. Jot down two clues a reader might notice.</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Details carry the mood. 2) The paragraph holds together.">Write a paragraph that lets us guess the feeling. Leave its name out.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Points to specific language. 2) Offers a plausible second reading.">Name the feeling in a note. Which words give it away? What else might a reader feel?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

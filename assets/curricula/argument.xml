@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="argument" version="1" kind="equations" title="Rhetoric and argument" level="Rhetoric and composition" textbook="The Making of Arguments" subject="Language Arts">
+  <s:credit>J. H. Gardiner · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed rhetoric and argument.</c:completion>
+    <c:teacher>Assess reasoning independently of your own view. Reward honest changes of mind.</c:teacher>
+    <c:parent>Rhetoric and argument</c:parent>
+    <c:goal>Make a case a thoughtful skeptic can take seriously.</c:goal>
+    <c:activity>What could make a fair person disagree with you?</c:activity>
+    <c:hint>Try to make their case so well they would accept your account.</c:hint>
+  </c:guidance>
+  <c:mastery required="audience fairness essay" />
+</c:curriculum>

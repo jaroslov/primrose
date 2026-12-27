@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="composition" version="1" kind="equations" title="Writing with detail" level="Rhetoric and composition" textbook="English: Composition and Literature" subject="Language Arts">
+  <s:credit>W. F. Webster · Project Gutenberg. Practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed writing with detail.</c:completion>
+    <c:teacher>Name the detail that shaped your impression. Invite a different reading.</c:teacher>
+    <c:parent>Writing with detail</c:parent>
+    <c:goal>Choose what a reader will notice.</c:goal>
+    <c:activity>Describe your kitchen to a mouse. What suddenly looks enormous?</c:activity>
+    <c:hint>Try changing the height of the observer.</c:hint>
+  </c:guidance>
+  <c:mastery required="viewpoint impression revision" />
+</c:curriculum>

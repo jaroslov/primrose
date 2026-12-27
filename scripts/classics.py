@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from compiler.proposals import C, S, W, xml
-from compiler import century, integration, precalculus, thompson_index, thompson_reader
+from compiler import century, integration, precalculus, writing, thompson_index, thompson_reader
 
 BOOKS = {
     'thompson': ('Calculus Made Easy', 'Silvanus P. Thompson', 'thompson/33283-t.tex'),
@@ -18,9 +18,11 @@ BOOKS = {
     'higher': ('Higher Lessons in English', 'Alonzo Reed and Brainerd Kellogg', 'reed/pg7188.txt'),
     'century': ('The Century Handbook of Writing', 'Garland Greever and Easley S. Jones', century.PATH),
     **precalculus.BOOKS,
+    **writing.BOOKS,
 }
 GUIDES = {
     **precalculus.GUIDES,
+    **writing.GUIDES,
     'diagrams': (
         'Sentence diagrams', 'Read and build sentences from relationships between words.',
         'Which words could you leave out without losing the central statement?',
@@ -63,11 +65,13 @@ def workbook(name, rows, book):
     grammar = name in ('grammar', 'punctuation', 'diagrams')
     bridge = name in precalculus.BOOKS
     level = 'Precalculus' if bridge else 'Grammar' if grammar else 'Calculus'
+    if name in writing.BOOKS:
+        level = 'Rhetoric and composition'
     keys = [r['key'] for r in rows]
     if not keys or len(set(keys)) != len(keys) or not all(re.fullmatch('[a-z]+', k) for k in keys):
         raise ValueError(f'Invalid keys in {name}: {keys}')
     course = ET.Element(C+'curriculum', id=name, version='1', kind='equations', title=title,
-                        level=level, textbook=book['title'], subject='Language Arts' if grammar else 'Math')
+                        level=level, textbook=book['title'], subject='Language Arts' if grammar or name in writing.BOOKS else 'Math')
     credit = ' · Selected topics. Lessons and practice by Primrose.' if bridge else ' · Project Gutenberg. Practice by Primrose.'
     ET.SubElement(course,S+'credit').text = book['author'] + credit
     guidance = ET.SubElement(course,C+'guidance')
@@ -92,7 +96,13 @@ def workbook(name, rows, book):
         number = row[unit]
         label = f'{unit.title()} {number}'
         reading = ET.SubElement(node,S+'reading', lesson=label, url=row['source'])
-        if bridge:
+        if 'writing' in row:
+            writing_node = ET.SubElement(node,W+'writing')
+            for label,description in row['writing'].items():
+                ET.SubElement(writing_node,W+'level',id=label).text = description
+            ET.SubElement(node,W+'remediation',id='splice',course='punctuation').text = (
+                'Repeated accidental comma splices. Check for deliberate rhythm first.')
+        if bridge or 'writing' in row:
             reading.set('guide',f'{name}-{number}')
         if 'model' in row:
             reading.set('model',row['model'])
@@ -129,6 +139,7 @@ def compile_books():
     from compiler import reed, thompson
     inventory = {'thompson': thompson.inventory(), **reed.inventory(), 'century': century.inventory()}
     inventory.update({name:precalculus.inventory(name) for name in precalculus.BOOKS})
+    inventory.update({name:writing.inventory(name) for name in writing.BOOKS})
     catalog, files = {}, {}
     for key, (title,author,path) in BOOKS.items():
         unit = {'thompson':'chapter', 'century':'section'}.get(key, 'lesson')
@@ -145,6 +156,7 @@ def compile_books():
     for name, rows, key in [('calculus',[r for r in math if r['chapter']<17],'thompson'),
                             ('integration',[r for r in math if r['chapter']>=17],'thompson'),
                             *((name,list(precalculus.rooms(name,inventory[name])),name) for name in precalculus.BOOKS),
+                            *((name,list(writing.rooms(name,inventory[name])),name) for name in writing.BOOKS),
                             ('grammar',reed.rooms(),'graded'),
                             ('diagrams',list(reed.diagram_rooms()),'graded'),
                             ('punctuation',century.rooms(),'century'),
@@ -237,7 +249,7 @@ def main():
     for key, book in catalog.items():
         entries = book['entries']
         covered = sum(bool(e.get('rooms')) for e in entries)
-        if key in precalculus.BOOKS:
+        if key in precalculus.BOOKS or key in writing.BOOKS:
             print(f"{book['title']} · {covered}/{len(entries)} selected topics with native practice")
         elif key == 'century':
             print(f"{book['title']} · excerpt only · §18 with native practice")

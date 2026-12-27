@@ -121,3 +121,52 @@ answer diagrams in those lessons. The [compiler](../compiler/reed.py) uses
 reviewed head and adverb annotations by exercise number to derive them.
 Check those annotations when changing editions. The grader uses word roles
 and accepts equivalent grammatical word orders.
+
+## Rhetoric and composition pilot
+
+Start [Writing with detail](http://ha-mbp.local/primrose/composition.html)
+or [Rhetoric and argument](http://ha-mbp.local/primrose/argument.html) to keep
+drafts and graded attempts in this browser. The [essay preview](http://ha-mbp.local/primrose/argument.html?preview=essay&from=learner&seed=0)
+is temporary. Save a PDF before leaving a preview.
+
+The local [Webster](http://ha-mbp.local/primrose/readings.html#composition)
+and [Gardiner](http://ha-mbp.local/primrose/readings.html#argument) excerpts are
+available for discussion. The teacher can ask which parts of the advice still
+work, and where the writer would break a convention for a reason.
+
+| Source and passage | Writer's task | What a reader can check |
+| --- | --- | --- |
+| Webster on mental point of view | Describe one scene through two observers | Which detail betrays what each person wants? |
+| Webster on an implied topic, with Meredith's moon passage | Convey a feeling without naming it | Could someone read the mood differently? |
+| Webster on revision | Compare two versions of a paragraph | What does the changed verb or detail do? |
+| Gardiner on audience | Make one request to two readers | Which change anticipates a reader's concern? |
+| Gardiner on reading both sides | Supply a case for each side and identify a missing fact | How would the writer check it? |
+| Gardiner on refutation | Write a short essay for a skeptic | Does the objection affect the recommendation or its limits? |
+
+The source snapshots in [assets/sources/writing](../assets/sources/writing)
+carry inclusive line numbers from Gutenberg texts 28097 and 13089 in the
+survey index. Whitespace and emphasis markers were normalized. The prompts,
+suggested subjects, levels and rubrics are Primrose adaptations. Every room
+offers 12 suggestions and accepts a topic chosen by the writer. The numbered
+tasks are evidence to look for across the piece. No fixed paragraph count or
+thesis position is required.
+
+### Feedback loop
+
+1. Select Starting out, Developing or Stretch. These are provisional expectations for
+   the assignment. They have no validated equivalence to age or school grade.
+2. Write on the sheet, type below it or use both. Save a PDF. The writing flows
+   before the grader instructions. Give the PDF to a grading agent through the
+   existing workflow. Primrose does not send the draft to a model automatically.
+3. Import the returned PDF. A retry keeps the prompt, ink, draft and level available
+   for revision. A successful move carries the topic suggestion and level forward.
+   The previous typed response can be consulted. Teacher history keeps the
+   submitted drafts and returned PDFs in the normal course.
+4. The grader can attach C* splice to a passing result for incidental punctuation
+   trouble. This links to the existing punctuation room without adding a prerequisite.
+   A deliberate parallel series deserves a reading on its merits.
+
+Run `python3 scripts/classics.py --write` and `./scripts/update.py` to regenerate.
+The [workshop compiler](../compiler/writing.py) defines the tasks and criteria.
+The browser test exercises saved drafts, PDF pagination and simulated grade
+imports. A human-scored benchmark for grading consistency remains future work.

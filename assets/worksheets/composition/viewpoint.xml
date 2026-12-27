@@ -1,0 +1,77 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="viewpoint">
+  <w:title>One scene, two observers</w:title>
+  <w:example>A skater sees smooth ice. The caretaker sees a crack. What did each person hope to find?</w:example>
+  <w:direction>Use the suggestion or your own topic. Write by hand or type below. Choose your own form.</w:direction>
+  <w:parent>Keep the facts steady. Change what the observer notices and what they leave out.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 1" url="https://www.gutenberg.org/files/28097/28097-h/28097-h.htm" guide="composition-1" />
+  <w:writing>
+    <w:level id="Starting out">Use everyday language. A few connected sentences and a concrete example can be enough.</w:level>
+    <w:level id="Developing">Connect ideas across a paragraph or more. Show how a specific detail supports the point.</w:level>
+    <w:level id="Stretch">Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect.</w:level>
+  </w:writing>
+  <w:remediation id="splice" course="punctuation">Repeated accidental comma splices. Check for deliberate rhythm first.</w:remediation>
+  <w:gate competency="composition" level="viewpoint" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine an empty playground. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a bus stop in the rain. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a kitchen before a party. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine the last day of camp. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a noisy lunchroom. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a quiet street after a storm. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a game with one minute left. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a dog waiting by the door. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a library after dark. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a backstage curtain. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a crowded skating rink. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Use evidence from the response. · 1) Two distinct observers. 2) A motive for each.">Imagine a long walk home. Pick two observers. What does each want?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Recognizable shared event. 2) Different telling details.">Show the moment through one pair of eyes, then the other.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Names a choice. 2) Connects it to a motive.">Point to one difference. What does it tell us about the observer?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

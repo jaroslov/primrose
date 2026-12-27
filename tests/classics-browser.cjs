@@ -16,16 +16,16 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     await page.selectOption('#grade','Calculus');
     assert(await page.locator('#integration').isVisible());
     assert.equal(await page.locator('#math #grammar').count(),0);
-    await page.locator('#language .level > summary').click();
+    await page.locator('#language .level[data-level="Grammar"] > summary').click();
     assert(await page.locator('#grammar').isVisible());
     const rooms = await page.evaluate(()=>Object.values(practiceBooks)
       .filter(book=>book.textbook)
       .flatMap(book=>Object.keys(book.rooms).map(key=>[book.id,key])));
-    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['algebratools','calculus','coordinates','diagrams','execute','grammar','integration','planetrig','punctuation','setup','strategy']);
+    assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['algebratools','argument','calculus','composition','coordinates','diagrams','execute','grammar','integration','planetrig','punctuation','setup','strategy']);
     await page.goto(origin+'/readings.html');
-    assert.equal(await page.locator('li').count(),314);
+    assert.equal(await page.locator('li').count(),320);
     assert.equal(await page.locator('.model svg').count(),6);
-    assert.equal(await page.locator('.guide').count(),24);
+    assert.equal(await page.locator('.guide').count(),30);
     assert.equal(await page.locator('#planetrig-4 svg polyline').count(),1);
     assert.equal(await page.locator('#graded-20 svg g').count(),3);
     assert.equal(await page.locator('li span a').count(),rooms.length);

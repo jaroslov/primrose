@@ -26,14 +26,22 @@ def remediation_edges(node, base):
         trigger = (edge.text or '').strip()
         if not re.fullmatch('[a-z]+', key) or key in edges or not trigger:
             raise ValueError(f'Invalid or duplicate remediation edge {key!r}')
-        path = base/'remediation'/f'{key}.xml'
+        course = edge.get('course')
+        if course is not None:
+            if not re.fullmatch('[a-z]+',course):
+                raise ValueError('Invalid remediation course')
+            path = base/'worksheets'/course/f'{key}.xml'
+            url = f'map.html#learner/{course}/{key}'
+        else:
+            path = base/'remediation'/f'{key}.xml'
+            url = f'remedy-{key}.html'
         if not path.is_file():
             raise ValueError(f'Unknown remediation worksheet {key}')
         target = ET.parse(path).getroot()
         title = target.findtext(W+'title')
         if target.tag != W+'worksheet' or target.get('id') != key or not title:
             raise ValueError(f'Invalid remediation worksheet {key}')
-        edges[key] = dict(title=title, trigger=trigger, url=f'remedy-{key}.html')
+        edges[key] = dict(title=title, trigger=trigger, url=url)
     return edges
 
 

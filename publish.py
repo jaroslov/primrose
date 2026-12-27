@@ -7,7 +7,7 @@ import re
 import warnings
 import subprocess
 
-from compiler import sentence, precalculus
+from compiler import sentence, precalculus, writing
 from graph import compile_graph, read_nodes
 from compiler.embedded import CACHE, filename, source_page
 from string import Template
@@ -36,6 +36,7 @@ TRANCHES = (
 )
 ROOM_ALLOWLIST = {
     **dict.fromkeys(precalculus.BOOKS),
+    **dict.fromkeys(writing.BOOKS),
     'calculus': None, 'integration': None, 'grammar': None, 'diagrams': None, 'punctuation': None,
     'strategy': None, 'setup': None, 'execute': None,
     'addition': {'small', 'ten', 'bridge'},
@@ -212,6 +213,11 @@ def equations(base, allowed=None, name='equations'):
             if diagram is not None:
                 room['diagram'] = sentence_image(diagram)
             room.update(generated=True, lesson=source['lesson'], url=source['url'])
+            workshop = node.find(W+'writing')
+            if workshop is not None:
+                levels = {e.attrib['id']:text(e) for e in workshop.findall(W+'level')}
+                require(len(levels)==len(workshop) and levels, 'Invalid writing levels')
+                room['writing'] = levels
             if 'guide' in source:
                 require(source['guide']==f"{name}-{source['lesson'].split()[-1]}", 'Invalid lesson anchor')
                 room['reading'] = dict(title=source['lesson'],url='readings.html#'+source['guide'])
@@ -490,7 +496,7 @@ def room_map(books):
       </details>''' for key, room in rooms)
             index = ''
             if book.get('textbook'):
-                anchor = {'grammar':'graded', 'diagrams':'graded', 'punctuation':'century'}.get(name, name if name in precalculus.BOOKS else 'thompson')
+                anchor = {'grammar':'graded', 'diagrams':'graded', 'punctuation':'century'}.get(name, name if name in precalculus.BOOKS or name in writing.BOOKS else 'thompson')
                 index = f'<a href="readings.html#{anchor}">Reading index</a>'
             branches.append((title, f'''    <details class="branch" id="{ident}" data-course="{name}"{database}>
       <summary><small>{escape(heading)}</small><b>{escape(title)}</b><div class="progress">{len(rooms)} room{"s" if len(rooms)!=1 else ""}</div></summary>
@@ -601,6 +607,11 @@ def readings(base, practice):
                 if key in precalculus.BOOKS:
                     require(node.get('reading',{}).get('url')==f'readings.html#{key}-{number}' and
                             node['example']==item['example'],f'Lesson mismatch for {target}')
+                if key in writing.BOOKS:
+                    require(name==key and room==item['skill'] and node.get('writing') and
+                            node.get('reading',{}).get('url')==f'readings.html#{key}-{number}' and
+                            node['parent']==item['note'] and url==writing.SOURCES[key],
+                            f'Writing workshop mismatch for {target}')
                 model = entry.find(W+'diagram')
                 if model is not None:
                     require(node.get('diagram')==sentence_image(model) and
@@ -619,6 +630,12 @@ def readings(base, practice):
                            f'<div class="guide">{figure}<p>{escape(item["note"])}</p>'
                            f'<p><strong>Example</strong> · {escape(item["example"])}</p>'
                            f'<a href="{escape(url)}">Source · p. {int(item["page"])} ↗</a></div>')
+            if key in writing.BOOKS:
+                reading = (f'<b>{label} · {escape(item["title"])}</b>'
+                           f'<div class="guide"><p>{escape(item["note"])}</p>'
+                           f'<details><summary>Read the original passage</summary>'
+                           f'<blockquote>{escape(item["passage"])}</blockquote>'
+                           f'<a href="{escape(url)}">Full book ↗</a></details></div>')
             diagram = entry.find(W+'diagram')
             if diagram is not None:
                 reading += ('<div class="model">'+sentence.svg(diagram.attrib)

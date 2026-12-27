@@ -1,0 +1,77 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="audience">
+  <w:title>One request, two readers</w:title>
+  <w:example>“We could play here” and “We could keep balls away from traffic” might win over different people.</w:example>
+  <w:direction>Use the suggestion or your own topic. Write by hand or type below. Choose your own form.</w:direction>
+  <w:parent>Gardiner asks what would change if the same argument went to students and teachers. Try it with your own readers.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 1" url="https://www.gutenberg.org/cache/epub/13089/pg13089-images.html" guide="argument-1" />
+  <w:writing>
+    <w:level id="Starting out">Use everyday language. A few connected sentences and a concrete example can be enough.</w:level>
+    <w:level id="Developing">Connect ideas across a paragraph or more. Show how a specific detail supports the point.</w:level>
+    <w:level id="Stretch">Develop a sustained piece. Explore a tension or alternative and make a deliberate choice about its effect.</w:level>
+  </w:writing>
+  <w:remediation id="splice" course="punctuation">Repeated accidental comma splices. Check for deliberate rhythm first.</w:remediation>
+  <w:gate competency="argument" level="audience" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should kids choose all their own reading? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a quiet street close for games on Saturdays? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a school trade some parking for a playground? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should students design their own classes? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should team practice count as schoolwork? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a school day begin later? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a library lend tools as well as books? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a park have a space just for dogs? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a team give everyone equal playing time? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a class keep a pet? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should a town turn an empty lot into a garden? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="Use evidence from the response. · 1) A clear request. 2) Readers with distinct interests.">Should the school paper publish anonymous letters? Pick a position to try. Who could help and who might hesitate?</w:item>
+      <w:item id="2" answer="Use evidence from the response. · 1) Consistent request. 2) Reason or tone fits each reader.">Write a short pitch to each reader. Keep the request the same.</w:item>
+      <w:item id="3" answer="Use evidence from the response. · 1) Identifies a deliberate change. 2) Explains its likely effect.">Quote a change you made. Why might it matter to that reader?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

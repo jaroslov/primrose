@@ -76,7 +76,7 @@ function credits() {
   $('#credit').textContent = compiled.credit;
   $('#terms').href = $('#terms').textContent = rooms[sequence[0]].license;
 }
-function decorate(section,{room,seed,native}) {
+function decorate(section,{room,seed,native,level}) {
   const node = rooms[room];
   if(section.closest('main')){
     document.getElementById('extra-practice')?.remove();
@@ -106,6 +106,7 @@ function decorate(section,{room,seed,native}) {
     return;
   }
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
+  if(node.writing && level) section.querySelector('small').textContent=courseTitle.toUpperCase()+'  /  '+level.toUpperCase();
   section.querySelector('.direction').textContent = node.direction;
   section.classList.toggle('diagram-model', Boolean(node.diagram));
   if(node.diagram) sentenceImage(section.querySelector('.example'),node.diagram);
