@@ -219,7 +219,10 @@ function learner() {
   }
   attachInkCanvas($('main section canvas'),strokes,edited,events.signal);
   attachPaper(current,edited,events.signal,Boolean(worksheetRooms[room].writing));
-  notice.textContent = 'Write with Pencil or mouse. Use Ruled paper for extra pages. Save all PDF pages for grading.';
+  if(worksheetRooms[room].writing){
+    questionPaper($('main section'),current,edited,events.signal);
+    notice.textContent='Swipe left below a question or tap its paper button. Use Ruled paper for shared notes.';
+  } else notice.textContent = 'Write with Pencil or mouse. Use Ruled paper for extra pages. Save all PDF pages for grading.';
 }
 
 function teacher(history) {
@@ -258,7 +261,7 @@ function teacher(history) {
       if (!details.open || details.querySelector('section')) return;
       const original = $('main section').cloneNode(true);
       fillSheet(original,entry);
-      details.append(original);
+      details.append(original,...questionSheets(entry));
       for(const [i,strokes] of (entry.paper || []).entries()){
         details.append(ruledPaper(strokes,i,entry.paper.length));
       }

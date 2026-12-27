@@ -35,7 +35,10 @@ run `./scripts/update.py` to serve the working checkout, including changes
 to the XML assets. `./scripts/update.py --install-hooks` also enables
 automatic refreshes after Git merges, checkouts, rebases and commits.
 
-1. Write with a stylus or mouse. Writing workshops include ruled paper.
+1. Write with a stylus or mouse. In writing workshops, swipe left with
+   one finger in the blank answer area or tap the paper button. The question
+   stays above its ruled pages. **Close paper** folds them away. Reopen them
+   with the same gesture. Saved pages print in question order, even when closed.
    Choose **Ruled paper** on other worksheets to add it. **+ Page** appends a
    sheet. Finger drags scroll unless **Finger ink** is enabled on ruled paper.
    Print all pages to PDF and check the ink.

@@ -86,3 +86,20 @@ img.sentence{display:block;width:36cqw;height:16cqw;object-fit:contain}
   main:has(#writing) article{font:9.5pt/1.2 system-ui}
   main:has(#writing) article p{margin-bottom:5pt}
 }
+.question-text{font:inherit;color:inherit;margin:0}
+.paper-tab, .lower-ink, .task .paper{display:none}
+@media screen{
+  .paper-tab{display:block;position:absolute;z-index:2;right:0;bottom:1cqw;font:500 clamp(12px,1.95cqw,16px) system-ui;color:#18594b;background:#f1f6f2;border:1px solid #c6dad0;padding:.35em .75em;border-radius:2em;touch-action:pan-y}
+  .current-paper>.paper-tab{display:none}
+  section.paper-open{margin-bottom:var(--push);overflow-anchor:none;isolation:isolate}
+  section.paper-open::before{content:"";position:absolute;inset:100% 0 auto;height:var(--push);background:white;z-index:-1}
+  .paper-open>canvas{clip-path:inset(0 0 calc(100% - var(--cut)));pointer-events:none}
+  .paper-open>canvas.lower-ink{display:block;clip-path:inset(var(--cut) 0 0);transform:translateY(var(--push))}
+  .paper-open .below-paper{transform:translateY(var(--push));touch-action:pan-y}
+  .task.current-paper{scroll-margin-top:6px}
+  .current-paper .paper{display:block;position:absolute;z-index:3;left:-4%;width:108%;margin:0;background:white;white-space:normal}
+  .current-paper .paper-view{max-height:60dvh;border:1px solid #b6c9c1}
+  .current-paper .paper-tools{position:static;background:#eff5f0;padding:6px;font-size:clamp(12px,2cqw,15px);gap:4px}
+  .current-paper .paper-tools button{padding:.4em .55em}
+  .current-paper .paper-tools button:last-child{margin-left:auto}
+}
