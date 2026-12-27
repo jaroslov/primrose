@@ -86,6 +86,7 @@ function render() {
   const canvas = select('canvas');
   canvas.width = 1;
   attachInkCanvas(canvas, page.strokes, save, events.signal);
+  attachPaper(page,save,events.signal);
 }
 
 eraser.onclick = () => {
@@ -98,11 +99,7 @@ select('input').onchange = async event => {
   event.target.value = '';
   if (!file) return;
   try {
-    const response = await fetch('grade', {
-      method: 'POST', headers: {'Content-Type': 'application/pdf'}, body: file,
-    });
-    if (!response.ok) throw Error('Cannot read the final page. Check the PRIMER1 line.');
-    const [id, marks, exit, ...suffix] = (await response.text()).split(' ');
+    const [id,marks,exit,...suffix] = await readGrade(file);
     if (page.complete || id !== page.id) throw Error('This grade belongs to a different version of the worksheet.');
     const assignment = assignedPractice(rooms[page.room], marks, suffix);
     if (assignment && !['advance','finish'].includes(exit)) throw Error('C* requires a passing exit.');

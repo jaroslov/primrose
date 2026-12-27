@@ -55,3 +55,30 @@ function practiceLinks(parent, assignments, nodes) {
     parent.append(link);
   }
 }
+
+// Only the last page is authoritative. PDF.js emits text runs, not lines.
+async function readGrade(file) {
+  if (!file.size || file.size>20000000) throw Error('Choose a nonempty graded PDF up to 20 MB.');
+  const pdfjs = await import('./vendor/pdfjs/pdf.min.js');
+  pdfjs.GlobalWorkerOptions.workerSrc = new URL('vendor/pdfjs/pdf.worker.min.js',document.baseURI).href;
+  const loading = pdfjs.getDocument({data:new Uint8Array(await file.arrayBuffer()),
+    isEvalSupported:false, useWorkerFetch:false, useWasm:false});
+  try {
+    const documentPDF = await loading.promise;
+    const page = await documentPDF.getPage(documentPDF.numPages);
+    const {items} = await page.getTextContent();
+    let text = '';
+    for (const item of items) {
+      text += item.str;
+      if (item.hasEOL) text += '\n';
+    }
+    const lines = text.split(/\r?\n/).map(s=>s.trim().replace(/[ \t]+/g,' '))
+      .filter(line=>/^PRIMER1 [a-f0-9]{16} [CIU]{6} [a-z]+(?: C\* [a-z]+)?$/.test(line));
+    if (lines.length!==1) throw Error('Missing or ambiguous grade.');
+    return lines[0].split(' ').slice(1);
+  } catch {
+    throw Error('Cannot read the grade. Check for one selectable PRIMER1 line on the final page.');
+  } finally {
+    await loading.destroy();
+  }
+}

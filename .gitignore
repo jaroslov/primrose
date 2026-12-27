@@ -16,3 +16,6 @@ web/source-pages/
 
 # Recreated from the pinned illustrated edition by publish.py
 /web/thompson/
+
+# Private learner backups
+primrose-????-??-??*.json

@@ -155,7 +155,7 @@ thesis position is required.
 
 1. Select Starting out, Developing or Stretch. These are provisional expectations for
    the assignment. They have no validated equivalence to age or school grade.
-2. Write on the sheet, type below it or use both. Save a PDF. The writing flows
+2. Write on ruled paper and use **+ Page** for more space. A typed response is optional. Save a PDF. The writing flows
    before the grader instructions. Give the PDF to a grading agent through the
    existing workflow. Primrose does not send the draft to a model automatically.
 3. Import the returned PDF. A retry keeps the prompt, ink, draft and level available
@@ -168,5 +168,5 @@ thesis position is required.
 
 Run `python3 scripts/classics.py --write` and `./scripts/update.py` to regenerate.
 The [workshop compiler](../compiler/writing.py) defines the tasks and criteria.
-The browser test exercises saved drafts, PDF pagination and simulated grade
+The browser test exercises saved drafts, PDF pagination and synthetic graded PDF
 imports. A human-scored benchmark for grading consistency remains future work.

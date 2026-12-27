@@ -1,4 +1,4 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"
-exec uv run --script server.py "$@"
+exec python3 server.py "$@"

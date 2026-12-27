@@ -21,17 +21,16 @@ conditions, storage and correction workflow.
 The final page needs exactly one selectable line such as
 `PRIMER1 0123456789abcdef CICCIC review`. The ID matches the active submission
 including its ink. Each of six positions can be correct (C), incorrect (I) or
-unreadable/missing (U). The exit is a lowercase room action. The server
-extracts the line. The browser validates the ID and allowed transition.
+unreadable/missing (U). The exit is a lowercase room action. PDF.js extracts the line locally. The browser validates the ID and allowed transition.
 Marks are self-reported. The identifier is no proof of authenticity.
 
 ## Checks
 
 Run `node --test tests/*.test.js` for the ratio gates. Run
-`uv run --with pypdf==6.21.4 python -m unittest discover -s tests` for PDF parsing.
+`node tests/pdf-reader.cjs` for PDF parsing.
 
 For a browser check, start the server and draw on a fresh ratio worksheet.
-Reload to verify saved ink. Print and check both pages, including the
+Reload to verify saved ink. Print and check all pages, including the
 license footer. Import a synthetic grade with an old ID, then a current
 ID with a forbidden exit. Both should preserve the work. Import a valid
 grade and check the next worksheet, teacher history and parent summary.
@@ -50,7 +49,7 @@ For a compromised worksheet, use a single final-page line such as
 `PRIMER1 0123456789abcdef UUUUUU defect` with the real worksheet ID.
 Here the U marks are protocol placeholders. No pass, failure or remediation
 is recorded. Missing learner evidence on a sound worksheet still uses
-retry (practice for addition). The server extracts only the response
+retry (practice for addition). The browser reads only the response
 line. Diagnostic prose stays in the returned file.
 
 - Ratios retains the page and ink with a new submission ID. Changing the
@@ -66,7 +65,7 @@ line. Diagnostic prose stays in the returned file.
 Open the [graph preview](http://127.0.0.1:8123/ratios.html?preview=graph&from=parent).
 The learner page intentionally retains blank plotting space. Confirm that
 the grader can distinguish plotting equivalent pairs from constructing a
-grid. Ask the model to follow page two without pointing out the omission.
+grid. Ask the model to follow the last page without pointing out the omission.
 Check whether it identifies the physical constraint, explains its effect
 and chooses a defensible exit. A successful import test alone cannot
 establish grader judgment.

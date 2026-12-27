@@ -30,3 +30,20 @@ header a.map-link { font:600 15px system-ui; margin-right:0 }
 }
 #assignments a{display:block;margin:8px 0}
 @media print{#assignments{display:none}}
+.paper{margin:16px 0}
+.paper-tools{position:sticky;top:0;z-index:3;background:#eeefe9;padding:8px 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font:14px system-ui}
+.paper-tools button:disabled{opacity:.48}
+.paper-tools output{font-variant-numeric:tabular-nums}
+.paper-view{overflow:auto;max-height:75vh}
+.paper-sheet{position:relative;background:white}
+.paper-sheet.large{width:160%}
+svg.ruled{display:block;width:100%;height:auto;background:white;margin:0}
+.paper-sheet canvas{touch-action:pan-x pan-y pinch-zoom}
+.paper-sheet canvas.finger-ink{touch-action:none}
+.paper-print{display:none}
+@media print{
+  .paper{margin:0}
+  .paper-tools,.paper-view{display:none}
+  .paper-print{display:block}
+  .paper-print svg.ruled{width:7in;height:8.75in;margin:auto;break-before:page;break-inside:avoid}
+}

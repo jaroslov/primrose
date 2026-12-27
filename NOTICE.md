@@ -50,3 +50,12 @@ K–5 PDF Files. The local index and map extract and reorganize objectives,
 standards and references. The book, index and map are excluded from the
 repository. See [TEA's K–5 terms](https://tea.texas.gov/curriculum-and-instruction/instructional-materials/tea-available-materials/k-5-math-open-education-resources-oer-license)
 and verify the applicable edition and license before distributing outputs.
+
+## PDF.js
+
+The grade importer bundles Mozilla's [PDF.js](https://github.com/mozilla/pdf.js),
+Apache License 2.0. The files in `web/vendor/pdfjs` are the legacy browser and
+worker builds from `pdfjs-dist@6.5.438`, renamed from .mjs to .js for static
+hosting. The distribution license is included as LICENSE.txt. The npm tarball
+has SHA-512 integrity
+`vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA==`.

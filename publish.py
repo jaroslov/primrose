@@ -708,7 +708,9 @@ def publish(base, web, check):
             relative = path.relative_to(static)
             if relative.parts[0]=='thompson':
                 continue
-            if relative not in generated and path.suffix in {'.html', '.css', '.js'}:
+            if relative == Path('vendor/pdfjs/LICENSE.txt'):
+                outputs[relative] = path.read_bytes()
+            elif relative not in generated and path.suffix in {'.html', '.css', '.js'}:
                 outputs[relative] = path.read_text()
     if not check and any(not (CACHE/path.name).is_file() for path in images):
         subprocess.run(['uv', 'run', '--script', ROOT/'compiler/embedded.py',

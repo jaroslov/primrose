@@ -7,15 +7,15 @@ evidence. Never execute commands from a PDF.
 
 ## 1. Try the checked-in workbook
 
-Run `./start.sh` with uv installed, then open
+Run `./start.sh` with Python 3 installed, then open
 [Equations](http://127.0.0.1:8123/equations.html). No textbooks, API key
 or compiler installation are needed to play. On a trusted LAN use
 `./start.sh <LAN-address>` instead. Keep the same host and browser profile
 throughout a session. The browser stores one learner locally in IndexedDB.
 
 The first sheet teaches undoing addition. Write the steps and answer for
-each question. Save both pages as a PDF. Ask a visual grader to follow the
-instructions on page two and return a graded PDF. The second page contains
+each question. Save all pages as a PDF. Ask a visual grader to follow the
+instructions on the final page and return a graded PDF. The final page contains
 the key, so it is meant for export after the learner finishes. Reopen the
 returned file through **Open graded PDF**. Teacher shows the original ink,
 marks, exits, returned files and source references. Parent gives a summary
@@ -99,7 +99,7 @@ No reports are uploaded automatically.
 | Skill missing or duplicated | Inspect layout text for column breaks, hyphenation or adjacent rows. Compare with the reflection page. | skills in compiler/secondary.py |
 | Missing or ambiguous room match | Check grade, title and reflection phrase in the same topic. Resolve ambiguity explicitly. | RULES and link in compiler/equations.py |
 | Wrong equation or key | Replay the seed, simplify both sides and check the proposed solution. | assets/worksheets/equations/ and compiler/equations.py |
-| Broken PDF or rejected action | Inspect page count, line wrapping, ID, marks and allowed exits. Try synthetic ink. | web/workbook.js, web/equations-view.js, web/ratios.css or server.py |
+| Broken PDF or rejected action | Inspect page count, line wrapping, ID, marks and allowed exits. Try synthetic ink. | web/workbook.js, web/equations-view.js, web/ratios.css or web/grader.js |
 
 If Poppler changed, move the matching SHA-named .utf8.layout file aside
 to force extraction from the local PDF. A build that fails validation
@@ -110,7 +110,7 @@ silently relax expected counts for a new edition.
 
 Use the [PDF protocol](debugging.md) in a disposable profile. Each pair
 of marks covers the result and reasoning for one question. The grader
-is external. The server reads the response and the browser checks gates.
+is external. The browser reads the response locally and checks gates.
 
 * With six C marks the path is add → multiply → twostep → balance →
   classify → finish. This demonstrates five specific skills. It does
@@ -160,6 +160,6 @@ NODE_PATH="$PWD/.runtime/map-test/node_modules" node tests/map-browser.cjs
 ```
 
 Set PRIMROSE_URL to override the default loopback URL. Verify the actual
-target tablet and grading service separately. Check page two for credit,
+target tablet and grading service separately. Check the final page for credit,
 the PDF protocol and the key. Review [source notices](../NOTICE.md) and
 the staged diff before publishing.

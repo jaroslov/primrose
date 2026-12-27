@@ -11,7 +11,7 @@ The curriculum tools and source books are optional for running the pilots.
 
 ## Try a worksheet
 
-Install [uv](https://docs.astral.sh/uv/), clone this repository and run
+Primrose is a static site. For a local preview, clone the repository and run with Python 3
 
 ```sh
 ./start.sh
@@ -35,9 +35,12 @@ run `./scripts/update.py` to serve the working checkout, including changes
 to the XML assets. `./scripts/update.py --install-hooks` also enables
 automatic refreshes after Git merges, checkouts, rebases and commits.
 
-1. Write with a stylus or mouse. Print both pages to PDF and check the ink.
+1. Write with a stylus or mouse. Writing workshops include ruled paper.
+   Choose **Ruled paper** on other worksheets to add it. **+ Page** appends a
+   sheet. Finger drags scroll unless **Finger ink** is enabled on ruled paper.
+   Print all pages to PDF and check the ink.
 2. Give the file to a visual model that can return PDFs. Ask it to grade
-   page one using page two and return a PDF with the requested text line.
+   the work using the final instructions and return a PDF with the requested text line.
 3. Open the graded PDF on the original worksheet. Editing the ink after
    export invalidates the old submission.
 
@@ -52,10 +55,29 @@ controls. Addition uses local storage. Ratios uses IndexedDB for work,
 history and returned PDFs. Clearing site data erases progress. PDFs do
 not yet carry a portable learner profile.
 
-The local server reads the final page of an uploaded PDF in memory.
-Only open files from a trusted source. Sharing a worksheet with an
+**Learner backup** at the bottom of the room map downloads a private JSON
+file with saved work, returned PDFs and progress. Restore a trusted backup
+on another device or origin before starting its courses. Existing course
+records are skipped. Store backups privately and close other tabs first.
+
+The browser uses bundled PDF.js to read the final page locally. No grade
+upload endpoint or external script service is required. Only open files from a trusted source. Sharing a worksheet with an
 external grader sends that grader the work visible in the PDF. Keep
 identifying details out of submissions and bug reports.
+
+## Publish a static edition
+
+Run `python3 scripts/pages.py --output .runtime/site` with an empty destination
+to generate a complete site, including source page images and Thompson readings
+that Git ignores. The first build may need uv and the network to render missing
+source pages. Serve that directory over HTTP or HTTPS with JavaScript MIME types.
+Opening HTML directly from disk may prevent PDF.js modules from loading.
+
+For GitHub Pages, `python3 scripts/pages.py --deploy` builds and pushes only
+the static edition to the origin remote's gh-pages branch. This publishes material
+to that remote. To serve it publicly, select that branch and its root in GitHub
+Pages settings. Repeat the command for each release. Local updates and normal
+main-branch pushes do not trigger this separate deployment.
 
 ## Explore and contribute
 

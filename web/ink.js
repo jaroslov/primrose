@@ -5,6 +5,7 @@ function attachInkCanvas(canvas, strokes, save, signal) {
   let activeStroke = null;
   let erasingPointerId = null;
   let sized = false;
+  const touchInk = () => canvas.classList.contains('finger-ink');
 
   function draw() {
     const rect = canvas.getBoundingClientRect();
@@ -99,7 +100,7 @@ function attachInkCanvas(canvas, strokes, save, signal) {
 
   // On iPad, reserve Pencil contacts for ink while Safari scrolls ordinary finger drags.
   function suppressDrawingGesture(event) {
-    if (eraserMode || activeStroke?.pointerType === 'pen' ||
+    if (touchInk() || eraserMode || activeStroke?.pointerType === 'pen' ||
         Array.from(event.changedTouches).some(touch => touch.touchType === 'stylus')) {
       if (event.cancelable) event.preventDefault();
     }
@@ -107,7 +108,7 @@ function attachInkCanvas(canvas, strokes, save, signal) {
   canvas.addEventListener('touchstart', suppressDrawingGesture, { passive: false, signal });
   canvas.addEventListener('touchmove', suppressDrawingGesture, { passive: false, signal });
   canvas.addEventListener('pointerdown', event => {
-    if (event.pointerType === 'touch' && (!eraserMode || activeStroke)) return;
+    if (event.pointerType === 'touch' && ((!eraserMode && !touchInk()) || activeStroke)) return;
     if (event.pointerType !== 'pen' && !event.isPrimary) return;
     event.preventDefault();
     // Recover immediately if Safari omitted the previous pen's pointerup.
@@ -161,4 +162,133 @@ function attachInkCanvas(canvas, strokes, save, signal) {
   signal.addEventListener('abort', () => {
     observer.disconnect();
   }, { once: true });
+  return draw;
+}
+
+// Use vector rules and strokes in print. Only the current page needs a bitmap.
+function ruledPaper(strokes, index, count) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 800 1000');
+  svg.setAttribute('class','ruled');
+  svg.setAttribute('aria-label','Handwriting page '+(index+1)+' of '+count);
+  function shape(tag,attrs) {
+    const el=document.createElementNS(svg.namespaceURI,tag);
+    for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,v);
+    svg.append(el);
+    return el;
+  }
+  for(let y=88;y<980;y+=40) shape('line',{x1:0,y1:y,x2:800,y2:y,stroke:'#b3c9d6'});
+  shape('line',{x1:74,y1:0,x2:74,y2:1000,stroke:'#d9958c'});
+  shape('text',{x:766,y:45,'text-anchor':'end',fill:'#486257','font-size':16})
+    .textContent='Page '+(index+1)+' of '+count;
+  for(const {points} of strokes) {
+    if(!points.length) continue;
+    const xy=points.map(p=>(p.x*800).toFixed(2)+','+(p.y*1000).toFixed(2));
+    shape('path',{d:'M'+xy.join(' L')+' l0 0',stroke:'#27372c','stroke-width':2.4,
+      'stroke-linejoin':'round','stroke-linecap':'round',fill:'none'});
+  }
+  return svg;
+}
+
+function attachPaper(state, save, signal, writing=false) {
+  const main=document.querySelector('main');
+  const holder=document.createElement('div');
+  holder.className='paper';
+  main.querySelector('section').after(holder);
+  const toolbar=document.createElement('div');
+  toolbar.className='paper-tools';
+  const viewport=document.createElement('div');
+  viewport.className='paper-view';
+  const paper=document.createElement('div');
+  paper.className='paper-sheet';
+  viewport.append(paper);
+  const print=document.createElement('div');
+  print.className='paper-print';
+  holder.append(toolbar,viewport,print);
+  const pages=state.paper || (writing ? [[]] : []);
+  let index=pages.length-1, controller, redraw, finger=false;
+  const undoStacks=new Map();
+  function button(title,fn,parent=toolbar) {
+    const b=document.createElement('button');
+    b.textContent=title;
+    b.onclick=fn;
+    parent.append(b);
+    return b;
+  }
+  function append() {
+    pages.push([]);
+    state.paper=pages;
+    index=pages.length-1;
+    show();
+    save();
+    toolbar.scrollIntoView({block:'start'});
+  }
+  const jump=button('Ruled paper',()=>{
+    if(!pages.length) append();
+    else toolbar.scrollIntoView({block:'start'});
+  },document.querySelector('#tools') || document.querySelector('header'));
+  const back=button('‹ Previous',()=>{index--;show()});
+  const counter=document.createElement('output');
+  toolbar.append(counter);
+  const forward=button('Next ›',()=>{index++;show()});
+  button('+ Page',append);
+  const eraser=document.querySelector('#eraser');
+  const erase=button('Eraser',()=>eraser.click());
+  const reflect=()=>erase.setAttribute('aria-pressed',String(eraserMode));
+  eraser.addEventListener('click',()=>queueMicrotask(reflect),{signal});
+  reflect();
+  const undo=button('Undo',()=>{
+    const stack=undoStacks.get(index);
+    const strokes=pages[index];
+    strokes.splice(0,strokes.length,...stack.pop());
+    undo.disabled=!stack.length;
+    redraw();
+    save();
+  });
+  const touch=button('Finger ink',()=>{
+    finger=!finger;
+    touch.setAttribute('aria-pressed',String(finger));
+    paper.querySelector('canvas').classList.toggle('finger-ink',finger);
+  });
+  touch.setAttribute('aria-pressed','false');
+  const zoom=button('Zoom in',()=>{
+    const large=paper.classList.toggle('large');
+    zoom.textContent=large?'Fit page':'Zoom in';
+  });
+  button('Assignment ↑',()=>window.scrollTo(0,0));
+  function show(){
+    holder.hidden=!pages.length;
+    if(!pages.length) return;
+    controller?.abort();
+    controller=new AbortController();
+    const strokes=pages[index];
+    const stack=undoStacks.get(index)||[];
+    undoStacks.set(index,stack);
+    back.disabled=index===0;
+    forward.disabled=index===pages.length-1;
+    counter.textContent=(index+1)+' / '+pages.length;
+    undo.disabled=!stack.length;
+    const canvas=document.createElement('canvas');
+    canvas.setAttribute('aria-label','Write on ruled page '+(index+1));
+    canvas.classList.toggle('finger-ink',finger);
+    paper.replaceChildren(ruledPaper([],index,pages.length),canvas);
+    viewport.scrollTo(0,0);
+    let before;
+    canvas.addEventListener('pointerdown',()=>{before=strokes.slice()},{signal:controller.signal});
+    redraw=attachInkCanvas(canvas,strokes,()=>{
+      if(before){
+        stack.push(before);
+        if(stack.length>40) stack.shift();
+        before=null;
+      }
+      undo.disabled=!stack.length;
+      state.paper=pages;
+      save();
+    },controller.signal);
+  }
+  show();
+  window.addEventListener('beforeprint',()=>{
+    print.replaceChildren(...pages.map((strokes,i)=>ruledPaper(strokes,i,pages.length)));
+  },{signal});
+  signal.addEventListener('abort',()=>{controller?.abort();holder.remove();jump.remove()},{once:true});
 }

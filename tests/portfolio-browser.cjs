@@ -1,0 +1,51 @@
+const assert = require('node:assert/strict');
+const {chromium} = require('playwright');
+const origin=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
+(async()=>{
+  const browser=await chromium.launch();
+  try{
+    const writer=await browser.newPage();
+    const grader=await browser.newPage();
+    const reader=await browser.newPage();
+    for(const p of [writer,reader])p.setDefaultTimeout(7000);
+    await writer.goto(origin+'/index.html');
+    await writer.click('#eraser');
+    const arithmetic=await writer.evaluate(()=>page.id);
+    await writer.goto(origin+'/argument.html');
+    await writer.waitForSelector('.paper canvas');
+    await writer.click('button:text("Ruled paper")');
+    const rect=await writer.locator('.paper canvas').boundingBox();
+    await writer.mouse.move(rect.x+112,rect.y+135);
+    await writer.mouse.down();
+    await writer.mouse.move(rect.x+150,rect.y+165,{steps:8});
+    await writer.mouse.up();
+    const id=await writer.evaluate(()=>current.id);
+    await grader.setContent('<pre>PRIMER1 '+id+' CCCCCC fairness</pre>');
+    const buffer=await grader.pdf();
+    await writer.setInputFiles('input[type=file]',{name:'graded.pdf',mimeType:'application/pdf',buffer});
+    await writer.waitForFunction(()=>current.room==='fairness');
+    await writer.goto(origin+'/map.html');
+    await writer.click('#portfolio summary');
+    const download=writer.waitForEvent('download');
+    await writer.click('#portfolio button');
+    const path=await (await download).path();
+    await reader.goto(origin+'/map.html');
+    await reader.click('#portfolio summary');
+    await reader.setInputFiles('#portfolio input',path);
+    await reader.waitForSelector('#portfolio output:text("Restored 2")');
+    await reader.setInputFiles('#portfolio input',path);
+    await reader.waitForSelector('#portfolio output:text("Skipped 2")');
+    await reader.goto(origin+'/index.html');
+    assert.equal(await reader.evaluate(()=>page.id),arithmetic);
+    await reader.goto(origin+'/argument.html#teacher');
+    await reader.click('#report details summary');
+    await reader.waitForSelector('#report .ruled path');
+    assert.equal(await reader.evaluate(()=>current.room),'fairness');
+    const restored=await reader.evaluate(async()=>{
+      const link=document.querySelector('#report a[href^="blob:"]');
+      return Array.from(new Uint8Array(await (await fetch(link.href)).arrayBuffer()));
+    });
+    assert.deepEqual(Buffer.from(restored),buffer);
+    console.log('Restored progress, original ink and identical grade PDF in a fresh profile. Existing records skipped.');
+  }finally{await browser.close()}
+})();

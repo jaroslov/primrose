@@ -94,7 +94,7 @@ the graph worksheet's missing answer grids.
 
 The worksheet is a local API for an external grader. It supplies a learner
 page with work and a grader page with context, assessment criteria,
-currently available exits and a response template. Send both pages.
+currently available exits and a response template. Include all intermediate ruled pages and any typed work.
 The grader has two responsibilities in order.
 
 1. **Audit the material.** Inspect the rendered page, solve independently
@@ -136,12 +136,10 @@ or clear assignments automatically. Preview assignments last only in memory.
 | Retry | `retry` or addition's `practice` accepts any valid marks. Use for unreadable evidence on an assessable page. |
 | Defect | Only `UUUUUU defect`. The marks are placeholders. Preserve mastery and record the report without a learner penalty. |
 
-The browser posts the returned PDF to `/grade` with media type
-`application/pdf`. The server accepts 1–20,000,000 bytes and extracts the
-ID, marks and exit as space-separated plain text. Wrong endpoint or media
-type returns 400, out-of-range size 413, and unreadable or ambiguous
-responses 422. The browser checks the active ID, marks and exit before
-advancing. A successful extraction alone does not establish a valid grade.
+The browser reads the selected PDF locally with PDF.js. It accepts
+1–20,000,000 bytes and requires exactly one selectable PRIMER1 line on the
+last page. It checks the active ID, marks, optional assignment and allowed
+exit before advancing. An image of the line cannot be parsed.
 
 ## State, privacy and corrections
 
@@ -150,7 +148,9 @@ grader nor identifies an immutable curriculum revision. Saved work is
 local to the browser profile and origin, including the port. Addition
 uses local storage. Ratios and equations use IndexedDB and retain returned
 PDFs in history. Preview state disappears on reload. The three views share
-data without access controls. A PDF cannot yet restore a learner profile.
+data without access controls. Use Learner backup on the map to export a private JSON archive. Existing
+course databases are skipped on restore. The archive contains learner work
+and returned PDFs in plain text or base64 and must be protected accordingly.
 Preserve identifiers, item meanings and seed mappings. Plan a version
 change and migration before incompatible edits.
 

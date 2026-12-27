@@ -15,6 +15,17 @@ function fail(error) {
   notice.textContent = error.message || 'Unable to save locally. Check browser storage and reload.';
 }
 
+// A fast reload can interrupt the asynchronous read-before-write transaction.
+// Only replay edits over their own predecessor, never over another tab's work.
+const pendingEdits = new Map();
+const recoveryKey = storageName+'.pending-edit';
+window.addEventListener('pagehide',()=>{
+  if(!pendingEdits.size || !pendingEdits.has(current?.id)) return;
+  try {
+    sessionStorage.setItem(recoveryKey,JSON.stringify({ids:[...pendingEdits.values()],current}));
+  } catch { /* IndexedDB remains the primary store. */ }
+});
+
 // Update the active sheet and its history atomically, even across browser tabs.
 function store(next, attempt) {
   if (preview) return Promise.resolve();
@@ -24,6 +35,7 @@ function store(next, attempt) {
   const expected = savedId;
   savedId = next.id;
   const snapshot = structuredClone(next);
+  if(!attempt && expected && current===next) pendingEdits.set(snapshot.id,expected);
   read.onsuccess = () => {
     if (read.result?.id !== expected) {
       tx.abort();
@@ -33,8 +45,11 @@ function store(next, attempt) {
     state.put(snapshot,'active');
   };
   return new Promise((resolve,reject)=>{
-    tx.oncomplete = resolve;
-    tx.onabort = ()=>reject(Error('Could not save. Check storage or reload to pick up another tab’s changes.'));
+    tx.oncomplete = ()=>{pendingEdits.delete(snapshot.id);resolve()};
+    tx.onabort = ()=>{
+      pendingEdits.delete(snapshot.id);
+      reject(Error('Could not save. Check storage or reload to pick up another tab’s changes.'));
+    };
   });
 }
 
@@ -133,9 +148,11 @@ function writingDesk(node) {
     add(earlier,'summary','Revisit your previous response');
     add(earlier,'div',current.previousDraft,'draft');
   }
-  add(editor,'h2','Your writing');
+  const typing=add(editor,'details','');
+  add(typing,'summary','Typed response');
+  typing.open=Boolean(current.draft);
   add(editor,'p',preview?'Preview only. Save a PDF before leaving.':'Saved on this device. Save a PDF to send for feedback.');
-  const input=add(editor,'textarea','');
+  const input=add(typing,'textarea','');
   input.setAttribute('aria-label','Your writing');
   input.placeholder='Write here. Include any planning notes you want the reader to see.';
   input.value=current.draft || '';
@@ -195,12 +212,14 @@ function learner() {
   eraserMode = false;
   $('#eraser').setAttribute('aria-pressed','false');
   events = new AbortController();
-  attachInkCanvas($('canvas'),strokes,()=>{
+  function edited(){
     current.id = identifier();
     updateCall();
     store(current).catch(fail);
-  },events.signal);
-  notice.textContent = 'Write with Pencil or mouse. Save both PDF pages and send them to your grader.';
+  }
+  attachInkCanvas($('main section canvas'),strokes,edited,events.signal);
+  attachPaper(current,edited,events.signal,Boolean(worksheetRooms[room].writing));
+  notice.textContent = 'Write with Pencil or mouse. Use Ruled paper for extra pages. Save all PDF pages for grading.';
 }
 
 function teacher(history) {
@@ -240,6 +259,9 @@ function teacher(history) {
       const original = $('main section').cloneNode(true);
       fillSheet(original,entry);
       details.append(original);
+      for(const [i,strokes] of (entry.paper || []).entries()){
+        details.append(ruledPaper(strokes,i,entry.paper.length));
+      }
       const canvas = original.querySelector('canvas');
       canvas.width = 1280;
       canvas.height = 1600;
@@ -308,9 +330,7 @@ $('input').onchange = async event=>{
   if (!file) return;
   input.disabled = true;
   try {
-    const response = await fetch('grade',{method:'POST',headers:{'Content-Type':'application/pdf'},body:file});
-    if (!response.ok) throw Error('Cannot read the grade. Check the final PRIMER1 line.');
-    const [id,marks,exit,...suffix] = (await response.text()).split(' ');
+    const [id,marks,exit,...suffix] = await readGrade(file);
     if (id!==current.id || current.room==='done') throw Error('This grade belongs to a different worksheet version.');
     const assignment = assignedPractice(worksheetRooms[current.room],marks,suffix);
     if (assignment && !['pass','either'].includes(routes(current)[exit])) throw Error('C* requires a passing exit.');
@@ -357,6 +377,14 @@ if (preview) {
     read.onsuccess = async ()=>{
       current = read.result || newSheet({room:sequence[0],passed:[]});
       savedId = read.result?.id;
+      try {
+        const interrupted=JSON.parse(sessionStorage.getItem(recoveryKey));
+        if(savedId && interrupted?.ids.includes(savedId) &&
+           interrupted.current.room===current.room && interrupted.current.seed===current.seed){
+          current=interrupted.current;
+        }
+        sessionStorage.removeItem(recoveryKey);
+      } catch { /* Session storage may be unavailable. */ }
       const pending = typeof compiled === 'undefined' ? current.room : resumeRoom(compiled,current);
       if (pending !== current.room) current = newSheet({...current,room:pending});
       if (!read.result || current !== read.result) {

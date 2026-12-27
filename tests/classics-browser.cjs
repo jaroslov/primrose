@@ -74,9 +74,10 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
       }
       const pdf = await page.pdf({preferCSSPageSize:true});
       const pages=printedPages(pdf);
-      assert.equal(pages.length,3,target+' overflow');
+      const writing=['composition','argument'].includes(course);
+      assert.equal(pages.length,writing?4:3,target+' overflow');
       assert(!pages[0].includes('PRIMER1'));
-      assert(pages[1].includes('PRIMER1') && !pages[1].includes('undefined'),target);
+      assert(pages.at(-2).includes('PRIMER1') && !pages.at(-2).includes('undefined'),target);
       assert.deepEqual(errors,[]);
     }
     console.log(rooms.length+' rooms passed reading, screen layout and print checks.');

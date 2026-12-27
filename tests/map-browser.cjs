@@ -90,8 +90,8 @@ async function run(browser){
     assert.deepEqual(errors,[]);
     const file=await page.pdf({preferCSSPageSize:true});
     const pages=printedPages(file);
-    assert.equal(pages.length,3,course+' / '+key+' overflow');
-    const [front,back]=pages.map(p=>p.replace(/\s+/g,' '));
+    assert.equal(pages.length,['composition','argument'].includes(course)?4:3,course+' / '+key+' overflow');
+    const [front,back]=[pages[0],pages.at(-2)].map(p=>p.replace(/\s+/g,' '));
     assert(!front.includes('Audit the worksheet'));
     assert(back.includes('Audit the worksheet first'));
     assert(back.includes('UUUUUU defect'));
