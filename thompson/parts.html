@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integration by parts · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#parts">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XX</small>
+<h1>Integration by parts</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XX">Full chapter</a></div>
+
+<article><p><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a><i>Integration by Parts</i>. This name is given to a dodge, the formula
+for which is
+<span class="align-center"><img alt="integral u d x equals u x minus integral x d u plus upper C period" data-tex="\[ \int u d x=u x-\int x d u+C. \]" src="images/1734.svg" style="vertical-align: -1.948ex; width: 26.289ex; height: 5.027ex;" id="img_images_1734.svg"></span></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>It is useful in some cases that you can't tackle directly, for it shows
+that if in any case <img alt="integral x d u" data-tex="\({\int x d u}\)" src="images/1735.svg" style="vertical-align: -0.691ex; width: 5.646ex; height: 2.514ex;" id="img_images_1735.svg"> can be found, then <img alt="integral u d x" data-tex="\({\int u d x}\)" src="images/1736.svg" style="vertical-align: -0.691ex; width: 5.646ex; height: 2.514ex;" id="img_images_1736.svg">
+can also be found. The formula can be deduced as follows. From <a href="pg33283-images.html#Page_37" class="pginternal">p. 37</a>,
+we have,
+<span class="align-center"><img alt="d left parenthesis u x right parenthesis equals u d x plus x d u comma" data-tex="\[ d(u x)=u d x+x d u, \]" src="images/1737.svg" style="vertical-align: -0.561ex; width: 19.466ex; height: 2.253ex;" id="img_images_1737.svg"></span>
+which may be written
+<span class="align-center"><img alt="u left parenthesis d x right parenthesis equals d left parenthesis u x right parenthesis minus x d u comma" data-tex="\[ u(d x)=d(u x)-x d u, \]" src="images/1738.svg" style="vertical-align: -0.561ex; width: 21.226ex; height: 2.253ex;" id="img_images_1738.svg"></span>
+which by direct integration gives the above expression.</p>
+
+<p><span class="pagenum" id="Page_225">[Pg 225]</span></p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a><i>Examples.</i></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>(1) Find <span class="nowrap"><img alt="integral w dot sine w d w" data-tex="\({\int w \cdot \sin w d w}\)" src="images/1739.svg" style="vertical-align: -0.691ex; width: 12.708ex; height: 2.514ex;" id="img_images_1739.svg">.</span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Write <span class="nowrap"><img alt="u equals w" data-tex="\({u=w}\)" src="images/1740.svg" style="vertical-align: -0.025ex; width: 5.931ex; height: 1.025ex;" id="img_images_1740.svg">,</span> and for <img alt="sine w dot d w" data-tex="\({\sin w \cdot d w}\)" src="images/1741.svg" style="vertical-align: -0.025ex; width: 9.206ex; height: 1.595ex;" id="img_images_1741.svg"> write <span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_46">.</span> We shall
+then have <span class="nowrap"><img alt="d u equals d w" data-tex="\({d u=d w}\)" src="images/1742.svg" style="vertical-align: -0.025ex; width: 8.284ex; height: 1.595ex;" id="img_images_1742.svg">,</span> while <span class="nowrap"><img alt="integral sine w dot d w equals minus cosine w equals x" data-tex="\({\int \sin w \cdot d w=-\cos w=x}\)" src="images/1743.svg" style="vertical-align: -0.691ex; width: 25.577ex; height: 2.514ex;" id="img_images_1743.svg">.</span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Putting these into the formula, we get
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column integral w dot sine w d w 2nd Column equals w left parenthesis minus cosine w right parenthesis minus integral minus cosine w d w 2nd Row 1st Column Blank 2nd Column equals minus w cosine w plus sine w plus upper C period EndLayout" data-tex="\[ \begin{aligned} \int w \cdot \sin w d w &amp; =w(-\cos w)-\int-\cos w d w \\ &amp; =-w \cos w+\sin w+C. \end{aligned} \]" src="images/1744.svg" style="vertical-align: -3.419ex; width: 42.383ex; height: 7.968ex;" id="img_images_1744.svg"></span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>(2) Find <span class="nowrap"><img alt="integral x epsilon Superscript x d x" data-tex="\({\int x \epsilon^{x} d x}\)" src="images/1745.svg" style="vertical-align: -0.691ex; width: 7.668ex; height: 2.514ex;" id="img_images_1745.svg">.</span></p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>Write
+<span class="align-center"><img alt="u equals x comma epsilon Superscript x Baseline d x equals d v semicolon" data-tex="\[ u=x, \quad \epsilon^{x} d x=d v; \]" src="images/1746.svg" style="vertical-align: -0.437ex; width: 19.286ex; height: 2.078ex;" id="img_images_1746.svg"></span>
+then
+<span class="align-center"><img alt="d u equals d x comma v equals epsilon Superscript x Baseline comma" data-tex="\[ d u=d x, \quad v=\epsilon^{x}, \]" src="images/1747.svg" style="vertical-align: -0.437ex; width: 17.991ex; height: 2.078ex;" id="img_images_1747.svg"></span>
+and
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column integral x epsilon Superscript x d x 2nd Column equals x epsilon Superscript x Baseline minus integral epsilon Superscript x Baseline d x left parenthesis by the formula right parenthesis 2nd Row 1st Column Blank 2nd Column equals x epsilon Superscript x Baseline minus epsilon Superscript x Baseline equals epsilon Superscript x Baseline left parenthesis x minus 1 right parenthesis plus upper C period EndLayout" data-tex="\[ \begin{aligned} \int x \epsilon^{x} d x &amp; =x \epsilon^{x}-\int \epsilon^{x} d x \quad \text { (by the formula) } \\ &amp; =x \epsilon^{x}-\epsilon^{x}=\epsilon^{x}(x-1)+C. \end{aligned} \]" src="images/1748.svg" style="vertical-align: -3.419ex; width: 44.886ex; height: 7.968ex;" id="img_images_1748.svg"></span></p></article>
+<nav aria-label="Reading order"><a href="methods.html">Previous · Choosing a transformation</a> <a href="squares.html">Next · Squared cosine by parts and identities</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/parts">Integration · Integration by parts</a><a href="../map.html#learner/strategy/mixed">Choose a strategy · Mixed integrals</a><a href="../map.html#learner/setup/parts">Set up the integral · Integration by parts</a><a href="../map.html#learner/setup/mixed">Set up the integral · Mixed integrals</a><a href="../map.html#learner/execute/parts">Finish a supplied setup · Integration by parts</a><a href="../map.html#learner/execute/mixed">Finish a supplied setup · Mixed integrals</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

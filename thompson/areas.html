@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Definite integrals and areas · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#areas">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XIX</small>
+<h1>Definite integrals and areas</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XIX">Full chapter</a></div>
+
+<article><div class="chapter">
+<p><span class="pagenum" id="Page_204">[Pg 204]</span></p>
+<h2 class="nobreak" id="CHAPTER_XIX">CHAPTER XIX.<br>
+<span class="allsmcap">ON FINDING AREAS BY INTEGRATING.</span></h2>
+</div>
+
+<p class="nind"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+ONE use of the integral calculus is to enable us to ascertain
+the values of areas bounded by curves.</p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Let us try to get at the subject bit by bit.</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_203a">
+<img alt="A curve from A to B with shaded area between x₁ (M) and x₂ (N), bounded by heights y₁ (at P) and y₂ (at Q). Illustrates a definite integral — the shaded region represents ∫from x₁ to x₂ of y dx, with vertical strips showing the area accumulation." height="351" src="images/i_203a.jpg" width="300" id="img_images_i_203a.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Fig. 52.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>Let <img alt="upper A upper B" data-tex="\({A B}\)" src="images/51.svg" style="vertical-align: 0; width: 3.414ex; height: 1.62ex;" id="img_images_51.svg_1"> (<a href="pg33283-images.html#i_203a" class="pginternal">Fig. 52</a>) be a curve, the equation to which is known. That
+is, <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_180"> in this curve is some known function of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_213">.</span> Think of a
+piece of the curve from the point <img alt="upper P" data-tex="\({P}\)" src="images/254.svg" style="vertical-align: 0; width: 1.706ex; height: 1.545ex;" id="img_images_254.svg_10"> to the point <span class="nowrap"><img alt="upper Q" data-tex="\({Q}\)" src="images/628.svg" style="vertical-align: -0.439ex; width: 1.79ex; height: 2.034ex;" id="img_images_628.svg_9">.</span></p>
+
+<p><span class="pagenum" id="Page_205">[Pg 205]</span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Let a perpendicular <img alt="upper P upper M" data-tex="\({P M}\)" src="images/1606.svg" style="vertical-align: 0; width: 4.068ex; height: 1.545ex;" id="img_images_1606.svg"> be dropped from <span class="nowrap"><img alt="upper P" data-tex="\({P}\)" src="images/254.svg" style="vertical-align: 0; width: 1.706ex; height: 1.545ex;" id="img_images_254.svg_11">,</span> and another <img alt="upper Q upper N" data-tex="\({Q N}\)" src="images/1607.svg" style="vertical-align: -0.439ex; width: 3.783ex; height: 2.034ex;" id="img_images_1607.svg">
+from the point <span class="nowrap"><img alt="upper Q" data-tex="\({Q}\)" src="images/628.svg" style="vertical-align: -0.439ex; width: 1.79ex; height: 2.034ex;" id="img_images_628.svg_10">.</span> Then call <img alt="upper O upper M equals x 1" data-tex="\({O M=x_{1}}\)" src="images/1608.svg" style="vertical-align: -0.339ex; width: 9.387ex; height: 1.934ex;" id="img_images_1608.svg"> and <span class="nowrap"><img alt="upper O upper N equals x 2" data-tex="\({O N=x_{2}}\)" src="images/1609.svg" style="vertical-align: -0.339ex; width: 9.018ex; height: 1.934ex;" id="img_images_1609.svg">,</span> and
+the ordinates <img alt="upper P upper M equals y 1" data-tex="\({P M=y_{1}}\)" src="images/1610.svg" style="vertical-align: -0.464ex; width: 9.181ex; height: 2.009ex;" id="img_images_1610.svg"> and <span class="nowrap"><img alt="upper Q upper N equals y 2" data-tex="\({Q N=y_{2}}\)" src="images/1611.svg" style="vertical-align: -0.464ex; width: 8.896ex; height: 2.059ex;" id="img_images_1611.svg">.</span> We have thus marked out
+the area <img alt="upper P upper Q upper N upper M" data-tex="\({P Q N M}\)" src="images/1612.svg" style="vertical-align: -0.439ex; width: 7.851ex; height: 2.034ex;" id="img_images_1612.svg"> that lies beneath the piece <span class="nowrap"><img alt="upper P upper Q" data-tex="\({P Q}\)" src="images/1613.svg" style="vertical-align: -0.439ex; width: 3.495ex; height: 2.034ex;" id="img_images_1613.svg">.</span> The problem
+is, <i>how can we calculate the value of this area</i>?</p>
+
+<figure class="figright width500" style="width: 70px;" id="i_203b">
+<img alt="A single narrow vertical strip with a slightly curved top — one infinitesimal element y·dx of the integral from previous figure, isolating the basic building block of Riemann integration." height="300" src="images/i_203b.jpg" width="70" id="img_images_i_203b.jpg">
+</figure>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>The secret of solving this problem is to conceive the area as being
+divided up into a lot of narrow strips, each of them being of the width
+<span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_41">.</span> The smaller we take <span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_42">,</span> the more of them there will be
+between <img alt="x 1" data-tex="\({x_{1}}\)" src="images/1579.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1579.svg_1"> and <span class="nowrap"><img alt="x 2" data-tex="\({x_{2}}\)" src="images/1580.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1580.svg_1">.</span> Now, the whole area is clearly equal
+to the sum of the areas of all such strips. Our business will then be
+to discover an expression for the area of any one narrow strip, and to
+integrate it so as to add together all the strips. Now think of any one
+of the strips. will be like this: being bounded between two vertical
+sides, with a flat bottom <span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_43">,</span> and with a slightly curved sloping
+top. Suppose we take its average height as being <span class="nowrap"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_181">;</span> then, as its
+width is <span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_44">,</span> its area will be <span class="nowrap"><img alt="y d x" data-tex="\({y d x}\)" src="images/1614.svg" style="vertical-align: -0.464ex; width: 3.579ex; height: 2.034ex;" id="img_images_1614.svg">.</span> And seeing that we may
+take the width as narrow as we please, if we only take it narrow enough
+its average height will be the same as the height at the middle of it.
+Now let us call the unknown value of the whole area <span class="nowrap"><img alt="upper S" data-tex="\({S}\)" src="images/7.svg" style="vertical-align: -0.05ex; width: 1.459ex; height: 1.645ex;" id="img_images_7.svg_2">,</span> meaning
+surface. The area of one strip will be simply a bit of the whole area,
+and may therefore be called <span class="nowrap"><img alt="d upper S" data-tex="\({d S}\)" src="images/1615.svg" style="vertical-align: -0.05ex; width: 2.636ex; height: 1.645ex;" id="img_images_1615.svg">.</span> So we may write
+<span class="align-center"><img alt="area of 1 strip equals d upper S equals y dot d x period" data-tex="\[ \text { area of } 1 \text { strip }=d S=y \cdot d x. \]" src="images/1616.svg" style="vertical-align: -0.464ex; width: 29.922ex; height: 2.059ex;" id="img_images_1616.svg"></span>
+If then we add up all the strips, we get
+<span class="align-center"><img alt="total area upper S equals integral d upper S equals integral y d x period" data-tex="\[ \text { total area } S=\int d S=\int y d x. \]" src="images/1617.svg" style="vertical-align: -1.948ex; width: 30.671ex; height: 5.027ex;" id="img_images_1617.svg"></span></p>
+
+<p><span class="pagenum" id="Page_206">[Pg 206]</span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>So then our finding <img alt="upper S" data-tex="\({S}\)" src="images/7.svg" style="vertical-align: -0.05ex; width: 1.459ex; height: 1.645ex;" id="img_images_7.svg_3"> depends on whether we can integrate <img alt="y dot d x" data-tex="\({y \cdot d x}\)" src="images/1618.svg" style="vertical-align: -0.464ex; width: 5.214ex; height: 2.034ex;" id="img_images_1618.svg">
+for the particular case, when we know what the value of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_182"> is
+as a function of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_214">.</span></p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>For instance, if you were told that for the particular curve in
+question <span class="nowrap"><img alt="y equals b plus a x squared" data-tex="\({y=b+a x^{2}}\)" src="images/1619.svg" style="vertical-align: -0.464ex; width: 11.341ex; height: 2.351ex;" id="img_images_1619.svg">,</span> no doubt you could put that value into the
+expression and say: then I must find <span class="nowrap"><img alt="integral left parenthesis b plus a x squared right parenthesis d x" data-tex="\({\int\left(b+a x^{2}\right) d x}\)" src="images/1620.svg" style="vertical-align: -0.691ex; width: 13.854ex; height: 2.578ex;" id="img_images_1620.svg">.</span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>That is all very well; but a little thought will show you that
+something more must be done. Because the area we are trying to find
+is not the area under the whole length of the curve, but only the
+area limited on the left by <span class="nowrap"><img alt="upper P upper M" data-tex="\({P M}\)" src="images/1606.svg" style="vertical-align: 0; width: 4.068ex; height: 1.545ex;" id="img_images_1606.svg_1">,</span> and on the right by <span class="nowrap"><img alt="upper Q upper N" data-tex="\({Q N}\)" src="images/1607.svg" style="vertical-align: -0.439ex; width: 3.783ex; height: 2.034ex;" id="img_images_1607.svg_1">,</span> it
+follows that we must do something to define our area between those
+'<i>limits</i>.'</p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>This introduces us to a new notion, namely that of <i>integrating
+between limits</i>. We suppose <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_215"> to vary, and for the present
+purpose we do not require any value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_216"> below <img alt="x 1" data-tex="\({x_{1}}\)" src="images/1579.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1579.svg_2"> (that is
+<img alt="upper O upper M" data-tex="\({O M}\)" src="images/1621.svg" style="vertical-align: -0.05ex; width: 4.088ex; height: 1.645ex;" id="img_images_1621.svg"> ), nor any value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_217"> above <img alt="x 2" data-tex="\({x_{2}}\)" src="images/1580.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1580.svg_2"> (that is <img alt="upper O upper N" data-tex="\({O N}\)" src="images/1622.svg" style="vertical-align: -0.05ex; width: 3.719ex; height: 1.645ex;" id="img_images_1622.svg"> ).
+When an integral is to be thus defined between two limits, we call the
+lower of the two values <i>the inferior limit</i>, and the upper value
+<i>the superior limit</i>. Any integral so limited we designate as a
+<i>definite integral</i>, by way of distinguishing it from a <i>general
+integral</i> to which no limits are assigned.</p>
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a>In the symbols which give instructions to integrate, the limits are
+marked by putting them at the top and bottom respectively of the sign
+of integration. Thus the instruction
+<span class="align-center"><img alt="integral Subscript x equals x 1 Superscript x equals x 2 Baseline y dot d x" data-tex="\[ \int_{x=x_{1}}^{x=x_{2}} y \cdot d x \]" src="images/1623.svg" style="vertical-align: -2.268ex; width: 11.962ex; height: 5.437ex;" id="img_images_1623.svg"></span>
+will be read: find the integral of <img alt="y dot d x" data-tex="\({y \cdot d x}\)" src="images/1618.svg" style="vertical-align: -0.464ex; width: 5.214ex; height: 2.034ex;" id="img_images_1618.svg_1"> between the inferior
+limit <img alt="x 1" data-tex="\({x_{1}}\)" src="images/1579.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1579.svg_3"> and the superior limit <span class="nowrap"><img alt="x 2" data-tex="\({x_{2}}\)" src="images/1580.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1580.svg_3">.</span></p>
+
+<p><span class="pagenum" id="Page_207">[Pg 207]</span></p>
+
+<p><a class="cite" id="p12" href="#p12" aria-label="Link to paragraph 12">¶</a>Sometimes the thing is written more simply
+<span class="align-center"><img alt="integral Subscript x 1 Superscript x 2 Baseline y dot d x period" data-tex="\[ \int_{x_{1}}^{x_{2}} y \cdot d x. \]" src="images/1624.svg" style="vertical-align: -2.268ex; width: 10.432ex; height: 5.437ex;" id="img_images_1624.svg"></span>
+Well, but <i>how</i> do you find an integral between limits, when you
+have got these instructions?</p>
+
+<p><a class="cite" id="p13" href="#p13" aria-label="Link to paragraph 13">¶</a>Look again at <a href="pg33283-images.html#i_203a" class="pginternal">Fig. 52</a> (p. 204). Suppose we could find the area under
+the larger piece of curve from <img alt="upper A" data-tex="\({A}\)" src="images/52.svg" style="vertical-align: 0; width: 1.697ex; height: 1.62ex;" id="img_images_52.svg_12"> to <span class="nowrap"><img alt="upper Q" data-tex="\({Q}\)" src="images/628.svg" style="vertical-align: -0.439ex; width: 1.79ex; height: 2.034ex;" id="img_images_628.svg_11">,</span> that is from <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_14"> to
+<span class="nowrap"><img alt="x equals x 2" data-tex="\({x=x_{2}}\)" src="images/1625.svg" style="vertical-align: -0.339ex; width: 6.593ex; height: 1.339ex;" id="img_images_1625.svg">,</span> naming the area <span class="nowrap"><img alt="upper A upper Q upper N upper O" data-tex="\({A Q N O}\)" src="images/1626.svg" style="vertical-align: -0.439ex; width: 7.206ex; height: 2.059ex;" id="img_images_1626.svg">.</span> Then, suppose we could find
+the area under the smaller piece from <img alt="upper A" data-tex="\({A}\)" src="images/52.svg" style="vertical-align: 0; width: 1.697ex; height: 1.62ex;" id="img_images_52.svg_13"> to <span class="nowrap"><img alt="upper P" data-tex="\({P}\)" src="images/254.svg" style="vertical-align: 0; width: 1.706ex; height: 1.545ex;" id="img_images_254.svg_12">,</span> that is from
+<img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_15"> to <span class="nowrap"><img alt="x equals x 1" data-tex="\({x=x_{1}}\)" src="images/1627.svg" style="vertical-align: -0.339ex; width: 6.593ex; height: 1.339ex;" id="img_images_1627.svg">,</span> namely the area <span class="nowrap"><img alt="upper A upper P upper M upper O" data-tex="\({A P M O}\)" src="images/1628.svg" style="vertical-align: -0.05ex; width: 7.491ex; height: 1.67ex;" id="img_images_1628.svg">.</span> If then we were
+to subtract the smaller area from the larger, we should have left as a
+remainder the area <span class="nowrap"><img alt="upper P upper Q upper N upper M" data-tex="\({P Q N M}\)" src="images/1612.svg" style="vertical-align: -0.439ex; width: 7.851ex; height: 2.034ex;" id="img_images_1612.svg_1">,</span> which is what we want. Here we have the
+clue as to what to do; the definite integral between the two limits is
+<i>the difference</i> between the integral worked out for the superior
+limit and the integral worked out for the lower limit.</p>
+
+<p><a class="cite" id="p14" href="#p14" aria-label="Link to paragraph 14">¶</a>Let us then go ahead. First, find the general integral thus:
+<span class="align-center"><img alt="integral y d x comma" data-tex="\[ \int y d x, \]" src="images/1629.svg" style="vertical-align: -1.948ex; width: 6.845ex; height: 5.027ex;" id="img_images_1629.svg"></span>
+and, as <img alt="y equals b plus a x squared" data-tex="\({y=b+a x^{2}}\)" src="images/1619.svg" style="vertical-align: -0.464ex; width: 11.341ex; height: 2.351ex;" id="img_images_1619.svg_1"> is the equation to the curve (<a href="pg33283-images.html#i_203a" class="pginternal">Fig. 52</a>),
+<span class="align-center"><img alt="integral left parenthesis b plus a x squared right parenthesis d x" data-tex="\[ \int\left(b+a x^{2}\right) d x \]" src="images/1630.svg" style="vertical-align: -1.948ex; width: 14.772ex; height: 5.027ex;" id="img_images_1630.svg"></span>
+is the general integral which we must find.</p>
+
+<p><a class="cite" id="p15" href="#p15" aria-label="Link to paragraph 15">¶</a>Doing the integration in question by the rule (<a href="pg33283-images.html#Page_193" class="pginternal">p. 193</a>), we get
+<span class="align-center"><img alt="b x plus StartFraction a Over 3 EndFraction x cubed plus upper C semicolon" data-tex="\[ b x+\frac{a}{3} x^{3}+C; \]" src="images/1631.svg" style="vertical-align: -1.602ex; width: 14.619ex; height: 4.131ex;" id="img_images_1631.svg"></span>
+and this will be the whole area from 0 up to any value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_218"> that we
+may assign.</p>
+
+<p><span class="pagenum" id="Page_208">[Pg 208]</span></p>
+
+<p><a class="cite" id="p16" href="#p16" aria-label="Link to paragraph 16">¶</a>Therefore, the larger area up to the superior limit <img alt="x 2" data-tex="\({x_{2}}\)" src="images/1580.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1580.svg_4"> will be
+<span class="align-center"><img alt="b x 2 plus StartFraction a Over 3 EndFraction x 2 cubed plus upper C semicolon" data-tex="\[ b x_{2}+\frac{a}{3} x_{2}^{3}+C; \]" src="images/1632.svg" style="vertical-align: -1.602ex; width: 15.606ex; height: 4.131ex;" id="img_images_1632.svg"></span>
+and the smaller area up to the inferior limit <img alt="x 1" data-tex="\({x_{1}}\)" src="images/1579.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1579.svg_4"> will be
+<span class="align-center"><img alt="b x 1 plus StartFraction a Over 3 EndFraction x 1 cubed plus upper C period" data-tex="\[ b x_{1}+\frac{a}{3} x_{1}^{3}+C. \]" src="images/1633.svg" style="vertical-align: -1.602ex; width: 15.606ex; height: 4.131ex;" id="img_images_1633.svg"></span></p>
+
+<p><a class="cite" id="p17" href="#p17" aria-label="Link to paragraph 17">¶</a>Now, subtract the smaller from the larger, and we get for the area
+<img alt="upper S" data-tex="\({S}\)" src="images/7.svg" style="vertical-align: -0.05ex; width: 1.459ex; height: 1.645ex;" id="img_images_7.svg_4"> the value,
+<span class="align-center"><img alt="area upper S equals b left parenthesis x 2 minus x 1 right parenthesis plus StartFraction a Over 3 EndFraction left parenthesis x 2 cubed minus x 1 cubed right parenthesis period" data-tex="\[ \text { area } S=b\left(x_{2}-x_{1}\right)+\frac{a}{3}\left(x_{2}^{3}-x_{1}^{3}\right). \]" src="images/1634.svg" style="vertical-align: -1.602ex; width: 35.935ex; height: 4.131ex;" id="img_images_1634.svg"></span></p>
+
+<p><a class="cite" id="p18" href="#p18" aria-label="Link to paragraph 18">¶</a>This is the answer we wanted. Let us give some numerical values.
+Suppose <span class="nowrap"><img alt="b equals 10 comma a equals 0.06" data-tex="\({b=10, a=0.06}\)" src="images/1635.svg" style="vertical-align: -0.437ex; width: 15.493ex; height: 2.007ex;" id="img_images_1635.svg">,</span> and <img alt="x 2 equals 8" data-tex="\({x_{2}=8}\)" src="images/1636.svg" style="vertical-align: -0.339ex; width: 6.43ex; height: 1.846ex;" id="img_images_1636.svg"> and <span class="nowrap"><img alt="x 1 equals 6" data-tex="\({x_{1}=6}\)" src="images/1637.svg" style="vertical-align: -0.339ex; width: 6.43ex; height: 1.846ex;" id="img_images_1637.svg">.</span> Then the
+area <img alt="upper S" data-tex="\({S}\)" src="images/7.svg" style="vertical-align: -0.05ex; width: 1.459ex; height: 1.645ex;" id="img_images_7.svg_5"> is equal to
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column 10 left parenthesis 8 minus 6 right parenthesis plus StartFraction 0.06 Over 3 EndFraction left parenthesis 8 cubed minus 6 cubed right parenthesis 2nd Row 1st Column Blank 2nd Column equals 20 plus 0.02 left parenthesis 512 minus 216 right parenthesis 3rd Row 1st Column Blank 2nd Column equals 20 plus 0.02 times 296 4th Row 1st Column Blank 2nd Column equals 20 plus 5.92 5th Row 1st Column Blank 2nd Column equals 25.92 period EndLayout" data-tex="\[ \begin{aligned} &amp; 10(8-6)+\frac{0.06}{3}\left(8^{3}-6^{3}\right) \\ &amp; =20+0.02(512-216) \\ &amp; =20+0.02 \times 296 \\ &amp; =20+5.92 \\ &amp; =25.92. \end{aligned} \]" src="images/1638.svg" style="vertical-align: -7.636ex; width: 25.91ex; height: 16.403ex;" id="img_images_1638.svg"></span></p>
+
+<p><a class="cite" id="p19" href="#p19" aria-label="Link to paragraph 19">¶</a>Let us here put down a symbolic way of stating what we have ascertained
+about limits:
+<span class="align-center"><img alt="integral Subscript x equals x 1 Superscript x equals x 2 Baseline y d x equals y 2 minus y 1 comma" data-tex="\[ \int_{x=x_{1}}^{x=x_{2}} y d x=y_{2}-y_{1}, \]" src="images/1639.svg" style="vertical-align: -2.268ex; width: 20.932ex; height: 5.437ex;" id="img_images_1639.svg"></span>
+where <img alt="y 2" data-tex="\({y_{2}}\)" src="images/1582.svg" style="vertical-align: -0.464ex; width: 2.096ex; height: 1.464ex;" id="img_images_1582.svg_1"> is the integrated value of <img alt="y d x" data-tex="\({y d x}\)" src="images/1614.svg" style="vertical-align: -0.464ex; width: 3.579ex; height: 2.034ex;" id="img_images_1614.svg_1"> corresponding to
+<span class="nowrap"><img alt="x 2" data-tex="\({x_{2}}\)" src="images/1580.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1580.svg_5">,</span> and <img alt="y 1" data-tex="\({y_{1}}\)" src="images/1581.svg" style="vertical-align: -0.464ex; width: 2.096ex; height: 1.464ex;" id="img_images_1581.svg_1"> that corresponding to <span class="nowrap"><img alt="x 1" data-tex="\({x_{1}}\)" src="images/1579.svg" style="vertical-align: -0.339ex; width: 2.282ex; height: 1.339ex;" id="img_images_1579.svg_5">.</span></p>
+
+<p><span class="pagenum" id="Page_209">[Pg 209]</span></p>
+
+<p><a class="cite" id="p20" href="#p20" aria-label="Link to paragraph 20">¶</a>All integration between limits requires the difference between two
+values to be thus found. Also note that, in making the subtraction the
+added constant <img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_10"> has disappeared.</p>
+
+<p class="space-above2"><a class="cite" id="p21" href="#p21" aria-label="Link to paragraph 21">¶</a><i>Examples.</i></p>
+
+<p><a class="cite" id="p22" href="#p22" aria-label="Link to paragraph 22">¶</a>(1) To familiarize ourselves with the process, let us take a case
+of which we know the answer beforehand. Let us find the area of the
+triangle (<a href="pg33283-images.html#i_208" class="pginternal">Fig. 53</a>), which has base <img alt="x equals 12" data-tex="\({x=12}\)" src="images/1640.svg" style="vertical-align: -0.025ex; width: 6.574ex; height: 1.532ex;" id="img_images_1640.svg"> and height <span class="nowrap"><img alt="y equals 4" data-tex="\({y=4}\)" src="images/1641.svg" style="vertical-align: -0.464ex; width: 5.257ex; height: 1.995ex;" id="img_images_1641.svg">.</span> We know
+beforehand, from obvious mensuration, that the answer will come 24.</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_208">
+<img alt="A triangle with base 12 and height 4, filled with vertical strips — illustrating the integral of a linear function y = x/3 from 0 to 12. The area = ½ × 12 × 4 = 24, showing integration as triangular area accumulation." height="173" src="images/i_208.jpg" width="300" id="img_images_i_208.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p23" href="#p23" aria-label="Link to paragraph 23">¶</a>Fig. 53.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p24" href="#p24" aria-label="Link to paragraph 24">¶</a>Now, here we have as the "curve" a sloping line for which the equation
+is
+<span class="align-center"><img alt="y equals StartFraction x Over 3 EndFraction period" data-tex="\[ y=\frac{x}{3}. \]" src="images/1642.svg" style="vertical-align: -1.602ex; width: 7.044ex; height: 4.131ex;" id="img_images_1642.svg"></span></p>
+
+<p><a class="cite" id="p25" href="#p25" aria-label="Link to paragraph 25">¶</a>The area in question will be
+<span class="align-center"><img alt="integral Subscript x equals 0 Superscript x equals 12 Baseline y dot d x equals integral Subscript x equals 0 Superscript x equals 12 Baseline StartFraction x Over 3 EndFraction dot d x period" data-tex="\[ \int_{x=0}^{x=12} y \cdot d x=\int_{x=0}^{x=12} \frac{x}{3} \cdot d x. \]" src="images/1643.svg" style="vertical-align: -2.063ex; width: 28.724ex; height: 5.59ex;" id="img_images_1643.svg"></span></p>
+
+<p><a class="cite" id="p26" href="#p26" aria-label="Link to paragraph 26">¶</a>Integrating <img alt="StartFraction x Over 3 EndFraction d x" data-tex="\({\dfrac{x}{3} d x}\)" src="images/1644.svg" style="vertical-align: -1.602ex; width: 4.76ex; height: 4.131ex;" id="img_images_1644.svg"> (<a href="pg33283-images.html#Page_192" class="pginternal">p. 192</a>), and putting down the value of
+the general integral in square brackets with the limits marked above
+and below, we get<span class="pagenum" id="Page_210">[Pg 210]</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column area 2nd Column equals left bracket one third dot one half x squared right bracket Subscript x equals 0 Superscript x equals 12 Baseline plus upper C 2nd Row 1st Column Blank 2nd Column equals left bracket StartFraction x squared Over 6 EndFraction right bracket Subscript x equals 0 Superscript x equals 12 Baseline plus upper C 3rd Row 1st Column Blank 2nd Column equals left bracket StartFraction 12 squared Over 6 EndFraction right bracket minus left bracket StartFraction 0 squared Over 6 EndFraction right bracket 4th Row 1st Column Blank 2nd Column equals StartFraction 144 Over 6 EndFraction equals 24 period Ans period EndLayout" data-tex="\[ \begin{aligned} \text { area } &amp; =\left[\frac{1}{3} \cdot \frac{1}{2} x^{2}\right]_{x=0}^{x=12}+C \\ &amp; =\left[\frac{x^{2}}{6}\right]_{x=0}^{x=12}+C \\ &amp; =\left[\frac{12^{2}}{6}\right]-\left[\frac{0^{2}}{6}\right] \\ &amp; =\frac{144}{6}=24. \quad \textit { Ans. } \end{aligned} \]" src="images/1645.svg" style="vertical-align: -11.37ex; width: 27.663ex; height: 23.87ex;" id="img_images_1645.svg"></span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_209">
+<img alt="A linear function with shaded rectangular strips from x=3 to x=12, divided at x=6 and x=9 — showing a right Riemann sum approximation. Each rectangle's height is taken at the left endpoint, illustrating how the sum underestimates the triangular area beneath the line." height="156" src="images/i_209.jpg" width="300" id="img_images_i_209.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p27" href="#p27" aria-label="Link to paragraph 27">¶</a>Fig. 54.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p28" href="#p28" aria-label="Link to paragraph 28">¶</a>Let us satisfy ourselves about this rather surprising dodge of
+calculation, by testing it on a simple example. Get some squared paper,
+preferably some that is ruled in little squares of one-eighth inch or
+one-tenth inch each way. On this squared paper plot out the graph of
+the equation,
+<span class="align-center"><img alt="y equals StartFraction x Over 3 EndFraction period" data-tex="\[ y=\frac{x}{3}. \]" src="images/1642.svg" style="vertical-align: -1.602ex; width: 7.044ex; height: 4.131ex;" id="img_images_1642.svg_1"></span></p>
+
+<p><a class="cite" id="p29" href="#p29" aria-label="Link to paragraph 29">¶</a>The values to be plotted will be:</p>
+
+<table class="autotable">
+<tbody><tr>
+<td class="tdc bl bb bt2 br"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_219"></td>
+<td class="tdc bb bt2 br">0</td>
+<td class="tdc bb bt2 br">3</td>
+<td class="tdc bb bt2 br">6</td>
+<td class="tdc bb bt2 br">9</td>
+<td class="tdc bb bt2 br">12</td>
+</tr><tr>
+<td class="tdc bl bb br"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_183"></td>
+<td class="tdc bb br">0</td>
+<td class="tdc bb br">1</td>
+<td class="tdc bb br">2</td>
+<td class="tdc bb br">3</td>
+<td class="tdc bb br">4</td>
+</tr>
+ </tbody>
+</table> 
+
+<p><span class="pagenum" id="Page_211">[Pg 211]</span></p>
+
+<p><a class="cite" id="p30" href="#p30" aria-label="Link to paragraph 30">¶</a>The plot is given in <a href="pg33283-images.html#i_209" class="pginternal">Fig. 54</a>.</p>
+
+<p><a class="cite" id="p31" href="#p31" aria-label="Link to paragraph 31">¶</a>Now reckon out the area beneath the curve <i>by counting the little
+squares</i> below the line, from <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_16"> as far as <img alt="x equals 12" data-tex="\({x=12}\)" src="images/1640.svg" style="vertical-align: -0.025ex; width: 6.574ex; height: 1.532ex;" id="img_images_1640.svg_1"> on the
+right. There are 18 whole squares and four triangles, each of which has
+an area equal to <img alt="1 and one half" data-tex="\({1 \dfrac{1}{2}}\)" src="images/1646.svg" style="vertical-align: -1.552ex; width: 3.258ex; height: 4.588ex;" id="img_images_1646.svg"> squares; or, in total, 24 squares.
+Hence 24 is the numerical value of the integral of <img alt="StartFraction x Over 3 EndFraction d x" data-tex="\({\dfrac{x}{3} d x}\)" src="images/1644.svg" style="vertical-align: -1.602ex; width: 4.76ex; height: 4.131ex;" id="img_images_1644.svg_1">
+between the lower limit of <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_17"> and the higher limit of <span class="nowrap"><img alt="x equals 12" data-tex="\({x=12}\)" src="images/1640.svg" style="vertical-align: -0.025ex; width: 6.574ex; height: 1.532ex;" id="img_images_1640.svg_2">.</span></p>
+
+<p><a class="cite" id="p32" href="#p32" aria-label="Link to paragraph 32">¶</a>As a further exercise, show that the value of the same integral between
+the limits of <img alt="x equals 3" data-tex="\({x=3}\)" src="images/683.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_683.svg_3"> and <img alt="x equals 15" data-tex="\({x=15}\)" src="images/1431.svg" style="vertical-align: -0.05ex; width: 6.574ex; height: 1.557ex;" id="img_images_1431.svg_3"> is 36.</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_210a">
+<img alt="A hyperbola-like decaying curve with vertical strips showing the integral from 0 to x, starting at height b/a on the y-axis. The curve extends left of O (dashed), illustrating the area under a function like y = b/(a+x) — suggesting a logarithmic integral accumulating as x grows." height="238" src="images/i_210a.jpg" width="300" id="img_images_i_210a.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p33" href="#p33" aria-label="Link to paragraph 33">¶</a>Fig. 55.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p34" href="#p34" aria-label="Link to paragraph 34">¶</a>(2) Find the area, between limits <img alt="x equals x 1" data-tex="\({x=x_{1}}\)" src="images/1627.svg" style="vertical-align: -0.339ex; width: 6.593ex; height: 1.339ex;" id="img_images_1627.svg_1"> and <span class="nowrap"><img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_18">,</span>
+of the curve <span class="nowrap"><img alt="y equals StartFraction b Over x plus a EndFraction" data-tex="\({y=\dfrac{b}{x+a}}\)" src="images/1647.svg" style="vertical-align: -1.74ex; width: 10.378ex; height: 4.839ex;" id="img_images_1647.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Area 2nd Column equals integral Subscript x equals 0 Superscript x equals x 1 Baseline y dot d x equals integral Subscript x equals 0 Superscript x equals x 1 Baseline StartFraction b Over x plus a EndFraction d x 2nd Row 1st Column Blank 2nd Column equals b left bracket log Subscript epsilon Baseline left parenthesis x plus a right parenthesis right bracket Subscript 0 Superscript x 1 Baseline plus upper C 3rd Row 1st Column Blank 2nd Column equals b left bracket log Subscript epsilon Baseline left parenthesis x 1 plus a right parenthesis minus log Subscript epsilon Baseline left parenthesis 0 plus a right parenthesis right bracket 4th Row 1st Column Blank 2nd Column equals b log Subscript epsilon Baseline StartFraction x 1 plus a Over a EndFraction period Ans period EndLayout" data-tex="\[ \begin{aligned} \text { Area } &amp; =\int_{x=0}^{x=x_{1}} y \cdot d x=\int_{x=0}^{x=x_{1}} \frac{b}{x+a} d x \\ &amp; =b\left[\log_{\epsilon}(x+a)\right]_{0}^{x_{1}}+C \\ &amp; =b\left[\log_{\epsilon}\left(x_{1}+a\right)-\log_{\epsilon}(0+a)\right]\\ &amp; =b \log_{\epsilon} \frac{x_{1}+a}{a}. \quad \textit { Ans. } \end{aligned} \]" src="images/1648.svg" style="vertical-align: -7.646ex; width: 39.69ex; height: 16.423ex;" id="img_images_1648.svg"></span></p>
+
+<p><span class="pagenum" id="Page_212">[Pg 212]</span></p>
+
+<p><a class="cite" id="p35" href="#p35" aria-label="Link to paragraph 35">¶</a><i>N.B.</i>—Notice that in dealing with definite integrals the
+constant <img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_11"> always disappears by subtraction.</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_210b">
+<img alt="Two concentric circles with radii r₁ (inner) and r₂ (outer), illustrating an annulus. The shaded ring area = π(r₂² − r₁²) — a classic integration application showing area as the difference between two circles." height="298" src="images/i_210b.jpg" width="300" id="img_images_i_210b.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p36" href="#p36" aria-label="Link to paragraph 36">¶</a>Fig. 56.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p37" href="#p37" aria-label="Link to paragraph 37">¶</a>Let it be noted that this process of subtracting one part from a
+larger to find the difference is really a common practice. How do
+you find the area of a plane ring (<a href="pg33283-images.html#i_210b" class="pginternal">Fig. 56</a>), the outer radius of
+which is <img alt="r 2" data-tex="\({r_{2}}\)" src="images/1649.svg" style="vertical-align: -0.339ex; width: 2.008ex; height: 1.339ex;" id="img_images_1649.svg"> and the inner radius is <span class="nowrap"><img alt="r 1" data-tex="\({r_{1}}\)" src="images/1650.svg" style="vertical-align: -0.339ex; width: 2.008ex; height: 1.339ex;" id="img_images_1650.svg">?</span> You know from
+mensuration that the area of the outer circle is <span class="nowrap"><img alt="pi r 2 squared" data-tex="\({\pi r_{2}^{2}}\)" src="images/1651.svg" style="vertical-align: -0.651ex; width: 3.298ex; height: 2.538ex;" id="img_images_1651.svg">;</span>
+then you find the area of the inner circle, <span class="nowrap"><img alt="pi r 1 squared" data-tex="\({\pi r_{1}^{2}}\)" src="images/1652.svg" style="vertical-align: -0.651ex; width: 3.298ex; height: 2.538ex;" id="img_images_1652.svg">;</span> then
+you subtract the latter from the former, and find area of ring
+<span class="nowrap"><img alt="equals pi left parenthesis r 2 squared minus r 1 squared right parenthesis" data-tex="\({=\pi\left(r_{2}^{2}-r_{1}^{2}\right)}\)" src="images/1653.svg" style="vertical-align: -0.672ex; width: 12.747ex; height: 2.559ex;" id="img_images_1653.svg">;</span> which may be written
+<span class="align-center"><img alt="pi left parenthesis r 2 plus r 1 right parenthesis left parenthesis r 2 minus r 1 right parenthesis" data-tex="\[ \pi\left(r_{2}+r_{1}\right)\left(r_{2}-r_{1}\right) \]" src="images/1654.svg" style="vertical-align: -0.561ex; width: 19.128ex; height: 2.253ex;" id="img_images_1654.svg"></span>
+<img alt="equals" data-tex="\({=}\)" src="images/1655.svg" style="vertical-align: 0.301ex; width: 1.76ex; height: 0.529ex;" id="img_images_1655.svg"> mean circumference of ring × width of ring.</p>
+
+<p><a class="cite" id="p38" href="#p38" aria-label="Link to paragraph 38">¶</a>(3) Here's another case - that of the <i>die-away curve</i> (<a href="pg33283-images.html#Page_153" class="pginternal">p. 153</a>).
+Find the area between <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_19"> and <span class="nowrap"><img alt="x equals a" data-tex="\({x=a}\)" src="images/765.svg" style="vertical-align: -0.025ex; width: 5.508ex; height: 1.025ex;" id="img_images_765.svg_1">,</span> of the curve (<a href="pg33283-images.html#i_212a" class="pginternal">Fig. 57</a>) whose
+equation is
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column y 2nd Column equals b epsilon Superscript negative x Baseline period 2nd Row 1st Column Area 2nd Column equals b integral Subscript x equals 0 Superscript x equals a Baseline epsilon Superscript negative x Baseline dot d x period EndLayout" data-tex="\[ \begin{aligned} y &amp; =b \epsilon^{-x}. \\ \text { Area } &amp; =b \int_{x=0}^{x=a} \epsilon^{-x} \cdot d x. \end{aligned} \]" src="images/1656.svg" style="vertical-align: -3.606ex; width: 24.568ex; height: 8.343ex;" id="img_images_1656.svg"></span></p>
+
+<p><span class="pagenum" id="Page_213">[Pg 213]</span></p>
+
+<p><a class="cite" id="p39" href="#p39" aria-label="Link to paragraph 39">¶</a>The integration (<a href="pg33283-images.html#Page_198" class="pginternal">p. 198</a>) gives
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column equals b left bracket minus epsilon Superscript negative x Baseline right bracket Subscript 0 Superscript a Baseline 2nd Row 1st Column Blank 2nd Column equals b left bracket minus epsilon Superscript negative a Baseline minus left parenthesis minus epsilon Superscript negative 0 Baseline right parenthesis right bracket 3rd Row 1st Column Blank 2nd Column equals b left parenthesis 1 minus epsilon Superscript negative a Baseline right parenthesis period EndLayout" data-tex="\[ \begin{aligned} &amp; =b\left[-\epsilon^{-x}\right]_{0}^{a} \\ &amp; =b\left[-\epsilon^{-a}-\left(-\epsilon^{-0}\right)\right] \\ &amp; =b\left(1-\epsilon^{-a}\right). \end{aligned} \]" src="images/1657.svg" style="vertical-align: -4.154ex; width: 20.958ex; height: 9.439ex;" id="img_images_1657.svg"></span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_212a">
+<img alt="A decaying curve starting at b, with vertical strips showing the definite integral from 0 to a. The shaded area represents ∫₀ᵃ y dx — illustrating finite area under an exponential-like decay curve, despite the curve continuing beyond x = a." height="214" src="images/i_212a.jpg" width="300" id="img_images_i_212a.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p40" href="#p40" aria-label="Link to paragraph 40">¶</a>Fig. 57.</p></figcaption>
+</figure>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_212b">
+<img alt="A p-V diagram with a hyperbolic curve (Boyle's Law: pV = constant). Vertical strips show work done = ∫p dv from v₁ to v₂, with pressure dropping from p₁ to p₂ — the shaded area represents thermodynamic work during isothermal expansion." height="245" src="images/i_212b.jpg" width="300" id="img_images_i_212b.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p41" href="#p41" aria-label="Link to paragraph 41">¶</a>Fig. 58.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p42" href="#p42" aria-label="Link to paragraph 42">¶</a>(4) Another example is afforded by the adiabatic curve of a perfect
+gas, the equation to which is <span class="nowrap"><img alt="p v Superscript n Baseline equals c" data-tex="\({p v^{n}=c}\)" src="images/1658.svg" style="vertical-align: -0.439ex; width: 7.38ex; height: 1.967ex;" id="img_images_1658.svg">,</span> where <img alt="p" data-tex="\({p}\)" src="images/530.svg" style="vertical-align: -0.439ex; width: 1.138ex; height: 1.439ex;" id="img_images_530.svg_7"> stands for
+pressure, <img alt="v" data-tex="\({v}\)" src="images/264.svg" style="vertical-align: -0.025ex; width: 1.097ex; height: 1.025ex;" id="img_images_264.svg_18"> for volume, and <img alt="n" data-tex="\({n}\)" src="images/138.svg" style="vertical-align: -0.025ex; width: 1.357ex; height: 1.025ex;" id="img_images_138.svg_26"> is of the value 1.42 (<a href="pg33283-images.html#i_212b" class="pginternal">Fig. 58</a>).</p>
+
+<p><a class="cite" id="p43" href="#p43" aria-label="Link to paragraph 43">¶</a>Find the area under the curve (which is proportional to the work done
+in suddenly compressing the gas) from volume <img alt="v 2" data-tex="\({v_{2}}\)" src="images/1659.svg" style="vertical-align: -0.339ex; width: 2.085ex; height: 1.339ex;" id="img_images_1659.svg"> to volume
+<span class="nowrap"><img alt="v 1" data-tex="\({v_{1}}\)" src="images/1660.svg" style="vertical-align: -0.339ex; width: 2.085ex; height: 1.339ex;" id="img_images_1660.svg">.</span></p>
+
+<p><a class="cite" id="p44" href="#p44" aria-label="Link to paragraph 44">¶</a>Here we have
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column a r e a 2nd Column equals integral Subscript v equals v 1 Superscript v equals v 2 Baseline c v Superscript negative n Baseline dot d v 2nd Row 1st Column Blank 2nd Column equals c left bracket StartFraction 1 Over 1 minus n EndFraction v Superscript 1 minus n Baseline right bracket Subscript v 1 Superscript v 2 Baseline 3rd Row 1st Column Blank 2nd Column equals c StartFraction 1 Over 1 minus n EndFraction left parenthesis v 2 Superscript 1 minus n Baseline minus v 1 Superscript 1 minus n Baseline right parenthesis 4th Row 1st Column Blank 2nd Column equals StartFraction negative c Over 0.42 EndFraction left parenthesis StartFraction 1 Over v 2 Superscript 0.42 Baseline EndFraction minus StartFraction 1 Over v 1 Superscript 0.42 Baseline EndFraction right parenthesis period EndLayout" data-tex="\[ \begin{aligned} \operatorname{area} &amp; =\int_{v=v_{1}}^{v=v_{2}} c v^{-n} \cdot d v \\ &amp; =c\left[\frac{1}{1-n} v^{1-n}\right]_{v_{1}}^{v_{2}} \\ &amp; =c \frac{1}{1-n}\left(v_{2}^{1-n}-v_{1}^{1-n}\right) \\ &amp; =\frac{-c}{0.42}\left(\frac{1}{v_{2}^{0.42}}-\frac{1}{v_{1}^{0.42}}\right). \end{aligned} \]" src="images/1661.svg" style="vertical-align: -11.569ex; width: 30.17ex; height: 24.269ex;" id="img_images_1661.svg"></span></p>
+
+<p><span class="pagenum" id="Page_214">[Pg 214]</span></p>
+
+<p><a class="cite" id="p45" href="#p45" aria-label="Link to paragraph 45">¶</a><i>An Exercise.</i></p>
+
+<p><a class="cite" id="p46" href="#p46" aria-label="Link to paragraph 46">¶</a>Prove the ordinary mensuration formula, that the area <img alt="upper A" data-tex="\({A}\)" src="images/52.svg" style="vertical-align: 0; width: 1.697ex; height: 1.62ex;" id="img_images_52.svg_14"> of a circle
+whose radius is <span class="nowrap"><img alt="upper R" data-tex="\({R}\)" src="images/373.svg" style="vertical-align: -0.05ex; width: 1.717ex; height: 1.595ex;" id="img_images_373.svg_3">,</span> is equal to <span class="nowrap"><img alt="pi upper R squared" data-tex="\({\pi R^{2}}\)" src="images/1662.svg" style="vertical-align: -0.05ex; width: 3.994ex; height: 1.937ex;" id="img_images_1662.svg">.</span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_212c">
+<img alt="A circle of radius R with a thin ring of width dr at radius r (dashed). Illustrates integrating circular area as concentric rings: dA = 2πr·dr, so ∫₀ᴿ 2πr dr = πR² — building up area element by element radially." height="260" src="images/i_212c.jpg" width="300" id="img_images_i_212c.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p47" href="#p47" aria-label="Link to paragraph 47">¶</a>Fig. 59.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p48" href="#p48" aria-label="Link to paragraph 48">¶</a>Consider an elementary zone or annulus of the surface (<a href="pg33283-images.html#i_212c" class="pginternal">Fig. 59</a>), of
+breadth <span class="nowrap"><img alt="d r" data-tex="\({d r}\)" src="images/1663.svg" style="vertical-align: -0.025ex; width: 2.197ex; height: 1.595ex;" id="img_images_1663.svg">,</span> situated at a distance <img alt="r" data-tex="\({r}\)" src="images/207.svg" style="vertical-align: -0.025ex; width: 1.02ex; height: 1.025ex;" id="img_images_207.svg_12"> from the centre. We may
+consider the entire surface as consisting of such narrow zones, and the
+whole area <img alt="upper A" data-tex="\({A}\)" src="images/52.svg" style="vertical-align: 0; width: 1.697ex; height: 1.62ex;" id="img_images_52.svg_15"> will simply be the integral of all such elementary
+zones from centre to margin, that is, integrated from <img alt="r equals 0" data-tex="\({r=0}\)" src="images/1664.svg" style="vertical-align: -0.05ex; width: 5.169ex; height: 1.557ex;" id="img_images_1664.svg"> to
+<span class="nowrap"><img alt="r equals upper R" data-tex="\({r=R}\)" src="images/1665.svg" style="vertical-align: -0.05ex; width: 5.755ex; height: 1.595ex;" id="img_images_1665.svg">.</span></p>
+
+<p><a class="cite" id="p49" href="#p49" aria-label="Link to paragraph 49">¶</a>We have therefore to find an expression for the elementary area <img alt="d upper A" data-tex="\({d A}\)" src="images/1666.svg" style="vertical-align: -0.025ex; width: 2.873ex; height: 1.645ex;" id="img_images_1666.svg">
+of the narrow zone. Think of it as a strip of breadth <span class="nowrap"><img alt="d r" data-tex="\({d r}\)" src="images/1663.svg" style="vertical-align: -0.025ex; width: 2.197ex; height: 1.595ex;" id="img_images_1663.svg_1">,</span> and of a
+length that is the periphery of the circle of radius <span class="nowrap"><img alt="r" data-tex="\({r}\)" src="images/207.svg" style="vertical-align: -0.025ex; width: 1.02ex; height: 1.025ex;" id="img_images_207.svg_13">,</span> that is, a
+length of <span class="nowrap"><img alt="2 pi r" data-tex="\({2 \pi r}\)" src="images/1667.svg" style="vertical-align: -0.025ex; width: 3.441ex; height: 1.532ex;" id="img_images_1667.svg">.</span> Then we have, as the area of the narrow zone,
+<span class="align-center"><img alt="d upper A equals 2 pi r d r period" data-tex="\[ d A=2 \pi r d r. \]" src="images/1668.svg" style="vertical-align: -0.025ex; width: 12.157ex; height: 1.645ex;" id="img_images_1668.svg"></span></p>
+
+<p><a class="cite" id="p50" href="#p50" aria-label="Link to paragraph 50">¶</a>Hence the area of the whole circle will be:
+<span class="align-center"><img alt="upper A equals integral d upper A equals integral Subscript r equals 0 Superscript r equals upper R Baseline 2 pi r dot d r equals 2 pi integral Subscript r equals 0 Superscript r equals upper R Baseline r dot d r period" data-tex="\[ A=\int d A=\int_{r=0}^{r=R} 2 \pi r \cdot d r=2 \pi \int_{r=0}^{r=R} r \cdot d r. \]" src="images/1669.svg" style="vertical-align: -2.063ex; width: 44.121ex; height: 5.617ex;" id="img_images_1669.svg"></span></p>
+
+<p><span class="pagenum" id="Page_215">[Pg 215]</span></p>
+
+<p><a class="cite" id="p51" href="#p51" aria-label="Link to paragraph 51">¶</a>Now, the general integral of <img alt="r dot d r" data-tex="\({r \cdot d r}\)" src="images/1670.svg" style="vertical-align: -0.025ex; width: 4.852ex; height: 1.595ex;" id="img_images_1670.svg"> is <span class="nowrap"><img alt="one half r squared" data-tex="\({\dfrac{1}{2} r^{2}}\)" src="images/1671.svg" style="vertical-align: -1.552ex; width: 4.135ex; height: 4.588ex;" id="img_images_1671.svg">.</span>
+Therefore,
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column upper A equals 2 pi left bracket one half r squared right bracket Subscript r equals 0 Superscript r equals upper R Baseline semicolon 2nd Row 1st Column or 2nd Column upper A equals 2 pi left bracket one half upper R squared minus one half left parenthesis 0 right parenthesis squared right bracket semicolon 3rd Row 1st Column whence 2nd Column upper A equals pi upper R squared period EndLayout" data-tex="\[ \begin{aligned} &amp; A=2 \pi\left[\frac{1}{2} r^{2}\right]_{r=0}^{r=R}; \\ \text{or}\quad &amp; A=2 \pi\left[\frac{1}{2} R^{2}-\frac{1}{2}(0)^{2}\right];\\ \text{whence}\quad &amp; A=\pi R^{2}. \end{aligned} \]" src="images/1672.svg" style="vertical-align: -6.537ex; width: 33.804ex; height: 14.206ex;" id="img_images_1672.svg"></span></p>
+
+<p><a class="cite" id="p52" href="#p52" aria-label="Link to paragraph 52">¶</a><i>Another Exercise.</i></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_214">
+<img alt="A bell-shaped curve over interval 1 (O to N), with peak M and marked height 1/4 at center. Vertical strips show the definite integral — likely y = x(1−x), where the area = ∫₀¹ x(1−x)dx = 1/6, illustrating integration of a simple parabolic arch." height="118" src="images/i_214.jpg" width="300" id="img_images_i_214.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p53" href="#p53" aria-label="Link to paragraph 53">¶</a>Fig. 60.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p54" href="#p54" aria-label="Link to paragraph 54">¶</a>Let us find the mean ordinate of the positive part of the curve
+<span class="nowrap"><img alt="y equals x minus x squared" data-tex="\({y=x-x^{2}}\)" src="images/1673.svg" style="vertical-align: -0.464ex; width: 10.467ex; height: 2.351ex;" id="img_images_1673.svg">,</span> which is shown in <a href="pg33283-images.html#i_214" class="pginternal">Fig. 60</a>. To find the mean ordinate,
+we shall have to find the area of the piece <span class="nowrap"><img alt="upper O upper M upper N" data-tex="\({O M N}\)" src="images/1674.svg" style="vertical-align: -0.05ex; width: 6.081ex; height: 1.645ex;" id="img_images_1674.svg">,</span> and then divide
+it by the length of the base <span class="nowrap"><img alt="upper O upper N" data-tex="\({O N}\)" src="images/1622.svg" style="vertical-align: -0.05ex; width: 3.719ex; height: 1.645ex;" id="img_images_1622.svg_1">.</span> But before we can find the area
+we must ascertain the length of the base, so as to know up to what
+limit we are to integrate. At <img alt="upper N" data-tex="\({N}\)" src="images/832.svg" style="vertical-align: 0; width: 1.993ex; height: 1.545ex;" id="img_images_832.svg_5"> the ordinate <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_184"> has zero value;
+therefore, we must look at the equation and see what value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_220">
+will make <span class="nowrap"><img alt="y equals 0" data-tex="\({y=0}\)" src="images/685.svg" style="vertical-align: -0.464ex; width: 5.257ex; height: 1.971ex;" id="img_images_685.svg_2">.</span> Now, clearly, if <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_221"> is <img alt="0 comma y" data-tex="\({0, y}\)" src="images/1675.svg" style="vertical-align: -0.464ex; width: 3.246ex; height: 1.971ex;" id="img_images_1675.svg"> will also be 0,
+the curve passing through the origin <span class="nowrap"><img alt="upper O" data-tex="\({O}\)" src="images/448.svg" style="vertical-align: -0.05ex; width: 1.726ex; height: 1.645ex;" id="img_images_448.svg_11">;</span> but also, if <span class="nowrap"><img alt="x equals 1 comma y equals 0" data-tex="\({x=1, y=0}\)" src="images/1676.svg" style="vertical-align: -0.464ex; width: 11.705ex; height: 1.971ex;" id="img_images_1676.svg">;</span>
+so that <img alt="x equals 1" data-tex="\({x=1}\)" src="images/684.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.532ex;" id="img_images_684.svg_8"> gives us the position of the point <span class="nowrap"><img alt="upper N" data-tex="\({N}\)" src="images/832.svg" style="vertical-align: 0; width: 1.993ex; height: 1.545ex;" id="img_images_832.svg_6">.</span></p>
+
+<p><span class="pagenum" id="Page_216">[Pg 216]</span></p>
+
+<p><a class="cite" id="p55" href="#p55" aria-label="Link to paragraph 55">¶</a>Then the area wanted is
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column equals integral Subscript x equals 0 Superscript x equals 1 Baseline left parenthesis x minus x squared right parenthesis d x 2nd Row 1st Column Blank 2nd Column equals left bracket one half x squared minus one third x cubed right bracket Subscript 0 Superscript 1 Baseline 3rd Row 1st Column Blank 2nd Column equals left bracket one half minus one third right bracket minus left bracket 0 minus 0 right bracket 4th Row 1st Column Blank 2nd Column equals one sixth period EndLayout" data-tex="\[ \begin{aligned} &amp; =\int_{x=0}^{x=1}\left(x-x^{2}\right) d x \\ &amp; =\left[\frac{1}{2} x^{2}-\frac{1}{3} x^{3}\right]_{0}^{1} \\ &amp; =\left[\frac{1}{2}-\frac{1}{3}\right]-[0-0] \\ &amp; =\frac{1}{6}. \end{aligned} \]" src="images/1677.svg" style="vertical-align: -10.694ex; width: 21.346ex; height: 22.52ex;" id="img_images_1677.svg"></span></p>
+
+<p><a class="cite" id="p56" href="#p56" aria-label="Link to paragraph 56">¶</a>But the base length is 1.</p>
+
+<p><a class="cite" id="p57" href="#p57" aria-label="Link to paragraph 57">¶</a>Therefore, the average ordinate of the curve <span class="nowrap"><img alt="equals one sixth" data-tex="\({=\tfrac{1}{6}}\)" src="images/1678.svg" style="vertical-align: -0.816ex; width: 4.184ex; height: 2.773ex;" id="img_images_1678.svg">.</span></p>
+
+<p><a class="cite" id="p58" href="#p58" aria-label="Link to paragraph 58">¶</a>[<i>N.B.</i>—It will be a pretty and simple exercise in maxima and
+minima to find by differentiation what is the height of the maximum
+ordinate. It must be greater than the average.]</p>
+
+<p><a class="cite" id="p59" href="#p59" aria-label="Link to paragraph 59">¶</a>The mean ordinate of any curve, over a range from <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_20"> to
+<span class="nowrap"><img alt="x equals x 1" data-tex="\({x=x_{1}}\)" src="images/1627.svg" style="vertical-align: -0.339ex; width: 6.593ex; height: 1.339ex;" id="img_images_1627.svg_2">,</span> is given by the expression,
+<span class="align-center"><img alt="mean y equals StartFraction 1 Over x 1 EndFraction integral Subscript x equals 0 Superscript x equals x 1 Baseline y dot d x period" data-tex="\[ \text { mean } y=\frac{1}{x_{1}} \int_{x=0}^{x=x_{1}} y \cdot d x \text {. } \]" src="images/1679.svg" style="vertical-align: -2.063ex; width: 27.903ex; height: 5.232ex;" id="img_images_1679.svg"></span></p>
+
+<p><a class="cite" id="p60" href="#p60" aria-label="Link to paragraph 60">¶</a>One can also find in the same way the surface area of a solid of
+revolution.</p>
+
+<p><a class="cite" id="p61" href="#p61" aria-label="Link to paragraph 61">¶</a><i>Example.</i></p>
+
+<p><a class="cite" id="p62" href="#p62" aria-label="Link to paragraph 62">¶</a>The curve <img alt="y equals x squared minus 5" data-tex="\({y=x^{2}-5}\)" src="images/1680.svg" style="vertical-align: -0.464ex; width: 10.304ex; height: 2.351ex;" id="img_images_1680.svg"> is revolving about the axis of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_222">.</span> Find the
+area of the surface generated by the curve between <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_21"> and <span class="nowrap"><img alt="x equals 6" data-tex="\({x=6}\)" src="images/1681.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_1681.svg">.</span></p>
+
+<p><a class="cite" id="p63" href="#p63" aria-label="Link to paragraph 63">¶</a>A point on the curve, the ordinate of which is <span class="nowrap"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_185">,</span> describes a
+circumference of length <span class="nowrap"><img alt="2 pi y" data-tex="\({2 \pi y}\)" src="images/1682.svg" style="vertical-align: -0.464ex; width: 3.529ex; height: 1.971ex;" id="img_images_1682.svg">,</span> and a narrow belt of the surface,
+of width <span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_45">,</span> corresponding to this point, has for area <span class="nowrap"><img alt="2 pi y d x" data-tex="\({2 \pi y dx}\)" src="images/1683.svg" style="vertical-align: -0.464ex; width: 6ex; height: 2.034ex;" id="img_images_1683.svg">.</span>
+The total area is
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column 2 pi integral Subscript x equals 0 Superscript x equals 6 Baseline y d x 2nd Column equals 2 pi integral Subscript x equals 0 Superscript x equals 6 Baseline left parenthesis x squared minus 5 right parenthesis d x equals 2 pi left bracket StartFraction x cubed Over 3 EndFraction minus 5 x right bracket Subscript 0 Superscript 6 Baseline 2nd Row 1st Column Blank 2nd Column equals 6.28 times 42 equals 263.76 period EndLayout" data-tex="\[ \begin{aligned} 2 \pi \int_{x=0}^{x=6} y d x &amp; =2 \pi \int_{x=0}^{x=6}\left(x^{2}-5\right) d x=2 \pi\left[\frac{x^{3}}{3}-5 x\right]_{0}^{6} \\ &amp; =6.28 \times 42=263.76. \end{aligned} \]" src="images/1684.svg" style="vertical-align: -3.969ex; width: 52.444ex; height: 9.07ex;" id="img_images_1684.svg"></span></p>
+
+<p><span class="pagenum" id="Page_217">[Pg 217]</span></p></article>
+<nav aria-label="Reading order"><a href="XVII-18.html">Previous · XVII · 18</a> <a href="polar.html">Next · Areas in polar coordinates</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/areas">Integration · Finding areas by integration</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Summation and limiting totals · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#accumulation">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XVII</small>
+<h1>Summation and limiting totals</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XVII">Full chapter</a></div>
+
+<article><div class="chapter">
+<p><span class="pagenum" id="Page_180">[Pg 180]</span></p>
+<h2 class="nobreak" id="CHAPTER_XVII">CHAPTER XVII.<br>
+<span class="allsmcap">INTEGRATION.</span></h2>
+</div>
+
+<p class="nind"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+THE great secret has already been revealed that this
+mysterious symbol <span class="nowrap"><img alt="integral" data-tex="\({\int}\)" src="images/6.svg" style="vertical-align: -0.691ex; width: 1.505ex; height: 2.514ex;" id="img_images_6.svg_1">,</span> which is after all only a long <span class="nowrap"><img alt="upper S" data-tex="\({S}\)" src="images/7.svg" style="vertical-align: -0.05ex; width: 1.459ex; height: 1.645ex;" id="img_images_7.svg_1">,</span>
+merely means "the sum of," or "the sum of all such quantities
+as." It therefore resembles that other symbol <img alt="sigma summation" data-tex="\({\sum}\)" src="images/1454.svg" style="vertical-align: -0.566ex; width: 2.389ex; height: 2.262ex;" id="img_images_1454.svg"> (the Greek
+<i>Sigma</i>), which is also a sign of summation. There is this
+difference, however, in the practice of mathematical men as to the use
+of these signs, that while <img alt="sigma summation" data-tex="\({\sum}\)" src="images/1454.svg" style="vertical-align: -0.566ex; width: 2.389ex; height: 2.262ex;" id="img_images_1454.svg_1"> is generally used to indicate the
+sum of a number of finite quantities, the integral sign <img alt="integral" data-tex="\({\int}\)" src="images/6.svg" style="vertical-align: -0.691ex; width: 1.505ex; height: 2.514ex;" id="img_images_6.svg_2"> is
+generally used to indicate the summing up of a vast number of small
+quantities of indefinitely minute magnitude, mere elements in fact,
+that go to make up the total required. Thus <span class="nowrap"><img alt="integral d y equals y" data-tex="\({\int d y=y}\)" src="images/1455.svg" style="vertical-align: -0.691ex; width: 8.292ex; height: 2.514ex;" id="img_images_1455.svg">,</span> and <span class="nowrap"><img alt="integral d x equals x" data-tex="\({\int d x=x}\)" src="images/1456.svg" style="vertical-align: -0.691ex; width: 8.663ex; height: 2.514ex;" id="img_images_1456.svg">.</span></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Any one can understand how the whole of anything can be conceived of
+as made up of a lot of little bits; and the smaller the bits the more
+of them there will be. Thus, a line one inch long may be conceived as
+made up of 10 pieces, each <img alt="one tenth" data-tex="\({\tfrac{1}{10}}\)" src="images/1457.svg" style="vertical-align: -0.816ex; width: 2.595ex; height: 2.773ex;" id="img_images_1457.svg"> of an inch long; or of
+100 parts, each part being <img alt="StartFraction 1 Over 100 EndFraction" data-tex="\({\tfrac{1}{100}}\)" src="images/1458.svg" style="vertical-align: -0.816ex; width: 3.395ex; height: 2.773ex;" id="img_images_1458.svg"> of an inch long; or of
+<img alt="1 comma 000 comma 000" data-tex="\({1,000,000}\)" src="images/1459.svg" style="vertical-align: -0.437ex; width: 9.931ex; height: 1.943ex;" id="img_images_1459.svg"> parts, each of which is <img alt="StartFraction 1 Over 1 comma 000 comma 000 EndFraction" data-tex="\({\tfrac{1}{1,000,000}}\)" src="images/1460.svg" style="vertical-align: -1.089ex; width: 7.484ex; height: 3.046ex;" id="img_images_1460.svg"> of an
+inch long; or, pushing the thought to the limits of conceivability, it
+may be regarded as made up of an infinite number of elements each of
+which is infinitesimally small.</p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Yes, you will say, but what is the use of thinking of anything that
+<span class="pagenum" id="Page_181">[Pg 181]</span>
+way? Why not think of it straight off, as a whole? The simple reason
+is that there are a vast number of cases in which one cannot calculate
+the bigness of the thing as a whole without reckoning up the sum of a
+lot of small parts. The process of "<i>integrating</i>" is to enable
+us to calculate totals that otherwise we should be unable to estimate
+directly.</p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>Let us first take one or two simple cases to familiarize ourselves with
+this notion of summing up a lot of separate parts.</p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Consider the series:
+<span class="align-center"><img alt="1 plus one half plus one fourth plus one eighth plus one sixteenth plus one thirty second plus one sixty fourth plus etc period" data-tex="\[ 1+\frac{1}{2}+\frac{1}{4}+\frac{1}{8}+\frac{1}{16}+\frac{1}{32}+\frac{1}{64}+\text { etc. } \]" src="images/1461.svg" style="vertical-align: -1.602ex; width: 41.665ex; height: 4.638ex;" id="img_images_1461.svg"></span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Here each member of the series is formed by taking it half the value
+of the preceding. What is the value of the total if we could go on to
+an infinite number of terms? Every schoolboy knows that the answer
+is 2. Think of it, if you like, as a line.</p> 
+
+<figure class="figcenter width500" style="width: 300px;" id="i_180">
+<img alt="A number line divided into segments 1, 1/2, 1/4, 1/8… — each half the previous. Illustrates a geometric series with ratio ½, visually showing how the segments sum to 2, as 1 + ½ + ¼ + ⅛ + … = 2." height="41" src="images/i_180.jpg" width="300" id="img_images_i_180.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Fig. 46.</p></figcaption>
+</figure>
+
+<p class="nind"><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>Begin with one inch; add a half inch, add a quarter;
+add an eighth; and so on. If at any point of the operation we stop,
+there will still be a piece wanting to make up the whole 2 inches;
+and the piece wanting will always be the same size as the last piece
+added. Thus, if after having put together <span class="nowrap"><img alt="1 comma one half" data-tex="\({1, \tfrac{1}{2}}\)" src="images/1462.svg" style="vertical-align: -0.781ex; width: 3.933ex; height: 2.737ex;" id="img_images_1462.svg">,</span> and
+<span class="nowrap"><img alt="one fourth" data-tex="\({\tfrac{1}{4}}\)" src="images/1463.svg" style="vertical-align: -0.781ex; width: 1.795ex; height: 2.737ex;" id="img_images_1463.svg">,</span> we stop, there will be <img alt="one fourth" data-tex="\({\tfrac{1}{4}}\)" src="images/1463.svg" style="vertical-align: -0.781ex; width: 1.795ex; height: 2.737ex;" id="img_images_1463.svg_1"> wanting. If
+we go on till we have added <span class="nowrap"><img alt="one sixty fourth" data-tex="\({\tfrac{1}{64}}\)" src="images/1464.svg" style="vertical-align: -0.816ex; width: 2.595ex; height: 2.773ex;" id="img_images_1464.svg">,</span> there will still be
+<img alt="one sixty fourth" data-tex="\({\tfrac{1}{64}}\)" src="images/1464.svg" style="vertical-align: -0.816ex; width: 2.595ex; height: 2.773ex;" id="img_images_1464.svg_1"> wanting. The remainder needed will always be equal to
+the last term added. By an infinite number of operations only should we
+reach the actual 2 inches. Practically we should reach it when we got
+to pieces so small that they <span class="pagenum" id="Page_182">[Pg
+182]</span> could not be drawn-that would be after about 10 terms,
+for the eleventh term is <span class="nowrap"><img alt="StartFraction 1 Over 1024 EndFraction" data-tex="\({\tfrac{1}{1024}}\)" src="images/1465.svg" style="vertical-align: -0.816ex; width: 4.195ex; height: 2.773ex;" id="img_images_1465.svg">.</span> If we want to go so far
+that not even a Whitworth's measuring machine would detect it, we
+should merely have to go to about 20 terms. A microscope would not
+show even the <img alt="18 Superscript th" data-tex="\({18^{{}\text {th }}}\)" src="images/1466.svg" style="vertical-align: -0.05ex; width: 4.493ex; height: 2.049ex;" id="img_images_1466.svg"> term! So the infinite number of
+operations is no such dreadful thing after all. The <i>integral</i>
+is simply the whole lot. But, as we shall see, there are cases in
+which the integral calculus enables us to get at the exact total that
+there would be as the result of an infinite number of operations. In
+such cases the integral calculus gives us a rapid and easy way of
+getting at a result that would otherwise require an interminable lot of
+elaborate working out. So we had best lose no time in learning <i>how
+to integrate</i>.</p></article>
+<nav aria-label="Reading order"><a href="XV-12.html">Previous · XV · 12</a> <a href="initial.html">Next · Recovering curves from slopes</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/accumulation">Integration · From sums to integrals</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

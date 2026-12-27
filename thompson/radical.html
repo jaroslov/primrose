@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A radical by parts and inverse sine · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#radical">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XX</small>
+<h1>A radical by parts and inverse sine</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XX">Full chapter</a></div>
+<aside>Thompson uses integration by parts here. The trig substitution worksheets are a Primrose extension.</aside>
+<article><p><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>(5) Find <span class="nowrap"><img alt="integral StartRoot 1 minus x squared EndRoot d x" data-tex="\({\int \sqrt{1-x^{2}} d x}\)" src="images/1761.svg" style="vertical-align: -0.691ex; width: 12.461ex; height: 2.877ex;" id="img_images_1761.svg">.</span></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Write
+<span class="align-center"><img alt="u equals StartRoot 1 minus x squared EndRoot comma d x equals d v semicolon" data-tex="\[ u=\sqrt{1-x^{2}}, \quad d x=d v; \]" src="images/1762.svg" style="vertical-align: -0.437ex; width: 24.457ex; height: 2.956ex;" id="img_images_1762.svg"></span>
+then
+<span class="align-center"><img alt="d u equals minus StartFraction x d x Over StartRoot 1 minus x squared EndRoot EndFraction" data-tex="\[ d u=-\frac{x d x}{\sqrt{1-x^{2}}} \]" src="images/1763.svg" style="vertical-align: -2.308ex; width: 16.352ex; height: 5.407ex;" id="img_images_1763.svg"></span>
+(see Chap. IX., <a href="pg33283-images.html#Page_66" class="pginternal">p. 66</a>).
+<span class="pagenum" id="Page_227">[Pg 227]</span>
+and <span class="nowrap"><img alt="x equals v" data-tex="\({x=v}\)" src="images/1764.svg" style="vertical-align: -0.025ex; width: 5.408ex; height: 1.025ex;" id="img_images_1764.svg">;</span> so that
+<span class="align-center"><img alt="integral StartRoot 1 minus x squared EndRoot d x equals x StartRoot 1 minus x squared EndRoot plus integral StartFraction x squared d x Over StartRoot 1 minus x squared EndRoot EndFraction period" data-tex="\[ \int \sqrt{1-x^{2}} d x=x \sqrt{1-x^{2}}+\int \frac{x^{2} d x}{\sqrt{1-x^{2}}}. \]" src="images/1765.svg" style="vertical-align: -2.308ex; width: 41.528ex; height: 5.724ex;" id="img_images_1765.svg"></span></p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Here we may use a little dodge, for we can write
+<span class="align-center"><img alt="integral StartRoot 1 minus x squared EndRoot d x equals integral StartFraction left parenthesis 1 minus x squared right parenthesis d x Over StartRoot 1 minus x squared EndRoot EndFraction equals integral StartFraction d x Over StartRoot 1 minus x squared EndRoot EndFraction minus integral StartFraction x squared d x Over StartRoot 1 minus x squared EndRoot EndFraction period" data-tex="\[ \int \sqrt{1-x^{2}} d x=\int \frac{\left(1-x^{2}\right) d x}{\sqrt{1-x^{2}}}=\int \frac{d x}{\sqrt{1-x^{2}}}-\int     \frac{x^{2} d x}{\sqrt{1-x^{2}}}. \]" src="images/1766.svg" style="vertical-align: -2.308ex; width: 61.074ex; height: 5.907ex;" id="img_images_1766.svg"></span></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>Adding these two last equations, we get rid of
+<span class="nowrap"><img alt="integral StartFraction x squared d x Over StartRoot 1 minus x squared EndRoot EndFraction" data-tex="\({\int \dfrac{x^{2} dx}{\sqrt{1-x^{2}}}}\)" src="images/1767.svg" style="vertical-align: -2.308ex; width: 10.986ex; height: 5.724ex;" id="img_images_1767.svg">,</span> and we have
+<span class="align-center"><img alt="2 integral StartRoot 1 minus x squared EndRoot d x equals x StartRoot 1 minus x squared EndRoot plus integral StartFraction d x Over StartRoot 1 minus x squared EndRoot EndFraction period" data-tex="\[ 2 \int \sqrt{1-x^{2}} d x=x \sqrt{1-x^{2}}+\int \frac{d x}{\sqrt{1-x^{2}}}. \]" src="images/1768.svg" style="vertical-align: -2.308ex; width: 43.036ex; height: 5.407ex;" id="img_images_1768.svg"></span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Do you remember meeting <span class="nowrap"><img alt="StartFraction d x Over StartRoot 1 minus x squared EndRoot EndFraction" data-tex="\({\dfrac{d x}{\sqrt{1-x^{2}}}}\)" src="images/1769.svg" style="vertical-align: -2.308ex; width: 9.104ex; height: 5.407ex;" id="img_images_1769.svg">?</span> it is got by
+differentiating <img alt="y equals arc sine x" data-tex="\({y=\arcsin x}\)" src="images/1334.svg" style="vertical-align: -0.464ex; width: 11.598ex; height: 1.95ex;" id="img_images_1334.svg_1"> (see p. 168); hence its integral is
+<span class="nowrap"><img alt="arc sine x" data-tex="\({\arcsin x}\)" src="images/1770.svg" style="vertical-align: -0.025ex; width: 7.472ex; height: 1.511ex;" id="img_images_1770.svg">,</span> and so
+<span class="align-center"><img alt="integral StartRoot 1 minus x squared EndRoot d x equals StartFraction x StartRoot 1 minus x squared EndRoot Over 2 EndFraction plus one half arc sine x plus upper C period" data-tex="\[ \int \sqrt{1-x^{2}} d x=\frac{x \sqrt{1-x^{2}}}{2}+\frac{1}{2} \arcsin x+C. \]" src="images/1771.svg" style="vertical-align: -1.948ex; width: 44.488ex; height: 5.663ex;" id="img_images_1771.svg"></span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>You can try now some exercises by yourself; you will find some at the
+end of this chapter.</p></article>
+<nav aria-label="Reading order"><a href="repeated.html">Previous · Repeating integration by parts</a> <a href="substitute.html">Next · Substitution and standard forms</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/trigsub">Integration · Trig substitution · supplement</a><a href="../map.html#learner/strategy/mixed">Choose a strategy · Mixed integrals</a><a href="../map.html#learner/setup/trigsub">Set up the integral · Trig substitution · supplement</a><a href="../map.html#learner/setup/mixed">Set up the integral · Mixed integrals</a><a href="../map.html#learner/execute/trigsub">Finish a supplied setup · Trig substitution · supplement</a><a href="../map.html#learner/execute/mixed">Finish a supplied setup · Mixed integrals</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

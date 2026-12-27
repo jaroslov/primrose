@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;color:#193c34;background:#f6f7f0;font:16px/1.5 system-ui}
+header,main{max-width:840px;margin:auto;padding:20px clamp(24px,5vw,58px)}
+header,.byline,nav{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a:first-child{font:bold 26px Georgia;text-decoration:none}
+a{color:#185948;text-underline-offset:3px}
+main{background:white;border:1px solid #d6e1d7;border-radius:15px;padding-block:36px}
+small{letter-spacing:.09em;text-transform:uppercase;font-weight:600}
+h1{font:clamp(29px,4.6vw,42px)/1.1 Georgia;margin:.35em 0}
+.byline,footer,aside,.prompt{color:#476256;font-size:15px}
+.byline{padding-bottom:18px;border-bottom:1px solid #d6e1d7;margin-bottom:20px}
+article{font:19px/1.65 Georgia,serif;color:#202c28;overflow-wrap:break-word}
+article p{position:relative}
+.cite{position:absolute;left:1px;top:.2em;color:#729186;font:15px system-ui;text-decoration:none;scroll-margin-top:24px}
+p:has(.cite:target){background:#fff2c9}
+.chapter,.pagenum,hr.chap{display:none}
+article h3,.caption,.nindc{text-align:center}
+article img{max-width:100%;height:auto}
+article img[style]{max-width:none}
+article figure img[style]{max-width:100%;height:auto!important}
+article p,article .pg_body_wrapper,.prompt{overflow-x:auto}
+article p:has(.cite){padding-left:22px;margin-left:-22px}
+.align-center{display:block;overflow:auto;text-align:center;padding:.5em 0}
+.align-center img{vertical-align:middle!important}
+figure{max-width:100%;margin:1.6em auto}
+figcaption{font:15px/1.45 system-ui}
+table{display:block;overflow:auto;border-collapse:collapse;font-size:16px}
+td,th{padding:4px 8px;border:1px solid #d6e1d7}
+hr{border:none;border-top:1px solid #d6e1d7;margin:24px auto;width:35%}
+nav{justify-content:flex-start;font-size:15px;margin-top:16px}
+nav a{padding:7px 11px;background:#eaf3ee;border-radius:8px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+h2{font:24px Georgia;margin:28px 0 0}
+footer{margin:36px auto 0;padding-top:18px;border-top:1px solid #d6e1d7}
+@media(max-width:600px){article{font-size:17px}main{border-radius:0}}
+@media print{header,nav,main>h2,.cite{display:none}main{border:none;padding:0}article p,.align-center{overflow:visible}}

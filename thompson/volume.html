@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volumes by integration · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#volume">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XIX</small>
+<h1>Volumes by integration</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XIX">Full chapter</a></div>
+
+<article><p class="nindc space-above2"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+<b>Volumes by Integration.</b></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>What we have done with the area of a little strip of a surface, we
+can, of course, just as easily do with the volume of a little strip of
+a solid. We can add up all the little strips that make up the total
+solid, and find its volume, just as we have added up all the small
+little bits that made up an area to find the final area of the figure
+operated upon.</p>
+
+<hr class="tb">
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a><i>Examples.</i></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>(1) Find the volume of a sphere of radius <span class="nowrap"><img alt="r" data-tex="\({r}\)" src="images/207.svg" style="vertical-align: -0.025ex; width: 1.02ex; height: 1.025ex;" id="img_images_207.svg_17">.</span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>A thin spherical shell has for volume <img alt="4 pi x squared d x" data-tex="\({4 \pi x^{2} d x}\)" src="images/1695.svg" style="vertical-align: -0.025ex; width: 7.173ex; height: 1.912ex;" id="img_images_1695.svg"> (see <a href="pg33283-images.html#i_212c" class="pginternal">Fig. 59</a>,
+p. 214); summing up all the concentric shells which make up the sphere,
+<span class="pagenum" id="Page_219">[Pg 219]</span>
+we have
+<span class="align-center"><img alt="volume sphere equals integral Subscript x equals 0 Superscript x equals r Baseline 4 pi x squared d x equals 4 pi left bracket StartFraction x cubed Over 3 EndFraction right bracket Subscript 0 Superscript r Baseline equals four thirds pi r cubed period" data-tex="\[ \text { volume sphere }=\int_{x=0}^{x=r} 4 \pi x^{2} d x=4 \pi\left[\frac{x^{3}}{3}\right]_{0}^{r}=\frac{4}{3} \pi r^{3}. \]" src="images/1696.svg" style="vertical-align: -2.265ex; width: 52.868ex; height: 5.77ex;" id="img_images_1696.svg"></span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_217">
+<img alt="A circle with a vertical strip of width dx at position x, height 2y (spanning both halves). Illustrates integrating the circle's area as vertical strips: dA = 2y·dx, where y = √(r²−x²), giving ∫₋ᵣʳ 2√(r²−x²)dx = πr²." height="302" src="images/i_217.jpg" width="300" id="img_images_i_217.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Fig. 62.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>We can also proceed as follows: a slice of the sphere, of thickness <span class="nowrap"><img alt="d x" data-tex="\({dx}\)" src="images/45.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_45.svg_8">,</span>
+has for volume <img alt="pi y squared d x" data-tex="\({\pi y^{2} d x}\)" src="images/1697.svg" style="vertical-align: -0.464ex; width: 5.856ex; height: 2.351ex;" id="img_images_1697.svg"> (see <a href="pg33283-images.html#i_217" class="pginternal">Fig. 62</a>). Also <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_223"> and
+<img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_186"> are related by the expression
+<span class="align-center"><img alt="y squared equals r squared minus x squared period" data-tex="\[ y^{2}=r^{2}-x^{2}. \]" src="images/1698.svg" style="vertical-align: -0.464ex; width: 12.798ex; height: 2.464ex;" id="img_images_1698.svg"></span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Hence volume sphere 2nd Column equals 2 integral Subscript x equals 0 Superscript x equals r Baseline pi left parenthesis r squared minus x squared right parenthesis d x 2nd Row 1st Column Blank 2nd Column equals 2 pi left bracket integral Subscript x equals 0 Superscript x equals r Baseline r squared d x minus integral Subscript x equals 0 Superscript x equals r Baseline x squared d x right bracket 3rd Row 1st Column Blank 2nd Column equals 2 pi left bracket r squared x minus StartFraction x cubed Over 3 EndFraction right bracket Subscript 0 Superscript r Baseline equals StartFraction 4 pi Over 3 EndFraction r cubed period EndLayout" data-tex="\[ \begin{aligned} \text { Hence volume sphere }\quad &amp; =2 \int_{x=0}^{x=r} \pi\left(r^{2}-x^{2}\right) d x \\ &amp; =2 \pi\left[\int_{x=0}^{x=r} r^{2} d x-\int_{x=0}^{x=r} x^{2} d x\right] \\ &amp; =2 \pi\left[r^{2} x-\frac{x^{3}}{3}\right]_{0}^{r}=\frac{4 \pi}{3} r^{3}. \end{aligned} \]" src="images/1699.svg" style="vertical-align: -8.23ex; width: 56.423ex; height: 17.592ex;" id="img_images_1699.svg"></span></p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>(2) Find the volume of the solid generated by the revolution of the
+curve <img alt="y squared equals 6 x" data-tex="\({y^{2}=6 x}\)" src="images/1700.svg" style="vertical-align: -0.464ex; width: 7.539ex; height: 2.351ex;" id="img_images_1700.svg"> about the axis of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_224">,</span> between <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_22"> and
+<span class="nowrap"><img alt="x equals 4" data-tex="\({x=4}\)" src="images/703.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.557ex;" id="img_images_703.svg_1">.</span></p>
+
+<p><span class="pagenum" id="Page_220">[Pg 220]</span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>The volume of a strip of the solid is <span class="nowrap"><img alt="pi y squared d x" data-tex="\({\pi y^{2} d x}\)" src="images/1697.svg" style="vertical-align: -0.464ex; width: 5.856ex; height: 2.351ex;" id="img_images_1697.svg_1">.</span></p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>Hence
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column volume 2nd Column equals integral Subscript x equals 0 Superscript x equals 4 Baseline pi y squared d x equals 6 pi integral Subscript x equals 0 Superscript x equals 4 Baseline x d x 2nd Row 1st Column Blank 2nd Column equals 6 pi left bracket StartFraction x squared Over 2 EndFraction right bracket Subscript 0 Superscript 4 Baseline equals 48 pi equals 150.8 EndLayout" data-tex="\[ \begin{aligned} \text { volume } &amp; =\int_{x=0}^{x=4} \pi y^{2} d x=6 \pi \int_{x=0}^{x=4} x d x \\ &amp; =6 \pi\left[\frac{x^{2}}{2}\right]_{0}^{4}=48 \pi=150.8 \end{aligned} \]" src="images/1701.svg" style="vertical-align: -5.651ex; width: 38.928ex; height: 12.433ex;" id="img_images_1701.svg"></span></p></article>
+<nav aria-label="Reading order"><a href="polar.html">Previous · Areas in polar coordinates</a> <a href="means.html">Next · Quadratic means</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/volume">Integration · Volumes by slicing</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

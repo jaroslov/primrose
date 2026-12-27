@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Substitution and standard forms · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#substitute">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XX</small>
+<h1>Substitution and standard forms</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XX">Full chapter</a></div>
+
+<article><p><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a><i>Substitution</i>. This is the same dodge as explained in Chap.
+IX., <a href="pg33283-images.html#Page_66" class="pginternal">p. 66</a>. Let us illustrate its application to integration by a few
+examples.</p> 
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>(1) <span class="nowrap"><img alt="integral StartRoot 3 plus x EndRoot d x" data-tex="\({\int \sqrt{3+x} d x}\)" src="images/1772.svg" style="vertical-align: -0.691ex; width: 11.473ex; height: 2.77ex;" id="img_images_1772.svg">.</span></p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Let
+<span class="align-center"><img alt="3 plus x equals u comma d x equals d u semicolon" data-tex="\[ 3+x=u, \quad d x=d u; \]" src="images/1773.svg" style="vertical-align: -0.437ex; width: 21.358ex; height: 2.007ex;" id="img_images_1773.svg"></span>
+replace
+<span class="align-center"><img alt="integral u Superscript one half Baseline d u equals two thirds u Superscript three halves Baseline equals two thirds left parenthesis 3 plus x right parenthesis Superscript three halves Baseline period" data-tex="\[ \int u^{\tfrac{1}{2}} d u=\tfrac{2}{3} u^{\frac{3}{2}}=\frac{2}{3}(3+x)^{\tfrac{3}{2}}. \]" src="images/1774.svg" style="vertical-align: -1.948ex; width: 30.656ex; height: 5.027ex;" id="img_images_1774.svg"></span></p>
+
+<p><span class="pagenum" id="Page_228">[Pg 228]</span></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>(2) <span class="nowrap"><img alt="integral StartFraction d x Over epsilon Superscript x Baseline plus epsilon Superscript negative x Baseline EndFraction" data-tex="\({\int \dfrac{d x}{\epsilon^{x}+\epsilon^{-x}}}\)" src="images/1775.svg" style="vertical-align: -1.74ex; width: 10.93ex; height: 4.839ex;" id="img_images_1775.svg">.</span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Let
+<span class="align-center"><img alt="epsilon Superscript x Baseline equals u comma StartFraction d u Over d x EndFraction equals epsilon Superscript x Baseline comma and d x equals StartFraction d u Over epsilon Superscript x Baseline EndFraction semicolon" data-tex="\[ \epsilon^{x}=u, \quad \frac{d u}{d x}=\epsilon^{x}, \quad \text { and } \quad d x=\frac{d u}{\epsilon^{x}}; \]" src="images/1776.svg" style="vertical-align: -1.577ex; width: 38.369ex; height: 4.676ex;" id="img_images_1776.svg"></span>
+so that
+<span class="align-center"><img alt="integral StartFraction d x Over epsilon Superscript x Baseline plus epsilon Superscript negative x Baseline EndFraction equals integral StartFraction d u Over epsilon Superscript x Baseline left parenthesis epsilon Superscript x Baseline plus epsilon Superscript negative x Baseline right parenthesis EndFraction equals integral StartStartFraction d u OverOver u left parenthesis u plus StartFraction 1 Over u EndFraction right parenthesis EndEndFraction equals integral StartFraction d u Over u squared plus 1 EndFraction period" data-tex="\[\int \dfrac{d x}{\epsilon^{x}+\epsilon^{-x}}=\int \dfrac{d u}{\epsilon^{x}\left(\epsilon^{x}+\epsilon^{-x}\right)}=\int     \dfrac{d u}{u\left(u+\frac{1}{u}\right)}=\int \dfrac{d u}{u^{2}+1}. \]" src="images/1777.svg" style="vertical-align: -2.665ex; width: 60.369ex; height: 5.764ex;" id="img_images_1777.svg"></span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a><img alt="StartFraction d u Over 1 plus u squared EndFraction" data-tex="\({\dfrac{d u}{1+u^{2}}}\)" src="images/1778.svg" style="vertical-align: -1.817ex; width: 7.174ex; height: 4.916ex;" id="img_images_1778.svg"> is the result of differentiating <span class="nowrap"><img alt="arc tangent x" data-tex="\({\arctan x}\)" src="images/1779.svg" style="vertical-align: -0.025ex; width: 7.963ex; height: 1.416ex;" id="img_images_1779.svg">.</span>
+Hence the integral is <span class="nowrap"><img alt="a r c tangent epsilon Superscript x" data-tex="\({\operatorname{arc} \tan \epsilon^{x}}\)" src="images/1780.svg" style="vertical-align: -0.025ex; width: 9.067ex; height: 1.553ex;" id="img_images_1780.svg">.</span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>(3) <span class="nowrap"><img alt="integral StartFraction d x Over x squared plus 2 x plus 3 EndFraction equals integral StartFraction d x Over x squared plus 2 x plus 1 plus 2 EndFraction equals integral StartFraction d x Over left parenthesis x plus 1 right parenthesis squared plus left parenthesis StartRoot 2 EndRoot right parenthesis squared EndFraction" data-tex="\({\int \dfrac{d x}{x^{2}+2 x+3}=\int \dfrac{d x}{x^{2}+2 x+1+2}=\int \dfrac{d x}{(x+1)^{2}+(\sqrt{2})^{2}}}\)" src="images/1781.svg" style="vertical-align: -2.644ex; width: 57.815ex; height: 5.743ex;" id="img_images_1781.svg">.</span></p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>Let
+<span class="align-center"><img alt="x plus 1 equals u comma d x equals d u semicolon" data-tex="\[ x+1=u, \quad d x=d u; \]" src="images/1782.svg" style="vertical-align: -0.437ex; width: 21.358ex; height: 2.007ex;" id="img_images_1782.svg"></span>
+then the integral becomes <span class="nowrap"><img alt="integral StartFraction d u Over u squared plus left parenthesis StartRoot 2 EndRoot right parenthesis squared EndFraction" data-tex="\({\int \dfrac{d u}{u^{2}+(\sqrt{2})^{2}}}\)" src="images/1783.svg" style="vertical-align: -2.644ex; width: 13.734ex; height: 5.743ex;" id="img_images_1783.svg">;</span>
+but <img alt="StartFraction d u Over u squared plus a squared EndFraction" data-tex="\({\dfrac{d u}{u^{2}+a^{2}}}\)" src="images/1784.svg" style="vertical-align: -1.817ex; width: 8.227ex; height: 4.916ex;" id="img_images_1784.svg"> is the result of differentiating
+<span class="nowrap"><img alt="u equals StartFraction 1 Over a EndFraction arc tangent StartFraction u Over a EndFraction" data-tex="\({u=\dfrac{1}{a} \arctan \dfrac{u}{a}}\)" src="images/1785.svg" style="vertical-align: -1.577ex; width: 15.462ex; height: 4.613ex;" id="img_images_1785.svg">.</span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>Hence one has finally <img alt="StartFraction 1 Over StartRoot 2 EndRoot EndFraction arc tangent StartFraction x plus 1 Over StartRoot 2 EndRoot EndFraction" data-tex="\({\dfrac{1}{\sqrt{2}} \arctan \frac{x+1}{\sqrt{2}}}\)" src="images/1786.svg" style="vertical-align: -2.308ex; width: 14.681ex; height: 5.344ex;" id="img_images_1786.svg"> for the value of the given integral.</p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a><i>Formulæ of Reduction</i> are special forms applicable chiefly to
+binomial and trigonometrical expressions that have to be integrated,
+and have to be reduced into some form of which the integral is known.</p>
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a><i>Rationalization</i>, and <i>Factorization of Denominator</i> are
+dodges applicable in special cases, but they do not admit of any short
+or general explanation. Much practice is needed to become familiar with
+these preparatory processes.</p></article>
+<nav aria-label="Reading order"><a href="radical.html">Previous · A radical by parts and inverse sine</a> <a href="integratefractions.html">Next · Integrating partial fractions</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/substitute">Integration · u-substitution</a><a href="../map.html#learner/strategy/mixed">Choose a strategy · Mixed integrals</a><a href="../map.html#learner/setup/substitute">Set up the integral · u-substitution</a><a href="../map.html#learner/setup/mixed">Set up the integral · Mixed integrals</a><a href="../map.html#learner/execute/substitute">Finish a supplied setup · u-substitution</a><a href="../map.html#learner/execute/mixed">Finish a supplied setup · Mixed integrals</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

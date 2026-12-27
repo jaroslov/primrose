@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sinusoidal forcing · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#periodic">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XXI</small>
+<h1>Sinusoidal forcing</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XXI">Full chapter</a></div>
+
+<article><p><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a><i>Example 3</i>.</p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Let
+<span class="align-center"><img alt="a y plus b StartFraction d y Over d t EndFraction equals g dot sine 2 pi n t period" data-tex="\[ a y+b \frac{d y}{d t}=g \cdot \sin 2 \pi n t. \]" src="images/1832.svg" style="vertical-align: -1.577ex; width: 23.432ex; height: 4.676ex;" id="img_images_1832.svg"></span></p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>We shall find this much less tractable than the preceding. First divide
+through by <span class="nowrap"><img alt="b" data-tex="\({b}\)" src="images/41.svg" style="vertical-align: -0.025ex; width: 0.971ex; height: 1.595ex;" id="img_images_41.svg_10">.</span>
+<span class="align-center"><img alt="StartFraction d y Over d t EndFraction plus StartFraction a Over b EndFraction y equals StartFraction g Over b EndFraction sine 2 pi n t period" data-tex="\[ \frac{d y}{d t}+\frac{a}{b} y=\frac{g}{b} \sin 2 \pi n t. \]" src="images/1833.svg" style="vertical-align: -1.577ex; width: 22.818ex; height: 4.676ex;" id="img_images_1833.svg"></span></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>Now, as it stands, the left side is not integrable. But it can be made
+so by the artifice - and this is where skill and practice suggest a
+plan-of multiplying all the terms by <span class="nowrap"><img alt="epsilon Superscript StartFraction a Over b EndFraction t" data-tex="\({\epsilon^{\tfrac{a}{b} t}}\)" src="images/1834.svg" style="vertical-align: -0.025ex; width: 3.526ex; height: 2.672ex;" id="img_images_1834.svg">,</span>
+giving us:
+<span class="align-center"><img alt="StartFraction d y Over d t EndFraction epsilon Superscript StartFraction a Over b EndFraction t Baseline plus StartFraction a Over b EndFraction y epsilon Superscript StartFraction a Over b EndFraction t Baseline equals StartFraction g Over b EndFraction epsilon Superscript StartFraction a Over b EndFraction t Baseline dot sine 2 pi n t comma" data-tex="\[ \frac{d y}{d t} \epsilon^{\frac{a}{b} t}+\frac{a}{b} y \epsilon^{\frac{a}{b} t}=\frac{g}{b} \epsilon^{\frac{a}{b} t} \cdot \sin 2 \pi n t, \]" src="images/1835.svg" style="vertical-align: -1.577ex; width: 33.411ex; height: 4.676ex;" id="img_images_1835.svg"></span>
+which is the same as
+<span class="align-center"><img alt="StartFraction d y Over d t EndFraction epsilon Superscript StartFraction a Over b EndFraction t Baseline plus y StartFraction d left parenthesis epsilon Superscript StartFraction a Over b EndFraction t Baseline right parenthesis Over d t EndFraction equals StartFraction g Over b EndFraction epsilon Superscript StartFraction a Over b EndFraction t Baseline dot sine 2 pi n t semicolon" data-tex="\[ \frac{d y}{d t} \epsilon^{\frac{a}{b} t}+y \frac{d\left(\epsilon^{\frac{a}{b} t}\right)}{d t}=\frac{g}{b} \epsilon^{\frac{a}{b} t} \cdot \sin 2 \pi n t; \]" src="images/1836.svg" style="vertical-align: -1.577ex; width: 35.84ex; height: 5.354ex;" id="img_images_1836.svg"></span>
+<span class="pagenum" id="Page_237">[Pg 237]</span>
+and this being a perfect differential may be integrated thus:-since,
+if <span class="nowrap"><img alt="u equals y epsilon Superscript StartFraction a Over b EndFraction t Baseline comma StartFraction d u Over d t EndFraction equals StartFraction d y Over d t EndFraction epsilon Superscript StartFraction a Over b EndFraction t Baseline plus y StartFraction d left parenthesis epsilon Superscript StartFraction a Over b EndFraction t Baseline right parenthesis Over d t EndFraction" data-tex="\({u=y \epsilon^{\tfrac{a}{b} t}, \dfrac{d u}{d t}=\dfrac{d y}{d t} \epsilon^{\tfrac{a}{b} t}+y \dfrac{d\left(\epsilon^{\tfrac{a}{b} t}\right)}{d t}}\)" src="images/1837.svg" style="vertical-align: -1.577ex; width: 35.891ex; height: 6.726ex;" id="img_images_1837.svg">,</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column y epsilon Superscript StartFraction a Over b EndFraction t 2nd Column equals StartFraction g Over b EndFraction integral epsilon Superscript StartFraction a Over b EndFraction t Baseline dot sine 2 pi n t dot d t plus upper C comma 2nd Row 1st Column or y 2nd Column equals StartFraction g Over b EndFraction epsilon Superscript minus StartFraction a Over b EndFraction t Baseline integral epsilon Superscript StartFraction a Over b EndFraction t Baseline dot sine 2 pi n t dot d t plus upper C epsilon Superscript minus StartFraction a Over b EndFraction t Baseline period left bracket upper A right bracket EndLayout" data-tex="\[ \begin{align*} y \epsilon^{\frac{a}{b} t} &amp; =\frac{g}{b} \int \epsilon^{\frac{a}{b} t} \cdot \sin 2 \pi n t \cdot d t+C, \\ \text{or}\quad y &amp; =\frac{g}{b} \epsilon^{-\frac{a}{b} t} \int \epsilon^{\frac{a}{b} t} \cdot \sin 2 \pi n t \cdot d t+C \epsilon^{-\tfrac{a}{b}     t}. \qquad \text{[A]} \end{align*} \]" src="images/1838.svg" style="vertical-align: -4.801ex; width: 51.089ex; height: 10.733ex;" id="img_images_1838.svg"></span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>The last term is obviously a term which will die out as <img alt="t" data-tex="\({t}\)" src="images/10.svg" style="vertical-align: -0.025ex; width: 0.817ex; height: 1.441ex;" id="img_images_10.svg_37">
+increases, and may be omitted. The trouble now comes in to find the
+integral that appears as a factor. To tackle this we resort to the
+device (see <a href="pg33283-images.html#Page_224" class="pginternal">p. 224</a>) of integration by parts, the general formula for
+which is <span class="nowrap"><img alt="integral u d v equals u v minus integral v d u" data-tex="\({\int u d v= u v-\int v d u}\)" src="images/1839.svg" style="vertical-align: -0.691ex; width: 19.073ex; height: 2.514ex;" id="img_images_1839.svg">.</span> For this purpose write
+<span class="align-center"><img alt="StartLayout Enlarged left brace 1st Row 1st Column u 2nd Column equals epsilon Superscript StartFraction a Over b EndFraction t Baseline semicolon 2nd Row 1st Column d v 2nd Column equals sine 2 pi n t dot d t period EndLayout" data-tex="\[ \left\{\begin{aligned} u &amp; =\epsilon^{\frac{a}{b} t}; \\ d v &amp; =\sin 2 \pi n t \cdot d t. \end{aligned}\right. \]" src="images/1840.svg" style="vertical-align: -2.22ex; width: 19.266ex; height: 5.571ex;" id="img_images_1840.svg"></span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>We shall then have
+<span class="align-center"><img alt="StartLayout Enlarged left brace 1st Row 1st Column d u 2nd Column equals epsilon Superscript StartFraction a Over b EndFraction t Baseline times StartFraction a Over b EndFraction d t semicolon 2nd Row 1st Column v 2nd Column equals minus StartFraction 1 Over 2 pi n EndFraction cosine 2 pi n t period EndLayout" data-tex="\[ \left\{\begin{aligned} d u &amp; =\epsilon^{\frac{a}{b} t} \times \frac{a}{b} d t; \\ v &amp; =-\frac{1}{2 \pi n} \cos 2 \pi n t. \end{aligned}\right. \]" src="images/1841.svg" style="vertical-align: -4.133ex; width: 22.962ex; height: 9.398ex;" id="img_images_1841.svg"></span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Inserting these, the integral in question becomes:
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column integral epsilon Superscript StartFraction a Over b EndFraction t dot 2nd Column sine 2 pi n t dot d t 2nd Row 1st Column Blank 2nd Column equals minus StartFraction 1 Over 2 pi n EndFraction dot epsilon Superscript StartFraction a Over b EndFraction t Baseline dot cosine 2 pi n t minus integral minus StartFraction 1 Over 2 pi n EndFraction cosine 2 pi n t dot epsilon Superscript StartFraction a Over b EndFraction t Baseline dot StartFraction a Over b EndFraction d t 3rd Row 1st Column Blank 2nd Column equals minus StartFraction 1 Over 2 pi n EndFraction epsilon Superscript StartFraction a Over b EndFraction t Baseline cosine 2 pi n t plus StartFraction a Over 2 pi n b EndFraction integral epsilon Superscript StartFraction a Over b EndFraction t Baseline dot cosine 2 pi n t dot d t period 3rd Column left bracket upper B right bracket EndLayout" data-tex="\[ \begin{align*} \int \epsilon^{\frac{a}{b} t} \cdot &amp; \sin 2 \pi n t \cdot d t \\ &amp; =-\frac{1}{2 \pi n} \cdot \epsilon^{\frac{a}{b} t} \cdot \cos 2 \pi n t-\int-\frac{1}{2 \pi n} \cos 2 \pi n t \cdot \epsilon^{\frac{a}{b} t} \cdot \frac{a}{b} d t \\ &amp; =-\frac{1}{2 \pi n} \epsilon^{\frac{a}{b} t} \cos 2 \pi n t+\frac{a}{2 \pi n b} \int \epsilon^{\frac{a}{b} t} \cdot \cos 2 \pi n t \cdot d t. &amp;\qquad \text{[B]} \end{align*} \]" src="images/1842.svg" style="vertical-align: -7.654ex; width: 72.344ex; height: 16.439ex;" id="img_images_1842.svg"></span></p>
+
+<p><span class="pagenum" id="Page_238">[Pg 238]</span></p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>The last integral is still irreducible. To evade the difficulty, repeat
+the integration by parts of the left side, but treating it in the
+reverse way by writing:
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column StartLayout Enlarged left brace 1st Row 1st Column u 2nd Column equals sine 2 pi n t semicolon 2nd Row 1st Column d v 2nd Column equals epsilon Superscript StartFraction a Over b EndFraction t Baseline dot d t semicolon EndLayout 2nd Row 1st Column whence 2nd Column StartLayout Enlarged left brace 1st Row 1st Column d u 2nd Column equals 2 pi n dot cosine 2 pi n t dot d t semicolon 2nd Row 1st Column v 2nd Column equals StartFraction b Over a EndFraction epsilon Superscript StartFraction a Over b EndFraction t EndLayout EndLayout" data-tex="\[ \begin{aligned} &amp; \left\{\begin{aligned} u &amp; =\sin 2 \pi n t; \\ d v &amp; =\epsilon^{\frac{a}{b} t} \cdot d t; \end{aligned}\right. \\ \text{whence}\quad &amp; \left\{\begin{aligned} d u &amp; =2 \pi n \cdot \cos 2 \pi n t \cdot d t; \\ v &amp; =\frac{b}{a} \epsilon^{\tfrac{a}{b} t} \end{aligned}\right. \end{aligned} \]" src="images/1843.svg" style="vertical-align: -6.368ex; width: 34.894ex; height: 13.868ex;" id="img_images_1843.svg"></span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>Inserting these, we get
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column integral epsilon Superscript StartFraction a Over b EndFraction t Baseline dot sine 2 pi n t dot d t 2nd Row 1st Column Blank 2nd Column equals StartFraction b Over a EndFraction dot epsilon Superscript StartFraction a Over b EndFraction t Baseline dot sine 2 pi n t minus StartFraction 2 pi n b Over a EndFraction integral epsilon Superscript StartFraction a Over b EndFraction t Baseline dot cosine 2 pi n t dot d t period left bracket upper C right bracket EndLayout" data-tex="\[ \begin{align*} &amp; \int \epsilon^{\frac{a}{b} t} \cdot \sin 2 \pi n t \cdot d t \\ &amp; \quad=\frac{b}{a} \cdot \epsilon^{\frac{a}{b} t} \cdot \sin 2 \pi n t-\frac{2 \pi n b}{a} \int \epsilon^{\frac{a}{b} t} \cdot \cos 2 \pi n t \cdot d t. \qquad \text{[C]} \end{align*} \]" src="images/1844.svg" style="vertical-align: -4.811ex; width: 56.666ex; height: 10.753ex;" id="img_images_1844.svg"></span></p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>Noting that the final intractable integral in [C] is the same as
+that in <span class="nowrap"><img alt="left bracket normal upper B right bracket" data-tex="\({[\mathrm{B}]}\)" src="images/1845.svg" style="vertical-align: -0.566ex; width: 2.86ex; height: 2.262ex;" id="img_images_1845.svg">,</span> we may eliminate it, by multiplying
+<img alt="left bracket normal upper B right bracket" data-tex="\({[\mathrm{B}]}\)" src="images/1845.svg" style="vertical-align: -0.566ex; width: 2.86ex; height: 2.262ex;" id="img_images_1845.svg_1"> by <span class="nowrap"><img alt="StartFraction 2 pi n b Over a EndFraction" data-tex="\({\dfrac{2 \pi n b}{a}}\)" src="images/1846.svg" style="vertical-align: -1.577ex; width: 5.744ex; height: 4.676ex;" id="img_images_1846.svg">,</span> and multiplying [c] by
+<span class="nowrap"><img alt="StartFraction a Over 2 pi n b EndFraction" data-tex="\({\dfrac{a}{2 \pi n b}}\)" src="images/1847.svg" style="vertical-align: -1.577ex; width: 5.744ex; height: 4.106ex;" id="img_images_1847.svg">,</span> and adding them.</p>
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a>The result, when cleared down, is:
+<span class="align-center"><img alt="StartLayout 1st Row  integral epsilon Superscript StartFraction a Over b EndFraction t Baseline dot sine 2 pi n t dot d t equals epsilon Superscript StartFraction a Over b EndFraction t Baseline left brace StartFraction a b dot sine 2 pi n t minus 2 pi n b squared dot cosine 2 pi n t Over a squared plus 4 pi squared n squared b squared EndFraction right brace left bracket upper D right bracket EndLayout" data-tex="\[ \begin{align*} \int \epsilon^{\frac{a}{b} t} \cdot \sin 2 \pi n t \cdot d t=\epsilon^{\tfrac{a}{b} t}\left\{\frac{a b \cdot \sin 2 \pi n t-2 \pi n b^{2} \cdot \cos 2 \pi n t}{a^{2}+4     \pi^{2} n^{2} b^{2}}\right\} \qquad \text{[D]} \end{align*} \]" src="images/1848.svg" style="vertical-align: -2.217ex; width: 67.522ex; height: 5.565ex;" id="img_images_1848.svg"></span></p>
+
+<p><a class="cite" id="p12" href="#p12" aria-label="Link to paragraph 12">¶</a>Inserting this value in <span class="nowrap"><img alt="left bracket normal upper A right bracket" data-tex="\({[\mathrm{A}]}\)" src="images/1849.svg" style="vertical-align: -0.566ex; width: 2.955ex; height: 2.262ex;" id="img_images_1849.svg">,</span> we get
+<span class="align-center"><img alt="y equals g left brace StartFraction a dot sine 2 pi n t minus 2 pi n b dot cosine 2 pi n t Over a squared plus 4 pi squared n squared b squared EndFraction right brace period" data-tex="\[ y=g\left\{\frac{a \cdot \sin 2 \pi n t-2 \pi n b \cdot \cos 2 \pi n t}{a^{2}+4 \pi^{2} n^{2} b^{2}}\right\}. \]" src="images/1850.svg" style="vertical-align: -1.817ex; width: 38.513ex; height: 4.916ex;" id="img_images_1850.svg"></span></p>
+
+<p><a class="cite" id="p13" href="#p13" aria-label="Link to paragraph 13">¶</a>To simplify still further, let us imagine an angle <img alt="phi" data-tex="\({\phi}\)" src="images/82.svg" style="vertical-align: -0.464ex; width: 1.348ex; height: 2.034ex;" id="img_images_82.svg_2"> such that
+<img alt="tangent phi equals" data-tex="\({\tan \phi=}\)" src="images/1851.svg" style="vertical-align: -0.464ex; width: 7.383ex; height: 2.034ex;" id="img_images_1851.svg"> <span class="nowrap"><img alt="StartFraction 2 pi n b Over a EndFraction" data-tex="\({\dfrac{2 \pi n b}{a}}\)" src="images/1846.svg" style="vertical-align: -1.577ex; width: 5.744ex; height: 4.676ex;" id="img_images_1846.svg_1">.</span></p>
+
+<p><span class="pagenum" id="Page_239">[Pg 239]</span></p>
+
+<p><a class="cite" id="p14" href="#p14" aria-label="Link to paragraph 14">¶</a>Then
+<span class="align-center"><img alt="sine phi equals StartFraction 2 pi n b Over StartRoot a squared plus 4 pi squared n squared b squared EndRoot EndFraction comma" data-tex="\[ \sin \phi=\frac{2 \pi n b}{\sqrt{a^{2}+4 \pi^{2} n^{2} b^{2}}}, \]" src="images/1852.svg" style="vertical-align: -2.308ex; width: 23.737ex; height: 5.407ex;" id="img_images_1852.svg"></span>
+and
+<span class="align-center"><img alt="cosine phi equals StartFraction a Over StartRoot a squared plus 4 pi squared n squared b squared EndRoot EndFraction period" data-tex="\[ \cos \phi=\frac{a}{\sqrt{a^{2}+4 \pi^{2} n^{2} b^{2}}}. \]" src="images/1853.svg" style="vertical-align: -2.308ex; width: 23.986ex; height: 4.837ex;" id="img_images_1853.svg"></span></p>
+
+<p class="nind"><a class="cite" id="p15" href="#p15" aria-label="Link to paragraph 15">¶</a>Substituting these, we get:
+<span class="align-center"><img alt="y equals g StartFraction cosine phi dot sine 2 pi n t minus sine phi dot cosine 2 pi n t Over StartRoot a squared plus 4 pi squared n squared b squared EndRoot EndFraction comma" data-tex="\[ y=g \frac{\cos \phi \cdot \sin 2 \pi n t-\sin \phi \cdot \cos 2 \pi n t}{\sqrt{a^{2}+4 \pi^{2} n^{2} b^{2}}}, \]" src="images/1854.svg" style="vertical-align: -2.308ex; width: 37.87ex; height: 5.407ex;" id="img_images_1854.svg"></span>
+which may be written
+<span class="align-center"><img alt="y equals g StartFraction sine left parenthesis 2 pi n t minus phi right parenthesis Over StartRoot a squared plus 4 pi squared n squared b squared EndRoot EndFraction comma" data-tex="\[ y=g \frac{\sin (2 \pi n t-\phi)}{\sqrt{a^{2}+4 \pi^{2} n^{2} b^{2}}}, \]" src="images/1855.svg" style="vertical-align: -2.308ex; width: 21.421ex; height: 5.602ex;" id="img_images_1855.svg"></span>
+which is <i>the solution</i> desired.</p>
+
+<p><a class="cite" id="p16" href="#p16" aria-label="Link to paragraph 16">¶</a>This is indeed none other than the equation of an alternating electric
+current, where <img alt="g" data-tex="\({g}\)" src="images/1821.svg" style="vertical-align: -0.464ex; width: 1.079ex; height: 1.464ex;" id="img_images_1821.svg_1"> represents the amplitude of the electromotive
+force, <img alt="n" data-tex="\({n}\)" src="images/138.svg" style="vertical-align: -0.025ex; width: 1.357ex; height: 1.025ex;" id="img_images_138.svg_27"> the frequency, <img alt="a" data-tex="\({a}\)" src="images/40.svg" style="vertical-align: -0.025ex; width: 1.197ex; height: 1.025ex;" id="img_images_40.svg_19"> the resistance, <img alt="b" data-tex="\({b}\)" src="images/41.svg" style="vertical-align: -0.025ex; width: 0.971ex; height: 1.595ex;" id="img_images_41.svg_11"> the coefficient
+of self-induction of the circuit, and <img alt="phi" data-tex="\({\phi}\)" src="images/82.svg" style="vertical-align: -0.464ex; width: 1.348ex; height: 2.034ex;" id="img_images_82.svg_3"> is an angle of lag.</p>
+
+<hr class="tb"></article>
+<nav aria-label="Reading order"><a href="forced.html">Previous · Constant forcing and equilibrium</a> <a href="integratingfactor.html">Next · Exact equations and integrating factors</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice">Reading only</nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

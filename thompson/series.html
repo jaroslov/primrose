@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exponential series · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#series">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XIV</small>
+<h1>Exponential series</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XIV">Full chapter</a></div>
+
+<article><p><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a><i>The Exponential Series</i>. We shall have need of yet another
+series.</p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Let us, again making use of the binomial theorem, expand the
+expression <span class="nowrap"><img alt="left parenthesis 1 plus StartFraction 1 Over n EndFraction right parenthesis Superscript n x" data-tex="\({\left(1+\dfrac{1}{n}\right)^{n x}}\)" src="images/1071.svg" style="vertical-align: -1.801ex; width: 11.313ex; height: 4.927ex;" id="img_images_1071.svg">,</span> which is the same as
+<img alt="epsilon Superscript x" data-tex="\({\epsilon^{x}}\)" src="images/1072.svg" style="vertical-align: -0.025ex; width: 2.021ex; height: 1.553ex;" id="img_images_1072.svg"> when we make <img alt="n" data-tex="\({n}\)" src="images/138.svg" style="vertical-align: -0.025ex; width: 1.357ex; height: 1.025ex;" id="img_images_138.svg_23"> indefinitely great.</p>
+
+<p><span class="pagenum" id="Page_139">[Pg 139]</span></p>
+
+<div class="pg_body_wrapper"><span class="align-center"><img alt="StartLayout 1st Row 1st Column epsilon Superscript x Baseline equals 2nd Column 1 Superscript n x Baseline plus n x StartStartFraction 1 Superscript n x minus 1 Baseline left parenthesis StartFraction 1 Over n EndFraction right parenthesis OverOver 1 factorial EndEndFraction plus n x left parenthesis n x minus 1 right parenthesis StartFraction 1 Superscript n x minus 2 Baseline left parenthesis StartFraction 1 Over n EndFraction right parenthesis squared Over 2 factorial EndFraction 2nd Row 1st Column Blank 2nd Column plus n x left parenthesis n x minus 1 right parenthesis left parenthesis n x minus 2 right parenthesis StartFraction 1 Superscript n x minus 3 Baseline left parenthesis StartFraction 1 Over n EndFraction right parenthesis cubed Over 3 factorial EndFraction plus etc period 3rd Row 1st Column equals 2nd Column 1 plus x plus StartFraction 1 Over 2 factorial EndFraction dot StartFraction n squared x squared minus n x Over n squared EndFraction plus StartFraction 1 Over 3 factorial EndFraction dot StartFraction n cubed x cubed minus 3 n squared x squared plus 2 n x Over n cubed EndFraction plus etc period 4th Row 1st Column equals 2nd Column 1 plus x plus StartStartFraction x squared minus StartFraction x Over n EndFraction OverOver 2 factorial EndEndFraction plus StartStartFraction x cubed minus StartFraction 3 x squared Over n EndFraction plus StartFraction 2 x Over n squared EndFraction OverOver 3 factorial EndEndFraction plus etc period EndLayout" data-tex="\[ \begin{aligned} \epsilon^{x}= &amp; 1^{n x}+n x \frac{1^{n x-1}\left(\frac{1}{n}\right)}{1!}+n x(n x-1) \frac{1^{n x-2}\left(\frac{1}{n}\right)^{2}}{2!} \\ &amp; +n x(n x-1)(n x-2) \frac{1^{n x-3}\left(\frac{1}{n}\right)^{3}}{3!}+\text     { etc. } \\ = &amp; 1+x+\frac{1}{2!} \cdot \frac{n^{2} x^{2}-n x}{n^{2}}+\frac{1}{3!} \cdot \frac{n^{3} x^{3}-3 n^{2} x^{2}+2 n x}{n^{3}}+\text     { etc. } \\ = &amp; 1+x+\frac{x^{2}-\frac{x}{n}}{2!}+\frac{x^{3}-\frac{3 x^{2}}{n}+\frac{2 x}{n^{2}}}{3!}+\text { etc. } \end{aligned} \]" src="images/1073.svg" style="vertical-align: -11.678ex; width: 63.433ex; height: 24.487ex;" id="img_images_1073.svg"></span></div>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>But, when <img alt="n" data-tex="\({n}\)" src="images/138.svg" style="vertical-align: -0.025ex; width: 1.357ex; height: 1.025ex;" id="img_images_138.svg_24"> is made indefinitely great, this simplifies down to the
+following:
+<span class="align-center"><img alt="epsilon Superscript x Baseline equals 1 plus x plus StartFraction x squared Over 2 factorial EndFraction plus StartFraction x cubed Over 3 factorial EndFraction plus StartFraction x Superscript 4 Baseline Over 4 factorial EndFraction plus etc period period period period" data-tex="\[ \epsilon^{x}=1+x+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+\frac{x^{4}}{4!}+\text { etc.... } \]" src="images/1074.svg" style="vertical-align: -1.602ex; width: 38.031ex; height: 5.036ex;" id="img_images_1074.svg"></span></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>This series is called <i>the exponential series</i>.</p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>The great reason why <img alt="epsilon" data-tex="\({\epsilon}\)" src="images/1057.svg" style="vertical-align: -0.025ex; width: 0.919ex; height: 1ex;" id="img_images_1057.svg_2"> is regarded of importance is that
+<img alt="epsilon Superscript x" data-tex="\({\epsilon^{x}}\)" src="images/1072.svg" style="vertical-align: -0.025ex; width: 2.021ex; height: 1.553ex;" id="img_images_1072.svg_1"> possesses a property, not possessed by any other
+function of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_166">,</span> that <i>when you differentiate it its value remains
+unchanged</i>; or, in other words, its differential coefficient is the
+same as itself. This can be instantly seen by differentiating it with
+respect to <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_167">,</span> thus:
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column StartFraction d left parenthesis epsilon Superscript x Baseline right parenthesis Over d x EndFraction equals 0 plus 1 plus StartFraction 2 x Over 1 dot 2 EndFraction plus StartFraction 3 x squared Over 1 dot 2 dot 3 EndFraction 2nd Column plus StartFraction 4 x cubed Over 1 dot 2 dot 3 dot 4 EndFraction 2nd Row 1st Column Blank 2nd Column plus StartFraction 5 x Superscript 4 Baseline Over 1 dot 2 dot 3 dot 4 dot 5 EndFraction plus etc period 3rd Row 1st Column or equals 1 plus x plus StartFraction x squared Over 1 dot 2 EndFraction plus StartFraction x cubed Over 1 dot 2 dot 3 EndFraction 2nd Column plus StartFraction x Superscript 4 Baseline Over 1 dot 2 dot 3 dot 4 EndFraction plus etc period EndLayout" data-tex="\[ \begin{aligned} \frac{d\left(\epsilon^{x}\right)}{d x}=0+1+\frac{2 x}{1 \cdot 2}+\frac{3 x^{2}}{1 \cdot 2 \cdot 3} &amp; +\frac{4 x^{3}}{1 \cdot 2 \cdot 3 \cdot 4} \\ &amp; +\frac{5 x^{4}}{1 \cdot 2 \cdot 3 \cdot 4 \cdot 5}+\text { etc. } \\ \text{or}\quad =1+x+\frac{x^{2}}{1 \cdot 2}+\frac{x^{3}}{1 \cdot 2 \cdot 3} &amp; +\frac{x^{4}}{1 \cdot 2 \cdot 3 \cdot 4}+\text { etc. } \end{aligned} \]" src="images/1075.svg" style="vertical-align: -7.658ex; width: 56.199ex; height: 16.447ex;" id="img_images_1075.svg"></span>
+which is exactly the same as the original series.</p>
+
+<div class="pg_body_wrapper"><span class="pagenum" id="Page_140">[Pg 140]</span></div>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Now we might have gone to work the other way, and said: Go to; let us
+find a function of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_168">,</span> such that its differential coefficient is
+the same as itself. Or, is there any expression, involving only powers
+of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_169">,</span> which is unchanged by differentiation? Accordingly; let us
+<i>assume</i> as a general expression that
+<span class="align-center"><img alt="y equals upper A plus upper B x plus upper C x squared plus upper D x cubed plus upper E x Superscript 4 Baseline plus etc period comma" data-tex="\[ y=A+B x+C x^{2}+D x^{3}+E x^{4}+\text { etc., } \]" src="images/1076.svg" style="vertical-align: -0.464ex; width: 40.483ex; height: 2.481ex;" id="img_images_1076.svg"></span>
+(in which the coefficients <span class="nowrap"><img alt="upper A comma upper B comma upper C" data-tex="\({A, B, C}\)" src="images/945.svg" style="vertical-align: -0.437ex; width: 7.146ex; height: 2.057ex;" id="img_images_945.svg_1">,</span> etc. will have to be
+determined), and differentiate it.
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals upper B plus 2 upper C x plus 3 upper D x squared plus 4 upper E x cubed plus etc period" data-tex="\[ \frac{d y}{d x}=B+2 C x+3 D x^{2}+4 E x^{3}+\text { etc }. \]" src="images/1077.svg" style="vertical-align: -1.577ex; width: 38.861ex; height: 4.676ex;" id="img_images_1077.svg"></span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Now, if this new expression is really to be the same as that from
+which it was derived, it is clear that <img alt="upper A" data-tex="\({A}\)" src="images/52.svg" style="vertical-align: 0; width: 1.697ex; height: 1.62ex;" id="img_images_52.svg_7"> <i>must</i> <span class="nowrap"><img alt="equals upper B" data-tex="\({=B}\)" src="images/1078.svg" style="vertical-align: 0; width: 4.106ex; height: 1.545ex;" id="img_images_1078.svg">;</span> that
+<span class="nowrap"><img alt="upper C equals StartFraction upper B Over 2 EndFraction equals StartFraction upper A Over 1 dot 2 EndFraction" data-tex="\({C=\dfrac{B}{2}=\dfrac{A}{1 \cdot 2}}\)" src="images/1079.svg" style="vertical-align: -1.552ex; width: 15.359ex; height: 4.701ex;" id="img_images_1079.svg">;</span> that <span class="nowrap"><img alt="upper D equals StartFraction upper C Over 3 EndFraction equals StartFraction upper A Over 1 dot 2 dot 3 EndFraction" data-tex="\({D=\dfrac{C}{3}=\dfrac{A}{1\cdot 2 \cdot 3}}\)" src="images/1080.svg" style="vertical-align: -1.602ex; width: 18.281ex; height: 4.751ex;" id="img_images_1080.svg">;</span>
+that <span class="nowrap"><img alt="upper E equals StartFraction upper D Over 4 EndFraction equals StartFraction upper A Over 1 dot 2 dot 3 dot 4 EndFraction" data-tex="\({E=\dfrac{D}{4}=\dfrac{A}{1 \cdot 2 \cdot 3\cdot 4}}\)" src="images/1081.svg" style="vertical-align: -1.602ex; width: 21.06ex; height: 4.751ex;" id="img_images_1081.svg">,</span> etc.</p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>The law of change is therefore that
+<span class="align-center"><img alt="y equals upper A left parenthesis 1 plus StartFraction x Over 1 EndFraction plus StartFraction x squared Over 1 dot 2 EndFraction plus StartFraction x cubed Over 1 dot 2 dot 3 EndFraction plus StartFraction x Superscript 4 Baseline Over 1 dot 2 dot 3 dot 4 EndFraction plus etc period right parenthesis period" data-tex="\[ y=A\left(1+\frac{x}{1}+\frac{x^{2}}{1 \cdot 2}+\frac{x^{3}}{1 \cdot 2 \cdot 3}+\frac{x^{4}}{1 \cdot 2 \cdot 3 \cdot 4}+\text { etc. }\right). \]" src="images/1082.svg" style="vertical-align: -2.14ex; width: 55.78ex; height: 5.574ex;" id="img_images_1082.svg"></span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>If, now, we take <img alt="upper A equals 1" data-tex="\({A=1}\)" src="images/909.svg" style="vertical-align: 0; width: 5.845ex; height: 1.62ex;" id="img_images_909.svg_2"> for the sake of further simplicity, we have
+<span class="align-center"><img alt="y equals 1 plus StartFraction x Over 1 EndFraction plus StartFraction x squared Over 1 dot 2 EndFraction plus StartFraction x cubed Over 1 dot 2 dot 3 EndFraction plus StartFraction x Superscript 4 Baseline Over 1 dot 2 dot 3 dot 4 EndFraction plus etc period" data-tex="\[ y=1+\frac{x}{1}+\frac{x^{2}}{1 \cdot 2}+\frac{x^{3}}{1 \cdot 2 \cdot 3}+\frac{x^{4}}{1 \cdot 2 \cdot 3 \cdot 4}+\text { etc. } \]" src="images/1083.svg" style="vertical-align: -1.602ex; width: 49.37ex; height: 5.036ex;" id="img_images_1083.svg"></span></p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>Differentiating it any number of times will give always the same series
+over again.</p>
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a>If, now, we take the particular case of <span class="nowrap"><img alt="upper A equals 1" data-tex="\({A=1}\)" src="images/909.svg" style="vertical-align: 0; width: 5.845ex; height: 1.62ex;" id="img_images_909.svg_3">,</span> and evaluate the
+<span class="pagenum" id="Page_141">[Pg 141]</span>
+series, we shall get simply
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column when x equals 1 comma 2nd Column y equals 2.718281 etc period semicolon 3rd Column that is comma y equals epsilon semicolon 2nd Row 1st Column when x equals 2 comma 2nd Column y equals left parenthesis 2.718281 etc period right parenthesis squared semicolon 3rd Column that is comma y equals epsilon squared semicolon 3rd Row 1st Column when x equals 3 comma 2nd Column y equals left parenthesis 2.718281 etc period right parenthesis cubed semicolon 3rd Column that is comma y equals epsilon cubed semicolon EndLayout" data-tex="\[ \begin{array}{lll} \text { when } x=1, &amp; y=2.718281 \text { etc. }; &amp; \text { that is, } y=\epsilon; \\ \text { when } x=2, &amp; y=(2.718281 \text { etc. })^{2};     &amp; \text { that is, } y=\epsilon^{2}; \\ \text { when } x=3, &amp; y=(2.718281 \text { etc. })^{3}; &amp; \text { that is, } y=\epsilon^{3}; \end{array} \]" src="images/1084.svg" style="vertical-align: -4.206ex; width: 55.798ex; height: 9.543ex;" id="img_images_1084.svg"></span>
+and therefore
+<span class="align-center"><img alt="when x equals x comma y equals left parenthesis 2.718281 etc period right parenthesis Superscript x Baseline semicolon that is comma y equals epsilon Superscript x Baseline comma" data-tex="\[ \text { when } x=x, \quad y=(2.718281 \text { etc. })^{x}; \quad \text { that is, } y=\epsilon^{x}, \]" src="images/1085.svg" style="vertical-align: -0.561ex; width: 54.683ex; height: 2.253ex;" id="img_images_1085.svg"></span>
+thus finally demonstrating that
+<span class="align-center"><img alt="epsilon Superscript x Baseline equals 1 plus StartFraction x Over 1 EndFraction plus StartFraction x squared Over 1 dot 2 EndFraction plus StartFraction x cubed Over 1 dot 2 dot 3 EndFraction plus StartFraction x Superscript 4 Baseline Over 1 dot 2 dot 3 dot 4 EndFraction plus etc period" data-tex="\[ \epsilon^{x}=1+\frac{x}{1}+\frac{x^{2}}{1 \cdot 2}+\frac{x^{3}}{1 \cdot 2 \cdot 3}+\frac{x^{4}}{1 \cdot 2 \cdot 3 \cdot 4}+\text { etc. } \]" src="images/1086.svg" style="vertical-align: -1.602ex; width: 50.283ex; height: 5.036ex;" id="img_images_1086.svg"></span></p>
+
+<p><a class="cite" id="p12" href="#p12" aria-label="Link to paragraph 12">¶</a>[<span class="allsmcap">Note</span>.—<i>How to read exponentials</i>. For the benefit
+of those who have no tutor at hand it may be of use to state that
+<img alt="epsilon Superscript x" data-tex="\({\epsilon^{x}}\)" src="images/1072.svg" style="vertical-align: -0.025ex; width: 2.021ex; height: 1.553ex;" id="img_images_1072.svg_2"> is read as "<i>epsilon to the eksth power</i>;" or
+some people read it "<i>exponential eks</i>." So <img alt="epsilon Superscript p t" data-tex="\({\epsilon^{p t}}\)" src="images/1087.svg" style="vertical-align: -0.025ex; width: 2.489ex; height: 1.848ex;" id="img_images_1087.svg">
+is read "<i>epsilon to the pee-teeth-power</i>" or "<i>exponential
+pee tee</i>." Take some similar expressions:—Thus, <img alt="epsilon Superscript negative 2" data-tex="\({\epsilon^{-2}}\)" src="images/1088.svg" style="vertical-align: -0.025ex; width: 3.151ex; height: 1.912ex;" id="img_images_1088.svg">
+is read "<i>epsilon to the minus two power</i>" or "<i>exponential
+minus two</i>." <img alt="epsilon Superscript minus a x" data-tex="\({\epsilon^{-a x}}\)" src="images/1089.svg" style="vertical-align: -0.025ex; width: 4.112ex; height: 1.779ex;" id="img_images_1089.svg"> is read "<i>epsilon to the minus
+ay-eksth</i>" or "<i>exponential minus ay-eks</i>."]</p>
+
+<p><a class="cite" id="p13" href="#p13" aria-label="Link to paragraph 13">¶</a>Of course it follows that <img alt="epsilon Superscript y" data-tex="\({\epsilon^{y}}\)" src="images/1090.svg" style="vertical-align: -0.025ex; width: 1.89ex; height: 1.553ex;" id="img_images_1090.svg"> remains unchanged if
+differentiated with respect to <span class="nowrap"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_131">.</span> Also <span class="nowrap"><img alt="epsilon Superscript a x" data-tex="\({\epsilon^{a x}}\)" src="images/1091.svg" style="vertical-align: -0.025ex; width: 2.868ex; height: 1.553ex;" id="img_images_1091.svg">,</span> which is
+equal to <span class="nowrap"><img alt="left parenthesis epsilon Superscript a Baseline right parenthesis Superscript x" data-tex="\({\left(\epsilon^{a}\right)^{x}}\)" src="images/1092.svg" style="vertical-align: -0.561ex; width: 4.816ex; height: 2.343ex;" id="img_images_1092.svg">,</span> will, when differentiated
+with respect to <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_170">,</span> be <span class="nowrap"><img alt="a epsilon Superscript a x" data-tex="\({a \epsilon^{a x}}\)" src="images/1093.svg" style="vertical-align: -0.025ex; width: 4.065ex; height: 1.553ex;" id="img_images_1093.svg">,</span> because <img alt="a" data-tex="\({a}\)" src="images/40.svg" style="vertical-align: -0.025ex; width: 1.197ex; height: 1.025ex;" id="img_images_40.svg_9"> is a
+constant.</p></article>
+<nav aria-label="Reading order"><a href="growth.html">Previous · The exponential function</a> <a href="logarithms.html">Next · Natural logarithms</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice">Reading only</nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

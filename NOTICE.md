@@ -1,0 +1,61 @@
+# Licensing and source credits
+
+## Original work
+
+The original software, including compiler tools, server, browser logic,
+generators and tests, is licensed under [BSD-2-Clause](LICENSE).
+Original documentation and independently authored educational content,
+including the addition pilot, are © 2026 Jacob N. Smith and Primrose
+contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Credit [Primrose](https://github.com/jaroslov/primrose) and identify changes.
+
+These grants exclude third-party material and learner submissions. A file
+can contain both software and lesson text. The following source-specific
+terms govern the adapted instructional material wherever it appears.
+
+## Bluebonnet Learning secondary mathematics
+
+The Grades 6–8 compiler indexes the six Edition 1 student volumes locally.
+The equation pilot links selected objectives to newly generated integer
+equations, explanations, rubrics and prerequisite gates. Its instructional
+content carries the same credit and license below. Source openings include
+[Grade 6, Volume 2](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_SE_Vol_2.pdf#page=165),
+[Grade 7, Volume 1](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G7_SE_Vol_1.pdf#page=509)
+and [Grade 8, Volume 2](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G8_SE_Vol_2.pdf#page=205).
+
+The Grade 6 equivalent-ratios pilot adapts the four-model exercise from
+Module 2, Topic 1, Lesson 6. Primrose changes the exercises, examples,
+sequence, grading criteria and branching rules. The following credit
+applies to that educational content and source excerpts in the web views,
+source map and printed worksheets.
+
+© 2024 Texas Education Agency. Portions © 2021 Carnegie Learning, Inc.
+
+This work is based on original works of the Texas Education Agency and
+Carnegie Learning, Inc. This work is made available under a Creative
+Commons Attribution-Non-Commercial-4.0 International License. This does
+not in any way imply endorsement by those authors of this work.
+
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+
+- [Student Edition, Volume 1, PDF page 352](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_SE_Vol_1.pdf#page=352)
+- [Teacher Edition, Volume 1, PDF page 602](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_TE_Vol_1.pdf#page=602)
+- [Family Guide, PDF page 39](https://d1yqpar94jqbqm.cloudfront.net/documents/BL_G6_FG.pdf#page=39)
+
+## Bluebonnet Learning elementary mathematics
+
+The optional [Grade 1 Module 2 teacher edition](https://d1yqpar94jqbqm.cloudfront.net/documents/BLMath_Gr1_M2_TE_ENG.pdf#page=418)
+is © 2024 Texas Education Agency and draws on Great Minds’ Eureka Math®
+K–5 PDF Files. The local index and map extract and reorganize objectives,
+standards and references. The book, index and map are excluded from the
+repository. See [TEA's K–5 terms](https://tea.texas.gov/curriculum-and-instruction/instructional-materials/tea-available-materials/k-5-math-open-education-resources-oer-license)
+and verify the applicable edition and license before distributing outputs.
+
+## PDF.js
+
+The grade importer bundles Mozilla's [PDF.js](https://github.com/mozilla/pdf.js),
+Apache License 2.0. The files in `web/vendor/pdfjs` are the legacy browser and
+worker builds from `pdfjs-dist@6.5.438`, renamed from .mjs to .js for static
+hosting. The distribution license is included as LICENSE.txt. The npm tarball
+has SHA-512 integrity
+`vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA==`.

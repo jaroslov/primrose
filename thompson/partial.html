@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One variable at a time · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#partial">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XVI</small>
+<h1>One variable at a time</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XVI">Full chapter</a></div>
+
+<article><div class="chapter">
+<p><span class="pagenum" id="Page_172">[Pg 172]</span></p>
+<h2 class="nobreak" id="CHAPTER_XVI">CHAPTER XVI.<br>
+<span class="allsmcap">PARTIAL DIFFERENTIATION.</span></h2>
+</div>
+
+<p class="nind"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+WE sometimes come across quantities that are functions of more
+than one independent variable. Thus, we may find a case where <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_148">
+depends on two other variable quantities, one of which we will call
+<img alt="u" data-tex="\({u}\)" src="images/5.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_5.svg_13"> and the other <span class="nowrap"><img alt="v" data-tex="\({v}\)" src="images/264.svg" style="vertical-align: -0.025ex; width: 1.097ex; height: 1.025ex;" id="img_images_264.svg_13">.</span> In symbols
+<span class="align-center"><img alt="y equals f left parenthesis u comma v right parenthesis period" data-tex="\[ y=f(u, v). \]" src="images/1394.svg" style="vertical-align: -0.561ex; width: 11.161ex; height: 2.253ex;" id="img_images_1394.svg"></span></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Take the simplest concrete case.</p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Let <span class="nowrap"><img alt="y equals u times v" data-tex="\({\quad y=u \times v}\)" src="images/1395.svg" style="vertical-align: -0.464ex; width: 11.545ex; height: 1.575ex;" id="img_images_1395.svg">.</span></p>
+
+<p class="nind"><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>
+What are we to do? If we were to treat <img alt="v" data-tex="\({v}\)" src="images/264.svg" style="vertical-align: -0.025ex; width: 1.097ex; height: 1.025ex;" id="img_images_264.svg_14"> as a constant, and
+differentiate with respect to <span class="nowrap"><img alt="u" data-tex="\({u}\)" src="images/5.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_5.svg_14">,</span> we should get
+<span class="align-center"><img alt="d y Subscript v Baseline equals v d u semicolon" data-tex="\[ d y_{v}=v d u; \]" src="images/1396.svg" style="vertical-align: -0.464ex; width: 10.463ex; height: 2.034ex;" id="img_images_1396.svg"></span>
+or if we treat <img alt="u" data-tex="\({u}\)" src="images/5.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_5.svg_15"> as a constant, and differentiate with respect to
+<span class="nowrap"><img alt="v" data-tex="\({v}\)" src="images/264.svg" style="vertical-align: -0.025ex; width: 1.097ex; height: 1.025ex;" id="img_images_264.svg_15">,</span> we should have:
+<span class="align-center"><img alt="d y Subscript u Baseline equals u d v period" data-tex="\[ d y_{u}=u d v. \]" src="images/1397.svg" style="vertical-align: -0.464ex; width: 10.602ex; height: 2.034ex;" id="img_images_1397.svg"></span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>The little letters here put as subscripts are to show which quantity
+has been taken as constant in the operation.</p>
+
+<p><span class="pagenum" id="Page_173">[Pg 173]</span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Another way of indicating that the differentiation has been performed
+only <i>partially</i>, that is, has been performed only with respect
+to one of the independent variables, is to write the differential
+coefficients with Greek deltas, like <span class="nowrap"><img alt="partial differential" data-tex="\({\partial}\)" src="images/1398.svg" style="vertical-align: -0.05ex; width: 1.281ex; height: 1.67ex;" id="img_images_1398.svg">,</span> instead of little
+<span class="nowrap"><img alt="d" data-tex="\({d}\)" src="images/1.svg" style="vertical-align: -0.025ex; width: 1.176ex; height: 1.595ex;" id="img_images_1.svg_3">.</span> In this way
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column StartFraction partial differential y Over partial differential u EndFraction equals v comma 2nd Row 1st Column Blank 2nd Column StartFraction partial differential y Over partial differential v EndFraction equals u period EndLayout" data-tex="\[ \begin{aligned} &amp; \frac{\partial y}{\partial u}=v, \\ &amp; \frac{\partial y}{\partial v}=u. \end{aligned} \]" src="images/1399.svg" style="vertical-align: -4.525ex; width: 8.325ex; height: 10.181ex;" id="img_images_1399.svg"></span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>If we put in these values for <img alt="v" data-tex="\({v}\)" src="images/264.svg" style="vertical-align: -0.025ex; width: 1.097ex; height: 1.025ex;" id="img_images_264.svg_16"> and <img alt="u" data-tex="\({u}\)" src="images/5.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_5.svg_16"> respectively, we shall
+have
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column d y Subscript v Baseline 2nd Column equals StartFraction partial differential y Over partial differential u EndFraction d u comma 2nd Row 1st Column d y Subscript u Baseline 2nd Column equals StartFraction partial differential y Over partial differential v EndFraction d v comma EndLayout right brace which are partial differentials period" data-tex="\[ \left.\begin{array}{rl} d y_{v} &amp; =\frac{\partial y}{\partial u} d u, \\ d y_{u} &amp; =\frac{\partial y}{\partial v} d v, \end{array}\right\} \quad \text { which are } \textit{partial differentials. } \]" src="images/1400.svg" style="vertical-align: -3.231ex; width: 54.556ex; height: 7.593ex;" id="img_images_1400.svg"></span></p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>But, if you think of it, you will observe that the total variation of
+<img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_149"> depends on <i>both</i> these things at the same time. That is to
+say, if both are varying, the real <img alt="d y" data-tex="\({d y}\)" src="images/19.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_19.svg_25"> ought to be written
+<span class="align-center"><img alt="d y equals StartFraction partial differential y Over partial differential u EndFraction d u plus StartFraction partial differential y Over partial differential v EndFraction d v semicolon" data-tex="\[ d y=\frac{\partial y}{\partial u} d u+\frac{\partial y}{\partial v} d v; \]" src="images/1401.svg" style="vertical-align: -1.602ex; width: 20.396ex; height: 4.751ex;" id="img_images_1401.svg"></span>
+and this is called a <i>total differential</i>. In some books it is
+written <span class="nowrap"><img alt="d y equals left parenthesis StartFraction d y Over d u EndFraction right parenthesis d u plus left parenthesis StartFraction d y Over d v EndFraction right parenthesis d v" data-tex="\({d y= \left(\dfrac{d y}{d u}\right) d u+\left(\dfrac{d y}{d v}\right) d v}\)" src="images/1402.svg" style="vertical-align: -1.801ex; width: 26.313ex; height: 4.9ex;" id="img_images_1402.svg">.</span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a><i>Example</i> (1). Find the partial differential coefficients of the
+expression <span class="nowrap"><img alt="w equals 2 a x squared plus 3 b x y plus 4 c y cubed" data-tex="\({w=2 a x^{2}+3 b x y+4 c y^{3}}\)" src="images/1403.svg" style="vertical-align: -0.464ex; width: 23.49ex; height: 2.351ex;" id="img_images_1403.svg">.</span> The answers are:
+<span class="align-center"><img alt="StartLayout 1st Row  StartFraction partial differential w Over partial differential x EndFraction equals 4 a x plus 3 b y period 2nd Row  StartFraction partial differential w Over partial differential y EndFraction equals 3 b x plus 12 c y squared period EndLayout right brace" data-tex="\[ \left.\begin{array}{l} \frac{\partial w}{\partial x}=4 a x+3 b y. \\ \frac{\partial w}{\partial y}=3 b x+12 c y^{2}. \end{array}\right\} \]" src="images/1404.svg" style="vertical-align: -3.172ex; width: 22.767ex; height: 7.474ex;" id="img_images_1404.svg"></span></p>
+
+<p><span class="pagenum" id="Page_174">[Pg 174]</span></p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>The first is obtained by supposing <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_150"> constant, the second is
+obtained by supposing <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_183"> constant; then
+<span class="align-center"><img alt="d w equals left parenthesis 4 a x plus 3 b y right parenthesis d x plus left parenthesis 3 b x plus 12 c y squared right parenthesis d y period" data-tex="\[ d w=(4 a x+3 b y) d x+\left(3 b x+12 c y^{2}\right) d y. \]" src="images/1405.svg" style="vertical-align: -0.785ex; width: 39.272ex; height: 2.785ex;" id="img_images_1405.svg"></span></p>
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a><i>Example</i> (2). Let <span class="nowrap"><img alt="z equals x Superscript y" data-tex="\({z=x^{y}}\)" src="images/1406.svg" style="vertical-align: -0.025ex; width: 6.339ex; height: 1.553ex;" id="img_images_1406.svg">.</span> Then, treating first <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_151"> and
+then <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_184"> as constant, we get in the usual way
+<span class="align-center"><img alt="StartLayout 1st Row  StartFraction partial differential z Over partial differential x EndFraction equals y x Superscript y minus 1 Baseline comma 2nd Row  StartFraction partial differential z Over partial differential y EndFraction equals x Superscript y Baseline times log Subscript epsilon Baseline x comma EndLayout right brace" data-tex="\[ \left.\begin{array}{l} \frac{\partial z}{\partial x}=y x^{y-1}, \\ \frac{\partial z}{\partial y}=x^{y} \times \log_{\epsilon} x, \end{array}\right\} \]" src="images/1407.svg" style="vertical-align: -3.172ex; width: 21.337ex; height: 7.474ex;" id="img_images_1407.svg"></span>
+so that <span class="nowrap"><img alt="d z equals y x Superscript y minus 1 Baseline d x plus x Superscript y Baseline log Subscript epsilon Baseline x d y" data-tex="\({d z=y x^{y-1} d x+x^{y} \log_{\epsilon} x d y}\)" src="images/1408.svg" style="vertical-align: -0.564ex; width: 26.233ex; height: 2.45ex;" id="img_images_1408.svg">.</span></p></article>
+<nav aria-label="Reading order"><a href="XIV-15.html">Previous · XIV · 15</a> <a href="total.html">Next · Total differentials and applications</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/calculus/partial">Differentiation · Partial derivatives</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

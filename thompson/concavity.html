@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Change of slope and tests for extrema · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#concavity">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XII</small>
+<h1>Change of slope and tests for extrema</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XII">Full chapter</a></div>
+
+<article><div class="chapter">
+<p><span class="pagenum" id="Page_109">[Pg 109]</span></p>
+<h2 class="nobreak" id="CHAPTER_XII">CHAPTER XII.<br>
+<span class="allsmcap">Curvature of curves.</span></h2>
+</div>
+
+<p class="nind"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+RETURNING to the process of successive differentiation, it
+may be asked: Why does anybody want to differentiate twice over?
+We know that when the variable quantities are space and time, by
+differentiating twice over we get the acceleration of a moving body,
+and that in the geometrical interpretation, as applied to curves,
+<img alt="StartFraction d y Over d x EndFraction" data-tex="\({\dfrac{d y}{d x}}\)" src="images/48.svg" style="vertical-align: -1.577ex; width: 3.466ex; height: 4.676ex;" id="img_images_48.svg_43"> means the <i>slope</i> of the curve. But what
+can <img alt="StartFraction d squared y Over d x squared EndFraction" data-tex="\({\dfrac{d^{2} y}{d x^{2}}}\)" src="images/397.svg" style="vertical-align: -1.654ex; width: 4.454ex; height: 5.07ex;" id="img_images_397.svg_2"> mean in this case? Clearly it means
+the rate (per unit of length <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_149">) at which the slope is changing-in
+brief, it is <i>a measure of the curvature of the slope</i>.</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_108a">
+<img alt="A staircase approximation below a straight line, with equal Δx steps but constant Δy per step — showing a lower Riemann sum or Euler's method approximation. Each step undershoots the line, illustrating how discrete steps accumulate error beneath a linear function." height="245" src="images/i_108a.jpg" width="300" id="img_images_i_108a.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Fig. 31.</p></figcaption>
+</figure>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_108b">
+<img alt="Same staircase idea but under a concave-up curve — each step's height is taken at the left endpoint, so the staircase consistently undershoots the curve. Illustrates a left Riemann sum (or Euler's method) accumulating increasing error as the slope grows." height="267" src="images/i_108b.jpg" width="300" id="img_images_i_108b.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Fig. 32.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>Suppose a slope constant, as in <a href="pg33283-images.html#i_108a" class="pginternal">Fig. 31</a>.</p>
+
+<p><span class="pagenum" id="Page_110">[Pg 110]</span></p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Here, <img alt="StartFraction d y Over d x EndFraction" data-tex="\({\dfrac{d y}{d x}}\)" src="images/48.svg" style="vertical-align: -1.577ex; width: 3.466ex; height: 4.676ex;" id="img_images_48.svg_44"> is of constant value.</p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Suppose, however, a case in which, like <a href="pg33283-images.html#i_108b" class="pginternal">Fig. 32</a>, the slope itself
+is getting greater upwards, then <span class="nowrap"><img alt="StartStartFraction d left parenthesis StartFraction d y Over d x EndFraction right parenthesis OverOver d x EndEndFraction" data-tex="\({\dfrac{d\left(\dfrac{d y}{dx}\right)}{d x}}\)" src="images/835.svg" style="vertical-align: -1.577ex; width: 9.015ex; height: 7.518ex;" id="img_images_835.svg">,</span>
+that is, <span class="nowrap"><img alt="StartFraction d squared y Over d x squared EndFraction" data-tex="\({\dfrac{d^{2} y}{d x^{2}}}\)" src="images/397.svg" style="vertical-align: -1.654ex; width: 4.454ex; height: 5.07ex;" id="img_images_397.svg_3">,</span> will be
+positive.</p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>If the slope is becoming less as you go to the right (as in <a href="pg33283-images.html#i_078b" class="pginternal">Fig. 14</a>, p.
+80), or as in <a href="pg33283-images.html#i_109a" class="pginternal">Fig. 33</a>, then, even though the curve may be going upward,
+since the change is such as to diminish its slope, its <img alt="StartFraction d squared y Over d x squared EndFraction" data-tex="\({\dfrac{d^{2}y}{d x^{2}}}\)" src="images/836.svg" style="vertical-align: -1.654ex; width: 4.454ex; height: 5.07ex;" id="img_images_836.svg">
+will be <i>negative</i>.</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_109a">
+<img alt="A staircase overshoots a concave-up (now concave-down) curve — each step's height is taken at the left endpoint, which lies above the curve ahead. Illustrates a left Riemann sum overestimating when the function is decreasing in slope (concave-down)." height="267" src="images/i_109a.jpg" width="300" id="img_images_i_109a.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>Fig. 33.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>It is now time to initiate you into another secret-how to tell whether
+the result that you get by "equating to zero" is a maximum or a
+minimum. The trick is this: After you have differentiated (so as to
+get the expression which you equate to zero), you then differentiate a
+second time, and look whether the result of the second differentiation
+is <i>positive</i> or <i>negative</i>. If <img alt="StartFraction d squared y Over d x squared EndFraction" data-tex="\({\dfrac{d^{2} y}{d x^{2}}}\)" src="images/397.svg" style="vertical-align: -1.654ex; width: 4.454ex; height: 5.07ex;" id="img_images_397.svg_4">
+comes out <i>positive</i>, then you know that the value of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_125"> which
+you got was a <i>minimum</i>; but if <img alt="StartFraction d squared y Over d x squared EndFraction" data-tex="\({\dfrac{d^{2} y}{d x^{2}}}\)" src="images/397.svg" style="vertical-align: -1.654ex; width: 4.454ex; height: 5.07ex;" id="img_images_397.svg_5"> comes
+out <i>negative</i>, then the value of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_126"> which you got must be a
+<i>maximum</i>. That's the rule.</p>
+
+<div class="pg_body_wrapper"><span class="pagenum" id="Page_111">[Pg 111]</span></div>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>The reason of it ought to be quite evident. Think of any curve that has
+a minimum point in it (like <a href="pg33283-images.html#i_078b" class="pginternal">Fig. 15</a>, p. 80), or like <a href="pg33283-images.html#i_109b" class="pginternal">Fig. 34</a>, where the
+point of minimum <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_127"> is marked <span class="nowrap"><img alt="upper M" data-tex="\({M}\)" src="images/837.svg" style="vertical-align: 0; width: 2.362ex; height: 1.545ex;" id="img_images_837.svg">,</span> and the curve is <i>concave</i>
+upwards. To the left of <img alt="upper M" data-tex="\({M}\)" src="images/837.svg" style="vertical-align: 0; width: 2.362ex; height: 1.545ex;" id="img_images_837.svg_1"> the slope is downward, that is,
+negative, and is getting less negative. To the right of <img alt="upper M" data-tex="\({M}\)" src="images/837.svg" style="vertical-align: 0; width: 2.362ex; height: 1.545ex;" id="img_images_837.svg_2"> the
+slope has become upward, and is getting more and more upward. Clearly
+the change of slope as the curve passes through <img alt="upper M" data-tex="\({M}\)" src="images/837.svg" style="vertical-align: 0; width: 2.362ex; height: 1.545ex;" id="img_images_837.svg_3"> is such that
+<img alt="StartFraction d squared y Over d x squared EndFraction" data-tex="\({\dfrac{d^{2} y}{d x^{2}}}\)" src="images/397.svg" style="vertical-align: -1.654ex; width: 4.454ex; height: 5.07ex;" id="img_images_397.svg_6"> is <i>positive</i>, for its operation, as
+<img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_150"> increases toward the right, is to convert a downward slope into
+an upward one.</p>
+
+<figure class="figcenter width500" style="width:300px;" id="i_109b">
+<img alt="A concave-up curve with minimum at point M, where arrows show the slope going from negative (left) to positive (right). Labels x and y min. mark the location — illustrating that dy/dx = 0 at M, the classic condition for a minimum turning point." height="271" src="images/i_109b.jpg" width="300" id="img_images_i_109b.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a>Fig. 34.</p></figcaption>
+</figure>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_109c">
+<img alt="Mirror of the previous: a concave-down curve with maximum at M, arrows showing slope positive (left) to negative (right). Labels x and y max. confirm that dy/dx = 0 at M — the condition for a maximum turning point." height="268" src="images/i_109c.jpg" width="300" id="img_images_i_109c.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p12" href="#p12" aria-label="Link to paragraph 12">¶</a>Fig. 35.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p13" href="#p13" aria-label="Link to paragraph 13">¶</a>Similarly, consider any curve that has a maximum point in it (like Fig.
+16, p. 81), or like Fig. 35, where the curve is convex, and the maximum
+point is marked <span class="nowrap"><img alt="upper M" data-tex="\({M}\)" src="images/837.svg" style="vertical-align: 0; width: 2.362ex; height: 1.545ex;" id="img_images_837.svg_4">.</span> In this case, as the curve passes through <img alt="upper M" data-tex="\({M}\)" src="images/837.svg" style="vertical-align: 0; width: 2.362ex; height: 1.545ex;" id="img_images_837.svg_5">
+from left to right, its upward slope is converted into a downward
+or negative slope, so that in this case the "slope of the slope"
+<img alt="StartFraction d squared y Over d x squared EndFraction" data-tex="\({\dfrac{d^{2} y}{d x^{2}}}\)" src="images/397.svg" style="vertical-align: -1.654ex; width: 4.454ex; height: 5.07ex;" id="img_images_397.svg_7"> is <i>negative</i>.</p>
+
+<p><a class="cite" id="p14" href="#p14" aria-label="Link to paragraph 14">¶</a>Go back now to the examples of the last chapter and verify in this
+<span class="pagenum" id="Page_112">[Pg 112]</span>
+way the conclusions arrived at as to whether in any particular case
+there is a maximum or a minimum. You will find below a few worked out
+examples.</p>
+
+<hr class="tb">
+
+<p><a class="cite" id="p15" href="#p15" aria-label="Link to paragraph 15">¶</a>(1) Find the maximum or minimum of</p>
+
+<p><a class="cite" id="p16" href="#p16" aria-label="Link to paragraph 16">¶</a>(a) <span class="nowrap"><img alt="y equals 4 x squared minus 9 x minus 6" data-tex="\({y=4 x^{2}-9 x-6}\)" src="images/838.svg" style="vertical-align: -0.464ex; width: 16.627ex; height: 2.351ex;" id="img_images_838.svg">;</span></p>
+
+<p><a class="cite" id="p17" href="#p17" aria-label="Link to paragraph 17">¶</a>(b) <span class="nowrap"><img alt="y equals 6 plus 9 x minus 4 x squared" data-tex="\({y=6+9 x-4 x^{2}}\)" src="images/839.svg" style="vertical-align: -0.464ex; width: 16.627ex; height: 2.351ex;" id="img_images_839.svg">;</span></p>
+
+<p class="nind"><a class="cite" id="p18" href="#p18" aria-label="Link to paragraph 18">¶</a>and ascertain if it be a maximum or a minimum in each case.</p>
+
+<p><a class="cite" id="p19" href="#p19" aria-label="Link to paragraph 19">¶</a>(a) <span class="nowrap"><img alt="StartFraction d y Over d x EndFraction equals 8 x minus 9 equals 0 semicolon x equals 1 and one eighth" data-tex="\({\quad\dfrac{d y}{d x} =8 x-9=0; \quad x=1 \dfrac{1}{8}}\)" src="images/840.svg" style="vertical-align: -1.602ex; width: 30.054ex; height: 4.701ex;" id="img_images_840.svg">,</span> and <img alt="y equals negative 11.065 period" data-tex="\({y=-11.065.}\)" src="images/841.svg" style="vertical-align: -0.464ex; width: 12.8ex; height: 1.971ex;" id="img_images_841.svg"></p>
+
+<p><a class="cite" id="p20" href="#p20" aria-label="Link to paragraph 20">¶</a> <span class="nowrap"><img alt="StartFraction d squared y Over d x squared EndFraction equals 8" data-tex="\({\quad \dfrac{d^{2} y}{d x^{2}} =8}\)" src="images/842.svg" style="vertical-align: -1.654ex; width: 10.864ex; height: 5.07ex;" id="img_images_842.svg">;</span> it is +; hence it is a minimum.</p>
+
+<p><a class="cite" id="p21" href="#p21" aria-label="Link to paragraph 21">¶</a>(b) <img alt="StartFraction d y Over d x EndFraction equals 9 minus 8 x equals 0 semicolon x equals 1 and one eighth semicolon" data-tex="\({\quad \dfrac{d y}{d x}=9-8 x=0; \quad x=1 \dfrac{1}{8}; \quad}\)" src="images/843.svg" style="vertical-align: -1.602ex; width: 32.945ex; height: 4.701ex;" id="img_images_843.svg">
+and <span class="nowrap"><img alt="y equals plus 11.065" data-tex="\({y=+11.065}\)" src="images/844.svg" style="vertical-align: -0.464ex; width: 12.171ex; height: 1.971ex;" id="img_images_844.svg">.</span> <img alt="StartFraction d squared y Over d x squared EndFraction equals negative 8 semicolon" data-tex="\({\dfrac{d^{2} y}{d x^{2}}=-8; \quad}\)" src="images/845.svg" style="vertical-align: -1.654ex; width: 13.254ex; height: 5.07ex;" id="img_images_845.svg"> it is <img alt="minus semicolon" data-tex="\({-;}\)" src="images/846.svg" style="vertical-align: -0.437ex; width: 2.389ex; height: 1.756ex;" id="img_images_846.svg"> hence it is a maximum.</p>
+
+<p><a class="cite" id="p22" href="#p22" aria-label="Link to paragraph 22">¶</a>(2) Find the maxima and minima of the function <span class="nowrap"><img alt="y equals x cubed minus 3 x plus 16" data-tex="\({y=x^{3}-3 x+16}\)" src="images/847.svg" style="vertical-align: -0.464ex; width: 16.627ex; height: 2.351ex;" id="img_images_847.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column StartFraction d y Over d x EndFraction equals 3 x squared minus 3 equals 0 semicolon x squared equals 1 semicolon and x equals plus or minus 1 period 2nd Row 1st Column Blank 2nd Column StartFraction d squared y Over d x squared EndFraction equals 6 x semicolon for x equals 1 semicolon it is plus semicolon EndLayout" data-tex="\[ \begin{aligned} &amp; \frac{d y}{d x}=3 x^{2}-3=0; \quad x^{2}=1; \quad \text { and } x= \pm 1. \\ &amp; \frac{d^{2} y}{d x^{2}}=6 x; \quad \text { for } x=1; \text { it is }+; \end{aligned} \]" src="images/848.svg" style="vertical-align: -4.647ex; width: 43.889ex; height: 10.425ex;" id="img_images_848.svg"></span>
+hence <img alt="x equals 1" data-tex="\({x=1}\)" src="images/684.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.532ex;" id="img_images_684.svg_4"> corresponds to a minimum <span class="nowrap"><img alt="y equals 14" data-tex="\({y=14}\)" src="images/849.svg" style="vertical-align: -0.464ex; width: 6.388ex; height: 1.995ex;" id="img_images_849.svg">.</span> For <img alt="x equals negative 1" data-tex="\({x=-1}\)" src="images/652.svg" style="vertical-align: -0.188ex; width: 7.203ex; height: 1.695ex;" id="img_images_652.svg_1"> it is -;
+hence <img alt="x equals negative 1" data-tex="\({x=-1}\)" src="images/652.svg" style="vertical-align: -0.188ex; width: 7.203ex; height: 1.695ex;" id="img_images_652.svg_2"> corresponds to a maximum <span class="nowrap"><img alt="y equals plus 18" data-tex="\({y=+18}\)" src="images/850.svg" style="vertical-align: -0.464ex; width: 8.148ex; height: 1.971ex;" id="img_images_850.svg">.</span></p>
+
+<p><a class="cite" id="p23" href="#p23" aria-label="Link to paragraph 23">¶</a>(3) Find the maxima and minima of <span class="nowrap"><img alt="y equals StartFraction x minus 1 Over x squared plus 2 EndFraction" data-tex="\({y=\dfrac{x-1}{x^{2}+2}}\)" src="images/851.svg" style="vertical-align: -1.817ex; width: 11.3ex; height: 4.853ex;" id="img_images_851.svg">.</span>
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals StartFraction left parenthesis x squared plus 2 right parenthesis times 1 minus left parenthesis x minus 1 right parenthesis times 2 x Over left parenthesis x squared plus 2 right parenthesis squared EndFraction equals StartFraction 2 x minus x squared plus 2 Over left parenthesis x squared plus 2 right parenthesis squared EndFraction equals 0 semicolon" data-tex="\[ \frac{d y}{d x}=\frac{\left(x^{2}+2\right) \times 1-(x-1) \times 2 x}{\left(x^{2}+2\right)^{2}}=\frac{2 x-x^{2}+2}{\left(x^{2}+2\right)^{2}}=0; \]" src="images/852.svg" style="vertical-align: -2.638ex; width: 54.531ex; height: 6.237ex;" id="img_images_852.svg"></span>
+<span class="pagenum" id="Page_113">[Pg 113]</span>
+or <span class="nowrap"><img alt="x squared minus 2 x minus 2 equals 0" data-tex="\({x^{2}-2 x-2=0}\)" src="images/853.svg" style="vertical-align: -0.188ex; width: 15.518ex; height: 2.075ex;" id="img_images_853.svg">,</span> whose solutions are <img alt="x equals plus 2.73" data-tex="\({x=+2.73}\)" src="images/854.svg" style="vertical-align: -0.188ex; width: 10.094ex; height: 1.717ex;" id="img_images_854.svg"> and <span class="nowrap"><img alt="x equals negative 0.73" data-tex="\({x=-0.73}\)" src="images/855.svg" style="vertical-align: -0.188ex; width: 10.094ex; height: 1.717ex;" id="img_images_855.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column StartFraction d squared y Over d x squared EndFraction 2nd Column equals minus StartFraction left parenthesis x squared plus 2 right parenthesis squared times left parenthesis 2 x minus 2 right parenthesis minus left parenthesis x squared minus 2 x minus 2 right parenthesis left parenthesis 4 x cubed plus 8 x right parenthesis Over left parenthesis x squared plus 2 right parenthesis Superscript 4 Baseline EndFraction 2nd Row 1st Column Blank 2nd Column equals minus StartFraction 2 x Superscript 5 Baseline minus 6 x Superscript 4 Baseline minus 8 x cubed minus 8 x squared minus 24 x plus 8 Over left parenthesis x squared plus 2 right parenthesis Superscript 4 Baseline EndFraction period EndLayout" data-tex="\[ \begin{aligned} \frac{d^{2} y}{d x^{2}} &amp; =-\frac{\left(x^{2}+2\right)^{2} \times(2 x-2)-\left(x^{2}-2 x-2\right)\left(4 x^{3}+8     x\right)}{\left(x^{2}+2\right)^{4}} \\ &amp; =-\frac{2 x^{5}-6 x^{4}-8 x^{3}-8 x^{2}-24     x+8}{\left(x^{2}+2\right)^{4}}. \end{aligned} \]" src="images/856.svg" style="vertical-align: -6.17ex; width: 57.086ex; height: 13.471ex;" id="img_images_856.svg"></span></p>
+
+<p><a class="cite" id="p24" href="#p24" aria-label="Link to paragraph 24">¶</a>The denominator is always positive, so it is sufficient to ascertain
+the sign of the numerator.</p>
+
+<p><a class="cite" id="p25" href="#p25" aria-label="Link to paragraph 25">¶</a>If we put <span class="nowrap"><img alt="x equals 2.73" data-tex="\({x=2.73}\)" src="images/857.svg" style="vertical-align: -0.05ex; width: 8.334ex; height: 1.579ex;" id="img_images_857.svg">,</span> the numerator is negative; the maximum,
+<span class="nowrap"><img alt="y equals 0.183" data-tex="\({y=0.183}\)" src="images/858.svg" style="vertical-align: -0.464ex; width: 9.28ex; height: 1.971ex;" id="img_images_858.svg">.</span></p>
+
+<p><a class="cite" id="p26" href="#p26" aria-label="Link to paragraph 26">¶</a>If we put <span class="nowrap"><img alt="x equals negative 0.73" data-tex="\({x=-0.73}\)" src="images/855.svg" style="vertical-align: -0.188ex; width: 10.094ex; height: 1.717ex;" id="img_images_855.svg_1">,</span> the numerator is positive; the minimum,
+<span class="nowrap"><img alt="y equals negative 0.683" data-tex="\({y=-0.683}\)" src="images/859.svg" style="vertical-align: -0.464ex; width: 11.04ex; height: 1.971ex;" id="img_images_859.svg">.</span></p>
+
+<p><a class="cite" id="p27" href="#p27" aria-label="Link to paragraph 27">¶</a>(4) The expense <img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_2"> of handling the products of a certain factory
+varies with the weekly output <img alt="upper P" data-tex="\({P}\)" src="images/254.svg" style="vertical-align: 0; width: 1.706ex; height: 1.545ex;" id="img_images_254.svg_4"> according to the relation <span class="nowrap"><img alt="upper C equals a upper P plus StartFraction b Over c plus upper P EndFraction plus d" data-tex="\({C=a P+ \dfrac{b}{c+P}+d}\)" src="images/860.svg" style="vertical-align: -1.74ex; width: 20.794ex; height: 4.839ex;" id="img_images_860.svg">,</span> where <img alt="a comma b comma c comma d" data-tex="\({a, b, c, d}\)" src="images/861.svg" style="vertical-align: -0.437ex; width: 7.342ex; height: 2.007ex;" id="img_images_861.svg"> are positive constants. For
+what output will the expense be least?
+<span class="align-center"><img alt="StartFraction d upper C Over d upper P EndFraction equals a minus StartFraction b Over left parenthesis c plus upper P right parenthesis squared EndFraction equals 0 for maximum or minimum semicolon" data-tex="\[ \frac{d C}{d P}=a-\frac{b}{(c+P)^{2}}=0 \quad \text { for maximum or minimum; } \]" src="images/862.svg" style="vertical-align: -2.19ex; width: 54.884ex; height: 5.314ex;" id="img_images_862.svg"></span>
+hence <img alt="a equals StartFraction b Over left parenthesis c plus upper P right parenthesis squared EndFraction" data-tex="\({a=\dfrac{b}{(c+P)^{2}}}\)" src="images/863.svg" style="vertical-align: -2.19ex; width: 13.408ex; height: 5.289ex;" id="img_images_863.svg"> and <span class="nowrap"><img alt="upper P equals plus or minus StartRoot StartFraction b Over a EndFraction EndRoot minus c" data-tex="\({P= \pm \sqrt{\dfrac{b}{a}}-c}\)" src="images/864.svg" style="vertical-align: -1.802ex; width: 14.729ex; height: 5.568ex;" id="img_images_864.svg">.</span></p>
+
+<p><a class="cite" id="p28" href="#p28" aria-label="Link to paragraph 28">¶</a>As the output cannot be negative, <span class="nowrap"><img alt="upper P equals plus StartRoot StartFraction b Over a EndFraction EndRoot minus c" data-tex="\({P=+\sqrt{\dfrac{b}{a}}-c}\)" src="images/865.svg" style="vertical-align: -1.802ex; width: 14.729ex; height: 5.568ex;" id="img_images_865.svg">.</span></p>
+
+<p><a class="cite" id="p29" href="#p29" aria-label="Link to paragraph 29">¶</a>Now
+<span class="align-center"><img alt="StartFraction d squared upper C Over d upper P squared EndFraction equals plus StartFraction b left parenthesis 2 c plus 2 upper P right parenthesis Over left parenthesis c plus upper P right parenthesis Superscript 4 Baseline EndFraction comma" data-tex="\[ \frac{d^{2} C}{d P^{2}}=+\frac{b(2 c+2 P)}{(c+P)^{4}}, \]" src="images/866.svg" style="vertical-align: -2.207ex; width: 21.837ex; height: 5.624ex;" id="img_images_866.svg"></span>
+which is positive for all the values of <span class="nowrap"><img alt="upper P" data-tex="\({P}\)" src="images/254.svg" style="vertical-align: 0; width: 1.706ex; height: 1.545ex;" id="img_images_254.svg_5">;</span> hence
+<img alt="upper P equals plus StartRoot StartFraction b Over a EndFraction EndRoot minus c" data-tex="\({P=+\sqrt{\frac{b}{a}}-c}\)" src="images/867.svg" style="vertical-align: -1.283ex; width: 14.378ex; height: 4.21ex;" id="img_images_867.svg"> corresponds to a minimum.</p>
+
+<p><span class="pagenum" id="Page_114">[Pg 114]</span></p>
+
+<p><a class="cite" id="p30" href="#p30" aria-label="Link to paragraph 30">¶</a>(5) The total cost per hour <img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_3"> of lighting a building with <img alt="upper N" data-tex="\({N}\)" src="images/832.svg" style="vertical-align: 0; width: 1.993ex; height: 1.545ex;" id="img_images_832.svg_2">
+lamps of a certain kind is
+<span class="align-center"><img alt="upper C equals upper N left parenthesis StartFraction upper C Subscript l Baseline Over t EndFraction plus StartFraction upper E upper P upper C Subscript e Baseline Over 1000 EndFraction right parenthesis" data-tex="\[ C=N\left(\frac{C_{l}}{t}+\frac{E P C_{e}}{1000}\right) \]" src="images/868.svg" style="vertical-align: -1.801ex; width: 23.136ex; height: 4.925ex;" id="img_images_868.svg"></span>
+where <img alt="upper E" data-tex="\({E}\)" src="images/256.svg" style="vertical-align: 0; width: 1.733ex; height: 1.538ex;" id="img_images_256.svg_2"> is the commercial efficiency (watts per candle),
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column upper P is the candle power of each lamp comma 2nd Row 1st Column Blank 2nd Column t is the average life of each lamp in hours comma 3rd Row 1st Column Blank 2nd Column upper C Subscript l Baseline equals cost of renewal in pence per hour of use comma 4th Row 1st Column Blank 2nd Column upper C Subscript e Baseline equals cost of energy per 1000 watts per hour period EndLayout" data-tex="\[ \begin{aligned} &amp; P \text { is the candle power of each lamp, } \\ &amp; t \text { is the average life of each lamp in hours, } \\ &amp; C_{l}=\text { cost of renewal in pence per hour of use, } \\ &amp; C_{e}=\text { cost of energy per } 1000 \text { watts per hour. } \end{aligned} \]" src="images/869.svg" style="vertical-align: -4.977ex; width: 46.795ex; height: 11.086ex;" id="img_images_869.svg"></span></p>
+
+<p><a class="cite" id="p31" href="#p31" aria-label="Link to paragraph 31">¶</a>Moreover, the relation connecting the average life of a lamp with
+the commercial efficiency at which it is run is approximately
+<span class="nowrap"><img alt="t equals m upper E Superscript n" data-tex="\({t=mE^{n}}\)" src="images/870.svg" style="vertical-align: -0.025ex; width: 8.817ex; height: 1.563ex;" id="img_images_870.svg">,</span> where <img alt="m" data-tex="\({m}\)" src="images/429.svg" style="vertical-align: -0.025ex; width: 1.986ex; height: 1.025ex;" id="img_images_429.svg_4"> and <img alt="n" data-tex="\({n}\)" src="images/138.svg" style="vertical-align: -0.025ex; width: 1.357ex; height: 1.025ex;" id="img_images_138.svg_12"> are constants depending on the kind
+of lamp.</p>
+
+<p><a class="cite" id="p32" href="#p32" aria-label="Link to paragraph 32">¶</a>Find the commercial efficiency for which the total cost of lighting
+will be least.</p>
+
+<p><a class="cite" id="p33" href="#p33" aria-label="Link to paragraph 33">¶</a>We have
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column upper C 2nd Column equals upper N left parenthesis StartFraction upper C Subscript l Baseline Over m EndFraction upper E Superscript negative n Baseline plus StartFraction upper P upper C Subscript e Baseline Over 1000 EndFraction upper E right parenthesis comma 2nd Row 1st Column StartFraction d upper C Over d upper E EndFraction 2nd Column equals StartFraction upper P upper C Subscript e Baseline Over 1000 EndFraction minus StartFraction n upper C Subscript l Baseline Over m EndFraction upper E Superscript minus left parenthesis n plus 1 right parenthesis Baseline equals 0 EndLayout" data-tex="\[ \begin{aligned} C &amp; =N\left(\frac{C_{l}}{m} E^{-n}+\frac{P C_{e}}{1000} E\right), \\ \frac{d C}{d E} &amp; =\frac{P C_{e}}{1000}-\frac{n C_{l}}{m} E^{-(n+1)}=0 \end{aligned} \]" src="images/871.svg" style="vertical-align: -4.6ex; width: 31.522ex; height: 10.33ex;" id="img_images_871.svg"></span>
+for maximum or minimum.
+<span class="align-center"><img alt="upper E Superscript n plus 1 Baseline equals StartFraction 1000 times n upper C Subscript l Baseline Over m upper P upper C Subscript e Baseline EndFraction and upper E equals RootIndex n plus 1 StartRoot StartFraction 1000 times n upper C Subscript l Baseline Over m upper P upper C Subscript e Baseline EndFraction EndRoot period" data-tex="\[ E^{n+1}=\frac{1000 \times n C_{l}}{m P C_{e}} \quad \text { and } \quad E=\sqrt[n+1]{\frac{1000 \times n C_{l}}{m P C_{e}}}. \]" src="images/872.svg" style="vertical-align: -2.525ex; width: 50.011ex; height: 6.923ex;" id="img_images_872.svg"></span></p>
+
+<p><a class="cite" id="p34" href="#p34" aria-label="Link to paragraph 34">¶</a>This is clearly for minimum, since
+<span class="align-center"><img alt="StartFraction d squared upper C Over d upper E squared EndFraction equals left parenthesis n plus 1 right parenthesis StartFraction n upper C Subscript l Baseline Over m EndFraction upper E Superscript minus left parenthesis n plus 2 right parenthesis Baseline comma" data-tex="\[ \frac{d^{2} C}{d E^{2}}=(n+1) \frac{n C_{l}}{m} E^{-(n+2)}, \]" src="images/873.svg" style="vertical-align: -1.654ex; width: 27.835ex; height: 5.07ex;" id="img_images_873.svg"></span>
+<span class="pagenum" id="Page_115">[Pg 115]</span>
+which is positive for a positive value of <span class="nowrap"><img alt="upper E" data-tex="\({E}\)" src="images/256.svg" style="vertical-align: 0; width: 1.733ex; height: 1.538ex;" id="img_images_256.svg_3">.</span></p>
+
+<p><a class="cite" id="p35" href="#p35" aria-label="Link to paragraph 35">¶</a>For a particular type of 16 candle-power lamps, <img alt="upper C Subscript l Baseline equals 17" data-tex="\({C_{l}=17}\)" src="images/874.svg" style="vertical-align: -0.357ex; width: 7.562ex; height: 1.952ex;" id="img_images_874.svg"> pence,
+<img alt="upper C Subscript e Baseline equals 5" data-tex="\({C_{e}=5}\)" src="images/875.svg" style="vertical-align: -0.357ex; width: 6.699ex; height: 1.952ex;" id="img_images_875.svg"> pence; and it was found that <img alt="m equals 10" data-tex="\({m=10}\)" src="images/876.svg" style="vertical-align: -0.05ex; width: 7.266ex; height: 1.557ex;" id="img_images_876.svg"> and <span class="nowrap"><img alt="n equals 3.6" data-tex="\({n=3.6}\)" src="images/877.svg" style="vertical-align: -0.05ex; width: 7.266ex; height: 1.557ex;" id="img_images_877.svg">.</span>
+<span class="align-center"><img alt="upper E equals RootIndex 4.6 StartRoot StartFraction 1000 times 3.6 times 17 Over 10 times 16 times 5 EndFraction EndRoot equals 2.6 watts per candle hyphen power period" data-tex="\[ E=\sqrt[4.6]{\frac{1000 \times 3.6 \times 17}{10 \times 16 \times 5}}=2.6 \text { watts per candle-power. } \]" src="images/878.svg" style="vertical-align: -1.727ex; width: 54.385ex; height: 5.568ex;" id="img_images_878.svg"></span></p>
+
+<hr class="tb"></article>
+<nav aria-label="Reading order"><a href="IX-12.html">Previous · IX · 12</a> <a href="exX.html">Next · Exercises X</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/calculus/concavity">Differentiation · How the slope changes</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

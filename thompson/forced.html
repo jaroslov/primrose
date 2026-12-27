@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Constant forcing and equilibrium · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#forced">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XXI</small>
+<h1>Constant forcing and equilibrium</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XXI">Full chapter</a></div>
+
+<article><p><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a><i>Example 2.</i></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Let us take as an example to solve
+<span class="align-center"><img alt="a y plus b StartFraction d y Over d x EndFraction equals g comma" data-tex="\[ a y+b \frac{d y}{d x}=g, \]" src="images/1820.svg" style="vertical-align: -1.577ex; width: 14.233ex; height: 4.676ex;" id="img_images_1820.svg"></span>
+where <img alt="g" data-tex="\({g}\)" src="images/1821.svg" style="vertical-align: -0.464ex; width: 1.079ex; height: 1.464ex;" id="img_images_1821.svg"> is a constant. Again, inspecting the equation will suggest,
+(1) that somehow or other <img alt="epsilon Superscript x" data-tex="\({\epsilon^{x}}\)" src="images/1072.svg" style="vertical-align: -0.025ex; width: 2.021ex; height: 1.553ex;" id="img_images_1072.svg_6"> will come into the solution,
+and (2) that if at any part of the curve <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_197"> becomes either a maximum
+or a minimum, so that <span class="nowrap"><img alt="StartFraction d y Over d x EndFraction equals 0" data-tex="\({\dfrac{d y}{d x}=0}\)" src="images/633.svg" style="vertical-align: -1.577ex; width: 7.614ex; height: 4.676ex;" id="img_images_633.svg_8">,</span> then <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_198"> will have the
+value <span class="nowrap"><img alt="equals StartFraction g Over a EndFraction" data-tex="\({=\dfrac{g}{a}}\)" src="images/1822.svg" style="vertical-align: -1.577ex; width: 4.581ex; height: 4.106ex;" id="img_images_1822.svg">.</span> But let us go to work as before, separating the
+differentials and trying to transform the thing into some integrable
+shape.</p>
+
+<p><span class="pagenum" id="Page_235">[Pg 235]</span></p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a><span class="align-center"><img alt="StartLayout 1st Row 1st Column b StartFraction d y Over d x EndFraction 2nd Column equals g minus a y semicolon 2nd Row 1st Column StartFraction d y Over d x EndFraction 2nd Column equals StartFraction a Over b EndFraction left parenthesis StartFraction g Over a EndFraction minus y right parenthesis semicolon 3rd Row 1st Column StartStartFraction d y OverOver y minus StartFraction g Over a EndFraction EndEndFraction 2nd Column equals minus StartFraction a Over b EndFraction d x period EndLayout" data-tex="\[ \begin{aligned} b \frac{d y}{d x} &amp; =g-a y; \\ \frac{d y}{d x} &amp; =\frac{a}{b}\left(\frac{g}{a}-y\right); \\ \frac{d y}{y-\frac{g}{a}} &amp; =-\frac{a}{b} d x. \end{aligned} \]" src="images/1823.svg" style="vertical-align: -7.595ex; width: 21.695ex; height: 16.322ex;" id="img_images_1823.svg"></span></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>Now we have done our best to get nothing but <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_199"> and <img alt="d y" data-tex="\({d y}\)" src="images/19.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_19.svg_37"> on one
+side, and nothing but <img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_49"> on the other. But is the result on the
+left side integrable?</p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>It is of the same form as the result on <a href="pg33283-images.html#Page_145" class="pginternal">p. 145</a>; so, writing the
+instructions to integrate, we have:
+<span class="align-center"><img alt="integral StartStartFraction d y OverOver y minus StartFraction g Over a EndFraction EndEndFraction equals minus integral StartFraction a Over b EndFraction d x semicolon" data-tex="\[ \int \frac{d y}{y-\frac{g}{a}}=-\int \frac{a}{b} d x; \]" src="images/1824.svg" style="vertical-align: -2.512ex; width: 22.432ex; height: 5.611ex;" id="img_images_1824.svg"></span>
+and, doing the integration, and adding the appropriate constant,
+<span class="align-center"><img alt="log Subscript epsilon Baseline left parenthesis y minus StartFraction g Over a EndFraction right parenthesis equals minus StartFraction a Over b EndFraction x plus log Subscript epsilon Baseline upper C semicolon" data-tex="\[ \log_{\epsilon}\left(y-\frac{g}{a}\right)=-\frac{a}{b} x+\log_{\epsilon} C; \]" src="images/1825.svg" style="vertical-align: -1.577ex; width: 30.357ex; height: 4.17ex;" id="img_images_1825.svg"></span>
+and finally,
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column whence y minus StartFraction g Over a EndFraction 2nd Column equals upper C epsilon Superscript minus StartFraction a Over b EndFraction x Baseline semicolon 2nd Row 1st Column y 2nd Column equals StartFraction g Over a EndFraction plus upper C epsilon Superscript minus StartFraction a Over b EndFraction x Baseline comma EndLayout" data-tex="\[ \begin{aligned} \text{whence}\quad y-\frac{g}{a} &amp; =C \epsilon^{-\tfrac{a}{b} x}; \\ y &amp; =\frac{g}{a}+C \epsilon^{-\frac{a}{b} x}, \end{aligned} \]" src="images/1826.svg" style="vertical-align: -3.939ex; width: 30.384ex; height: 9.009ex;" id="img_images_1826.svg"></span>
+which is <i>the solution</i>.</p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>If the condition is laid down that <img alt="y equals 0" data-tex="\({y=0}\)" src="images/685.svg" style="vertical-align: -0.464ex; width: 5.257ex; height: 1.971ex;" id="img_images_685.svg_3"> when <img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_31"> we can find
+<span class="nowrap"><img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_14">;</span> for then the exponential becomes <span class="nowrap"><img alt="equals 1" data-tex="\({=1}\)" src="images/697.svg" style="vertical-align: 0; width: 3.52ex; height: 1.507ex;" id="img_images_697.svg_3">;</span> and we have
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column 0 2nd Column equals StartFraction g Over a EndFraction plus upper C comma 2nd Row 1st Column or upper C 2nd Column equals minus StartFraction g Over a EndFraction period EndLayout" data-tex="\[ \begin{aligned} 0 &amp; =\frac{g}{a}+C, \\ \text{or}\quad C &amp; =-\frac{g}{a}. \end{aligned} \]" src="images/1827.svg" style="vertical-align: -3.88ex; width: 16.324ex; height: 8.891ex;" id="img_images_1827.svg"></span></p>
+
+<p><span class="pagenum" id="Page_236">[Pg 236]</span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Putting in this value, the solution becomes
+<span class="align-center"><img alt="y equals StartFraction g Over a EndFraction left parenthesis 1 minus epsilon Superscript minus StartFraction a Over b EndFraction x Baseline right parenthesis period" data-tex="\[ y=\frac{g}{a}\left(1-\epsilon^{-\tfrac{a}{b} x}\right). \]" src="images/1828.svg" style="vertical-align: -1.577ex; width: 19.03ex; height: 4.224ex;" id="img_images_1828.svg"></span></p>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>But further, if <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_231"> grows indefinitely, <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_200"> will grow to a maximum;
+for when <span class="nowrap"><img alt="x equals normal infinity" data-tex="\({x=\infty}\)" src="images/1829.svg" style="vertical-align: -0.025ex; width: 6.574ex; height: 1.025ex;" id="img_images_1829.svg">,</span> the exponential <span class="nowrap"><img alt="equals 0" data-tex="\({=0}\)" src="images/725.svg" style="vertical-align: -0.05ex; width: 3.52ex; height: 1.557ex;" id="img_images_725.svg_1">,</span> giving
+<span class="nowrap"><img alt="y Subscript max period Baseline equals StartFraction g Over a EndFraction" data-tex="\({y_{\text {max.}}=\dfrac{g}{a}}\)" src="images/1830.svg" style="vertical-align: -1.577ex; width: 9.928ex; height: 4.106ex;" id="img_images_1830.svg">.</span> Substituting this, we get finally
+<span class="align-center"><img alt="y equals y Subscript max period Baseline left parenthesis 1 minus epsilon Superscript minus StartFraction a Over b EndFraction x Baseline right parenthesis period" data-tex="\[ y=y_{\max.}\left(1-\epsilon^{-\tfrac{a}{b} x}\right). \]" src="images/1831.svg" style="vertical-align: -1.462ex; width: 22.2ex; height: 4.108ex;" id="img_images_1831.svg"></span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>This result is also of importance in physical science.</p>
+
+<hr class="tb"></article>
+<nav aria-label="Reading order"><a href="solutions.html">Previous · Homogeneous first-order equations</a> <a href="periodic.html">Next · Sinusoidal forcing</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/forced">Integration · Approaching equilibrium</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

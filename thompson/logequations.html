@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exponential and logarithmic equations · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#logequations">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XIV</small>
+<h1>Exponential and logarithmic equations</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XIV">Full chapter</a></div>
+
+<article><p class="space-above2"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+<i>Exponential and Logarithmic Equations.</i></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Now let us try our hands at differentiating certain expressions that
+contain logarithms or exponentials.</p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Take the equation:
+<span class="align-center"><img alt="y equals log Subscript epsilon Baseline x" data-tex="\[ y=\log_{\epsilon} x \]" src="images/1098.svg" style="vertical-align: -0.564ex; width: 9.526ex; height: 2.134ex;" id="img_images_1098.svg"></span>
+First transform this into
+<span class="align-center"><img alt="epsilon Superscript y Baseline equals x" data-tex="\[ \epsilon^{y}=x \]" src="images/1099.svg" style="vertical-align: -0.025ex; width: 6.201ex; height: 1.666ex;" id="img_images_1099.svg"></span>
+whence, since the differential of <img alt="epsilon Superscript y" data-tex="\({\epsilon^{y}}\)" src="images/1090.svg" style="vertical-align: -0.025ex; width: 1.89ex; height: 1.553ex;" id="img_images_1090.svg_1"> with regard to <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_136">
+is the original function unchanged (see <a href="pg33283-images.html#Page_139" class="pginternal">p. 139</a>),
+<span class="align-center"><img alt="StartFraction d x Over d y EndFraction equals epsilon Superscript y Baseline comma" data-tex="\[ \frac{d x}{d y}=\epsilon^{y}, \]" src="images/1100.svg" style="vertical-align: -2.016ex; width: 9.002ex; height: 5.115ex;" id="img_images_1100.svg"></span></p>
+
+<p><span class="pagenum" id="Page_144">[Pg 144]</span></p>
+
+<p class="nindc"><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>A USEFUL TABLE OF "NAPERIAN LOGARITHMS"<br>
+(Also called Natural Logarithms or Hyperbolic Logarithms)</p>
+
+<table class="autotable">
+<thead><tr>
+<td class="tdc bl bb bt2 br">Number</td>
+<td class="tdc bb bt2 br"><img alt="log Subscript epsilon" data-tex="\({\log_{\epsilon}}\)" src="images/1101.svg" style="vertical-align: -0.564ex; width: 3.729ex; height: 2.134ex;" id="img_images_1101.svg"></td>
+<td class="tdc bb bt2 br">Number</td>
+<td class="tdc bb bt2 br"><img alt="log Subscript epsilon" data-tex="\({\log_{\epsilon}}\)" src="images/1101.svg" style="vertical-align: -0.564ex; width: 3.729ex; height: 2.134ex;" id="img_images_1101.svg_1"></td>
+</tr>
+</thead>
+<tbody><tr>
+<td class="tdc bl bb br">1</td>
+<td class="tdc bb br">0.0000</td>
+<td class="tdc bb br">6</td>
+<td class="tdc bb br">1.7918</td>
+</tr><tr>
+<td class="tdc bl bb br">1.1</td>
+<td class="tdc bb br">0.0953</td>
+<td class="tdc bb br">7</td>
+<td class="tdc bb br">1.9459</td>
+</tr><tr>
+<td class="tdc bl bb br">1.2</td>
+<td class="tdc bb br">0.1823</td>
+<td class="tdc bb br">8</td>
+<td class="tdc bb br">2.0794</td>
+</tr><tr>
+<td class="tdc bl bb br">1.5</td>
+<td class="tdc bb br">0.4055</td>
+<td class="tdc bb br">9</td>
+<td class="tdc bb br">2.1972</td>
+</tr><tr>
+<td class="tdc bl bb br">1.7</td>
+<td class="tdc bb br">0.5306</td>
+<td class="tdc bb br">10</td>
+<td class="tdc bb br">2.3026</td>
+</tr><tr>
+<td class="tdc bl bb br">2.0</td>
+<td class="tdc bb br">0.6931</td>
+<td class="tdc bb br">20</td>
+<td class="tdc bb br">2.9957</td>
+</tr><tr>
+<td class="tdc bl bb br">2.2</td>
+<td class="tdc bb br">0.7885</td>
+<td class="tdc bb br">50</td>
+<td class="tdc bb br">3.9120</td>
+</tr><tr>
+<td class="tdc bl bb br">2.5</td>
+<td class="tdc bb br">0.9163</td>
+<td class="tdc bb br">100</td>
+<td class="tdc bb br">4.6052</td>
+</tr><tr>
+<td class="tdc bl bb br">2.7</td>
+<td class="tdc bb br">0.9933</td>
+<td class="tdc bb br">200</td>
+<td class="tdc bb br">5.2983</td>
+</tr><tr>
+<td class="tdc bl bb br">2.8</td>
+<td class="tdc bb br">1.0296</td>
+<td class="tdc bb br">500</td>
+<td class="tdc bb br">6.2146</td>
+</tr><tr>
+<td class="tdc bl bb br">3.0</td>
+<td class="tdc bb br">1.0986</td>
+<td class="tdc bb br">1,000</td>
+<td class="tdc bb br">6.9078</td>
+</tr><tr>
+<td class="tdc bl bb br">3.5</td>
+<td class="tdc bb br">1.2528</td>
+<td class="tdc bb br">2,000</td>
+<td class="tdc bb br">7.6009</td>
+</tr><tr>
+<td class="tdc bl bb br">4.0</td>
+<td class="tdc bb br">1.3863</td>
+<td class="tdc bb br">5,000</td>
+<td class="tdc bb br">8.5172</td>
+</tr><tr>
+<td class="tdc bl bb br">4.5</td>
+<td class="tdc bb br">1.5041</td>
+<td class="tdc bb br">10,000</td>
+<td class="tdc bb br">9.2103</td>
+</tr><tr>
+<td class="tdc bl bb br">5.0</td>
+<td class="tdc bb br">1.6094</td>
+<td class="tdc bb br">20,000</td>
+<td class="tdc bb br">9.9035</td>
+</tr>
+ </tbody>
+</table>
+
+<p><span class="pagenum" id="Page_145">[Pg 145]</span></p>
+
+<p class="nind"><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>
+and, reverting from the inverse to the original function,
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals StartStartFraction 1 OverOver StartFraction d x Over d y EndFraction EndEndFraction equals StartFraction 1 Over epsilon Superscript y Baseline EndFraction equals StartFraction 1 Over x EndFraction period" data-tex="\[ \frac{d y}{d x}=\frac{1}{\frac{d x}{d y}}=\frac{1}{\epsilon^{y}}=\frac{1}{x}. \]" src="images/1102.svg" style="vertical-align: -3.02ex; width: 22.06ex; height: 6.119ex;" id="img_images_1102.svg"></span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Now this is a very curious result. It may be written
+<span class="align-center"><img alt="StartFraction d left parenthesis log Subscript epsilon Baseline x right parenthesis Over d x EndFraction equals x Superscript negative 1 Baseline period" data-tex="\[ \frac{d\left(\log_{\epsilon} x\right)}{d x}=x^{-1}. \]" src="images/1103.svg" style="vertical-align: -1.577ex; width: 16.882ex; height: 4.874ex;" id="img_images_1103.svg"></span></p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Note that <img alt="x Superscript negative 1" data-tex="\({x^{-1}}\)" src="images/1104.svg" style="vertical-align: -0.025ex; width: 3.526ex; height: 1.912ex;" id="img_images_1104.svg"> is a result that we could never have got by the
+rule for differentiating powers. That rule (<a href="pg33283-images.html#Page_24" class="pginternal">page 24</a>) is to multiply by
+the power, and reduce the power by 1. Thus, differentiating <img alt="x cubed" data-tex="\({x^{3}}\)" src="images/127.svg" style="vertical-align: -0.025ex; width: 2.282ex; height: 1.912ex;" id="img_images_127.svg_3">
+gave us <span class="nowrap"><img alt="3 x squared" data-tex="\({3 x^{2}}\)" src="images/128.svg" style="vertical-align: -0.05ex; width: 3.413ex; height: 1.937ex;" id="img_images_128.svg_1">;</span> and differentiating <img alt="x squared" data-tex="\({x^{2}}\)" src="images/27.svg" style="vertical-align: -0.025ex; width: 2.282ex; height: 1.912ex;" id="img_images_27.svg_20"> gave <span class="nowrap"><img alt="2 x Superscript 1" data-tex="\({2 x^{1}}\)" src="images/1105.svg" style="vertical-align: -0.025ex; width: 3.413ex; height: 1.912ex;" id="img_images_1105.svg">.</span>
+But differentiating <img alt="x Superscript 0" data-tex="\({x^{0}}\)" src="images/1106.svg" style="vertical-align: -0.025ex; width: 2.282ex; height: 1.912ex;" id="img_images_1106.svg"> does not give us <img alt="x Superscript negative 1" data-tex="\({x^{-1}}\)" src="images/1104.svg" style="vertical-align: -0.025ex; width: 3.526ex; height: 1.912ex;" id="img_images_1104.svg_1"> or <span class="nowrap"><img alt="0 times x Superscript negative 1" data-tex="\({0 \times x^{-1}}\)" src="images/1107.svg" style="vertical-align: -0.05ex; width: 7.423ex; height: 1.937ex;" id="img_images_1107.svg">,</span>
+because <img alt="x Superscript 0" data-tex="\({x^{0}}\)" src="images/1106.svg" style="vertical-align: -0.025ex; width: 2.282ex; height: 1.912ex;" id="img_images_1106.svg_1"> is itself <span class="nowrap"><img alt="equals 1" data-tex="\({=1}\)" src="images/697.svg" style="vertical-align: 0; width: 3.52ex; height: 1.507ex;" id="img_images_697.svg_1">,</span> and is a constant. We
+shall have to come back to this curious fact that differentiating
+<img alt="log Subscript epsilon Baseline x" data-tex="\({\log_{\epsilon} x}\)" src="images/1108.svg" style="vertical-align: -0.564ex; width: 5.4ex; height: 2.134ex;" id="img_images_1108.svg"> gives us <img alt="StartFraction 1 Over x EndFraction" data-tex="\({\dfrac{1}{x}}\)" src="images/1109.svg" style="vertical-align: -1.577ex; width: 2.29ex; height: 4.613ex;" id="img_images_1109.svg"> when we reach the
+chapter on integrating.</p>
+
+<hr class="tb">
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>Now, try to differentiate
+<span class="align-center"><img alt="y equals log Subscript epsilon Baseline left parenthesis x plus a right parenthesis comma" data-tex="\[ y=\log_{\epsilon}(x+a), \]" src="images/1110.svg" style="vertical-align: -0.564ex; width: 15.5ex; height: 2.256ex;" id="img_images_1110.svg"></span>
+that is
+<span class="align-center"><img alt="epsilon Superscript y Baseline equals x plus a semicolon" data-tex="\[ \epsilon^{y}=x+a; \]" src="images/1111.svg" style="vertical-align: -0.437ex; width: 10.793ex; height: 2.078ex;" id="img_images_1111.svg"></span>
+we have <span class="nowrap"><img alt="StartFraction d left parenthesis x plus a right parenthesis Over d y EndFraction equals epsilon Superscript y" data-tex="\({\dfrac{d(x+a)}{d y}=\epsilon^{y}}\)" src="images/1112.svg" style="vertical-align: -2.016ex; width: 14.096ex; height: 5.31ex;" id="img_images_1112.svg">,</span> since the differential of
+<img alt="epsilon Superscript y" data-tex="\({\epsilon^{y}}\)" src="images/1090.svg" style="vertical-align: -0.025ex; width: 1.89ex; height: 1.553ex;" id="img_images_1090.svg_2"> remains <span class="nowrap"><img alt="epsilon Superscript y" data-tex="\({\epsilon^{y}}\)" src="images/1090.svg" style="vertical-align: -0.025ex; width: 1.89ex; height: 1.553ex;" id="img_images_1090.svg_3">.</span> This gives
+<span class="align-center"><img alt="StartFraction d x Over d y EndFraction equals epsilon Superscript y Baseline equals x plus a semicolon" data-tex="\[ \frac{d x}{d y}=\epsilon^{y}=x+a; \]" src="images/1113.svg" style="vertical-align: -2.016ex; width: 17.276ex; height: 5.115ex;" id="img_images_1113.svg"></span>
+hence, reverting to the original function (see <a href="pg33283-images.html#Page_128" class="pginternal">p. 128</a>), we get
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals StartStartFraction 1 OverOver StartFraction d x Over d y EndFraction EndEndFraction equals StartFraction 1 Over x plus a EndFraction period" data-tex="\[ \frac{d y}{d x}=\frac{1}{\frac{d x}{d y}}=\frac{1}{x+a}. \]" src="images/1114.svg" style="vertical-align: -3.02ex; width: 20.119ex; height: 6.119ex;" id="img_images_1114.svg"></span></p>
+
+<hr class="tb">
+
+<p><span class="pagenum" id="Page_146">[Pg 146]</span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>Next try
+<span class="align-center"><img alt="y equals log Subscript 10 Baseline x period" data-tex="\[ y=\log_{10} x. \]" src="images/1115.svg" style="vertical-align: -0.581ex; width: 11.105ex; height: 2.151ex;" id="img_images_1115.svg"></span></p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>First change to natural logarithms by multiplying by the modulus
+0.4343. This gives us
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column y 2nd Column equals 0.4343 log Subscript epsilon Baseline x semicolon 2nd Row 1st Column whence StartFraction d y Over d x EndFraction 2nd Column equals StartFraction 0.4343 Over x EndFraction period EndLayout" data-tex="\[ \begin{aligned} y &amp; =0.4343 \log_{\epsilon} x; \\ \text{whence}\quad\frac{d y}{d x} &amp; =\frac{0.4343}{x}. \end{aligned} \]" src="images/1116.svg" style="vertical-align: -3.243ex; width: 28.599ex; height: 7.618ex;" id="img_images_1116.svg"></span></p>
+
+<hr class="tb">
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a>The next thing is not quite so simple. Try this:
+<span class="align-center"><img alt="y equals a Superscript x Baseline period" data-tex="\[ y=a^{x}. \]" src="images/1117.svg" style="vertical-align: -0.464ex; width: 7.054ex; height: 2.105ex;" id="img_images_1117.svg"></span></p>
+
+<p><a class="cite" id="p12" href="#p12" aria-label="Link to paragraph 12">¶</a>Taking the logarithm of both sides, we get
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column log Subscript epsilon Baseline y 2nd Column equals x log Subscript epsilon Baseline a comma 2nd Row 1st Column or x equals StartFraction log Subscript epsilon Baseline y Over log Subscript epsilon Baseline a EndFraction 2nd Column equals StartFraction 1 Over log Subscript epsilon Baseline a EndFraction times log Subscript epsilon Baseline y period EndLayout" data-tex="\[ \begin{aligned} \log_{\epsilon} y &amp; =x \log_{\epsilon} a, \\ \text{or}\quad x=\frac{\log_{\epsilon} y}{\log_{\epsilon} a} &amp; =\frac{1}{\log_{\epsilon} a} \times \log_{\epsilon} y. \end{aligned} \]" src="images/1118.svg" style="vertical-align: -3.55ex; width: 32.814ex; height: 8.231ex;" id="img_images_1118.svg"></span></p>
+
+<p><a class="cite" id="p13" href="#p13" aria-label="Link to paragraph 13">¶</a>Since <img alt="StartFraction 1 Over log Subscript epsilon Baseline a EndFraction" data-tex="\({\dfrac{1}{\log_{\epsilon} a}}\)" src="images/1119.svg" style="vertical-align: -2.116ex; width: 6.298ex; height: 5.152ex;" id="img_images_1119.svg"> is a constant, we get
+<span class="align-center"><img alt="StartFraction d x Over d y EndFraction equals StartFraction 1 Over log Subscript epsilon Baseline a EndFraction times StartFraction 1 Over y EndFraction equals StartFraction 1 Over a Superscript x Baseline times log Subscript epsilon Baseline a EndFraction semicolon" data-tex="\[ \frac{d x}{d y}=\frac{1}{\log_{\epsilon} a} \times \frac{1}{y}=\frac{1}{a^{x} \times \log_{\epsilon} a}; \]" src="images/1120.svg" style="vertical-align: -2.116ex; width: 32.683ex; height: 5.215ex;" id="img_images_1120.svg"></span>
+hence, reverting to the original function.
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals StartStartFraction 1 OverOver StartFraction d x Over d y EndFraction EndEndFraction equals a Superscript x Baseline times log Subscript epsilon Baseline a period" data-tex="\[ \frac{d y}{d x}=\frac{1}{\frac{d x}{d y}}=a^{x} \times \log_{\epsilon} a. \]" src="images/1121.svg" style="vertical-align: -3.02ex; width: 24.235ex; height: 6.119ex;" id="img_images_1121.svg"></span></p>
+
+<p><span class="pagenum" id="Page_147">[Pg 147]</span></p>
+
+<p><a class="cite" id="p14" href="#p14" aria-label="Link to paragraph 14">¶</a>We see that, since
+<span class="align-center"><img alt="StartFraction d x Over d y EndFraction times StartFraction d y Over d x EndFraction equals 1 and StartFraction d x Over d y EndFraction equals StartFraction 1 Over y EndFraction times StartFraction 1 Over log Subscript epsilon Baseline a EndFraction comma StartFraction 1 Over y EndFraction times StartFraction d y Over d x EndFraction equals log Subscript epsilon Baseline a period" data-tex="\[ \frac{d x}{d y} \times \frac{d y}{d x}=1 \quad \text { and } \quad \frac{d x}{d y}=\frac{1}{y} \times \frac{1}{\log_{\epsilon} a}, \quad \frac{1}{y} \times \frac{d y}{d x}=\log_{\epsilon}     a. \]" src="images/1122.svg" style="vertical-align: -2.116ex; width: 61.77ex; height: 5.215ex;" id="img_images_1122.svg"></span></p>
+
+<p><a class="cite" id="p15" href="#p15" aria-label="Link to paragraph 15">¶</a>We shall find that whenever we have an expression such as
+<img alt="log Subscript epsilon Baseline y equals" data-tex="\({\log_{\epsilon} y=}\)" src="images/1123.svg" style="vertical-align: -0.564ex; width: 7.603ex; height: 2.134ex;" id="img_images_1123.svg"> a function of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_174">,</span> we always have
+<img alt="StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction equals" data-tex="\({\dfrac{1}{y} \dfrac{d y}{d x}=}\)" src="images/1124.svg" style="vertical-align: -2.016ex; width: 7.981ex; height: 5.115ex;" id="img_images_1124.svg"> the differential coefficient of
+the function of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_175">,</span> so that we could have written at once, from
+<span class="nowrap"><img alt="log Subscript epsilon Baseline y equals x log Subscript epsilon Baseline a" data-tex="\({\log_{\epsilon} y= x \log_{\epsilon} a}\)" src="images/1125.svg" style="vertical-align: -0.564ex; width: 15.205ex; height: 2.134ex;" id="img_images_1125.svg">,</span>
+<span class="align-center"><img alt="StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction equals log Subscript epsilon Baseline a and StartFraction d y Over d x EndFraction equals a Superscript x Baseline log Subscript epsilon Baseline a period" data-tex="\[ \frac{1}{y} \frac{d y}{d x}=\log_{\epsilon} a \quad \text { and } \quad \frac{d y}{d x}=a^{x} \log_{\epsilon} a. \]" src="images/1126.svg" style="vertical-align: -2.016ex; width: 38.678ex; height: 5.115ex;" id="img_images_1126.svg"></span></p>
+
+<hr class="tb">
+
+<p><a class="cite" id="p16" href="#p16" aria-label="Link to paragraph 16">¶</a>Let us now attempt further examples.</p>
+
+<p><a class="cite" id="p17" href="#p17" aria-label="Link to paragraph 17">¶</a><i>Examples.</i></p>
+
+<p><a class="cite" id="p18" href="#p18" aria-label="Link to paragraph 18">¶</a>(1) <span class="nowrap"><img alt="y equals epsilon Superscript minus a x" data-tex="\({y=\epsilon^{-a x}}\)" src="images/1127.svg" style="vertical-align: -0.464ex; width: 8.238ex; height: 2.218ex;" id="img_images_1127.svg">.</span> Let <span class="nowrap"><img alt="minus a x equals z" data-tex="\({-a x=z}\)" src="images/1128.svg" style="vertical-align: -0.188ex; width: 8.325ex; height: 1.507ex;" id="img_images_1128.svg">;</span> then <span class="nowrap"><img alt="y equals epsilon Superscript z" data-tex="\({y=\epsilon^{z}}\)" src="images/1129.svg" style="vertical-align: -0.464ex; width: 5.979ex; height: 1.992ex;" id="img_images_1129.svg">.</span>
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals epsilon Superscript z Baseline semicolon StartFraction d z Over d x EndFraction equals negative a semicolon hence StartFraction d y Over d x EndFraction equals minus a epsilon Superscript minus a x Baseline period" data-tex="\[ \frac{d y}{d x}=\epsilon^{z}; \quad \frac{d z}{d x}=-a; \quad \text { hence } \quad \frac{d y}{d x}=-a \epsilon^{-a x}. \]" src="images/1130.svg" style="vertical-align: -1.577ex; width: 47.789ex; height: 4.676ex;" id="img_images_1130.svg"></span></p>
+
+<p><a class="cite" id="p19" href="#p19" aria-label="Link to paragraph 19">¶</a>Or thus:
+<span class="align-center"><img alt="log Subscript epsilon Baseline y equals minus a x semicolon StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction equals negative a semicolon StartFraction d y Over d x EndFraction equals minus a y equals minus a epsilon Superscript minus a x Baseline period" data-tex="\[ \log_{\epsilon} y=-a x; \quad \frac{1}{y} \frac{d y}{d x}=-a; \quad \frac{d y}{d x}=-a y=-a \epsilon^{-a x}. \]" src="images/1131.svg" style="vertical-align: -2.016ex; width: 51.851ex; height: 5.115ex;" id="img_images_1131.svg"></span></p>
+
+<p><a class="cite" id="p20" href="#p20" aria-label="Link to paragraph 20">¶</a>(2) <span class="nowrap"><img alt="y equals epsilon Superscript StartFraction x squared Over 3 EndFraction" data-tex="\({y=\epsilon^{\frac{x^{{}2}}{3}}}\)" src="images/1132.svg" style="vertical-align: -0.464ex; width: 7.242ex; height: 3.085ex;" id="img_images_1132.svg">.</span> Let <span class="nowrap"><img alt="StartFraction x squared Over 3 EndFraction equals z" data-tex="\({\dfrac{x^{2}}{3}=z}\)" src="images/1133.svg" style="vertical-align: -1.602ex; width: 7.351ex; height: 5.018ex;" id="img_images_1133.svg">;</span> then <span class="nowrap"><img alt="y equals epsilon Superscript z" data-tex="\({y=\epsilon^{z}}\)" src="images/1129.svg" style="vertical-align: -0.464ex; width: 5.979ex; height: 1.992ex;" id="img_images_1129.svg_1">.</span>
+<span class="align-center"><img alt="StartFraction d y Over d z EndFraction equals epsilon Superscript z Baseline semicolon StartFraction d z Over d x EndFraction equals StartFraction 2 x Over 3 EndFraction semicolon StartFraction d y Over d x EndFraction equals StartFraction 2 x Over 3 EndFraction epsilon Superscript StartFraction x squared Over 3 EndFraction Baseline period" data-tex="\[ \frac{d y}{d z}=\epsilon^{z}; \quad \frac{d z}{d x}=\frac{2 x}{3}; \quad \frac{d y}{d x}=\frac{2 x}{3} \epsilon^{\frac{x^{{}2}}{3}}. \]" src="images/1134.svg" style="vertical-align: -1.602ex; width: 38.242ex; height: 4.701ex;" id="img_images_1134.svg"></span></p>
+
+<p><a class="cite" id="p21" href="#p21" aria-label="Link to paragraph 21">¶</a>Or thus:
+<span class="align-center"><img alt="log Subscript epsilon Baseline y equals StartFraction x squared Over 3 EndFraction semicolon StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction equals StartFraction 2 x Over 3 EndFraction semicolon StartFraction d y Over d x EndFraction equals StartFraction 2 x Over 3 EndFraction epsilon Superscript StartFraction x squared Over 3 EndFraction Baseline period" data-tex="\[ \log_{\epsilon} y=\frac{x^{2}}{3}; \quad \frac{1}{y} \frac{d y}{d x}=\frac{2 x}{3}; \quad \frac{d y}{d x}=\frac{2 x}{3} \epsilon^{\frac{x^{{}2}}{3}}. \]" src="images/1135.svg" style="vertical-align: -2.016ex; width: 43.726ex; height: 5.432ex;" id="img_images_1135.svg"></span></p>
+
+<p><span class="pagenum" id="Page_148">[Pg 148]</span></p>
+
+<p><a class="cite" id="p22" href="#p22" aria-label="Link to paragraph 22">¶</a>(3) <span class="nowrap"><img alt="y equals epsilon Superscript StartFraction 2 x Over x plus 1 EndFraction" data-tex="\({y=\epsilon^{\frac{2 x}{x+1}}}\)" src="images/1136.svg" style="vertical-align: -0.464ex; width: 8.029ex; height: 2.743ex;" id="img_images_1136.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column log Subscript epsilon Baseline y 2nd Column equals StartFraction 2 x Over x plus 1 EndFraction comma StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction equals StartFraction 2 left parenthesis x plus 1 right parenthesis minus 2 x Over left parenthesis x plus 1 right parenthesis squared EndFraction semicolon 2nd Row 1st Column hence StartFraction d y Over d x EndFraction 2nd Column equals StartFraction 2 Over left parenthesis x plus 1 right parenthesis squared EndFraction epsilon Superscript StartFraction 2 x Over x plus 1 EndFraction Baseline period EndLayout" data-tex="\[ \begin{aligned} \log_{\epsilon} y &amp; =\frac{2 x}{x+1}, \quad \frac{1}{y} \frac{d y}{d x}=\frac{2(x+1)-2 x}{(x+1)^{2}}; \\ \text{hence}\quad\frac{d y}{d x} &amp; =\frac{2}{(x+1)^{2}} \epsilon^{\tfrac{2 x}{x+1}}. \end{aligned} \]" src="images/1137.svg" style="vertical-align: -5.171ex; width: 47.238ex; height: 11.473ex;" id="img_images_1137.svg"></span></p>
+
+<p><a class="cite" id="p23" href="#p23" aria-label="Link to paragraph 23">¶</a>Check by writing <span class="nowrap"><img alt="StartFraction 2 x Over x plus 1 EndFraction equals z" data-tex="\({\dfrac{2 x}{x+1}=z}\)" src="images/1138.svg" style="vertical-align: -1.74ex; width: 10.26ex; height: 4.776ex;" id="img_images_1138.svg">.</span></p>
+
+<p><a class="cite" id="p24" href="#p24" aria-label="Link to paragraph 24">¶</a>(4) <span class="nowrap"><img alt="y equals epsilon Superscript StartRoot x squared plus a EndRoot Baseline period log Subscript epsilon Baseline y equals left parenthesis x squared plus a right parenthesis Superscript one half" data-tex="\({y=\epsilon^{\sqrt{x^{{}2}+a}}. \quad \log_{\epsilon} y=\left(x^{2}+a\right)^{\tfrac{1}{2}}}\)" src="images/1139.svg" style="vertical-align: -0.672ex; width: 31.938ex; height: 3.898ex;" id="img_images_1139.svg">.</span>
+<span class="align-center"><img alt="StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction equals StartFraction x Over left parenthesis x squared plus a right parenthesis Superscript one half Baseline EndFraction and StartFraction d y Over d x EndFraction equals StartFraction x times epsilon Superscript StartRoot x squared plus a EndRoot Baseline Over left parenthesis x squared plus a right parenthesis Superscript one half Baseline EndFraction period" data-tex="\[ \frac{1}{y} \frac{d y}{d x}=\frac{x}{\left(x^{2}+a\right)^{\tfrac{1}{2}}}     \quad \text { and } \quad \frac{d y}{d x}=\frac{x \times \epsilon^{\sqrt{x^{{}2}+a}}}{\left(x^{2}+a\right)^{\tfrac{1}{2}}}. \]" src="images/1140.svg" style="vertical-align: -3.529ex; width: 47.61ex; height: 7.425ex;" id="img_images_1140.svg"></span></p>
+
+<p class="nind"><a class="cite" id="p25" href="#p25" aria-label="Link to paragraph 25">¶</a>For if <img alt="left parenthesis x squared plus a right parenthesis Superscript one half Baseline equals u" data-tex="\({\left(x^{2}+a\right)^{\frac{1}{2}}=u}\)" src="images/1141.svg" style="vertical-align: -0.672ex; width: 13.922ex; height: 3.325ex;" id="img_images_1141.svg">
+and <span class="nowrap"><img alt="x squared plus a equals v comma u equals v Superscript one half" data-tex="\({x^{2}+a=v, u=v^{\frac{1}{2}}}\)" src="images/1142.svg" style="vertical-align: -0.437ex; width: 18.231ex; height: 2.642ex;" id="img_images_1142.svg">,</span>
+<span class="align-center"><img alt="StartFraction d u Over d v EndFraction equals StartFraction 1 Over 2 v Superscript one half Baseline EndFraction semicolon StartFraction d v Over d x EndFraction equals 2 x semicolon StartFraction d u Over d x EndFraction equals StartFraction x Over left parenthesis x squared plus a right parenthesis Superscript one half Baseline EndFraction period" data-tex="\[ \frac{d u}{d v}=\frac{1}{2 v^{\tfrac{1}{2}}}; \quad \frac{d v}{d x}=2 x; \quad \frac{d u}{d x}=\frac{x}{\left(x^{2}+a\right)^{\tfrac{1}{2}}}. \]" src="images/1143.svg" style="vertical-align: -3.529ex; width: 45.231ex; height: 6.629ex;" id="img_images_1143.svg"></span></p>
+
+<p><a class="cite" id="p26" href="#p26" aria-label="Link to paragraph 26">¶</a>Check by writing <span class="nowrap"><img alt="StartRoot x squared plus a EndRoot equals z" data-tex="\({\sqrt{x^{2}+a}=z}\)" src="images/1144.svg" style="vertical-align: -0.213ex; width: 12.248ex; height: 2.398ex;" id="img_images_1144.svg">.</span></p>
+
+<p><a class="cite" id="p27" href="#p27" aria-label="Link to paragraph 27">¶</a>(5) <span class="nowrap"><img alt="y equals log left parenthesis a plus x cubed right parenthesis" data-tex="\({y=\log \left(a+x^{3}\right)}\)" src="images/1145.svg" style="vertical-align: -0.672ex; width: 15.548ex; height: 2.559ex;" id="img_images_1145.svg">.</span> Let <span class="nowrap"><img alt="left parenthesis a plus x cubed right parenthesis equals z" data-tex="\({\left(a+x^{3}\right)=z}\)" src="images/1146.svg" style="vertical-align: -0.672ex; width: 12.227ex; height: 2.559ex;" id="img_images_1146.svg">;</span>
+then <span class="nowrap"><img alt="y equals log Subscript epsilon Baseline z" data-tex="\({y=\log_{\epsilon} z}\)" src="images/1147.svg" style="vertical-align: -0.564ex; width: 9.288ex; height: 2.134ex;" id="img_images_1147.svg">.</span>
+<span class="align-center"><img alt="StartFraction d y Over d z EndFraction equals StartFraction 1 Over z EndFraction semicolon StartFraction d z Over d x EndFraction equals 3 x squared semicolon hence StartFraction d y Over d x EndFraction equals StartFraction 3 x squared Over a plus x cubed EndFraction period" data-tex="\[ \frac{d y}{d z}=\frac{1}{z}; \quad \frac{d z}{d x}=3 x^{2}; \quad \text { hence } \quad \frac{d y}{d x}=\frac{3 x^{2}}{a+x^{3}}. \]" src="images/1148.svg" style="vertical-align: -1.817ex; width: 48.504ex; height: 5.233ex;" id="img_images_1148.svg"></span></p>
+
+<p><a class="cite" id="p28" href="#p28" aria-label="Link to paragraph 28">¶</a>(6) <span class="nowrap"><img alt="y equals log Subscript epsilon Baseline left brace 3 x squared plus StartRoot a plus x squared EndRoot right brace" data-tex="\({y=\log_{\epsilon}\left\{3 x^{2}+\sqrt{a+x^{2}}\right\}}\)" src="images/1149.svg" style="vertical-align: -1.075ex; width: 25.408ex; height: 3.281ex;" id="img_images_1149.svg">.</span>
+Let <span class="nowrap"><img alt="3 x squared plus StartRoot a plus x squared EndRoot equals z" data-tex="\({3 x^{2}+\sqrt{a+x^{2}}=z}\)" src="images/1150.svg" style="vertical-align: -0.213ex; width: 18.427ex; height: 2.398ex;" id="img_images_1150.svg">;</span> then <span class="nowrap"><img alt="y equals log Subscript epsilon Baseline z" data-tex="\({y= \log_{\epsilon} z}\)" src="images/1151.svg" style="vertical-align: -0.564ex; width: 9.288ex; height: 2.134ex;" id="img_images_1151.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column StartFraction d y Over d z EndFraction equals StartFraction 1 Over z EndFraction semicolon StartFraction d z Over d x EndFraction equals 6 x plus StartFraction x Over StartRoot x squared plus a EndRoot EndFraction semicolon 2nd Row 1st Column Blank 2nd Column StartFraction d y Over d x EndFraction equals StartStartFraction 6 x plus StartFraction x Over StartRoot x squared plus a EndRoot EndFraction OverOver 3 x squared plus StartRoot a plus x squared EndRoot EndEndFraction equals StartFraction x left parenthesis 1 plus 6 StartRoot x squared plus a EndRoot right parenthesis Over left parenthesis 3 x squared plus StartRoot x squared plus a EndRoot right parenthesis period StartRoot x squared plus a EndRoot EndFraction EndLayout" data-tex="\[ \begin{aligned} &amp; \frac{d y}{d z}=\frac{1}{z}; \quad \frac{d z}{d x}=6 x+\frac{x}{\sqrt{x^{2}+a}}; \\ &amp; \frac{d y}{d x}=\frac{6 x+\frac{x}{\sqrt{x^{2}+a}}}{3 x^{2}+\sqrt{a+x^{2}}}=\frac{x\left(1+6 \sqrt{x^{2}+a}\right)}{\left(3 x^{2}+\sqrt{x^{2}+a}\right).     \sqrt{x^{2}+a}} \end{aligned} \]" src="images/1152.svg" style="vertical-align: -6.219ex; width: 51.744ex; height: 13.57ex;" id="img_images_1152.svg"></span></p>
+
+<p><span class="pagenum" id="Page_149">[Pg 149]</span></p>
+
+<p><a class="cite" id="p29" href="#p29" aria-label="Link to paragraph 29">¶</a>(7) <span class="nowrap"><img alt="y equals left parenthesis x plus 3 right parenthesis squared StartRoot x minus 2 EndRoot" data-tex="\({y=(x+3)^{2} \sqrt{x-2}}\)" src="images/1153.svg" style="vertical-align: -0.561ex; width: 19.186ex; height: 2.64ex;" id="img_images_1153.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column log Subscript epsilon Baseline y 2nd Column equals 2 log Subscript epsilon Baseline left parenthesis x plus 3 right parenthesis plus one half log Subscript epsilon Baseline left parenthesis x minus 2 right parenthesis period 2nd Row 1st Column StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction 2nd Column equals StartFraction 2 Over left parenthesis x plus 3 right parenthesis EndFraction plus StartFraction 1 Over 2 left parenthesis x minus 2 right parenthesis EndFraction semicolon 3rd Row 1st Column StartFraction d y Over d x EndFraction 2nd Column equals left parenthesis x plus 3 right parenthesis squared StartRoot x minus 2 EndRoot left brace StartFraction 2 Over x plus 3 EndFraction plus StartFraction 1 Over 2 left parenthesis x minus 2 right parenthesis EndFraction right brace period EndLayout" data-tex="\[ \begin{aligned} \log_{\epsilon} y &amp; =2 \log_{\epsilon}(x+3)+\frac{1}{2} \log_{\epsilon}(x-2).     \\ \frac{1}{y} \frac{d y}{d x} &amp; =\frac{2}{(x+3)}+\frac{1}{2(x-2)}; \\ \frac{d y}{d x} &amp; =(x+3)^{2} \sqrt{x-2}\left\{\frac{2}{x+3}+\frac{1}{2(x-2)}\right\}. \end{aligned} \]" src="images/1154.svg" style="vertical-align: -7.76ex; width: 46.477ex; height: 16.652ex;" id="img_images_1154.svg"></span></p>
+
+<p><a class="cite" id="p30" href="#p30" aria-label="Link to paragraph 30">¶</a>(8) <span class="nowrap"><img alt="y equals left parenthesis x squared plus 3 right parenthesis cubed left parenthesis x cubed minus 2 right parenthesis Superscript two thirds" data-tex="\({y=\left(x^{2}+3\right)^{3}\left(x^{3}-2\right)^{\tfrac{2}{3}}}\)" src="images/1155.svg" style="vertical-align: -0.672ex; width: 23.273ex; height: 3.898ex;" id="img_images_1155.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column log Subscript epsilon Baseline y 2nd Column equals 3 log Subscript epsilon Baseline left parenthesis x squared plus 3 right parenthesis plus two thirds log Subscript epsilon Baseline left parenthesis x cubed minus 2 right parenthesis semicolon 2nd Row 1st Column StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction 2nd Column equals 3 StartFraction 2 x Over left parenthesis x squared plus 3 right parenthesis EndFraction plus two thirds StartFraction 3 x squared Over x cubed minus 2 EndFraction equals StartFraction 6 x Over x squared plus 3 EndFraction plus StartFraction 2 x squared Over x cubed minus 2 EndFraction period EndLayout" data-tex="\[ \begin{aligned} \log_{\epsilon} y &amp; =3 \log_{\epsilon}\left(x^{2}+3\right)+\frac{2}{3} \log_{\epsilon}\left(x^{3}-2\right); \\ \frac{1}{y} \frac{d y}{d x} &amp; =3 \frac{2 x}{\left(x^{2}+3\right)}+\frac{2}{3} \frac{3 x^{2}}{x^{3}-2}=\frac{6 x}{x^{2}+3}+\frac{2 x^{2}}{x^{3}-2}. \end{aligned} \]" src="images/1156.svg" style="vertical-align: -4.896ex; width: 51.502ex; height: 10.923ex;" id="img_images_1156.svg"></span></p>
+
+<p class="nind"><a class="cite" id="p31" href="#p31" aria-label="Link to paragraph 31">¶</a>For if <span class="nowrap"><img alt="y equals log Subscript epsilon Baseline left parenthesis x squared plus 3 right parenthesis" data-tex="\({y=\log_{\epsilon}\left(x^{2}+3\right)}\)" src="images/1157.svg" style="vertical-align: -0.672ex; width: 16.32ex; height: 2.559ex;" id="img_images_1157.svg">,</span>
+let <img alt="x squared plus 3 equals z" data-tex="\({x^{2}+3=z}\)" src="images/1158.svg" style="vertical-align: -0.188ex; width: 10.252ex; height: 2.075ex;" id="img_images_1158.svg"> and <span class="nowrap"><img alt="u equals log Subscript epsilon Baseline z" data-tex="\({u=\log_{\epsilon} z}\)" src="images/1159.svg" style="vertical-align: -0.564ex; width: 9.474ex; height: 2.134ex;" id="img_images_1159.svg">.</span>
+<span class="align-center"><img alt="StartFraction d u Over d z EndFraction equals StartFraction 1 Over z EndFraction semicolon StartFraction d z Over d x EndFraction equals 2 x semicolon StartFraction d u Over d x EndFraction equals StartFraction 2 x Over x squared plus 3 EndFraction period" data-tex="\[ \frac{d u}{d z}=\frac{1}{z}; \quad \frac{d z}{d x}=2 x; \quad \frac{d u}{d x}=\frac{2 x}{x^{2}+3}. \]" src="images/1160.svg" style="vertical-align: -1.817ex; width: 38.342ex; height: 4.916ex;" id="img_images_1160.svg"></span></p>
+
+<p class="nind"><a class="cite" id="p32" href="#p32" aria-label="Link to paragraph 32">¶</a>Similarly, if <img alt="v equals log Subscript epsilon Baseline left parenthesis x cubed minus 2 right parenthesis comma StartFraction d v Over d x EndFraction equals StartFraction 3 x squared Over x cubed minus 2 EndFraction" data-tex="\({v=\log_{\epsilon}\left(x^{3}-2\right), \frac{d v}{d x}=\frac{3 x^{2}}{x^{3}-2}}\)" src="images/1161.svg" style="vertical-align: -0.987ex; width: 28.105ex; height: 3.212ex;" id="img_images_1161.svg">) and
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals left parenthesis x squared plus 3 right parenthesis cubed left parenthesis x cubed minus 2 right parenthesis Superscript two thirds Baseline left brace StartFraction 6 x Over x squared plus 3 EndFraction plus StartFraction 2 x squared Over x cubed minus 2 EndFraction right brace period" data-tex="\[ \frac{d y}{d x}=\left(x^{2}+3\right)^{3}\left(x^{3}-2\right)^{\frac{2}{3}}\left\{\frac{6 x}{x^{2}+3}+\frac{2 x^{2}}{x^{3}-2}\right\}. \]" src="images/1162.svg" style="vertical-align: -2.149ex; width: 47.321ex; height: 5.565ex;" id="img_images_1162.svg"></span></p>
+
+<p><a class="cite" id="p33" href="#p33" aria-label="Link to paragraph 33">¶</a>(9) <span class="nowrap"><img alt="y equals StartFraction RootIndex 2 StartRoot x squared plus a EndRoot Over RootIndex 3 StartRoot x cubed minus a EndRoot EndFraction" data-tex="\({y=\dfrac{\sqrt[2]{x^{2}+a}}{\sqrt[3]{x^{3}-a}}}\)" src="images/1163.svg" style="vertical-align: -2.308ex; width: 13.295ex; height: 6.023ex;" id="img_images_1163.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column log Subscript epsilon Baseline y 2nd Column equals one half log Subscript epsilon Baseline left parenthesis x squared plus a right parenthesis minus one third log Subscript epsilon Baseline left parenthesis x cubed minus a right parenthesis period 2nd Row 1st Column StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction 2nd Column equals one half StartFraction 2 x Over x squared plus a EndFraction minus one third StartFraction 3 x squared Over x cubed minus a EndFraction equals StartFraction x Over x squared plus a EndFraction minus StartFraction x squared Over x cubed minus a EndFraction EndLayout" data-tex="\[ \begin{aligned} \log_{\epsilon} y &amp; =\frac{1}{2} \log_{\epsilon}\left(x^{2}+a\right)-\frac{1}{3} \log_{\epsilon}\left(x^{3}-a\right). \\ \frac{1}{y} \frac{d y}{d x} &amp; =\frac{1}{2} \frac{2 x}{x^{2}+a}-\frac{1}{3} \frac{3 x^{2}}{x^{3}-a}=\frac{x}{x^{2}+a}-\frac{x^{2}}{x^{3}-a} \end{aligned} \]" src="images/1164.svg" style="vertical-align: -4.809ex; width: 50.371ex; height: 10.749ex;" id="img_images_1164.svg"></span>
+and
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals StartFraction RootIndex 2 StartRoot x squared plus a EndRoot Over RootIndex 3 StartRoot x cubed minus a EndRoot EndFraction left brace StartFraction x Over x squared plus a EndFraction minus StartFraction x squared Over x cubed minus a EndFraction right brace period" data-tex="\[ \frac{d y}{d x}=\frac{\sqrt[2]{x^{2}+a}}{\sqrt[3]{x^{3}-a}}\left\{\frac{x}{x^{2}+a}-\frac{x^{2}}{x^{3}-a}\right\}. \]" src="images/1165.svg" style="vertical-align: -2.308ex; width: 37.298ex; height: 6.023ex;" id="img_images_1165.svg"></span></p>
+
+<p><span class="pagenum" id="Page_150">[Pg 150]</span></p>
+
+<p><a class="cite" id="p34" href="#p34" aria-label="Link to paragraph 34">¶</a>(10) <img alt="y equals StartFraction 1 Over log Subscript epsilon Baseline x EndFraction" data-tex="\({y=\dfrac{1}{\log_{\epsilon} x}}\)" src="images/1166.svg" style="vertical-align: -2.116ex; width: 10.521ex; height: 5.152ex;" id="img_images_1166.svg">
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals StartStartFraction log Subscript epsilon Baseline x times 0 minus 1 times StartFraction 1 Over x EndFraction OverOver log Subscript epsilon Superscript 2 Baseline x EndEndFraction equals minus StartFraction 1 Over x log Subscript epsilon Superscript 2 Baseline x EndFraction period" data-tex="\[ \frac{d y}{d x}=\frac{\log_{\epsilon} x \times 0-1 \times \frac{1}{x}}{\log_{\epsilon}^{2} x}=-\frac{1}{x \log_{\epsilon}^{2} x}. \]" src="images/1167.svg" style="vertical-align: -2.504ex; width: 38.972ex; height: 6.3ex;" id="img_images_1167.svg"></span></p>
+
+<p><a class="cite" id="p35" href="#p35" aria-label="Link to paragraph 35">¶</a>(11) <span class="nowrap"><img alt="y equals RootIndex 3 StartRoot log Subscript epsilon Baseline x EndRoot equals left parenthesis log Subscript epsilon Baseline x right parenthesis Superscript one third" data-tex="\({y=\sqrt[3]{\log_{\epsilon} x}=\left(\log_{\epsilon} x\right)^{\tfrac{1}{3}}}\)" src="images/1168.svg" style="vertical-align: -0.702ex; width: 23.994ex; height: 3.733ex;" id="img_images_1168.svg">.</span>
+Let <span class="nowrap"><img alt="z equals log Subscript epsilon Baseline x semicolon y equals z Superscript one third" data-tex="\({z=\log_{\epsilon} x; y=z^{\tfrac{1}{3}}}\)" src="images/1169.svg" style="vertical-align: -0.564ex; width: 17.758ex; height: 3.586ex;" id="img_images_1169.svg">.</span>
+<span class="align-center"><img alt="StartFraction d y Over d z EndFraction equals one third z Superscript negative two thirds Baseline semicolon StartFraction d z Over d x EndFraction equals StartFraction 1 Over x EndFraction semicolon StartFraction d y Over d x EndFraction equals StartFraction 1 Over 3 x RootIndex 3 StartRoot log Subscript epsilon Superscript 2 Baseline x EndRoot EndFraction period" data-tex="\[ \frac{d y}{d z}=\frac{1}{3} z^{-\frac{2}{3}}; \quad \frac{d z}{d x}=\frac{1}{x}; \quad \frac{d y}{d x}=\frac{1}{3 x \sqrt[3]{\log_{\epsilon}^{2} x}}. \]" src="images/1170.svg" style="vertical-align: -4.12ex; width: 45.997ex; height: 7.219ex;" id="img_images_1170.svg"></span></p>
+
+<p><a class="cite" id="p36" href="#p36" aria-label="Link to paragraph 36">¶</a>(12) <span class="nowrap"><img alt="y equals left parenthesis StartFraction 1 Over a Superscript x Baseline EndFraction right parenthesis Superscript a x" data-tex="\({y=\left(\dfrac{1}{a^{x}}\right)^{a x}}\)" src="images/1171.svg" style="vertical-align: -1.801ex; width: 12.37ex; height: 4.927ex;" id="img_images_1171.svg">.</span>
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column log Subscript epsilon Baseline y 2nd Column equals a x left parenthesis log Subscript epsilon Baseline 1 minus log Subscript epsilon Baseline a Superscript x Baseline right parenthesis equals minus a x log Subscript epsilon Baseline a Superscript x Baseline period 2nd Row 1st Column StartFraction 1 Over y EndFraction StartFraction d y Over d x EndFraction 2nd Column equals minus a x times a Superscript x Baseline log Subscript epsilon Baseline a minus a log Subscript epsilon Baseline a Superscript x Baseline period 3rd Row 1st Column and StartFraction d y Over d x EndFraction 2nd Column equals minus left parenthesis StartFraction 1 Over a Superscript x Baseline EndFraction right parenthesis Superscript a x Baseline left parenthesis x times a Superscript x plus 1 Baseline log Subscript epsilon Baseline a plus a log Subscript epsilon Baseline a Superscript x Baseline right parenthesis period EndLayout" data-tex="\[ \begin{aligned} \log_{\epsilon} y &amp; =a x\left(\log_{\epsilon} 1-\log_{\epsilon} a^{x}\right)=-a x \log_{\epsilon} a^{x}. \\ \frac{1}{y} \frac{d y}{d x} &amp; =-a x \times a^{x} \log_{\epsilon} a-a \log_{\epsilon} a^{x}. \\ \text{and}\quad \frac{d y}{d x} &amp; =-\left(\frac{1}{a^{x}}\right)^{a x}\left(x \times a^{x+1} \log_{\epsilon} a+a \log_{\epsilon} a^{x}\right). \end{aligned} \]" src="images/1172.svg" style="vertical-align: -6.265ex; width: 50.681ex; height: 13.662ex;" id="img_images_1172.svg"></span></p>
+
+<p><a class="cite" id="p37" href="#p37" aria-label="Link to paragraph 37">¶</a>Try now the following exercises.</p>
+
+<hr class="tb"></article>
+<nav aria-label="Reading order"><a href="logarithms.html">Previous · Natural logarithms</a> <a href="exXII.html">Next · Exercises XII</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice">Reading only</nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

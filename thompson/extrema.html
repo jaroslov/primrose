@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stationary points and extrema · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#extrema">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XI</small>
+<h1>Stationary points and extrema</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XI">Full chapter</a></div>
+
+<article><div class="chapter">
+<p><span class="pagenum" id="Page_91">[Pg 91]</span></p>
+<h2 class="nobreak" id="CHAPTER_XI">CHAPTER XI.<br>
+<span class="allsmcap">MAXIMA AND MINIMA.</span></h2>
+</div>
+
+<p class="nind"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+ONE of the principal uses of the process of differentiating is
+to find out under what conditions the value of the thing differentiated
+becomes a maximum, or a minimum. This is often exceedingly important
+in engineering questions, where it is most desirable to know what
+conditions will make the cost of working a minimum, or will make the
+efficiency a maximum.</p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Now, to begin with a concrete case, let us take the equation
+<span class="align-center"><img alt="y equals x squared minus 4 x plus 7 period" data-tex="\[ y=x^{2}-4 x+7. \]" src="images/706.svg" style="vertical-align: -0.464ex; width: 16.124ex; height: 2.464ex;" id="img_images_706.svg"></span></p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>By assigning a number of successive values to <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_122">,</span> and finding the
+corresponding values of <span class="nowrap"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_97">,</span> we can readily see that the equation
+represents a curve with a minimum.</p>
+
+<table class="autotable">
+<tbody><tr>
+<td class="tdc bl bb bt2 br"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_123"></td>
+<td class="tdc bb bt2 br">0</td>
+<td class="tdc bb bt2 br">1</td>
+<td class="tdc bb bt2 br">2</td>
+<td class="tdc bb bt2 br">3</td>
+<td class="tdc bb bt2 br">4</td>
+<td class="tdc bb bt2 br">5</td>
+</tr><tr>
+<td class="tdc bl bb br"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_98"></td>
+<td class="tdc bb br">7</td>
+<td class="tdc bb br">4</td>
+<td class="tdc bb br">3</td>
+<td class="tdc bb br">4</td>
+<td class="tdc bb br">7</td>
+<td class="tdc bb br">12</td>
+</tr>
+ </tbody>
+</table>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>These values are plotted in <a href="pg33283-images.html#i_090" class="pginternal">Fig. 26</a>, which shows that <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_99"> has
+apparently a minimum value of 3, when <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_124"> is made equal to 2.
+But are you sure that the minimum occurs at 2, and not at
+<img alt="2 and one fourth" data-tex="\({2\tfrac{1}{4}}\)" src="images/707.svg" style="vertical-align: -0.781ex; width: 2.927ex; height: 2.737ex;" id="img_images_707.svg"> or at <span class="nowrap"><img alt="1 and three fourths" data-tex="\({1 \tfrac{3}{4}}\)" src="images/708.svg" style="vertical-align: -0.781ex; width: 2.927ex; height: 2.737ex;" id="img_images_708.svg">?</span></p>
+
+<p><span class="pagenum" id="Page_92">[Pg 92]</span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_090">
+<img alt="A parabola with minimum at (2, 3), passing through (1, 4) and (3, 4) symmetrically, and (4, 7). Dashed lines confirm key coordinates, suggesting y = (x−2)² + 3 — a upward-opening parabola with vertex form clearly illustrated." height="299" src="images/i_090.jpg" width="300" id="img_images_i_090.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Fig. 26.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Of course it would be possible with any algebraic expression to work
+out a lot of values, and in this way arrive gradually at the particular
+value that may be a maximum or a minimum.</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_091">
+<img alt="A downward parabola with maximum at (1.5, 2), crossing the x-axis near x = 0 and x = 3, and reaching y = −4 at x = −1 and x = 4. Suggests y = −x² + 3x or similar, with dashed lines marking key symmetric coordinates." height="275" src="images/i_091.jpg" width="300" id="img_images_i_091.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Fig. 27.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>Here is another example:</p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>Let <img alt="y equals 3 x minus x squared period" data-tex="\({\quad y=3 x-x^{2}.}\)" src="images/709.svg" style="vertical-align: -0.464ex; width: 14.49ex; height: 2.351ex;" id="img_images_709.svg"></p>
+
+<p><span class="pagenum" id="Page_93">[Pg 93]</span></p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>Calculate a few values thus:</p>
+
+<table class="autotable">
+<tbody><tr>
+<td class="tdc bl bb bt2 br"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_125"></td>
+<td class="tdc bb bt2 br">-1</td>
+<td class="tdc bb bt2 br">0</td>
+<td class="tdc bb bt2 br">1</td>
+<td class="tdc bb bt2 br">2</td>
+<td class="tdc bb bt2 br">3</td>
+<td class="tdc bb bt2 br">4</td>
+<td class="tdc bb bt2 br">5</td>
+</tr><tr>
+<td class="tdc bl bb br"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_100"></td>
+<td class="tdc bb br">-4</td>
+<td class="tdc bb br">0</td>
+<td class="tdc bb br">2</td>
+<td class="tdc bb br">2</td>
+<td class="tdc bb br">0</td>
+<td class="tdc bb br">-4</td>
+<td class="tdc bb br">-10</td>
+</tr>
+ </tbody>
+</table> 
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a>Plot these values as in <a href="pg33283-images.html#i_091" class="pginternal">Fig. 27</a>.</p>
+
+<p><a class="cite" id="p12" href="#p12" aria-label="Link to paragraph 12">¶</a>It will be evident that there will be a maximum somewhere between
+<img alt="x equals 1" data-tex="\({x=1}\)" src="images/684.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.532ex;" id="img_images_684.svg_3"> and <span class="nowrap"><img alt="x equals 2" data-tex="\({x=2}\)" src="images/689.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.532ex;" id="img_images_689.svg_2">;</span> and the thing <i>looks</i> as if the maximum value
+of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_101"> ought to be about <span class="nowrap"><img alt="2 and one fourth" data-tex="\({2 \tfrac{1}{4}}\)" src="images/710.svg" style="vertical-align: -0.781ex; width: 2.927ex; height: 2.737ex;" id="img_images_710.svg">.</span> Try some intermediate
+values. If <span class="nowrap"><img alt="x equals 1 and one fourth comma y equals 2.187" data-tex="\({x=1 \tfrac{1}{4}, y=2.187}\)" src="images/711.svg" style="vertical-align: -0.781ex; width: 17.523ex; height: 2.737ex;" id="img_images_711.svg">;</span> if <span class="nowrap"><img alt="x equals 1 and one half comma y equals 2.25" data-tex="\({x=1 \tfrac{1}{2}, y=2.25}\)" src="images/712.svg" style="vertical-align: -0.781ex; width: 16.392ex; height: 2.737ex;" id="img_images_712.svg">;</span>
+if <span class="nowrap"><img alt="x equals 1.6 comma y equals 2.24" data-tex="\({x=1.6, y=2.24}\)" src="images/713.svg" style="vertical-align: -0.464ex; width: 16.357ex; height: 1.995ex;" id="img_images_713.svg">.</span> How can we be sure that 2.25 is the
+real maximum, or that it occurs exactly when <span class="nowrap"><img alt="x equals 1 and one half" data-tex="\({x=1 \tfrac{1}{2}}\)" src="images/714.svg" style="vertical-align: -0.781ex; width: 7.238ex; height: 2.737ex;" id="img_images_714.svg">?</span></p>
+
+<p><a class="cite" id="p13" href="#p13" aria-label="Link to paragraph 13">¶</a>Now it may sound like juggling to be assured that there is a way by
+which one can arrive straight at a maximum (or minimum) value without
+making a lot of preliminary trials or guesses. And that way depends
+on differentiating. Look back to an earlier page (<a href="pg33283-images.html#Page_78" class="pginternal">78</a>) for the remarks
+about <a href="pg33283-images.html#i_078a" class="pginternal">Figs. 14</a> and <a href="pg33283-images.html#i_078b" class="pginternal">15</a>, and you will see that whenever a curve gets
+either to its maximum or to its minimum height, at that point its
+<span class="nowrap"><img alt="StartFraction d y Over d x EndFraction equals 0" data-tex="\({\dfrac{d y}{d x}=0}\)" src="images/633.svg" style="vertical-align: -1.577ex; width: 7.614ex; height: 4.676ex;" id="img_images_633.svg_3">.</span> Now this gives us the clue to the dodge that is
+wanted. When there is put before you an equation, and you want to find
+that value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_126"> that will make its <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_102"> a minimum (or a maximum),
+<i>first differentiate it</i>, and having done so, write its
+<img alt="StartFraction d y Over d x EndFraction" data-tex="\({\dfrac{dy}{d x}}\)" src="images/63.svg" style="vertical-align: -1.577ex; width: 3.466ex; height: 4.676ex;" id="img_images_63.svg_7"> as <i>equal to zero</i>, and then solve for <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_127">.</span>
+Put this particular value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_128"> into the original equation, and you
+will then get the required value of <span class="nowrap"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_103">.</span> This process is commonly
+called "equating to zero."</p>
+
+<p><a class="cite" id="p14" href="#p14" aria-label="Link to paragraph 14">¶</a>To see how simply it works, take the example with which this chapter
+opens, namely
+<span class="align-center"><img alt="y equals x squared minus 4 x plus 7 period" data-tex="\[ y=x^{2}-4 x+7. \]" src="images/706.svg" style="vertical-align: -0.464ex; width: 16.124ex; height: 2.464ex;" id="img_images_706.svg_1"></span></p>
+
+<p><span class="pagenum" id="Page_94">[Pg 94]</span></p>
+
+<p class="nind"><a class="cite" id="p15" href="#p15" aria-label="Link to paragraph 15">¶</a>Differentiating, we get:
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals 2 x minus 4 period" data-tex="\[ \frac{d y}{d x}=2 x-4. \]" src="images/715.svg" style="vertical-align: -1.577ex; width: 13.434ex; height: 4.676ex;" id="img_images_715.svg"></span>
+Now equate this to zero, thus:
+<span class="align-center"><img alt="2 x minus 4 equals 0 period" data-tex="\[ 2 x-4=0. \]" src="images/716.svg" style="vertical-align: -0.188ex; width: 11.1ex; height: 1.719ex;" id="img_images_716.svg"></span>
+Solving this equation for <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_129">,</span> we get:
+<span class="align-center"><img alt="StartLayout 1st Row  2 x equals 4 comma 2nd Row  x equals 2 period EndLayout" data-tex="\[ \begin{array}{r} 2 x=4, \\ x=2. \end{array} \]" src="images/717.svg" style="vertical-align: -2.432ex; width: 9.465ex; height: 5.995ex;" id="img_images_717.svg"></span></p>
+
+<p><a class="cite" id="p16" href="#p16" aria-label="Link to paragraph 16">¶</a>Now, we know that the maximum (or minimum) will occur exactly when
+<span class="nowrap"><img alt="x equals 2" data-tex="\({x=2}\)" src="images/689.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.532ex;" id="img_images_689.svg_3">.</span></p>
+
+<p><a class="cite" id="p17" href="#p17" aria-label="Link to paragraph 17">¶</a>Putting the value <img alt="x equals 2" data-tex="\({x=2}\)" src="images/689.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.532ex;" id="img_images_689.svg_4"> into the original equation, we get
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column y 2nd Column equals 2 squared minus left parenthesis 4 times 2 right parenthesis plus 7 2nd Row 1st Column Blank 2nd Column equals 4 minus 8 plus 7 3rd Row 1st Column Blank 2nd Column equals 3 period EndLayout" data-tex="\[ \begin{aligned} y &amp; =2^{2}-(4 \times 2)+7 \\ &amp; =4-8+7 \\ &amp; =3. \end{aligned} \]" src="images/718.svg" style="vertical-align: -3.658ex; width: 19.696ex; height: 8.448ex;" id="img_images_718.svg"></span></p>
+
+<p><a class="cite" id="p18" href="#p18" aria-label="Link to paragraph 18">¶</a>Now look back at <a href="pg33283-images.html#i_090" class="pginternal">Fig. 26</a>, and you will see that the minimum occurs when
+<span class="nowrap"><img alt="x equals 2" data-tex="\({x=2}\)" src="images/689.svg" style="vertical-align: -0.025ex; width: 5.442ex; height: 1.532ex;" id="img_images_689.svg_5">,</span> and that this minimum of <span class="nowrap"><img alt="y equals 3" data-tex="\({y=3}\)" src="images/719.svg" style="vertical-align: -0.464ex; width: 5.257ex; height: 1.971ex;" id="img_images_719.svg">.</span></p>
+
+<p><a class="cite" id="p19" href="#p19" aria-label="Link to paragraph 19">¶</a>Try the second example (<a href="pg33283-images.html#i_083b" class="pginternal">Fig. 24</a>), which is
+<span class="align-center"><img alt="y equals 3 x minus x squared period" data-tex="\[ y=3 x-x^{2}. \]" src="images/720.svg" style="vertical-align: -0.464ex; width: 12.227ex; height: 2.464ex;" id="img_images_720.svg"></span></p>
+
+<p><a class="cite" id="p20" href="#p20" aria-label="Link to paragraph 20">¶</a>Differentiating, <span class="nowrap"><img alt="StartFraction d y Over d x EndFraction equals 3 minus 2 x" data-tex="\({\quad \dfrac{d y}{d x}=3-2 x}\)" src="images/721.svg" style="vertical-align: -1.577ex; width: 15.068ex; height: 4.676ex;" id="img_images_721.svg">.</span></p>
+
+<p><a class="cite" id="p21" href="#p21" aria-label="Link to paragraph 21">¶</a>Equating to zero,
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column 3 minus 2 x 2nd Column equals 0 comma 2nd Row 1st Column whence x 2nd Column equals 1 and one half semicolon EndLayout" data-tex="\[ \begin{aligned} 3-2 x &amp; =0, \\ \text{whence}\quad x &amp; =1 \tfrac{1}{2}; \end{aligned} \]" src="images/722.svg" style="vertical-align: -2.274ex; width: 17.292ex; height: 5.679ex;" id="img_images_722.svg"></span>
+<span class="pagenum" id="Page_95">[Pg 95]</span>
+and putting this value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_130"> into the original equation, we find:
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column Blank 2nd Column y equals 4 and one half minus left parenthesis 1 and one half times 1 and one half right parenthesis comma 2nd Row 1st Column Blank 2nd Column y equals 2 and one fourth period EndLayout" data-tex="\[ \begin{aligned} &amp; y=4 \frac{1}{2}-\left(1 \tfrac{1}{2} \times 1 \tfrac{1}{2}\right), \\ &amp; y=2 \frac{1}{4}. \end{aligned} \]" src="images/723.svg" style="vertical-align: -4.362ex; width: 21.847ex; height: 9.855ex;" id="img_images_723.svg"></span>
+This gives us exactly the information as to which the method of trying
+a lot of values left us uncertain.</p>
+
+<p><a class="cite" id="p22" href="#p22" aria-label="Link to paragraph 22">¶</a>Now, before we go on to any further cases, we have two remarks to make.
+When you are told to equate <img alt="StartFraction d y Over d x EndFraction" data-tex="\({\dfrac{d y}{d x}}\)" src="images/48.svg" style="vertical-align: -1.577ex; width: 3.466ex; height: 4.676ex;" id="img_images_48.svg_39"> to zero, you feel at
+first (that is if you have any wits of your own) a kind of resentment,
+because you know that <img alt="StartFraction d y Over d x EndFraction" data-tex="\({\dfrac{d y}{d x}}\)" src="images/48.svg" style="vertical-align: -1.577ex; width: 3.466ex; height: 4.676ex;" id="img_images_48.svg_40"> has all sorts of different
+values at different parts of the curve, according to whether it is
+sloping up or down. So, when you are suddenly told to write
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals 0 comma" data-tex="\[ \frac{d y}{d x}=0, \]" src="images/724.svg" style="vertical-align: -1.577ex; width: 8.243ex; height: 4.676ex;" id="img_images_724.svg"></span>
+you resent it, and feel inclined to say that it can't be true. Now
+you will have to understand the essential difference between "an
+equation," and "an equation of condition." Ordinarily you are dealing
+with equations that are true in themselves, but, on occasions, of which
+the present are examples, you have to write down equations that are not
+necessarily true, but are only true if certain conditions are to be
+fulfilled; and you write them down in order, by solving them, to find
+the conditions which make them true. Now we want to find the particular
+value that <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_131"> has when the curve is neither sloping up nor sloping
+down, that is, at the particular place where <span class="nowrap"><img alt="StartFraction d y Over d x EndFraction equals 0" data-tex="\({\dfrac{d y}{d x}=0}\)" src="images/633.svg" style="vertical-align: -1.577ex; width: 7.614ex; height: 4.676ex;" id="img_images_633.svg_4">.</span>
+So, writing <img alt="StartFraction d y Over d x EndFraction equals 0" data-tex="\({\dfrac{d y}{d x}=0}\)" src="images/633.svg" style="vertical-align: -1.577ex; width: 7.614ex; height: 4.676ex;" id="img_images_633.svg_5"> does <i>not</i> mean that it always
+is <span class="nowrap"><img alt="equals 0" data-tex="\({=0}\)" src="images/725.svg" style="vertical-align: -0.05ex; width: 3.52ex; height: 1.557ex;" id="img_images_725.svg">;</span> but you write it down <i>as a condition</i> in order to see
+how much <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_132"> will come out if <img alt="StartFraction d y Over d x EndFraction" data-tex="\({\dfrac{d y}{d x}}\)" src="images/48.svg" style="vertical-align: -1.577ex; width: 3.466ex; height: 4.676ex;" id="img_images_48.svg_41"> is to be zero.</p>
+
+<p><span class="pagenum" id="Page_96">[Pg 96]</span></p>
+
+<p><a class="cite" id="p23" href="#p23" aria-label="Link to paragraph 23">¶</a>The second remark is one which (if you have any wits of your own)
+you will probably have already made: namely, that this much-belauded
+process of equating to zero entirely fails to tell you whether the
+<img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_133"> that you thereby find is going to give you a maximum value of
+<img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_104"> or a minimum value of <span class="nowrap"><img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_105">.</span> Quite so. It does not of itself
+discriminate; it finds for you the right value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_134"> but leaves you
+to find out for yourselves whether the corresponding <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_106"> is a maximum
+or a minimum. Of course, if you have plotted the curve, you know
+already which it will be.</p>
+
+<p><a class="cite" id="p24" href="#p24" aria-label="Link to paragraph 24">¶</a>For instance, take the equation:
+<span class="align-center"><img alt="y equals 4 x plus StartFraction 1 Over x EndFraction period" data-tex="\[ y=4 x+\frac{1}{x}. \]" src="images/726.svg" style="vertical-align: -1.577ex; width: 12.235ex; height: 4.613ex;" id="img_images_726.svg"></span></p>
+
+<p><a class="cite" id="p25" href="#p25" aria-label="Link to paragraph 25">¶</a>Without stopping to think what curve it corresponds to, differentiate
+it, and equate to zero:
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals 4 minus x Superscript negative 2 Baseline equals 4 minus StartFraction 1 Over x squared EndFraction equals 0 semicolon" data-tex="\[ \frac{d y}{d x}=4-x^{-2}=4-\frac{1}{x^{2}}=0; \]" src="images/727.svg" style="vertical-align: -1.654ex; width: 28.875ex; height: 4.753ex;" id="img_images_727.svg"></span>
+whence
+<span class="align-center"><img alt="x equals one half semicolon" data-tex="\[ x=\frac{1}{2}; \]" src="images/728.svg" style="vertical-align: -1.552ex; width: 7.067ex; height: 4.588ex;" id="img_images_728.svg"></span>
+and, inserting this value,
+<span class="align-center"><img alt="y equals 4" data-tex="\[ y=4 \]" src="images/729.svg" style="vertical-align: -0.464ex; width: 5.257ex; height: 1.995ex;" id="img_images_729.svg"></span>
+will be either a maximum or else a minimum. But which? You will
+hereafter be told a way, depending upon a second differentiation, (see
+Chap. XII., <a href="pg33283-images.html#Page_109" class="pginternal">p. 109</a>). But at present it is enough if you will simply try
+any other value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_135"> differing a little from the one found, and see
+whether with this altered value the corresponding value of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_107"> is
+less or greater than that already found.</p>
+
+<p><span class="pagenum" id="Page_97">[Pg 97]</span></p>
+
+<p><a class="cite" id="p26" href="#p26" aria-label="Link to paragraph 26">¶</a>Try another simple problem in maxima and minima. Suppose you were
+asked to divide any number into two parts, such that the product was
+a maximum? How would you set about it if you did not know the trick
+of equating to zero? I suppose you could worry it out by the rule of
+try, try, try again. Let 60 be the number. You can try cutting it into
+two parts, and multiplying them together. Thus, 50 times 10 is 500; 52
+times 8 is 416; 40 times 20 is 800; 45 times 15 is 675; 30 times 30 is
+900. This looks like a maximum: try varying it. 31 times 29 is 899,
+which is not so good; and 32 times 28 is 896, which is worse. So it
+seems that the biggest product will be got by dividing into two equal
+halves.</p>
+
+<p><a class="cite" id="p27" href="#p27" aria-label="Link to paragraph 27">¶</a>Now see what the calculus tells you. Let the number to be cut into two
+parts be called <span class="nowrap"><img alt="n" data-tex="\({n}\)" src="images/138.svg" style="vertical-align: -0.025ex; width: 1.357ex; height: 1.025ex;" id="img_images_138.svg_8">.</span> Then if <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_136"> is one part, the other will be
+<span class="nowrap"><img alt="n minus x" data-tex="\({n-x}\)" src="images/730.svg" style="vertical-align: -0.188ex; width: 5.417ex; height: 1.507ex;" id="img_images_730.svg">,</span> and the product will be <img alt="x left parenthesis n minus x right parenthesis" data-tex="\({x(n-x)}\)" src="images/731.svg" style="vertical-align: -0.561ex; width: 8.472ex; height: 2.253ex;" id="img_images_731.svg"> or <span class="nowrap"><img alt="n x minus x squared" data-tex="\({n x-x^{2}}\)" src="images/732.svg" style="vertical-align: -0.188ex; width: 7.699ex; height: 2.075ex;" id="img_images_732.svg">.</span> So we
+write <span class="nowrap"><img alt="y equals n x minus x squared" data-tex="\({y=n x-x^{2}}\)" src="images/733.svg" style="vertical-align: -0.464ex; width: 11.825ex; height: 2.351ex;" id="img_images_733.svg">.</span> Now differentiate and equate to zero;
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals n minus 2 x equals 0" data-tex="\[ \frac{d y}{d x}=n-2x=0  \]" src="images/734.svg" style="vertical-align: -1.577ex; width: 17.18ex; height: 4.676ex;" id="img_images_734.svg"></span>
+Solving for <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_137">,</span> we get <span class="nowrap"><img alt="StartFraction n Over 2 EndFraction equals x" data-tex="\({\quad\dfrac{n}{2} = x}\)" src="images/735.svg" style="vertical-align: -1.552ex; width: 8.927ex; height: 4.081ex;" id="img_images_735.svg">.</span></p>
+
+<p class="nind"><a class="cite" id="p28" href="#p28" aria-label="Link to paragraph 28">¶</a>
+So now we <i>know</i> that whatever number <img alt="n" data-tex="\({n}\)" src="images/138.svg" style="vertical-align: -0.025ex; width: 1.357ex; height: 1.025ex;" id="img_images_138.svg_9"> may be, we must divide
+it into two equal parts if the product of the parts is to be a maximum;
+and the value of that maximum product will always be <span class="nowrap"><img alt="equals one fourth n squared" data-tex="\({=\tfrac{1}{4}n^{2}}\)" src="images/736.svg" style="vertical-align: -0.781ex; width: 6.529ex; height: 2.737ex;" id="img_images_736.svg">.</span></p>
+
+<p><a class="cite" id="p29" href="#p29" aria-label="Link to paragraph 29">¶</a>This is a very useful rule, and applies to any number of factors, so
+that if <img alt="m plus n plus p equals" data-tex="\({m+n+p=}\)" src="images/737.svg" style="vertical-align: -0.439ex; width: 12.402ex; height: 1.758ex;" id="img_images_737.svg"> a constant number, <img alt="m times n times p" data-tex="\({m \times n \times p}\)" src="images/738.svg" style="vertical-align: -0.439ex; width: 10.013ex; height: 1.55ex;" id="img_images_738.svg"> is a
+maximum when <span class="nowrap"><img alt="m equals n equals p" data-tex="\({m=n=p}\)" src="images/739.svg" style="vertical-align: -0.439ex; width: 10.516ex; height: 1.439ex;" id="img_images_739.svg">.</span></p>
+
+<p><span class="pagenum" id="Page_98">[Pg 98]</span></p>
+
+<p class="space-above2"><a class="cite" id="p30" href="#p30" aria-label="Link to paragraph 30">¶</a><i>Test Case.</i></p>
+
+<p><a class="cite" id="p31" href="#p31" aria-label="Link to paragraph 31">¶</a>Let us at once apply our knowledge to a case that we can test.</p>
+
+<p><a class="cite" id="p32" href="#p32" aria-label="Link to paragraph 32">¶</a>Let
+<span class="align-center"><img alt="y equals x squared minus x semicolon" data-tex="\[ y=x^{2}-x; \]" src="images/740.svg" style="vertical-align: -0.464ex; width: 11.096ex; height: 2.464ex;" id="img_images_740.svg"></span>
+and let us find whether this function has a maximum or minimum; and if
+so, test whether it is a maximum or a minimum.</p>
+
+<p><a class="cite" id="p33" href="#p33" aria-label="Link to paragraph 33">¶</a>Differentiating, we get
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals 2 x minus 1 period" data-tex="\[ \frac{d y}{d x}=2 x-1. \]" src="images/741.svg" style="vertical-align: -1.577ex; width: 13.434ex; height: 4.676ex;" id="img_images_741.svg"></span></p>
+
+<p><a class="cite" id="p34" href="#p34" aria-label="Link to paragraph 34">¶</a>Equating to zero, we get
+<span class="align-center"><img alt="2 x minus 1 equals 0 comma" data-tex="\[ 2 x-1=0, \]" src="images/742.svg" style="vertical-align: -0.437ex; width: 11.1ex; height: 1.943ex;" id="img_images_742.svg"></span>
+whence
+<span class="align-center"><img alt="2 x equals 1 comma" data-tex="\[ 2 x=1, \]" src="images/743.svg" style="vertical-align: -0.437ex; width: 7.203ex; height: 1.943ex;" id="img_images_743.svg"></span>
+or
+<span class="align-center"><img alt="x equals one half period" data-tex="\[ x=\frac{1}{2}. \]" src="images/744.svg" style="vertical-align: -1.552ex; width: 7.067ex; height: 4.588ex;" id="img_images_744.svg"></span></p>
+
+<p><a class="cite" id="p35" href="#p35" aria-label="Link to paragraph 35">¶</a>That is to say, when <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_138"> is made <span class="nowrap"><img alt="equals one half" data-tex="\({=\tfrac{1}{2}}\)" src="images/745.svg" style="vertical-align: -0.781ex; width: 4.184ex; height: 2.737ex;" id="img_images_745.svg">,</span> the corresponding
+value of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_108"> will be either a maximum or a minimum. Accordingly,
+putting <img alt="x equals one half" data-tex="\({x=\frac{1}{2}}\)" src="images/746.svg" style="vertical-align: -0.781ex; width: 6.107ex; height: 2.737ex;" id="img_images_746.svg"> in the original equation, we get
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column y 2nd Column equals left parenthesis one half right parenthesis squared minus one half comma 2nd Row 1st Column or y 2nd Column equals negative one fourth period EndLayout" data-tex="\[ \begin{aligned} y&amp;=\left(\frac{1}{2}\right)^{2}-\frac{1}{2}, \\ \text{or} \quad y&amp;=-\frac{1}{4}. \end{aligned} \]" src="images/747.svg" style="vertical-align: -4.71ex; width: 20.042ex; height: 10.552ex;" id="img_images_747.svg"></span></p>
+
+<p><a class="cite" id="p36" href="#p36" aria-label="Link to paragraph 36">¶</a>Is this a maximum or a minimum? To test it, try putting <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_139"> a little
+bigger than <span class="nowrap"><img alt="one half" data-tex="\({\tfrac{1}{2}}\)" src="images/649.svg" style="vertical-align: -0.781ex; width: 1.795ex; height: 2.737ex;" id="img_images_649.svg_1">,</span>—say make <span class="nowrap"><img alt="x equals 0.6" data-tex="\({x=0.6}\)" src="images/748.svg" style="vertical-align: -0.05ex; width: 7.203ex; height: 1.557ex;" id="img_images_748.svg">.</span> Then
+<span class="align-center"><img alt="y equals left parenthesis 0.6 right parenthesis squared minus 0.6 equals 0.36 minus 0.6 equals negative 0.24 comma" data-tex="\[ y=(0.6)^{2}-0.6=0.36-0.6=-0.24, \]" src="images/749.svg" style="vertical-align: -0.561ex; width: 37.548ex; height: 2.561ex;" id="img_images_749.svg"></span>
+which is higher up than -0.25; showing that <img alt="y equals negative 0.25" data-tex="\({y=-0.25}\)" src="images/750.svg" style="vertical-align: -0.464ex; width: 9.908ex; height: 1.971ex;" id="img_images_750.svg"> is a
+<i>minimum</i>.</p>
+
+<p><a class="cite" id="p37" href="#p37" aria-label="Link to paragraph 37">¶</a>Plot the curve for yourself, and verify the calculation.</p>
+
+<p><span class="pagenum" id="Page_99">[Pg 99]</span></p></article>
+<nav aria-label="Reading order"><a href="VIII-10.html">Previous · VIII · 10</a> <a href="optimize.html">Next · Applied optimization</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/calculus/extrema">Differentiation · Maxima and minima</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

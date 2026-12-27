@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recovering curves from slopes · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#initial">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XVII</small>
+<h1>Recovering curves from slopes</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XVII">Full chapter</a></div>
+
+<article><p class="nindc space-above2"><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a>
+<b>Slopes of Curves, and the Curves themselves.</b></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>Let us make a little preliminary enquiry about the slopes of curves.
+For we have seen that differentiating a curve means finding an
+expression for its slope (or for its slopes at different points). Can
+we perform the reverse process of reconstructing the whole curve if the
+slope (or slopes) are prescribed for us?</p>
+
+<p><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Go back to case (2) on <a href="pg33283-images.html#Page_82" class="pginternal">p. 82</a>. Here we have the simplest of curves, a
+sloping line with the equation
+<span class="align-center"><img alt="y equals a x plus b period" data-tex="\[ y=a x+b. \]" src="images/640.svg" style="vertical-align: -0.464ex; width: 10.982ex; height: 2.034ex;" id="img_images_640.svg_1"></span></p>
+
+<p><span class="pagenum" id="Page_183">[Pg 183]</span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_181">
+<img alt="Same as previous figure but with more steps (~9), starting at b, staircase undershooting a straight line. Finer intervals show the discrete approximation converging closer to the continuous linear function — illustrating how smaller steps improve accuracy." height="281" src="images/i_181.jpg" width="300" id="img_images_i_181.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>Fig. 47.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>We know that here <img alt="b" data-tex="\({b}\)" src="images/41.svg" style="vertical-align: -0.025ex; width: 0.971ex; height: 1.595ex;" id="img_images_41.svg_9"> represents the initial height of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_156"> when
+<span class="nowrap"><img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_11">,</span> and that <span class="nowrap"><img alt="a" data-tex="\({a}\)" src="images/40.svg" style="vertical-align: -0.025ex; width: 1.197ex; height: 1.025ex;" id="img_images_40.svg_15">,</span> which is the same as <span class="nowrap"><img alt="StartFraction d y Over d x EndFraction" data-tex="\({\dfrac{d y}{d x}}\)" src="images/48.svg" style="vertical-align: -1.577ex; width: 3.466ex; height: 4.676ex;" id="img_images_48.svg_47">,</span> is
+the "slope" of the line. The line has a constant slope. All along it
+the elementary triangles <img alt="white left pointing small triangle" data-tex="\({\triangleleft}\)" src="images/1467.svg" style="vertical-align: 0.251ex; width: 1.416ex; height: 1.163ex;" id="img_images_1467.svg"> have the same proportion
+between height and base. Suppose we were to take the <span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_36">'</span>s, and <span class="nowrap"><img alt="d y" data-tex="\({d y}\)" src="images/1468.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_1468.svg">'</span>s of finite magnitude, so that <span class="nowrap"><img alt="10 d x" data-tex="\({10 d x}\)" src="images/1469.svg" style="vertical-align: -0.05ex; width: 4.733ex; height: 1.62ex;" id="img_images_1469.svg">'</span>s made up one inch, then
+there would be ten little triangles like</p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_182a">
+<img alt="Ten identical right triangles in a row — each with the same rise/run ratio, illustrating constant slope. Represents the building blocks of a linear function, where every equal Δx step produces the same Δy, reinforcing uniform rate of change." height="24" src="images/i_182a.jpg" width="300" id="img_images_i_182a.jpg">
+</figure>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>Now, suppose that we were ordered to reconstruct the "curve," starting
+merely from the information that <span class="nowrap"><img alt="StartFraction d y Over d x EndFraction equals a" data-tex="\({\dfrac{d y}{d x}=a}\)" src="images/641.svg" style="vertical-align: -1.577ex; width: 7.68ex; height: 4.676ex;" id="img_images_641.svg_2">.</span> What could
+we do? Still taking the little <span class="nowrap"><img alt="d" data-tex="\({d}\)" src="images/1.svg" style="vertical-align: -0.025ex; width: 1.176ex; height: 1.595ex;" id="img_images_1.svg_4">'</span>s as of finite size, we could
+draw 10 of them, all with the same slope, and then put them together,
+end to end, like this:</p> 
+
+<figure class="figcenter width500" style="width: 300px;" id="i_182b">
+<img alt="Two parallel staircases — solid (from O) and dashed (shifted up by c) — both approximating the same slope. Illustrates that adding constant c shifts the function vertically without changing the derivative, showing geometrically why the constant vanishes when differentiating." height="289" src="images/i_182b.jpg" width="300" id="img_images_i_182b.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Fig. 48.</p></figcaption>
+</figure>
+
+<p class="nind"><a class="cite" id="p8" href="#p8" aria-label="Link to paragraph 8">¶</a>
+And, as the slope is the same for all, they would join to make, as in
+<a href="pg33283-images.html#i_182b" class="pginternal">Fig. 48</a>, a sloping line sloping with the correct slope <span class="nowrap"><img alt="StartFraction d y Over d x EndFraction equals a" data-tex="\({\dfrac{d y}{d x}=a}\)" src="images/1470.svg" style="vertical-align: -1.577ex; width: 7.68ex; height: 4.676ex;" id="img_images_1470.svg">.</span> And whether we take the <span class="nowrap"><img alt="d y" data-tex="\({d y}\)" src="images/19.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_19.svg_26">'</span>s and <span class="nowrap"><img alt="d x" data-tex="\({dx}\)" src="images/45.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_45.svg_3">'</span>s as finite or
+infinitely small, as they are all alike, clearly <span class="nowrap"><img alt="StartFraction y Over x EndFraction equals a" data-tex="\({\dfrac{y}{x}=a}\)" src="images/1471.svg" style="vertical-align: -1.577ex; width: 6.504ex; height: 4.106ex;" id="img_images_1471.svg">,</span>
+if we reckon <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_157"> as the total of all the <span class="nowrap"><img alt="d y" data-tex="\({dy}\)" src="images/87.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_87.svg_3">'</span>s, and <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_191"> as the
+total of all the <span class="nowrap"><img alt="d x" data-tex="\({d x}\)" src="images/2.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_2.svg_37">'</span>s. But whereabouts <span class="pagenum" id="Page_184">[Pg 184]</span> are we to put this sloping line? Are we
+to start at the origin <span class="nowrap"><img alt="upper O" data-tex="\({O}\)" src="images/448.svg" style="vertical-align: -0.05ex; width: 1.726ex; height: 1.645ex;" id="img_images_448.svg_8">,</span> or higher up? As the only information
+we have is as to the slope, we are without any instructions as to
+the particular height above <span class="nowrap"><img alt="upper O" data-tex="\({O}\)" src="images/448.svg" style="vertical-align: -0.05ex; width: 1.726ex; height: 1.645ex;" id="img_images_448.svg_9">;</span> in fact the initial height is
+undetermined. The slope will be the same, whatever the initial height.
+Let us therefore make a shot at what may be wanted, and start the
+sloping line at a height <img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_5"> above <span class="nowrap"><img alt="upper O" data-tex="\({O}\)" src="images/448.svg" style="vertical-align: -0.05ex; width: 1.726ex; height: 1.645ex;" id="img_images_448.svg_10">.</span> That is, we have the
+equation
+<span class="align-center"><img alt="y equals a x plus upper C period" data-tex="\[ y=a x+C. \]" src="images/1472.svg" style="vertical-align: -0.464ex; width: 11.731ex; height: 2.059ex;" id="img_images_1472.svg"></span></p>
+
+<p><a class="cite" id="p9" href="#p9" aria-label="Link to paragraph 9">¶</a>It becomes evident now that in this case the added constant means the
+particular value that <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_158"> has when <span class="nowrap"><img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_12">.</span></p>
+
+<p><a class="cite" id="p10" href="#p10" aria-label="Link to paragraph 10">¶</a>Now let us take a harder case, that of a line, the slope of which is
+not constant, but turns up more and more. Let us assume that the upward
+slope gets greater and greater in proportion as <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_192"> grows. In
+<span class="pagenum" id="Page_185">[Pg 185]</span>
+symbols this is:
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals a x period" data-tex="\[ \frac{d y}{d x}=a x. \]" src="images/1473.svg" style="vertical-align: -1.577ex; width: 9.603ex; height: 4.676ex;" id="img_images_1473.svg"></span>
+Or, to give a concrete case, take <span class="nowrap"><img alt="a equals one fifth" data-tex="\({a=\dfrac{1}{5}}\)" src="images/1474.svg" style="vertical-align: -1.602ex; width: 6.341ex; height: 4.638ex;" id="img_images_1474.svg">,</span> so that
+<span class="align-center"><img alt="StartFraction d y Over d x EndFraction equals one fifth x period" data-tex="\[ \frac{d y}{d x}=\tfrac{1}{5} x. \]" src="images/1475.svg" style="vertical-align: -1.577ex; width: 10.202ex; height: 4.676ex;" id="img_images_1475.svg"></span></p>
+
+<p><a class="cite" id="p11" href="#p11" aria-label="Link to paragraph 11">¶</a>Then we had best begin by calculating a few of the values of the slope
+at different values of <span class="nowrap"><img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_193">,</span> and also draw little diagrams of them.</p>
+
+<p><a class="cite" id="p12" href="#p12" aria-label="Link to paragraph 12">¶</a>When
+<span class="align-center"><img alt="StartLayout 1st Row 1st Column x equals 0 comma 2nd Column StartFraction d y Over d x EndFraction equals 0 comma 3rd Column hyphen 2nd Row 1st Column x equals 1 comma 2nd Column StartFraction d y Over d x EndFraction equals 0.2 comma 3rd Column white left pointing small triangle 3rd Row 1st Column x equals 2 comma 2nd Column StartFraction d y Over d x EndFraction equals 0.4 comma 3rd Column white left pointing small triangle 4th Row 1st Column x equals 3 comma 2nd Column StartFraction d y Over d x EndFraction equals 0.6 comma 3rd Column white left pointing small triangle 5th Row 1st Column x equals 4 comma 2nd Column StartFraction d y Over d x EndFraction equals 0.8 comma 3rd Column white left pointing small triangle 6th Row 1st Column x equals 5 comma 2nd Column StartFraction d y Over d x EndFraction equals 1.0 period 3rd Column white left pointing small triangle EndLayout" data-tex="\[ \begin{array}{ll} x=0, &amp; \frac{d y}{d x}=0,&amp;\qquad \text{-}\\ x=1, &amp; \frac{d y}{d x}=0.2,&amp;\qquad \tiny\triangleleft\\ x=2, &amp; \frac{d y}{d x}=0.4,&amp;\qquad \Tiny\triangleleft\\ x=3, &amp; \frac{d y}{d x}=0.6,&amp;\qquad \small\triangleleft\\ x=4, &amp; \frac{d y}{d x}=0.8,&amp;\qquad \large\triangleleft\\ x=5, &amp; \frac{d y}{d x}=1.0.&amp;\qquad \Large\triangleleft \end{array} \]" src="images/1476.svg" style="vertical-align: -10.996ex; width: 28.703ex; height: 23.124ex;" id="img_images_1476.svg"></span></p>
+
+<p><a class="cite" id="p13" href="#p13" aria-label="Link to paragraph 13">¶</a>Now try to put the pieces together, setting each so that the middle
+of its base is the proper distance to the right, and so that they fit
+together at the corners; thus (<a href="pg33283-images.html#i_184b" class="pginternal">Fig. 49</a>). The result is, of course, not
+a smooth curve: but it is an approximation to one. If we had taken bits
+half as long, and twice as numerous, like <a href="pg33283-images.html#i_185a" class="pginternal">Fig. 50</a>, we should have a
+better approximation. But for a perfect curve we ought to take each <img alt="d x" data-tex="\({dx}\)" src="images/45.svg" style="vertical-align: -0.025ex; width: 2.471ex; height: 1.595ex;" id="img_images_45.svg_4">
+and its corresponding <img alt="d y" data-tex="\({d y}\)" src="images/19.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_19.svg_27"> infinitesimally small, and infinitely
+numerous.</p>
+
+<p><span class="pagenum" id="Page_186">[Pg 186]</span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_184b">
+<img alt="A staircase with growing step heights approximating a concave-up curve to point P — directly linking previous figure's increasing triangles to a curve. Each step's rise is larger than the last, showing accelerating growth where the discrete steps underestimate the continuous curve." height="178" src="images/i_184b.jpg" width="300" id="img_images_i_184b.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p14" href="#p14" aria-label="Link to paragraph 14">¶</a>Fig. 49.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p15" href="#p15" aria-label="Link to paragraph 15">¶</a>Then, how much ought the value of any <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_159"> to be? Clearly, at any
+point <img alt="upper P" data-tex="\({P}\)" src="images/254.svg" style="vertical-align: 0; width: 1.706ex; height: 1.545ex;" id="img_images_254.svg_8"> of the curve, the value of <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_160"> will be the sum of all
+the little <span class="nowrap"><img alt="d y" data-tex="\({d y}\)" src="images/19.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_19.svg_28">'</span>s from 0 up to that level, that is to say, <span class="nowrap"><img alt="integral d y equals y" data-tex="\({\int d y=y}\)" src="images/1455.svg" style="vertical-align: -0.691ex; width: 8.292ex; height: 2.514ex;" id="img_images_1455.svg_1">.</span>
+And as each <img alt="d y" data-tex="\({d y}\)" src="images/19.svg" style="vertical-align: -0.464ex; width: 2.285ex; height: 2.034ex;" id="img_images_19.svg_29"> is equal to <span class="nowrap"><img alt="one fifth x dot d x" data-tex="\({\dfrac{1}{5} x \cdot d x}\)" src="images/1477.svg" style="vertical-align: -1.602ex; width: 7.526ex; height: 4.638ex;" id="img_images_1477.svg">,</span>
+it follows that the whole <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_161"> will be equal to the sum of all such
+bits as <span class="nowrap"><img alt="one fifth x dot d x" data-tex="\({\dfrac{1}{5} x \cdot d x}\)" src="images/1477.svg" style="vertical-align: -1.602ex; width: 7.526ex; height: 4.638ex;" id="img_images_1477.svg_1">,</span> or, as we should write it, <span class="nowrap"><img alt="integral one fifth x dot d x" data-tex="\({\int \frac{1}{5} x \cdot d x}\)" src="images/1478.svg" style="vertical-align: -0.816ex; width: 9.076ex; height: 2.773ex;" id="img_images_1478.svg">.</span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_185a">
+<img alt="Same as previous figure but with finer steps (~10) approximating the same concave-up curve to P. Smaller intervals reduce the undershoot gap, showing the staircase converging to the curve as step size decreases — illustrating improved accuracy with finer discretization." height="186" src="images/i_185a.jpg" width="300" id="img_images_i_185a.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p16" href="#p16" aria-label="Link to paragraph 16">¶</a>Fig. 50.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p17" href="#p17" aria-label="Link to paragraph 17">¶</a>Now if <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_194"> had been constant, <img alt="integral one fifth x dot d x" data-tex="\({\int \frac{1}{5} x \cdot d x}\)" src="images/1479.svg" style="vertical-align: -0.816ex; width: 9.076ex; height: 2.773ex;" id="img_images_1479.svg"> would
+have been the same as <span class="nowrap"><img alt="one fifth x integral d x" data-tex="\({\dfrac{1}{5} x \int d x}\)" src="images/1480.svg" style="vertical-align: -1.602ex; width: 8.15ex; height: 4.638ex;" id="img_images_1480.svg">,</span> or <span class="nowrap"><img alt="one fifth x squared" data-tex="\({\dfrac{1}{5} x^{2}}\)" src="images/1481.svg" style="vertical-align: -1.602ex; width: 4.408ex; height: 4.638ex;" id="img_images_1481.svg">.</span> But <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_195"> began by being 0, and increases to the particular
+<span class="pagenum" id="Page_187">[Pg 187]</span>
+value of <img alt="x" data-tex="\({x}\)" src="images/3.svg" style="vertical-align: -0.025ex; width: 1.294ex; height: 1.025ex;" id="img_images_3.svg_196"> at the point <span class="nowrap"><img alt="upper P" data-tex="\({P}\)" src="images/254.svg" style="vertical-align: 0; width: 1.706ex; height: 1.545ex;" id="img_images_254.svg_9">,</span> so that its average value from 0
+to that point is <span class="nowrap"><img alt="one half x" data-tex="\({\dfrac{1}{2} x}\)" src="images/1482.svg" style="vertical-align: -1.552ex; width: 3.421ex; height: 4.588ex;" id="img_images_1482.svg">.</span> Hence <span class="nowrap"><img alt="integral one fifth x d x equals one tenth x squared" data-tex="\({\int \dfrac{1}{5} x d x=\dfrac{1}{10} x^{2}}\)" src="images/1483.svg" style="vertical-align: -1.602ex; width: 16.33ex; height: 4.638ex;" id="img_images_1483.svg">;</span> or <span class="nowrap"><img alt="y equals one tenth x squared" data-tex="\({y=\dfrac{1}{10} x^{2}}\)" src="images/1484.svg" style="vertical-align: -1.602ex; width: 9.665ex; height: 4.638ex;" id="img_images_1484.svg">.</span></p>
+
+<figure class="figcenter width500" style="width: 300px;" id="i_185b">
+<img alt="A concave-up curve starting at c (y-intercept), rising steeply to total height y over horizontal span x. Braces separate the initial value c from the accumulated growth y−c, illustrating how a function decomposes into its initial condition plus net change." height="291" src="images/i_185b.jpg" width="300" id="img_images_i_185b.jpg">
+<figcaption class="caption">
+<p><a class="cite" id="p18" href="#p18" aria-label="Link to paragraph 18">¶</a>Fig. 51.</p></figcaption>
+</figure>
+
+<p><a class="cite" id="p19" href="#p19" aria-label="Link to paragraph 19">¶</a>But, as in the previous case, this requires the addition of an
+undetermined constant <span class="nowrap"><img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_6">,</span> because we have not been told at what
+height above the origin the curve will begin, when <span class="nowrap"><img alt="x equals 0" data-tex="\({x=0}\)" src="images/636.svg" style="vertical-align: -0.05ex; width: 5.442ex; height: 1.557ex;" id="img_images_636.svg_13">.</span> So we
+write, as the equation of the curve drawn in <a href="pg33283-images.html#i_185b" class="pginternal">Fig. 51</a>,
+<span class="align-center"><img alt="y equals one tenth x squared plus upper C period" data-tex="\[ y=\frac{1}{10} x^{2}+C. \]" src="images/1485.svg" style="vertical-align: -1.602ex; width: 14.78ex; height: 4.638ex;" id="img_images_1485.svg"></span></p>
+
+<hr class="tb"></article>
+<nav aria-label="Reading order"><a href="accumulation.html">Previous · Summation and limiting totals</a> <a href="exXVI.html">Next · Exercises XVI</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice"><a href="../map.html#learner/integration/accumulation">Integration · From sums to integrals</a><a href="../map.html#learner/integration/initial">Integration · Recovering a curve from a slope</a></nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>

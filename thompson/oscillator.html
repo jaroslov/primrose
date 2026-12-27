@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oscillation · Calculus Made Easy · Primrose</title>
+<link rel="stylesheet" href="../passage.css">
+<header><a href="../map.html">Primrose</a><a href="../thompson.html#oscillator">Source outline</a></header>
+<main>
+<small>Calculus Made Easy · Chapter XXI</small>
+<h1>Oscillation</h1>
+<div class="byline">Silvanus P. Thompson · 1914 <a href="pg33283-images.html#CHAPTER_XXI">Full chapter</a></div>
+
+<article><p><a class="cite" id="p1" href="#p1" aria-label="Link to paragraph 1">¶</a><i>Example 5</i>. Let <span class="nowrap"><img alt="StartFraction d squared y Over d t squared EndFraction plus n squared y equals 0" data-tex="\({\quad \dfrac{d^{2} y}{d t^{2}}+n^{2} y=0}\)" src="images/1870.svg" style="vertical-align: -1.654ex; width: 16.898ex; height: 5.07ex;" id="img_images_1870.svg">.</span></p>
+
+<p><a class="cite" id="p2" href="#p2" aria-label="Link to paragraph 2">¶</a>In this case we have a differential equation of the second degree, in
+which <img alt="y" data-tex="\({y}\)" src="images/20.svg" style="vertical-align: -0.464ex; width: 1.109ex; height: 1.464ex;" id="img_images_20.svg_203"> appears in the form of a second differential coefficient,
+as well as in person.</p>
+
+<p class="nind"><a class="cite" id="p3" href="#p3" aria-label="Link to paragraph 3">¶</a>Transposing, we have <span class="nowrap"><img alt="StartFraction d squared y Over d t squared EndFraction equals minus n squared y" data-tex="\({\dfrac{d^{2} y}{d t^{2}}=-n^{2} y}\)" src="images/1871.svg" style="vertical-align: -1.654ex; width: 12.499ex; height: 5.07ex;" id="img_images_1871.svg">.</span></p>
+
+<p><span class="pagenum" id="Page_242">[Pg 242]</span></p>
+
+<p><a class="cite" id="p4" href="#p4" aria-label="Link to paragraph 4">¶</a>It appears from this that we have to do with a function such that
+its second differential coefficient is proportional to itself, but
+with reversed sign. In Chapter XV, we found that there was such a
+function-namely, the <i>sine</i> (or the <i>cosine</i> also) which possessed this
+property. So, without further ado, we may infer that the solution will
+be of the form <span class="nowrap"><img alt="y equals upper A sine left parenthesis p t plus q right parenthesis" data-tex="\({y= A \sin (p t+q)}\)" src="images/1872.svg" style="vertical-align: -0.561ex; width: 16.481ex; height: 2.253ex;" id="img_images_1872.svg">.</span> However, let us go to work.</p>
+
+<p><a class="cite" id="p5" href="#p5" aria-label="Link to paragraph 5">¶</a>Multiply both sides of the original equation by <img alt="2 StartFraction d y Over d t EndFraction" data-tex="\({2 \dfrac{d y}{d t}}\)" src="images/1873.svg" style="vertical-align: -1.577ex; width: 4.412ex; height: 4.676ex;" id="img_images_1873.svg">
+and integrate, giving us <span class="nowrap"><img alt="2 StartFraction d squared y Over d t squared EndFraction StartFraction d y Over d t EndFraction plus 2 x squared y StartFraction d y Over d t EndFraction equals 0" data-tex="\({2 \dfrac{d^{2} y}{d t^{2}} \dfrac{d y}{dt}+2 x^{2} y \dfrac{d y}{d t}=0}\)" src="images/1874.svg" style="vertical-align: -1.654ex; width: 23.396ex; height: 5.07ex;" id="img_images_1874.svg">,</span> and, as
+<span class="align-center"><img alt="2 StartFraction d squared y Over d t squared EndFraction StartFraction d y Over d t EndFraction equals StartFraction d left parenthesis StartFraction d y Over d t EndFraction right parenthesis squared Over d t EndFraction comma left parenthesis StartFraction d y Over d t EndFraction right parenthesis squared plus n squared left parenthesis y squared minus upper C squared right parenthesis equals 0 comma" data-tex="\[ 2 \frac{d^{2} y}{d t^{2}} \frac{d y}{d t}=\frac{d\left(\frac{d y}{d t}\right)^{2}}{d     t}, \quad\left(\frac{d y}{d t}\right)^{2}+n^{2}\left(y^{2}-C^{2}\right)=0, \]" src="images/1875.svg" style="vertical-align: -1.801ex; width: 50.396ex; height: 6.565ex;" id="img_images_1875.svg"></span>
+<img alt="upper C" data-tex="\({C}\)" src="images/761.svg" style="vertical-align: -0.05ex; width: 1.719ex; height: 1.645ex;" id="img_images_761.svg_15"> being a constant. Then, taking the square roots,
+<span class="align-center"><img alt="StartFraction d y Over d t EndFraction equals minus n StartRoot y squared minus upper C squared EndRoot and StartFraction d y Over StartRoot upper C squared minus y squared EndRoot EndFraction equals n dot d t period" data-tex="\[ \frac{d y}{d t}=-n \sqrt{y^{2}-C^{2}} \quad \text { and } \quad \frac{d y}{\sqrt{C^{2}-y^{2}}}=n \cdot d t. \]" src="images/1876.svg" style="vertical-align: -2.76ex; width: 48.706ex; height: 5.86ex;" id="img_images_1876.svg"></span></p>
+
+<p><a class="cite" id="p6" href="#p6" aria-label="Link to paragraph 6">¶</a>But it can be shown that (see <a href="pg33283-images.html#Page_168" class="pginternal">p. 168</a>)
+<span class="align-center"><img alt="StartFraction 1 Over StartRoot upper C squared minus y squared EndRoot EndFraction equals StartStartFraction d left parenthesis arc sine StartFraction y Over upper C EndFraction right parenthesis OverOver d y EndEndFraction semicolon" data-tex="\[ \frac{1}{\sqrt{C^{2}-y^{2}}}=\frac{d\left(\arcsin \frac{y}{C}\right)}{d y}; \]" src="images/1877.svg" style="vertical-align: -2.76ex; width: 27.647ex; height: 6.533ex;" id="img_images_1877.svg"></span>
+whence, passing from angles to sines,
+<span class="align-center"><img alt="arc sine StartFraction y Over upper C EndFraction equals n t plus upper C 1 and y equals upper C sine left parenthesis n t plus upper C 1 right parenthesis comma" data-tex="\[ \arcsin \frac{y}{C}=n t+C_{1} \quad \text { and } \quad y=C \sin \left(n t+C_{1}\right), \]" src="images/1878.svg" style="vertical-align: -1.602ex; width: 48.818ex; height: 4.131ex;" id="img_images_1878.svg"></span>
+where <img alt="upper C 1" data-tex="\({C_{1}}\)" src="images/1879.svg" style="vertical-align: -0.339ex; width: 2.605ex; height: 1.934ex;" id="img_images_1879.svg"> is a constant angle that comes in by integration.</p>
+
+<p><a class="cite" id="p7" href="#p7" aria-label="Link to paragraph 7">¶</a>Or, preferably, this may be written
+<span class="align-center"><img alt="y equals upper A sine n t plus upper B cosine n t comma which is the solution period" data-tex="\[ y=A \sin n t+B \cos n t, \text { which is the solution. } \]" src="images/1880.svg" style="vertical-align: -0.464ex; width: 45.612ex; height: 2.084ex;" id="img_images_1880.svg"></span></p>
+
+<hr class="tb">
+
+<p><span class="pagenum" id="Page_243">[Pg 243]</span></p></article>
+<nav aria-label="Reading order"><a href="integratingfactor.html">Previous · Exact equations and integrating factors</a> <a href="hyperbolic.html">Next · Second-order exponential solutions</a></nav>
+<h2>Related practice</h2>
+<nav aria-label="Practice">Reading only</nav>
+<footer>Selection from <a href="pg33283-images.html">Project Gutenberg eBook 33283</a> with Primrose headings and navigation.
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+<a href="pg33283-images.html#project-gutenberg-license">Project Gutenberg License</a></footer>
+</main>
+</html>
