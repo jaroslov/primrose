@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="waves">
+  <w:title>Reading a sinusoid</w:title>
+  <w:example>For y = 3 sin(2x) + 1 the midline is 1, the range is [−2, 4] and one cycle takes π radians.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Trace the height of a point rotating around the circle. In y = A sin(Bx) + D with A and B positive, one turn uses 2π/B units of x. Mark the midline, peak, midline, trough and midline at quarter periods.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 4" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA76" guide="planetrig-4" />
+  <w:gate competency="planetrig" level="waves" after="circle" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2, π · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 2 sin(2x) + 1.</w:item>
+      <w:item id="2" answer="y = 5, [3, 7] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 2 sin(6x) + 5.</w:item>
+      <w:item id="3" answer="Peak (π/22, 8). Cycle ends at 2π/11. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 3 sin(11x) + 5 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3, 2π/3 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 3 sin(3x) + 2.</w:item>
+      <w:item id="2" answer="y = 1, [-2, 4] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 3 sin(7x) + 1.</w:item>
+      <w:item id="3" answer="Peak (π/24, 5). Cycle ends at π/6. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 4 sin(12x) + 1 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4, π/2 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 4 sin(4x) + 3.</w:item>
+      <w:item id="2" answer="y = 2, [-2, 6] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 4 sin(8x) + 2.</w:item>
+      <w:item id="3" answer="Peak (π/26, 7). Cycle ends at 2π/13. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 5 sin(13x) + 2 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5, 2π/5 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 5 sin(5x) + 4.</w:item>
+      <w:item id="2" answer="y = 3, [-2, 8] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 5 sin(9x) + 3.</w:item>
+      <w:item id="3" answer="Peak (π/4, 3). Cycle ends at π. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 2 sin(2x) + 1 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="2, π/3 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 2 sin(6x) + 5.</w:item>
+      <w:item id="2" answer="y = 4, [2, 6] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 2 sin(10x) + 4.</w:item>
+      <w:item id="3" answer="Peak (π/6, 5). Cycle ends at 2π/3. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 3 sin(3x) + 2 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="3, 2π/7 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 3 sin(7x) + 1.</w:item>
+      <w:item id="2" answer="y = 5, [2, 8] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 3 sin(11x) + 5.</w:item>
+      <w:item id="3" answer="Peak (π/8, 7). Cycle ends at π/2. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 4 sin(4x) + 3 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="4, π/4 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 4 sin(8x) + 2.</w:item>
+      <w:item id="2" answer="y = 1, [-3, 5] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 4 sin(12x) + 1.</w:item>
+      <w:item id="3" answer="Peak (π/10, 9). Cycle ends at 2π/5. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 5 sin(5x) + 4 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="5, 2π/9 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 5 sin(9x) + 3.</w:item>
+      <w:item id="2" answer="y = 2, [-3, 7] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 5 sin(13x) + 2.</w:item>
+      <w:item id="3" answer="Peak (π/12, 7). Cycle ends at π/3. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 2 sin(6x) + 5 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="2, π/5 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 2 sin(10x) + 4.</w:item>
+      <w:item id="2" answer="y = 1, [-1, 3] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 2 sin(2x) + 1.</w:item>
+      <w:item id="3" answer="Peak (π/14, 4). Cycle ends at 2π/7. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 3 sin(7x) + 1 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="3, 2π/11 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 3 sin(11x) + 5.</w:item>
+      <w:item id="2" answer="y = 2, [-1, 5] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 3 sin(3x) + 2.</w:item>
+      <w:item id="3" answer="Peak (π/16, 6). Cycle ends at π/4. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 4 sin(8x) + 2 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="4, π/6 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 4 sin(12x) + 1.</w:item>
+      <w:item id="2" answer="y = 3, [-1, 7] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 4 sin(4x) + 3.</w:item>
+      <w:item id="3" answer="Peak (π/18, 8). Cycle ends at 2π/9. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 5 sin(9x) + 3 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="5, 2π/13 · 1) Identifies amplitude. 2) Divides 2π by frequency.">Find amplitude and period of y = 5 sin(13x) + 2.</w:item>
+      <w:item id="2" answer="y = 4, [-1, 9] · 1) Finds midline. 2) Uses both extrema.">Find the midline and range of y = 5 sin(5x) + 4.</w:item>
+      <w:item id="3" answer="Peak (π/20, 6). Cycle ends at π/5. · 1) Draws one full sine cycle. 2) Labels the first peak.">Sketch one cycle of y = 2 sin(10x) + 4 from x = 0. Label its first peak.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

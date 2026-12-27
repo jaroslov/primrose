@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile the Gutenberg editions into ordered reading inventories and practice assets."""
+"""Compile selected historical editions into ordered reading inventories and practice assets."""
 import argparse
 import hashlib
 from pathlib import Path
@@ -10,15 +10,17 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from compiler.proposals import C, S, W, xml
-from compiler import century, integration, thompson_index, thompson_reader
+from compiler import century, integration, precalculus, thompson_index, thompson_reader
 
 BOOKS = {
     'thompson': ('Calculus Made Easy', 'Silvanus P. Thompson', 'thompson/33283-t.tex'),
     'graded': ('Graded Lessons in English', 'Alonzo Reed and Brainerd Kellogg', 'reed/pg7010.txt'),
     'higher': ('Higher Lessons in English', 'Alonzo Reed and Brainerd Kellogg', 'reed/pg7188.txt'),
     'century': ('The Century Handbook of Writing', 'Garland Greever and Easley S. Jones', century.PATH),
+    **precalculus.BOOKS,
 }
 GUIDES = {
+    **precalculus.GUIDES,
     'diagrams': (
         'Sentence diagrams', 'Read and build sentences from relationships between words.',
         'Which words could you leave out without losing the central statement?',
@@ -59,13 +61,15 @@ GUIDES = {
 def workbook(name, rows, book):
     title, goal, activity, hint, teacher = GUIDES[name]
     grammar = name in ('grammar', 'punctuation', 'diagrams')
-    level = 'Grammar' if grammar else 'Calculus'
+    bridge = name in precalculus.BOOKS
+    level = 'Precalculus' if bridge else 'Grammar' if grammar else 'Calculus'
     keys = [r['key'] for r in rows]
     if not keys or len(set(keys)) != len(keys) or not all(re.fullmatch('[a-z]+', k) for k in keys):
         raise ValueError(f'Invalid keys in {name}: {keys}')
     course = ET.Element(C+'curriculum', id=name, version='1', kind='equations', title=title,
                         level=level, textbook=book['title'], subject='Language Arts' if grammar else 'Math')
-    ET.SubElement(course,S+'credit').text = book['author'] + ' · Project Gutenberg. Practice by Primrose.'
+    credit = ' · Selected topics. Lessons and practice by Primrose.' if bridge else ' · Project Gutenberg. Practice by Primrose.'
+    ET.SubElement(course,S+'credit').text = book['author'] + credit
     guidance = ET.SubElement(course,C+'guidance')
     for field, value in dict(completion=f'You completed {title.lower()}.', teacher=teacher,
                              parent=title, goal=goal, activity=activity, hint=hint).items():
@@ -88,6 +92,8 @@ def workbook(name, rows, book):
         number = row[unit]
         label = f'{unit.title()} {number}'
         reading = ET.SubElement(node,S+'reading', lesson=label, url=row['source'])
+        if bridge:
+            reading.set('guide',f'{name}-{number}')
         if 'model' in row:
             reading.set('model',row['model'])
         if 'segments' in row:
@@ -122,6 +128,7 @@ def workbook(name, rows, book):
 def compile_books():
     from compiler import reed, thompson
     inventory = {'thompson': thompson.inventory(), **reed.inventory(), 'century': century.inventory()}
+    inventory.update({name:precalculus.inventory(name) for name in precalculus.BOOKS})
     catalog, files = {}, {}
     for key, (title,author,path) in BOOKS.items():
         unit = {'thompson':'chapter', 'century':'section'}.get(key, 'lesson')
@@ -137,6 +144,7 @@ def compile_books():
     targets = {key:[] for key in sections}
     for name, rows, key in [('calculus',[r for r in math if r['chapter']<17],'thompson'),
                             ('integration',[r for r in math if r['chapter']>=17],'thompson'),
+                            *((name,list(precalculus.rooms(name,inventory[name])),name) for name in precalculus.BOOKS),
                             ('grammar',reed.rooms(),'graded'),
                             ('diagrams',list(reed.diagram_rooms()),'graded'),
                             ('punctuation',century.rooms(),'century'),
@@ -185,6 +193,14 @@ def sections_for_report(files):
     return thompson_index.describe(sections)
 
 
+def check_destinations(dest):
+    # A name collision would replace another course and mix its worksheet gates.
+    for name in GUIDES:
+        path = dest/'curricula'/f'{name}.xml'
+        if path.exists() and not ET.parse(path).getroot().get('textbook'):
+            raise ValueError(f'{name} already belongs to a non-textbook course')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -212,6 +228,7 @@ def main():
         if stale:
             raise SystemExit('Unexpected or stale assets: '+', '.join(stale))
     else:
+        check_destinations(dest)
         for name,data in files.items():
             (dest/name).parent.mkdir(parents=True,exist_ok=True)
             (dest/name).write_text(data)
@@ -220,7 +237,9 @@ def main():
     for key, book in catalog.items():
         entries = book['entries']
         covered = sum(bool(e.get('rooms')) for e in entries)
-        if key == 'century':
+        if key in precalculus.BOOKS:
+            print(f"{book['title']} · {covered}/{len(entries)} selected topics with native practice")
+        elif key == 'century':
             print(f"{book['title']} · excerpt only · §18 with native practice")
         else:
             print(f"{book['title']} · {covered}/{len(entries)} {book['unit']}s with native practice")

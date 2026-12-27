@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="radians">
+  <w:title>Radians and arc length</w:title>
+  <w:example>A half turn is π radians. On a circle of radius 6, a turn of π/3 cuts off an arc of length 2π.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>A radian measures arc length divided by radius. Multiply degrees by π/180 before using s = rθ. To reverse the calculation divide the arc by the radius. Keep π in your answer.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 1" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA1" guide="planetrig-1" />
+  <w:gate competency="planetrig" level="radians" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="π/6 · 1) Uses π/180. 2) Simplifies exactly.">Convert 30° to radians.</w:item>
+      <w:item id="2" answer="135° · 1) Uses 180/π. 2) Gives degrees.">Convert 3π/4 radians to degrees.</w:item>
+      <w:item id="3" answer="55π/3 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 11 cm and angle 300°.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="π/4 · 1) Uses π/180. 2) Simplifies exactly.">Convert 45° to radians.</w:item>
+      <w:item id="2" answer="150° · 1) Uses 180/π. 2) Gives degrees.">Convert 5π/6 radians to degrees.</w:item>
+      <w:item id="3" answer="21π cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 12 cm and angle 315°.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="π/3 · 1) Uses π/180. 2) Simplifies exactly.">Convert 60° to radians.</w:item>
+      <w:item id="2" answer="210° · 1) Uses 180/π. 2) Gives degrees.">Convert 7π/6 radians to degrees.</w:item>
+      <w:item id="3" answer="143π/6 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 13 cm and angle 330°.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="2π/3 · 1) Uses π/180. 2) Simplifies exactly.">Convert 120° to radians.</w:item>
+      <w:item id="2" answer="225° · 1) Uses 180/π. 2) Gives degrees.">Convert 5π/4 radians to degrees.</w:item>
+      <w:item id="3" answer="π/3 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 2 cm and angle 30°.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="3π/4 · 1) Uses π/180. 2) Simplifies exactly.">Convert 135° to radians.</w:item>
+      <w:item id="2" answer="240° · 1) Uses 180/π. 2) Gives degrees.">Convert 4π/3 radians to degrees.</w:item>
+      <w:item id="3" answer="3π/4 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 3 cm and angle 45°.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="5π/6 · 1) Uses π/180. 2) Simplifies exactly.">Convert 150° to radians.</w:item>
+      <w:item id="2" answer="300° · 1) Uses 180/π. 2) Gives degrees.">Convert 5π/3 radians to degrees.</w:item>
+      <w:item id="3" answer="4π/3 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 4 cm and angle 60°.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="7π/6 · 1) Uses π/180. 2) Simplifies exactly.">Convert 210° to radians.</w:item>
+      <w:item id="2" answer="315° · 1) Uses 180/π. 2) Gives degrees.">Convert 7π/4 radians to degrees.</w:item>
+      <w:item id="3" answer="10π/3 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 5 cm and angle 120°.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="5π/4 · 1) Uses π/180. 2) Simplifies exactly.">Convert 225° to radians.</w:item>
+      <w:item id="2" answer="330° · 1) Uses 180/π. 2) Gives degrees.">Convert 11π/6 radians to degrees.</w:item>
+      <w:item id="3" answer="9π/2 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 6 cm and angle 135°.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="4π/3 · 1) Uses π/180. 2) Simplifies exactly.">Convert 240° to radians.</w:item>
+      <w:item id="2" answer="30° · 1) Uses 180/π. 2) Gives degrees.">Convert π/6 radians to degrees.</w:item>
+      <w:item id="3" answer="35π/6 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 7 cm and angle 150°.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="5π/3 · 1) Uses π/180. 2) Simplifies exactly.">Convert 300° to radians.</w:item>
+      <w:item id="2" answer="45° · 1) Uses 180/π. 2) Gives degrees.">Convert π/4 radians to degrees.</w:item>
+      <w:item id="3" answer="28π/3 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 8 cm and angle 210°.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="7π/4 · 1) Uses π/180. 2) Simplifies exactly.">Convert 315° to radians.</w:item>
+      <w:item id="2" answer="60° · 1) Uses 180/π. 2) Gives degrees.">Convert π/3 radians to degrees.</w:item>
+      <w:item id="3" answer="45π/4 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 9 cm and angle 225°.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="11π/6 · 1) Uses π/180. 2) Simplifies exactly.">Convert 330° to radians.</w:item>
+      <w:item id="2" answer="120° · 1) Uses 180/π. 2) Gives degrees.">Convert 2π/3 radians to degrees.</w:item>
+      <w:item id="3" answer="40π/3 cm · 1) Uses radians in rθ. 2) Gives a length.">Find the arc length for radius 10 cm and angle 240°.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

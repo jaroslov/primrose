@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="circle">
+  <w:title>The unit circle</w:title>
+  <w:example>At 150° the reference angle is 30°. Reflect across the y-axis to get (−√3/2, 1/2).</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Start on the positive x-axis and turn counterclockwise for positive angles. The unit point is (cos θ, sin θ). Use the 30°, 45° and 60° triangles, then choose signs from the quadrant. Another full turn leaves the point unchanged.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 3" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA76" guide="planetrig-3" />
+  <w:gate competency="planetrig" level="circle" after="triangle" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="(√3/2, 1/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 30°.</w:item>
+      <w:item id="2" answer="Q2, (−√2/2, √2/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 3π/4.</w:item>
+      <w:item id="3" answer="300° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (1/2, −√3/2)?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="(√2/2, √2/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 45°.</w:item>
+      <w:item id="2" answer="Q2, (−√3/2, 1/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 5π/6.</w:item>
+      <w:item id="3" answer="315° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (√2/2, −√2/2)?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="(1/2, √3/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 60°.</w:item>
+      <w:item id="2" answer="Q3, (−√3/2, −1/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 7π/6.</w:item>
+      <w:item id="3" answer="330° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (√3/2, −1/2)?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="(−1/2, √3/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 120°.</w:item>
+      <w:item id="2" answer="Q3, (−√2/2, −√2/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 5π/4.</w:item>
+      <w:item id="3" answer="30° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (√3/2, 1/2)?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="(−√2/2, √2/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 135°.</w:item>
+      <w:item id="2" answer="Q3, (−1/2, −√3/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 4π/3.</w:item>
+      <w:item id="3" answer="45° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (√2/2, √2/2)?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="(−√3/2, 1/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 150°.</w:item>
+      <w:item id="2" answer="Q4, (1/2, −√3/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 5π/3.</w:item>
+      <w:item id="3" answer="60° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (1/2, √3/2)?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="(−√3/2, −1/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 210°.</w:item>
+      <w:item id="2" answer="Q4, (√2/2, −√2/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 7π/4.</w:item>
+      <w:item id="3" answer="120° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (−1/2, √3/2)?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="(−√2/2, −√2/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 225°.</w:item>
+      <w:item id="2" answer="Q4, (√3/2, −1/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 11π/6.</w:item>
+      <w:item id="3" answer="135° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (−√2/2, √2/2)?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="(−1/2, −√3/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 240°.</w:item>
+      <w:item id="2" answer="Q1, (√3/2, 1/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at π/6.</w:item>
+      <w:item id="3" answer="150° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (−√3/2, 1/2)?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="(1/2, −√3/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 300°.</w:item>
+      <w:item id="2" answer="Q1, (√2/2, √2/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at π/4.</w:item>
+      <w:item id="3" answer="210° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (−√3/2, −1/2)?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="(√2/2, −√2/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 315°.</w:item>
+      <w:item id="2" answer="Q1, (1/2, √3/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at π/3.</w:item>
+      <w:item id="3" answer="225° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (−√2/2, −√2/2)?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="(√3/2, −1/2) · 1) Uses exact magnitudes. 2) Gets both signs.">Find the unit point at 330°.</w:item>
+      <w:item id="2" answer="Q2, (−1/2, √3/2) · 1) Locates quadrant. 2) Gives cosine then sine.">Give the quadrant and unit point at 2π/3.</w:item>
+      <w:item id="3" answer="240° · 1) Identifies reference angle. 2) Selects correct quadrant.">Which angle in [0°, 360°) gives (−1/2, −√3/2)?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

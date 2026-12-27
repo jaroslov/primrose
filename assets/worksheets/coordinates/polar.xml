@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="polar">
+  <w:title>Polar and Cartesian coordinates</w:title>
+  <w:example>At radius 4 and angle π/3, x = 4 cos(π/3) = 2 and y = 4 sin(π/3) = 2√3.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Multiply the unit circle point by r. For the reverse direction take the nonnegative distance from the origin and recover the angle using both signs. Adding 2π gives another description of the same point.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 4" url="https://books.google.com/books?id=yMW9vRHYcIcC&amp;pg=PA66" guide="coordinates-4" />
+  <w:gate competency="coordinates" level="polar" after="lines" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="(2√3, 2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (4, π/6) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(12, 3π/4) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (−6√2, 6√2) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(11, −11√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (22, 5π/3) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="(3√2, 3√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (6, π/4) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(14, 5π/6) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (−7√3, 7) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(12√2, −12√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (24, 7π/4) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="(4, 4√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (8, π/3) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(16, 7π/6) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (−8√3, −8) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(13√3, −13) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (26, 11π/6) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="(−5, 5√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (10, 2π/3) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(18, 5π/4) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (−9√2, −9√2) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(2√3, 2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (4, π/6) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="(−6√2, 6√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (12, 3π/4) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(20, 4π/3) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (−10, −10√3) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(3√2, 3√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (6, π/4) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="(−7√3, 7) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (14, 5π/6) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(22, 5π/3) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (11, −11√3) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(4, 4√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (8, π/3) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="(−8√3, −8) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (16, 7π/6) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(24, 7π/4) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (12√2, −12√2) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(−5, 5√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (10, 2π/3) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="(−9√2, −9√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (18, 5π/4) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(26, 11π/6) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (13√3, −13) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(−6√2, 6√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (12, 3π/4) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="(−10, −10√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (20, 4π/3) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(4, π/6) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (2√3, 2) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(−7√3, 7) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (14, 5π/6) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="(11, −11√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (22, 5π/3) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(6, π/4) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (3√2, 3√2) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(−8√3, −8) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (16, 7π/6) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="(12√2, −12√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (24, 7π/4) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(8, π/3) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (4, 4√3) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(−9√2, −9√2) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (18, 5π/4) to Cartesian coordinates.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="(13√3, −13) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (26, 11π/6) to Cartesian coordinates.</w:item>
+      <w:item id="2" answer="(10, 2π/3) · 1) Gets radius. 2) Chooses the correct quadrant.">Convert (−5, 5√3) to polar form with r &gt; 0 and 0 ≤ θ &lt; 2π.</w:item>
+      <w:item id="3" answer="(−10, −10√3) · 1) Uses r cos θ. 2) Uses r sin θ.">Convert polar (r, θ) = (20, 4π/3) to Cartesian coordinates.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

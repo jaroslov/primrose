@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="planetrig" version="1" kind="equations" title="Trigonometry" level="Precalculus" textbook="Plane Trigonometry" subject="Math">
+  <s:credit>S. L. Loney (1893) · Selected topics. Lessons and practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed trigonometry.</c:completion>
+    <c:teacher>Ask for the unit, quadrant and reference angle before calculating.</c:teacher>
+    <c:parent>Trigonometry</c:parent>
+    <c:goal>Connect angles, triangles and periodic functions.</c:goal>
+    <c:activity>Trace a point around a circle. When does its height change sign?</c:activity>
+    <c:hint>Mark the horizontal diameter and watch where the point crosses it.</c:hint>
+  </c:guidance>
+  <c:mastery required="radians triangle circle waves addition double identities equations oblique heights smallangles inverse" />
+</c:curriculum>

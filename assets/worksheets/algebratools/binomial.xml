@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="binomial">
+  <w:title>Binomial coefficients</w:title>
+  <w:example>In (x + 2)⁴ the x² term is 6 × 2² × x² = 24x².</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>To form x raised to n − k choose k factors that contribute the constant instead of x. Multiply the number of choices by the constant raised to k. For k = 2 the count is n(n − 1)/2.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 2" url="https://books.google.com/books?id=oB4PAAAAIAAJ&amp;pg=PA136" guide="algebratools-2" />
+  <w:gate competency="algebratools" level="binomial" after="functions" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="10 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(4) in (x + 2)^(5).</w:item>
+      <w:item id="2" answer="324 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(7) in (x + 3)^(9).</w:item>
+      <w:item id="3" answer="23296 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(11) in (x + 4)^(14).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="12 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(5) in (x + 2)^(6).</w:item>
+      <w:item id="2" answer="405 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(8) in (x + 3)^(10).</w:item>
+      <w:item id="3" answer="29120 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(12) in (x + 4)^(15).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="14 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(6) in (x + 2)^(7).</w:item>
+      <w:item id="2" answer="495 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(9) in (x + 3)^(11).</w:item>
+      <w:item id="3" answer="35840 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(13) in (x + 4)^(16).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="16 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(7) in (x + 2)^(8).</w:item>
+      <w:item id="2" answer="594 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(10) in (x + 3)^(12).</w:item>
+      <w:item id="3" answer="640 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(2) in (x + 4)^(5).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="18 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(8) in (x + 2)^(9).</w:item>
+      <w:item id="2" answer="702 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(11) in (x + 3)^(13).</w:item>
+      <w:item id="3" answer="1280 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(3) in (x + 4)^(6).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="20 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(9) in (x + 2)^(10).</w:item>
+      <w:item id="2" answer="819 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(12) in (x + 3)^(14).</w:item>
+      <w:item id="3" answer="2240 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(4) in (x + 4)^(7).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="22 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(10) in (x + 2)^(11).</w:item>
+      <w:item id="2" answer="945 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(13) in (x + 3)^(15).</w:item>
+      <w:item id="3" answer="3584 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(5) in (x + 4)^(8).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="24 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(11) in (x + 2)^(12).</w:item>
+      <w:item id="2" answer="1080 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(14) in (x + 3)^(16).</w:item>
+      <w:item id="3" answer="5376 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(6) in (x + 4)^(9).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="26 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(12) in (x + 2)^(13).</w:item>
+      <w:item id="2" answer="90 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(3) in (x + 3)^(5).</w:item>
+      <w:item id="3" answer="7680 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(7) in (x + 4)^(10).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="28 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(13) in (x + 2)^(14).</w:item>
+      <w:item id="2" answer="135 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(4) in (x + 3)^(6).</w:item>
+      <w:item id="3" answer="10560 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(8) in (x + 4)^(11).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="30 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(14) in (x + 2)^(15).</w:item>
+      <w:item id="2" answer="189 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(5) in (x + 3)^(7).</w:item>
+      <w:item id="3" answer="14080 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(9) in (x + 4)^(12).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="32 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(15) in (x + 2)^(16).</w:item>
+      <w:item id="2" answer="252 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(6) in (x + 3)^(8).</w:item>
+      <w:item id="3" answer="18304 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power.">Find the coefficient of x^(10) in (x + 4)^(13).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

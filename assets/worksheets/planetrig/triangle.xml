@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="triangle">
+  <w:title>Right triangle ratios</w:title>
+  <w:example>For legs 3 and 4 and hypotenuse 5, the angle facing 3 has sine 3/5, cosine 4/5 and tangent 3/4.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Choose the angle first. Label opposite and adjacent legs relative to it. Sine and cosine divide those lengths by the hypotenuse. Tangent divides opposite by adjacent. Changing the chosen acute angle swaps the legs.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 2" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA1" guide="planetrig-2" />
+  <w:gate competency="planetrig" level="triangle" after="radians" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="5 and 3/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 3 and 4. For the angle opposite 3, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="41 and 40/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 9 and 40. For the angle opposite 9, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="25 and 24/7 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 24 and 7. For the angle opposite 24, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="13 and 5/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 5 and 12. For the angle opposite 5, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="37 and 35/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 12 and 35. For the angle opposite 12, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="41 and 40/9 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 40 and 9. For the angle opposite 40, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="17 and 8/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 8 and 15. For the angle opposite 8, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="5 and 3/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 4 and 3. For the angle opposite 4, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="37 and 35/12 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 35 and 12. For the angle opposite 35, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="25 and 7/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 7 and 24. For the angle opposite 7, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="13 and 5/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 12 and 5. For the angle opposite 12, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="5 and 3/4 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 3 and 4. For the angle opposite 3, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="41 and 9/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 9 and 40. For the angle opposite 9, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="17 and 8/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 15 and 8. For the angle opposite 15, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="13 and 5/12 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 5 and 12. For the angle opposite 5, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="37 and 12/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 12 and 35. For the angle opposite 12, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="25 and 7/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 24 and 7. For the angle opposite 24, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="17 and 8/15 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 8 and 15. For the angle opposite 8, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="5 and 4/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 4 and 3. For the angle opposite 4, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="41 and 9/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 40 and 9. For the angle opposite 40, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="25 and 7/24 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 7 and 24. For the angle opposite 7, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="13 and 12/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 12 and 5. For the angle opposite 12, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="37 and 12/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 35 and 12. For the angle opposite 35, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="41 and 9/40 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 9 and 40. For the angle opposite 9, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="17 and 15/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 15 and 8. For the angle opposite 15, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="5 and 4/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 3 and 4. For the angle opposite 3, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="37 and 12/35 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 12 and 35. For the angle opposite 12, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="25 and 24/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 24 and 7. For the angle opposite 24, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="13 and 12/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 5 and 12. For the angle opposite 5, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="5 and 4/3 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 4 and 3. For the angle opposite 4, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="41 and 40/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 40 and 9. For the angle opposite 40, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="17 and 15/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 8 and 15. For the angle opposite 8, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="13 and 12/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 12 and 5. For the angle opposite 12, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="37 and 35/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 35 and 12. For the angle opposite 35, find the hypotenuse and sine.</w:item>
+      <w:item id="2" answer="25 and 24/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 7 and 24. For the angle opposite 7, find the hypotenuse and cosine.</w:item>
+      <w:item id="3" answer="17 and 15/8 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio.">A right triangle has legs 15 and 8. For the angle opposite 15, find the hypotenuse and tangent.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

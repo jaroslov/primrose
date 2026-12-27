@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="double">
+  <w:title>Double angles</w:title>
+  <w:example>If sin θ = 3/5 and cos θ = 4/5, then sin 2θ = 24/25 and cos 2θ = 7/25.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Set both angles equal in the addition rules. This gives 2 sin θ cos θ and cos² θ − sin² θ. Use sin² θ + cos² θ = 1 to rewrite the latter using only sine or cosine.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 6" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA105" guide="planetrig-6" />
+  <w:gate competency="planetrig" level="double" after="addition" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="24/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 3/4, find sin(2A).</w:item>
+      <w:item id="2" answer="1519/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 9/40, find cos(2A).</w:item>
+      <w:item id="3" answer="-336/527 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 24/7, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="120/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 5/12, find sin(2A).</w:item>
+      <w:item id="2" answer="1081/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 12/35, find cos(2A).</w:item>
+      <w:item id="3" answer="-720/1519 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 40/9, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="240/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 8/15, find sin(2A).</w:item>
+      <w:item id="2" answer="-7/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 4/3, find cos(2A).</w:item>
+      <w:item id="3" answer="-840/1081 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 35/12, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="336/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 7/24, find sin(2A).</w:item>
+      <w:item id="2" answer="-119/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 12/5, find cos(2A).</w:item>
+      <w:item id="3" answer="24/7 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 3/4, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="720/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 9/40, find sin(2A).</w:item>
+      <w:item id="2" answer="-161/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 15/8, find cos(2A).</w:item>
+      <w:item id="3" answer="120/119 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 5/12, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="840/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 12/35, find sin(2A).</w:item>
+      <w:item id="2" answer="-527/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 24/7, find cos(2A).</w:item>
+      <w:item id="3" answer="240/161 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 8/15, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="24/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 4/3, find sin(2A).</w:item>
+      <w:item id="2" answer="-1519/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 40/9, find cos(2A).</w:item>
+      <w:item id="3" answer="336/527 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 7/24, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="120/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 12/5, find sin(2A).</w:item>
+      <w:item id="2" answer="-1081/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 35/12, find cos(2A).</w:item>
+      <w:item id="3" answer="720/1519 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 9/40, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="240/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 15/8, find sin(2A).</w:item>
+      <w:item id="2" answer="7/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 3/4, find cos(2A).</w:item>
+      <w:item id="3" answer="840/1081 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 12/35, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="336/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 24/7, find sin(2A).</w:item>
+      <w:item id="2" answer="119/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 5/12, find cos(2A).</w:item>
+      <w:item id="3" answer="-24/7 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 4/3, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="720/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 40/9, find sin(2A).</w:item>
+      <w:item id="2" answer="161/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 8/15, find cos(2A).</w:item>
+      <w:item id="3" answer="-120/119 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 12/5, find tan(2A).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="840/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 35/12, find sin(2A).</w:item>
+      <w:item id="2" answer="527/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 7/24, find cos(2A).</w:item>
+      <w:item id="3" answer="-240/161 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign.">For acute A with tan A = 15/8, find tan(2A).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

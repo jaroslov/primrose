@@ -11,7 +11,7 @@ BASE = Path(__file__).resolve().parents[1]/'assets'
 class ClassicTests(unittest.TestCase):
     def test_regeneration(self):
         catalog, files = compile_books()
-        self.assertEqual([len(b['entries']) for b in catalog.values()], [21,100,168,1])
+        self.assertEqual([len(b['entries']) for b in catalog.values()], [21,100,168,1,12,6,6])
         for name, content in files.items():
             self.assertEqual((BASE/name).read_text(),content,name)
 

@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="algebratools" version="1" kind="equations" title="Algebra for calculus" level="Precalculus" textbook="Higher Algebra" subject="Math">
+  <s:credit>H. S. Hall and S. R. Knight (1894) · Selected topics. Lessons and practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed algebra for calculus.</c:completion>
+    <c:teacher>Check the original domain separately from the limit.</c:teacher>
+    <c:parent>Algebra for calculus</c:parent>
+    <c:goal>Simplify expressions while preserving restrictions.</c:goal>
+    <c:activity>Why can a graph have a hole even when nearby values look ordinary?</c:activity>
+    <c:hint>Try cancelling a shared factor and note where it was zero.</c:hint>
+  </c:guidance>
+  <c:mastery required="functions binomial logs series holes quotient" />
+</c:curriculum>

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="functions">
+  <w:title>Domains and inverse functions</w:title>
+  <w:example>For f(x) = (x − 2)² on x ≥ 2, solve y = (x − 2)² to get f⁻¹(y) = 2 + √y.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>A quadratic turns at its vertex. Restrict it to one side so each output has only one input. Reverse the operations in reverse order and check by composing. The range of the original is the domain of its inverse.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 1" url="https://books.google.com/books?id=oB4PAAAAIAAJ&amp;pg=PA90" guide="algebratools-1" />
+  <w:gate competency="algebratools" level="functions" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 2)² + 0 for x ≥ 2. Give its domain.</w:item>
+      <w:item id="2" answer="6 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 6)² + 1 for x ≤ 6. Give its domain.</w:item>
+      <w:item id="3" answer="11 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 11)² + 2 for x ≥ 11. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 3)² + 0 for x ≥ 3. Give its domain.</w:item>
+      <w:item id="2" answer="7 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 7)² + 1 for x ≤ 7. Give its domain.</w:item>
+      <w:item id="3" answer="12 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 12)² + 2 for x ≥ 12. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 4)² + 0 for x ≥ 4. Give its domain.</w:item>
+      <w:item id="2" answer="8 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 8)² + 1 for x ≤ 8. Give its domain.</w:item>
+      <w:item id="3" answer="13 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 13)² + 2 for x ≥ 13. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 5)² + 0 for x ≥ 5. Give its domain.</w:item>
+      <w:item id="2" answer="9 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 9)² + 1 for x ≤ 9. Give its domain.</w:item>
+      <w:item id="3" answer="2 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 2)² + 2 for x ≥ 2. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 6)² + 0 for x ≥ 6. Give its domain.</w:item>
+      <w:item id="2" answer="10 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 10)² + 1 for x ≤ 10. Give its domain.</w:item>
+      <w:item id="3" answer="3 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 3)² + 2 for x ≥ 3. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 7)² + 0 for x ≥ 7. Give its domain.</w:item>
+      <w:item id="2" answer="11 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 11)² + 1 for x ≤ 11. Give its domain.</w:item>
+      <w:item id="3" answer="4 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 4)² + 2 for x ≥ 4. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 8)² + 0 for x ≥ 8. Give its domain.</w:item>
+      <w:item id="2" answer="12 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 12)² + 1 for x ≤ 12. Give its domain.</w:item>
+      <w:item id="3" answer="5 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 5)² + 2 for x ≥ 5. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 9)² + 0 for x ≥ 9. Give its domain.</w:item>
+      <w:item id="2" answer="13 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 13)² + 1 for x ≤ 13. Give its domain.</w:item>
+      <w:item id="3" answer="6 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 6)² + 2 for x ≥ 6. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 10)² + 0 for x ≥ 10. Give its domain.</w:item>
+      <w:item id="2" answer="2 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 2)² + 1 for x ≤ 2. Give its domain.</w:item>
+      <w:item id="3" answer="7 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 7)² + 2 for x ≥ 7. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 11)² + 0 for x ≥ 11. Give its domain.</w:item>
+      <w:item id="2" answer="3 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 3)² + 1 for x ≤ 3. Give its domain.</w:item>
+      <w:item id="3" answer="8 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 8)² + 2 for x ≥ 8. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 12)² + 0 for x ≥ 12. Give its domain.</w:item>
+      <w:item id="2" answer="4 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 4)² + 1 for x ≤ 4. Give its domain.</w:item>
+      <w:item id="3" answer="9 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 9)² + 2 for x ≥ 9. Give its domain.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 13)² + 0 for x ≥ 13. Give its domain.</w:item>
+      <w:item id="2" answer="5 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 5)² + 1 for x ≤ 5. Give its domain.</w:item>
+      <w:item id="3" answer="10 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain.">Find the inverse of f(x) = (x − 10)² + 2 for x ≥ 10. Give its domain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="smallangles">
+  <w:title>Small angles and limits</w:title>
+  <w:example>For x in radians near zero, sin x ≈ x. Thus sin(3x)/x approaches 3 as x approaches zero.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>For small positive t, the unit circle gives sin t ≤ t ≤ tan t. Thus cos t ≤ sin t/t ≤ 1. The ratio is even, so its two-sided limit is 1. Set t = kx and account for the factor k. The original quotient still has no value at zero.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 11" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA260" guide="planetrig-11" />
+  <w:gate competency="planetrig" level="smallangles" after="heights" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(2x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="3. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(6x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="11/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(11x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(3x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="7/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(7x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="4 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(12x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(4x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="4. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(8x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="13/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(13x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(5x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="9/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(9x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="2/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(2x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(6x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="5. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(10x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="1 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(3x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(7x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="11/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(11x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="4/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(4x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(8x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="6. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(12x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="5/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(5x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(9x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="13/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(13x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="2 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(6x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(10x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="1. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(2x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="7/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(7x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(11x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="3/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(3x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="8/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(8x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(12x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(4x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(9x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(13x)/(1x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="2" answer="5/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value.">Find the limit of sin(5x)/(2x) as x → 0 in radians. Is the quotient defined at zero?</w:item>
+      <w:item id="3" answer="10/3 · 1) Rescales both sine terms. 2) Divides the limiting factors.">Find the limit of sin(10x)/sin(3x) as x → 0 in radians.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

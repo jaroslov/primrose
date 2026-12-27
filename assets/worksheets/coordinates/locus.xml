@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="locus">
+  <w:title>Circles as loci</w:title>
+  <w:example>Distance 5 from (2, −1) means (x − 2)² + (y + 1)² = 25.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>A locus is the set of all points satisfying a condition. Square the distance equation to obtain a circle. Read the center by asking which x and y make both squares zero. Test membership by substitution.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 2" url="https://books.google.com/books?id=yMW9vRHYcIcC&amp;pg=PA24" guide="coordinates-2" />
+  <w:gate competency="coordinates" level="locus" after="distance" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="(x − 2)² + (y + 1)² = 25. (7, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (2, −1) and radius 5. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(6, −2), (15, 38), (15, -42) · 1) Reads the center. 2) Solves for both heights.">For (x − 6)² + (y + 2)² = 1681, give the center and both points with x = 15.</w:item>
+      <w:item id="3" answer="(x − 14)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (11, 0) and (17, 8).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="(x − 3)² + (y + 1)² = 169. (16, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (3, −1) and radius 13. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(7, −2), (19, 33), (19, -37) · 1) Reads the center. 2) Solves for both heights.">For (x − 7)² + (y + 2)² = 1369, give the center and both points with x = 19.</w:item>
+      <w:item id="3" answer="(x − 15)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (12, 0) and (18, 8).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="(x − 4)² + (y + 1)² = 289. (21, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (4, −1) and radius 17. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(8, −2), (12, 1), (12, -5) · 1) Reads the center. 2) Solves for both heights.">For (x − 8)² + (y + 2)² = 25, give the center and both points with x = 12.</w:item>
+      <w:item id="3" answer="(x − 16)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (13, 0) and (19, 8).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="(x − 5)² + (y + 1)² = 625. (30, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (5, −1) and radius 25. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(9, −2), (21, 3), (21, -7) · 1) Reads the center. 2) Solves for both heights.">For (x − 9)² + (y + 2)² = 169, give the center and both points with x = 21.</w:item>
+      <w:item id="3" answer="(x − 5)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (2, 0) and (8, 8).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="(x − 6)² + (y + 1)² = 1681. (47, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (6, −1) and radius 41. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(10, −2), (25, 6), (25, -10) · 1) Reads the center. 2) Solves for both heights.">For (x − 10)² + (y + 2)² = 289, give the center and both points with x = 25.</w:item>
+      <w:item id="3" answer="(x − 6)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (3, 0) and (9, 8).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="(x − 7)² + (y + 1)² = 1369. (44, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (7, −1) and radius 37. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(11, −2), (35, 5), (35, -9) · 1) Reads the center. 2) Solves for both heights.">For (x − 11)² + (y + 2)² = 625, give the center and both points with x = 35.</w:item>
+      <w:item id="3" answer="(x − 7)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (4, 0) and (10, 8).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="(x − 8)² + (y + 1)² = 25. (13, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (8, −1) and radius 5. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(12, −2), (52, 7), (52, -11) · 1) Reads the center. 2) Solves for both heights.">For (x − 12)² + (y + 2)² = 1681, give the center and both points with x = 52.</w:item>
+      <w:item id="3" answer="(x − 8)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (5, 0) and (11, 8).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="(x − 9)² + (y + 1)² = 169. (22, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (9, −1) and radius 13. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(13, −2), (48, 10), (48, -14) · 1) Reads the center. 2) Solves for both heights.">For (x − 13)² + (y + 2)² = 1369, give the center and both points with x = 48.</w:item>
+      <w:item id="3" answer="(x − 9)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (6, 0) and (12, 8).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="(x − 10)² + (y + 1)² = 289. (27, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (10, −1) and radius 17. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(2, −2), (5, 2), (5, -6) · 1) Reads the center. 2) Solves for both heights.">For (x − 2)² + (y + 2)² = 25, give the center and both points with x = 5.</w:item>
+      <w:item id="3" answer="(x − 10)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (7, 0) and (13, 8).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="(x − 11)² + (y + 1)² = 625. (36, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (11, −1) and radius 25. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(3, −2), (8, 10), (8, -14) · 1) Reads the center. 2) Solves for both heights.">For (x − 3)² + (y + 2)² = 169, give the center and both points with x = 8.</w:item>
+      <w:item id="3" answer="(x − 11)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (8, 0) and (14, 8).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="(x − 12)² + (y + 1)² = 1681. (53, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (12, −1) and radius 41. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(4, −2), (12, 13), (12, -17) · 1) Reads the center. 2) Solves for both heights.">For (x − 4)² + (y + 2)² = 289, give the center and both points with x = 12.</w:item>
+      <w:item id="3" answer="(x − 12)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (9, 0) and (15, 8).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="(x − 13)² + (y + 1)² = 1369. (50, −1) · 1) Sets up squared distance. 2) Moves one radius right.">Write the circle with center (13, −1) and radius 37. Give its rightmost point.</w:item>
+      <w:item id="2" answer="(5, −2), (12, 22), (12, -26) · 1) Reads the center. 2) Solves for both heights.">For (x − 5)² + (y + 2)² = 625, give the center and both points with x = 12.</w:item>
+      <w:item id="3" answer="(x − 13)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius.">Write the circle with diameter endpoints (10, 0) and (16, 8).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

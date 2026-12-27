@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="distance">
+  <w:title>Distance and midpoint</w:title>
+  <w:example>From (1, 2) to (4, 6) the displacement is (3, 4), the distance is 5 and the midpoint is (5/2, 4).</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Subtract coordinates to get horizontal and vertical travel. Use the Pythagorean theorem for length. Average corresponding coordinates for the midpoint. To undo the averaging, double the midpoint and subtract the known endpoint.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 1" url="https://books.google.com/books?id=yMW9vRHYcIcC&amp;pg=PA8" guide="coordinates-1" />
+  <w:gate competency="coordinates" level="distance" after="" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="5, (7/2, 0) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (2, −2) to (5, 2).</w:item>
+      <w:item id="2" answer="(12, 10) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (6, −2) and has midpoint (9, 4). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±7 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (24, y) is 25. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="13, (11/2, 4) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (3, −2) to (8, 10).</w:item>
+      <w:item id="2" answer="(13, 12) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (7, −2) and has midpoint (10, 5). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±9 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (40, y) is 41. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="17, (8, 11/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (4, −2) to (12, 13).</w:item>
+      <w:item id="2" answer="(14, 14) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (8, −2) and has midpoint (11, 6). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±12 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (35, y) is 37. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="25, (17/2, 10) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (5, −2) to (12, 22).</w:item>
+      <w:item id="2" answer="(15, 16) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (9, −2) and has midpoint (12, 7). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±4 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (3, y) is 5. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="41, (21/2, 18) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (6, −2) to (15, 38).</w:item>
+      <w:item id="2" answer="(16, 18) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (10, −2) and has midpoint (13, 8). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±12 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (5, y) is 13. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="37, (13, 31/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (7, −2) to (19, 33).</w:item>
+      <w:item id="2" answer="(17, 20) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (11, −2) and has midpoint (14, 9). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±15 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (8, y) is 17. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="5, (10, -1/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (8, −2) to (12, 1).</w:item>
+      <w:item id="2" answer="(18, 22) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (12, −2) and has midpoint (15, 10). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±24 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (7, y) is 25. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="13, (15, 1/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (9, −2) to (21, 3).</w:item>
+      <w:item id="2" answer="(19, 24) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (13, −2) and has midpoint (16, 11). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±40 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (9, y) is 41. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="17, (35/2, 2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (10, −2) to (25, 6).</w:item>
+      <w:item id="2" answer="(8, 2) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (2, −2) and has midpoint (5, 0). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±35 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (12, y) is 37. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="25, (23, 3/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (11, −2) to (35, 5).</w:item>
+      <w:item id="2" answer="(9, 4) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (3, −2) and has midpoint (6, 1). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±3 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (4, y) is 5. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="41, (32, 5/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (12, −2) to (52, 7).</w:item>
+      <w:item id="2" answer="(10, 6) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (4, −2) and has midpoint (7, 2). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±5 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (12, y) is 13. Find every possible y.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="37, (61/2, 4) · 1) Uses coordinate differences for distance. 2) Averages each coordinate.">Find the distance and midpoint from (13, −2) to (48, 10).</w:item>
+      <w:item id="2" answer="(11, 8) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates.">A segment starts at (5, −2) and has midpoint (8, 3). Find its other endpoint.</w:item>
+      <w:item id="3" answer="±8 · 1) Solves the squared distance equation. 2) Keeps both signs.">The distance from (0, 0) to (15, y) is 17. Find every possible y.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

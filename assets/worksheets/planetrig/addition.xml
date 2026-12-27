@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="addition">
+  <w:title>Angle sums and differences</w:title>
+  <w:example>sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30° = (√6 + √2)/4.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Split a difficult angle into familiar angles. For sine, cross the functions and keep the sign. For cosine, use cos(a + b) = cos a cos b − sin a sin b. Replacing b by −b changes the sign on the sine product.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 5" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA87" guide="planetrig-5" />
+  <w:gate competency="planetrig" level="addition" after="waves" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="(3√3 + 4)/10 · 1) Gets cos A = 4/5. 2) Applies the correct sum or difference rule.">A is acute with sin A = 3/5. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(40 − 9√3)/82 · 1) Gets cos A = 40/41. 2) Applies the correct sum or difference rule.">A is acute with sin A = 9/41. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(24√3 − 7)/50 · 1) Gets cos A = 7/25. 2) Applies the correct sum or difference rule.">A is acute with sin A = 24/25. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="(5√3 + 12)/26 · 1) Gets cos A = 12/13. 2) Applies the correct sum or difference rule.">A is acute with sin A = 5/13. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(35 − 12√3)/74 · 1) Gets cos A = 35/37. 2) Applies the correct sum or difference rule.">A is acute with sin A = 12/37. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(40√3 − 9)/82 · 1) Gets cos A = 9/41. 2) Applies the correct sum or difference rule.">A is acute with sin A = 40/41. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="(8√3 + 15)/34 · 1) Gets cos A = 15/17. 2) Applies the correct sum or difference rule.">A is acute with sin A = 8/17. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(3 − 4√3)/10 · 1) Gets cos A = 3/5. 2) Applies the correct sum or difference rule.">A is acute with sin A = 4/5. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(35√3 − 12)/74 · 1) Gets cos A = 12/37. 2) Applies the correct sum or difference rule.">A is acute with sin A = 35/37. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="(7√3 + 24)/50 · 1) Gets cos A = 24/25. 2) Applies the correct sum or difference rule.">A is acute with sin A = 7/25. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(5 − 12√3)/26 · 1) Gets cos A = 5/13. 2) Applies the correct sum or difference rule.">A is acute with sin A = 12/13. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(3√3 − 4)/10 · 1) Gets cos A = 4/5. 2) Applies the correct sum or difference rule.">A is acute with sin A = 3/5. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="(9√3 + 40)/82 · 1) Gets cos A = 40/41. 2) Applies the correct sum or difference rule.">A is acute with sin A = 9/41. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(8 − 15√3)/34 · 1) Gets cos A = 8/17. 2) Applies the correct sum or difference rule.">A is acute with sin A = 15/17. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(5√3 − 12)/26 · 1) Gets cos A = 12/13. 2) Applies the correct sum or difference rule.">A is acute with sin A = 5/13. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="(12√3 + 35)/74 · 1) Gets cos A = 35/37. 2) Applies the correct sum or difference rule.">A is acute with sin A = 12/37. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(7 − 24√3)/50 · 1) Gets cos A = 7/25. 2) Applies the correct sum or difference rule.">A is acute with sin A = 24/25. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(8√3 − 15)/34 · 1) Gets cos A = 15/17. 2) Applies the correct sum or difference rule.">A is acute with sin A = 8/17. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="(4√3 + 3)/10 · 1) Gets cos A = 3/5. 2) Applies the correct sum or difference rule.">A is acute with sin A = 4/5. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(9 − 40√3)/82 · 1) Gets cos A = 9/41. 2) Applies the correct sum or difference rule.">A is acute with sin A = 40/41. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(7√3 − 24)/50 · 1) Gets cos A = 24/25. 2) Applies the correct sum or difference rule.">A is acute with sin A = 7/25. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="(12√3 + 5)/26 · 1) Gets cos A = 5/13. 2) Applies the correct sum or difference rule.">A is acute with sin A = 12/13. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(12 − 35√3)/74 · 1) Gets cos A = 12/37. 2) Applies the correct sum or difference rule.">A is acute with sin A = 35/37. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(9√3 − 40)/82 · 1) Gets cos A = 40/41. 2) Applies the correct sum or difference rule.">A is acute with sin A = 9/41. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="(15√3 + 8)/34 · 1) Gets cos A = 8/17. 2) Applies the correct sum or difference rule.">A is acute with sin A = 15/17. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(4 − 3√3)/10 · 1) Gets cos A = 4/5. 2) Applies the correct sum or difference rule.">A is acute with sin A = 3/5. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(12√3 − 35)/74 · 1) Gets cos A = 35/37. 2) Applies the correct sum or difference rule.">A is acute with sin A = 12/37. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="(24√3 + 7)/50 · 1) Gets cos A = 7/25. 2) Applies the correct sum or difference rule.">A is acute with sin A = 24/25. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(12 − 5√3)/26 · 1) Gets cos A = 12/13. 2) Applies the correct sum or difference rule.">A is acute with sin A = 5/13. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(4√3 − 3)/10 · 1) Gets cos A = 3/5. 2) Applies the correct sum or difference rule.">A is acute with sin A = 4/5. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="(40√3 + 9)/82 · 1) Gets cos A = 9/41. 2) Applies the correct sum or difference rule.">A is acute with sin A = 40/41. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(15 − 8√3)/34 · 1) Gets cos A = 15/17. 2) Applies the correct sum or difference rule.">A is acute with sin A = 8/17. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(12√3 − 5)/26 · 1) Gets cos A = 5/13. 2) Applies the correct sum or difference rule.">A is acute with sin A = 12/13. Find sin(A − 30°).</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="(35√3 + 12)/74 · 1) Gets cos A = 12/37. 2) Applies the correct sum or difference rule.">A is acute with sin A = 35/37. Find sin(A + 30°).</w:item>
+      <w:item id="2" answer="(24 − 7√3)/50 · 1) Gets cos A = 24/25. 2) Applies the correct sum or difference rule.">A is acute with sin A = 7/25. Find cos(A + 60°).</w:item>
+      <w:item id="3" answer="(15√3 − 8)/34 · 1) Gets cos A = 8/17. 2) Applies the correct sum or difference rule.">A is acute with sin A = 15/17. Find sin(A − 30°).</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

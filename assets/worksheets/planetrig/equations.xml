@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="equations">
+  <w:title>Solving trig equations</w:title>
+  <w:example>On [0, 2π), sin x = 1/2 at π/6 and 5π/6. Include both points on the horizontal line y = 1/2.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Isolate the trig function first. A sine value specifies a height and a cosine value a horizontal position. Use symmetry and check all candidate points against the requested interval. The right endpoint is excluded here.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 8" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA131" guide="planetrig-8" />
+  <w:gate competency="planetrig" level="equations" after="identities" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 2 sin x = 2(1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="3π/4 and 5π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 6 cos x = 6(−√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 11 sin x = 11(−√3/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 3 sin x = 3(√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="5π/6 and 7π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 7 cos x = 7(−√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 12 sin x = 12(−√2/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 4 sin x = 4(√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="5π/6 and 7π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 8 cos x = 8(−√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 13 sin x = 13(−1/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 5 sin x = 5(√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="3π/4 and 5π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 9 cos x = 9(−√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 2 sin x = 2(1/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 6 sin x = 6(√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="2π/3 and 4π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 10 cos x = 10(−1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 3 sin x = 3(√2/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 7 sin x = 7(1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 11 cos x = 11(1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 4 sin x = 4(√3/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 8 sin x = 8(−1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 12 cos x = 12(√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 5 sin x = 5(√3/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 9 sin x = 9(−√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 13 cos x = 13(√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 6 sin x = 6(√2/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 10 sin x = 10(−√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 2 cos x = 2(√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 7 sin x = 7(1/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 11 sin x = 11(−√3/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 3 cos x = 3(√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 8 sin x = 8(−1/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 12 sin x = 12(−√2/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 4 cos x = 4(1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 9 sin x = 9(−√2/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 13 sin x = 13(−1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="2" answer="2π/3 and 4π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 5 cos x = 5(−1/2) for 0 ≤ x &lt; 2π.</w:item>
+      <w:item id="3" answer="4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians.">Solve 10 sin x = 10(−√3/2) for 0 ≤ x &lt; 2π.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

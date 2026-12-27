@@ -7,7 +7,7 @@ import re
 import warnings
 import subprocess
 
-from compiler import sentence
+from compiler import sentence, precalculus
 from graph import compile_graph, read_nodes
 from compiler.embedded import CACHE, filename, source_page
 from string import Template
@@ -35,6 +35,7 @@ TRANCHES = (
     'AlgII-m3t3', 'AlgII-m4t1', 'AlgII-m4t2', 'AlgII-m4t3', 'AlgII-m5t1', 'AlgII-m5t2',
 )
 ROOM_ALLOWLIST = {
+    **dict.fromkeys(precalculus.BOOKS),
     'calculus': None, 'integration': None, 'grammar': None, 'diagrams': None, 'punctuation': None,
     'strategy': None, 'setup': None, 'execute': None,
     'addition': {'small', 'ten', 'bridge'},
@@ -211,12 +212,15 @@ def equations(base, allowed=None, name='equations'):
             if diagram is not None:
                 room['diagram'] = sentence_image(diagram)
             room.update(generated=True, lesson=source['lesson'], url=source['url'])
+            if 'guide' in source:
+                require(source['guide']==f"{name}-{source['lesson'].split()[-1]}", 'Invalid lesson anchor')
+                room['reading'] = dict(title=source['lesson'],url='readings.html#'+source['guide'])
             if 'model' in source:
                 room['reading'] = dict(title=source['lesson']+' diagram',url='readings.html#'+source['model'])
             if 'segments' in source:
                 room['segments'] = ids(one(node,S+'reading'),'segments')
                 room['focus'] = source['focus']
-            require(room['url'].startswith('https://www.gutenberg.org/'), f'{key}: invalid reading link')
+            require(room['url'].startswith('https://www.gutenberg.org/') or precalculus.source_link(room['url']), f'{key}: invalid reading link')
         else:
             for attr in ('grade','page','reflection'):
                 if name == 'equations' or attr == 'page' or attr in source:
@@ -447,7 +451,7 @@ def script(name, value):
 def room_map(books):
     template = Template((ROOT/'templates/map.html').read_text())
     levels = {name: {} for name in ('Foundations', 'Grade 6', 'Grade 7', 'Grade 8',
-                                    'Algebra 1', 'Geometry', 'Algebra 2')}
+                                    'Algebra 1', 'Geometry', 'Algebra 2', 'Precalculus')}
     counts = {}
     subjects = {}
     for name, book in books.items():
@@ -486,7 +490,7 @@ def room_map(books):
       </details>''' for key, room in rooms)
             index = ''
             if book.get('textbook'):
-                anchor = {'grammar':'graded', 'diagrams':'graded', 'punctuation':'century'}.get(name, 'thompson')
+                anchor = {'grammar':'graded', 'diagrams':'graded', 'punctuation':'century'}.get(name, name if name in precalculus.BOOKS else 'thompson')
                 index = f'<a href="readings.html#{anchor}">Reading index</a>'
             branches.append((title, f'''    <details class="branch" id="{ident}" data-course="{name}"{database}>
       <summary><small>{escape(heading)}</small><b>{escape(title)}</b><div class="progress">{len(rooms)} room{"s" if len(rooms)!=1 else ""}</div></summary>
@@ -583,7 +587,10 @@ def readings(base, practice):
             number = item['id']
             label = f'{unit.title()} {number}'
             url = item['source']
-            require(url.startswith('https://www.gutenberg.org/'), f'Invalid reading link for {label}')
+            require(url.startswith('https://www.gutenberg.org/') or precalculus.source_link(url), f'Invalid reading link for {label}')
+            if key in precalculus.BOOKS:
+                require(item['rooms']==key+'/'+item['skill'] and url==f"https://books.google.com/books?id={precalculus.EDITIONS[key][2]}&pg=PA{item['page']}",
+                        f'Invalid precalculus reference {key}/{number}')
             actions = []
             for target in item['rooms'].split():
                 require(target in expected and target not in seen, f'Unexpected practice link {target}')
@@ -591,6 +598,9 @@ def readings(base, practice):
                 node = practice[name]['rooms'][room]
                 require(practice[name]['textbook']==book['title'] and node['url']==url and node['lesson']==label,
                         f'Reading mismatch for {target}')
+                if key in precalculus.BOOKS:
+                    require(node.get('reading',{}).get('url')==f'readings.html#{key}-{number}' and
+                            node['example']==item['example'],f'Lesson mismatch for {target}')
                 model = entry.find(W+'diagram')
                 if model is not None:
                     require(node.get('diagram')==sentence_image(model) and
@@ -603,6 +613,12 @@ def readings(base, practice):
             reading = f'<a href="{escape(url)}">{label} · {escape(item["title"])}</a>'
             if key=='thompson':
                 reading += f' · <a href="thompson.html#chapter-{number}">Outline</a>'
+            if key in precalculus.BOOKS:
+                figure = precalculus.illustration(item['skill'])
+                reading = (f'<b>{label} · {escape(item["title"])}</b>'
+                           f'<div class="guide">{figure}<p>{escape(item["note"])}</p>'
+                           f'<p><strong>Example</strong> · {escape(item["example"])}</p>'
+                           f'<a href="{escape(url)}">Source · p. {int(item["page"])} ↗</a></div>')
             diagram = entry.find(W+'diagram')
             if diagram is not None:
                 reading += ('<div class="model">'+sentence.svg(diagram.attrib)

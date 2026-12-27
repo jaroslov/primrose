@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="logs">
+  <w:title>Exponentials and logarithms</w:title>
+  <w:example>If 2^(x + 1) = 16, taking log base 2 gives x + 1 = 4. Thus x = 3.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>The logarithm recovers an exponent. For a positive base other than 1, log base b of a product is a sum. Keep each original argument positive and test your answer in the original equation.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 3" url="https://books.google.com/books?id=oB4PAAAAIAAJ&amp;pg=PA183" guide="algebratools-3" />
+  <w:gate competency="algebratools" level="logs" after="binomial" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="x = 6, x &gt; 2 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 2) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (6x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 6 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -6. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 11) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="x = 7, x &gt; 3 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 3) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (7x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 7 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -7. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 12) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="x = 8, x &gt; 4 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 4) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (8x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 8 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -8. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 13) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="x = 9, x &gt; 5 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 5) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (9x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 9 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = 3. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 2) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="x = 10, x &gt; 6 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 6) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (10x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 10 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = 2. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 3) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="x = 11, x &gt; 7 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 7) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (11x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 11 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = 1. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 4) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="x = 12, x &gt; 8 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 8) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (12x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 12 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = 0. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 5) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="x = 13, x &gt; 9 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 9) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (13x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 13 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -1. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 6) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="x = 14, x &gt; 10 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 10) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (2x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 2 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -2. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 7) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="x = 15, x &gt; 11 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 11) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (3x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 3 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -3. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 8) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="x = 16, x &gt; 12 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 12) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (4x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 4 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -4. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 9) = 32. Check by substitution.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="x = 17, x &gt; 13 · 1) Inverts the logarithm. 2) Checks positive argument.">Solve log base 2 of (x − 13) = 2. Check the domain.</w:item>
+      <w:item id="2" answer="log base 2 of (5x), x &gt; 0 · 1) Uses the product rule. 2) Requires positive input.">Combine log base 2 of x and log base 2 of 5 by addition. When is the sum defined?</w:item>
+      <w:item id="3" answer="x = -5. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation.">Solve 2^(x + 10) = 32. Check by substitution.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

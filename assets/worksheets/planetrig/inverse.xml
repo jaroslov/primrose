@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inverse">
+  <w:title>Inverse trig and principal values</w:title>
+  <w:example>arcsin(sin 5π/6) = π/6. Both angles have height 1/2, but only π/6 is in the principal range.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>An inverse needs a single output. Use [−π/2, π/2] for arcsine, [0, π] for arccosine and (−π/2, π/2) for arctangent. Match the coordinate or slope in the allowed interval.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 12" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA271" guide="planetrig-12" />
+  <w:gate competency="planetrig" level="inverse" after="smallangles" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin π/6) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="3π/4 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 3π/4) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="−π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 5π/3) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin π/4) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="5π/6 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 5π/6) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="−π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 7π/4) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin π/3) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="5π/6 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 7π/6) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="−π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 11π/6) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 2π/3) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="3π/4 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 5π/4) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan π/6) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 3π/4) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="2π/3 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 4π/3) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan π/4) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 5π/6) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="π/3 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 5π/3) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan π/3) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="−π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 7π/6) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="π/4 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 7π/4) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="−π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 2π/3) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="−π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 5π/4) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="π/6 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 11π/6) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="−π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 3π/4) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="−π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 4π/3) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="π/6 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos π/6) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="−π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 5π/6) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="−π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 5π/3) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="π/4 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos π/4) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 7π/6) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="−π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 7π/4) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="π/3 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos π/3) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 5π/4) in radians. State the principal range.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="−π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative.">Find arcsin(sin 11π/6) in radians. State the principal range.</w:item>
+      <w:item id="2" answer="2π/3 in [0, π] · 1) States the range. 2) Selects the correct representative.">Find arccos(cos 2π/3) in radians. State the principal range.</w:item>
+      <w:item id="3" answer="π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative.">Find arctan(tan 4π/3) in radians. State the principal range.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

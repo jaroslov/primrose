@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="heights">
+  <w:title>Heights and distances</w:title>
+  <w:example>At 20 m from a tree, a 45° sight line rises 20 m. From eye height 1.6 m the top is 21.6 m above ground.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Draw the horizontal through the observer. The opposite leg is the rise above that horizontal. Multiply horizontal distance by the tangent of the elevation angle. Add the observer’s height only when the question asks for total height.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 10" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA209" guide="planetrig-10" />
+  <w:gate competency="planetrig" level="heights" after="oblique" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="(2√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 6 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(18 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 18 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(33√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 33 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="(3√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 9 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(21 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 21 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(36√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 36 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="(4√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 12 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(24 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 24 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(39√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 39 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="(5√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 15 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(27 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 27 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(6√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 6 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="(6√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 18 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(30 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 30 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(9√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 9 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="(7√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 21 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(33 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 33 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(12√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 12 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="(8√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 24 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(36 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 36 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(15√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 15 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="(9√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 27 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(39 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 39 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(18√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 18 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="(10√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 30 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(6 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 6 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(21√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 21 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="(11√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 33 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(9 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 9 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(24√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 24 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="(12√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 36 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(12 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 12 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(27√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 27 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="(13√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 39 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="2" answer="(15 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 15 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.</w:item>
+      <w:item id="3" answer="(30√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units.">On level ground 30 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

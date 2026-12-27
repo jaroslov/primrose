@@ -125762,6 +125762,4740 @@ const practiceBooks = {
     "credit": "This work is based on original works of the Texas Education Agency and Carnegie Learning, Inc. This work is made available under a Creative Commons Attribution-Non-Commercial-4.0 International License. This does not in any way imply endorsement by those authors of this work.",
     "tranche": "AlgII-m5t2"
   },
+  "planetrig": {
+    "entry": "radians",
+    "guidance": {
+      "completion": "You completed trigonometry.",
+      "teacher": "Ask for the unit, quadrant and reference angle before calculating.",
+      "parent": "Trigonometry",
+      "goal": "Connect angles, triangles and periodic functions.",
+      "activity": "Trace a point around a circle. When does its height change sign?",
+      "hint": "Mark the horizontal diameter and watch where the point crosses it."
+    },
+    "required": [
+      "radians",
+      "triangle",
+      "circle",
+      "waves",
+      "addition",
+      "double",
+      "identities",
+      "equations",
+      "oblique",
+      "heights",
+      "smallangles",
+      "inverse"
+    ],
+    "version": 1,
+    "credit": "S. L. Loney (1893) · Selected topics. Lessons and practice by Primrose.",
+    "rooms": {
+      "radians": {
+        "title": "Radians and arc length",
+        "example": "A half turn is π radians. On a circle of radius 6, a turn of π/3 cuts off an arc of length 2π.",
+        "pass": [
+          "triangle"
+        ],
+        "parent": "A radian measures arc length divided by radius. Multiply degrees by π/180 before using s = rθ. To reverse the calculation divide the arc by the radius. Keep π in your answer.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Lesson 1",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA1",
+        "reading": {
+          "title": "Lesson 1",
+          "url": "readings.html#planetrig-1"
+        },
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Convert 30° to radians.",
+              "π/6 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 3π/4 radians to degrees.",
+              "135° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 11 cm and angle 300°.",
+              "55π/3 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 45° to radians.",
+              "π/4 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 5π/6 radians to degrees.",
+              "150° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 12 cm and angle 315°.",
+              "21π cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 60° to radians.",
+              "π/3 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 7π/6 radians to degrees.",
+              "210° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 13 cm and angle 330°.",
+              "143π/6 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 120° to radians.",
+              "2π/3 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 5π/4 radians to degrees.",
+              "225° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 2 cm and angle 30°.",
+              "π/3 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 135° to radians.",
+              "3π/4 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 4π/3 radians to degrees.",
+              "240° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 3 cm and angle 45°.",
+              "3π/4 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 150° to radians.",
+              "5π/6 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 5π/3 radians to degrees.",
+              "300° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 4 cm and angle 60°.",
+              "4π/3 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 210° to radians.",
+              "7π/6 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 7π/4 radians to degrees.",
+              "315° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 5 cm and angle 120°.",
+              "10π/3 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 225° to radians.",
+              "5π/4 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 11π/6 radians to degrees.",
+              "330° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 6 cm and angle 135°.",
+              "9π/2 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 240° to radians.",
+              "4π/3 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert π/6 radians to degrees.",
+              "30° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 7 cm and angle 150°.",
+              "35π/6 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 300° to radians.",
+              "5π/3 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert π/4 radians to degrees.",
+              "45° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 8 cm and angle 210°.",
+              "28π/3 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 315° to radians.",
+              "7π/4 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert π/3 radians to degrees.",
+              "60° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 9 cm and angle 225°.",
+              "45π/4 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ],
+          [
+            [
+              "Convert 330° to radians.",
+              "11π/6 · 1) Uses π/180. 2) Simplifies exactly."
+            ],
+            [
+              "Convert 2π/3 radians to degrees.",
+              "120° · 1) Uses 180/π. 2) Gives degrees."
+            ],
+            [
+              "Find the arc length for radius 10 cm and angle 240°.",
+              "40π/3 cm · 1) Uses radians in rθ. 2) Gives a length."
+            ]
+          ]
+        ]
+      },
+      "triangle": {
+        "title": "Right triangle ratios",
+        "example": "For legs 3 and 4 and hypotenuse 5, the angle facing 3 has sine 3/5, cosine 4/5 and tangent 3/4.",
+        "pass": [
+          "circle"
+        ],
+        "parent": "Choose the angle first. Label opposite and adjacent legs relative to it. Sine and cosine divide those lengths by the hypotenuse. Tangent divides opposite by adjacent. Changing the chosen acute angle swaps the legs.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "radians"
+        ],
+        "generated": true,
+        "lesson": "Lesson 2",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA1",
+        "reading": {
+          "title": "Lesson 2",
+          "url": "readings.html#planetrig-2"
+        },
+        "requires": [
+          "radians"
+        ],
+        "sheets": [
+          [
+            [
+              "A right triangle has legs 3 and 4. For the angle opposite 3, find the hypotenuse and sine.",
+              "5 and 3/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 9 and 40. For the angle opposite 9, find the hypotenuse and cosine.",
+              "41 and 40/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 24 and 7. For the angle opposite 24, find the hypotenuse and tangent.",
+              "25 and 24/7 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 5 and 12. For the angle opposite 5, find the hypotenuse and sine.",
+              "13 and 5/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 12 and 35. For the angle opposite 12, find the hypotenuse and cosine.",
+              "37 and 35/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 40 and 9. For the angle opposite 40, find the hypotenuse and tangent.",
+              "41 and 40/9 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 8 and 15. For the angle opposite 8, find the hypotenuse and sine.",
+              "17 and 8/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 4 and 3. For the angle opposite 4, find the hypotenuse and cosine.",
+              "5 and 3/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 35 and 12. For the angle opposite 35, find the hypotenuse and tangent.",
+              "37 and 35/12 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 7 and 24. For the angle opposite 7, find the hypotenuse and sine.",
+              "25 and 7/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 12 and 5. For the angle opposite 12, find the hypotenuse and cosine.",
+              "13 and 5/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 3 and 4. For the angle opposite 3, find the hypotenuse and tangent.",
+              "5 and 3/4 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 9 and 40. For the angle opposite 9, find the hypotenuse and sine.",
+              "41 and 9/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 15 and 8. For the angle opposite 15, find the hypotenuse and cosine.",
+              "17 and 8/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 5 and 12. For the angle opposite 5, find the hypotenuse and tangent.",
+              "13 and 5/12 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 12 and 35. For the angle opposite 12, find the hypotenuse and sine.",
+              "37 and 12/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 24 and 7. For the angle opposite 24, find the hypotenuse and cosine.",
+              "25 and 7/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 8 and 15. For the angle opposite 8, find the hypotenuse and tangent.",
+              "17 and 8/15 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 4 and 3. For the angle opposite 4, find the hypotenuse and sine.",
+              "5 and 4/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 40 and 9. For the angle opposite 40, find the hypotenuse and cosine.",
+              "41 and 9/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 7 and 24. For the angle opposite 7, find the hypotenuse and tangent.",
+              "25 and 7/24 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 12 and 5. For the angle opposite 12, find the hypotenuse and sine.",
+              "13 and 12/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 35 and 12. For the angle opposite 35, find the hypotenuse and cosine.",
+              "37 and 12/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 9 and 40. For the angle opposite 9, find the hypotenuse and tangent.",
+              "41 and 9/40 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 15 and 8. For the angle opposite 15, find the hypotenuse and sine.",
+              "17 and 15/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 3 and 4. For the angle opposite 3, find the hypotenuse and cosine.",
+              "5 and 4/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 12 and 35. For the angle opposite 12, find the hypotenuse and tangent.",
+              "37 and 12/35 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 24 and 7. For the angle opposite 24, find the hypotenuse and sine.",
+              "25 and 24/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 5 and 12. For the angle opposite 5, find the hypotenuse and cosine.",
+              "13 and 12/13 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 4 and 3. For the angle opposite 4, find the hypotenuse and tangent.",
+              "5 and 4/3 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 40 and 9. For the angle opposite 40, find the hypotenuse and sine.",
+              "41 and 40/41 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 8 and 15. For the angle opposite 8, find the hypotenuse and cosine.",
+              "17 and 15/17 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 12 and 5. For the angle opposite 12, find the hypotenuse and tangent.",
+              "13 and 12/5 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ],
+          [
+            [
+              "A right triangle has legs 35 and 12. For the angle opposite 35, find the hypotenuse and sine.",
+              "37 and 35/37 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 7 and 24. For the angle opposite 7, find the hypotenuse and cosine.",
+              "25 and 24/25 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ],
+            [
+              "A right triangle has legs 15 and 8. For the angle opposite 15, find the hypotenuse and tangent.",
+              "17 and 15/8 · 1) Uses the Pythagorean theorem. 2) Chooses the correct ratio."
+            ]
+          ]
+        ]
+      },
+      "circle": {
+        "title": "The unit circle",
+        "example": "At 150° the reference angle is 30°. Reflect across the y-axis to get (−√3/2, 1/2).",
+        "pass": [
+          "waves"
+        ],
+        "parent": "Start on the positive x-axis and turn counterclockwise for positive angles. The unit point is (cos θ, sin θ). Use the 30°, 45° and 60° triangles, then choose signs from the quadrant. Another full turn leaves the point unchanged.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "triangle"
+        ],
+        "generated": true,
+        "lesson": "Lesson 3",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA76",
+        "reading": {
+          "title": "Lesson 3",
+          "url": "readings.html#planetrig-3"
+        },
+        "requires": [
+          "triangle"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the unit point at 30°.",
+              "(√3/2, 1/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 3π/4.",
+              "Q2, (−√2/2, √2/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (1/2, −√3/2)?",
+              "300° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 45°.",
+              "(√2/2, √2/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 5π/6.",
+              "Q2, (−√3/2, 1/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (√2/2, −√2/2)?",
+              "315° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 60°.",
+              "(1/2, √3/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 7π/6.",
+              "Q3, (−√3/2, −1/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (√3/2, −1/2)?",
+              "330° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 120°.",
+              "(−1/2, √3/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 5π/4.",
+              "Q3, (−√2/2, −√2/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (√3/2, 1/2)?",
+              "30° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 135°.",
+              "(−√2/2, √2/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 4π/3.",
+              "Q3, (−1/2, −√3/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (√2/2, √2/2)?",
+              "45° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 150°.",
+              "(−√3/2, 1/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 5π/3.",
+              "Q4, (1/2, −√3/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (1/2, √3/2)?",
+              "60° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 210°.",
+              "(−√3/2, −1/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 7π/4.",
+              "Q4, (√2/2, −√2/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (−1/2, √3/2)?",
+              "120° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 225°.",
+              "(−√2/2, −√2/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 11π/6.",
+              "Q4, (√3/2, −1/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (−√2/2, √2/2)?",
+              "135° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 240°.",
+              "(−1/2, −√3/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at π/6.",
+              "Q1, (√3/2, 1/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (−√3/2, 1/2)?",
+              "150° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 300°.",
+              "(1/2, −√3/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at π/4.",
+              "Q1, (√2/2, √2/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (−√3/2, −1/2)?",
+              "210° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 315°.",
+              "(√2/2, −√2/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at π/3.",
+              "Q1, (1/2, √3/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (−√2/2, −√2/2)?",
+              "225° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ],
+          [
+            [
+              "Find the unit point at 330°.",
+              "(√3/2, −1/2) · 1) Uses exact magnitudes. 2) Gets both signs."
+            ],
+            [
+              "Give the quadrant and unit point at 2π/3.",
+              "Q2, (−1/2, √3/2) · 1) Locates quadrant. 2) Gives cosine then sine."
+            ],
+            [
+              "Which angle in [0°, 360°) gives (−1/2, −√3/2)?",
+              "240° · 1) Identifies reference angle. 2) Selects correct quadrant."
+            ]
+          ]
+        ]
+      },
+      "waves": {
+        "title": "Reading a sinusoid",
+        "example": "For y = 3 sin(2x) + 1 the midline is 1, the range is [−2, 4] and one cycle takes π radians.",
+        "pass": [
+          "addition"
+        ],
+        "parent": "Trace the height of a point rotating around the circle. In y = A sin(Bx) + D with A and B positive, one turn uses 2π/B units of x. Mark the midline, peak, midline, trough and midline at quarter periods.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "circle"
+        ],
+        "generated": true,
+        "lesson": "Lesson 4",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA76",
+        "reading": {
+          "title": "Lesson 4",
+          "url": "readings.html#planetrig-4"
+        },
+        "requires": [
+          "circle"
+        ],
+        "sheets": [
+          [
+            [
+              "Find amplitude and period of y = 2 sin(2x) + 1.",
+              "2, π · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 2 sin(6x) + 5.",
+              "y = 5, [3, 7] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 3 sin(11x) + 5 from x = 0. Label its first peak.",
+              "Peak (π/22, 8). Cycle ends at 2π/11. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 3 sin(3x) + 2.",
+              "3, 2π/3 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 3 sin(7x) + 1.",
+              "y = 1, [-2, 4] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 4 sin(12x) + 1 from x = 0. Label its first peak.",
+              "Peak (π/24, 5). Cycle ends at π/6. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 4 sin(4x) + 3.",
+              "4, π/2 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 4 sin(8x) + 2.",
+              "y = 2, [-2, 6] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 5 sin(13x) + 2 from x = 0. Label its first peak.",
+              "Peak (π/26, 7). Cycle ends at 2π/13. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 5 sin(5x) + 4.",
+              "5, 2π/5 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 5 sin(9x) + 3.",
+              "y = 3, [-2, 8] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 2 sin(2x) + 1 from x = 0. Label its first peak.",
+              "Peak (π/4, 3). Cycle ends at π. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 2 sin(6x) + 5.",
+              "2, π/3 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 2 sin(10x) + 4.",
+              "y = 4, [2, 6] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 3 sin(3x) + 2 from x = 0. Label its first peak.",
+              "Peak (π/6, 5). Cycle ends at 2π/3. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 3 sin(7x) + 1.",
+              "3, 2π/7 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 3 sin(11x) + 5.",
+              "y = 5, [2, 8] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 4 sin(4x) + 3 from x = 0. Label its first peak.",
+              "Peak (π/8, 7). Cycle ends at π/2. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 4 sin(8x) + 2.",
+              "4, π/4 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 4 sin(12x) + 1.",
+              "y = 1, [-3, 5] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 5 sin(5x) + 4 from x = 0. Label its first peak.",
+              "Peak (π/10, 9). Cycle ends at 2π/5. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 5 sin(9x) + 3.",
+              "5, 2π/9 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 5 sin(13x) + 2.",
+              "y = 2, [-3, 7] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 2 sin(6x) + 5 from x = 0. Label its first peak.",
+              "Peak (π/12, 7). Cycle ends at π/3. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 2 sin(10x) + 4.",
+              "2, π/5 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 2 sin(2x) + 1.",
+              "y = 1, [-1, 3] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 3 sin(7x) + 1 from x = 0. Label its first peak.",
+              "Peak (π/14, 4). Cycle ends at 2π/7. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 3 sin(11x) + 5.",
+              "3, 2π/11 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 3 sin(3x) + 2.",
+              "y = 2, [-1, 5] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 4 sin(8x) + 2 from x = 0. Label its first peak.",
+              "Peak (π/16, 6). Cycle ends at π/4. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 4 sin(12x) + 1.",
+              "4, π/6 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 4 sin(4x) + 3.",
+              "y = 3, [-1, 7] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 5 sin(9x) + 3 from x = 0. Label its first peak.",
+              "Peak (π/18, 8). Cycle ends at 2π/9. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ],
+          [
+            [
+              "Find amplitude and period of y = 5 sin(13x) + 2.",
+              "5, 2π/13 · 1) Identifies amplitude. 2) Divides 2π by frequency."
+            ],
+            [
+              "Find the midline and range of y = 5 sin(5x) + 4.",
+              "y = 4, [-1, 9] · 1) Finds midline. 2) Uses both extrema."
+            ],
+            [
+              "Sketch one cycle of y = 2 sin(10x) + 4 from x = 0. Label its first peak.",
+              "Peak (π/20, 6). Cycle ends at π/5. · 1) Draws one full sine cycle. 2) Labels the first peak."
+            ]
+          ]
+        ]
+      },
+      "addition": {
+        "title": "Angle sums and differences",
+        "example": "sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30° = (√6 + √2)/4.",
+        "pass": [
+          "double"
+        ],
+        "parent": "Split a difficult angle into familiar angles. For sine, cross the functions and keep the sign. For cosine, use cos(a + b) = cos a cos b − sin a sin b. Replacing b by −b changes the sign on the sine product.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "waves"
+        ],
+        "generated": true,
+        "lesson": "Lesson 5",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA87",
+        "reading": {
+          "title": "Lesson 5",
+          "url": "readings.html#planetrig-5"
+        },
+        "requires": [
+          "waves"
+        ],
+        "sheets": [
+          [
+            [
+              "A is acute with sin A = 3/5. Find sin(A + 30°).",
+              "(3√3 + 4)/10 · 1) Gets cos A = 4/5. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 9/41. Find cos(A + 60°).",
+              "(40 − 9√3)/82 · 1) Gets cos A = 40/41. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 24/25. Find sin(A − 30°).",
+              "(24√3 − 7)/50 · 1) Gets cos A = 7/25. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 5/13. Find sin(A + 30°).",
+              "(5√3 + 12)/26 · 1) Gets cos A = 12/13. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 12/37. Find cos(A + 60°).",
+              "(35 − 12√3)/74 · 1) Gets cos A = 35/37. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 40/41. Find sin(A − 30°).",
+              "(40√3 − 9)/82 · 1) Gets cos A = 9/41. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 8/17. Find sin(A + 30°).",
+              "(8√3 + 15)/34 · 1) Gets cos A = 15/17. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 4/5. Find cos(A + 60°).",
+              "(3 − 4√3)/10 · 1) Gets cos A = 3/5. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 35/37. Find sin(A − 30°).",
+              "(35√3 − 12)/74 · 1) Gets cos A = 12/37. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 7/25. Find sin(A + 30°).",
+              "(7√3 + 24)/50 · 1) Gets cos A = 24/25. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 12/13. Find cos(A + 60°).",
+              "(5 − 12√3)/26 · 1) Gets cos A = 5/13. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 3/5. Find sin(A − 30°).",
+              "(3√3 − 4)/10 · 1) Gets cos A = 4/5. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 9/41. Find sin(A + 30°).",
+              "(9√3 + 40)/82 · 1) Gets cos A = 40/41. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 15/17. Find cos(A + 60°).",
+              "(8 − 15√3)/34 · 1) Gets cos A = 8/17. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 5/13. Find sin(A − 30°).",
+              "(5√3 − 12)/26 · 1) Gets cos A = 12/13. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 12/37. Find sin(A + 30°).",
+              "(12√3 + 35)/74 · 1) Gets cos A = 35/37. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 24/25. Find cos(A + 60°).",
+              "(7 − 24√3)/50 · 1) Gets cos A = 7/25. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 8/17. Find sin(A − 30°).",
+              "(8√3 − 15)/34 · 1) Gets cos A = 15/17. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 4/5. Find sin(A + 30°).",
+              "(4√3 + 3)/10 · 1) Gets cos A = 3/5. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 40/41. Find cos(A + 60°).",
+              "(9 − 40√3)/82 · 1) Gets cos A = 9/41. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 7/25. Find sin(A − 30°).",
+              "(7√3 − 24)/50 · 1) Gets cos A = 24/25. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 12/13. Find sin(A + 30°).",
+              "(12√3 + 5)/26 · 1) Gets cos A = 5/13. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 35/37. Find cos(A + 60°).",
+              "(12 − 35√3)/74 · 1) Gets cos A = 12/37. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 9/41. Find sin(A − 30°).",
+              "(9√3 − 40)/82 · 1) Gets cos A = 40/41. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 15/17. Find sin(A + 30°).",
+              "(15√3 + 8)/34 · 1) Gets cos A = 8/17. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 3/5. Find cos(A + 60°).",
+              "(4 − 3√3)/10 · 1) Gets cos A = 4/5. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 12/37. Find sin(A − 30°).",
+              "(12√3 − 35)/74 · 1) Gets cos A = 35/37. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 24/25. Find sin(A + 30°).",
+              "(24√3 + 7)/50 · 1) Gets cos A = 7/25. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 5/13. Find cos(A + 60°).",
+              "(12 − 5√3)/26 · 1) Gets cos A = 12/13. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 4/5. Find sin(A − 30°).",
+              "(4√3 − 3)/10 · 1) Gets cos A = 3/5. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 40/41. Find sin(A + 30°).",
+              "(40√3 + 9)/82 · 1) Gets cos A = 9/41. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 8/17. Find cos(A + 60°).",
+              "(15 − 8√3)/34 · 1) Gets cos A = 15/17. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 12/13. Find sin(A − 30°).",
+              "(12√3 − 5)/26 · 1) Gets cos A = 5/13. 2) Applies the correct sum or difference rule."
+            ]
+          ],
+          [
+            [
+              "A is acute with sin A = 35/37. Find sin(A + 30°).",
+              "(35√3 + 12)/74 · 1) Gets cos A = 12/37. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 7/25. Find cos(A + 60°).",
+              "(24 − 7√3)/50 · 1) Gets cos A = 24/25. 2) Applies the correct sum or difference rule."
+            ],
+            [
+              "A is acute with sin A = 15/17. Find sin(A − 30°).",
+              "(15√3 − 8)/34 · 1) Gets cos A = 8/17. 2) Applies the correct sum or difference rule."
+            ]
+          ]
+        ]
+      },
+      "double": {
+        "title": "Double angles",
+        "example": "If sin θ = 3/5 and cos θ = 4/5, then sin 2θ = 24/25 and cos 2θ = 7/25.",
+        "pass": [
+          "identities"
+        ],
+        "parent": "Set both angles equal in the addition rules. This gives 2 sin θ cos θ and cos² θ − sin² θ. Use sin² θ + cos² θ = 1 to rewrite the latter using only sine or cosine.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "addition"
+        ],
+        "generated": true,
+        "lesson": "Lesson 6",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA105",
+        "reading": {
+          "title": "Lesson 6",
+          "url": "readings.html#planetrig-6"
+        },
+        "requires": [
+          "addition"
+        ],
+        "sheets": [
+          [
+            [
+              "For acute A with tan A = 3/4, find sin(2A).",
+              "24/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 9/40, find cos(2A).",
+              "1519/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 24/7, find tan(2A).",
+              "-336/527 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 5/12, find sin(2A).",
+              "120/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 12/35, find cos(2A).",
+              "1081/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 40/9, find tan(2A).",
+              "-720/1519 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 8/15, find sin(2A).",
+              "240/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 4/3, find cos(2A).",
+              "-7/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 35/12, find tan(2A).",
+              "-840/1081 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 7/24, find sin(2A).",
+              "336/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 12/5, find cos(2A).",
+              "-119/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 3/4, find tan(2A).",
+              "24/7 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 9/40, find sin(2A).",
+              "720/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 15/8, find cos(2A).",
+              "-161/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 5/12, find tan(2A).",
+              "120/119 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 12/35, find sin(2A).",
+              "840/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 24/7, find cos(2A).",
+              "-527/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 8/15, find tan(2A).",
+              "240/161 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 4/3, find sin(2A).",
+              "24/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 40/9, find cos(2A).",
+              "-1519/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 7/24, find tan(2A).",
+              "336/527 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 12/5, find sin(2A).",
+              "120/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 35/12, find cos(2A).",
+              "-1081/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 9/40, find tan(2A).",
+              "720/1519 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 15/8, find sin(2A).",
+              "240/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 3/4, find cos(2A).",
+              "7/25 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 12/35, find tan(2A).",
+              "840/1081 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 24/7, find sin(2A).",
+              "336/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 5/12, find cos(2A).",
+              "119/169 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 4/3, find tan(2A).",
+              "-24/7 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 40/9, find sin(2A).",
+              "720/1681 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 8/15, find cos(2A).",
+              "161/289 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 12/5, find tan(2A).",
+              "-120/119 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ],
+          [
+            [
+              "For acute A with tan A = 35/12, find sin(2A).",
+              "840/1369 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 7/24, find cos(2A).",
+              "527/625 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ],
+            [
+              "For acute A with tan A = 15/8, find tan(2A).",
+              "-240/161 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
+            ]
+          ]
+        ]
+      },
+      "identities": {
+        "title": "Identities and their domains",
+        "example": "Where cos x ≠ 0, (1 − sin² x)/cos x = cos² x/cos x = cos x.",
+        "pass": [
+          "equations"
+        ],
+        "parent": "Record excluded inputs before cancelling. Convert tangent to sin x/cos x. Replace 1 − cos² x by sin² x, or 1 − sin² x by cos² x. A shorter expression may be defined at points excluded from the original.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "double"
+        ],
+        "generated": true,
+        "lesson": "Lesson 7",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA131",
+        "reading": {
+          "title": "Lesson 7",
+          "url": "readings.html#planetrig-7"
+        },
+        "requires": [
+          "double"
+        ],
+        "sheets": [
+          [
+            [
+              "Simplify 2(1 − cos² x)/sin x. State the original restrictions.",
+              "2 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 6 tan x cos x. State the original restrictions.",
+              "6 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 11/(1 + tan² x). State the original restrictions.",
+              "11 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 3(1 − cos² x)/sin x. State the original restrictions.",
+              "3 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 7 tan x cos x. State the original restrictions.",
+              "7 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 12/(1 + tan² x). State the original restrictions.",
+              "12 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 4(1 − cos² x)/sin x. State the original restrictions.",
+              "4 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 8 tan x cos x. State the original restrictions.",
+              "8 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 13/(1 + tan² x). State the original restrictions.",
+              "13 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 5(1 − cos² x)/sin x. State the original restrictions.",
+              "5 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 9 tan x cos x. State the original restrictions.",
+              "9 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 2/(1 + tan² x). State the original restrictions.",
+              "2 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 6(1 − cos² x)/sin x. State the original restrictions.",
+              "6 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 10 tan x cos x. State the original restrictions.",
+              "10 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 3/(1 + tan² x). State the original restrictions.",
+              "3 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 7(1 − cos² x)/sin x. State the original restrictions.",
+              "7 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 11 tan x cos x. State the original restrictions.",
+              "11 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 4/(1 + tan² x). State the original restrictions.",
+              "4 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 8(1 − cos² x)/sin x. State the original restrictions.",
+              "8 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 12 tan x cos x. State the original restrictions.",
+              "12 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 5/(1 + tan² x). State the original restrictions.",
+              "5 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 9(1 − cos² x)/sin x. State the original restrictions.",
+              "9 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 13 tan x cos x. State the original restrictions.",
+              "13 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 6/(1 + tan² x). State the original restrictions.",
+              "6 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 10(1 − cos² x)/sin x. State the original restrictions.",
+              "10 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 2 tan x cos x. State the original restrictions.",
+              "2 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 7/(1 + tan² x). State the original restrictions.",
+              "7 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 11(1 − cos² x)/sin x. State the original restrictions.",
+              "11 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 3 tan x cos x. State the original restrictions.",
+              "3 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 8/(1 + tan² x). State the original restrictions.",
+              "8 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 12(1 − cos² x)/sin x. State the original restrictions.",
+              "12 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 4 tan x cos x. State the original restrictions.",
+              "4 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 9/(1 + tan² x). State the original restrictions.",
+              "9 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ],
+          [
+            [
+              "Simplify 13(1 − cos² x)/sin x. State the original restrictions.",
+              "13 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 5 tan x cos x. State the original restrictions.",
+              "5 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ],
+            [
+              "Simplify 10/(1 + tan² x). State the original restrictions.",
+              "10 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
+            ]
+          ]
+        ]
+      },
+      "equations": {
+        "title": "Solving trig equations",
+        "example": "On [0, 2π), sin x = 1/2 at π/6 and 5π/6. Include both points on the horizontal line y = 1/2.",
+        "pass": [
+          "oblique"
+        ],
+        "parent": "Isolate the trig function first. A sine value specifies a height and a cosine value a horizontal position. Use symmetry and check all candidate points against the requested interval. The right endpoint is excluded here.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "identities"
+        ],
+        "generated": true,
+        "lesson": "Lesson 8",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA131",
+        "reading": {
+          "title": "Lesson 8",
+          "url": "readings.html#planetrig-8"
+        },
+        "requires": [
+          "identities"
+        ],
+        "sheets": [
+          [
+            [
+              "Solve 2 sin x = 2(1/2) for 0 ≤ x < 2π.",
+              "π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 6 cos x = 6(−√2/2) for 0 ≤ x < 2π.",
+              "3π/4 and 5π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 11 sin x = 11(−√3/2) for 0 ≤ x < 2π.",
+              "4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 3 sin x = 3(√2/2) for 0 ≤ x < 2π.",
+              "π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 7 cos x = 7(−√3/2) for 0 ≤ x < 2π.",
+              "5π/6 and 7π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 12 sin x = 12(−√2/2) for 0 ≤ x < 2π.",
+              "5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 4 sin x = 4(√3/2) for 0 ≤ x < 2π.",
+              "π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 8 cos x = 8(−√3/2) for 0 ≤ x < 2π.",
+              "5π/6 and 7π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 13 sin x = 13(−1/2) for 0 ≤ x < 2π.",
+              "7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 5 sin x = 5(√3/2) for 0 ≤ x < 2π.",
+              "π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 9 cos x = 9(−√2/2) for 0 ≤ x < 2π.",
+              "3π/4 and 5π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 2 sin x = 2(1/2) for 0 ≤ x < 2π.",
+              "π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 6 sin x = 6(√2/2) for 0 ≤ x < 2π.",
+              "π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 10 cos x = 10(−1/2) for 0 ≤ x < 2π.",
+              "2π/3 and 4π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 3 sin x = 3(√2/2) for 0 ≤ x < 2π.",
+              "π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 7 sin x = 7(1/2) for 0 ≤ x < 2π.",
+              "π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 11 cos x = 11(1/2) for 0 ≤ x < 2π.",
+              "π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 4 sin x = 4(√3/2) for 0 ≤ x < 2π.",
+              "π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 8 sin x = 8(−1/2) for 0 ≤ x < 2π.",
+              "7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 12 cos x = 12(√2/2) for 0 ≤ x < 2π.",
+              "π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 5 sin x = 5(√3/2) for 0 ≤ x < 2π.",
+              "π/3 and 2π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 9 sin x = 9(−√2/2) for 0 ≤ x < 2π.",
+              "5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 13 cos x = 13(√3/2) for 0 ≤ x < 2π.",
+              "π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 6 sin x = 6(√2/2) for 0 ≤ x < 2π.",
+              "π/4 and 3π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 10 sin x = 10(−√3/2) for 0 ≤ x < 2π.",
+              "4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 2 cos x = 2(√3/2) for 0 ≤ x < 2π.",
+              "π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 7 sin x = 7(1/2) for 0 ≤ x < 2π.",
+              "π/6 and 5π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 11 sin x = 11(−√3/2) for 0 ≤ x < 2π.",
+              "4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 3 cos x = 3(√2/2) for 0 ≤ x < 2π.",
+              "π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 8 sin x = 8(−1/2) for 0 ≤ x < 2π.",
+              "7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 12 sin x = 12(−√2/2) for 0 ≤ x < 2π.",
+              "5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 4 cos x = 4(1/2) for 0 ≤ x < 2π.",
+              "π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 9 sin x = 9(−√2/2) for 0 ≤ x < 2π.",
+              "5π/4 and 7π/4 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ],
+          [
+            [
+              "Solve 13 sin x = 13(−1/2) for 0 ≤ x < 2π.",
+              "7π/6 and 11π/6 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 5 cos x = 5(−1/2) for 0 ≤ x < 2π.",
+              "2π/3 and 4π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ],
+            [
+              "Solve 10 sin x = 10(−√3/2) for 0 ≤ x < 2π.",
+              "4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
+            ]
+          ]
+        ]
+      },
+      "oblique": {
+        "title": "Triangles without a right angle",
+        "example": "For sides 3 and 5 enclosing 60°, the opposite side squared is 9 + 25 − 30 cos 60° = 19.",
+        "pass": [
+          "heights"
+        ],
+        "parent": "Given two sides and their included angle C, use c² = a² + b² − 2ab cos C. Given two angles and one opposite side, use equal ratios a/sin A = b/sin B. Match each angle to its opposite side.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "equations"
+        ],
+        "generated": true,
+        "lesson": "Lesson 9",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA175",
+        "reading": {
+          "title": "Lesson 9",
+          "url": "readings.html#planetrig-9"
+        },
+        "requires": [
+          "equations"
+        ],
+        "sheets": [
+          [
+            [
+              "Sides 2 and 4 enclose 60°. Find the third side.",
+              "2√3 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 6. Find the opposite side b and angle C.",
+              "6√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 11 and 13 enclose 120°. Find the third side.",
+              "√433 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 3 and 5 enclose 60°. Find the third side.",
+              "√19 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 7. Find the opposite side b and angle C.",
+              "7√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 12 and 14 enclose 120°. Find the third side.",
+              "2√127 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 4 and 6 enclose 60°. Find the third side.",
+              "2√7 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 8. Find the opposite side b and angle C.",
+              "8√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 13 and 15 enclose 120°. Find the third side.",
+              "√589 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 5 and 7 enclose 60°. Find the third side.",
+              "√39 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 9. Find the opposite side b and angle C.",
+              "9√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 2 and 4 enclose 120°. Find the third side.",
+              "2√7 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 6 and 8 enclose 60°. Find the third side.",
+              "2√13 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 10. Find the opposite side b and angle C.",
+              "10√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 3 and 5 enclose 120°. Find the third side.",
+              "7 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 7 and 9 enclose 60°. Find the third side.",
+              "√67 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 11. Find the opposite side b and angle C.",
+              "11√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 4 and 6 enclose 120°. Find the third side.",
+              "2√19 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 8 and 10 enclose 60°. Find the third side.",
+              "2√21 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 12. Find the opposite side b and angle C.",
+              "12√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 5 and 7 enclose 120°. Find the third side.",
+              "√109 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 9 and 11 enclose 60°. Find the third side.",
+              "√103 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 13. Find the opposite side b and angle C.",
+              "13√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 6 and 8 enclose 120°. Find the third side.",
+              "2√37 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 10 and 12 enclose 60°. Find the third side.",
+              "2√31 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 2. Find the opposite side b and angle C.",
+              "2√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 7 and 9 enclose 120°. Find the third side.",
+              "√193 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 11 and 13 enclose 60°. Find the third side.",
+              "7√3 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 3. Find the opposite side b and angle C.",
+              "3√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 8 and 10 enclose 120°. Find the third side.",
+              "2√61 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 12 and 14 enclose 60°. Find the third side.",
+              "2√43 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 4. Find the opposite side b and angle C.",
+              "4√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 9 and 11 enclose 120°. Find the third side.",
+              "√301 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ],
+          [
+            [
+              "Sides 13 and 15 enclose 60°. Find the third side.",
+              "√199 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ],
+            [
+              "A = 30°, B = 45° and a = 5. Find the opposite side b and angle C.",
+              "5√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle."
+            ],
+            [
+              "Sides 10 and 12 enclose 120°. Find the third side.",
+              "2√91 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root."
+            ]
+          ]
+        ]
+      },
+      "heights": {
+        "title": "Heights and distances",
+        "example": "At 20 m from a tree, a 45° sight line rises 20 m. From eye height 1.6 m the top is 21.6 m above ground.",
+        "pass": [
+          "smallangles"
+        ],
+        "parent": "Draw the horizontal through the observer. The opposite leg is the rise above that horizontal. Multiply horizontal distance by the tangent of the elevation angle. Add the observer’s height only when the question asks for total height.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "oblique"
+        ],
+        "generated": true,
+        "lesson": "Lesson 10",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA209",
+        "reading": {
+          "title": "Lesson 10",
+          "url": "readings.html#planetrig-10"
+        },
+        "requires": [
+          "oblique"
+        ],
+        "sheets": [
+          [
+            [
+              "On level ground 6 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(2√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 18 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(18 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 33 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(33√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 9 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(3√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 21 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(21 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 36 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(36√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 12 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(4√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 24 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(24 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 39 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(39√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 15 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(5√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 27 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(27 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 6 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(6√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 18 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(6√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 30 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(30 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 9 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(9√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 21 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(7√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 33 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(33 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 12 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(12√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 24 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(8√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 36 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(36 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 15 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(15√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 27 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(9√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 39 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(39 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 18 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(18√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 30 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(10√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 6 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(6 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 21 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(21√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 33 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(11√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 9 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(9 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 24 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(24√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 36 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(12√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 12 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(12 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 27 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(27√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ],
+          [
+            [
+              "On level ground 39 m from a pole, the angle from eye level to the top is 30°. Eyes are 1.5 m high. Find the pole height.",
+              "(13√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 15 m from a pole, the angle from eye level to the top is 45°. Eyes are 1.5 m high. Find the pole height.",
+              "(15 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ],
+            [
+              "On level ground 30 m from a pole, the angle from eye level to the top is 60°. Eyes are 1.5 m high. Find the pole height.",
+              "(30√3 + 1.5) m · 1) Uses horizontal distance times tangent. 2) Adds eye height and gives units."
+            ]
+          ]
+        ]
+      },
+      "smallangles": {
+        "title": "Small angles and limits",
+        "example": "For x in radians near zero, sin x ≈ x. Thus sin(3x)/x approaches 3 as x approaches zero.",
+        "pass": [
+          "inverse"
+        ],
+        "parent": "For small positive t, the unit circle gives sin t ≤ t ≤ tan t. Thus cos t ≤ sin t/t ≤ 1. The ratio is even, so its two-sided limit is 1. Set t = kx and account for the factor k. The original quotient still has no value at zero.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "heights"
+        ],
+        "generated": true,
+        "lesson": "Lesson 11",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA260",
+        "reading": {
+          "title": "Lesson 11",
+          "url": "readings.html#planetrig-11"
+        },
+        "requires": [
+          "heights"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the limit of sin(2x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(6x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "3. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(11x)/sin(3x) as x → 0 in radians.",
+              "11/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(3x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "3. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(7x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "7/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(12x)/sin(3x) as x → 0 in radians.",
+              "4 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(4x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "4. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(8x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "4. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(13x)/sin(3x) as x → 0 in radians.",
+              "13/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(5x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "5. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(9x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "9/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(2x)/sin(3x) as x → 0 in radians.",
+              "2/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(6x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "6. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(10x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "5. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(3x)/sin(3x) as x → 0 in radians.",
+              "1 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(7x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "7. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(11x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "11/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(4x)/sin(3x) as x → 0 in radians.",
+              "4/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(8x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "8. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(12x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "6. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(5x)/sin(3x) as x → 0 in radians.",
+              "5/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(9x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "9. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(13x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "13/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(6x)/sin(3x) as x → 0 in radians.",
+              "2 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(10x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "10. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(2x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "1. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(7x)/sin(3x) as x → 0 in radians.",
+              "7/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(11x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "11. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(3x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "3/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(8x)/sin(3x) as x → 0 in radians.",
+              "8/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(12x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "12. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(4x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(9x)/sin(3x) as x → 0 in radians.",
+              "3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ],
+          [
+            [
+              "Find the limit of sin(13x)/(1x) as x → 0 in radians. Is the quotient defined at zero?",
+              "13. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(5x)/(2x) as x → 0 in radians. Is the quotient defined at zero?",
+              "5/2. Undefined at zero. · 1) Rescales to sin t/t. 2) Separates limit from value."
+            ],
+            [
+              "Find the limit of sin(10x)/sin(3x) as x → 0 in radians.",
+              "10/3 · 1) Rescales both sine terms. 2) Divides the limiting factors."
+            ]
+          ]
+        ]
+      },
+      "inverse": {
+        "title": "Inverse trig and principal values",
+        "example": "arcsin(sin 5π/6) = π/6. Both angles have height 1/2, but only π/6 is in the principal range.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "An inverse needs a single output. Use [−π/2, π/2] for arcsine, [0, π] for arccosine and (−π/2, π/2) for arctangent. Match the coordinate or slope in the allowed interval.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "smallangles"
+        ],
+        "generated": true,
+        "lesson": "Lesson 12",
+        "url": "https://books.google.com/books?id=tZsBAAAAYAAJ&pg=PA271",
+        "reading": {
+          "title": "Lesson 12",
+          "url": "readings.html#planetrig-12"
+        },
+        "requires": [
+          "smallangles"
+        ],
+        "sheets": [
+          [
+            [
+              "Find arcsin(sin π/6) in radians. State the principal range.",
+              "π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 3π/4) in radians. State the principal range.",
+              "3π/4 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 5π/3) in radians. State the principal range.",
+              "−π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin π/4) in radians. State the principal range.",
+              "π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 5π/6) in radians. State the principal range.",
+              "5π/6 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 7π/4) in radians. State the principal range.",
+              "−π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin π/3) in radians. State the principal range.",
+              "π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 7π/6) in radians. State the principal range.",
+              "5π/6 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 11π/6) in radians. State the principal range.",
+              "−π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 2π/3) in radians. State the principal range.",
+              "π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 5π/4) in radians. State the principal range.",
+              "3π/4 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan π/6) in radians. State the principal range.",
+              "π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 3π/4) in radians. State the principal range.",
+              "π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 4π/3) in radians. State the principal range.",
+              "2π/3 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan π/4) in radians. State the principal range.",
+              "π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 5π/6) in radians. State the principal range.",
+              "π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 5π/3) in radians. State the principal range.",
+              "π/3 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan π/3) in radians. State the principal range.",
+              "π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 7π/6) in radians. State the principal range.",
+              "−π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 7π/4) in radians. State the principal range.",
+              "π/4 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 2π/3) in radians. State the principal range.",
+              "−π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 5π/4) in radians. State the principal range.",
+              "−π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 11π/6) in radians. State the principal range.",
+              "π/6 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 3π/4) in radians. State the principal range.",
+              "−π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 4π/3) in radians. State the principal range.",
+              "−π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos π/6) in radians. State the principal range.",
+              "π/6 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 5π/6) in radians. State the principal range.",
+              "−π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 5π/3) in radians. State the principal range.",
+              "−π/3 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos π/4) in radians. State the principal range.",
+              "π/4 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 7π/6) in radians. State the principal range.",
+              "π/6 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 7π/4) in radians. State the principal range.",
+              "−π/4 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos π/3) in radians. State the principal range.",
+              "π/3 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 5π/4) in radians. State the principal range.",
+              "π/4 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ],
+          [
+            [
+              "Find arcsin(sin 11π/6) in radians. State the principal range.",
+              "−π/6 in [-π/2, π/2] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arccos(cos 2π/3) in radians. State the principal range.",
+              "2π/3 in [0, π] · 1) States the range. 2) Selects the correct representative."
+            ],
+            [
+              "Find arctan(tan 4π/3) in radians. State the principal range.",
+              "π/3 in (−π/2, π/2) · 1) States the range. 2) Selects the correct representative."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Plane Trigonometry",
+    "subject": "Math",
+    "id": "planetrig",
+    "level": "Precalculus",
+    "title": "Trigonometry"
+  },
+  "coordinates": {
+    "entry": "distance",
+    "guidance": {
+      "completion": "You completed coordinate geometry.",
+      "teacher": "Ask for a sketch and a point that satisfies the proposed equation.",
+      "parent": "Coordinate geometry",
+      "goal": "Translate between geometric conditions and equations.",
+      "activity": "How could you describe a circle without drawing it?",
+      "hint": "Name a center and hold the distance from it fixed."
+    },
+    "required": [
+      "distance",
+      "locus",
+      "lines",
+      "polar",
+      "ellipse",
+      "hyperbola"
+    ],
+    "version": 1,
+    "credit": "S. L. Loney (1896) · Selected topics. Lessons and practice by Primrose.",
+    "rooms": {
+      "distance": {
+        "title": "Distance and midpoint",
+        "example": "From (1, 2) to (4, 6) the displacement is (3, 4), the distance is 5 and the midpoint is (5/2, 4).",
+        "pass": [
+          "locus"
+        ],
+        "parent": "Subtract coordinates to get horizontal and vertical travel. Use the Pythagorean theorem for length. Average corresponding coordinates for the midpoint. To undo the averaging, double the midpoint and subtract the known endpoint.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Lesson 1",
+        "url": "https://books.google.com/books?id=yMW9vRHYcIcC&pg=PA8",
+        "reading": {
+          "title": "Lesson 1",
+          "url": "readings.html#coordinates-1"
+        },
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Find the distance and midpoint from (2, −2) to (5, 2).",
+              "5, (7/2, 0) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (6, −2) and has midpoint (9, 4). Find its other endpoint.",
+              "(12, 10) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (24, y) is 25. Find every possible y.",
+              "±7 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (3, −2) to (8, 10).",
+              "13, (11/2, 4) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (7, −2) and has midpoint (10, 5). Find its other endpoint.",
+              "(13, 12) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (40, y) is 41. Find every possible y.",
+              "±9 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (4, −2) to (12, 13).",
+              "17, (8, 11/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (8, −2) and has midpoint (11, 6). Find its other endpoint.",
+              "(14, 14) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (35, y) is 37. Find every possible y.",
+              "±12 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (5, −2) to (12, 22).",
+              "25, (17/2, 10) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (9, −2) and has midpoint (12, 7). Find its other endpoint.",
+              "(15, 16) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (3, y) is 5. Find every possible y.",
+              "±4 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (6, −2) to (15, 38).",
+              "41, (21/2, 18) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (10, −2) and has midpoint (13, 8). Find its other endpoint.",
+              "(16, 18) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (5, y) is 13. Find every possible y.",
+              "±12 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (7, −2) to (19, 33).",
+              "37, (13, 31/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (11, −2) and has midpoint (14, 9). Find its other endpoint.",
+              "(17, 20) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (8, y) is 17. Find every possible y.",
+              "±15 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (8, −2) to (12, 1).",
+              "5, (10, -1/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (12, −2) and has midpoint (15, 10). Find its other endpoint.",
+              "(18, 22) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (7, y) is 25. Find every possible y.",
+              "±24 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (9, −2) to (21, 3).",
+              "13, (15, 1/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (13, −2) and has midpoint (16, 11). Find its other endpoint.",
+              "(19, 24) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (9, y) is 41. Find every possible y.",
+              "±40 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (10, −2) to (25, 6).",
+              "17, (35/2, 2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (2, −2) and has midpoint (5, 0). Find its other endpoint.",
+              "(8, 2) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (12, y) is 37. Find every possible y.",
+              "±35 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (11, −2) to (35, 5).",
+              "25, (23, 3/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (3, −2) and has midpoint (6, 1). Find its other endpoint.",
+              "(9, 4) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (4, y) is 5. Find every possible y.",
+              "±3 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (12, −2) to (52, 7).",
+              "41, (32, 5/2) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (4, −2) and has midpoint (7, 2). Find its other endpoint.",
+              "(10, 6) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (12, y) is 13. Find every possible y.",
+              "±5 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ],
+          [
+            [
+              "Find the distance and midpoint from (13, −2) to (48, 10).",
+              "37, (61/2, 4) · 1) Uses coordinate differences for distance. 2) Averages each coordinate."
+            ],
+            [
+              "A segment starts at (5, −2) and has midpoint (8, 3). Find its other endpoint.",
+              "(11, 8) · 1) Doubles the midpoint. 2) Subtracts the starting coordinates."
+            ],
+            [
+              "The distance from (0, 0) to (15, y) is 17. Find every possible y.",
+              "±8 · 1) Solves the squared distance equation. 2) Keeps both signs."
+            ]
+          ]
+        ]
+      },
+      "locus": {
+        "title": "Circles as loci",
+        "example": "Distance 5 from (2, −1) means (x − 2)² + (y + 1)² = 25.",
+        "pass": [
+          "lines"
+        ],
+        "parent": "A locus is the set of all points satisfying a condition. Square the distance equation to obtain a circle. Read the center by asking which x and y make both squares zero. Test membership by substitution.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "distance"
+        ],
+        "generated": true,
+        "lesson": "Lesson 2",
+        "url": "https://books.google.com/books?id=yMW9vRHYcIcC&pg=PA24",
+        "reading": {
+          "title": "Lesson 2",
+          "url": "readings.html#coordinates-2"
+        },
+        "requires": [
+          "distance"
+        ],
+        "sheets": [
+          [
+            [
+              "Write the circle with center (2, −1) and radius 5. Give its rightmost point.",
+              "(x − 2)² + (y + 1)² = 25. (7, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 6)² + (y + 2)² = 1681, give the center and both points with x = 15.",
+              "(6, −2), (15, 38), (15, -42) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (11, 0) and (17, 8).",
+              "(x − 14)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (3, −1) and radius 13. Give its rightmost point.",
+              "(x − 3)² + (y + 1)² = 169. (16, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 7)² + (y + 2)² = 1369, give the center and both points with x = 19.",
+              "(7, −2), (19, 33), (19, -37) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (12, 0) and (18, 8).",
+              "(x − 15)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (4, −1) and radius 17. Give its rightmost point.",
+              "(x − 4)² + (y + 1)² = 289. (21, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 8)² + (y + 2)² = 25, give the center and both points with x = 12.",
+              "(8, −2), (12, 1), (12, -5) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (13, 0) and (19, 8).",
+              "(x − 16)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (5, −1) and radius 25. Give its rightmost point.",
+              "(x − 5)² + (y + 1)² = 625. (30, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 9)² + (y + 2)² = 169, give the center and both points with x = 21.",
+              "(9, −2), (21, 3), (21, -7) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (2, 0) and (8, 8).",
+              "(x − 5)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (6, −1) and radius 41. Give its rightmost point.",
+              "(x − 6)² + (y + 1)² = 1681. (47, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 10)² + (y + 2)² = 289, give the center and both points with x = 25.",
+              "(10, −2), (25, 6), (25, -10) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (3, 0) and (9, 8).",
+              "(x − 6)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (7, −1) and radius 37. Give its rightmost point.",
+              "(x − 7)² + (y + 1)² = 1369. (44, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 11)² + (y + 2)² = 625, give the center and both points with x = 35.",
+              "(11, −2), (35, 5), (35, -9) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (4, 0) and (10, 8).",
+              "(x − 7)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (8, −1) and radius 5. Give its rightmost point.",
+              "(x − 8)² + (y + 1)² = 25. (13, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 12)² + (y + 2)² = 1681, give the center and both points with x = 52.",
+              "(12, −2), (52, 7), (52, -11) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (5, 0) and (11, 8).",
+              "(x − 8)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (9, −1) and radius 13. Give its rightmost point.",
+              "(x − 9)² + (y + 1)² = 169. (22, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 13)² + (y + 2)² = 1369, give the center and both points with x = 48.",
+              "(13, −2), (48, 10), (48, -14) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (6, 0) and (12, 8).",
+              "(x − 9)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (10, −1) and radius 17. Give its rightmost point.",
+              "(x − 10)² + (y + 1)² = 289. (27, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 2)² + (y + 2)² = 25, give the center and both points with x = 5.",
+              "(2, −2), (5, 2), (5, -6) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (7, 0) and (13, 8).",
+              "(x − 10)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (11, −1) and radius 25. Give its rightmost point.",
+              "(x − 11)² + (y + 1)² = 625. (36, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 3)² + (y + 2)² = 169, give the center and both points with x = 8.",
+              "(3, −2), (8, 10), (8, -14) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (8, 0) and (14, 8).",
+              "(x − 11)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (12, −1) and radius 41. Give its rightmost point.",
+              "(x − 12)² + (y + 1)² = 1681. (53, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 4)² + (y + 2)² = 289, give the center and both points with x = 12.",
+              "(4, −2), (12, 13), (12, -17) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (9, 0) and (15, 8).",
+              "(x − 12)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ],
+          [
+            [
+              "Write the circle with center (13, −1) and radius 37. Give its rightmost point.",
+              "(x − 13)² + (y + 1)² = 1369. (50, −1) · 1) Sets up squared distance. 2) Moves one radius right."
+            ],
+            [
+              "For (x − 5)² + (y + 2)² = 625, give the center and both points with x = 12.",
+              "(5, −2), (12, 22), (12, -26) · 1) Reads the center. 2) Solves for both heights."
+            ],
+            [
+              "Write the circle with diameter endpoints (10, 0) and (16, 8).",
+              "(x − 13)² + (y − 4)² = 25 · 1) Uses the midpoint. 2) Uses half the diameter as radius."
+            ]
+          ]
+        ]
+      },
+      "lines": {
+        "title": "Secants and slopes",
+        "example": "On y = x² the points at x = 2 and 5 give slope (25 − 4)/(5 − 2) = 7.",
+        "pass": [
+          "polar"
+        ],
+        "parent": "For two distinct inputs divide the change in output by the change in input, keeping the order consistent. The line through (a, b) with slope m has equation y − b = m(x − a). Compare the slopes as the second point moves closer.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "locus"
+        ],
+        "generated": true,
+        "lesson": "Lesson 3",
+        "url": "https://books.google.com/books?id=yMW9vRHYcIcC&pg=PA31",
+        "reading": {
+          "title": "Lesson 3",
+          "url": "readings.html#coordinates-3"
+        },
+        "requires": [
+          "locus"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 2 and x = 3.",
+              "y − 4 = 5(x − 2) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 6 and x = 8.",
+              "y − 36 = 14(x − 6) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 11 to x = 12 and from x = 11 to x = 11.5.",
+              "23 and 22.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 3 and x = 4.",
+              "y − 9 = 7(x − 3) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 7 and x = 9.",
+              "y − 49 = 16(x − 7) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 12 to x = 13 and from x = 12 to x = 12.5.",
+              "25 and 24.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 4 and x = 5.",
+              "y − 16 = 9(x − 4) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 8 and x = 10.",
+              "y − 64 = 18(x − 8) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 13 to x = 14 and from x = 13 to x = 13.5.",
+              "27 and 26.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 5 and x = 6.",
+              "y − 25 = 11(x − 5) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 9 and x = 11.",
+              "y − 81 = 20(x − 9) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 2 to x = 3 and from x = 2 to x = 2.5.",
+              "5 and 4.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 6 and x = 7.",
+              "y − 36 = 13(x − 6) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 10 and x = 12.",
+              "y − 100 = 22(x − 10) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 3 to x = 4 and from x = 3 to x = 3.5.",
+              "7 and 6.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 7 and x = 8.",
+              "y − 49 = 15(x − 7) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 11 and x = 13.",
+              "y − 121 = 24(x − 11) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 4 to x = 5 and from x = 4 to x = 4.5.",
+              "9 and 8.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 8 and x = 9.",
+              "y − 64 = 17(x − 8) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 12 and x = 14.",
+              "y − 144 = 26(x − 12) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 5 to x = 6 and from x = 5 to x = 5.5.",
+              "11 and 10.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 9 and x = 10.",
+              "y − 81 = 19(x − 9) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 13 and x = 15.",
+              "y − 169 = 28(x − 13) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 6 to x = 7 and from x = 6 to x = 6.5.",
+              "13 and 12.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 10 and x = 11.",
+              "y − 100 = 21(x − 10) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 2 and x = 4.",
+              "y − 4 = 6(x − 2) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 7 to x = 8 and from x = 7 to x = 7.5.",
+              "15 and 14.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 11 and x = 12.",
+              "y − 121 = 23(x − 11) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 3 and x = 5.",
+              "y − 9 = 8(x − 3) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 8 to x = 9 and from x = 8 to x = 8.5.",
+              "17 and 16.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 12 and x = 13.",
+              "y − 144 = 25(x − 12) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 4 and x = 6.",
+              "y − 16 = 10(x − 4) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 9 to x = 10 and from x = 9 to x = 9.5.",
+              "19 and 18.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ],
+          [
+            [
+              "Find the secant line on y = x² through the points at x = 13 and x = 14.",
+              "y − 169 = 27(x − 13) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "Find the secant line on y = x² through the points at x = 5 and x = 7.",
+              "y − 25 = 12(x − 5) · 1) Computes slope. 2) Gives a line through both points."
+            ],
+            [
+              "On y = x² compare secant slopes from x = 10 to x = 11 and from x = 10 to x = 10.5.",
+              "21 and 20.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
+            ]
+          ]
+        ]
+      },
+      "polar": {
+        "title": "Polar and Cartesian coordinates",
+        "example": "At radius 4 and angle π/3, x = 4 cos(π/3) = 2 and y = 4 sin(π/3) = 2√3.",
+        "pass": [
+          "ellipse"
+        ],
+        "parent": "Multiply the unit circle point by r. For the reverse direction take the nonnegative distance from the origin and recover the angle using both signs. Adding 2π gives another description of the same point.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "lines"
+        ],
+        "generated": true,
+        "lesson": "Lesson 4",
+        "url": "https://books.google.com/books?id=yMW9vRHYcIcC&pg=PA66",
+        "reading": {
+          "title": "Lesson 4",
+          "url": "readings.html#coordinates-4"
+        },
+        "requires": [
+          "lines"
+        ],
+        "sheets": [
+          [
+            [
+              "Convert polar (r, θ) = (4, π/6) to Cartesian coordinates.",
+              "(2√3, 2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (−6√2, 6√2) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(12, 3π/4) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (22, 5π/3) to Cartesian coordinates.",
+              "(11, −11√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (6, π/4) to Cartesian coordinates.",
+              "(3√2, 3√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (−7√3, 7) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(14, 5π/6) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (24, 7π/4) to Cartesian coordinates.",
+              "(12√2, −12√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (8, π/3) to Cartesian coordinates.",
+              "(4, 4√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (−8√3, −8) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(16, 7π/6) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (26, 11π/6) to Cartesian coordinates.",
+              "(13√3, −13) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (10, 2π/3) to Cartesian coordinates.",
+              "(−5, 5√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (−9√2, −9√2) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(18, 5π/4) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (4, π/6) to Cartesian coordinates.",
+              "(2√3, 2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (12, 3π/4) to Cartesian coordinates.",
+              "(−6√2, 6√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (−10, −10√3) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(20, 4π/3) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (6, π/4) to Cartesian coordinates.",
+              "(3√2, 3√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (14, 5π/6) to Cartesian coordinates.",
+              "(−7√3, 7) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (11, −11√3) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(22, 5π/3) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (8, π/3) to Cartesian coordinates.",
+              "(4, 4√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (16, 7π/6) to Cartesian coordinates.",
+              "(−8√3, −8) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (12√2, −12√2) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(24, 7π/4) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (10, 2π/3) to Cartesian coordinates.",
+              "(−5, 5√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (18, 5π/4) to Cartesian coordinates.",
+              "(−9√2, −9√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (13√3, −13) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(26, 11π/6) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (12, 3π/4) to Cartesian coordinates.",
+              "(−6√2, 6√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (20, 4π/3) to Cartesian coordinates.",
+              "(−10, −10√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (2√3, 2) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(4, π/6) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (14, 5π/6) to Cartesian coordinates.",
+              "(−7√3, 7) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (22, 5π/3) to Cartesian coordinates.",
+              "(11, −11√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (3√2, 3√2) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(6, π/4) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (16, 7π/6) to Cartesian coordinates.",
+              "(−8√3, −8) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (24, 7π/4) to Cartesian coordinates.",
+              "(12√2, −12√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (4, 4√3) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(8, π/3) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (18, 5π/4) to Cartesian coordinates.",
+              "(−9√2, −9√2) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ],
+          [
+            [
+              "Convert polar (r, θ) = (26, 11π/6) to Cartesian coordinates.",
+              "(13√3, −13) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ],
+            [
+              "Convert (−5, 5√3) to polar form with r > 0 and 0 ≤ θ < 2π.",
+              "(10, 2π/3) · 1) Gets radius. 2) Chooses the correct quadrant."
+            ],
+            [
+              "Convert polar (r, θ) = (20, 4π/3) to Cartesian coordinates.",
+              "(−10, −10√3) · 1) Uses r cos θ. 2) Uses r sin θ."
+            ]
+          ]
+        ]
+      },
+      "ellipse": {
+        "title": "Ellipses and parametrization",
+        "example": "For x²/25 + y²/9 = 1, take x = 5 cos t and y = 3 sin t. Substitution gives cos² t + sin² t = 1.",
+        "pass": [
+          "hyperbola"
+        ],
+        "parent": "Stretch a unit circle horizontally by a and vertically by b. The intercepts give the semiaxes. A parameter describes both coordinates at once, even when one x corresponds to two y values.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "polar"
+        ],
+        "generated": true,
+        "lesson": "Lesson 5",
+        "url": "https://books.google.com/books?id=yMW9vRHYcIcC&pg=PA225",
+        "reading": {
+          "title": "Lesson 5",
+          "url": "readings.html#coordinates-5"
+        },
+        "requires": [
+          "polar"
+        ],
+        "sheets": [
+          [
+            [
+              "Parametrize x²/16 + y²/4 = 1 and find the intercepts.",
+              "(4 cos t, 2 sin t), (±4, 0), (0, ±2). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 6 cos t and y = 7 sin t. Identify the longer axis.",
+              "x²/36 + y²/49 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 22 cos t, y = 24 sin t at t = π/3.",
+              "(11, 12√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/25 + y²/9 = 1 and find the intercepts.",
+              "(5 cos t, 3 sin t), (±5, 0), (0, ±3). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 7 cos t and y = 8 sin t. Identify the longer axis.",
+              "x²/49 + y²/64 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 24 cos t, y = 26 sin t at t = π/3.",
+              "(12, 13√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/36 + y²/16 = 1 and find the intercepts.",
+              "(6 cos t, 4 sin t), (±6, 0), (0, ±4). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 8 cos t and y = 9 sin t. Identify the longer axis.",
+              "x²/64 + y²/81 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 26 cos t, y = 28 sin t at t = π/3.",
+              "(13, 14√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/49 + y²/25 = 1 and find the intercepts.",
+              "(7 cos t, 5 sin t), (±7, 0), (0, ±5). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 9 cos t and y = 10 sin t. Identify the longer axis.",
+              "x²/81 + y²/100 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 4 cos t, y = 6 sin t at t = π/3.",
+              "(2, 3√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/64 + y²/36 = 1 and find the intercepts.",
+              "(8 cos t, 6 sin t), (±8, 0), (0, ±6). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 10 cos t and y = 11 sin t. Identify the longer axis.",
+              "x²/100 + y²/121 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 6 cos t, y = 8 sin t at t = π/3.",
+              "(3, 4√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/81 + y²/49 = 1 and find the intercepts.",
+              "(9 cos t, 7 sin t), (±9, 0), (0, ±7). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 11 cos t and y = 12 sin t. Identify the longer axis.",
+              "x²/121 + y²/144 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 8 cos t, y = 10 sin t at t = π/3.",
+              "(4, 5√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/100 + y²/64 = 1 and find the intercepts.",
+              "(10 cos t, 8 sin t), (±10, 0), (0, ±8). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 12 cos t and y = 13 sin t. Identify the longer axis.",
+              "x²/144 + y²/169 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 10 cos t, y = 12 sin t at t = π/3.",
+              "(5, 6√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/121 + y²/81 = 1 and find the intercepts.",
+              "(11 cos t, 9 sin t), (±11, 0), (0, ±9). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 13 cos t and y = 14 sin t. Identify the longer axis.",
+              "x²/169 + y²/196 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 12 cos t, y = 14 sin t at t = π/3.",
+              "(6, 7√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/144 + y²/100 = 1 and find the intercepts.",
+              "(12 cos t, 10 sin t), (±12, 0), (0, ±10). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 2 cos t and y = 3 sin t. Identify the longer axis.",
+              "x²/4 + y²/9 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 14 cos t, y = 16 sin t at t = π/3.",
+              "(7, 8√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/169 + y²/121 = 1 and find the intercepts.",
+              "(13 cos t, 11 sin t), (±13, 0), (0, ±11). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 3 cos t and y = 4 sin t. Identify the longer axis.",
+              "x²/9 + y²/16 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 16 cos t, y = 18 sin t at t = π/3.",
+              "(8, 9√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/196 + y²/144 = 1 and find the intercepts.",
+              "(14 cos t, 12 sin t), (±14, 0), (0, ±12). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 4 cos t and y = 5 sin t. Identify the longer axis.",
+              "x²/16 + y²/25 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 18 cos t, y = 20 sin t at t = π/3.",
+              "(9, 10√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ],
+          [
+            [
+              "Parametrize x²/225 + y²/169 = 1 and find the intercepts.",
+              "(15 cos t, 13 sin t), (±15, 0), (0, ±13). · 1) Provides a valid parametrization. 2) Finds all four intercepts."
+            ],
+            [
+              "Eliminate t from x = 5 cos t and y = 6 sin t. Identify the longer axis.",
+              "x²/25 + y²/36 = 1. Vertical. · 1) Adds the normalized squares. 2) Compares semiaxes."
+            ],
+            [
+              "Find the point on x = 20 cos t, y = 22 sin t at t = π/3.",
+              "(10, 11√3) · 1) Evaluates cosine and sine. 2) Scales the coordinates separately."
+            ]
+          ]
+        ]
+      },
+      "hyperbola": {
+        "title": "Hyperbolas and asymptotes",
+        "example": "For x²/16 − y²/9 = 1, setting the left side to zero gives asymptotes y = ±3x/4.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "In x²/a² − y²/b² = 1 the branches open horizontally. Setting y to zero gives vertices (±a, 0). Far away the squared terms nearly balance, giving the two limiting slopes ±b/a.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "ellipse"
+        ],
+        "generated": true,
+        "lesson": "Lesson 6",
+        "url": "https://books.google.com/books?id=yMW9vRHYcIcC&pg=PA271",
+        "reading": {
+          "title": "Lesson 6",
+          "url": "readings.html#coordinates-6"
+        },
+        "requires": [
+          "ellipse"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the vertices and asymptotes of x²/4 − y²/9 = 1.",
+              "(±2, 0), y = ±(3/2)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±6, 0) and asymptotes y = ±2x.",
+              "x²/36 − y²/144 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/121 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±11) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/9 − y²/16 = 1.",
+              "(±3, 0), y = ±(4/3)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±7, 0) and asymptotes y = ±2x.",
+              "x²/49 − y²/196 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/144 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±12) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/16 − y²/25 = 1.",
+              "(±4, 0), y = ±(5/4)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±8, 0) and asymptotes y = ±2x.",
+              "x²/64 − y²/256 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/169 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±13) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/25 − y²/36 = 1.",
+              "(±5, 0), y = ±(6/5)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±9, 0) and asymptotes y = ±2x.",
+              "x²/81 − y²/324 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/4 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±2) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/36 − y²/49 = 1.",
+              "(±6, 0), y = ±(7/6)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±10, 0) and asymptotes y = ±2x.",
+              "x²/100 − y²/400 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/9 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±3) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/49 − y²/64 = 1.",
+              "(±7, 0), y = ±(8/7)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±11, 0) and asymptotes y = ±2x.",
+              "x²/121 − y²/484 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/16 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±4) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/64 − y²/81 = 1.",
+              "(±8, 0), y = ±(9/8)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±12, 0) and asymptotes y = ±2x.",
+              "x²/144 − y²/576 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/25 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±5) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/81 − y²/100 = 1.",
+              "(±9, 0), y = ±(10/9)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±13, 0) and asymptotes y = ±2x.",
+              "x²/169 − y²/676 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/36 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±6) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/100 − y²/121 = 1.",
+              "(±10, 0), y = ±(11/10)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±2, 0) and asymptotes y = ±2x.",
+              "x²/4 − y²/16 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/49 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±7) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/121 − y²/144 = 1.",
+              "(±11, 0), y = ±(12/11)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±3, 0) and asymptotes y = ±2x.",
+              "x²/9 − y²/36 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/64 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±8) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/144 − y²/169 = 1.",
+              "(±12, 0), y = ±(13/12)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±4, 0) and asymptotes y = ±2x.",
+              "x²/16 − y²/64 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/81 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±9) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ],
+          [
+            [
+              "Find the vertices and asymptotes of x²/169 − y²/196 = 1.",
+              "(±13, 0), y = ±(14/13)x · 1) Finds vertices. 2) Gets both limiting slopes."
+            ],
+            [
+              "Find a horizontal hyperbola centered at the origin with vertices (±5, 0) and asymptotes y = ±2x.",
+              "x²/25 − y²/100 = 1 · 1) Finds a from vertices. 2) Uses slope to find b."
+            ],
+            [
+              "Which axis do the branches of y²/100 − x²/9 = 1 open along? Find both vertices.",
+              "Vertical. (0, ±10) · 1) Identifies the positive term. 2) Solves at x = 0."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "The Elements of Coordinate Geometry",
+    "subject": "Math",
+    "id": "coordinates",
+    "level": "Precalculus",
+    "title": "Coordinate geometry"
+  },
+  "algebratools": {
+    "entry": "functions",
+    "guidance": {
+      "completion": "You completed algebra for calculus.",
+      "teacher": "Check the original domain separately from the limit.",
+      "parent": "Algebra for calculus",
+      "goal": "Simplify expressions while preserving restrictions.",
+      "activity": "Why can a graph have a hole even when nearby values look ordinary?",
+      "hint": "Try cancelling a shared factor and note where it was zero."
+    },
+    "required": [
+      "functions",
+      "binomial",
+      "logs",
+      "series",
+      "holes",
+      "quotient"
+    ],
+    "version": 1,
+    "credit": "H. S. Hall and S. R. Knight (1894) · Selected topics. Lessons and practice by Primrose.",
+    "rooms": {
+      "functions": {
+        "title": "Domains and inverse functions",
+        "example": "For f(x) = (x − 2)² on x ≥ 2, solve y = (x − 2)² to get f⁻¹(y) = 2 + √y.",
+        "pass": [
+          "binomial"
+        ],
+        "parent": "A quadratic turns at its vertex. Restrict it to one side so each output has only one input. Reverse the operations in reverse order and check by composing. The range of the original is the domain of its inverse.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Lesson 1",
+        "url": "https://books.google.com/books?id=oB4PAAAAIAAJ&pg=PA90",
+        "reading": {
+          "title": "Lesson 1",
+          "url": "readings.html#algebratools-1"
+        },
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Find the inverse of f(x) = (x − 2)² + 0 for x ≥ 2. Give its domain.",
+              "2 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 6)² + 1 for x ≤ 6. Give its domain.",
+              "6 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 11)² + 2 for x ≥ 11. Give its domain.",
+              "11 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 3)² + 0 for x ≥ 3. Give its domain.",
+              "3 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 7)² + 1 for x ≤ 7. Give its domain.",
+              "7 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 12)² + 2 for x ≥ 12. Give its domain.",
+              "12 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 4)² + 0 for x ≥ 4. Give its domain.",
+              "4 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 8)² + 1 for x ≤ 8. Give its domain.",
+              "8 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 13)² + 2 for x ≥ 13. Give its domain.",
+              "13 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 5)² + 0 for x ≥ 5. Give its domain.",
+              "5 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 9)² + 1 for x ≤ 9. Give its domain.",
+              "9 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 2)² + 2 for x ≥ 2. Give its domain.",
+              "2 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 6)² + 0 for x ≥ 6. Give its domain.",
+              "6 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 10)² + 1 for x ≤ 10. Give its domain.",
+              "10 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 3)² + 2 for x ≥ 3. Give its domain.",
+              "3 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 7)² + 0 for x ≥ 7. Give its domain.",
+              "7 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 11)² + 1 for x ≤ 11. Give its domain.",
+              "11 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 4)² + 2 for x ≥ 4. Give its domain.",
+              "4 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 8)² + 0 for x ≥ 8. Give its domain.",
+              "8 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 12)² + 1 for x ≤ 12. Give its domain.",
+              "12 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 5)² + 2 for x ≥ 5. Give its domain.",
+              "5 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 9)² + 0 for x ≥ 9. Give its domain.",
+              "9 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 13)² + 1 for x ≤ 13. Give its domain.",
+              "13 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 6)² + 2 for x ≥ 6. Give its domain.",
+              "6 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 10)² + 0 for x ≥ 10. Give its domain.",
+              "10 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 2)² + 1 for x ≤ 2. Give its domain.",
+              "2 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 7)² + 2 for x ≥ 7. Give its domain.",
+              "7 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 11)² + 0 for x ≥ 11. Give its domain.",
+              "11 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 3)² + 1 for x ≤ 3. Give its domain.",
+              "3 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 8)² + 2 for x ≥ 8. Give its domain.",
+              "8 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 12)² + 0 for x ≥ 12. Give its domain.",
+              "12 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 4)² + 1 for x ≤ 4. Give its domain.",
+              "4 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 9)² + 2 for x ≥ 9. Give its domain.",
+              "9 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ],
+          [
+            [
+              "Find the inverse of f(x) = (x − 13)² + 0 for x ≥ 13. Give its domain.",
+              "13 + √(x − 0), x ≥ 0 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 5)² + 1 for x ≤ 5. Give its domain.",
+              "5 − √(x − 1), x ≥ 1 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ],
+            [
+              "Find the inverse of f(x) = (x − 10)² + 2 for x ≥ 10. Give its domain.",
+              "10 + √(x − 2), x ≥ 2 · 1) Chooses correct square-root branch. 2) States inverse domain."
+            ]
+          ]
+        ]
+      },
+      "binomial": {
+        "title": "Binomial coefficients",
+        "example": "In (x + 2)⁴ the x² term is 6 × 2² × x² = 24x².",
+        "pass": [
+          "logs"
+        ],
+        "parent": "To form x raised to n − k choose k factors that contribute the constant instead of x. Multiply the number of choices by the constant raised to k. For k = 2 the count is n(n − 1)/2.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "functions"
+        ],
+        "generated": true,
+        "lesson": "Lesson 2",
+        "url": "https://books.google.com/books?id=oB4PAAAAIAAJ&pg=PA136",
+        "reading": {
+          "title": "Lesson 2",
+          "url": "readings.html#algebratools-2"
+        },
+        "requires": [
+          "functions"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the coefficient of x^(4) in (x + 2)^(5).",
+              "10 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(7) in (x + 3)^(9).",
+              "324 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(11) in (x + 4)^(14).",
+              "23296 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(5) in (x + 2)^(6).",
+              "12 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(8) in (x + 3)^(10).",
+              "405 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(12) in (x + 4)^(15).",
+              "29120 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(6) in (x + 2)^(7).",
+              "14 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(9) in (x + 3)^(11).",
+              "495 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(13) in (x + 4)^(16).",
+              "35840 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(7) in (x + 2)^(8).",
+              "16 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(10) in (x + 3)^(12).",
+              "594 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(2) in (x + 4)^(5).",
+              "640 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(8) in (x + 2)^(9).",
+              "18 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(11) in (x + 3)^(13).",
+              "702 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(3) in (x + 4)^(6).",
+              "1280 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(9) in (x + 2)^(10).",
+              "20 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(12) in (x + 3)^(14).",
+              "819 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(4) in (x + 4)^(7).",
+              "2240 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(10) in (x + 2)^(11).",
+              "22 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(13) in (x + 3)^(15).",
+              "945 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(5) in (x + 4)^(8).",
+              "3584 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(11) in (x + 2)^(12).",
+              "24 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(14) in (x + 3)^(16).",
+              "1080 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(6) in (x + 4)^(9).",
+              "5376 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(12) in (x + 2)^(13).",
+              "26 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(3) in (x + 3)^(5).",
+              "90 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(7) in (x + 4)^(10).",
+              "7680 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(13) in (x + 2)^(14).",
+              "28 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(4) in (x + 3)^(6).",
+              "135 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(8) in (x + 4)^(11).",
+              "10560 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(14) in (x + 2)^(15).",
+              "30 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(5) in (x + 3)^(7).",
+              "189 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(9) in (x + 4)^(12).",
+              "14080 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ],
+          [
+            [
+              "Find the coefficient of x^(15) in (x + 2)^(16).",
+              "32 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(6) in (x + 3)^(8).",
+              "252 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ],
+            [
+              "Find the coefficient of x^(10) in (x + 4)^(13).",
+              "18304 · 1) Chooses the correct binomial coefficient. 2) Includes the constant power."
+            ]
+          ]
+        ]
+      },
+      "logs": {
+        "title": "Exponentials and logarithms",
+        "example": "If 2^(x + 1) = 16, taking log base 2 gives x + 1 = 4. Thus x = 3.",
+        "pass": [
+          "series"
+        ],
+        "parent": "The logarithm recovers an exponent. For a positive base other than 1, log base b of a product is a sum. Keep each original argument positive and test your answer in the original equation.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "binomial"
+        ],
+        "generated": true,
+        "lesson": "Lesson 3",
+        "url": "https://books.google.com/books?id=oB4PAAAAIAAJ&pg=PA183",
+        "reading": {
+          "title": "Lesson 3",
+          "url": "readings.html#algebratools-3"
+        },
+        "requires": [
+          "binomial"
+        ],
+        "sheets": [
+          [
+            [
+              "Solve log base 2 of (x − 2) = 2. Check the domain.",
+              "x = 6, x > 2 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 6 by addition. When is the sum defined?",
+              "log base 2 of (6x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 11) = 32. Check by substitution.",
+              "x = -6. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 3) = 2. Check the domain.",
+              "x = 7, x > 3 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 7 by addition. When is the sum defined?",
+              "log base 2 of (7x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 12) = 32. Check by substitution.",
+              "x = -7. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 4) = 2. Check the domain.",
+              "x = 8, x > 4 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 8 by addition. When is the sum defined?",
+              "log base 2 of (8x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 13) = 32. Check by substitution.",
+              "x = -8. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 5) = 2. Check the domain.",
+              "x = 9, x > 5 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 9 by addition. When is the sum defined?",
+              "log base 2 of (9x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 2) = 32. Check by substitution.",
+              "x = 3. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 6) = 2. Check the domain.",
+              "x = 10, x > 6 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 10 by addition. When is the sum defined?",
+              "log base 2 of (10x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 3) = 32. Check by substitution.",
+              "x = 2. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 7) = 2. Check the domain.",
+              "x = 11, x > 7 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 11 by addition. When is the sum defined?",
+              "log base 2 of (11x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 4) = 32. Check by substitution.",
+              "x = 1. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 8) = 2. Check the domain.",
+              "x = 12, x > 8 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 12 by addition. When is the sum defined?",
+              "log base 2 of (12x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 5) = 32. Check by substitution.",
+              "x = 0. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 9) = 2. Check the domain.",
+              "x = 13, x > 9 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 13 by addition. When is the sum defined?",
+              "log base 2 of (13x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 6) = 32. Check by substitution.",
+              "x = -1. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 10) = 2. Check the domain.",
+              "x = 14, x > 10 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 2 by addition. When is the sum defined?",
+              "log base 2 of (2x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 7) = 32. Check by substitution.",
+              "x = -2. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 11) = 2. Check the domain.",
+              "x = 15, x > 11 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 3 by addition. When is the sum defined?",
+              "log base 2 of (3x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 8) = 32. Check by substitution.",
+              "x = -3. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 12) = 2. Check the domain.",
+              "x = 16, x > 12 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 4 by addition. When is the sum defined?",
+              "log base 2 of (4x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 9) = 32. Check by substitution.",
+              "x = -4. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ],
+          [
+            [
+              "Solve log base 2 of (x − 13) = 2. Check the domain.",
+              "x = 17, x > 13 · 1) Inverts the logarithm. 2) Checks positive argument."
+            ],
+            [
+              "Combine log base 2 of x and log base 2 of 5 by addition. When is the sum defined?",
+              "log base 2 of (5x), x > 0 · 1) Uses the product rule. 2) Requires positive input."
+            ],
+            [
+              "Solve 2^(x + 10) = 32. Check by substitution.",
+              "x = -5. The exponent becomes 5. · 1) Equates exponents. 2) Verifies the original equation."
+            ]
+          ]
+        ]
+      },
+      "series": {
+        "title": "Geometric sums and convergence",
+        "example": "For 6 + 3 + 3/2 + …, subtract half the sum from itself. The tail cancels, giving S = 12.",
+        "pass": [
+          "holes"
+        ],
+        "parent": "For first term a and ratio r, multiply the first n terms by r and subtract. The sum is a(1 − rⁿ)/(1 − r) for r ≠ 1. For nonzero a, only when the absolute value of r is less than 1 does the infinite sum converge to a/(1 − r).",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "logs"
+        ],
+        "generated": true,
+        "lesson": "Lesson 4",
+        "url": "https://books.google.com/books?id=oB4PAAAAIAAJ&pg=PA220",
+        "reading": {
+          "title": "Lesson 4",
+          "url": "readings.html#algebratools-4"
+        },
+        "requires": [
+          "logs"
+        ],
+        "sheets": [
+          [
+            [
+              "A geometric series starts at 2 with ratio 1/2. Does it converge? If so, find its sum.",
+              "4 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 6 with ratio -1/3. Does it converge? If so, find its sum.",
+              "9/2 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 11 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 3 with ratio 1/2. Does it converge? If so, find its sum.",
+              "6 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 7 with ratio -1/3. Does it converge? If so, find its sum.",
+              "21/4 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 12 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 4 with ratio 1/2. Does it converge? If so, find its sum.",
+              "8 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 8 with ratio -1/3. Does it converge? If so, find its sum.",
+              "6 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 13 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 5 with ratio 1/2. Does it converge? If so, find its sum.",
+              "10 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 9 with ratio -1/3. Does it converge? If so, find its sum.",
+              "27/4 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 2 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 6 with ratio 1/2. Does it converge? If so, find its sum.",
+              "12 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 10 with ratio -1/3. Does it converge? If so, find its sum.",
+              "15/2 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 3 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 7 with ratio 1/2. Does it converge? If so, find its sum.",
+              "14 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 11 with ratio -1/3. Does it converge? If so, find its sum.",
+              "33/4 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 4 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 8 with ratio 1/2. Does it converge? If so, find its sum.",
+              "16 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 12 with ratio -1/3. Does it converge? If so, find its sum.",
+              "9 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 5 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 9 with ratio 1/2. Does it converge? If so, find its sum.",
+              "18 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 13 with ratio -1/3. Does it converge? If so, find its sum.",
+              "39/4 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 6 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 10 with ratio 1/2. Does it converge? If so, find its sum.",
+              "20 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 2 with ratio -1/3. Does it converge? If so, find its sum.",
+              "3/2 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 7 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 11 with ratio 1/2. Does it converge? If so, find its sum.",
+              "22 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 3 with ratio -1/3. Does it converge? If so, find its sum.",
+              "9/4 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 8 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 12 with ratio 1/2. Does it converge? If so, find its sum.",
+              "24 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 4 with ratio -1/3. Does it converge? If so, find its sum.",
+              "3 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 9 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ],
+          [
+            [
+              "A geometric series starts at 13 with ratio 1/2. Does it converge? If so, find its sum.",
+              "26 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 5 with ratio -1/3. Does it converge? If so, find its sum.",
+              "15/4 · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ],
+            [
+              "A geometric series starts at 10 with ratio 3/2. Does it converge? If so, find its sum.",
+              "Diverges. · 1) Tests absolute ratio against 1. 2) Gives the sum or explains divergence."
+            ]
+          ]
+        ]
+      },
+      "holes": {
+        "title": "Limits at a missing point",
+        "example": "For x ≠ 3, (x² − 9)/(x − 3) = x + 3. The limit is 6 even though the original has no value at 3.",
+        "pass": [
+          "quotient"
+        ],
+        "parent": "Factor the numerator before substituting. Cancel only for nearby inputs where the denominator is nonzero. Evaluate the simpler expression at the missing point to find the limiting value.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "series"
+        ],
+        "generated": true,
+        "lesson": "Lesson 5",
+        "url": "https://books.google.com/books?id=oB4PAAAAIAAJ&pg=PA226",
+        "reading": {
+          "title": "Lesson 5",
+          "url": "readings.html#algebratools-5"
+        },
+        "requires": [
+          "series"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the limit of (x² − 4)/(x − 2) as x → 2. What point is missing?",
+              "4. Hole at (2, 4). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 6) have a removable hole at x = 6? Explain.",
+              "k = 36. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 11 make 1/(x − 11) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 9)/(x − 3) as x → 3. What point is missing?",
+              "6. Hole at (3, 6). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 7) have a removable hole at x = 7? Explain.",
+              "k = 49. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 12 make 1/(x − 12) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 16)/(x − 4) as x → 4. What point is missing?",
+              "8. Hole at (4, 8). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 8) have a removable hole at x = 8? Explain.",
+              "k = 64. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 13 make 1/(x − 13) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 25)/(x − 5) as x → 5. What point is missing?",
+              "10. Hole at (5, 10). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 9) have a removable hole at x = 9? Explain.",
+              "k = 81. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 2 make 1/(x − 2) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 36)/(x − 6) as x → 6. What point is missing?",
+              "12. Hole at (6, 12). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 10) have a removable hole at x = 10? Explain.",
+              "k = 100. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 3 make 1/(x − 3) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 49)/(x − 7) as x → 7. What point is missing?",
+              "14. Hole at (7, 14). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 11) have a removable hole at x = 11? Explain.",
+              "k = 121. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 4 make 1/(x − 4) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 64)/(x − 8) as x → 8. What point is missing?",
+              "16. Hole at (8, 16). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 12) have a removable hole at x = 12? Explain.",
+              "k = 144. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 5 make 1/(x − 5) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 81)/(x − 9) as x → 9. What point is missing?",
+              "18. Hole at (9, 18). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 13) have a removable hole at x = 13? Explain.",
+              "k = 169. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 6 make 1/(x − 6) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 100)/(x − 10) as x → 10. What point is missing?",
+              "20. Hole at (10, 20). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 2) have a removable hole at x = 2? Explain.",
+              "k = 4. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 7 make 1/(x − 7) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 121)/(x − 11) as x → 11. What point is missing?",
+              "22. Hole at (11, 22). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 3) have a removable hole at x = 3? Explain.",
+              "k = 9. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 8 make 1/(x − 8) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 144)/(x − 12) as x → 12. What point is missing?",
+              "24. Hole at (12, 24). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 4) have a removable hole at x = 4? Explain.",
+              "k = 16. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 9 make 1/(x − 9) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ],
+          [
+            [
+              "Find the limit of (x² − 169)/(x − 13) as x → 13. What point is missing?",
+              "26. Hole at (13, 26). · 1) Factors and cancels away from the hole. 2) Gives limit and point."
+            ],
+            [
+              "Which value of k makes (x² − k)/(x − 5) have a removable hole at x = 5? Explain.",
+              "k = 25. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation."
+            ],
+            [
+              "Can assigning a value at x = 10 make 1/(x − 10) continuous there? Explain.",
+              "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
+            ]
+          ]
+        ]
+      },
+      "quotient": {
+        "title": "From secant to tangent",
+        "example": "For f(x) = x², [f(3 + h) − f(3)]/h = (6h + h²)/h = 6 + h for h ≠ 0. The limiting slope is 6.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "A difference quotient is a secant slope. Expand before cancelling, keep h nonzero during simplification, then let h approach zero. Compare this calculation with Thompson’s treatment of very small increments.",
+        "surface": "blank",
+        "direction": "Show your reasoning. Give exact answers.",
+        "rubric": "{answer}",
+        "prerequisites": [
+          "holes"
+        ],
+        "generated": true,
+        "lesson": "Lesson 6",
+        "url": "https://books.google.com/books?id=oB4PAAAAIAAJ&pg=PA226",
+        "reading": {
+          "title": "Lesson 6",
+          "url": "readings.html#algebratools-6"
+        },
+        "requires": [
+          "holes"
+        ],
+        "sheets": [
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(2 + h) − f(2)]/h. Find the limiting slope as h → 0.",
+              "5 + h for h ≠ 0. Slope 5. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(6 + h) − f(6)]/h. Find the limiting slope as h → 0.",
+              "14 + h for h ≠ 0. Slope 14. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(11 + h) − f(11)]/h. Find the limiting slope as h → 0.",
+              "25 + h for h ≠ 0. Slope 25. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(3 + h) − f(3)]/h. Find the limiting slope as h → 0.",
+              "7 + h for h ≠ 0. Slope 7. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(7 + h) − f(7)]/h. Find the limiting slope as h → 0.",
+              "16 + h for h ≠ 0. Slope 16. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(12 + h) − f(12)]/h. Find the limiting slope as h → 0.",
+              "27 + h for h ≠ 0. Slope 27. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(4 + h) − f(4)]/h. Find the limiting slope as h → 0.",
+              "9 + h for h ≠ 0. Slope 9. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(8 + h) − f(8)]/h. Find the limiting slope as h → 0.",
+              "18 + h for h ≠ 0. Slope 18. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(13 + h) − f(13)]/h. Find the limiting slope as h → 0.",
+              "29 + h for h ≠ 0. Slope 29. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(5 + h) − f(5)]/h. Find the limiting slope as h → 0.",
+              "11 + h for h ≠ 0. Slope 11. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(9 + h) − f(9)]/h. Find the limiting slope as h → 0.",
+              "20 + h for h ≠ 0. Slope 20. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(2 + h) − f(2)]/h. Find the limiting slope as h → 0.",
+              "7 + h for h ≠ 0. Slope 7. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(6 + h) − f(6)]/h. Find the limiting slope as h → 0.",
+              "13 + h for h ≠ 0. Slope 13. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(10 + h) − f(10)]/h. Find the limiting slope as h → 0.",
+              "22 + h for h ≠ 0. Slope 22. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(3 + h) − f(3)]/h. Find the limiting slope as h → 0.",
+              "9 + h for h ≠ 0. Slope 9. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(7 + h) − f(7)]/h. Find the limiting slope as h → 0.",
+              "15 + h for h ≠ 0. Slope 15. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(11 + h) − f(11)]/h. Find the limiting slope as h → 0.",
+              "24 + h for h ≠ 0. Slope 24. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(4 + h) − f(4)]/h. Find the limiting slope as h → 0.",
+              "11 + h for h ≠ 0. Slope 11. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(8 + h) − f(8)]/h. Find the limiting slope as h → 0.",
+              "17 + h for h ≠ 0. Slope 17. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(12 + h) − f(12)]/h. Find the limiting slope as h → 0.",
+              "26 + h for h ≠ 0. Slope 26. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(5 + h) − f(5)]/h. Find the limiting slope as h → 0.",
+              "13 + h for h ≠ 0. Slope 13. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(9 + h) − f(9)]/h. Find the limiting slope as h → 0.",
+              "19 + h for h ≠ 0. Slope 19. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(13 + h) − f(13)]/h. Find the limiting slope as h → 0.",
+              "28 + h for h ≠ 0. Slope 28. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(6 + h) − f(6)]/h. Find the limiting slope as h → 0.",
+              "15 + h for h ≠ 0. Slope 15. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(10 + h) − f(10)]/h. Find the limiting slope as h → 0.",
+              "21 + h for h ≠ 0. Slope 21. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(2 + h) − f(2)]/h. Find the limiting slope as h → 0.",
+              "6 + h for h ≠ 0. Slope 6. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(7 + h) − f(7)]/h. Find the limiting slope as h → 0.",
+              "17 + h for h ≠ 0. Slope 17. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(11 + h) − f(11)]/h. Find the limiting slope as h → 0.",
+              "23 + h for h ≠ 0. Slope 23. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(3 + h) − f(3)]/h. Find the limiting slope as h → 0.",
+              "8 + h for h ≠ 0. Slope 8. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(8 + h) − f(8)]/h. Find the limiting slope as h → 0.",
+              "19 + h for h ≠ 0. Slope 19. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(12 + h) − f(12)]/h. Find the limiting slope as h → 0.",
+              "25 + h for h ≠ 0. Slope 25. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(4 + h) − f(4)]/h. Find the limiting slope as h → 0.",
+              "10 + h for h ≠ 0. Slope 10. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(9 + h) − f(9)]/h. Find the limiting slope as h → 0.",
+              "21 + h for h ≠ 0. Slope 21. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ],
+          [
+            [
+              "For f(x) = x² + 1x simplify [f(13 + h) − f(13)]/h. Find the limiting slope as h → 0.",
+              "27 + h for h ≠ 0. Slope 27. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 2x simplify [f(5 + h) − f(5)]/h. Find the limiting slope as h → 0.",
+              "12 + h for h ≠ 0. Slope 12. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ],
+            [
+              "For f(x) = x² + 3x simplify [f(10 + h) − f(10)]/h. Find the limiting slope as h → 0.",
+              "23 + h for h ≠ 0. Slope 23. · 1) Expands and cancels h correctly. 2) Takes the limit."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Higher Algebra",
+    "subject": "Math",
+    "id": "algebratools",
+    "level": "Precalculus",
+    "title": "Algebra for calculus"
+  },
   "calculus": {
     "entry": "symbols",
     "guidance": {

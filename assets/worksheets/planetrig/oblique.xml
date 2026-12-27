@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="oblique">
+  <w:title>Triangles without a right angle</w:title>
+  <w:example>For sides 3 and 5 enclosing 60°, the opposite side squared is 9 + 25 − 30 cos 60° = 19.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Given two sides and their included angle C, use c² = a² + b² − 2ab cos C. Given two angles and one opposite side, use equal ratios a/sin A = b/sin B. Match each angle to its opposite side.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 9" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA175" guide="planetrig-9" />
+  <w:gate competency="planetrig" level="oblique" after="equations" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2√3 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 2 and 4 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="6√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 6. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="√433 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 11 and 13 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="√19 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 3 and 5 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="7√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 7. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="2√127 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 12 and 14 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="2√7 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 4 and 6 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="8√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 8. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="√589 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 13 and 15 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="√39 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 5 and 7 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="9√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 9. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="2√7 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 2 and 4 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="2√13 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 6 and 8 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="10√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 10. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="7 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 3 and 5 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="√67 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 7 and 9 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="11√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 11. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="2√19 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 4 and 6 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="2√21 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 8 and 10 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="12√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 12. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="√109 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 5 and 7 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="√103 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 9 and 11 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="13√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 13. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="2√37 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 6 and 8 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="2√31 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 10 and 12 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="2√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 2. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="√193 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 7 and 9 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="7√3 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 11 and 13 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="3√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 3. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="2√61 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 8 and 10 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="2√43 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 12 and 14 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="4√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 4. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="√301 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 9 and 11 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="√199 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 13 and 15 enclose 60°. Find the third side.</w:item>
+      <w:item id="2" answer="5√2 and 105° · 1) Matches opposite sides in the sine rule. 2) Computes the remaining angle.">A = 30°, B = 45° and a = 5. Find the opposite side b and angle C.</w:item>
+      <w:item id="3" answer="2√91 · 1) Uses the cosine rule and included angle. 2) Takes the positive square root.">Sides 10 and 12 enclose 120°. Find the third side.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="holes">
+  <w:title>Limits at a missing point</w:title>
+  <w:example>For x ≠ 3, (x² − 9)/(x − 3) = x + 3. The limit is 6 even though the original has no value at 3.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Factor the numerator before substituting. Cancel only for nearby inputs where the denominator is nonzero. Evaluate the simpler expression at the missing point to find the limiting value.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 5" url="https://books.google.com/books?id=oB4PAAAAIAAJ&amp;pg=PA226" guide="algebratools-5" />
+  <w:gate competency="algebratools" level="holes" after="series" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="4. Hole at (2, 4). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 4)/(x − 2) as x → 2. What point is missing?</w:item>
+      <w:item id="2" answer="k = 36. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 6) have a removable hole at x = 6? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 11 make 1/(x − 11) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="6. Hole at (3, 6). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 9)/(x − 3) as x → 3. What point is missing?</w:item>
+      <w:item id="2" answer="k = 49. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 7) have a removable hole at x = 7? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 12 make 1/(x − 12) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="8. Hole at (4, 8). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 16)/(x − 4) as x → 4. What point is missing?</w:item>
+      <w:item id="2" answer="k = 64. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 8) have a removable hole at x = 8? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 13 make 1/(x − 13) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="10. Hole at (5, 10). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 25)/(x − 5) as x → 5. What point is missing?</w:item>
+      <w:item id="2" answer="k = 81. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 9) have a removable hole at x = 9? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 2 make 1/(x − 2) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="12. Hole at (6, 12). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 36)/(x − 6) as x → 6. What point is missing?</w:item>
+      <w:item id="2" answer="k = 100. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 10) have a removable hole at x = 10? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 3 make 1/(x − 3) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="14. Hole at (7, 14). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 49)/(x − 7) as x → 7. What point is missing?</w:item>
+      <w:item id="2" answer="k = 121. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 11) have a removable hole at x = 11? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 4 make 1/(x − 4) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="16. Hole at (8, 16). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 64)/(x − 8) as x → 8. What point is missing?</w:item>
+      <w:item id="2" answer="k = 144. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 12) have a removable hole at x = 12? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 5 make 1/(x − 5) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="18. Hole at (9, 18). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 81)/(x − 9) as x → 9. What point is missing?</w:item>
+      <w:item id="2" answer="k = 169. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 13) have a removable hole at x = 13? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 6 make 1/(x − 6) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="20. Hole at (10, 20). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 100)/(x − 10) as x → 10. What point is missing?</w:item>
+      <w:item id="2" answer="k = 4. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 2) have a removable hole at x = 2? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 7 make 1/(x − 7) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="22. Hole at (11, 22). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 121)/(x − 11) as x → 11. What point is missing?</w:item>
+      <w:item id="2" answer="k = 9. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 3) have a removable hole at x = 3? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 8 make 1/(x − 8) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="24. Hole at (12, 24). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 144)/(x − 12) as x → 12. What point is missing?</w:item>
+      <w:item id="2" answer="k = 16. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 4) have a removable hole at x = 4? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 9 make 1/(x − 9) continuous there? Explain.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="26. Hole at (13, 26). · 1) Factors and cancels away from the hole. 2) Gives limit and point.">Find the limit of (x² − 169)/(x − 13) as x → 13. What point is missing?</w:item>
+      <w:item id="2" answer="k = 25. Numerator must vanish and contain the same linear factor. · 1) Substitutes the missing input. 2) Explains cancellation.">Which value of k makes (x² − k)/(x − 5) have a removable hole at x = 5? Explain.</w:item>
+      <w:item id="3" answer="No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists.">Can assigning a value at x = 10 make 1/(x − 10) continuous there? Explain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

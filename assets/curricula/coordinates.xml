@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="coordinates" version="1" kind="equations" title="Coordinate geometry" level="Precalculus" textbook="The Elements of Coordinate Geometry" subject="Math">
+  <s:credit>S. L. Loney (1896) · Selected topics. Lessons and practice by Primrose.</s:credit>
+  <c:guidance>
+    <c:completion>You completed coordinate geometry.</c:completion>
+    <c:teacher>Ask for a sketch and a point that satisfies the proposed equation.</c:teacher>
+    <c:parent>Coordinate geometry</c:parent>
+    <c:goal>Translate between geometric conditions and equations.</c:goal>
+    <c:activity>How could you describe a circle without drawing it?</c:activity>
+    <c:hint>Name a center and hold the distance from it fixed.</c:hint>
+  </c:guidance>
+  <c:mastery required="distance locus lines polar ellipse hyperbola" />
+</c:curriculum>

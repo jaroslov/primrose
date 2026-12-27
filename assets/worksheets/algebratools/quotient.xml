@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="quotient">
+  <w:title>From secant to tangent</w:title>
+  <w:example>For f(x) = x², [f(3 + h) − f(3)]/h = (6h + h²)/h = 6 + h for h ≠ 0. The limiting slope is 6.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>A difference quotient is a secant slope. Expand before cancelling, keep h nonzero during simplification, then let h approach zero. Compare this calculation with Thompson’s treatment of very small increments.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 6" url="https://books.google.com/books?id=oB4PAAAAIAAJ&amp;pg=PA226" guide="algebratools-6" />
+  <w:gate competency="algebratools" level="quotient" after="holes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="5 + h for h ≠ 0. Slope 5. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(2 + h) − f(2)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="14 + h for h ≠ 0. Slope 14. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(6 + h) − f(6)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="25 + h for h ≠ 0. Slope 25. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(11 + h) − f(11)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="7 + h for h ≠ 0. Slope 7. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(3 + h) − f(3)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="16 + h for h ≠ 0. Slope 16. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(7 + h) − f(7)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="27 + h for h ≠ 0. Slope 27. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(12 + h) − f(12)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="9 + h for h ≠ 0. Slope 9. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(4 + h) − f(4)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="18 + h for h ≠ 0. Slope 18. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(8 + h) − f(8)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="29 + h for h ≠ 0. Slope 29. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(13 + h) − f(13)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="11 + h for h ≠ 0. Slope 11. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(5 + h) − f(5)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="20 + h for h ≠ 0. Slope 20. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(9 + h) − f(9)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="7 + h for h ≠ 0. Slope 7. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(2 + h) − f(2)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="13 + h for h ≠ 0. Slope 13. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(6 + h) − f(6)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="22 + h for h ≠ 0. Slope 22. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(10 + h) − f(10)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="9 + h for h ≠ 0. Slope 9. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(3 + h) − f(3)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="15 + h for h ≠ 0. Slope 15. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(7 + h) − f(7)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="24 + h for h ≠ 0. Slope 24. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(11 + h) − f(11)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="11 + h for h ≠ 0. Slope 11. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(4 + h) − f(4)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="17 + h for h ≠ 0. Slope 17. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(8 + h) − f(8)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="26 + h for h ≠ 0. Slope 26. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(12 + h) − f(12)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="13 + h for h ≠ 0. Slope 13. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(5 + h) − f(5)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="19 + h for h ≠ 0. Slope 19. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(9 + h) − f(9)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="28 + h for h ≠ 0. Slope 28. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(13 + h) − f(13)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="15 + h for h ≠ 0. Slope 15. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(6 + h) − f(6)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="21 + h for h ≠ 0. Slope 21. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(10 + h) − f(10)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="6 + h for h ≠ 0. Slope 6. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(2 + h) − f(2)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="17 + h for h ≠ 0. Slope 17. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(7 + h) − f(7)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="23 + h for h ≠ 0. Slope 23. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(11 + h) − f(11)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="8 + h for h ≠ 0. Slope 8. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(3 + h) − f(3)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="19 + h for h ≠ 0. Slope 19. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(8 + h) − f(8)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="25 + h for h ≠ 0. Slope 25. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(12 + h) − f(12)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="10 + h for h ≠ 0. Slope 10. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(4 + h) − f(4)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="21 + h for h ≠ 0. Slope 21. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(9 + h) − f(9)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="27 + h for h ≠ 0. Slope 27. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 1x simplify [f(13 + h) − f(13)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="2" answer="12 + h for h ≠ 0. Slope 12. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 2x simplify [f(5 + h) − f(5)]/h. Find the limiting slope as h → 0.</w:item>
+      <w:item id="3" answer="23 + h for h ≠ 0. Slope 23. · 1) Expands and cancels h correctly. 2) Takes the limit.">For f(x) = x² + 3x simplify [f(10 + h) − f(10)]/h. Find the limiting slope as h → 0.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

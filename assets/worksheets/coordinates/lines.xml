@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="lines">
+  <w:title>Secants and slopes</w:title>
+  <w:example>On y = x² the points at x = 2 and 5 give slope (25 − 4)/(5 − 2) = 7.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>For two distinct inputs divide the change in output by the change in input, keeping the order consistent. The line through (a, b) with slope m has equation y − b = m(x − a). Compare the slopes as the second point moves closer.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 3" url="https://books.google.com/books?id=yMW9vRHYcIcC&amp;pg=PA31" guide="coordinates-3" />
+  <w:gate competency="coordinates" level="lines" after="locus" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="y − 4 = 5(x − 2) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 2 and x = 3.</w:item>
+      <w:item id="2" answer="y − 36 = 14(x − 6) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 6 and x = 8.</w:item>
+      <w:item id="3" answer="23 and 22.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 11 to x = 12 and from x = 11 to x = 11.5.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="y − 9 = 7(x − 3) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 3 and x = 4.</w:item>
+      <w:item id="2" answer="y − 49 = 16(x − 7) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 7 and x = 9.</w:item>
+      <w:item id="3" answer="25 and 24.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 12 to x = 13 and from x = 12 to x = 12.5.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="y − 16 = 9(x − 4) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 4 and x = 5.</w:item>
+      <w:item id="2" answer="y − 64 = 18(x − 8) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 8 and x = 10.</w:item>
+      <w:item id="3" answer="27 and 26.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 13 to x = 14 and from x = 13 to x = 13.5.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="y − 25 = 11(x − 5) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 5 and x = 6.</w:item>
+      <w:item id="2" answer="y − 81 = 20(x − 9) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 9 and x = 11.</w:item>
+      <w:item id="3" answer="5 and 4.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 2 to x = 3 and from x = 2 to x = 2.5.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="y − 36 = 13(x − 6) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 6 and x = 7.</w:item>
+      <w:item id="2" answer="y − 100 = 22(x − 10) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 10 and x = 12.</w:item>
+      <w:item id="3" answer="7 and 6.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 3 to x = 4 and from x = 3 to x = 3.5.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="y − 49 = 15(x − 7) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 7 and x = 8.</w:item>
+      <w:item id="2" answer="y − 121 = 24(x − 11) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 11 and x = 13.</w:item>
+      <w:item id="3" answer="9 and 8.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 4 to x = 5 and from x = 4 to x = 4.5.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="y − 64 = 17(x − 8) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 8 and x = 9.</w:item>
+      <w:item id="2" answer="y − 144 = 26(x − 12) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 12 and x = 14.</w:item>
+      <w:item id="3" answer="11 and 10.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 5 to x = 6 and from x = 5 to x = 5.5.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="y − 81 = 19(x − 9) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 9 and x = 10.</w:item>
+      <w:item id="2" answer="y − 169 = 28(x − 13) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 13 and x = 15.</w:item>
+      <w:item id="3" answer="13 and 12.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 6 to x = 7 and from x = 6 to x = 6.5.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="y − 100 = 21(x − 10) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 10 and x = 11.</w:item>
+      <w:item id="2" answer="y − 4 = 6(x − 2) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 2 and x = 4.</w:item>
+      <w:item id="3" answer="15 and 14.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 7 to x = 8 and from x = 7 to x = 7.5.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="y − 121 = 23(x − 11) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 11 and x = 12.</w:item>
+      <w:item id="2" answer="y − 9 = 8(x − 3) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 3 and x = 5.</w:item>
+      <w:item id="3" answer="17 and 16.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 8 to x = 9 and from x = 8 to x = 8.5.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="y − 144 = 25(x − 12) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 12 and x = 13.</w:item>
+      <w:item id="2" answer="y − 16 = 10(x − 4) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 4 and x = 6.</w:item>
+      <w:item id="3" answer="19 and 18.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 9 to x = 10 and from x = 9 to x = 9.5.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="y − 169 = 27(x − 13) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 13 and x = 14.</w:item>
+      <w:item id="2" answer="y − 25 = 12(x − 5) · 1) Computes slope. 2) Gives a line through both points.">Find the secant line on y = x² through the points at x = 5 and x = 7.</w:item>
+      <w:item id="3" answer="21 and 20.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes.">On y = x² compare secant slopes from x = 10 to x = 11 and from x = 10 to x = 10.5.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

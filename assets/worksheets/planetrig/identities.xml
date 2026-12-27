@@ -1,0 +1,71 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="identities">
+  <w:title>Identities and their domains</w:title>
+  <w:example>Where cos x ≠ 0, (1 − sin² x)/cos x = cos² x/cos x = cos x.</w:example>
+  <w:direction>Show your reasoning. Give exact answers.</w:direction>
+  <w:parent>Record excluded inputs before cancelling. Convert tangent to sin x/cos x. Replace 1 − cos² x by sin² x, or 1 − sin² x by cos² x. A shorter expression may be defined at points excluded from the original.</w:parent>
+  <w:rubric>{answer}</w:rubric>
+  <s:reading lesson="Lesson 7" url="https://books.google.com/books?id=tZsBAAAAYAAJ&amp;pg=PA131" guide="planetrig-7" />
+  <w:gate competency="planetrig" level="identities" after="double" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 2(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="6 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 6 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="11 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 11/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="3 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 3(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="7 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 7 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="12 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 12/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 4(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="8 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 8 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="13 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 13/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="5 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 5(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="9 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 9 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="2 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 2/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 6(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="10 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 10 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="3 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 3/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="7 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 7(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="11 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 11 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="4 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 4/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 8(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="12 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 12 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="5 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 5/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="9 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 9(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="13 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 13 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="6 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 6/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="10 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 10(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="2 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 2 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="7 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 7/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="11 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 11(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="3 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 3 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="8 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 8/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="12 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 12(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="4 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 4 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="9 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 9/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="13 sin x where sin x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 13(1 − cos² x)/sin x. State the original restrictions.</w:item>
+      <w:item id="2" answer="5 sin x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 5 tan x cos x. State the original restrictions.</w:item>
+      <w:item id="3" answer="10 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs.">Simplify 10/(1 + tan² x). State the original restrictions.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>
