@@ -14,12 +14,14 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
     const prompt=dialog.locator('.practice-prompt');
     // Simulate an independent Pages project without a sibling deck.
     await page.route('**/autotutor/**',r=>r.fulfill({status:404,body:''}));
-    if(process.env.STATIC_BUILD){
-      await page.route(origin+'/**',r=>{
+    async function serveBuild(tab){
+      if(!process.env.STATIC_BUILD) return;
+      await tab.route(origin+'/**',r=>{
         const file=new URL(r.request().url()).pathname.slice(new URL(origin).pathname.length+1);
         return r.fulfill({path:require('node:path').join(process.env.STATIC_BUILD,file)});
       });
     }
+    await serveBuild(page);
     await page.goto(origin+'/functions.html?preview=sorting');
     const row=page.locator('li.task').first();
     await row.scrollIntoViewIfNeeded();
@@ -53,7 +55,8 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
     assert((await dialog.locator('.practice-hints').innerText()).includes(key));
     await dialog.locator('.practice-choices button:enabled').tap();
     await dialog.getByText('Another problem').tap();
-    await dialog.getByText('Back to worksheet').tap();
+    await page.mouse.click(4,300);
+    await dialog.waitFor({state:'detached'});
     assert.equal(await page.evaluate(()=>JSON.stringify(current)),state);
     for(const [course,key] of [['functions','quantities'],['linear','regression'],['linear','correlation'],
         ['linechanges','transform'],['linechanges','translations'],['systems','decisions'],['systems','halfplanes'],
@@ -68,6 +71,32 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
         await dialog.getByText('Back to worksheet').tap();
       }
     }
+    const desktop=await browser.newPage({viewport:{width:1200,height:900}});
+    desktop.setDefaultTimeout(5000);
+    desktop.on('pageerror',e=>errors.push(e.message));
+    await serveBuild(desktop);
+    await desktop.goto(origin+'/sequences.html?preview=rules&seed=0');
+    const second=desktop.locator('li.task').nth(1);
+    await second.scrollIntoViewIfNeeded();
+    const box=await second.boundingBox();
+    const modal=desktop.locator('dialog[open]');
+    await desktop.mouse.move(box.x+100,box.y+box.height*.6);
+    await desktop.mouse.wheel(2,40);
+    await desktop.waitForFunction(()=>scrollY>0);
+    await desktop.waitForTimeout(220);
+    await desktop.mouse.wheel(-95,0);
+    await desktop.waitForTimeout(220);
+    assert.equal(await modal.count(),0);
+    await desktop.mouse.wheel(20,1);
+    await desktop.mouse.wheel(20,1);
+    assert.equal(await modal.count(),0);
+    await desktop.mouse.wheel(20,1);
+    await modal.locator('.practice-prompt').waitFor();
+    assert.equal(await modal.locator('b').first().textContent(),'Question 2');
+    await modal.locator('.practice-prompt').click();
+    assert.equal(await modal.count(),1);
+    await desktop.mouse.click(10,400);
+    await modal.waitFor({state:'detached'});
     assert.deepEqual(errors,[]);
     console.log('Algebra I practice, charts, four choices, hints, retries, standalone and ink preservation passed.');
   } finally {await browser.close()}

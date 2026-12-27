@@ -57,7 +57,8 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
     await dialog.getByText('Another problem').tap();
     frame=await card('linear_solve');
     assert.notEqual(await frame.evaluate(()=>S.quiz[0].id),id);
-    await dialog.getByText('Back to worksheet').tap();
+    await page.touchscreen.tap(4,300);
+    await dialog.waitFor({state:'detached'});
     assert.equal(await page.evaluate(()=>JSON.stringify(current)),state);
     for(const [path,family] of [['index.html?preview=small','add'],['planetrig.html?preview=identities','complete'],['equations.html?preview=classify','equation_strategy_numeric'],['setup.html?preview=parts','ibp'],['strategy.html?preview=mixed&seed=1','ibp_cycling']]){
       await page.goto(origin+'/'+path);

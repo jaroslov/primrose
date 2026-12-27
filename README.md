@@ -54,7 +54,10 @@ network, supply the computer's LAN address as the first argument to
 ## Swipe left for a math drill
 
 Swipe left with a finger in the answer area or tap a question number
-above the worksheet. A miss narrows four choices to two, then one.
+above the worksheet. On a trackpad, point at the answer area and scroll
+horizontally so the content moves left (two fingers left with natural
+scrolling). Click or tap outside the drill to return to the worksheet.
+A miss narrows four choices to two, then one.
 **Another problem** stays on the same skill. **Back to worksheet**
 leaves the worksheet, grading ID and progress untouched.
 

@@ -392,17 +392,45 @@ function questionPaper(section,state,save,signal) {
   signal.addEventListener('abort',()=>close(false),{once:true});
 }
 
-function answerSwipe(section,rows,accepts,open,signal) {
+function answerSwipe(section,rows,accepts,open,signal,{trackpad=false}={}) {
   let swipe;
-  section.addEventListener('pointerdown',event=>{
-    swipe=null;
-    if(event.pointerType!=='touch'||!event.isPrimary||eraserMode||event.target.closest('.paper')) return;
-    const {clientX:x,clientY:y}=event;
-    const index=rows.findIndex((row,i)=>{
+  function answerAt(x,y){
+    return rows.findIndex((row,i)=>{
       const rect=row.getBoundingClientRect();
       return x>=rect.left && x<=rect.right &&
         y>=rect.top && y<=rect.bottom && accepts(row,i,y);
     });
+  }
+  if(trackpad){
+    // Natural scrolling moves the content left with a positive horizontal
+    // delta. Accumulate small events, locking each gesture to its first row.
+    let last=-Infinity, index=-1, distance=0;
+    section.addEventListener('wheel',event=>{
+      const {deltaX,deltaY,timeStamp,deltaMode}=event;
+      if(!deltaX && !deltaY) return;
+      if(timeStamp-last>180){
+        index=answerAt(event.clientX,event.clientY);
+        distance=0;
+      }
+      last=timeStamp;
+      if(event.ctrlKey || event.metaKey || eraserMode || deltaX<=2*Math.abs(deltaY)){
+        index=-1;
+        return;
+      }
+      if(index<0) return;
+      event.preventDefault();
+      distance+=deltaX*(deltaMode===1?16:deltaMode===2?section.clientWidth:1);
+      if(distance>=48){
+        open(index);
+        index=-1;
+      }
+    },{passive:false,signal});
+  }
+  section.addEventListener('pointerdown',event=>{
+    swipe=null;
+    if(event.pointerType!=='touch'||!event.isPrimary||eraserMode||event.target.closest('.paper')) return;
+    const {clientX:x,clientY:y}=event;
+    const index=answerAt(x,y);
     if(index>=0) swipe={index,x,y,id:event.pointerId};
   },{signal});
   window.addEventListener('pointercancel',()=>{swipe=null},{signal});

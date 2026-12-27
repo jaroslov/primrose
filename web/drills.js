@@ -1,9 +1,30 @@
+function drillDialog(){
+  const dialog=document.createElement('dialog');
+  dialog.className='drill';
+  // The backdrop reports the dialog as its target. Keep drags that started
+  // inside the card and clicks on empty space within the dialog harmless.
+  function outside(event){
+    if(event.target!==dialog) return false;
+    const box=dialog.getBoundingClientRect();
+    return event.clientX<box.left || event.clientX>=box.right ||
+      event.clientY<box.top || event.clientY>=box.bottom;
+  }
+  let startedOutside=false;
+  dialog.addEventListener('pointerdown',event=>{
+    startedOutside=event.isPrimary && event.button===0 && outside(event);
+  });
+  dialog.addEventListener('click',event=>{
+    if(startedOutside && outside(event)) dialog.close();
+    startedOutside=false;
+  });
+  return dialog;
+}
+
 // Use the sibling static site's own quiz entry points inside its own window.
 // Restrict the session to one card, retaining any follow-up and reveal ladder.
 function drillBox(route,number,signal,eligible) {
   const [deck,skills]=route.split('/');
-  const dialog=document.createElement('dialog');
-  dialog.className='drill';
+  const dialog=drillDialog();
   dialog.setAttribute('aria-label','Practice for question '+number);
   dialog.innerHTML='<div><b></b><button>Back to worksheet</button></div><p role="status">Opening AutoTutor…</p><iframe title="AutoTutor practice" hidden></iframe><button hidden>Another problem</button>';
   const [back,again]=dialog.querySelectorAll('button');
@@ -114,14 +135,13 @@ function attachDrills(section,room,state,signal){
   });
   section.before(controls);
   signal.addEventListener('abort',()=>controls.remove(),{once:true});
-  answerSwipe(section,rows,(row,i,y)=>available(i) && y>row.getBoundingClientRect().top+row.clientHeight*.2,open,signal);
+  answerSwipe(section,rows,(row,i,y)=>available(i) && y>row.getBoundingClientRect().top+row.clientHeight*.2,open,signal,{trackpad:true});
 }
 
 // Primrose-generated cards run from the worksheet origin. No external deck,
 // grade transaction or worksheet state is needed to play them.
 async function practiceBox(route,number,signal,extra){
-  const dialog=document.createElement('dialog');
-  dialog.className='drill';
+  const dialog=drillDialog();
   dialog.innerHTML='<div><b></b><button>Back to worksheet</button></div><div class="practice-card"></div>';
   const title='Question '+number;
   dialog.setAttribute('aria-label',title+' practice');
