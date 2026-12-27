@@ -13,7 +13,8 @@ const additionBook = {
       "surface": "blank",
       "minimum": 2,
       "maximum": 5,
-      "next": "ten"
+      "next": "ten",
+      "drill": "numeracy/add"
     },
     "ten": {
       "title": "Add within ten",
@@ -23,7 +24,8 @@ const additionBook = {
       "minimum": 6,
       "maximum": 10,
       "next": "bridge",
-      "back": "small"
+      "back": "small",
+      "drill": "numeracy/add"
     },
     "bridge": {
       "title": "Make ten to add",
@@ -32,7 +34,8 @@ const additionBook = {
       "surface": "blank",
       "minimum": 11,
       "maximum": 18,
-      "back": "ten"
+      "back": "ten",
+      "drill": "numeracy/add"
     }
   }
 };

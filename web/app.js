@@ -87,6 +87,7 @@ function render() {
   canvas.width = 1;
   attachInkCanvas(canvas, page.strokes, save, events.signal);
   attachPaper(page,save,events.signal);
+  attachDrills(select('main section'),room,page,events.signal);
 }
 
 eraser.onclick = () => {

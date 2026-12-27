@@ -648,8 +648,35 @@ def readings(base, practice):
         books='\n'.join(books),links='\n'.join(links))
 
 
+def attach_drills(base, books):
+    """Resolve optional AutoTutor links without changing mastery prerequisites."""
+    from compiler.integration import STAGES, mixed_method
+    path = base/'catalogs/drills.json'
+    if not path.exists():
+        return
+    routes = json.loads(path.read_text())
+    for course, book in books.items():
+        # Strategy, setup and execution share one problem order and skill map.
+        targets = routes.get('setup' if course in STAGES else course, {})
+        for key, room in book['rooms'].items():
+            if course in STAGES and key == 'mixed' and targets:
+                room['drillSets'] = [[targets[mixed_method(seed, i)] for i in range(3)]
+                                     for seed in range(len(room['sheets']))]
+                continue
+            route = targets if isinstance(targets, str) else targets.get(key, targets.get('default'))
+            if not route or room.get('image'):
+                continue
+            choices = route if isinstance(route, list) else [route]
+            require(isinstance(route, str) or len(choices) == 3, f'{course}/{key}: invalid drill count')
+            for target in choices:
+                require(re.fullmatch(r'(algebra|numeracy|trig|calculus)/[a-z_]+',target),
+                        f'{course}/{key}: invalid AutoTutor route')
+            room['drill'] = route
+
+
 def artifacts(base, allowlist=None, images=None):
     source, books, practice, pages = edition(base, allowlist, images)
+    attach_drills(base, books)
     path = base/'catalogs/math.xml'
     if path.exists():
         import catalog

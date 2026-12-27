@@ -219,6 +219,7 @@ function learner() {
   }
   attachInkCanvas($('main section canvas'),strokes,edited,events.signal);
   attachPaper(current,edited,events.signal,Boolean(worksheetRooms[room].writing));
+  attachDrills($('main section'),worksheetRooms[room],current,events.signal);
   if(worksheetRooms[room].writing){
     questionPaper($('main section'),current,edited,events.signal);
     notice.textContent='Swipe left below a question or tap its paper button. Use Ruled paper for shared notes.';

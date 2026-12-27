@@ -228,7 +228,8 @@ const equationBook = {
           "page": 181,
           "reason": "Assignment heading and page number only"
         }
-      ]
+      ],
+      "drill": "algebra/linear_solve"
     },
     "multiply": {
       "title": "Undo multiplication",
@@ -440,7 +441,8 @@ const equationBook = {
           "page": 205,
           "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-205.png"
         }
-      ]
+      ],
+      "drill": "numeracy/coefficient_equation"
     },
     "twostep": {
       "title": "Solve in two steps",
@@ -662,7 +664,8 @@ const equationBook = {
           "page": 529,
           "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-529.png"
         }
-      ]
+      ],
+      "drill": "algebra/linear_solve"
     },
     "balance": {
       "title": "Collect the variables",
@@ -873,7 +876,8 @@ const equationBook = {
           "page": 221,
           "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-221.png"
         }
-      ]
+      ],
+      "drill": "algebra/linear_solve"
     },
     "classify": {
       "title": "How many solutions?",
@@ -1087,7 +1091,8 @@ const equationBook = {
           "page": 237,
           "reason": "Assignment heading and page number only"
         }
-      ]
+      ],
+      "drill": "algebra/equation_strategy_numeric"
     }
   }
 };
@@ -1583,7 +1588,8 @@ const practiceBooks = {
             "page": 73,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/factorize"
       },
       "parts": {
         "title": "Dividing a Whole into Fractional Parts",
@@ -1823,7 +1829,8 @@ const practiceBooks = {
             "page": 87,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-87.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "benchmarks": {
         "title": "Benchmark Fractions",
@@ -2071,7 +2078,8 @@ const practiceBooks = {
             "page": 99,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-99.png"
           }
-        ]
+        ],
+        "drill": "numeracy/decimal_fraction"
       },
       "products": {
         "title": "Multiplying Fractions",
@@ -2311,7 +2319,8 @@ const practiceBooks = {
             "page": 109,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-109.png"
           }
-        ]
+        ],
+        "drill": "numeracy/fraction_multiply_reduce"
       },
       "division": {
         "title": "Fraction by Fraction Division",
@@ -3312,7 +3321,8 @@ const practiceBooks = {
             "page": 181,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "volume": {
         "title": "Volume of Rectangular Prisms",
@@ -3562,7 +3572,8 @@ const practiceBooks = {
             "page": 195,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       }
     },
     "version": 1,
@@ -4073,7 +4084,8 @@ const practiceBooks = {
             "page": 225,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/multiply"
       },
       "divide": {
         "title": "Dividing Decimals",
@@ -4323,7 +4335,8 @@ const practiceBooks = {
             "page": 243,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/divide"
       }
     },
     "version": 1,
@@ -4583,7 +4596,8 @@ const practiceBooks = {
             "page": 271,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-271.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "compare": {
         "title": "Comparing Ratios and Rates to Solve Problems",
@@ -4823,7 +4837,8 @@ const practiceBooks = {
             "page": 283,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-283.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "equivalent": {
         "title": "Determining Equivalent Ratios and Rates",
@@ -5071,7 +5086,8 @@ const practiceBooks = {
             "page": 305,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-305.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "tables": {
         "title": "Using Tables to Represent Equivalent Ratios and Rates",
@@ -5311,7 +5327,8 @@ const practiceBooks = {
             "page": 321,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-321.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "graphs": {
         "title": "Graphs of Ratios and Rates",
@@ -6135,7 +6152,8 @@ const practiceBooks = {
             "page": 341,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-341.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "representations": {
         "title": "Using and Comparing Ratio and Rate Representations",
@@ -6375,7 +6393,8 @@ const practiceBooks = {
             "page": 357,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-357.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       }
     },
     "version": 1,
@@ -6648,7 +6667,8 @@ const practiceBooks = {
             "page": 389,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "estimate": {
         "title": "Using Estimation and Benchmark Percents",
@@ -6888,7 +6908,8 @@ const practiceBooks = {
             "page": 405,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-405.png"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "whole": {
         "title": "Determining the Part and the Whole in Percent Problems",
@@ -7138,7 +7159,8 @@ const practiceBooks = {
             "page": 427,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       }
     },
     "version": 1,
@@ -11035,7 +11057,8 @@ const practiceBooks = {
             "page": 615,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-615.png"
           }
-        ]
+        ],
+        "drill": "numeracy/add"
       },
       "sums": {
         "title": "Adding Integers, Part II",
@@ -11283,7 +11306,8 @@ const practiceBooks = {
             "page": 641,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-641.png"
           }
-        ]
+        ],
+        "drill": "numeracy/add"
       },
       "subtract": {
         "title": "Subtracting Integers",
@@ -11541,7 +11565,8 @@ const practiceBooks = {
             "page": 675,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/subtract"
       },
       "products": {
         "title": "Multiplying and Dividing Integers",
@@ -11797,7 +11822,8 @@ const practiceBooks = {
             "page": 699,
             "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-699.png"
           }
-        ]
+        ],
+        "drill": "numeracy/multiply"
       }
     },
     "version": 1,
@@ -12059,7 +12085,8 @@ const practiceBooks = {
             "page": 61,
             "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-61.png"
           }
-        ]
+        ],
+        "drill": "numeracy/order"
       },
       "variables": {
         "title": "Introduction to Algebraic Expressions",
@@ -12307,7 +12334,8 @@ const practiceBooks = {
             "page": 77,
             "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-77.png"
           }
-        ]
+        ],
+        "drill": "numeracy/plug_and_play"
       },
       "equivalent": {
         "title": "Equivalent Expressions",
@@ -12555,7 +12583,8 @@ const practiceBooks = {
             "page": 105,
             "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-105.png"
           }
-        ]
+        ],
+        "drill": "algebra/combine_like_terms"
       },
       "verify": {
         "title": "Verifying Equivalent Expressions",
@@ -13084,7 +13113,8 @@ const practiceBooks = {
             "page": 165,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       },
       "stories": {
         "title": "Solving Equations to Solve Problems",
@@ -13334,7 +13364,8 @@ const practiceBooks = {
             "page": 217,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/logical_translation"
       },
       "inequalities": {
         "title": "Solving Inequalities with Inverse Operations",
@@ -13584,7 +13615,8 @@ const practiceBooks = {
             "page": 241,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       }
     },
     "version": 1,
@@ -19628,7 +19660,8 @@ const practiceBooks = {
             "page": 59,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-59.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "area": {
         "title": "Area of Circles",
@@ -20334,7 +20367,8 @@ const practiceBooks = {
             "page": 75,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "applications": {
         "title": "Solving Area and Circumference Problems",
@@ -20574,7 +20608,8 @@ const practiceBooks = {
             "page": 85,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-85.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       }
     },
     "version": 1,
@@ -20844,7 +20879,8 @@ const practiceBooks = {
             "page": 103,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "fractions": {
         "title": "Solving Problems with Ratios of Fractions",
@@ -21084,7 +21120,8 @@ const practiceBooks = {
             "page": 117,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-117.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "proportions": {
         "title": "Solving Proportions Using Means and Extremes",
@@ -21324,7 +21361,8 @@ const practiceBooks = {
             "page": 131,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-131.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       }
     },
     "version": 1,
@@ -23311,7 +23349,8 @@ const practiceBooks = {
             "page": 238,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-238.png"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "tips": {
         "title": "Calculating Tips, Commissions, and Simple Interest",
@@ -23569,7 +23608,8 @@ const practiceBooks = {
             "page": 261,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "taxes": {
         "title": "Sales Tax, Income Tax, and Fees",
@@ -23819,7 +23859,8 @@ const practiceBooks = {
             "page": 275,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "changes": {
         "title": "Percent Increase and Percent Decrease",
@@ -24059,7 +24100,8 @@ const practiceBooks = {
             "page": 287,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-287.png"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "scale": {
         "title": "Scale and Scale Drawings",
@@ -24309,7 +24351,8 @@ const practiceBooks = {
             "page": 305,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       }
     },
     "version": 1,
@@ -24579,7 +24622,8 @@ const practiceBooks = {
             "page": 331,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-331.png"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "worth": {
         "title": "Net Worth Statements",
@@ -25343,7 +25387,8 @@ const practiceBooks = {
             "page": 381,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-381.png"
           }
-        ]
+        ],
+        "drill": "numeracy/add"
       },
       "quotients": {
         "title": "Quotients of Integers",
@@ -25593,7 +25638,8 @@ const practiceBooks = {
             "page": 391,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/divide"
       },
       "simplify": {
         "title": "Simplifying Expressions to Solve Problems",
@@ -25843,7 +25889,8 @@ const practiceBooks = {
             "page": 405,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "properties": {
         "title": "Using Number Properties to Interpret Expressions with Signed Numbers",
@@ -26323,7 +26370,8 @@ const practiceBooks = {
             "page": 427,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-427.png"
           }
-        ]
+        ],
+        "drill": "numeracy/order"
       },
       "distribute": {
         "title": "Rewriting Expressions Using the Distributive Property",
@@ -26836,7 +26884,8 @@ const practiceBooks = {
             "page": 469,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-469.png"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       },
       "tiles": {
         "title": "Solving Equations Using Algebra Tiles",
@@ -27094,7 +27143,8 @@ const practiceBooks = {
             "page": 497,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       },
       "numberline": {
         "title": "Solving Equations on a Double Number Line",
@@ -27334,7 +27384,8 @@ const practiceBooks = {
             "page": 509,
             "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-509.png"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       },
       "inequalities": {
         "title": "Using Inverse Operations to Solve Inequalities",
@@ -27584,7 +27635,8 @@ const practiceBooks = {
             "page": 547,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       }
     },
     "version": 1,
@@ -34549,7 +34601,8 @@ const practiceBooks = {
             "page": 411,
             "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-411.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "surface": {
         "title": "Total Surface Area of Prisms and Pyramids",
@@ -34797,7 +34850,8 @@ const practiceBooks = {
             "page": 433,
             "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-433.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "volume": {
         "title": "Volume of Prisms and Pyramids",
@@ -35037,7 +35091,8 @@ const practiceBooks = {
             "page": 453,
             "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-453.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "applications": {
         "title": "Volume and Surface Area Problems with Prisms and Pyramids",
@@ -35277,7 +35332,8 @@ const practiceBooks = {
             "page": 467,
             "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-467.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       }
     },
     "version": 1,
@@ -45652,7 +45708,8 @@ const practiceBooks = {
             "page": 287,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "rate": {
         "title": "Steepness and unit rates",
@@ -45921,7 +45978,8 @@ const practiceBooks = {
             "page": 309,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "triangles": {
         "title": "Slope and similar triangles",
@@ -46756,7 +46814,8 @@ const practiceBooks = {
             "page": 319,
             "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-319.png"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "changes": {
         "title": "Transform lines",
@@ -47591,7 +47650,8 @@ const practiceBooks = {
             "page": 339,
             "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-339.png"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       }
     },
     "version": 1,
@@ -48140,7 +48200,8 @@ const practiceBooks = {
             "page": 379,
             "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-379.png"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "context": {
         "title": "Rates in context",
@@ -50545,7 +50606,8 @@ const practiceBooks = {
             "page": 439,
             "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-439.png"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       }
     },
     "version": 1,
@@ -55668,7 +55730,8 @@ const practiceBooks = {
             "page": 247,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-247.png"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       }
     },
     "version": 1,
@@ -56717,7 +56780,8 @@ const practiceBooks = {
             "page": 275,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-275.png"
           }
-        ]
+        ],
+        "drill": "algebra/linear_solve"
       },
       "tanks": {
         "title": "Systems of equations",
@@ -57740,7 +57804,8 @@ const practiceBooks = {
             "page": 299,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-299.png"
           }
-        ]
+        ],
+        "drill": "algebra/logical_translation"
       },
       "rental": {
         "title": "Represent a system",
@@ -58763,7 +58828,8 @@ const practiceBooks = {
             "page": 313,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-313.png"
           }
-        ]
+        ],
+        "drill": "algebra/logical_translation"
       }
     },
     "version": 1,
@@ -59309,7 +59375,8 @@ const practiceBooks = {
             "page": 349,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-349.png"
           }
-        ]
+        ],
+        "drill": "numeracy/decimal_fraction"
       },
       "sets": {
         "title": "Real number sets",
@@ -59837,7 +59904,8 @@ const practiceBooks = {
             "page": 385,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/scientific_notation"
       }
     },
     "version": 1,
@@ -61964,7 +62032,8 @@ const practiceBooks = {
             "page": 481,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-481.png"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "loans": {
         "title": "Loan terms",
@@ -62231,7 +62300,8 @@ const practiceBooks = {
             "page": 495,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-495.png"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "calculators": {
         "title": "Credit calculators",
@@ -62508,7 +62578,8 @@ const practiceBooks = {
             "page": 515,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "education": {
         "title": "Financing education",
@@ -62785,7 +62856,8 @@ const practiceBooks = {
             "page": 533,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       }
     },
     "version": 1,
@@ -63073,7 +63145,8 @@ const practiceBooks = {
             "page": 559,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-559.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "cones": {
         "title": "Cones",
@@ -63340,7 +63413,8 @@ const practiceBooks = {
             "page": 577,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-577.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "spheres": {
         "title": "Spheres",
@@ -63609,7 +63683,8 @@ const practiceBooks = {
             "page": 589,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "composite": {
         "title": "Composite solids",
@@ -63876,7 +63951,8 @@ const practiceBooks = {
             "page": 607,
             "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-607.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       }
     },
     "version": 1,
@@ -66556,7 +66632,8 @@ const practiceBooks = {
             "page": 101,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-101.png"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       },
       "features": {
         "title": "Recognize functions by behavior",
@@ -66825,7 +66902,8 @@ const practiceBooks = {
             "page": 115,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       }
     },
     "version": 1,
@@ -67224,7 +67302,8 @@ const practiceBooks = {
             "page": 137,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-137.png"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       },
       "families": {
         "title": "Arithmetic or geometric?",
@@ -67436,7 +67515,8 @@ const practiceBooks = {
             "page": 161,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       },
       "rules": {
         "title": "Write two sequence rules",
@@ -67648,7 +67728,8 @@ const practiceBooks = {
             "page": 181,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       }
     },
     "id": "sequences",
@@ -69905,7 +69986,8 @@ const practiceBooks = {
             "page": 243,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "pointslope": {
         "title": "Point-slope form",
@@ -70307,7 +70389,8 @@ const practiceBooks = {
             "page": 259,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-259.png"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "graphlines": {
         "title": "Graph linear equations",
@@ -70834,7 +70917,8 @@ const practiceBooks = {
             "page": 281,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "represent": {
         "title": "Represent a linear function",
@@ -71501,6 +71585,11 @@ const practiceBooks = {
             "page": 299,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-299.png"
           }
+        ],
+        "drill": [
+          "algebra/slope_two_points",
+          "algebra/linear_solve",
+          "algebra/slope_two_points"
         ]
       }
     },
@@ -72826,7 +72915,8 @@ const practiceBooks = {
             "page": 361,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "compare": {
         "title": "Compare two linear functions",
@@ -73633,7 +73723,8 @@ const practiceBooks = {
             "page": 373,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-373.png"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       }
     },
     "version": 1,
@@ -73924,6 +74015,11 @@ const practiceBooks = {
             "page": 401,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-401.png"
           }
+        ],
+        "drill": [
+          "algebra/linear_solve",
+          "algebra/linear_solve",
+          "algebra/equation_strategy_numeric"
         ]
       },
       "literal": {
@@ -74189,7 +74285,8 @@ const practiceBooks = {
             "page": 415,
             "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-415.png"
           }
-        ]
+        ],
+        "drill": "algebra/equation_strategy_symbolic"
       },
       "limits": {
         "title": "Model a linear inequality",
@@ -74458,7 +74555,8 @@ const practiceBooks = {
             "page": 431,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/isolate"
       }
     },
     "version": 1,
@@ -75251,6 +75349,11 @@ const practiceBooks = {
             "page": 455,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "drill": [
+          "algebra/slope_two_points",
+          "algebra/logical_translation",
+          "algebra/slope_two_points"
         ]
       },
       "substitution": {
@@ -75528,6 +75631,11 @@ const practiceBooks = {
             "page": 477,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "drill": [
+          "algebra/logical_translation",
+          "algebra/linear_solve",
+          "algebra/linear_solve"
         ]
       },
       "eliminate": {
@@ -75803,7 +75911,8 @@ const practiceBooks = {
             "page": 493,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/combine_like_terms"
       },
       "halfplanes": {
         "title": "Graph inequalities",
@@ -76475,7 +76584,8 @@ const practiceBooks = {
             "page": 529,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/logical_translation"
       },
       "decisions": {
         "title": "Choose a model for a decision",
@@ -77053,7 +77163,8 @@ const practiceBooks = {
             "page": 65,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-65.png"
           }
-        ]
+        ],
+        "drill": "algebra/exponent_rules"
       },
       "properties": {
         "title": "Analyze properties of powers",
@@ -77318,7 +77429,8 @@ const practiceBooks = {
             "page": 79,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-79.png"
           }
-        ]
+        ],
+        "drill": "algebra/exponent_rules"
       },
       "geometric": {
         "title": "Geometric sequences and exponential functions",
@@ -77583,7 +77695,8 @@ const practiceBooks = {
             "page": 95,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-95.png"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       },
       "roots": {
         "title": "Rewrite square roots",
@@ -77842,7 +77955,8 @@ const practiceBooks = {
             "page": 107,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-107.png"
           }
-        ]
+        ],
+        "drill": "numeracy/factorize"
       },
       "rational": {
         "title": "Rational exponents and radicals",
@@ -78107,7 +78221,8 @@ const practiceBooks = {
             "page": 127,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-127.png"
           }
-        ]
+        ],
+        "drill": "algebra/exponent_rules"
       }
     },
     "version": 1,
@@ -78396,7 +78511,8 @@ const practiceBooks = {
             "page": 151,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-151.png"
           }
-        ]
+        ],
+        "drill": "numeracy/percent"
       },
       "parameters": {
         "title": "Interpret exponential parameters",
@@ -78665,7 +78781,8 @@ const practiceBooks = {
             "page": 165,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       },
       "fit": {
         "title": "Model exponential data",
@@ -78924,7 +79041,8 @@ const practiceBooks = {
             "page": 175,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-175.png"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       }
     },
     "version": 1,
@@ -79203,7 +79321,8 @@ const practiceBooks = {
             "page": 203,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-203.png"
           }
-        ]
+        ],
+        "drill": "algebra/quadratic_table"
       },
       "features": {
         "title": "Read quadratic features",
@@ -79596,7 +79715,8 @@ const practiceBooks = {
             "page": 231,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-231.png"
           }
-        ]
+        ],
+        "drill": "algebra/quadratic_evaluate"
       },
       "vertical": {
         "title": "Transform a parabola",
@@ -79985,7 +80105,8 @@ const practiceBooks = {
             "page": 251,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/function_transform_graph"
       },
       "vertex": {
         "title": "Horizontal shifts and vertex form",
@@ -80370,7 +80491,8 @@ const practiceBooks = {
             "page": 275,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-275.png"
           }
-        ]
+        ],
+        "drill": "algebra/function_transform_graph"
       }
     },
     "version": 1,
@@ -80664,7 +80786,8 @@ const practiceBooks = {
             "page": 309,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-309.png"
           }
-        ]
+        ],
+        "drill": "algebra/combine_like_terms"
       },
       "products": {
         "title": "Multiply polynomials",
@@ -80929,7 +81052,8 @@ const practiceBooks = {
             "page": 329,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-329.png"
           }
-        ]
+        ],
+        "drill": "algebra/multiply_binomials"
       },
       "divide": {
         "title": "Divide polynomials",
@@ -81687,7 +81811,8 @@ const practiceBooks = {
             "page": 371,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-371.png"
           }
-        ]
+        ],
+        "drill": "algebra/solve_quadratic"
       },
       "vertexform": {
         "title": "Solve in vertex form",
@@ -82072,6 +82197,11 @@ const practiceBooks = {
             "page": 383,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-383.png"
           }
+        ],
+        "drill": [
+          "algebra/function_transform_graph",
+          "algebra/solve_quadratic",
+          "algebra/quadratic_zero_discriminant"
         ]
       },
       "factor": {
@@ -82345,6 +82475,11 @@ const practiceBooks = {
             "page": 407,
             "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-407.png"
           }
+        ],
+        "drill": [
+          "algebra/factor_trinomial",
+          "algebra/quadratic_complete_square",
+          "algebra/factor_method"
         ]
       },
       "formula": {
@@ -82620,6 +82755,11 @@ const practiceBooks = {
             "page": 429,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "drill": [
+          "algebra/solve_quadratic",
+          "algebra/solve_quadratic",
+          "algebra/quadratic_recognition"
         ]
       },
       "model": {
@@ -83321,7 +83461,8 @@ const practiceBooks = {
             "page": 441,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/quadratic_recognition"
       }
     },
     "version": 1,
@@ -85254,7 +85395,8 @@ const practiceBooks = {
             "page": 151,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "quadrilaterals": {
         "title": "Classifying Quadrilaterals on the Coordinate Plane",
@@ -100855,7 +100997,8 @@ const practiceBooks = {
             "page": 119,
             "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-119.png"
           }
-        ]
+        ],
+        "drill": "numeracy/simplify_fraction"
       },
       "means": {
         "title": "More Similar Triangles",
@@ -106586,7 +106729,8 @@ const practiceBooks = {
             "page": 441,
             "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-441.png"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       },
       "surface": {
         "title": "Building Lateral and Surface Area Formulas for Pyramids, Cones, and Spheres",
@@ -106863,7 +107007,8 @@ const practiceBooks = {
             "page": 467,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "numeracy/select_formula"
       }
     },
     "version": 1,
@@ -111703,7 +111848,8 @@ const practiceBooks = {
             "page": 248,
             "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-248.png"
           }
-        ]
+        ],
+        "drill": "algebra/quadratic_recognition"
       },
       "write": {
         "title": "Writing Quadratic Functions",
@@ -111953,6 +112099,11 @@ const practiceBooks = {
             "page": 266,
             "reason": "Assignment heading and page number only"
           }
+        ],
+        "drill": [
+          "algebra/quadratic_vieta",
+          "algebra/multiply_binomials",
+          "algebra/quadratic_complete_square"
         ]
       },
       "solve": {
@@ -112203,7 +112354,8 @@ const practiceBooks = {
             "page": 282,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/solve_quadratic"
       },
       "complex": {
         "title": "Imaginary and Complex Numbers",
@@ -116064,7 +116216,8 @@ const practiceBooks = {
             "page": 616,
             "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-616.png"
           }
-        ]
+        ],
+        "drill": "algebra/combine_like_terms"
       },
       "factor": {
         "title": "Factoring Polynomials to Identify Zeros",
@@ -116314,7 +116467,8 @@ const practiceBooks = {
             "page": 640,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/factor_method"
       },
       "division": {
         "title": "Polynomial Division",
@@ -116812,7 +116966,8 @@ const practiceBooks = {
             "page": 684,
             "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-684.png"
           }
-        ]
+        ],
+        "drill": "algebra/factor_cubic"
       }
     },
     "version": 1,
@@ -118221,7 +118376,8 @@ const practiceBooks = {
             "page": 131,
             "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-131.png"
           }
-        ]
+        ],
+        "drill": "algebra/factor_method"
       },
       "equations": {
         "title": "Solving Problems with Rational Equations",
@@ -119246,7 +119402,8 @@ const practiceBooks = {
             "page": 237,
             "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-237.png"
           }
-        ]
+        ],
+        "drill": "algebra/exponent_rules"
       },
       "transformations": {
         "title": "Transformations of Radical Functions",
@@ -121399,7 +121556,8 @@ const practiceBooks = {
             "page": 375,
             "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-375.png"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       },
       "properties": {
         "title": "Properties of Exponential Graphs",
@@ -122277,7 +122435,8 @@ const practiceBooks = {
             "page": 401,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/exponent_rules"
       },
       "transformations": {
         "title": "Transformations of Exponential Functions",
@@ -122791,7 +122950,8 @@ const practiceBooks = {
             "page": 443,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/growth_type"
       },
       "logs": {
         "title": "Logarithmic Functions",
@@ -123834,7 +123994,8 @@ const practiceBooks = {
             "page": 545,
             "reason": "Assignment heading and page number only"
           }
-        ]
+        ],
+        "drill": "algebra/exponent_rules"
       },
       "logarithmic": {
         "title": "Solving Logarithmic Equations",
@@ -126753,7 +126914,8 @@ const practiceBooks = {
               "(15√3 − 8)/34 · 1) Gets cos A = 8/17. 2) Applies the correct sum or difference rule."
             ]
           ]
-        ]
+        ],
+        "drill": "trig/reduce"
       },
       "double": {
         "title": "Double angles",
@@ -126947,7 +127109,8 @@ const practiceBooks = {
               "-240/161 · 1) Recovers the sides or uses tangent directly. 2) Uses the correct double-angle formula and sign."
             ]
           ]
-        ]
+        ],
+        "drill": "trig/faces"
       },
       "identities": {
         "title": "Identities and their domains",
@@ -127141,7 +127304,8 @@ const practiceBooks = {
               "10 cos² x where cos x ≠ 0. · 1) Uses a valid identity. 2) Preserves excluded inputs."
             ]
           ]
-        ]
+        ],
+        "drill": "trig/complete"
       },
       "equations": {
         "title": "Solving trig equations",
@@ -127335,7 +127499,8 @@ const practiceBooks = {
               "4π/3 and 5π/3 · 1) Isolates the ratio. 2) Gives both angles in radians."
             ]
           ]
-        ]
+        ],
+        "drill": "trig/name"
       },
       "oblique": {
         "title": "Triangles without a right angle",
@@ -128717,7 +128882,8 @@ const practiceBooks = {
               "21 and 20.5. The second is smaller by 0.5. · 1) Uses the two different runs. 2) Compares slopes."
             ]
           ]
-        ]
+        ],
+        "drill": "algebra/slope_two_points"
       },
       "polar": {
         "title": "Polar and Cartesian coordinates",
@@ -130293,7 +130459,8 @@ const practiceBooks = {
               "No. The one-sided values grow without bound with opposite signs. · 1) Distinguishes an asymptote from a hole. 2) Explains why no finite limit exists."
             ]
           ]
-        ]
+        ],
+        "drill": "algebra/factor_method"
       },
       "quotient": {
         "title": "From secant to tangent",
@@ -130487,7 +130654,8 @@ const practiceBooks = {
               "23 + h for h ≠ 0. Slope 23. · 1) Expands and cancels h correctly. 2) Takes the limit."
             ]
           ]
-        ]
+        ],
+        "drill": "algebra/factor_method"
       }
     },
     "textbook": "Higher Algebra",
@@ -132003,6 +132171,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/limits",
         "reading": {
           "title": "Differentials and the integral sign",
           "url": "thompson/symbols.html"
@@ -132201,6 +132370,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/limit_values",
         "reading": {
           "title": "Orders of smallness",
           "url": "thompson/smallness.html"
@@ -132399,6 +132569,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Relative rates",
           "url": "thompson/rates.html"
@@ -132600,6 +132771,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Deriving the power rule",
           "url": "thompson/powers.html"
@@ -132808,6 +132980,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Fractional powers",
           "url": "thompson/fractional.html"
@@ -133011,6 +133184,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Adding a constant",
           "url": "thompson/constants.html"
@@ -133226,6 +133400,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Products",
           "url": "thompson/products.html"
@@ -133432,6 +133607,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Products",
           "url": "thompson/products.html"
@@ -133635,6 +133811,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Quotients",
           "url": "thompson/quotient.html"
@@ -133837,6 +134014,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Higher derivatives",
           "url": "thompson/successive.html"
@@ -134045,6 +134223,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Position and velocity",
           "url": "thompson/motion.html"
@@ -134252,6 +134431,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Change of variable in differentiation",
           "url": "thompson/chain.html"
@@ -134453,6 +134633,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Several successive changes of variable",
           "url": "thompson/nested.html"
@@ -134660,6 +134841,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Interpreting a derivative as slope",
           "url": "thompson/tangents.html"
@@ -134888,6 +135070,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Stationary points and extrema",
           "url": "thompson/extrema.html"
@@ -135086,6 +135269,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Change of slope and tests for extrema",
           "url": "thompson/concavity.html"
@@ -135293,6 +135477,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Derivative of an inverse function",
           "url": "thompson/inverse.html"
@@ -135499,6 +135684,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Partial fractions with distinct linear factors",
           "url": "thompson/linear.html"
@@ -135707,6 +135893,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Irreducible quadratic factors",
           "url": "thompson/quadratic.html"
@@ -135928,6 +136115,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "The exponential function",
           "url": "thompson/growth.html"
@@ -136131,6 +136319,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Natural logarithms",
           "url": "thompson/logarithms.html"
@@ -136339,6 +136528,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Exponential decay",
           "url": "thompson/decay.html"
@@ -136549,6 +136739,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Derivatives of sine and cosine",
           "url": "thompson/trigonometric.html"
@@ -136750,6 +136941,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "One variable at a time",
           "url": "thompson/partial.html"
@@ -136954,6 +137146,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_deriv",
         "reading": {
           "title": "Extrema with two variables",
           "url": "thompson/stationary.html"
@@ -137190,6 +137383,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Summation and limiting totals",
           "url": "thompson/accumulation.html"
@@ -137390,6 +137584,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Recovering curves from slopes",
           "url": "thompson/initial.html"
@@ -137598,6 +137793,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Reversing the power rule",
           "url": "thompson/powersint.html"
@@ -137798,6 +137994,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Expanding products",
           "url": "thompson/expand.html"
@@ -138001,6 +138198,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Logarithmic, exponential and trigonometric forms",
           "url": "thompson/standard.html"
@@ -138205,6 +138403,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Definite integrals and areas",
           "url": "thompson/areas.html"
@@ -138407,6 +138606,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Volumes by integration",
           "url": "thompson/volume.html"
@@ -138609,6 +138809,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Quadratic means",
           "url": "thompson/means.html"
@@ -138809,6 +139010,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/ibp",
         "reading": {
           "title": "Integration by parts",
           "url": "thompson/parts.html"
@@ -139010,6 +139212,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/trig_powers",
         "reading": {
           "title": "Squared cosine by parts and identities",
           "url": "thompson/squares.html"
@@ -139209,6 +139412,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/ibp_cycling",
         "reading": {
           "title": "Repeating integration by parts",
           "url": "thompson/repeated.html"
@@ -139411,6 +139615,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/usub",
         "reading": {
           "title": "Substitution and standard forms",
           "url": "thompson/substitute.html"
@@ -139634,6 +139839,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/partial_fractions",
         "reading": {
           "title": "Integrating partial fractions",
           "url": "thompson/integratefractions.html"
@@ -139833,6 +140039,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/trig_sub",
         "reading": {
           "title": "A radical by parts and inverse sine",
           "url": "thompson/radical.html"
@@ -140031,6 +140238,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Homogeneous first-order equations",
           "url": "thompson/solutions.html"
@@ -140229,6 +140437,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/elementary_antideriv",
         "reading": {
           "title": "Constant forcing and equilibrium",
           "url": "thompson/forced.html"
@@ -143574,6 +143783,68 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drillSets": [
+          [
+            "calculus/direct",
+            "calculus/ibp",
+            "calculus/trig_powers"
+          ],
+          [
+            "calculus/ibp_cycling",
+            "calculus/usub",
+            "calculus/partial_fractions"
+          ],
+          [
+            "calculus/trig_sub",
+            "calculus/direct",
+            "calculus/ibp"
+          ],
+          [
+            "calculus/trig_powers",
+            "calculus/ibp_cycling",
+            "calculus/usub"
+          ],
+          [
+            "calculus/partial_fractions",
+            "calculus/trig_sub",
+            "calculus/direct"
+          ],
+          [
+            "calculus/ibp",
+            "calculus/trig_powers",
+            "calculus/ibp_cycling"
+          ],
+          [
+            "calculus/usub",
+            "calculus/partial_fractions",
+            "calculus/trig_sub"
+          ],
+          [
+            "calculus/direct",
+            "calculus/ibp",
+            "calculus/trig_powers"
+          ],
+          [
+            "calculus/ibp_cycling",
+            "calculus/usub",
+            "calculus/partial_fractions"
+          ],
+          [
+            "calculus/trig_sub",
+            "calculus/direct",
+            "calculus/ibp"
+          ],
+          [
+            "calculus/trig_powers",
+            "calculus/ibp_cycling",
+            "calculus/usub"
+          ],
+          [
+            "calculus/partial_fractions",
+            "calculus/trig_sub",
+            "calculus/direct"
+          ]
+        ],
         "reading": {
           "title": "Choosing a transformation",
           "url": "thompson/methods.html"
@@ -143808,6 +144079,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/direct",
         "reading": {
           "title": "Reversing the power rule",
           "url": "thompson/powersint.html"
@@ -144008,6 +144280,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/ibp",
         "reading": {
           "title": "Integration by parts",
           "url": "thompson/parts.html"
@@ -144209,6 +144482,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/trig_powers",
         "reading": {
           "title": "Squared cosine by parts and identities",
           "url": "thompson/squares.html"
@@ -144408,6 +144682,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/ibp_cycling",
         "reading": {
           "title": "Repeating integration by parts",
           "url": "thompson/repeated.html"
@@ -144610,6 +144885,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/usub",
         "reading": {
           "title": "Substitution and standard forms",
           "url": "thompson/substitute.html"
@@ -144833,6 +145109,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/partial_fractions",
         "reading": {
           "title": "Integrating partial fractions",
           "url": "thompson/integratefractions.html"
@@ -145032,6 +145309,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/trig_sub",
         "reading": {
           "title": "A radical by parts and inverse sine",
           "url": "thompson/radical.html"
@@ -145283,6 +145561,68 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drillSets": [
+          [
+            "calculus/direct",
+            "calculus/ibp",
+            "calculus/trig_powers"
+          ],
+          [
+            "calculus/ibp_cycling",
+            "calculus/usub",
+            "calculus/partial_fractions"
+          ],
+          [
+            "calculus/trig_sub",
+            "calculus/direct",
+            "calculus/ibp"
+          ],
+          [
+            "calculus/trig_powers",
+            "calculus/ibp_cycling",
+            "calculus/usub"
+          ],
+          [
+            "calculus/partial_fractions",
+            "calculus/trig_sub",
+            "calculus/direct"
+          ],
+          [
+            "calculus/ibp",
+            "calculus/trig_powers",
+            "calculus/ibp_cycling"
+          ],
+          [
+            "calculus/usub",
+            "calculus/partial_fractions",
+            "calculus/trig_sub"
+          ],
+          [
+            "calculus/direct",
+            "calculus/ibp",
+            "calculus/trig_powers"
+          ],
+          [
+            "calculus/ibp_cycling",
+            "calculus/usub",
+            "calculus/partial_fractions"
+          ],
+          [
+            "calculus/trig_sub",
+            "calculus/direct",
+            "calculus/ibp"
+          ],
+          [
+            "calculus/trig_powers",
+            "calculus/ibp_cycling",
+            "calculus/usub"
+          ],
+          [
+            "calculus/partial_fractions",
+            "calculus/trig_sub",
+            "calculus/direct"
+          ]
+        ],
         "reading": {
           "title": "Choosing a transformation",
           "url": "thompson/methods.html"
@@ -145517,6 +145857,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/direct",
         "reading": {
           "title": "Reversing the power rule",
           "url": "thompson/powersint.html"
@@ -145717,6 +146058,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/ibp",
         "reading": {
           "title": "Integration by parts",
           "url": "thompson/parts.html"
@@ -145918,6 +146260,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/trig_powers",
         "reading": {
           "title": "Squared cosine by parts and identities",
           "url": "thompson/squares.html"
@@ -146117,6 +146460,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/ibp_cycling",
         "reading": {
           "title": "Repeating integration by parts",
           "url": "thompson/repeated.html"
@@ -146319,6 +146663,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/usub",
         "reading": {
           "title": "Substitution and standard forms",
           "url": "thompson/substitute.html"
@@ -146542,6 +146887,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/partial_fractions",
         "reading": {
           "title": "Integrating partial fractions",
           "url": "thompson/integratefractions.html"
@@ -146741,6 +147087,7 @@ const practiceBooks = {
             ]
           ]
         ],
+        "drill": "calculus/trig_sub",
         "reading": {
           "title": "A radical by parts and inverse sine",
           "url": "thompson/radical.html"
@@ -146990,6 +147337,68 @@ const practiceBooks = {
               "13∫ cos x dx + 14∫ eˣ dx",
               "13 sin x + 14eˣ + C · 1) Correct integration from supplied work. 2) Back in x with + C."
             ]
+          ]
+        ],
+        "drillSets": [
+          [
+            "calculus/direct",
+            "calculus/ibp",
+            "calculus/trig_powers"
+          ],
+          [
+            "calculus/ibp_cycling",
+            "calculus/usub",
+            "calculus/partial_fractions"
+          ],
+          [
+            "calculus/trig_sub",
+            "calculus/direct",
+            "calculus/ibp"
+          ],
+          [
+            "calculus/trig_powers",
+            "calculus/ibp_cycling",
+            "calculus/usub"
+          ],
+          [
+            "calculus/partial_fractions",
+            "calculus/trig_sub",
+            "calculus/direct"
+          ],
+          [
+            "calculus/ibp",
+            "calculus/trig_powers",
+            "calculus/ibp_cycling"
+          ],
+          [
+            "calculus/usub",
+            "calculus/partial_fractions",
+            "calculus/trig_sub"
+          ],
+          [
+            "calculus/direct",
+            "calculus/ibp",
+            "calculus/trig_powers"
+          ],
+          [
+            "calculus/ibp_cycling",
+            "calculus/usub",
+            "calculus/partial_fractions"
+          ],
+          [
+            "calculus/trig_sub",
+            "calculus/direct",
+            "calculus/ibp"
+          ],
+          [
+            "calculus/trig_powers",
+            "calculus/ibp_cycling",
+            "calculus/usub"
+          ],
+          [
+            "calculus/partial_fractions",
+            "calculus/trig_sub",
+            "calculus/direct"
           ]
         ],
         "reading": {

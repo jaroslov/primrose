@@ -309,7 +309,7 @@ function questionSheets(state) {
 function questionPaper(section,state,save,signal) {
   const canvas=section.querySelector(':scope > canvas');
   const rows=[...section.querySelectorAll('li.task')];
-  let opened, swipe;
+  let opened;
   function close(scroll=true) {
     if(!opened) return;
     const {controller,row,button}=opened;
@@ -387,14 +387,21 @@ function questionPaper(section,state,save,signal) {
     tab.onclick=()=>expand(i);
     row.append(tab);
   });
+  answerSwipe(section,rows,(row,i,y)=>row!==opened?.row &&
+    y>row.querySelector('.question-text').getBoundingClientRect().bottom,expand,signal);
+  signal.addEventListener('abort',()=>close(false),{once:true});
+}
+
+function answerSwipe(section,rows,accepts,open,signal) {
+  let swipe;
   section.addEventListener('pointerdown',event=>{
     swipe=null;
     if(event.pointerType!=='touch'||!event.isPrimary||eraserMode||event.target.closest('.paper')) return;
     const {clientX:x,clientY:y}=event;
-    const index=rows.findIndex(row=>{
+    const index=rows.findIndex((row,i)=>{
       const rect=row.getBoundingClientRect();
-      return row!==opened?.row && x>=rect.left && x<=rect.right &&
-        y>row.querySelector('.question-text').getBoundingClientRect().bottom && y<=rect.bottom;
+      return x>=rect.left && x<=rect.right &&
+        y>=rect.top && y<=rect.bottom && accepts(row,i,y);
     });
     if(index>=0) swipe={index,x,y,id:event.pointerId};
   },{signal});
@@ -404,7 +411,6 @@ function questionPaper(section,state,save,signal) {
     const {index,x,y}=swipe;
     swipe=null;
     const distance=x-event.clientX;
-    if(distance>=48 && distance>2*Math.abs(event.clientY-y)) expand(index);
+    if(distance>=48 && distance>2*Math.abs(event.clientY-y)) open(index);
   },{signal});
-  signal.addEventListener('abort',()=>close(false),{once:true});
 }

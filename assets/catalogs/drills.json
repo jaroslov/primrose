@@ -1,0 +1,236 @@
+{
+  "addition": "numeracy/add",
+  "equations": {
+    "add": "algebra/linear_solve",
+    "multiply": "numeracy/coefficient_equation",
+    "twostep": "algebra/linear_solve",
+    "balance": "algebra/linear_solve",
+    "classify": "algebra/equation_strategy_numeric"
+  },
+  "ratios": "numeracy/simplify_fraction",
+  "ratioreasoning": "numeracy/simplify_fraction",
+  "proportions": "numeracy/simplify_fraction",
+  "fractions": {
+    "factors": "numeracy/factorize",
+    "parts": "numeracy/simplify_fraction",
+    "benchmarks": "numeracy/decimal_fraction",
+    "products": "numeracy/fraction_multiply_reduce"
+  },
+  "measures": {
+    "area": "numeracy/select_formula",
+    "volume": "numeracy/select_formula"
+  },
+  "decimals": {
+    "multiply": "numeracy/multiply",
+    "divide": "numeracy/divide"
+  },
+  "percents": "numeracy/percent",
+  "percentchange": "numeracy/percent",
+  "finance": "numeracy/percent",
+  "budgets": {
+    "interest": "numeracy/percent"
+  },
+  "integers": {
+    "add": "numeracy/add",
+    "sums": "numeracy/add",
+    "subtract": "numeracy/subtract",
+    "products": "numeracy/multiply"
+  },
+  "expressions": {
+    "numeric": "numeracy/order",
+    "equivalent": "algebra/combine_like_terms",
+    "variables": "numeracy/plug_and_play"
+  },
+  "inverse": {
+    "balance": "numeracy/isolate",
+    "stories": "algebra/logical_translation",
+    "inequalities": "numeracy/isolate"
+  },
+  "circles": "numeracy/select_formula",
+  "prisms": "numeracy/select_formula",
+  "solids": "numeracy/select_formula",
+  "rationaloperations": {
+    "simplify": "numeracy/simplify_fraction",
+    "quotients": "numeracy/divide",
+    "evaluate": "numeracy/order",
+    "sums": "numeracy/add"
+  },
+  "equationmodels": "numeracy/isolate",
+  "steepness": "algebra/slope_two_points",
+  "relations": {
+    "differences": "algebra/slope_two_points",
+    "functions": "algebra/growth_type"
+  },
+  "realnumbers": {
+    "notation": "algebra/scientific_notation",
+    "rational": "numeracy/decimal_fraction"
+  },
+  "inequalities": "numeracy/isolate",
+  "intersections": {
+    "crossing": "algebra/linear_solve",
+    "tanks": "algebra/logical_translation",
+    "rental": "algebra/logical_translation"
+  },
+  "functions": {
+    "families": "algebra/growth_type",
+    "features": "algebra/growth_type"
+  },
+  "sequences": {
+    "families": "algebra/growth_type",
+    "rules": "algebra/growth_type",
+    "patterns": "algebra/growth_type"
+  },
+  "linear": {
+    "arithmetic": "algebra/slope_two_points",
+    "pointslope": "algebra/slope_two_points",
+    "graphlines": "algebra/slope_two_points",
+    "represent": [
+      "algebra/slope_two_points",
+      "algebra/linear_solve",
+      "algebra/slope_two_points"
+    ]
+  },
+  "linechanges": {
+    "perpendicular": "algebra/slope_two_points",
+    "compare": "algebra/slope_two_points"
+  },
+  "solving": {
+    "linear": [
+      "algebra/linear_solve",
+      "algebra/linear_solve",
+      "algebra/equation_strategy_numeric"
+    ],
+    "literal": "algebra/equation_strategy_symbolic",
+    "limits": "numeracy/isolate"
+  },
+  "systems": {
+    "substitution": [
+      "algebra/logical_translation",
+      "algebra/linear_solve",
+      "algebra/linear_solve"
+    ],
+    "eliminate": "algebra/combine_like_terms",
+    "constraints": "algebra/logical_translation",
+    "graphing": [
+      "algebra/slope_two_points",
+      "algebra/logical_translation",
+      "algebra/slope_two_points"
+    ]
+  },
+  "powers": {
+    "integer": "algebra/exponent_rules",
+    "properties": "algebra/exponent_rules",
+    "rational": "algebra/exponent_rules",
+    "geometric": "algebra/growth_type",
+    "roots": "numeracy/factorize"
+  },
+  "growth": {
+    "interest": "numeracy/percent",
+    "parameters": "algebra/growth_type",
+    "fit": "algebra/growth_type"
+  },
+  "parabolas": {
+    "explore": "algebra/quadratic_table",
+    "features": "algebra/quadratic_evaluate",
+    "vertical": "algebra/function_transform_graph",
+    "vertex": "algebra/function_transform_graph"
+  },
+  "polynomials": {
+    "combine": "algebra/combine_like_terms",
+    "products": "algebra/multiply_binomials"
+  },
+  "quadratics": {
+    "solutions": "algebra/solve_quadratic",
+    "vertexform": [
+      "algebra/function_transform_graph",
+      "algebra/solve_quadratic",
+      "algebra/quadratic_zero_discriminant"
+    ],
+    "factor": [
+      "algebra/factor_trinomial",
+      "algebra/quadratic_complete_square",
+      "algebra/factor_method"
+    ],
+    "formula": [
+      "algebra/solve_quadratic",
+      "algebra/solve_quadratic",
+      "algebra/quadratic_recognition"
+    ],
+    "model": "algebra/quadratic_recognition"
+  },
+  "coordinategeometry": {
+    "lines": "algebra/slope_two_points"
+  },
+  "similarity": {
+    "proportions": "numeracy/simplify_fraction"
+  },
+  "spatial": {
+    "volume": "numeracy/select_formula",
+    "surface": "numeracy/select_formula"
+  },
+  "quadraticforms": {
+    "forms": "algebra/quadratic_recognition",
+    "write": [
+      "algebra/quadratic_vieta",
+      "algebra/multiply_binomials",
+      "algebra/quadratic_complete_square"
+    ],
+    "solve": "algebra/solve_quadratic"
+  },
+  "polynomialroots": {
+    "operations": "algebra/combine_like_terms",
+    "factor": "algebra/factor_method",
+    "roots": "algebra/factor_cubic"
+  },
+  "rationalfunctions": {
+    "operations": "algebra/factor_method"
+  },
+  "powerfunctions": {
+    "radicals": "algebra/exponent_rules"
+  },
+  "exponentials": {
+    "compare": "algebra/growth_type",
+    "properties": "algebra/exponent_rules",
+    "modeling": "algebra/growth_type"
+  },
+  "logarithms": {
+    "exponential": "algebra/exponent_rules"
+  },
+  "planetrig": {
+    "addition": "trig/reduce",
+    "double": "trig/faces",
+    "identities": "trig/complete",
+    "equations": "trig/name"
+  },
+  "coordinates": {
+    "lines": "algebra/slope_two_points"
+  },
+  "algebratools": {
+    "holes": "algebra/factor_method",
+    "quotient": "algebra/factor_method"
+  },
+  "calculus": {
+    "symbols": "calculus/limits",
+    "smallness": "calculus/limit_values",
+    "default": "calculus/elementary_deriv"
+  },
+  "integration": {
+    "direct": "calculus/direct",
+    "parts": "calculus/ibp",
+    "repeated": "calculus/ibp_cycling",
+    "identity": "calculus/trig_powers",
+    "substitute": "calculus/usub",
+    "fractions": "calculus/partial_fractions",
+    "trigsub": "calculus/trig_sub",
+    "default": "calculus/elementary_antideriv"
+  },
+  "setup": {
+    "direct": "calculus/direct",
+    "parts": "calculus/ibp",
+    "repeated": "calculus/ibp_cycling",
+    "identity": "calculus/trig_powers",
+    "substitute": "calculus/usub",
+    "fractions": "calculus/partial_fractions",
+    "trigsub": "calculus/trig_sub"
+  }
+}

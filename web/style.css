@@ -47,3 +47,12 @@ svg.ruled{display:block;width:100%;height:auto;background:white;margin:0}
   .paper-print{display:block}
   .paper-print svg.ruled{width:7in;height:8.75in;margin:auto;break-before:page;break-inside:avoid}
 }
+.drill-links{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:14px;margin:10px 0}
+.drill-links button{min-width:36px;font-weight:600}
+dialog.drill{background:#0f1220;color:white;border:0;border-radius:16px;padding:0;width:min(94vw,520px);max-height:94dvh}
+.drill::backdrop{background:#132a26a6}
+.drill>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;background:#1a1f35}
+.drill button{color:#183e34;font-size:14px;min-height:42px}
+.drill iframe{width:100%;height:72dvh;border:0;vertical-align:top}
+.drill>p,.drill>button{margin:18px}
+@media print{.drill-links,dialog.drill,.drill::backdrop{display:none}}

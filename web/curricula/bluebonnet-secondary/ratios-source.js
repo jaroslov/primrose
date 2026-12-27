@@ -122,7 +122,8 @@ const ratioBook = {
           "Sam adds 2 beads of each color to one batch. Is it still the same mix? Explain.",
           "Correct decision; valid comparison of proportions."
         ]
-      ]
+      ],
+      "drill": "numeracy/simplify_fraction"
     },
     "scale": {
       "title": "Scale both amounts",
@@ -164,7 +165,8 @@ const ratioBook = {
           "A mix has {aDouble} red to {bDouble} blue. Use this method to show half and double the mix.",
           "Correct smaller and larger pairs; requested model shows both."
         ]
-      ]
+      ],
+      "drill": "numeracy/simplify_fraction"
     },
     "table": {
       "title": "Build a ratio table",
@@ -206,7 +208,8 @@ const ratioBook = {
           "A mix has {aDouble} red to {bDouble} blue. Use this method to show half and double the mix.",
           "Correct smaller and larger pairs; requested model shows both."
         ]
-      ]
+      ],
+      "drill": "numeracy/simplify_fraction"
     },
     "lines": {
       "title": "Align two number lines",
@@ -248,7 +251,8 @@ const ratioBook = {
           "A mix has {aDouble} red to {bDouble} blue. Use this method to show half and double the mix.",
           "Correct smaller and larger pairs; requested model shows both."
         ]
-      ]
+      ],
+      "drill": "numeracy/simplify_fraction"
     },
     "graph": {
       "title": "Plot equivalent ratios",
@@ -290,7 +294,8 @@ const ratioBook = {
           "A mix has {aDouble} red to {bDouble} blue. Use this method to show half and double the mix.",
           "Correct smaller and larger pairs; requested model shows both."
         ]
-      ]
+      ],
+      "drill": "numeracy/simplify_fraction"
     },
     "transfer": {
       "title": "Try a new situation",
@@ -334,7 +339,8 @@ const ratioBook = {
           "One ink mix uses {b} gold drops to {a} green. Another uses {bPlusThree} gold to {aPlusThree} green. Are they equivalent? Explain.",
           "Correct decision; justified multiplicative comparison."
         ]
-      ]
+      ],
+      "drill": "numeracy/simplify_fraction"
     },
     "compare": {
       "title": "One ratio, four models",
@@ -378,7 +384,8 @@ const ratioBook = {
           "Which model would you use to find the blue count for {aFive} red? Explain why and solve.",
           "Defensible method choice; correct result with work."
         ]
-      ]
+      ],
+      "drill": "numeracy/simplify_fraction"
     }
   }
 };

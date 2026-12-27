@@ -106,10 +106,14 @@ def task(stage, p):
     raise ValueError(stage)
 
 
+def mixed_method(seed, index):
+    keys = tuple(METHODS)
+    return keys[(seed*3+index) % len(keys)]
+
+
 def sheet(stage, kind, seed):
-    keys = list(METHODS)
     # Each set pairs the same three cases across all stages, including mixed review.
-    return [task(stage,problem(kind or keys[(seed*3+j)%len(keys)],seed*3+j)) for j in range(3)]
+    return [task(stage,problem(kind or mixed_method(seed,j),seed*3+j)) for j in range(3)]
 
 
 def rooms(entries, stage):

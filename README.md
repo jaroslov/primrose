@@ -51,6 +51,27 @@ The server binds to loopback by default. To use a tablet on a trusted
 network, supply the computer's LAN address as the first argument to
 `./start.sh`. There is no authentication.
 
+## Swipe left for a math drill
+
+On linked math worksheets, swipe left with a finger in an answer area or tap
+the question number above the worksheet. AutoTutor opens a related practice
+card with four choices. A miss narrows the choices to two, then one. Some
+cards have hints or a follow-up. **Another problem** stays on the same skill.
+**Back to worksheet** leaves the worksheet, grading ID and progress untouched.
+
+This optional integration opens the separately hosted AutoTutor app by
+Jacob Smith (CC BY-SA 4.0) at `/autotutor/<deck>/` on the same origin.
+Use a trusted deployment since both apps share browser storage access.
+Primrose does not bundle the decks. A standalone Primrose site needs the
+sibling AutoTutor site to run drills.
+
+Edit `assets/catalogs/drills.json` and run `./scripts/update.py`. A course
+can specify a single deck/family or map room keys to families. A three-entry
+array assigns one family per question. Mixed integration sets follow the
+compiler’s method order across strategy, setup and execution. Run
+`node tests/drill-browser.cjs` with Playwright against the local site to
+check the linked families and exercise the controls.
+
 ## Where learner data goes
 
 The three views share one browser profile and origin. They have no access
