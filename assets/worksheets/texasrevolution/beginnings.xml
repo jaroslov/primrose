@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="beginnings">
+  <w:title>Resistance and government</w:title>
+  <w:example>A · In 1831 Mexico lent Gonzales a cannon for defense. Four years later, as opposition to central rule spread, the army wanted it back. On October 2, 1835, local volunteers resisted the soldiers sent to collect it. The soldiers withdrew. The Battle of Gonzales marked the start of the Texas Revolution.
+
+B · At the Consultation in November 1835, delegates in San Felipe disagreed over independence. They backed Mexico’s federal constitution of 1824 but kept open the possibility of separating. They organized a temporary government and chose Sam Houston to lead a regular army.</w:example>
+  <w:direction>Use the two accounts above. Label your answers A and B.</w:direction>
+  <w:parent>Which detail best explains why each event mattered?</w:parent>
+  <w:rubric>One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · reading 1" url="https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=1" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:event id="1" reading="1" worksheet="1" key="1" />
+    <s:event id="2" reading="1" worksheet="1" key="1" />
+  </s:reading>
+  <w:gate competency="texasrevolution" level="beginnings" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A — Battle of Gonzales, October 2, 1835. B — Consultation, November 1835.">Name each event and give its date or date range.</w:item>
+      <w:item id="2" answer="A — Mexico sought the cannon’s return. A militia resisted and the soldiers withdrew. B — Delegates organized a government and army while debating independence.">In your own words, give two facts about each event.</w:item>
+      <w:item id="3" answer="A — The dispute became armed resistance and opened the revolution. B — They organized resistance without yet declaring independence.">Explain why each event mattered. Use a detail from each account.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

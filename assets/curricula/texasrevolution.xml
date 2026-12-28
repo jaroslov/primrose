@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="texasrevolution" version="1" kind="equations" level="Grade 7 · Texas History" subject="Social Studies" title="The Texas Revolution" textbook="Texas History for Teachers">
+  <s:credit>University of North Texas Libraries · Grade 7 · Unit 5 · What’s the Story? · CC BY-NC 4.0 · Primrose condensed the readings, paired events and adapted questions, grading and drills. Original illustrations omitted.</s:credit>
+  <c:guidance>
+    <c:completion>You traced eight events of the Texas Revolution.</c:completion>
+    <c:teacher>Use the readings as evidence. Accept accurate paraphrases and overlapping dates.</c:teacher>
+    <c:parent>Events and consequences</c:parent>
+    <c:goal>Connect actions to their consequences using the printed accounts.</c:goal>
+    <c:activity>Ask which two events overlapped in March 1836.</c:activity>
+    <c:hint>The convention began while the siege of the Alamo was still underway.</c:hint>
+  </c:guidance>
+  <c:mastery required="beginnings siege flight settlement" />
+</c:curriculum>

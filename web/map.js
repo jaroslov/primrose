@@ -97,7 +97,7 @@ function describe(el,id,key){
   }
   if(node.assignment) link(actions,'Bluebonnet assignment',
     'assignment.html?course='+id+'&room='+key+'&from='+role);
-  if(node.sheets && !node.image){
+  if(node.sheets?.length>1 && !node.image){
     const select=add(actions,'select');
     select.setAttribute('aria-label','Worksheet variant for '+node.title);
     node.sheets.forEach((_,i)=>select.add(new Option(role==='teacher'?'Seed '+i:'Set '+(i+1),i)));
@@ -129,6 +129,7 @@ function describe(el,id,key){
     add(info,'small',node.image?'Source questions and criteria':'Questions and key');
     for(const [task,answer] of node.sheets[seed]) add(info,'div',task+' → '+answer);
     const refs=add(info,'div','','actions');
+    for(const ref of node.sources || []) link(refs,ref.label+' ↗',ref.url);
     if(!books[id].textbook) link(refs,node.lesson+' ↗',node.url+'#page='+node.page);
     if(node.reflection) link(refs,'Skill reference ↗',node.url+'#page='+node.reflection);
   }else if(id==='ratios'){
@@ -193,8 +194,9 @@ function filterRooms(){
   const shown=branches.filter(b=>!b.closest('.level').hidden);
   const count=shown.reduce((n,b)=>n+b.querySelectorAll('.room').length,0);
   const mathCount=shown.filter(b=>b.closest('#math')).reduce((n,b)=>n+b.querySelectorAll('.room').length,0);
+  const social=root.querySelectorAll('#social .room').length;
   document.querySelector('#count').textContent=grade.value
-    ? mathCount+' math rooms · '+(count-mathCount)+' language arts rooms'
+    ? mathCount+' math rooms · '+(count-mathCount-social)+' language arts rooms · '+social+' social studies rooms'
     : count+(count===1?' room':' rooms');
 }
 grade.onchange=()=>{

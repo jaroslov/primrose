@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="siege">
+  <w:title>A siege and a declaration</w:title>
+  <w:example>A · On February 23, 1836, Santa Anna’s army surrounded the Alamo, a former mission in San Antonio. Anglo and Tejano defenders held out until March 6. The assault that day killed the defenders, though some civilians survived. News of the defeat strengthened resistance elsewhere.
+
+B · While the siege continued, a constitutional convention met at Washington-on-the-Brazos from March 1 to 17, 1836. Delegates declared independence on March 2. They drafted a constitution and formed an interim government for the new Republic of Texas. Lorenzo de Zavala became vice president.</w:example>
+  <w:direction>Use the two accounts above. Label your answers A and B.</w:direction>
+  <w:parent>Which detail best explains why each event mattered?</w:parent>
+  <w:rubric>One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · reading 2" url="https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=2" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:event id="3" reading="2" worksheet="2" key="1" />
+    <s:event id="4" reading="2" worksheet="2" key="1" />
+  </s:reading>
+  <w:gate competency="texasrevolution" level="siege" after="beginnings" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A — Siege of the Alamo, February 23–March 6, 1836. B — Constitutional Convention, March 1–17, 1836.">Name each event and give its date or date range.</w:item>
+      <w:item id="2" answer="A — Santa Anna’s forces surrounded the mission and captured it in the final assault. B — Delegates declared independence and created a constitution and interim government.">In your own words, give two facts about each event.</w:item>
+      <w:item id="3" answer="A — A military defeat became a rallying point for resistance. B — The delegates claimed independent statehood and organized the republic.">Explain why each event mattered. Use a detail from each account.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

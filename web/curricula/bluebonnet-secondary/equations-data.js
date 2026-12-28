@@ -147756,6 +147756,517 @@ const practiceBooks = {
     "id": "execute",
     "level": "Calculus",
     "title": "Finish a supplied setup"
+  },
+  "texasrevolution": {
+    "entry": "beginnings",
+    "guidance": {
+      "completion": "You traced eight events of the Texas Revolution.",
+      "teacher": "Use the readings as evidence. Accept accurate paraphrases and overlapping dates.",
+      "parent": "Events and consequences",
+      "goal": "Connect actions to their consequences using the printed accounts.",
+      "activity": "Ask which two events overlapped in March 1836.",
+      "hint": "The convention began while the siege of the Alamo was still underway."
+    },
+    "required": [
+      "beginnings",
+      "siege",
+      "flight",
+      "settlement"
+    ],
+    "version": 1,
+    "credit": "University of North Texas Libraries · Grade 7 · Unit 5 · What’s the Story? · CC BY-NC 4.0 · Primrose condensed the readings, paired events and adapted questions, grading and drills. Original illustrations omitted.",
+    "rooms": {
+      "beginnings": {
+        "title": "Resistance and government",
+        "example": "A · In 1831 Mexico lent Gonzales a cannon for defense. Four years later, as opposition to central rule spread, the army wanted it back. On October 2, 1835, local volunteers resisted the soldiers sent to collect it. The soldiers withdrew. The Battle of Gonzales marked the start of the Texas Revolution.\n\nB · At the Consultation in November 1835, delegates in San Felipe disagreed over independence. They backed Mexico’s federal constitution of 1824 but kept open the possibility of separating. They organized a temporary government and chose Sam Houston to lead a regular army.",
+        "pass": [
+          "siege"
+        ],
+        "parent": "Which detail best explains why each event mattered?",
+        "surface": "blank",
+        "direction": "Use the two accounts above. Label your answers A and B.",
+        "rubric": "One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Unit 5 · reading 1",
+        "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=1",
+        "sources": [
+          {
+            "label": "Worksheet p. 1",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/worksheet-grade-level.pdf#page=1"
+          },
+          {
+            "label": "Key p. 1",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=1"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which event does the account date to October 2, 1835?",
+              "answers": [
+                "Battle of Gonzales",
+                "Consultation",
+                "Constitutional Convention",
+                "Goliad Massacre"
+              ],
+              "hint": "Mexico sought the cannon’s return. A militia resisted and the soldiers withdrew.",
+              "work": "The dispute became armed resistance and opened the revolution."
+            },
+            {
+              "prompt": "Which event does the account date to November 1835?",
+              "answers": [
+                "Consultation",
+                "Siege of the Alamo",
+                "Runaway Scrape",
+                "Battle of San Jacinto"
+              ],
+              "hint": "Delegates organized a government and army while debating independence.",
+              "work": "They organized resistance without yet declaring independence."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? A town refused to give up a borrowed cannon.",
+              "answers": [
+                "Battle of Gonzales",
+                "Consultation",
+                "Constitutional Convention",
+                "Goliad Massacre"
+              ],
+              "hint": "Mexico sought the cannon’s return. A militia resisted and the soldiers withdrew.",
+              "work": "The dispute became armed resistance and opened the revolution."
+            },
+            {
+              "prompt": "Which event fits this description? Delegates backed the constitution of 1824 and chose an army commander.",
+              "answers": [
+                "Consultation",
+                "Siege of the Alamo",
+                "Runaway Scrape",
+                "Battle of San Jacinto"
+              ],
+              "hint": "Delegates organized a government and army while debating independence.",
+              "work": "They organized resistance without yet declaring independence."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? The dispute became armed resistance and opened the revolution.",
+              "answers": [
+                "Battle of Gonzales",
+                "Consultation",
+                "Constitutional Convention",
+                "Goliad Massacre"
+              ],
+              "hint": "Mexico sought the cannon’s return. A militia resisted and the soldiers withdrew.",
+              "work": "The dispute became armed resistance and opened the revolution."
+            },
+            {
+              "prompt": "Which event fits this description? They organized resistance without yet declaring independence.",
+              "answers": [
+                "Consultation",
+                "Siege of the Alamo",
+                "Runaway Scrape",
+                "Battle of San Jacinto"
+              ],
+              "hint": "Delegates organized a government and army while debating independence.",
+              "work": "They organized resistance without yet declaring independence."
+            }
+          ]
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Name each event and give its date or date range.",
+              "A — Battle of Gonzales, October 2, 1835. B — Consultation, November 1835."
+            ],
+            [
+              "In your own words, give two facts about each event.",
+              "A — Mexico sought the cannon’s return. A militia resisted and the soldiers withdrew. B — Delegates organized a government and army while debating independence."
+            ],
+            [
+              "Explain why each event mattered. Use a detail from each account.",
+              "A — The dispute became armed resistance and opened the revolution. B — They organized resistance without yet declaring independence."
+            ]
+          ]
+        ]
+      },
+      "siege": {
+        "title": "A siege and a declaration",
+        "example": "A · On February 23, 1836, Santa Anna’s army surrounded the Alamo, a former mission in San Antonio. Anglo and Tejano defenders held out until March 6. The assault that day killed the defenders, though some civilians survived. News of the defeat strengthened resistance elsewhere.\n\nB · While the siege continued, a constitutional convention met at Washington-on-the-Brazos from March 1 to 17, 1836. Delegates declared independence on March 2. They drafted a constitution and formed an interim government for the new Republic of Texas. Lorenzo de Zavala became vice president.",
+        "pass": [
+          "flight"
+        ],
+        "parent": "Which detail best explains why each event mattered?",
+        "surface": "blank",
+        "direction": "Use the two accounts above. Label your answers A and B.",
+        "rubric": "One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}",
+        "prerequisites": [
+          "beginnings"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · reading 2",
+        "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=2",
+        "sources": [
+          {
+            "label": "Worksheet p. 2",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/worksheet-grade-level.pdf#page=2"
+          },
+          {
+            "label": "Key p. 1",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=1"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which event does the account date to February 23–March 6, 1836?",
+              "answers": [
+                "Siege of the Alamo",
+                "Constitutional Convention",
+                "Goliad Massacre",
+                "Treaties of Velasco"
+              ],
+              "hint": "Santa Anna’s forces surrounded the mission and captured it in the final assault.",
+              "work": "A military defeat became a rallying point for resistance."
+            },
+            {
+              "prompt": "Which event does the account date to March 1–17, 1836?",
+              "answers": [
+                "Constitutional Convention",
+                "Runaway Scrape",
+                "Battle of San Jacinto",
+                "Battle of Gonzales"
+              ],
+              "hint": "Delegates declared independence and created a constitution and interim government.",
+              "work": "The delegates claimed independent statehood and organized the republic."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? Defenders held a former mission in San Antonio during a siege.",
+              "answers": [
+                "Siege of the Alamo",
+                "Constitutional Convention",
+                "Goliad Massacre",
+                "Treaties of Velasco"
+              ],
+              "hint": "Santa Anna’s forces surrounded the mission and captured it in the final assault.",
+              "work": "A military defeat became a rallying point for resistance."
+            },
+            {
+              "prompt": "Which event fits this description? Delegates meeting at Washington-on-the-Brazos declared independence.",
+              "answers": [
+                "Constitutional Convention",
+                "Runaway Scrape",
+                "Battle of San Jacinto",
+                "Battle of Gonzales"
+              ],
+              "hint": "Delegates declared independence and created a constitution and interim government.",
+              "work": "The delegates claimed independent statehood and organized the republic."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? A military defeat became a rallying point for resistance.",
+              "answers": [
+                "Siege of the Alamo",
+                "Constitutional Convention",
+                "Goliad Massacre",
+                "Treaties of Velasco"
+              ],
+              "hint": "Santa Anna’s forces surrounded the mission and captured it in the final assault.",
+              "work": "A military defeat became a rallying point for resistance."
+            },
+            {
+              "prompt": "Which event fits this description? The delegates claimed independent statehood and organized the republic.",
+              "answers": [
+                "Constitutional Convention",
+                "Runaway Scrape",
+                "Battle of San Jacinto",
+                "Battle of Gonzales"
+              ],
+              "hint": "Delegates declared independence and created a constitution and interim government.",
+              "work": "The delegates claimed independent statehood and organized the republic."
+            }
+          ]
+        ],
+        "requires": [
+          "beginnings"
+        ],
+        "sheets": [
+          [
+            [
+              "Name each event and give its date or date range.",
+              "A — Siege of the Alamo, February 23–March 6, 1836. B — Constitutional Convention, March 1–17, 1836."
+            ],
+            [
+              "In your own words, give two facts about each event.",
+              "A — Santa Anna’s forces surrounded the mission and captured it in the final assault. B — Delegates declared independence and created a constitution and interim government."
+            ],
+            [
+              "Explain why each event mattered. Use a detail from each account.",
+              "A — A military defeat became a rallying point for resistance. B — The delegates claimed independent statehood and organized the republic."
+            ]
+          ]
+        ]
+      },
+      "flight": {
+        "title": "Flight and captivity",
+        "example": "A · Some families began packing in January 1836. In March, Sam Houston withdrew east to avoid facing a larger force too soon. Many civilians abandoned their homes. Enslaved people were forced to travel as well. The main flight, called the Runaway Scrape, extended into April.\n\nB · After James Fannin surrendered, Mexican troops took prisoners to Goliad. General Urrea requested mercy, but Santa Anna ordered executions. On March 27, 1836, hundreds of captives were killed. Some survived with help from Francita Alavez. The Goliad Massacre spread fear and hardened opposition.",
+        "pass": [
+          "settlement"
+        ],
+        "parent": "Which detail best explains why each event mattered?",
+        "surface": "blank",
+        "direction": "Use the two accounts above. Label your answers A and B.",
+        "rubric": "One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}",
+        "prerequisites": [
+          "siege"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · reading 3",
+        "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=3",
+        "sources": [
+          {
+            "label": "Worksheet p. 2",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/worksheet-grade-level.pdf#page=2"
+          },
+          {
+            "label": "Worksheet p. 3",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/worksheet-grade-level.pdf#page=3"
+          },
+          {
+            "label": "Key p. 2",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=2"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which event does the account date to March–April 1836?",
+              "answers": [
+                "Runaway Scrape",
+                "Goliad Massacre",
+                "Treaties of Velasco",
+                "Consultation"
+              ],
+              "hint": "Houston withdrew east. Civilians fled and enslaved people were forced on the journey.",
+              "work": "The retreat bought time for the army while displacing communities."
+            },
+            {
+              "prompt": "Which event does the account date to March 27, 1836?",
+              "answers": [
+                "Goliad Massacre",
+                "Battle of San Jacinto",
+                "Battle of Gonzales",
+                "Siege of the Alamo"
+              ],
+              "hint": "Fannin’s men surrendered. Santa Anna ordered prisoners executed despite a plea for mercy.",
+              "work": "The executions frightened civilians and intensified resistance."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? A retreat eastward displaced families and forced enslaved people onto the road.",
+              "answers": [
+                "Runaway Scrape",
+                "Goliad Massacre",
+                "Treaties of Velasco",
+                "Consultation"
+              ],
+              "hint": "Houston withdrew east. Civilians fled and enslaved people were forced on the journey.",
+              "work": "The retreat bought time for the army while displacing communities."
+            },
+            {
+              "prompt": "Which event fits this description? Captured soldiers were executed despite Urrea’s appeal for mercy.",
+              "answers": [
+                "Goliad Massacre",
+                "Battle of San Jacinto",
+                "Battle of Gonzales",
+                "Siege of the Alamo"
+              ],
+              "hint": "Fannin’s men surrendered. Santa Anna ordered prisoners executed despite a plea for mercy.",
+              "work": "The executions frightened civilians and intensified resistance."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? The retreat bought time for the army while displacing communities.",
+              "answers": [
+                "Runaway Scrape",
+                "Goliad Massacre",
+                "Treaties of Velasco",
+                "Consultation"
+              ],
+              "hint": "Houston withdrew east. Civilians fled and enslaved people were forced on the journey.",
+              "work": "The retreat bought time for the army while displacing communities."
+            },
+            {
+              "prompt": "Which event fits this description? The executions frightened civilians and intensified resistance.",
+              "answers": [
+                "Goliad Massacre",
+                "Battle of San Jacinto",
+                "Battle of Gonzales",
+                "Siege of the Alamo"
+              ],
+              "hint": "Fannin’s men surrendered. Santa Anna ordered prisoners executed despite a plea for mercy.",
+              "work": "The executions frightened civilians and intensified resistance."
+            }
+          ]
+        ],
+        "requires": [
+          "siege"
+        ],
+        "sheets": [
+          [
+            [
+              "Name each event and give its date or date range.",
+              "A — Runaway Scrape, March–April 1836. The reading includes January preparations. Accept January–April or the key’s March–April 1836 for the main flight. B — Goliad Massacre, March 27, 1836."
+            ],
+            [
+              "In your own words, give two facts about each event.",
+              "A — Houston withdrew east. Civilians fled and enslaved people were forced on the journey. B — Fannin’s men surrendered. Santa Anna ordered prisoners executed despite a plea for mercy. Reading and key differ on prisoner counts. Grade the execution of prisoners, not a precise tally."
+            ],
+            [
+              "Explain why each event mattered. Use a detail from each account.",
+              "A — The retreat bought time for the army while displacing communities. B — The executions frightened civilians and intensified resistance."
+            ]
+          ]
+        ]
+      },
+      "settlement": {
+        "title": "Victory and its limits",
+        "example": "A · Santa Anna divided his army as he pursued the Texas government. Houston saw an opportunity. On April 21, 1836, his troops surprised Santa Anna’s force at the Battle of San Jacinto. Fighting continued after the line broke. The victory and Santa Anna’s capture brought the military campaign to a close.\n\nB · Still a prisoner, Santa Anna signed the Treaties of Velasco on May 14, 1836. The public agreement called for Mexican troops to leave Texas. A secret agreement concerned recognition of independence. Mexico rejected the treaties because Santa Anna had signed in captivity.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which detail best explains why each event mattered?",
+        "surface": "blank",
+        "direction": "Use the two accounts above. Label your answers A and B.",
+        "rubric": "One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}",
+        "prerequisites": [
+          "flight"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · reading 4",
+        "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=4",
+        "sources": [
+          {
+            "label": "Worksheet p. 3",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/worksheet-grade-level.pdf#page=3"
+          },
+          {
+            "label": "Key p. 2",
+            "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=2"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which event does the account date to April 21, 1836?",
+              "answers": [
+                "Battle of San Jacinto",
+                "Treaties of Velasco",
+                "Consultation",
+                "Constitutional Convention"
+              ],
+              "hint": "Santa Anna divided his forces. Houston launched a surprise attack and won.",
+              "work": "The defeat of Santa Anna’s force decided the military campaign."
+            },
+            {
+              "prompt": "Which event does the account date to May 14, 1836?",
+              "answers": [
+                "Treaties of Velasco",
+                "Battle of Gonzales",
+                "Siege of the Alamo",
+                "Runaway Scrape"
+              ],
+              "hint": "Santa Anna signed two agreements in captivity. The public terms required withdrawal.",
+              "work": "The agreements sought a settlement but did not secure Mexican recognition."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? Houston took advantage of a divided army to launch a surprise attack.",
+              "answers": [
+                "Battle of San Jacinto",
+                "Treaties of Velasco",
+                "Consultation",
+                "Constitutional Convention"
+              ],
+              "hint": "Santa Anna divided his forces. Houston launched a surprise attack and won.",
+              "work": "The defeat of Santa Anna’s force decided the military campaign."
+            },
+            {
+              "prompt": "Which event fits this description? A captured leader signed public and secret agreements concerning Texas.",
+              "answers": [
+                "Treaties of Velasco",
+                "Battle of Gonzales",
+                "Siege of the Alamo",
+                "Runaway Scrape"
+              ],
+              "hint": "Santa Anna signed two agreements in captivity. The public terms required withdrawal.",
+              "work": "The agreements sought a settlement but did not secure Mexican recognition."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event fits this description? The defeat of Santa Anna’s force decided the military campaign.",
+              "answers": [
+                "Battle of San Jacinto",
+                "Treaties of Velasco",
+                "Consultation",
+                "Constitutional Convention"
+              ],
+              "hint": "Santa Anna divided his forces. Houston launched a surprise attack and won.",
+              "work": "The defeat of Santa Anna’s force decided the military campaign."
+            },
+            {
+              "prompt": "Which event fits this description? The agreements sought a settlement but did not secure Mexican recognition.",
+              "answers": [
+                "Treaties of Velasco",
+                "Battle of Gonzales",
+                "Siege of the Alamo",
+                "Runaway Scrape"
+              ],
+              "hint": "Santa Anna signed two agreements in captivity. The public terms required withdrawal.",
+              "work": "The agreements sought a settlement but did not secure Mexican recognition."
+            }
+          ]
+        ],
+        "requires": [
+          "flight"
+        ],
+        "sheets": [
+          [
+            [
+              "Name each event and give its date or date range.",
+              "A — Battle of San Jacinto, April 21, 1836. Reading sections 7 and 8 disagree on the capture date. Assess the battle date only. B — Treaties of Velasco, May 14, 1836."
+            ],
+            [
+              "In your own words, give two facts about each event.",
+              "A — Santa Anna divided his forces. Houston launched a surprise attack and won. B — Santa Anna signed two agreements in captivity. The public terms required withdrawal."
+            ],
+            [
+              "Explain why each event mattered. Use a detail from each account.",
+              "A — The defeat of Santa Anna’s force decided the military campaign. B — The agreements sought a settlement but did not secure Mexican recognition."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Texas History for Teachers",
+    "subject": "Social Studies",
+    "packet": {
+      "index": "https://education.texashistory.unt.edu/units/7/texas-revolution/whats-the-story/",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "Adapted from UNT Libraries · Texas History for Teachers · CC BY-NC 4.0"
+    },
+    "id": "texasrevolution",
+    "level": "Grade 7 · Texas History",
+    "title": "The Texas Revolution"
   }
 };
 const compiled = typeof document === 'undefined' ? equationBook : practiceBooks[document.currentScript?.dataset.course] || equationBook;

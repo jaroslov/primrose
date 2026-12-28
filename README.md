@@ -115,6 +115,8 @@ main-branch pushes do not trigger this separate deployment.
 
 ## Explore and contribute
 
+See the [worksheet roadmap](docs/worksheet-roadmap.md) for the subject pilots, print requirements and advanced ELAR reading list.
+
 Start with the [Primrose protocols](docs/protocols.md) for asset ownership,
 bulk proposals, merge review, learner state and the PRIMER1 grading and
 worksheet audit exchange. Run `python3 verify.py` for a read-only check

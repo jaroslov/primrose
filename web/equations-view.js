@@ -107,6 +107,8 @@ function decorate(section,{room,seed,native,level}) {
   }
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   if(node.writing && level) section.querySelector('small').textContent=courseTitle.toUpperCase()+'  /  '+level.toUpperCase();
+  section.classList.toggle('reading-pair', Boolean(compiled.packet));
+  if(compiled.packet) section.dataset.attribution=compiled.packet.attribution;
   section.querySelector('.direction').textContent = node.direction;
   section.classList.toggle('diagram-model', Boolean(node.diagram));
   if(node.diagram) sentenceImage(section.querySelector('.example'),node.diagram);
@@ -128,6 +130,10 @@ function teacherSources() {
     const line = add(report,'p',(node.grade ? 'Grade '+node.grade : courseLevel)+' · '+node.title+' · ');
     if(compiled.textbook){
       add(line,'a',(node.reading?.title || node.lesson)+' ↗').href=node.reading?.url || node.url;
+      for(const ref of node.sources || []) {
+        line.append(' · ');
+        add(line,'a',ref.label+' ↗').href=ref.url;
+      }
       continue;
     }
     for (const [label,page] of [['Lesson',node.page],['Self-reflection',node.reflection]]) {

@@ -1,0 +1,92 @@
+# Extending Primrose beyond mathematics
+
+Primrose produces printable assignments and makes a teacher’s grading easier.
+Use the source authors’ sequence, prompts, evidence and scoring guidance. When
+we find ourselves designing a curriculum, look for a better source.
+
+A learner must be able to complete every published assignment with the supplied
+pages, pencil and paper. Put readings, tables, maps and static diagrams in the
+packet. No video, audio, simulations, performances, group work, required
+experiments, web research or interactive lessons. Existing pen tools and
+optional four-choice practice must never be prerequisites for a grade.
+
+## Repeatable import sequence
+
+1. **Inventory and parse.** Record publisher, edition, lesson, component,
+   URL, page ranges, rights, attribution, changes and exceptions. Keep originals
+   in the local cache. Preserve logical item IDs across page breaks.
+2. **Verify both directions.** Follow source → room → question → evidence →
+   key or rubric → optional practice and back. Every source page needs a
+   disposition. Distinguish support material, missing keys, unclear rights,
+   unsupported activities and intentionally deferred work. Report discrepancies
+   between editions or keys for review. Do not invent answers to close gaps.
+3. **Build the curriculum in place.** Use worksheet gates, the existing graph
+   compiler and the room map. Preserve publisher order and parallel levels.
+   Document where sequencing is editorial. Never infer chronological precedence
+   or a mastery dependency solely from order on the printed page.
+4. **Generate paper.** Reuse static typesetting, pen input, ruled pages, PDF
+   export and local grade import. Add notation, document sets, labeled figures,
+   maps or timelines as actual assignments require them. Check ink positions,
+   citations, legibility, page breaks and the final grading page.
+5. **Compile optional drills.** Prefer keyed source questions. Verify each
+   correct answer and three distinct distractors. Mark prerequisite review
+   separately. Avoid treating disputed interpretations as facts.
+6. **Validate grading.** Preserve points, rubric dimensions, alternative answers
+   and acceptable evidence. Document any translation to Primrose marks.
+   Compare trial grading against scored examples when permitted. Record failures
+   and ask a teacher to resolve ambiguous cases. A browser test alone does
+   not demonstrate grading accuracy.
+
+CC BY-NC-SA 4.0 is welcome for compatible worksheet adaptations. Preserve
+upstream notices and independently licensed assets. Keep unresolved material
+out of publication. Inventory STAAR and Regents calibration references separately
+from redistributable content. This plan changes no software licenses.
+
+## Pilot queue
+
+| Source | First test | What to verify |
+|---|---|---|
+| [UNT Texas History for Teachers](https://education.texashistory.unt.edu/units/7/texas-revolution/whats-the-story/) | Grade 7, Unit 5, Texas Revolution | Join readings, event chart and key. Follow with Foundations and Advanced once independently checked. |
+| [Core Knowledge Language Arts](https://www.coreknowledge.org/free-resource/ckla-unit-7-the-importance-of-being-earnest/) | Grade 8, Wilde | Keyed reading and writing rubrics. Omit performance analysis. |
+| [Core Knowledge Science](https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf) | Grade 5, Investigating Matter | Printed assessment pp. 144–150, evaluation pp. 155–156. Preserve weighting. Omit observation-dependent tasks. |
+| [Bayou Bridges](https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf) | Grade 8, The Changing Nation | Chapter assessments, keys and evidence paragraphs. Exclude the presentation and its ungraded planning sheet. |
+| [OpenStax Physics](https://openstax.org/books/physics/pages/preface) | Motion | Units, graphs, quantitative reasoning and coverage of public solutions. Review edition-specific reuse and AI terms. |
+
+Then survey Bluebonnet elementary ELAR, Louisiana ELA Guidebooks, Foundations
+of Freedom, world and US history, biology, chemistry and economics. Check
+high-school suitability, source rights and answer availability before making
+coverage claims. OpenSciEd is lower priority because of investigation dependencies.
+
+## Advanced ELAR reading list
+
+Keep these selections distinct from the Grade 8 source pilot.
+
+| Work | Author | Possible analytical focus |
+|---|---|---|
+| *Pride and Prejudice* | Jane Austen | Narrator, irony and changes in judgment |
+| *Small Gods* | Terry Pratchett | Satire, institutions and belief |
+| *The Good Fairies of New York* | Martin Millar | Interwoven narratives and shifts of perspective |
+| *Bridge of Birds* | Barry Hughart | Story structure, voice and the use of folklore |
+
+Find existing print assignments and rubrics before selecting exercises. For
+Austen choose a verified public-domain edition. For the other three, keep
+titles as candidates pending permission for necessary text. A citation to a
+separately obtained novel does not make a self-contained packet. Avoid
+republishing protected passages, illustrations or teacher guides without rights.
+
+## Running the UNT pilot
+
+The first import uses [reviewed source notes](../assets/sources/unt/revolution.json)
+from the three linked PDFs. The compiler reads those notes offline. It cannot
+detect changes on UNT’s server. Review the page boundaries against the originals
+when changing editions.
+
+Run `python3 scripts/unt.py` to check the generated files and print the page
+and event crosswalk. After editing the notes, run `python3 scripts/unt.py --write`
+and then `./scripts/update.py` to rebuild the local site.
+
+Each of four rooms uses one reading page and the corresponding Part I chart
+entries. Primrose sequences the rooms in reading order for this pilot. Events
+can overlap. Each of three responses earns one mark per account, six in all.
+This scoring convention is Primrose’s. Teacher calibration remains open.
+Part II awaits a reviewed key. The warm-up and exit ticket are outside this pilot.

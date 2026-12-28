@@ -157,11 +157,14 @@ async function practiceBox(route,number,signal,extra){
   document.body.append(dialog);
   dialog.showModal();
   body.textContent='Opening practice…';
-  const review=route.startsWith('review/');
+  const review=typeof route==='string' && route.startsWith('review/');
   let deck;
   try {
-    const module=await import('./algebra-drills.js');
-    deck=module.default[route.split('/').pop()];
+    if(Array.isArray(route)) deck=route;
+    else {
+      const module=await import('./algebra-drills.js');
+      deck=module.default[route.split('/').pop()];
+    }
     if(!deck?.length) throw Error('Missing drill');
   } catch {
     body.textContent='Could not load the practice cards. Reload the worksheet to try again.';

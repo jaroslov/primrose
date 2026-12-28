@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="settlement">
+  <w:title>Victory and its limits</w:title>
+  <w:example>A · Santa Anna divided his army as he pursued the Texas government. Houston saw an opportunity. On April 21, 1836, his troops surprised Santa Anna’s force at the Battle of San Jacinto. Fighting continued after the line broke. The victory and Santa Anna’s capture brought the military campaign to a close.
+
+B · Still a prisoner, Santa Anna signed the Treaties of Velasco on May 14, 1836. The public agreement called for Mexican troops to leave Texas. A secret agreement concerned recognition of independence. Mexico rejected the treaties because Santa Anna had signed in captivity.</w:example>
+  <w:direction>Use the two accounts above. Label your answers A and B.</w:direction>
+  <w:parent>Which detail best explains why each event mattered?</w:parent>
+  <w:rubric>One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · reading 4" url="https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=4" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:event id="7" reading="4" worksheet="3" key="2" />
+    <s:event id="8" reading="4" worksheet="3" key="2" />
+  </s:reading>
+  <w:gate competency="texasrevolution" level="settlement" after="flight" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A — Battle of San Jacinto, April 21, 1836. Reading sections 7 and 8 disagree on the capture date. Assess the battle date only. B — Treaties of Velasco, May 14, 1836.">Name each event and give its date or date range.</w:item>
+      <w:item id="2" answer="A — Santa Anna divided his forces. Houston launched a surprise attack and won. B — Santa Anna signed two agreements in captivity. The public terms required withdrawal.">In your own words, give two facts about each event.</w:item>
+      <w:item id="3" answer="A — The defeat of Santa Anna’s force decided the military campaign. B — The agreements sought a settlement but did not secure Mexican recognition.">Explain why each event mattered. Use a detail from each account.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

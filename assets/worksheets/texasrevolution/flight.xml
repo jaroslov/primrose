@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="flight">
+  <w:title>Flight and captivity</w:title>
+  <w:example>A · Some families began packing in January 1836. In March, Sam Houston withdrew east to avoid facing a larger force too soon. Many civilians abandoned their homes. Enslaved people were forced to travel as well. The main flight, called the Runaway Scrape, extended into April.
+
+B · After James Fannin surrendered, Mexican troops took prisoners to Goliad. General Urrea requested mercy, but Santa Anna ordered executions. On March 27, 1836, hundreds of captives were killed. Some survived with help from Francita Alavez. The Goliad Massacre spread fear and hardened opposition.</w:example>
+  <w:direction>Use the two accounts above. Label your answers A and B.</w:direction>
+  <w:parent>Which detail best explains why each event mattered?</w:parent>
+  <w:rubric>One mark each, A then B. Accept equivalent evidence and paraphrases. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · reading 3" url="https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf#page=3" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:event id="5" reading="3" worksheet="2" key="2" />
+    <s:event id="6" reading="3" worksheet="3" key="2" />
+  </s:reading>
+  <w:gate competency="texasrevolution" level="flight" after="siege" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A — Runaway Scrape, March–April 1836. The reading includes January preparations. Accept January–April or the key’s March–April 1836 for the main flight. B — Goliad Massacre, March 27, 1836.">Name each event and give its date or date range.</w:item>
+      <w:item id="2" answer="A — Houston withdrew east. Civilians fled and enslaved people were forced on the journey. B — Fannin’s men surrendered. Santa Anna ordered prisoners executed despite a plea for mercy. Reading and key differ on prisoner counts. Grade the execution of prisoners, not a precise tally.">In your own words, give two facts about each event.</w:item>
+      <w:item id="3" answer="A — The retreat bought time for the army while displacing communities. B — The executions frightened civilians and intensified resistance.">Explain why each event mattered. Use a detail from each account.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

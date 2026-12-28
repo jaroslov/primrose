@@ -86,3 +86,11 @@ class MergeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'competency cycle'):
             self.run_merge()
         self.assertFalse(self.out.exists())
+
+    def test_conflicting_source_notes_stop_merge(self):
+        source = 'sources/unt/revolution.json'
+        (self.ours/source).write_text('{"revision":1}')
+        (self.theirs/source).write_text('{"revision":2}')
+        with self.assertRaisesRegex(ValueError, 'conflicting JSON changes'):
+            self.run_merge()
+        self.assertFalse(self.out.exists())

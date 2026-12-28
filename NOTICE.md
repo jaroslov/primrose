@@ -59,3 +59,14 @@ worker builds from `pdfjs-dist@6.5.438`, renamed from .mjs to .js for static
 hosting. The distribution license is included as LICENSE.txt. The npm tarball
 has SHA-512 integrity
 `vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA==`.
+
+## Texas History for Teachers
+
+The [Texas Revolution pilot](https://education.texashistory.unt.edu/units/7/texas-revolution/whats-the-story/)
+adapts the University of North Texas Libraries’ *Texas History for Teachers*,
+Grade 7, Unit 5, “What’s the Story?” under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+See the [publisher’s terms](https://education.texashistory.unt.edu/about/).
+Primrose pairs and condenses the grade-level accounts, adapts the Part I chart
+and answer guidance, and adds practice and grading criteria. These educational
+adaptations use CC BY-NC 4.0. The original illustrations are omitted. The
+[packet record](assets/sources/unt/revolution.json) identifies each source.

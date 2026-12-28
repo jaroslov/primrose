@@ -1,0 +1,89 @@
+{
+  "publisher": "University of North Texas Libraries",
+  "series": "Texas History for Teachers",
+  "lesson": "Grade 7 · Unit 5 · What’s the Story?",
+  "index": "https://education.texashistory.unt.edu/units/7/texas-revolution/whats-the-story/",
+  "terms": "https://education.texashistory.unt.edu/about/",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Primrose condensed the readings, paired events and adapted questions, grading and drills. Original illustrations omitted.",
+  "base": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/",
+  "documents": {
+    "reading": {"file":"readings-grade-level.pdf","pages":[[1,2],[3,4],[5,6],[7,8]]},
+    "worksheet": {"file":"worksheet-grade-level.pdf","pages":[[1,2],[3,4,5],[6,7,8],[]]},
+    "key": {"file":"answer-key.pdf","pages":[[1,2,3,4],[5,6,7,8]]}
+  },
+  "dispositions": {
+    "worksheet/4": "Part II deferred. No explicit grade-level key for the matching and main-idea items.",
+    "key/1": "Use the lesson key as guidance. Warm-up excluded.",
+    "key/2": "Use the lesson key as guidance. Exit ticket excluded."
+  },
+  "conflicts": {
+    "5": "The reading includes January preparations. Accept January–April or the key’s March–April 1836 for the main flight.",
+    "6": "Reading and key differ on prisoner counts. Grade the execution of prisoners, not a precise tally.",
+    "7": "Reading sections 7 and 8 disagree on the capture date. Assess the battle date only."
+  },
+  "pairs": [
+    ["beginnings","Resistance and government"],
+    ["siege","A siege and a declaration"],
+    ["flight","Flight and captivity"],
+    ["settlement","Victory and its limits"]
+  ],
+  "events": [
+    {
+      "id": 1, "name": "Battle of Gonzales", "date": "October 2, 1835",
+      "reading": "In 1831 Mexico lent Gonzales a cannon for defense. Four years later, as opposition to central rule spread, the army wanted it back. On October 2, 1835, local volunteers resisted the soldiers sent to collect it. The soldiers withdrew. The Battle of Gonzales marked the start of the Texas Revolution.",
+      "facts": "Mexico sought the cannon’s return. A militia resisted and the soldiers withdrew.",
+      "meaning": "The dispute became armed resistance and opened the revolution.",
+      "clue": "A town refused to give up a borrowed cannon."
+    },
+    {
+      "id": 2, "name": "Consultation", "date": "November 1835",
+      "reading": "At the Consultation in November 1835, delegates in San Felipe disagreed over independence. They backed Mexico’s federal constitution of 1824 but kept open the possibility of separating. They organized a temporary government and chose Sam Houston to lead a regular army.",
+      "facts": "Delegates organized a government and army while debating independence.",
+      "meaning": "They organized resistance without yet declaring independence.",
+      "clue": "Delegates backed the constitution of 1824 and chose an army commander."
+    },
+    {
+      "id": 3, "name": "Siege of the Alamo", "date": "February 23–March 6, 1836",
+      "reading": "On February 23, 1836, Santa Anna’s army surrounded the Alamo, a former mission in San Antonio. Anglo and Tejano defenders held out until March 6. The assault that day killed the defenders, though some civilians survived. News of the defeat strengthened resistance elsewhere.",
+      "facts": "Santa Anna’s forces surrounded the mission and captured it in the final assault.",
+      "meaning": "A military defeat became a rallying point for resistance.",
+      "clue": "Defenders held a former mission in San Antonio during a siege."
+    },
+    {
+      "id": 4, "name": "Constitutional Convention", "date": "March 1–17, 1836",
+      "reading": "While the siege continued, a constitutional convention met at Washington-on-the-Brazos from March 1 to 17, 1836. Delegates declared independence on March 2. They drafted a constitution and formed an interim government for the new Republic of Texas. Lorenzo de Zavala became vice president.",
+      "facts": "Delegates declared independence and created a constitution and interim government.",
+      "meaning": "The delegates claimed independent statehood and organized the republic.",
+      "clue": "Delegates meeting at Washington-on-the-Brazos declared independence."
+    },
+    {
+      "id": 5, "name": "Runaway Scrape", "date": "March–April 1836",
+      "reading": "Some families began packing in January 1836. In March, Sam Houston withdrew east to avoid facing a larger force too soon. Many civilians abandoned their homes. Enslaved people were forced to travel as well. The main flight, called the Runaway Scrape, extended into April.",
+      "facts": "Houston withdrew east. Civilians fled and enslaved people were forced on the journey.",
+      "meaning": "The retreat bought time for the army while displacing communities.",
+      "clue": "A retreat eastward displaced families and forced enslaved people onto the road."
+    },
+    {
+      "id": 6, "name": "Goliad Massacre", "date": "March 27, 1836",
+      "reading": "After James Fannin surrendered, Mexican troops took prisoners to Goliad. General Urrea requested mercy, but Santa Anna ordered executions. On March 27, 1836, hundreds of captives were killed. Some survived with help from Francita Alavez. The Goliad Massacre spread fear and hardened opposition.",
+      "facts": "Fannin’s men surrendered. Santa Anna ordered prisoners executed despite a plea for mercy.",
+      "meaning": "The executions frightened civilians and intensified resistance.",
+      "clue": "Captured soldiers were executed despite Urrea’s appeal for mercy."
+    },
+    {
+      "id": 7, "name": "Battle of San Jacinto", "date": "April 21, 1836",
+      "reading": "Santa Anna divided his army as he pursued the Texas government. Houston saw an opportunity. On April 21, 1836, his troops surprised Santa Anna’s force at the Battle of San Jacinto. Fighting continued after the line broke. The victory and Santa Anna’s capture brought the military campaign to a close.",
+      "facts": "Santa Anna divided his forces. Houston launched a surprise attack and won.",
+      "meaning": "The defeat of Santa Anna’s force decided the military campaign.",
+      "clue": "Houston took advantage of a divided army to launch a surprise attack."
+    },
+    {
+      "id": 8, "name": "Treaties of Velasco", "date": "May 14, 1836",
+      "reading": "Still a prisoner, Santa Anna signed the Treaties of Velasco on May 14, 1836. The public agreement called for Mexican troops to leave Texas. A secret agreement concerned recognition of independence. Mexico rejected the treaties because Santa Anna had signed in captivity.",
+      "facts": "Santa Anna signed two agreements in captivity. The public terms required withdrawal.",
+      "meaning": "The agreements sought a settlement but did not secure Mexican recognition.",
+      "clue": "A captured leader signed public and secret agreements concerning Texas."
+    }
+  ]
+}

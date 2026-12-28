@@ -230,8 +230,10 @@ edition against the browser files.
 
 ## Merge three editions
 
-Use `python3 merge.py BASE OURS THEIRS OUTPUT`. Each argument is an XML
-directory with paths relative to the asset root. OURS is the complete
+Use `python3 merge.py BASE OURS THEIRS OUTPUT`. Use directories with
+paths relative to the asset root. The merger compares XML by element.
+It preserves JSON catalogs and source notes as whole files. If both sides
+edit the same JSON file differently, resolve that conflict before retrying. OURS is the complete
 reviewed edition. BASE and THEIRS must cover the same scope. For a
 compiler update, save its previous proposal before regenerating it.
 This example assumes the previous proposal is still available and both

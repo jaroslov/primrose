@@ -115,6 +115,17 @@ def merge(base, ours, theirs, output):
     merger = Merger()
     files = [{p.relative_to(root):p for p in root.rglob('*.xml')} for root in roots]
     results = {}
+    # Preserve compiler inputs and catalogs when validating a merged edition.
+    # Require manual review if both sides changed the same JSON document.
+    for name in sorted({p.relative_to(root) for root in roots for p in root.rglob('*.json')}):
+        sides = [(root/name).read_bytes() if (root/name).is_file() else None for root in roots]
+        before, local, incoming = sides
+        if local != before and incoming != before and local != incoming:
+            merger.conflicts.append(f'{name}: conflicting JSON changes')
+            continue
+        data = incoming if local == before else local
+        if data is not None:
+            results[name] = data
     for name in sorted(set().union(*files)):
         before, local, incoming = [load(side[name]) if name in side else None for side in files]
         result = merger.element(str(name), before, local, incoming)

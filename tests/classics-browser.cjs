@@ -19,7 +19,7 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     await page.locator('#language .level[data-level="Grammar"] > summary').click();
     assert(await page.locator('#grammar').isVisible());
     const rooms = await page.evaluate(()=>Object.values(practiceBooks)
-      .filter(book=>book.textbook)
+      .filter(book=>book.textbook && !book.packet)
       .flatMap(book=>Object.keys(book.rooms).map(key=>[book.id,key])));
     assert.deepEqual([...new Set(rooms.map(r=>r[0]))].sort(),['algebratools','argument','calculus','composition','coordinates','diagrams','execute','grammar','integration','planetrig','punctuation','setup','strategy']);
     await page.goto(origin+'/readings.html');
