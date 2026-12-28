@@ -1,0 +1,19 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="earlystatehood">
+  <w:title>Annexation and the western territories</w:title>
+  <w:example>The United States annexed Texas in 1845. During the war with Mexico that followed, U.S. armies used Texas as a base. The Treaty of Guadalupe Hidalgo ended the war in 1848. Mexico ceded vast western lands to the United States. Americans disputed whether slavery would expand into those territories.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 7 · Era Overview" url="https://education.texashistory.unt.edu/units/7/early-statehood/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260808043702/https://education.texashistory.unt.edu/units/7/early-statehood/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20250909193848id_/https://education.texashistory.unt.edu/downloads/documents/7/units/early-statehood/unit-plan/english/unit-plan.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="earlystatehood" after="republicoftexas" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Annexation in 1845 preceded the treaty in 1848.">Which came first, annexation or the treaty? Give both dates.</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. It was a base for military operations into Mexico.">How did Texas serve U.S. armies during the war?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. The new territories raised the question of whether slavery would expand there.">How did the treaty lead to a dispute within the United States?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

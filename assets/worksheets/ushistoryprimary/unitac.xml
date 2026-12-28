@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitac">
+  <w:title>The Founding of the United States of America · 3</w:title>
+  <w:example>Unit 1 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-founding-of-the-united-states-of-america-student-reader.pdf?sfvrsn=7dc26118_0#page=22" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A9 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-founding-of-the-united-states-of-america-teacher-guide00f426ee-1fab-4ec5-a990-35645ef030e9.pdf?sfvrsn=6c56a0f8_3#page=68" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-founding-of-the-united-states-of-america-teacher-guide00f426ee-1fab-4ec5-a990-35645ef030e9.pdf?sfvrsn=6c56a0f8_3#page=91" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-founding-of-the-united-states-of-america-student-reader.pdf?sfvrsn=7dc26118_0#page=22" />
+    <s:reference id="4" label="Q2 · Ch. 3 A1 · p. 69" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-founding-of-the-united-states-of-america-teacher-guide00f426ee-1fab-4ec5-a990-35645ef030e9.pdf?sfvrsn=6c56a0f8_3#page=69" />
+    <s:reference id="5" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-founding-of-the-united-states-of-america-student-reader.pdf?sfvrsn=7dc26118_0#page=32" />
+    <s:reference id="6" label="Q3 · Ch. 3 A2 · p. 69" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-founding-of-the-united-states-of-america-teacher-guide00f426ee-1fab-4ec5-a990-35645ef030e9.pdf?sfvrsn=6c56a0f8_3#page=69" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitac" after="unitab" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. The Constitution is followed. — One mark for the answer and one for accurate reasoning.">What happens if a state law disagrees with the Constitution?
+A.  A new law is created.
+B.  The state law is followed.
+C.  The Constitution is followed.
+D.  The Constitution is amended.</w:item>
+      <w:item id="2" answer="D. 1789 — One mark for the answer and one for accurate reasoning.">In what year did George Washington become president?
+A.  1776
+B.  1781
+C.  1787
+D.  1789</w:item>
+      <w:item id="3" answer="C. New York City, New York — One mark for the answer and one for accurate reasoning.">Where did Washington first serve his presidency?
+A.  Washington, D.C.
+B.  Mount Vernon, Virginia
+C.  New York City, New York
+D.  Philadelphia, Pennsylvania</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

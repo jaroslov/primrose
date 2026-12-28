@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfc">
+  <w:title>The Postwar Era · 3</w:title>
+  <w:example>Unit 6 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=28" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A10 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=77" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=28" />
+    <s:reference id="4" label="Q2 · Ch. 2 A11 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=77" />
+    <s:reference id="5" label="Q3 · Ch. 2 A13 · p. 78" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=78" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitfc" after="unitfb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. Emmett Till’s murder — One mark for the answer and one for accurate reasoning.">Which event drew national attention to racial violence in the South in 1955?
+A.  Baton Rouge bus boycott
+B.  Emmett Till’s murder
+C.  Freedom Summer
+D.  Woolworth’s sit-in</w:item>
+      <w:item id="2" answer="D. sit-ins — One mark for the answer and one for accurate reasoning.">Which tactic was used to integrate lunch counters in the South?
+A.  boycotts
+B.  marches
+C.  protests
+D.  sit-ins</w:item>
+      <w:item id="3" answer="B. She cofounded the Mississippi Freedom Democratic Party. — One mark for the answer and one for accurate reasoning.">Which is an achievement of Fannie Lou Hamer?
+A.  She established local chapters of the NAACP in the South.
+B.  She cofounded the Mississippi Freedom Democratic Party.
+C.  She became the first African American woman in Congress.
+D.  She organized the March on Washington for Jobs and Freedom.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

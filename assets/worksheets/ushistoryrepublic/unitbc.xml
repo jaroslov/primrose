@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbc">
+  <w:title>Growth of the New Nation · 3</w:title>
+  <w:example>Unit 2 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A2 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=56" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=74" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30" />
+    <s:reference id="4" label="Q2 · Ch. 3 A5 · p. 58" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=58" />
+    <s:reference id="5" label="Q3 · Ch. 3 A6 · p. 58" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=58" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitbc" after="unitbb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. It hurt merchants financially. — One mark for the answer and one for accurate reasoning.">Why did the Embargo Act of 1807 make Jefferson extremely unpopular?
+A.  It hurt merchants financially.
+B.  It pulled the United States into war.
+C.  It gave rights to free people of color.
+D.  It penalized sailors who took part in wars.</w:item>
+      <w:item id="2" answer="B. Dolley Madison — One mark for the answer and one for accurate reasoning.">Who enlisted the help of servants and enslaved workers to save many government records from the White House before the British burned it?
+A.  Jean Lafitte
+B.  Dolley Madison
+C.  James Madison
+D.  Andrew Jackson</w:item>
+      <w:item id="3" answer="D. the Battle of New Orleans — One mark for the answer and one for accurate reasoning.">Which battle was fought after the signing of the Treaty of Ghent?
+A.  the Battle of Lake Erie
+B.  the Battle of Baltimore
+C.  the Battle of Plattsburgh
+D.  the Battle of New Orleans</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

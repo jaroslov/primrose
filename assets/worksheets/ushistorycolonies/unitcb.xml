@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitcb">
+  <w:title>Colonial Louisiana · 2</w:title>
+  <w:example>Unit 3 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=22" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A3 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=50" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=66" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=22" />
+    <s:reference id="4" label="Q2 · Ch. 2 A5 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=51" />
+    <s:reference id="5" label="Q3 · Ch. 2 A9 · p. 53" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=53" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitcb" after="unitca" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. He restricted trade. — One mark for the answer and one for accurate reasoning.">How did Ulloa make himself very unpopular with the people of the Louisiana colony?
+A.  He restricted trade.
+B.  He abolished slavery.
+C.  He implemented martial law.
+D.  He outlawed speaking French.</w:item>
+      <w:item id="2" answer="A. It increased because of cash crops. — One mark for the answer and one for accurate reasoning.">How did the slave trade change under Spanish rule?
+A.  It increased because of cash crops.
+B.  It decreased because of more lenient laws.
+C.  It increased because of fewer trade restrictions.
+D.  It decreased because of a revolt by enslaved persons.</w:item>
+      <w:item id="3" answer="B. Pinckney’s Treaty opened trade with the new United States. — One mark for the answer and one for accurate reasoning.">Why did smuggling in colonial Louisiana decrease in the late 1700s?
+A.  O’Reilly implemented harsh punishments for smugglers.
+B.  Pinckney’s Treaty opened trade with the new United States.
+C.  The Spanish king began sending regular shipments of supplies to New Orleans.
+D.  Fires burned many warehouses used to store smuggled goods.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

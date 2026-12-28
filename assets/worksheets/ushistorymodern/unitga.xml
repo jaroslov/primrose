@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitga">
+  <w:title>The Modern Era · 1</w:title>
+  <w:example>Unit 7 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 7 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A4 · p. 44" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=44" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=68" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A7 · p. 45" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=45" />
+    <s:reference id="5" label="Q3 · Ch. 1 A8 · p. 45" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=45" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitga" after="unitfe" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. Jorge usually watches news programs and visits websites that express opinions he agrees with. — One mark for the answer and one for accurate reasoning.">Which of the following illustrates confirmation bias?
+A.  Kate tries to avoid buying consumer products that are not manufactured in the United States.
+B.  Jorge usually watches news programs and visits websites that express opinions he agrees with.
+C.  Hannah will vote for the person she thinks is the best for the job, regardless of their political party.
+D.  Andre uses social media every day to communicate with friends and to conduct business.</w:item>
+      <w:item id="2" answer="B. excessive mortgage lending to unqualified borrowers — One mark for the answer and one for accurate reasoning.">What was the root cause of the Great Recession?
+A.  loss of American manufacturing jobs to offshoring
+B.  excessive mortgage lending to unqualified borrowers
+C.  the growing income gap between rich and poor Americans
+D.  tariffs that increased the price of imported consumer goods</w:item>
+      <w:item id="3" answer="C. George W. Bush and Barack Obama — One mark for the answer and one for accurate reasoning.">Which presidents struggled to control the Great Recession?
+A.  Bill Clinton and Barack Obama
+B.  Bill Clinton and George W. Bush
+C.  George W. Bush and Barack Obama
+D.  George H. W. Bush and George W. Bush</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

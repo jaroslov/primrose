@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitda">
+  <w:title>A Changing Nation · 1</w:title>
+  <w:example>Unit 4 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-changing-nation-student-reader.pdf?sfvrsn=4be66118_0#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A8 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-changing-nation-teacher-guide.pdf?sfvrsn=47e66118_3#page=50" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-changing-nation-teacher-guide.pdf?sfvrsn=47e66118_3#page=67" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-changing-nation-student-reader.pdf?sfvrsn=4be66118_0#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A9 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-changing-nation-teacher-guide.pdf?sfvrsn=47e66118_3#page=50" />
+    <s:reference id="5" label="Q3 · Ch. 2 A6 · p. 53" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-changing-nation-teacher-guide.pdf?sfvrsn=47e66118_3#page=53" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-changing-nation-student-reader.pdf?sfvrsn=4be66118_0#page=20" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitda" after="unitcc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. steam engine — One mark for the answer and one for accurate reasoning.">Which invention changed the way Americans traveled on land and water?
+A.  railcar
+B.  turnpike
+C.  paddle wheel
+D.  steam engine</w:item>
+      <w:item id="2" answer="A. They were faster. — One mark for the answer and one for accurate reasoning.">What advantage did railroads have over stagecoaches?
+A.  They were faster.
+B.  They made more stops.
+C.  They could go anywhere.
+D.  They were less dangerous.</w:item>
+      <w:item id="3" answer="A. He thought it was the only way to reunite the country. — One mark for the answer and one for accurate reasoning.">Why did President Lincoln send Union troops into war following the Confederacy’s attack on Fort Sumter?
+A.  He thought it was the only way to reunite the country.
+B.  He wanted to punish Southerners for leaving the United States.
+C.  He wanted to scare Confederate leaders into surrendering.
+D.  He knew it was the best chance of ending slavery in America.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

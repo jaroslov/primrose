@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitda">
+  <w:title>Prosperity and Decline · 1</w:title>
+  <w:example>Unit 4 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A1 · p. 65" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=65" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=100" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A3 · p. 65" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=65" />
+    <s:reference id="5" label="Q3 · Ch. 1 A8 · p. 67" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=67" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitda" after="unitcc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. The economy and culture of the United States were booming. — One mark for the answer and one for accurate reasoning.">Why was the decade of the 1920s called the “Roaring Twenties”?
+A.  Motorcars became popular and made a lot of noise.
+B.  Popular jazz music was said to make a roaring sound.
+C.  The economy and culture of the United States were booming.
+D.  People more openly expressed anger about society’s injustices.</w:item>
+      <w:item id="2" answer="A. radio — One mark for the answer and one for accurate reasoning.">Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?
+A.  radio
+B.  television
+C.  newspapers
+D.  the suffrage movement</w:item>
+      <w:item id="3" answer="C. increased government corruption as police officials took bribes from gangsters — One mark for the answer and one for accurate reasoning.">Which of the following was an effect of Prohibition?
+A.  a drop in the crime rate because fewer people were becoming intoxicated
+B.  a decrease in the number of bootleggers and speakeasies across the nation
+C.  increased government corruption as police officials took bribes from gangsters
+D.  an increase in the national debt due to the loss of revenue from the taxation of alcohol</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitcb">
+  <w:title>The Developing and Expanding Nation · 2</w:title>
+  <w:example>Unit 3 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A9 · p. 67" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=67" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=93" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A4 · p. 70" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=70" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=20" />
+    <s:reference id="6" label="Q3 · Ch. 2 A6 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=71" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitcb" after="unitca" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. the Indian Appropriations Act — One mark for the answer and one for accurate reasoning.">Which of the following created the reservation system in the United States?
+A.  the ruling in Worcester v. Georgia
+B.  the Indian Appropriations Act
+C.  the Indian Removal Act
+D.  the Dawes Act</w:item>
+      <w:item id="2" answer="B. He ordered U.S. troops to cross the Nueces River. — One mark for the answer and one for accurate reasoning.">How did President James K. Polk provoke war with Mexico?
+A.  He allowed slavery to be practiced in Texas.
+B.  He ordered U.S. troops to cross the Nueces River.
+C.  He ordered U.S. troops to attack the town of Santa Fe.
+D.  He refused to buy California and New Mexico from Mexico.</w:item>
+      <w:item id="3" answer="D. the Mormons — One mark for the answer and one for accurate reasoning.">Which of the following groups settled in the West to escape religious persecution?
+A.  the Californios
+B.  the Exodusters
+C.  the Forty-Niners
+D.  the Mormons</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

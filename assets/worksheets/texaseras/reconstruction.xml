@@ -1,0 +1,19 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reconstruction">
+  <w:title>Citizenship after emancipation</w:title>
+  <w:example>The Thirteenth Amendment abolished slavery in Texas. Roughly 230,000 formerly enslaved people in Texas were free. During Reconstruction, Americans disputed what rights freed people would hold and whether former Confederates who had fought the United States would regain political rights.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 9 · Era Overview" url="https://education.texashistory.unt.edu/units/7/reconstruction/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220755/https://education.texashistory.unt.edu/units/7/reconstruction/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20260412195521id_/https://education.texashistory.unt.edu/downloads/documents/7/units/reconstruction/unit-plan/english/unit-plan.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="reconstruction" after="civilwar" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. It ended slavery in Texas.">What changed under the Thirteenth Amendment?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. Freed people and former Confederates.">Which two groups faced questions about their political status?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. Ending enslavement did not by itself establish the full political rights of freed people.">Why did emancipation leave questions about citizenship unsettled?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

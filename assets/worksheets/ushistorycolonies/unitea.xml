@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitea">
+  <w:title>Founding a New Nation · 1</w:title>
+  <w:example>Unit 5 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A3 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=50" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=70" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A6 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=51" />
+    <s:reference id="5" label="Q3 · Ch. 2 A3 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=54" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=20" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitea" after="unitdb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. an enslaved woman who used the Massachusetts constitution to gain her freedom — One mark for the answer and one for accurate reasoning.">Who was Elizabeth Freeman?
+A.  a pastor who wrote Virginia’s Statute for Religious Freedom
+B.  a lawyer who helped enslaved people in northern states win their freedom
+C.  an enslaved woman who used the Massachusetts constitution to gain her freedom
+D.  a delegate to the Second Continental Congress who helped write America’s first constitution</w:item>
+      <w:item id="2" answer="B. Congress lacked the ability to tax the states. — One mark for the answer and one for accurate reasoning.">Which of the following was a major weakness of the Articles of Confederation?
+A.  The president had too much power.
+B.  Congress lacked the ability to tax the states.
+C.  The executive and judicial branches had too much power.
+D.  The national government could force citizens to serve in the military.</w:item>
+      <w:item id="3" answer="C. Philadelphia — One mark for the answer and one for accurate reasoning.">In which city was the Constitutional Convention of 1787 held?
+A.  Boston
+B.  New York
+C.  Philadelphia
+D.  Washington, D.C.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

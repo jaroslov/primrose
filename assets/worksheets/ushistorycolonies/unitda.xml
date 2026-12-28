@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitda">
+  <w:title>The Road to Independence · 1</w:title>
+  <w:example>Unit 4 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A3 · p. 64" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=64" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=95" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A6 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=71" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16" />
+    <s:reference id="6" label="Q3 · Ch. 2 A8 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=71" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitda" after="unitcc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. Spain — One mark for the answer and one for accurate reasoning.">In 1763, which country controlled the land west of the Mississippi River?
+A.  Spain
+B.  France
+C.  Great Britain
+D.  the Netherlands</w:item>
+      <w:item id="2" answer="C. to protect local communities from British attack — One mark for the answer and one for accurate reasoning.">What was the purpose of colonial militias?
+A.  to organize a permanent standing army
+B.  to protect trade from British interference
+C.  to protect local communities from British attack
+D.  to quickly communicate information between cities</w:item>
+      <w:item id="3" answer="D. He is considered the first person to die for American independence. — One mark for the answer and one for accurate reasoning.">Why is Crispus Attucks important to U.S. history?
+A.  He organized numerous boycotts of British products.
+B.  He is believed to be the original organizer of the minutemen.
+C.  He distributed pamphlets that spoke out against British taxation.
+D.  He is considered the first person to die for American independence.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

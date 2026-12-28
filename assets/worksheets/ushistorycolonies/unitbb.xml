@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbb">
+  <w:title>Colonial America · 2</w:title>
+  <w:example>Unit 2 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=20" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A7 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=54" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=74" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=20" />
+    <s:reference id="4" label="Q2 · Ch. 2 A9 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=54" />
+    <s:reference id="5" label="Q3 · Ch. 2 A10 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=54" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitbb" after="unitba" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. Portuguese — One mark for the answer and one for accurate reasoning.">Who were the first Europeans involved in the Atlantic slave trade?
+A.  Dutch
+B.  English
+C.  Spanish
+D.  Portuguese</w:item>
+      <w:item id="2" answer="C. Growing conditions were poor. — One mark for the answer and one for accurate reasoning.">Why was demand for enslaved workers lower in New England than in the Southern colonies?
+A.  Quakers opposed slavery.
+B.  Slavery had been outlawed.
+C.  Growing conditions were poor.
+D.  The slave trade did not reach New England.</w:item>
+      <w:item id="3" answer="D. They combined elements from Africa and their new home. — One mark for the answer and one for accurate reasoning.">How did enslaved Africans create an African American culture?
+A.  They shared folktales with one another.
+B.  They practiced the religions of their ancestors.
+C.  They sang African music and did African dances.
+D.  They combined elements from Africa and their new home.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

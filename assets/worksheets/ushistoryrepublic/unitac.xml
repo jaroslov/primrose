@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitac">
+  <w:title>Governing the New Nation · 3</w:title>
+  <w:example>Unit 1 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=22" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A3 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=49" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=66" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=22" />
+    <s:reference id="4" label="Q2 · Ch. 2 A4 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=49" />
+    <s:reference id="5" label="Q3 · Ch. 2 A5 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=49" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitac" after="unitab" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. The French had begun seizing American merchant ships. — One mark for the answer and one for accurate reasoning.">Why did President John Adams send American representatives to France in what would become known as the XYZ Affair?
+A.  Three French agents had demanded a bribe.
+B.  Americans planned to help France with their war.
+C.  The French had begun seizing American merchant ships.
+D.  He wanted the French to know that America was forming a navy.</w:item>
+      <w:item id="2" answer="B. They felt the acts would protect national security. — One mark for the answer and one for accurate reasoning.">How did the Federalists feel about the Alien and Sedition Acts?
+A.  They felt Congress was overstepping its authority.
+B.  They felt the acts would protect national security.
+C.  They felt Congress should not have the authority to pass laws.
+D.  They felt the acts did not go far enough to ensure political dissent.</w:item>
+      <w:item id="3" answer="A. the House of Representatives — One mark for the answer and one for accurate reasoning.">Who ultimately decided the election of 1800?
+A.  the House of Representatives
+B.  Thomas Jefferson
+C.  the Electoral College
+D.  Aaron Burr</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

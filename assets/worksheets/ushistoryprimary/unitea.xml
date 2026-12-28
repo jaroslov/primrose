@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitea">
+  <w:title>A Nation of Industry and Innovation · 1</w:title>
+  <w:example>Unit 5 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-student-reader.pdf?sfvrsn=b7ee6118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A4 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=50" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=70" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-student-reader.pdf?sfvrsn=b7ee6118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A9 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=51" />
+    <s:reference id="5" label="Q3 · Ch. 1 A10 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=52" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitea" after="unitdb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. the Rocky Mountains — One mark for the answer and one for accurate reasoning.">Which feature most likely created a challenge for the builders of the transcontinental railroad?
+A.  the Great Lakes
+B.  the Columbia River
+C.  the Rocky Mountains
+D.  the Appalachian Mountains</w:item>
+      <w:item id="2" answer="A. They set high prices. — One mark for the answer and one for accurate reasoning.">How did monopolies hurt customers?
+A.  They set high prices.
+B.  They offered few services.
+C.  They held strikes and boycotts.
+D.  They replaced small workshops.</w:item>
+      <w:item id="3" answer="D. to process the large numbers of immigrants arriving — One mark for the answer and one for accurate reasoning.">Why was the facility at Ellis Island needed?
+A.  to make it easier for migrants to work in factories
+B.  to provide housing for large numbers of immigrants
+C.  to prevent large numbers of people from immigrating
+D.  to process the large numbers of immigrants arriving</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

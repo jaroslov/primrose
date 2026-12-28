@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitba">
+  <w:title>Colonial America · 1</w:title>
+  <w:example>Unit 2 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A4 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=47" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=74" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A7 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=48" />
+    <s:reference id="5" label="Q3 · Ch. 1 A9 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=49" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitba" after="unitab" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. The king was not above the law. — One mark for the answer and one for accurate reasoning.">What important idea from the Magna Carta influenced the colonists?
+A.  Parliament could make decisions about taxes and spending.
+B.  Town meetings ensured everyone could participate.
+C.  People had the right to gather peacefully.
+D.  The king was not above the law.</w:item>
+      <w:item id="2" answer="D. New England colonies — One mark for the answer and one for accurate reasoning.">In which region did Native American groups such as the Massachusett and Mohegan live?
+A.  Middle colonies
+B.  Ohio River valley
+C.  Southern colonies
+D.  New England colonies</w:item>
+      <w:item id="3" answer="A. The Middle colonies were more religiously tolerant than New England. — One mark for the answer and one for accurate reasoning.">How did the Middle colonies differ from New England?
+A.  The Middle colonies were more religiously tolerant than New England.
+B.  The Middle colonies were less religiously tolerant than New England.
+C.  The Middle colonies had more forested land than New England.
+D.  The Middle colonies had less forested land than New England.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

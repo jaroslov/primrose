@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="ageofcontact">
+  <w:title>The age of contact</w:title>
+  <w:example>Spanish and later French expeditions sought wealth in Texas. They found no great stores of gold or silver. Smallpox brought by Europeans devastated Indigenous communities. Horses introduced by Spaniards gave Apache riders new ways to travel, raid and defend their communities.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Era Overview" url="https://education.texashistory.unt.edu/units/7/age-of-contact/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220722/https://education.texashistory.unt.edu/units/7/age-of-contact/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20250726223152id_/https://education.texashistory.unt.edu/downloads/documents/7/units/age-of-contact/unit-plan/english/unit-plan.pdf" />
+    <s:reference id="3" label="What’s the Story? · reading" url="https://web.archive.org/web/20250524204608id_/https://education.texashistory.unt.edu/downloads/documents/7/units/age-of-contact/lessons/whats-the-story/all/reading-grade-level.pdf" />
+    <s:reference id="4" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20250526091719id_/https://education.texashistory.unt.edu/downloads/documents/7/units/age-of-contact/lessons/whats-the-story/all/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="ageofcontact" after="naturaltexasanditspeople" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Explorers sought mineral wealth but found no great stores of gold or silver.">What did the expeditions seek, and what did they find?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. They increased mobility for travel, raids or defense.">How did horses change what Apache riders could do?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. The search for riches failed, yet smallpox caused deaths and horses changed travel or defense.">A failed expedition could still change a region. Explain using two details.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbb">
+  <w:title>Papers and Places · 2</w:title>
+  <w:example>Unit 2 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-student-reader.pdf?sfvrsn=7cc26118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A12 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=52" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=76" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-student-reader.pdf?sfvrsn=7cc26118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A1 · p. 53" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=53" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-student-reader.pdf?sfvrsn=7cc26118_1#page=18" />
+    <s:reference id="6" label="Q3 · Ch. 2 A7 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=56" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitbb" after="unitba" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. to decide who will represent citizens in government — One mark for the answer and one for accurate reasoning.">Which statement best describes the purpose of voting in elections?
+A.  to decide which laws citizens can stop following
+B.  to decide who will represent citizens in government
+C.  to decide of companies should hire more employees
+D.  to decide whether someone can start a new company</w:item>
+      <w:item id="2" answer="B. agriculture — One mark for the answer and one for accurate reasoning.">Which industry is important to both the Midwest and Great Plains regions?
+A.  technology
+B.  agriculture
+C.  industry
+D.  tourism</w:item>
+      <w:item id="3" answer="A. The summers are hotter in the Mid-Atlantic. — One mark for the answer and one for accurate reasoning.">Which statement correctly compares the climates of the Mid-Atlantic and New England regions?
+A.  The summers are hotter in the Mid-Atlantic.
+B.  The winters are longer in the Mid-Atlantic.
+C.  The summers are hotter in New England.
+D.  There is more snow in the Mid-Atlantic.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

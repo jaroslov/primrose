@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="texaseras" version="1" kind="equations" level="Grade 7 · Texas History" subject="Social Studies" title="Texas eras" textbook="Texas History for Teachers">
+  <s:credit>UNT Libraries · Texas History for Teachers. Primrose condensed the era overviews and added questions and scoring guidance. CC BY-NC 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You completed the history review.</c:completion>
+    <c:teacher>Check the reasoning as well as the answer.</c:teacher>
+    <c:parent>History review</c:parent>
+    <c:goal>Explain a historical conclusion using facts.</c:goal>
+    <c:activity>Ask which fact best supports an answer.</c:activity>
+    <c:hint>Look for a cause or consequence.</c:hint>
+  </c:guidance>
+  <c:mastery required="naturaltexasanditspeople ageofcontact spanishcolonial mexicannational texasrevolution republicoftexas earlystatehood civilwar reconstruction cottoncattlerailroads ageofoil" />
+</c:curriculum>

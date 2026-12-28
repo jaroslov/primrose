@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitba">
+  <w:title>The Changing Nation · 1</w:title>
+  <w:example>Unit 2 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A10 · p. 67" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=67" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=98" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A13 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=68" />
+    <s:reference id="5" label="Q3 · Ch. 3 A8 · p. 78" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=78" />
+    <s:reference id="6" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitba" after="unitac" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. She was a role model for self-made women entrepreneurs. — One mark for the answer and one for accurate reasoning.">Why is Madam C. J. Walker significant?
+A.  She organized a labor union for garment workers.
+B.  She started a successful business producing clothing.
+C.  She was a role model for self-made women entrepreneurs.
+D.  She donated hundreds of millions of dollars to build libraries.</w:item>
+      <w:item id="2" answer="A. to obtain better working conditions — One mark for the answer and one for accurate reasoning.">What was one goal of collective bargaining?
+A.  to obtain better working conditions
+B.  to teach a trade to unskilled workers
+C.  to obtain injunctions against business owners
+D.  to force business owners to meet worker demands</w:item>
+      <w:item id="3" answer="C. A few Americans were extremely wealthy while many others lived in poverty. — One mark for the answer and one for accurate reasoning.">Why do some historians refer to the period from the 1870s to the 1890s as the Gilded Age?
+A.  Reforms improved society in a variety of ways.
+B.  Reforms brought an end to laissez-faire government.
+C.  A few Americans were extremely wealthy while many others lived in poverty.
+D.  A few American businesses manufactured most of the goods for the entire world.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

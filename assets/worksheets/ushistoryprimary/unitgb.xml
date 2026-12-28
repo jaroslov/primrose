@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitgb">
+  <w:title>An Ever-Advancing Nation · 2</w:title>
+  <w:example>Unit 7 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 7 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-student-reader.pdf?sfvrsn=44e66118_0#page=16" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A1 · p. 41" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=41" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=55" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-student-reader.pdf?sfvrsn=44e66118_0#page=16" />
+    <s:reference id="4" label="Q2 · Ch. 2 A2 · p. 41" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=41" />
+    <s:reference id="5" label="Q3 · Ch. 2 A6 · p. 42" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=42" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitgb" after="unitga" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. speak to someone across a great distance — One mark for the answer and one for accurate reasoning.">What did Alexander Graham Bell’s invention do?
+A.  send a wireless communication
+B.  view moving images on a screen
+C.  access information over the Internet
+D.  speak to someone across a great distance</w:item>
+      <w:item id="2" answer="B. radio — One mark for the answer and one for accurate reasoning.">What communication technology did Guglielmo Marconi innovate?
+A.  Internet
+B.  radio
+C.  telephone
+D.  television</w:item>
+      <w:item id="3" answer="D. competition among computer companies — One mark for the answer and one for accurate reasoning.">What helped personal computers become smaller, faster, and more affordable?
+A.  the race to reach space
+B.  a need to win a world war
+C.  an exhibition at a World’s Fair
+D.  competition among computer companies</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

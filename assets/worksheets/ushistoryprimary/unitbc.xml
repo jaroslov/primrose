@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbc">
+  <w:title>Papers and Places · 3</w:title>
+  <w:example>Unit 2 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-student-reader.pdf?sfvrsn=7cc26118_1#page=18" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A7 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=56" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=76" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-student-reader.pdf?sfvrsn=7cc26118_1#page=18" />
+    <s:reference id="4" label="Q2 · Ch. 2 A9 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=57" />
+    <s:reference id="5" label="Q3 · Ch. 2 A10 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=57" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitbc" after="unitbb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. The summers are hotter in the Mid-Atlantic. — One mark for the answer and one for accurate reasoning.">Which statement correctly compares the climates of the Mid-Atlantic and New England regions?
+A.  The summers are hotter in the Mid-Atlantic.
+B.  The winters are longer in the Mid-Atlantic.
+C.  The summers are hotter in New England.
+D.  There is more snow in the Mid-Atlantic.</w:item>
+      <w:item id="2" answer="A. It allows people to more easily transport goods. — One mark for the answer and one for accurate reasoning.">Which benefit does the Mississippi River provide?
+A.  It allows people to more easily transport goods.
+B.  It supplies water from the Pacific Ocean to farms.
+C.  It protects the Mississippi Delta from flooding.
+D.  It allows companies to transport goods from the East to the West.</w:item>
+      <w:item id="3" answer="D. They are used to ship midwestern goods around the world. — One mark for the answer and one for accurate reasoning.">Why are the Great Lakes important?
+A.  They are tourist destinations for people who like to ski.
+B.  They make the soil rich for growing corn and soybeans.
+C.  They were formed by volcanoes thousands of years ago.
+D.  They are used to ship midwestern goods around the world.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

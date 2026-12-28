@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitcb">
+  <w:title>The Changing World · 2</w:title>
+  <w:example>Unit 3 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-student-reader.pdf?sfvrsn=77646118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A7 · p. 60" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-teacher-guide---copy.pdf?sfvrsn=6a646118_2#page=60" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-teacher-guide---copy.pdf?sfvrsn=6a646118_2#page=88" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-student-reader.pdf?sfvrsn=77646118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A6 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-teacher-guide---copy.pdf?sfvrsn=6a646118_2#page=66" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-student-reader.pdf?sfvrsn=77646118_2#page=18" />
+    <s:reference id="6" label="Q3 · Ch. 3 A1 · p. 69" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-teacher-guide---copy.pdf?sfvrsn=6a646118_2#page=69" />
+    <s:reference id="7" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-student-reader.pdf?sfvrsn=77646118_2#page=36" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitcb" after="unitca" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. He wanted to demonstrate that the United States had a powerful navy. — One mark for the answer and one for accurate reasoning.">Why did President Roosevelt order the group of battleships known as the Great White Fleet to sail around the world?
+A.  He wanted them to conduct secret spying on other nations.
+B.  He wanted to use America’s navy to trigger the start of World War I.
+C.  He wanted to demonstrate that the United States had a powerful navy.
+D.  He wanted them to conduct American business by trading goods around the world.</w:item>
+      <w:item id="2" answer="D. It showed that Germany had promised to help Mexico regain lost territories. — One mark for the answer and one for accurate reasoning.">How did the Zimmermann Telegram push the United States to enter the war?
+A.  It disclosed Germany’s intention to end submarine warfare.
+B.  It revealed Germany’s plan to invade the United States directly.
+C.  It confirmed that Germany had already formed an alliance with Canada.
+D.  It showed that Germany had promised to help Mexico regain lost territories.</w:item>
+      <w:item id="3" answer="A. Americans remembered World War I as a time of loss and believed they were needlessly dragged into it. — One mark for the answer and one for accurate reasoning.">Why did the United States adopt a strict isolationist sentiment regarding foreign policy in the 1920s and 1930s?
+A.  Americans remembered World War I as a time of loss and believed they were needlessly dragged into it.
+B.  The United States wanted to establish military bases in Europe to strengthen its global presence.
+C.  Americans were eager to support European nations in their postwar rebuilding efforts.
+D.  The United States wanted to focus on building stronger trade relations with Asia.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

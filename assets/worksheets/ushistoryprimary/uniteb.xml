@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="uniteb">
+  <w:title>A Nation of Industry and Innovation · 2</w:title>
+  <w:example>Unit 5 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-student-reader.pdf?sfvrsn=b7ee6118_2#page=22" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A6 · p. 55" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=55" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=70" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-student-reader.pdf?sfvrsn=b7ee6118_2#page=22" />
+    <s:reference id="4" label="Q2 · Ch. 2 A10 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=56" />
+    <s:reference id="5" label="Q3 · Ch. 2 A11 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-of-industry-and-innovation-teacher-guide.pdf?sfvrsn=b0ee6118_1#page=56" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="uniteb" after="unitea" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. He saw the damage done by economic uses. — One mark for the answer and one for accurate reasoning.">Why did Theodore Roosevelt believe that the national park system did not protect special places like Yosemite strongly enough?
+A.  He did not hear birds singing in the parks.
+B.  He saw the damage done by economic uses.
+C.  He saw the changes brought by construction of a dam.
+D.  He saw that Native Americans had lost their homes.</w:item>
+      <w:item id="2" answer="D. It protects plants, animals, and resources for future generations. — One mark for the answer and one for accurate reasoning.">Which statement best describes the importance of conservation?
+A.  It helps the population grow faster.
+B.  It creates more goods and services for consumers.
+C.  It creates more goods and services for producers.
+D.  It protects plants, animals, and resources for future generations.</w:item>
+      <w:item id="3" answer="B. to guard natural resources and wildlife habitats — One mark for the answer and one for accurate reasoning.">Which phrase best describes a purpose of national parks and national landmarks?
+A.  to study how people interact with nature
+B.  to guard natural resources and wildlife habitats
+C.  to prevent government control of natural spaces
+D.  to protect the rights and freedoms in the Constitution</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

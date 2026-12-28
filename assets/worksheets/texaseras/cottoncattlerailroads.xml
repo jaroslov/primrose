@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="cottoncattlerailroads">
+  <w:title>Cotton, cattle and railroads</w:title>
+  <w:example>After Reconstruction, railroads helped settlers move west and connected cotton farms and cattle ranches to markets. Settlement and fighting forced Indigenous communities onto reservations. The destruction of bison herds took away a resource many Plains peoples depended on.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 10 · Era Overview" url="https://education.texashistory.unt.edu/units/7/cotton-cattle-railroads/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220719/https://education.texashistory.unt.edu/units/7/cotton-cattle-railroads/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20260217144329id_/https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/unit-plan/english/unit-plan.pdf" />
+    <s:reference id="3" label="What’s the Story? · answer key" url="https://web.archive.org/web/20260617032258id_/https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/answer-key.pdf" />
+    <s:reference id="4" label="What’s the Story? · readings" url="https://web.archive.org/web/20260617032808id_/https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/readings-grade-level.pdf" />
+    <s:reference id="5" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20260617035642id_/https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="cottoncattlerailroads" after="reconstruction" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Cotton farming and cattle ranching.">Which two industries benefited from rail connections?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. Forced displacement from land and loss of bison herds.">Identify two losses experienced by Indigenous communities.</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. Access to markets benefited producers while settlement accompanied forced displacement and the loss of resources.">Why might people judge railroad expansion differently?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

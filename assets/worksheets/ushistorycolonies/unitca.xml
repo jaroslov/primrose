@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitca">
+  <w:title>Colonial Louisiana · 1</w:title>
+  <w:example>Unit 3 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A2 · p. 46" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=46" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=66" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A5 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=47" />
+    <s:reference id="5" label="Q3 · Ch. 2 A1 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=50" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=22" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitca" after="unitbb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. founding settlements such as Mobile and New Orleans — One mark for the answer and one for accurate reasoning.">What accomplishment is Bienville best known for?
+A.  writing the Code Noir
+B.  signing the Treaty of Fontainebleau
+C.  instituting Louisiana’s civil law system
+D.  founding settlements such as Mobile and New Orleans</w:item>
+      <w:item id="2" answer="B. a person born in the Louisiana colony — One mark for the answer and one for accurate reasoning.">Which phrase best describes a Creole person?
+A.  a person of Spanish descent
+B.  a person born in the Louisiana colony
+C.  a person born in Europe but living in Louisiana
+D.  a child born to one enslaved person and one free person</w:item>
+      <w:item id="3" answer="B. gold — One mark for the answer and one for accurate reasoning.">What was Hernando de Soto’s expedition looking for when it first reached what would later become the Louisiana colony?
+A.  furs
+B.  gold
+C.  the Northwest Passage
+D.  a place to move Spanish colonists out of Florida</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

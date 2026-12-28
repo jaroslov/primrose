@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="republicoftexas">
+  <w:title>An independent republic</w:title>
+  <w:example>The Republic of Texas began in 1836 with large debts. Mexico rejected its claim to independence and threatened to retake it. The United States initially declined to annex Texas. Cotton accounted for more than nine tenths of the republic’s exports.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Era Overview" url="https://education.texashistory.unt.edu/units/7/republic-of-texas/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260808042225/https://education.texashistory.unt.edu/units/7/republic-of-texas/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20250811011117id_/https://education.texashistory.unt.edu/downloads/documents/7/units/republic-of-texas/unit-plan/english/unit-plan.pdf" />
+    <s:reference id="3" label="What’s the Story? · readings" url="https://web.archive.org/web/20251107210851id_/https://education.texashistory.unt.edu/downloads/documents/7/units/republic-of-texas/lessons/whats-the-story/all/readings-grade-level.pdf" />
+    <s:reference id="4" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20251107213517id_/https://education.texashistory.unt.edu/downloads/documents/7/units/republic-of-texas/lessons/whats-the-story/all/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="republicoftexas" after="texasrevolution" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Large debts burdened the new government.">What financial problem did the republic face?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. Mexico disputed independence and threatened to retake Texas. The United States declined annexation.">How did Mexico and the United States respond differently?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. Cotton made up over 90 percent of exports, so a price drop threatened much of the republic’s export income.">Why would a fall in cotton prices have mattered so much?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

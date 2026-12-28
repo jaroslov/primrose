@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="mexicannational">
+  <w:title>Settlement after independence</w:title>
+  <w:example>When Mexico gained independence in 1821, its government faced heavy debts and a weak presence in Texas. Tejanos proposed inviting farmers from the United States. Mexico hoped that new settlements would bring stability and economic growth. Farmers could obtain much more land in Texas than they could afford at home.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Era Overview" url="https://education.texashistory.unt.edu/units/7/mexican-national/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220747/https://education.texashistory.unt.edu/units/7/mexican-national/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20260108160832id_/https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/unit-plan/english/unit-plan.pdf" />
+    <s:reference id="3" label="What’s the Story? · answer key" url="https://web.archive.org/web/20260617041818id_/https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/answer-key.pdf" />
+    <s:reference id="4" label="What’s the Story? · readings" url="https://web.archive.org/web/20260617044226id_/https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/readings-grade-level.pdf" />
+    <s:reference id="5" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20260617032135id_/https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="mexicannational" after="spanishcolonial" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Heavy debt and limited government presence in Texas.">What two problems did Mexico face in 1821?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. A farmer could acquire more land than at home.">Why might a farmer in the United States move to Texas?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. Mexico wanted stable, growing settlements while farmers wanted affordable land.">Compare what Mexico and the farmers hoped to gain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

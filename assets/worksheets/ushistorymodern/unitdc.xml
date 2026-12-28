@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitdc">
+  <w:title>Prosperity and Decline · 3</w:title>
+  <w:example>Unit 4 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=26" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A8 · p. 72" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=72" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=101" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=26" />
+    <s:reference id="4" label="Q2 · Ch. 3 A1 · p. 75" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=75" />
+    <s:reference id="5" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42" />
+    <s:reference id="6" label="Q3 · Ch. 3 A5 · p. 76" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=76" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitdc" after="unitdb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. It eliminated poll taxes. — One mark for the answer and one for accurate reasoning.">How did the 1921 Louisiana Constitution make it easier for Louisianans to vote?
+A.  It lowered the voting age from twenty-one to eighteen.
+B.  It granted women the right to vote in local elections.
+C.  It allowed mail-in voting.
+D.  It eliminated poll taxes.</w:item>
+      <w:item id="2" answer="C. It offered direct government loans to large businesses, which contradicted Hoover’s typical “limited government” stance. — One mark for the answer and one for accurate reasoning.">How did the Reconstruction Finance Corporation represent a major shift in President Herbert Hoover’s economic recovery efforts during the Great Depression?
+A.  It favored small, local businesses over utility companies and large multinational corporations.
+B.  It authorized direct government payments to farmers and ranchers to help them prevent foreclosures.
+C.  It offered direct government loans to large businesses, which contradicted Hoover’s typical “limited government” stance.
+D.  It represented an admission that state governments were better equipped to deal with the crisis than the federal government.</w:item>
+      <w:item id="3" answer="D. Other countries raised their own tariffs on American-made goods, worsening the economic crisis. — One mark for the answer and one for accurate reasoning.">What was a result of the Smoot-Hawley Tariff?
+A.  U.S. exports increased as the price of American-made goods fell in most other countries.
+B.  Panicked depositors caused a bank run, fearing they would lose their life savings.
+C.  Unemployment fell sharply, and the United States began to recover from the Great Depression.
+D.  Other countries raised their own tariffs on American-made goods, worsening the economic crisis.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

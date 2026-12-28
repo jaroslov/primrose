@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfb">
+  <w:title>The Postwar Era · 2</w:title>
+  <w:example>Unit 6 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A12 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A13 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71" />
+    <s:reference id="5" label="Q3 · Ch. 2 A9 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=77" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=28" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitfb" after="unitfa" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. It showed that the United States was spying on the Soviet Union. — One mark for the answer and one for accurate reasoning.">Why did the U-2 incident increase Cold War tensions?
+A.  It revealed that the Allies were planning to invade East Berlin.
+B.  It showed that the CIA was collecting information on Americans.
+C.  It showed that the United States was spying on the Soviet Union.
+D.  It revealed that the FBI was disrupting the Civil Rights Movement.</w:item>
+      <w:item id="2" answer="A. the threat of mutually assured destruction — One mark for the answer and one for accurate reasoning.">Which was a deterrent to nuclear war?
+A.  the threat of mutually assured destruction
+B.  the effects of weapons testing
+C.  the fear of accidental launches
+D.  the cost of maintaining an army</w:item>
+      <w:item id="3" answer="A. It desegregated the military. — One mark for the answer and one for accurate reasoning.">Why was President Truman’s Executive Order 9981 significant?
+A.  It desegregated the military.
+B.  It made lynching a federal crime.
+C.  It ended discrimination in wartime industries.
+D.  It provided protections for civil rights activists.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

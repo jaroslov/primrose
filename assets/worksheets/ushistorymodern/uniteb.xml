@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="uniteb">
+  <w:title>The World at War · 2</w:title>
+  <w:example>Unit 5 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A8 · p. 62" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=62" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=90" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A9 · p. 62" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=62" />
+    <s:reference id="5" label="Q3 · Ch. 1 A11 · p. 63" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=63" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="uniteb" after="unitea" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. The British successfully defended themselves from German aerial bombing. — One mark for the answer and one for accurate reasoning.">What happened during the Blitz?
+A.  The United States was convinced to enter the war.
+B.  The Germans bombed Britain for months until it fell.
+C.  Britain was invaded, and soon after, so was France.
+D.  The British successfully defended themselves from German aerial bombing.</w:item>
+      <w:item id="2" answer="B. to keep the United States out of future conflicts — One mark for the answer and one for accurate reasoning.">What was the purpose of the Neutrality Acts?
+A.  to organize powerful isolationist groups in America
+B.  to keep the United States out of future conflicts
+C.  to protect the United States against the Nazis’ military advance
+D.  to declare that the United States would stand up against German military aggression</w:item>
+      <w:item id="3" answer="A. He thought that Stalin would surrender quickly. — One mark for the answer and one for accurate reasoning.">Why did the Siege of Leningrad not go as Hitler had planned?
+A.  He thought that Stalin would surrender quickly.
+B.  He thought he could create goodwill with Stalin by forming an alliance.
+C.  He thought Stalin would be a formidable foe, armed with weapons from the United States.
+D.  He thought the Soviet Union would be easy to conquer because it was a communist regime.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

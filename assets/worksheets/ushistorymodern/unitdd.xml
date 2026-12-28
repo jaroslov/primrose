@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitdd">
+  <w:title>Prosperity and Decline · 4</w:title>
+  <w:example>Unit 4 · Review 4</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A5 · p. 76" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=76" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=101" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42" />
+    <s:reference id="4" label="Q2 · Ch. 3 A8 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=77" />
+    <s:reference id="5" label="Q3 · Ch. 3 A14 · p. 80" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=80" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitdd" after="unitdc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. Other countries raised their own tariffs on American-made goods, worsening the economic crisis. — One mark for the answer and one for accurate reasoning.">What was a result of the Smoot-Hawley Tariff?
+A.  U.S. exports increased as the price of American-made goods fell in most other countries.
+B.  Panicked depositors caused a bank run, fearing they would lose their life savings.
+C.  Unemployment fell sharply, and the United States began to recover from the Great Depression.
+D.  Other countries raised their own tariffs on American-made goods, worsening the economic crisis.</w:item>
+      <w:item id="2" answer="B. Social welfare programs were expanded. — One mark for the answer and one for accurate reasoning.">Which statement about President Franklin Roosevelt’s New Deal program is accurate?
+A.  Protective tariffs were imposed.
+B.  Social welfare programs were expanded.
+C.  Government regulation of businesses was reduced.
+D.  Government support of farmers and ranchers ended.</w:item>
+      <w:item id="3" answer="B. Union membership grew rapidly during the Great Depression. — One mark for the answer and one for accurate reasoning.">Which statement about labor unions during the Great Depression is accurate?
+A.  FDR’s New Deal programs sharply restricted the growth of unions.
+B.  Union membership grew rapidly during the Great Depression.
+C.  The Supreme Court ruled that the existence of labor unions were unconstitutional.
+D.  Fewer people joined labor unions during the 1930s because they could not pay membership fees.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

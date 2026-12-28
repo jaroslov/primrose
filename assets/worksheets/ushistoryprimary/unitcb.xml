@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitcb">
+  <w:title>A Growing Nation · 2</w:title>
+  <w:example>Unit 3 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-a-growing-nation-student-reader.pdf?sfvrsn=99fa6118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A9 · p. 45" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-a-growing-nation-teacher-guide.pdf?sfvrsn=9bfa6118_1#page=45" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-a-growing-nation-teacher-guide.pdf?sfvrsn=9bfa6118_1#page=69" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-a-growing-nation-student-reader.pdf?sfvrsn=99fa6118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A1 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-a-growing-nation-teacher-guide.pdf?sfvrsn=9bfa6118_1#page=47" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-a-growing-nation-student-reader.pdf?sfvrsn=99fa6118_1#page=20" />
+    <s:reference id="6" label="Q3 · Ch. 2 A3 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-a-growing-nation-teacher-guide.pdf?sfvrsn=9bfa6118_1#page=48" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitcb" after="unitca" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. It provided information about a new region. — One mark for the answer and one for accurate reasoning.">How did the Lewis and Clark expedition help early America?
+A.  It led to peaceful cooperation with Native Americans.
+B.  It provided information about a new region.
+C.  It brought back valuable gold and silver.
+D.  It forced Spain from important territory.</w:item>
+      <w:item id="2" answer="D. to live on rich farmland — One mark for the answer and one for accurate reasoning.">Why did people in the 1800s emigrate to Oregon?
+A.  to mine for gold
+B.  to work in factories
+C.  to escape violence
+D.  to live on rich farmland</w:item>
+      <w:item id="3" answer="B. Oregon Territory — One mark for the answer and one for accurate reasoning.">Which territory was acquired one year after Texas?
+A.  Alaska
+B.  Oregon Territory
+C.  Louisiana Territory
+D.  Gadsden Purchase</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

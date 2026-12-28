@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfd">
+  <w:title>The Postwar Era · 4</w:title>
+  <w:example>Unit 6 · Review 4</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A3 · p. 81" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=81" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48" />
+    <s:reference id="4" label="Q2 · Ch. 3 A9 · p. 84" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=84" />
+    <s:reference id="5" label="Q3 · Ch. 3 A10 · p. 84" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=84" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitfd" after="unitfc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. It limited how many nuclear weapons the United States and Soviet Union could have. — One mark for the answer and one for accurate reasoning.">Why was the SALT I agreement significant?
+A.  It allowed the United States and Soviet Union to normalize relations.
+B.  It allowed the United States and Soviet Union to share nuclear secrets.
+C.  It limited where the United States and Soviet Union could test nuclear weapons.
+D.  It limited how many nuclear weapons the United States and Soviet Union could have.</w:item>
+      <w:item id="2" answer="C. It mandated milage standards for American cars. — One mark for the answer and one for accurate reasoning.">Why was President Gerald Ford’s Energy Policy Conservation Act of 1975 significant?
+A.  It increased U.S. dependence on foreign oil.
+B.  It established a federal environmental agency.
+C.  It mandated milage standards for American cars.
+D.  It created protections for endangered animal species.</w:item>
+      <w:item id="3" answer="C. the Camp David Accords — One mark for the answer and one for accurate reasoning.">Which was a foreign policy achievement of President Jimmy Carter?
+A.  the return of fifty-two American hostages from Iran
+B.  the end of a dictatorship in Grenada
+C.  the Camp David Accords
+D.  the SALT II agreement</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

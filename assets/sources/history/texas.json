@@ -1,0 +1,79 @@
+{
+  "natural-texas-and-its-people": [
+    "Natural Texas and its people",
+    "Before European colonization, Indigenous peoples lived in very different environments across what is now Texas. East Texas had rich soils and dense pine forests. Farther west, grasslands gave way to dry mountains. Communities adapted to the resources available where they lived.",
+    ["How did East Texas differ from the mountains of West Texas?", "Rich soil and forest in the east contrasted with dry mountain country in the west."],
+    ["What lay between the eastern forests and the western mountains?", "The central and high plains had grasslands."],
+    ["Why might two communities in Texas have used different building materials?", "For example, eastern forests supplied timber that was less readily available in arid regions. Accept a plausible inference tied to the passage."]
+  ],
+  "age-of-contact": [
+    "The age of contact",
+    "Spanish and later French expeditions sought wealth in Texas. They found no great stores of gold or silver. Smallpox brought by Europeans devastated Indigenous communities. Horses introduced by Spaniards gave Apache riders new ways to travel, raid and defend their communities.",
+    ["What did the expeditions seek, and what did they find?", "Explorers sought mineral wealth but found no great stores of gold or silver."],
+    ["How did horses change what Apache riders could do?", "They increased mobility for travel, raids or defense."],
+    ["A failed expedition could still change a region. Explain using two details.", "The search for riches failed, yet smallpox caused deaths and horses changed travel or defense."]
+  ],
+  "spanish-colonial": [
+    "Missions and Spanish control",
+    "Spain tried to extend its control in Texas through missions. Spanish officials wanted Indigenous people to adopt Spanish customs and become loyal subjects. Many communities rejected that demand. Distant officials also sent little support to the missions. Indigenous nations retained power across much of the region.",
+    ["What political purpose did the missions serve for Spain?", "Spain hoped to gain control by turning Indigenous people into loyal subjects."],
+    ["Describe two obstacles the missions faced.", "Many Indigenous people resisted cultural change. Officials provided few resources."],
+    ["Did establishing missions give Spain control of the whole region? Explain.", "No. Indigenous nations retained power and the missions had limited support."]
+  ],
+  "mexican-national": [
+    "Settlement after independence",
+    "When Mexico gained independence in 1821, its government faced heavy debts and a weak presence in Texas. Tejanos proposed inviting farmers from the United States. Mexico hoped that new settlements would bring stability and economic growth. Farmers could obtain much more land in Texas than they could afford at home.",
+    ["What two problems did Mexico face in 1821?", "Heavy debt and limited government presence in Texas."],
+    ["Why might a farmer in the United States move to Texas?", "A farmer could acquire more land than at home."],
+    ["Compare what Mexico and the farmers hoped to gain.", "Mexico wanted stable, growing settlements while farmers wanted affordable land."]
+  ],
+  "texas-revolution": [
+    "Divided loyalties in Texas",
+    "During the Texas Revolution, some Anglo-American settlers wanted independence. Others feared what a war would destroy. Many Tejanos saw a struggle within Mexico between supporters of Santa Anna’s central government and federalists who wanted to restore the Constitution of 1824.",
+    ["How did Anglo-American settlers differ in their views?", "Some wanted independence while others feared wartime destruction."],
+    ["What did federalists want to restore?", "Mexico’s Constitution of 1824."],
+    ["Why could opposing Santa Anna mean something other than supporting Texas independence?", "A federalist could want constitutional change within Mexico without wanting separation."]
+  ],
+  "republic-of-texas": [
+    "An independent republic",
+    "The Republic of Texas began in 1836 with large debts. Mexico rejected its claim to independence and threatened to retake it. The United States initially declined to annex Texas. Cotton accounted for more than nine tenths of the republic’s exports.",
+    ["What financial problem did the republic face?", "Large debts burdened the new government."],
+    ["How did Mexico and the United States respond differently?", "Mexico disputed independence and threatened to retake Texas. The United States declined annexation."],
+    ["Why would a fall in cotton prices have mattered so much?", "Cotton made up over 90 percent of exports, so a price drop threatened much of the republic’s export income."]
+  ],
+  "early-statehood": [
+    "Annexation and the western territories",
+    "The United States annexed Texas in 1845. During the war with Mexico that followed, U.S. armies used Texas as a base. The Treaty of Guadalupe Hidalgo ended the war in 1848. Mexico ceded vast western lands to the United States. Americans disputed whether slavery would expand into those territories.",
+    ["Which came first, annexation or the treaty? Give both dates.", "Annexation in 1845 preceded the treaty in 1848."],
+    ["How did Texas serve U.S. armies during the war?", "It was a base for military operations into Mexico."],
+    ["How did the treaty lead to a dispute within the United States?", "The new territories raised the question of whether slavery would expand there."]
+  ],
+  "civil-war": [
+    "Texans in the Civil War",
+    "In 1861 many Anglo-Texans joined Confederate armies. Some fought in Virginia and Pennsylvania, while many served nearer the Mississippi River. Others served in the home guard. Some Texans, particularly in German communities, resisted the Confederacy.",
+    ["Name two places where Texans fought outside Texas.", "Accept Virginia, Pennsylvania or the Mississippi River region."],
+    ["What service could Texans perform closer to home?", "Some served in the home guard."],
+    ["Does the account support the idea that all Texans backed the Confederacy? Explain.", "No. Despite widespread enlistment some Texans, including members of German communities, resisted."]
+  ],
+  "reconstruction": [
+    "Citizenship after emancipation",
+    "The Thirteenth Amendment abolished slavery in Texas. Roughly 230,000 formerly enslaved people in Texas were free. During Reconstruction, Americans disputed what rights freed people would hold and whether former Confederates who had fought the United States would regain political rights.",
+    ["What changed under the Thirteenth Amendment?", "It ended slavery in Texas."],
+    ["Which two groups faced questions about their political status?", "Freed people and former Confederates."],
+    ["Why did emancipation leave questions about citizenship unsettled?", "Ending enslavement did not by itself establish the full political rights of freed people."]
+  ],
+  "cotton-cattle-railroads": [
+    "Cotton, cattle and railroads",
+    "After Reconstruction, railroads helped settlers move west and connected cotton farms and cattle ranches to markets. Settlement and fighting forced Indigenous communities onto reservations. The destruction of bison herds took away a resource many Plains peoples depended on.",
+    ["Which two industries benefited from rail connections?", "Cotton farming and cattle ranching."],
+    ["Identify two losses experienced by Indigenous communities.", "Forced displacement from land and loss of bison herds."],
+    ["Why might people judge railroad expansion differently?", "Access to markets benefited producers while settlement accompanied forced displacement and the loss of resources."]
+  ],
+  "age-of-oil": [
+    "Oil and urban growth",
+    "On January 10, 1901, drillers struck oil at Spindletop in East Texas. New oil discoveries drew workers to growing towns. During this period some Progressives wanted cleaner, more livable cities. Others focused on helping farmers earn enough to keep their land.",
+    ["What happened at Spindletop, and when?", "Drillers struck oil on January 10, 1901."],
+    ["How did oil discoveries affect towns?", "They attracted workers and helped towns grow."],
+    ["Compare one urban and one rural aim of Progressive reformers.", "Cleaner cities would improve urban life. Helping farmers earn a living could keep them on their land."]
+  ]
+}

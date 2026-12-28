@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitgc">
+  <w:title>An Ever-Advancing Nation · 3</w:title>
+  <w:example>Unit 7 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 7 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-student-reader.pdf?sfvrsn=44e66118_0#page=16" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A6 · p. 42" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=42" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=55" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-student-reader.pdf?sfvrsn=44e66118_0#page=16" />
+    <s:reference id="4" label="Q2 · Ch. 2 A9 · p. 44" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=44" />
+    <s:reference id="5" label="Q3 · Ch. 2 A10 · p. 44" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-an-ever-advancing-nation-teacher-guide.pdf?sfvrsn=41e66118_0#page=44" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitgc" after="unitgb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. competition among computer companies — One mark for the answer and one for accurate reasoning.">What helped personal computers become smaller, faster, and more affordable?
+A.  the race to reach space
+B.  a need to win a world war
+C.  an exhibition at a World’s Fair
+D.  competition among computer companies</w:item>
+      <w:item id="2" answer="B. 67 percent — One mark for the answer and one for accurate reasoning.">What percentage of American adults owned a cell phone in the year 2005?
+A.  50 percent
+B.  67 percent
+C.  75 percent
+D.  94 percent</w:item>
+      <w:item id="3" answer="A. It has increased. — One mark for the answer and one for accurate reasoning.">Which statement describes what has happened to the percentage of American adults who own a cell phone from 2002 to 2021?
+A.  It has increased.
+B.  It has decreased.
+C.  It has stayed the same.
+D.  It increased, then decreased.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

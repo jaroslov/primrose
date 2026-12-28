@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitab">
+  <w:title>A Nation in Conflict · 2</w:title>
+  <w:example>Unit 1 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A12 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=50" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=70" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A1 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=51" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=24" />
+    <s:reference id="6" label="Q3 · Ch. 2 A5 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=52" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitab" after="unitaa" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. to force the assimilation of Native Americans — One mark for the answer and one for accurate reasoning.">What was the purpose of institutions such as the Carlisle Indian Industrial School?
+A.  to force the assimilation of Native Americans
+B.  to offer higher education to Native Americans
+C.  to provide job skills training to Native Americans
+D.  to push Native Americans off their ancestral lands</w:item>
+      <w:item id="2" answer="C. It marked the end of Reconstruction. — One mark for the answer and one for accurate reasoning.">What did the Compromise of 1877 do?
+A.  It granted African Americans the right to vote.
+B.  It enacted literacy tests and poll taxes.
+C.  It marked the end of Reconstruction.
+D.  It ended Jim Crow laws.</w:item>
+      <w:item id="3" answer="D. The state legislature was able to enforce segregation in public facilities. — One mark for the answer and one for accurate reasoning.">Which was a result of 1898 revisions to the Louisiana Constitution?
+A.  Interracial relationships were deemed illegal.
+B.  The period of Reconstruction came to an end.
+C.  Poll taxes and bans on segregated facilities were removed.
+D.  The state legislature was able to enforce segregation in public facilities.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

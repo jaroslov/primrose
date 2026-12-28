@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="ushistorymodern" version="1" kind="equations" level="Grade 8 · U.S. History" subject="Social Studies" title="The United States since Reconstruction" textbook="Bayou Bridges">
+  <s:credit>This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. Primrose selected and reformatted assessment items and added reasoning marks and practice. CC BY-NC-SA 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You completed the history review.</c:completion>
+    <c:teacher>Check the reasoning as well as the answer.</c:teacher>
+    <c:parent>History review</c:parent>
+    <c:goal>Explain a historical conclusion using facts.</c:goal>
+    <c:activity>Ask which fact best supports an answer.</c:activity>
+    <c:hint>Look for a cause or consequence.</c:hint>
+  </c:guidance>
+  <c:mastery required="unitaa unitab unitac unitba unitbb unitca unitcb unitcc unitda unitdb unitdc unitdd unitea uniteb unitec united unitfa unitfb unitfc unitfd unitfe unitga unitgb" />
+</c:curriculum>

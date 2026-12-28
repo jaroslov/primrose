@@ -1,0 +1,18 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="ageofoil">
+  <w:title>Oil and urban growth</w:title>
+  <w:example>On January 10, 1901, drillers struck oil at Spindletop in East Texas. New oil discoveries drew workers to growing towns. During this period some Progressives wanted cleaner, more livable cities. Others focused on helping farmers earn enough to keep their land.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 11 · Era Overview" url="https://education.texashistory.unt.edu/units/7/age-of-oil/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220657/https://education.texashistory.unt.edu/units/7/age-of-oil/" />
+  </s:reading>
+  <w:gate competency="texaseras" level="ageofoil" after="cottoncattlerailroads" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Drillers struck oil on January 10, 1901.">What happened at Spindletop, and when?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. They attracted workers and helped towns grow.">How did oil discoveries affect towns?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. Cleaner cities would improve urban life. Helping farmers earn a living could keep them on their land.">Compare one urban and one rural aim of Progressive reformers.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

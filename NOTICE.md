@@ -86,3 +86,21 @@ Education, made available through licensing under a Creative Commons
 Attribution-NonCommercial-ShareAlike 4.0 International License. This does
 not in any way imply that the Core Knowledge Foundation or the Louisiana
 Department of Education endorses this work.
+
+## History surveys
+
+The four U.S. surveys adapt the [Bayou Bridges](https://doe.louisiana.gov/educators/instructional-support/bayou-bridges)
+Grade 3, 6, 7 and 8 chapter assessments. The Core Knowledge Foundation
+and Louisiana Department of Education attribution above also applies to
+these surveys. Assessment data, questions and adaptations are licensed
+under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Primrose selects and groups text questions, normalizes typography, adds
+reasoning marks and offers shuffled practice. No source images are reproduced.
+
+*Texas eras* adapts the University of North Texas Libraries’ [Texas History
+for Teachers](https://education.texashistory.unt.edu/units/) Grade 7 era
+overviews under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+Primrose condensed the readings and wrote the questions and scoring notes.
+The [catalog](assets/sources/history/catalog.json) records the original links,
+source editions and archive locations. Rights in separately credited resources
+remain with their owners. These content licenses do not change the software license.

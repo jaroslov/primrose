@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="civilwar">
+  <w:title>Texans in the Civil War</w:title>
+  <w:example>In 1861 many Anglo-Texans joined Confederate armies. Some fought in Virginia and Pennsylvania, while many served nearer the Mississippi River. Others served in the home guard. Some Texans, particularly in German communities, resisted the Confederacy.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 8 · Era Overview" url="https://education.texashistory.unt.edu/units/7/civil-war/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220757/https://education.texashistory.unt.edu/units/7/civil-war/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20251107204728id_/https://education.texashistory.unt.edu/downloads/documents/7/units/civil-war/unit-plan/english/unit-plan.pdf" />
+    <s:reference id="3" label="What’s the Story? · readings" url="https://web.archive.org/web/20260513160032id_/https://education.texashistory.unt.edu/downloads/documents/7/units/civil-war/lessons/whats-the-story/en/readings-grade-level.pdf" />
+    <s:reference id="4" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20260513165840id_/https://education.texashistory.unt.edu/downloads/documents/7/units/civil-war/lessons/whats-the-story/en/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="civilwar" after="earlystatehood" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Accept Virginia, Pennsylvania or the Mississippi River region.">Name two places where Texans fought outside Texas.</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. Some served in the home guard.">What service could Texans perform closer to home?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. No. Despite widespread enlistment some Texans, including members of German communities, resisted.">Does the account support the idea that all Texans backed the Confederacy? Explain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

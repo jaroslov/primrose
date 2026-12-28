@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="uniteb">
+  <w:title>A Nation at War · 2</w:title>
+  <w:example>Unit 5 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-student-reader.pdf?sfvrsn=236b6118_2#page=16" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A8 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=57" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=76" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-student-reader.pdf?sfvrsn=236b6118_2#page=16" />
+    <s:reference id="4" label="Q2 · Ch. 2 A13 · p. 58" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=58" />
+    <s:reference id="5" label="Q3 · Ch. 2 A14 · p. 59" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=59" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="uniteb" after="unitea" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. Southern Democrats — One mark for the answer and one for accurate reasoning.">Which group is President Lincoln referring to when he says, “Both parties deprecated war, but one of them would make war rather than let the nation survive”?
+A.  Constitutional Unionists
+B.  Northern Democrats
+C.  Southern Democrats
+D.  Republicans</w:item>
+      <w:item id="2" answer="A. Maryland stayed in the Union. — One mark for the answer and one for accurate reasoning.">What was one outcome of the Battle of Antietam?
+A.  Maryland stayed in the Union.
+B.  Abolition became an important cause for the Union.
+C.  George McClellan was removed from Confederate command.
+D.  Confederate troops were trapped on one side of the Potomac.</w:item>
+      <w:item id="3" answer="C. to weaken the enemy at all costs — One mark for the answer and one for accurate reasoning.">Why did William Tecumseh Sherman destroy farms, shops, and rail lines during his March to the Sea?
+A.  to provide food for his troops
+B.  to prove his talent as a general
+C.  to weaken the enemy at all costs
+D.  to help the president win reelection</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

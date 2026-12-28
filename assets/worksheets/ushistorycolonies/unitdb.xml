@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitdb">
+  <w:title>The Road to Independence · 2</w:title>
+  <w:example>Unit 4 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A9 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=71" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=95" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16" />
+    <s:reference id="4" label="Q2 · Ch. 2 A10 · p. 72" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=72" />
+    <s:reference id="5" label="Q3 · Ch. 3 A9 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=77" />
+    <s:reference id="6" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=30" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitdb" after="unitda" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. They denied the colonists’ right to a trial by jury. — One mark for the answer and one for accurate reasoning.">Why did the colonists oppose the Townshend Acts?
+A.  They placed new taxes on sugar.
+B.  They denied the colonists’ right to a trial by jury.
+C.  They made smuggling tea from the Dutch illegal.
+D.  They forced the colonists to house soldiers in their homes.</w:item>
+      <w:item id="2" answer="A. to urge colonists to resist British taxation — One mark for the answer and one for accurate reasoning.">What was the main purpose of John Dickinson’s Letters from a Farmer in Pennsylvania?
+A.  to urge colonists to resist British taxation
+B.  to argue against the rights of Englishmen
+C.  to discourage colonists from boycotting British goods
+D.  to shape public opinion in favor of the Loyalist cause</w:item>
+      <w:item id="3" answer="D. an American spy who posed as an escaped slave to the British — One mark for the answer and one for accurate reasoning.">Who was James Armistead Lafayette?
+A.  a Native American leader who remained neutral during the war
+B.  an American general who accepted money from the British
+C.  a Loyalist who revealed the location of Samuel Adams
+D.  an American spy who posed as an escaped slave to the British</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

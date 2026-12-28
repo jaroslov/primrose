@@ -119,6 +119,7 @@ main-branch pushes do not trigger this separate deployment.
 ## Explore and contribute
 
 See the [worksheet roadmap](docs/worksheet-roadmap.md) for the subject pilots, print requirements and advanced ELAR reading list.
+See the [history import guide](docs/history.md) for source inventories and offline rebuilds.
 
 Start with the [Primrose protocols](docs/protocols.md) for asset ownership,
 bulk proposals, merge review, learner state and the PRIMER1 grading and

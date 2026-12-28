@@ -1,0 +1,20 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="spanishcolonial">
+  <w:title>Missions and Spanish control</w:title>
+  <w:example>Spain tried to extend its control in Texas through missions. Spanish officials wanted Indigenous people to adopt Spanish customs and become loyal subjects. Many communities rejected that demand. Distant officials also sent little support to the missions. Indigenous nations retained power across much of the region.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Era Overview" url="https://education.texashistory.unt.edu/units/7/spanish-colonial/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260808035446/https://education.texashistory.unt.edu/units/7/spanish-colonial/" />
+    <s:reference id="2" label="What’s the Story? · readings" url="https://web.archive.org/web/20260215140415id_/https://education.texashistory.unt.edu/downloads/documents/7/units/spanish-colonial/lessons/whats-the-story/all/readings-grade-level.pdf" />
+    <s:reference id="3" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20260215154912id_/https://education.texashistory.unt.edu/downloads/documents/7/units/spanish-colonial/lessons/whats-the-story/all/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="spanishcolonial" after="ageofcontact" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Spain hoped to gain control by turning Indigenous people into loyal subjects.">What political purpose did the missions serve for Spain?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. Many Indigenous people resisted cultural change. Officials provided few resources.">Describe two obstacles the missions faced.</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. No. Indigenous nations retained power and the missions had limited support.">Did establishing missions give Spain control of the whole region? Explain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitdb">
+  <w:title>Prosperity and Decline · 2</w:title>
+  <w:example>Unit 4 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A9 · p. 67" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=67" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=100" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A1 · p. 70" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=70" />
+    <s:reference id="5" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=101" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=26" />
+    <s:reference id="7" label="Q3 · Ch. 2 A5 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=71" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitdb" after="unitda" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. They expressed feelings of deep alienation from American society. — One mark for the answer and one for accurate reasoning.">Why were some American writers of the 1920s called the “Lost Generation”?
+A.  They expressed feelings of deep alienation from American society.
+B.  They had moved from the South to Northern cities during the Great Migration.
+C.  They appreciated the Jazz Age and America’s growing mass entertainment culture.
+D.  They understood the pain of discrimination experienced by American women and minorities.</w:item>
+      <w:item id="2" answer="B. Lower taxes, tax exemptions, and subsidies would promote economic growth. — One mark for the answer and one for accurate reasoning.">Which of the following best describes the policies of Louisiana’s Bourbon Democrats?
+A.  Louisiana needed money and resources from Northern investors to grow.
+B.  Lower taxes, tax exemptions, and subsidies would promote economic growth.
+C.  They key to prosperity was a combination of education and agricultural production.
+D.  Minimum wage laws and hour limits would help working Louisianans become more productive.</w:item>
+      <w:item id="3" answer="C. to prevent African American laborers from evacuating and finding work elsewhere — One mark for the answer and one for accurate reasoning.">Why did railroad companies and plantation owners in Louisiana partner with the Red Cross to set up refugee camps in the aftermath of the Great Flood of 1927?
+A.  to help assist in the distribution of food and water to flood victims
+B.  to stop Northern carpetbaggers from taking advantage of flood victims
+C.  to prevent African American laborers from evacuating and finding work elsewhere
+D.  to help organize land redistribution to poor white and African American sharecroppers</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

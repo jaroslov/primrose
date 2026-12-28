@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitca">
+  <w:title>The Developing and Expanding Nation · 1</w:title>
+  <w:example>Unit 3 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A4 · p. 65" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=65" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=93" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A6 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=66" />
+    <s:reference id="5" label="Q3 · Ch. 1 A7 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=66" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitca" after="unitbd" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. The U.S. government forced them to move because settlers wanted their lands. — One mark for the answer and one for accurate reasoning.">Why had most Native Americans in the East moved west of the Mississippi River by 1830?
+A.  The rise of factories in the East had caused permanent environmental damage to their lands.
+B.  The U.S. government forced them to move because settlers wanted their lands.
+C.  The hunting and farming was much better west of the Mississippi.
+D.  They wanted to live far from the authority of the U.S. government.</w:item>
+      <w:item id="2" answer="B. The Seminoles resisted displacement by armed fighting with U.S. troops. — One mark for the answer and one for accurate reasoning.">How did the Seminoles and their leader Osceola react to the threat of displacement?
+A.  The Seminoles resisted displacement by appealing to the courts.
+B.  The Seminoles resisted displacement by armed fighting with U.S. troops.
+C.  The Seminoles leaders surrendered to U.S. authorities and abandoned their lands.
+D.  The Seminoles negotiated the sale of their lands and moved themselves to Indian Territory.</w:item>
+      <w:item id="3" answer="C. The court ruled that Georgia had no authority over the Cherokee or their lands. — One mark for the answer and one for accurate reasoning.">What did the Supreme Court rule in the case of Worcester v. Georgia?
+A.  The court ruled that the Cherokee did not have to travel to Indian Territory but did have to give up their land.
+B.  The court ruled that settlers needed a permit from Georgia to live on Cherokee lands.
+C.  The court ruled that Georgia had no authority over the Cherokee or their lands.
+D.  The court ruled that the Cherokee had to sell their lands to settlers.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

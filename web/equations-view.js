@@ -108,7 +108,8 @@ function decorate(section,{room,seed,native,level}) {
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   if(node.writing && level) section.querySelector('small').textContent=courseTitle.toUpperCase()+'  /  '+level.toUpperCase();
   section.classList.toggle('reading-pair', Boolean(compiled.packet));
-  section.classList.toggle('evidence-paragraph', Boolean(compiled.packet?.notice));
+  section.classList.toggle('evidence-paragraph', Boolean(compiled.packet?.notice && !compiled.packet.assessment));
+  section.classList.toggle('history-review', Boolean(compiled.packet?.assessment));
   if(compiled.packet) section.dataset.attribution=compiled.packet.attribution;
   section.querySelector('.direction').textContent = node.direction;
   section.classList.toggle('diagram-model', Boolean(node.diagram));

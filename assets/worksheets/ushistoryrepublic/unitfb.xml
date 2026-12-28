@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfb">
+  <w:title>Reconstructing the Nation · 2</w:title>
+  <w:example>Unit 6 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A8 · p. 58" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=58" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=83" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A4 · p. 62" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=62" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=24" />
+    <s:reference id="6" label="Q3 · Ch. 3 A7 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=68" />
+    <s:reference id="7" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=42" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitfb" after="unitfa" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. Congressional Reconstruction — One mark for the answer and one for accurate reasoning.">Which Reconstruction plan put the U.S. Army in charge of the South until Southern states were allowed to reenter the Union?
+A.  the Proclamation of Amnesty and Reconstruction
+B.  Congressional Reconstruction
+C.  Presidential Reconstruction
+D.  the Ten Percent Plan</w:item>
+      <w:item id="2" answer="A. P . B. S. Pinchback — One mark for the answer and one for accurate reasoning.">Who was the first African American governor of Louisiana?
+A.  P . B. S. Pinchback
+B.  Joseph Hayne Rainey
+C.  Oscar James Dunn
+D.  Thaddeus Stevens</w:item>
+      <w:item id="3" answer="A. Several electoral votes from Southern states were in dispute. — One mark for the answer and one for accurate reasoning.">Why did Congress need to decide the outcome of the presidential election of 1876?
+A.  Several electoral votes from Southern states were in dispute.
+B.  Neither candidate gained more than 50 percent of the popular vote.
+C.  Neither candidate supported the Fourteenth or Fifteenth Amendment.
+D.  The Democratic Party did not nominate a candidate for the presidency that year.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

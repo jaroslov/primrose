@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitab">
+  <w:title>The Exploration and Settlement of North America · 2</w:title>
+  <w:example>Unit 1 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A7 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=54" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=83" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A1 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=57" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=20" />
+    <s:reference id="6" label="Q3 · Ch. 2 A3 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=57" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitab" after="unitaa" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. fur trade — One mark for the answer and one for accurate reasoning.">What industry was developed by the French as a result of Jacques Cartier’s claims around the Gulf of St. Lawrence?
+A.  fur trade
+B.  agriculture
+C.  gold mining
+D.  manufacturing</w:item>
+      <w:item id="2" answer="C. He founded Providence, Rhode Island. — One mark for the answer and one for accurate reasoning.">How did Roger Williams respond when he was ordered to return to England?
+A.  He created the Quaker religion.
+B.  He became governor of Plymouth.
+C.  He founded Providence, Rhode Island.
+D.  He moved to Massachusetts Bay Colony.</w:item>
+      <w:item id="3" answer="A. to have a place where people of all religions could live in harmony — One mark for the answer and one for accurate reasoning.">Why did William Penn establish Pennsylvania?
+A.  to have a place where people of all religions could live in harmony
+B.  to have a central place where colonists could sell their goods
+C.  to establish a colony to welcome new European settlers
+D.  to establish a colony where farming would flourish</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

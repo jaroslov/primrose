@@ -1,0 +1,20 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="naturaltexasanditspeople">
+  <w:title>Natural Texas and its people</w:title>
+  <w:example>Before European colonization, Indigenous peoples lived in very different environments across what is now Texas. East Texas had rich soils and dense pine forests. Farther west, grasslands gave way to dry mountains. Communities adapted to the resources available where they lived.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Era Overview" url="https://education.texashistory.unt.edu/units/7/natural-texas-and-its-people/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220748/https://education.texashistory.unt.edu/units/7/natural-texas-and-its-people/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20250806011939id_/https://education.texashistory.unt.edu/downloads/documents/7/units/natural-texas-and-its-people/unit-plan/english/unit-plan.pdf" />
+    <s:reference id="3" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20250909203229id_/https://education.texashistory.unt.edu/downloads/documents/7/units/natural-texas-and-its-people/lessons/whats-the-story/all/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="naturaltexasanditspeople" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Rich soil and forest in the east contrasted with dry mountain country in the west.">How did East Texas differ from the mountains of West Texas?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. The central and high plains had grasslands.">What lay between the eastern forests and the western mountains?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. For example, eastern forests supplied timber that was less readily available in arid regions. Accept a plausible inference tied to the passage.">Why might two communities in Texas have used different building materials?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

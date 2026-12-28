@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="united">
+  <w:title>The World at War · 4</w:title>
+  <w:example>Unit 5 · Review 4</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=26" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A4 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=66" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=91" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=26" />
+    <s:reference id="4" label="Q2 · Ch. 2 A9 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=68" />
+    <s:reference id="5" label="Q3 · Ch. 2 A10 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=68" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="united" after="unitec" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. The country produced a record number of weapons for the war effort. — One mark for the answer and one for accurate reasoning.">Why did President Roosevelt refer to the United States as an “arsenal of democracy”?
+A.  The United States was formally entering the war.
+B.  The election process remained uninterrupted during the war.
+C.  The country defended itself during many battles on American soil.
+D.  The country produced a record number of weapons for the war effort.</w:item>
+      <w:item id="2" answer="B. Filipino and American soldiers were tortured, starved, and beaten for days. — One mark for the answer and one for accurate reasoning.">What happened during the Bataan Death March?
+A.  American soldiers won several battles in the Pacific, leading to Japanese defeat.
+B.  Filipino and American soldiers were tortured, starved, and beaten for days.
+C.  Japanese forces rescued American soldiers who were starving.
+D.  American soldiers launched a surprise attack on Tokyo, Japan.</w:item>
+      <w:item id="3" answer="A. They engaged in island-hopping. — One mark for the answer and one for accurate reasoning.">What strategy did American forces use to advance on Japan?
+A.  They engaged in island-hopping.
+B.  They launched surprise attacks.
+C.  They outnumbered the Japanese.
+D.  They occupied the large cities.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

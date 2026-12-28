@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitac">
+  <w:title>A Nation in Conflict · 3</w:title>
+  <w:example>Unit 1 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=24" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A6 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=52" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=70" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=24" />
+    <s:reference id="4" label="Q2 · Ch. 2 A7 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=52" />
+    <s:reference id="5" label="Q3 · Ch. 2 A12 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=54" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitac" after="unitab" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. to counter the discrimination in the American education system — One mark for the answer and one for accurate reasoning.">What was the primary purpose of the first Historically Black Colleges and Universities?
+A.  to counter the discrimination in the American education system
+B.  to increase the number of African American medical doctors in America
+C.  to encourage young African American students to enter trades
+D.  to preserve African American culture</w:item>
+      <w:item id="2" answer="B. pursuing educational and economic opportunities — One mark for the answer and one for accurate reasoning.">What did Booker T. Washington believe was the best way for African Americans to gain equality?
+A.  ending African American voter suppression
+B.  pursuing educational and economic opportunities
+C.  forming organizations that championed civil rights
+D.  amending state constitutions to include equal rights</w:item>
+      <w:item id="3" answer="A. Ida B. Wells — One mark for the answer and one for accurate reasoning.">Which African American activist is known for their campaign against lynching?
+A.  Ida B. Wells
+B.  W. E. B. Du Bois
+C.  Mary Church Terrell
+D.  Booker T. Washington</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

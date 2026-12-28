@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfe">
+  <w:title>The Postwar Era · 5</w:title>
+  <w:example>Unit 6 · Review 5</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A12 · p. 84" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=84" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48" />
+    <s:reference id="4" label="Q2 · Ch. 3 A14 · p. 84" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=84" />
+    <s:reference id="5" label="Q3 · Ch. 3 A15 · p. 84" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=84" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitfe" after="unitfd" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. to illegally fund anti-communist forces in Nicaragua — One mark for the answer and one for accurate reasoning.">What was the main reason that the Reagan administration secretly sold weapons to Iran?
+A.  to ease relations with Mikhail Gorbachev
+B.  to secure the release of hostages in Guatemala
+C.  to illegally fund anti-communist forces in Nicaragua
+D.  to encourage their participation in the Moscow Olympics</w:item>
+      <w:item id="2" answer="A. by introducing policies that restructured the economy — One mark for the answer and one for accurate reasoning.">How did Mikhail Gorbachev weaken the control of the Communist Party?
+A.  by introducing policies that restructured the economy
+B.  by working closely with President Ronald Reagan
+C.  by signing an agreement to end the arms race
+D.  by inviting foreign diplomats to visit Moscow</w:item>
+      <w:item id="3" answer="A. Vietnam was unified under communist rule. — One mark for the answer and one for accurate reasoning.">What happened after the United States withdrew its last troops from Vietnam?
+A.  Vietnam was unified under communist rule.
+B.  Vietnam was unified under democratic rule.
+C.  The South Vietnamese Army captured the North Vietnamese capital of Hanoi.
+D.  The North Vietnamese evacuated military personnel and diplomats from Saigon.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitba">
+  <w:title>Papers and Places · 1</w:title>
+  <w:example>Unit 2 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-student-reader.pdf?sfvrsn=7cc26118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A2 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=49" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=76" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-student-reader.pdf?sfvrsn=7cc26118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A6 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=51" />
+    <s:reference id="5" label="Q3 · Ch. 1 A10 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-papers-and-places-teacher-guide08769ca8-ced4-460b-9662-8f65c558ddf0.pdf?sfvrsn=438a7b84_3#page=52" />
+  </s:reading>
+  <w:gate competency="ushistoryprimary" level="unitba" after="unitad" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. decides the meaning of laws — One mark for the answer and one for accurate reasoning.">Which phrase replaces the question mark beneath the judicial branch?
+A.  decides the meaning of laws
+B.  runs the federal government
+C.  vetoes laws from the president
+D.  keeps peace between the states</w:item>
+      <w:item id="2" answer="C. States must follow laws passed by the U.S. Congress. — One mark for the answer and one for accurate reasoning.">Which statement best describes the relationship between state governments and the federal government under the U.S. Constitution?
+A.  Congress must work with states to pass laws.
+B.  The president shares judicial power with state governors.
+C.  States must follow laws passed by the U.S. Congress.
+D.  A state senator is more powerful than the president.</w:item>
+      <w:item id="3" answer="A. Congress can make the bill into a law with a two-thirds vote in both houses of Congress. — One mark for the answer and one for accurate reasoning.">How can Congress overturn a president’s veto?
+A.  Congress can make the bill into a law with a two-thirds vote in both houses of Congress.
+B.  Congress can send the bill to state courts.
+C.  Congress can ask the public to vote on the bill.
+D.  Congress can have the bill made into a law with a three-fourths vote by state legislatures.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

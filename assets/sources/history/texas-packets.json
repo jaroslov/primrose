@@ -1,0 +1,128 @@
+[
+  {
+    "path": "papers/age-of-contact/lessons/whats-the-story/all/reading-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/age-of-contact/lessons/whats-the-story/all/reading-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20250524204608id_/https://education.texashistory.unt.edu/downloads/documents/7/units/age-of-contact/lessons/whats-the-story/all/reading-grade-level.pdf",
+    "sha256": "cfa7faa43ee82569bf8d0694f3fa308229033417381a65b7b3f6bd32090db8b3",
+    "edition": "earlier path, review separately",
+    "pages": 3
+  },
+  {
+    "path": "papers/age-of-contact/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/age-of-contact/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20250526091719id_/https://education.texashistory.unt.edu/downloads/documents/7/units/age-of-contact/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "sha256": "7981f5bde5e9e463c7eb45c3f16a9da5e494344a0b6205cbf45ff436e2d5fe47",
+    "edition": "earlier path, review separately",
+    "pages": 2
+  },
+  {
+    "path": "papers/civil-war/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/civil-war/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260513160032id_/https://education.texashistory.unt.edu/downloads/documents/7/units/civil-war/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "sha256": "77b071c2ba8944b254f75bb1be545cc28d7bc5870483273d0a4b0be4e333f422",
+    "pages": 3
+  },
+  {
+    "path": "papers/civil-war/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/civil-war/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260513165840id_/https://education.texashistory.unt.edu/downloads/documents/7/units/civil-war/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "sha256": "a46241e641dcc6c51199e557458c9ddddcd77777a6d76fd65afc82c0fbf93cd2",
+    "pages": 3
+  },
+  {
+    "path": "papers/cotton-cattle-railroads/lessons/whats-the-story/en/answer-key.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/answer-key.pdf",
+    "capture": "https://web.archive.org/web/20260617032258id_/https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/answer-key.pdf",
+    "sha256": "12e40b3f9940e6bafa1b557da3d1d42ba715477bbb94e8af692717141bb54433",
+    "pages": 3
+  },
+  {
+    "path": "papers/cotton-cattle-railroads/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260617032808id_/https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "sha256": "41b32dd39033993d838f6e36295aab69fe7feca0faca0cb277d027ac2c86e41d",
+    "pages": 3
+  },
+  {
+    "path": "papers/cotton-cattle-railroads/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260617035642id_/https://education.texashistory.unt.edu/downloads/documents/7/units/cotton-cattle-railroads/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "sha256": "0f72afb08c5cef398fd4c49084527bbedebd7c0462d85ad6933c021cd474b952",
+    "pages": 3
+  },
+  {
+    "path": "papers/mexican-national/lessons/whats-the-story/en/answer-key.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/answer-key.pdf",
+    "capture": "https://web.archive.org/web/20260617041818id_/https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/answer-key.pdf",
+    "sha256": "f48af66e6eb331ea548e22171374413b911685a753327cd2df7b60522f8f943a",
+    "pages": 4
+  },
+  {
+    "path": "papers/mexican-national/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260617044226id_/https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/readings-grade-level.pdf",
+    "sha256": "76b40bb50d7aab883b8b59dd9f13e1d01f0bdb0fe43fe70527c7e06e011478be",
+    "pages": 4
+  },
+  {
+    "path": "papers/mexican-national/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260617032135id_/https://education.texashistory.unt.edu/downloads/documents/7/units/mexican-national/lessons/whats-the-story/en/worksheet-grade-level.pdf",
+    "sha256": "eaf0bc32ff3f51f169ece6072800a418aa3521094e65b7974efe900512a99737",
+    "pages": 4
+  },
+  {
+    "path": "papers/natural-texas-and-its-people/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/natural-texas-and-its-people/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20250909203229id_/https://education.texashistory.unt.edu/downloads/documents/7/units/natural-texas-and-its-people/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "sha256": "26efae3e5809b25b794f2cca1158674cb7f7480a726f770909d2ee9889221dc0",
+    "edition": "earlier path, review separately",
+    "pages": 3
+  },
+  {
+    "path": "papers/republic-of-texas/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/republic-of-texas/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20251107210851id_/https://education.texashistory.unt.edu/downloads/documents/7/units/republic-of-texas/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "sha256": "6a8f789ac3b59f88da68010098edfa731aa04a6977fd8200aca50998cf99c120",
+    "edition": "earlier path, review separately",
+    "pages": 4
+  },
+  {
+    "path": "papers/republic-of-texas/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/republic-of-texas/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20251107213517id_/https://education.texashistory.unt.edu/downloads/documents/7/units/republic-of-texas/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "sha256": "eddc9f84676dbfd0b0ffc0ae0eccc83dc59929b30bdde8f3a57b01645af7011a",
+    "edition": "earlier path, review separately",
+    "pages": 4
+  },
+  {
+    "path": "papers/spanish-colonial/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/spanish-colonial/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260215140415id_/https://education.texashistory.unt.edu/downloads/documents/7/units/spanish-colonial/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "sha256": "5770de15753d78fe37d210b9e78ba4e37ba7e0dfed0fc42a04a85219b3b58b1c",
+    "edition": "earlier path, review separately",
+    "pages": 4
+  },
+  {
+    "path": "papers/spanish-colonial/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/spanish-colonial/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20260215154912id_/https://education.texashistory.unt.edu/downloads/documents/7/units/spanish-colonial/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "sha256": "ac957c9b62d6a5e7d4e74f2b04efbf544d7ffa21a9acedb93bc25208d3be6105",
+    "edition": "earlier path, review separately",
+    "pages": 4
+  },
+  {
+    "path": "papers/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20251107204911id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf",
+    "sha256": "48bbe88b3429bfea89c983f007e76f21643fbe3fd9dccffd8ac8aa77037222a1",
+    "pages": 4
+  },
+  {
+    "path": "papers/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "capture": "https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+    "sha256": "ec800da783fc636493fd36fa11a4e7c7b5c5d35b8751ab903ec6d8259fb0c09c",
+    "pages": 4
+  }
+]

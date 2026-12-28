@@ -1,0 +1,34 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfa">
+  <w:title>The Government of the New Nation · 1</w:title>
+  <w:example>Unit 6 · Review 1</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A4 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=72" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A6 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47" />
+    <s:reference id="5" label="Q3 · Ch. 1 A10 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=48" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitfa" after="unitea" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it — One mark for the answer and one for accurate reasoning.">What was The Federalist Papers?
+A.  a series of essays on the Articles of Confederation
+B.  a name given to the rough draft of the Constitution before it was ratified
+C.  a list of the names of the Federalists and personal information about each of them
+D.  a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it</w:item>
+      <w:item id="2" answer="C. They promised to add a bill of rights protecting individual freedoms after ratification. — One mark for the answer and one for accurate reasoning.">How did John Hancock and James Madison convince Anti-Federalists to vote for ratification of the Constitution?
+A.  They wrote flyers that they passed out in states that were against ratification.
+B.  They led meetings in every state explaining the need for the Constitution.
+C.  They promised to add a bill of rights protecting individual freedoms after ratification.
+D.  They explained that the preamble to the Constitution guaranteed individual freedom.</w:item>
+      <w:item id="3" answer="A. limit the powers of the federal government — One mark for the answer and one for accurate reasoning.">What do the Ninth and Tenth Amendments do?
+A.  limit the powers of the federal government
+B.  specify the number of rights people should have
+C.  cancel parts of the Constitution that were already written
+D.  explain the difference between federal and state constitutions</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

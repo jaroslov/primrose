@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbb">
+  <w:title>Growth of the New Nation · 2</w:title>
+  <w:example>Unit 2 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A8 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=50" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=73" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A3 · p. 53" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=53" />
+    <s:reference id="5" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=74" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=18" />
+    <s:reference id="7" label="Q3 · Ch. 2 A6 · p. 53" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=53" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitbb" after="unitba" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. It was stopped by Spanish troops. — One mark for the answer and one for accurate reasoning.">Why didn’t the Red River expedition reach its destination?
+A.  It was stopped by Spanish troops.
+B.  Its boats were too large to travel on the river.
+C.  The river ended before it got to its destination.
+D.  Its destination was in an area Native Americans were attacking.</w:item>
+      <w:item id="2" answer="C. to reflect the territory’s European heritage — One mark for the answer and one for accurate reasoning.">Why was the Louisiana Constitution of 1812 published in English and French?
+A.  to address shared U.S. and French control of the territory
+B.  to honor the anniversary of the Louisiana Purchase
+C.  to reflect the territory’s European heritage
+D.  to meet U.S. requirements for statehood</w:item>
+      <w:item id="3" answer="B. Its civil law system was merged with the common law system of the United States. — One mark for the answer and one for accurate reasoning.">How did Louisiana’s colonial government influence its state government?
+A.  Its governors were required to be Creole until Louisiana achieved statehood.
+B.  Its civil law system was merged with the common law system of the United States.
+C.  Its legal documents, including its state constitution, were required to be in French.
+D.  Its state legislature was modeled on Spain’s government rather than the United States’.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

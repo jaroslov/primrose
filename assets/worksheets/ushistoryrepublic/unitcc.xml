@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitcc">
+  <w:title>The Developing and Expanding Nation · 3</w:title>
+  <w:example>Unit 3 · Review 3</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=20" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A9 · p. 73" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=73" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=93" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=20" />
+    <s:reference id="4" label="Q2 · Ch. 3 A2 · p. 74" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=74" />
+    <s:reference id="5" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=94" />
+    <s:reference id="6" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-student-reader.pdf?sfvrsn=8c706118_2#page=40" />
+    <s:reference id="7" label="Q3 · Ch. 3 A7 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=77" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitcc" after="unitcb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. The government gave railroad companies a gift of ten square miles of land alongside each mile of track they built. — One mark for the answer and one for accurate reasoning.">How did the U.S. government help in the construction of the transcontinental railroad?
+A.  The government gave 160 acres of free land to anyone who would settle on it and farm for at least five years.
+B.  The government gave railroad companies a gift of ten square miles of land alongside each mile of track they built.
+C.  The government raised taxes on American businesses and passed the revenue along to the companies building the railroad.
+D.  The government passed the Indian Removal Act to force Native Americans off of land needed for the transcontinental railroad.</w:item>
+      <w:item id="2" answer="D. The North and the South grew apart because of rapid industrialization in the North and heavy reliance on agriculture in the South. — One mark for the answer and one for accurate reasoning.">Which statement about regional development in the early to mid-1800s is accurate?
+A.  The economies of both the West and the South depended largely on the labor of enslaved people.
+B.  The North and the West cooperated economically and politically to develop a successful mining industry.
+C.  As the South began to develop industrially, it became politically and economically independent of the North.
+D.  The North and the South grew apart because of rapid industrialization in the North and heavy reliance on agriculture in the South.</w:item>
+      <w:item id="3" answer="A. the Irish potato blight — One mark for the answer and one for accurate reasoning.">Which of the following was a push factor that led to increased immigration to America in the mid-1800s?
+A.  the Irish potato blight
+B.  the passage of the Homestead Act
+C.  the building of the transcontinental railroad
+D.  the development of the U.S. textile industry</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

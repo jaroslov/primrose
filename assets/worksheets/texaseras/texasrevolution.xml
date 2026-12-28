@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="texasrevolution">
+  <w:title>Divided loyalties in Texas</w:title>
+  <w:example>During the Texas Revolution, some Anglo-American settlers wanted independence. Others feared what a war would destroy. Many Tejanos saw a struggle within Mexico between supporters of Santa Anna’s central government and federalists who wanted to restore the Constitution of 1824.</w:example>
+  <w:direction>Use the account above. Support each answer with a detail.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Era Overview" url="https://education.texashistory.unt.edu/units/7/texas-revolution/" license="https://creativecommons.org/licenses/by-nc/4.0/">
+    <s:reference id="1" label="Archived overview" url="https://web.archive.org/web/20260707220732/https://education.texashistory.unt.edu/units/7/texas-revolution/" />
+    <s:reference id="2" label="Archived unit plan" url="https://web.archive.org/web/20260217154546id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/unit-plan/english/unit-plan.pdf" />
+    <s:reference id="3" label="What’s the Story? · readings" url="https://web.archive.org/web/20251107204911id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf" />
+    <s:reference id="4" label="What’s the Story? · worksheet" url="https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf" />
+  </s:reading>
+  <w:gate competency="texaseras" level="texasrevolution" after="mexicannational" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One mark for the answer and one for supporting evidence. Some wanted independence while others feared wartime destruction.">How did Anglo-American settlers differ in their views?</w:item>
+      <w:item id="2" answer="One mark for the answer and one for supporting evidence. Mexico’s Constitution of 1824.">What did federalists want to restore?</w:item>
+      <w:item id="3" answer="One mark for the answer and one for supporting evidence. A federalist could want constitutional change within Mexico without wanting separation.">Why could opposing Santa Anna mean something other than supporting Texas independence?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

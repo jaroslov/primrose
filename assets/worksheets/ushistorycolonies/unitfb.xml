@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfb">
+  <w:title>The Government of the New Nation · 2</w:title>
+  <w:example>Unit 6 · Review 2</w:example>
+  <w:direction>Write the letter of each answer and explain your choice. Use paper for more space.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A10 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=48" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=72" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A8 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=51" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=18" />
+    <s:reference id="6" label="Q3 · Ch. 2 A9 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=51" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitfb" after="unitfa" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. limit the powers of the federal government — One mark for the answer and one for accurate reasoning.">What do the Ninth and Tenth Amendments do?
+A.  limit the powers of the federal government
+B.  specify the number of rights people should have
+C.  cancel parts of the Constitution that were already written
+D.  explain the difference between federal and state constitutions</w:item>
+      <w:item id="2" answer="C. Electors vote for the president in a manner according to state law, usually in a “winner take all” approach. — One mark for the answer and one for accurate reasoning.">How does the Electoral College work?
+A.  Electors serve to educate the public about candidates but do not actually vote themselves.
+B.  Electors are the only true presidential voters; the popular vote is just to see who people like best.
+C.  Electors vote for the president in a manner according to state law, usually in a “winner take all” approach.
+D.  People vote for electors rather than the president, and each elector votes for the candidate of their choice.</w:item>
+      <w:item id="3" answer="C. An amendment must pass in Congress by a two-thirds majority vote, and then three-fourths of the states must ratify it. — One mark for the answer and one for accurate reasoning.">Which statement about amending the Constitution is correct?
+A.  The president can veto an amendment, but this can be overturned by a majority vote in Congress.
+B.  The Framers of the Constitution did not mean for it to be amended, but people have continued to do so anyway.
+C.  An amendment must pass in Congress by a two-thirds majority vote, and then three-fourths of the states must ratify it.
+D.  Amendments are approved by the Electoral College, who may or may not vote in the same way as the popular vote.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>
