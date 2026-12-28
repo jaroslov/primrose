@@ -47,8 +47,6 @@ svg.ruled{display:block;width:100%;height:auto;background:white;margin:0}
   .paper-print{display:block}
   .paper-print svg.ruled{width:7in;height:8.75in;margin:auto;break-before:page;break-inside:avoid}
 }
-.drill-links{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:14px;margin:10px 0}
-.drill-links button{min-width:36px;font-weight:600}
 dialog.drill{background:white;color:#183e34;border:0;border-radius:16px;padding:0;width:min(94vw,520px);max-height:94dvh}
 .drill::backdrop{background:#132a26a6}
 .drill>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;background:#f1f6f2;border-bottom:1px solid #ccd5cb}
@@ -59,7 +57,7 @@ dialog.drill{background:white;color:#183e34;border:0;border-radius:16px;padding:
 .drill button{color:#183e34;font-size:14px;min-height:42px}
 .drill iframe{width:100%;max-height:72dvh;border:0;vertical-align:top}
 .drill>p,.drill>button{margin:18px}
-@media print{.drill-links,dialog.drill,.drill::backdrop{display:none}}
+@media print{dialog.drill,.drill::backdrop{display:none}}
 .practice-card{padding:16px;overflow:auto;max-height:calc(90dvh - 105px);overscroll-behavior:contain}
 .practice-caption{font-size:14px;color:#475950;margin-bottom:12px}
 .practice-prompt{padding:16px;background:#f1f6f2;border:1px solid #ccd5cb;border-radius:8px}
@@ -76,3 +74,45 @@ dialog.drill{background:white;color:#183e34;border:0;border-radius:16px;padding:
 .practice-hints button{flex:auto;color:#18594b}
 .practice-hints button:first-child{color:white;background:#18594b}
 .practice-prompt svg svg{width:220px;height:220px;margin:0}
+
+.question-text{font:inherit;color:inherit;margin:0}
+.answer-pad,.answer-rail,.lower-ink,li .paper{display:none}
+@media screen{
+  .answer-pad{position:absolute;z-index:2;inset:auto 0 1.1cqw;display:flex;gap:clamp(3px,.8cqw,7px);min-height:14px}
+  .answer-field{flex:1;touch-action:none;cursor:crosshair;border:1.5px dotted #94afa4;border-radius:6px}
+  .answer-rail{display:grid;place-items:center;touch-action:pan-y;flex:0 0 clamp(28px,7cqw,41px);border:0;border-radius:7px;padding:0;min-height:0;font:600 clamp(13px,3.6cqw,20px)/1 system-ui}
+  .answer-rail:focus-visible{outline:2px solid currentColor;outline-offset:1px}
+  .answer-rail:active,.answer-rail[aria-expanded=true]{box-shadow:inset 0 0 0 2px currentColor}
+  .paper-tab{background:#dceee3;color:#24634a}
+  .paper-tab::before{content:'←'}
+  .drill-tab{background:#deedf8;color:#2e5f87}
+  .drill-tab:enabled::before{content:'→'}
+  .drill-tab:disabled{background:#f1f4f3;cursor:default}
+  .sum .answer-rail{flex-basis:clamp(22px,6cqw,36px)}
+  section.embedded>.answer-rail{display:grid;position:absolute;right:5%;top:45%;width:8%;height:11%;z-index:2}
+  section.paper-open{margin-bottom:var(--push);overflow-anchor:none;isolation:isolate}
+  section.paper-open::before{content:"";position:absolute;inset:100% 0 auto;height:var(--push);background:white;z-index:-1}
+  .paper-open>canvas{clip-path:inset(0 0 calc(100% - var(--cut)));pointer-events:auto}
+  .paper-open>canvas.lower-ink{display:block;clip-path:inset(var(--cut) 0 0);transform:translateY(var(--push))}
+  .paper-open .below-paper{z-index:2;transform:translateY(var(--push));touch-action:pan-y}
+  .current-paper{scroll-margin-top:6px}
+  .current-paper .paper{display:block;position:absolute;z-index:3;left:-4%;width:108%;margin:0;background:white;white-space:normal}
+  .current-paper .paper-view{max-height:60dvh;border:1px solid #b6c9c1}
+  .current-paper .paper-tools{position:static;background:#eff5f0;padding:6px;font-size:clamp(12px,2cqw,15px);gap:4px}
+  .current-paper .paper-tools button{padding:.4em .55em}
+  .current-paper .paper-tools button:last-child{margin-left:auto}
+}
+
+.paper-tools select{color:inherit;background:white;font:inherit;padding:.4em;border:1px solid #ccd5cb;border-radius:.5em}
+@media screen{
+  .empty-notebook{display:none}
+  li.task,li.sum{position:relative}
+  .sum.current-paper .paper{width:226%;left:-6.6%}
+  .sum.current-paper:nth-child(even) .paper{left:auto;right:-6.6%}
+  .task:has(.planes) .answer-pad{right:30cqw}
+  .task:has(.planes svg:nth-child(2)) .answer-pad{right:46cqw}
+  .task:has(.planes svg:nth-child(3)) .answer-pad{right:0}
+  .task:has(.planes svg:nth-child(3)) .answer-rail{flex-basis:clamp(20px,5.5cqw,36px)}
+  .task:has(.planes svg:nth-child(3)) .drill-tab{margin-left:-3.5cqw}
+  .task:has(.planes svg:nth-child(3)) .paper-tab{margin-right:-3.5cqw}
+}

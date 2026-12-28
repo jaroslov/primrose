@@ -101,12 +101,9 @@ function drillBox(route,number,signal,eligible) {
   dialog.showModal();
 }
 
-function attachDrills(section,room,state,signal){
+function drillActions(section,room,state,signal){
   if(!/^https?:$/.test(location.protocol)||section.classList.contains('embedded')) return;
   const rows=[...section.querySelectorAll('li.task,li.sum')];
-  const controls=document.createElement('div');
-  controls.className='drill-links';
-  controls.textContent='← Swipe left for a drill or choose a question';
   const target=room.drillSets?.[state.seed] ?? room.drill;
   const routes=rows.map((row,i)=>Array.isArray(target)?target[i]:target);
   const practice=room.practiceSets?.[state.seed] ?? room.practice;
@@ -125,17 +122,7 @@ function attachDrills(section,room,state,signal){
     if(practice?.[i]) practiceBox(practice[i],i+1,signal,tutor && {open:tutor,deck:routes[i].split('/')[0]});
     else tutor();
   }
-  routes.forEach((route,i)=>{
-    if(!available(i)) return;
-    const button=document.createElement('button');
-    button.textContent=String(i+1);
-    button.setAttribute('aria-label','Drill for question '+(i+1));
-    button.onclick=()=>open(i);
-    controls.append(button);
-  });
-  section.before(controls);
-  signal.addEventListener('abort',()=>controls.remove(),{once:true});
-  answerSwipe(section,rows,(row,i,y)=>available(i) && y>row.getBoundingClientRect().top+row.clientHeight*.2,open,signal,{trackpad:true});
+  return routes.map((route,i)=>available(i)?()=>open(i):null);
 }
 
 // Primrose-generated cards run from the worksheet origin. No external deck,
@@ -157,11 +144,14 @@ async function practiceBox(route,number,signal,extra){
   document.body.append(dialog);
   dialog.showModal();
   body.textContent='Opening practice…';
-  const review=route.startsWith('review/');
+  const review=typeof route==='string' && route.startsWith('review/');
   let deck;
   try {
-    const module=await import('./algebra-drills.js');
-    deck=module.default[route.split('/').pop()];
+    if(Array.isArray(route)) deck=route;
+    else {
+      const module=await import('./algebra-drills.js');
+      deck=module.default[route.split('/').pop()];
+    }
     if(!deck?.length) throw Error('Missing drill');
   } catch {
     body.textContent='Could not load the practice cards. Reload the worksheet to try again.';

@@ -59,3 +59,97 @@ worker builds from `pdfjs-dist@6.5.438`, renamed from .mjs to .js for static
 hosting. The distribution license is included as LICENSE.txt. The npm tarball
 has SHA-512 integrity
 `vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA==`.
+
+## Texas History for Teachers
+
+The [Texas Revolution pilot](https://education.texashistory.unt.edu/units/7/texas-revolution/whats-the-story/)
+adapts the University of North Texas Libraries’ *Texas History for Teachers*,
+Grade 7, Unit 5, “What’s the Story?” under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+See the [publisher’s terms](https://education.texashistory.unt.edu/about/).
+Primrose pairs and condenses the grade-level accounts, adapts the Part I chart
+and answer guidance, and adds practice and grading criteria. These educational
+adaptations use CC BY-NC 4.0. The original illustrations are omitted. The
+[packet record](assets/sources/unt/revolution.json) identifies each source.
+
+## Bayou Bridges
+
+*The Changing Nation*, Grade 8, Unit 2, adapts the [Teacher Guide](https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf)
+and [Student Reader](https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf).
+The instructional adaptations, including the assessment data and practice
+questions, are distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Primrose abridges readings, adapts prompts, corrects the spelling of Lewis
+Hine, and supplies grading criteria. No third-party images are included.
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) and the additions from the Louisiana Department of
+Education, made available through licensing under a Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License. This does
+not in any way imply that the Core Knowledge Foundation or the Louisiana
+Department of Education endorses this work.
+
+## History surveys
+
+The four U.S. surveys adapt the [Bayou Bridges](https://doe.louisiana.gov/educators/instructional-support/bayou-bridges)
+Grade 3, 6, 7 and 8 chapter assessments. The Core Knowledge Foundation
+and Louisiana Department of Education attribution above also applies to
+these surveys. Assessment data, questions and adaptations are licensed
+under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Primrose selects and groups text questions, normalizes typography, adds
+reasoning marks and offers shuffled practice. No source images are reproduced.
+
+*Texas eras* adapts the University of North Texas Libraries’ [Texas History
+for Teachers](https://education.texashistory.unt.edu/units/) Grade 7 era
+overviews under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+Primrose condensed the readings and wrote the questions and scoring notes.
+The [catalog](assets/sources/history/catalog.json) records the original links,
+source editions and archive locations. Rights in separately credited resources
+remain with their owners. These content licenses do not change the software license.
+
+## Grade 8 literature
+
+*The Importance of Being Earnest* adapts the [Grade 8 Unit 7 Activity Book
+and Teacher Guide](https://www.coreknowledge.org/free-resource/ckla-unit-7-the-importance-of-being-earnest/),
+© 2023 Core Knowledge Foundation.
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) made available through licensing under a Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+This does not in any way imply that the Core Knowledge Foundation endorses
+this work.
+
+Primrose condensed the tasks, added context and adapted the scoring notes.
+These adaptations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Oscar Wilde’s dialogue comes from the public-domain play in
+[edition 844](https://www.gutenberg.org/ebooks/844), with speaker labels
+restyled and excerpts shortened. The 2022 Core Classics reader is linked
+for reference only. Its editorial material and artwork are excluded.
+
+## Grade 5 science
+
+*Investigating Matter* adapts the Grade 5 Unit 1 assessment and evaluation
+guide from [Core Knowledge Science](https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=150),
+© 2019 Core Knowledge Foundation.
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) made available through licensing under a Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+This does not in any way imply that the Core Knowledge Foundation endorses
+this work.
+
+Primrose condensed questions, replaced figures with written scenarios,
+edited options and divided the gelatin problem into smaller tasks.
+The adaptations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The original illustrations are excluded.
+
+## High school physics
+
+*Motion in one dimension* adapts the worked examples from Paul Peter Urone
+and Roger Hinrichs, *Physics*, OpenStax, chapter 2, © Texas Education Agency.
+Access for free at https://openstax.org/books/physics/pages/1-introduction
+
+Primrose changed the scenarios, values and questions and generated new plots,
+scoring notes and practice choices. These adaptations are distributed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+See the [book preface](https://openstax.org/books/physics/pages/preface)
+for attribution and the publisher’s AI reuse guidance. The source HTML,
+publisher illustrations and instructor materials are excluded.

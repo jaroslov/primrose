@@ -107,12 +107,21 @@ function decorate(section,{room,seed,native,level}) {
   }
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   if(node.writing && level) section.querySelector('small').textContent=courseTitle.toUpperCase()+'  /  '+level.toUpperCase();
+  const figure=node.figures?.[seed];
+  section.classList.toggle('plotted-example',Boolean(figure));
+  if(figure) cartesian(section.querySelector('.example'),figure);
+  section.classList.toggle('reading-pair', Boolean(compiled.packet));
+  section.classList.toggle('evidence-paragraph', Boolean(compiled.packet?.notice && !compiled.packet.assessment));
+  section.classList.toggle('short-context', Boolean(compiled.packet?.shortContext));
+  section.classList.toggle('history-review', Boolean(compiled.packet?.assessment));
+  if(compiled.packet) section.dataset.attribution=compiled.packet.attribution;
   section.querySelector('.direction').textContent = node.direction;
   section.classList.toggle('diagram-model', Boolean(node.diagram));
   if(node.diagram) sentenceImage(section.querySelector('.example'),node.diagram);
   if (section.closest('main')) {
     const reading=compiled.textbook ? node.lesson : node.lesson+' · PDF p. '+node.page;
     graderReview(courseTitle+' v'+compiled.version+' · '+reading+' · room '+room+' · seed '+seed+'.', node.title+'.');
+    if(compiled.packet?.notice) add($('#review'),'p',compiled.packet.notice);
     $('#original').href = compiled.textbook ? (node.reading?.url || node.url) : node.url+'#page='+node.page;
   }
 }
@@ -128,6 +137,10 @@ function teacherSources() {
     const line = add(report,'p',(node.grade ? 'Grade '+node.grade : courseLevel)+' · '+node.title+' · ');
     if(compiled.textbook){
       add(line,'a',(node.reading?.title || node.lesson)+' ↗').href=node.reading?.url || node.url;
+      for(const ref of node.sources || []) {
+        line.append(' · ');
+        add(line,'a',ref.label+' ↗').href=ref.url;
+      }
       continue;
     }
     for (const [label,page] of [['Lesson',node.page],['Self-reflection',node.reflection]]) {
