@@ -1,0 +1,50 @@
+const assert=require('node:assert/strict');
+const {chromium}=require('playwright');
+const print=require('./printed-pages.cjs');
+const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
+(async()=>{
+  const browser=await chromium.launch();
+  try{
+    const page=await browser.newPage({viewport:{width:840,height:1200},hasTouch:true});
+    page.setDefaultTimeout(5000);
+    const errors=[];
+    page.on('pageerror',e=>errors.push(e.message));
+    await page.goto(origin+'/map.html#teacher/earnest/tea');
+    const room=page.locator('#language [data-key="tea"]');
+    await room.locator('.info').waitFor();
+    assert.equal(await room.locator('a:text("Reader p.")').count(),1);
+    await room.locator('a:text("Teacher p. 110")').waitFor();
+    assert.equal(await room.locator('select').count(),0);
+    const keys=['interview','tea','name','scene'];
+    for(const [i,key] of keys.entries()){
+      await page.goto(origin+'/earnest.html?preview='+key);
+      await page.waitForSelector('section.reading-pair canvas');
+      assert.equal(await page.evaluate(()=>current.room),key);
+      for(const width of [390,820]){
+        await page.setViewportSize({width,height:1200});
+        assert(await page.evaluate(()=>document.querySelector('.direction').getBoundingClientRect().bottom<=
+          document.querySelector('li.task').getBoundingClientRect().top),key+' reading overlaps answer');
+      }
+      if(process.env.SNAP) await page.locator('main section').screenshot({path:process.env.SNAP+'/'+key+'.png'});
+      const pages=print(await page.pdf({preferCSSPageSize:true})).filter(p=>p.trim());
+      assert.equal(pages.length,2,pages.map(p=>p.slice(0,80)).join(' / '));
+      assert(pages[0].includes('CKLA') && !pages[0].includes('PRIMER1'));
+      assert(pages[1].includes('PRIMER1') && pages[1].includes('alternatives'));
+      assert(pages[1].includes('Core Knowledge'));
+      await page.locator('.paper-tab').last().tap();
+      await page.locator('.current-paper .paper svg.ruled').waitFor();
+    }
+    await page.goto(origin+'/earnest.html');
+    await page.waitForSelector('section.reading-pair');
+    const grader=await browser.newPage();
+    for(const [i,key] of keys.entries()){
+      await page.waitForFunction(k=>current?.room===k,key);
+      const id=await page.evaluate(()=>current.id);
+      await grader.setContent('<pre>PRIMER1 '+id+' CCCCCC '+(keys[i+1]||'finish')+'</pre>');
+      await page.setInputFiles('input[type=file]',{name:'graded.pdf',mimeType:'application/pdf',buffer:await grader.pdf()});
+    }
+    await page.waitForFunction(()=>current.room==='done');
+    assert.deepEqual(errors,[]);
+    console.log('Wilde map, citations, paper layout, PDF keys and four graded transitions passed.');
+  }finally{await browser.close()}
+})();

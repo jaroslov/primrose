@@ -156,3 +156,26 @@ short answer. For the paragraph, credit a clear position and an explanation
 of the evidence. Either position can earn both marks. Teacher calibration
 is still open. Keep the [attribution and license](../NOTICE.md#bayou-bridges)
 with adaptations.
+
+## Grade 8 literature pilot
+
+[The Importance of Being Earnest](../assets/sources/ckla/earnest.json)
+pairs one exchange per act with a short comic writing task. The order is
+an editorial reading path through the play. The compiler checks selected
+activity and key phrases against both CKLA books, checks corresponding
+reader pages and extracts Wilde’s dialogue from a separate public-domain
+text. The manifest holds editorial adaptations and two marks per question.
+The final task condenses the playwriting rubric to fit a single scene.
+Teacher calibration remains open. Performance analysis is excluded.
+The remainder of the unit is deferred. There are no multiple-choice drills.
+
+- Run `python3 scripts/earnest.py --fetch` to cache and check the pinned
+  editions with pdftotext or pypdf. Use `--extract` for an offline recheck.
+- After reviewing source changes, use `--extract --write` to refresh the
+  passages and XML. Use `--write` alone to rebuild XML from checked-in data.
+- Run `python3 scripts/earnest.py` for the PDF page ledger and reverse links.
+  Page numbers count from the PDF cover. Play ranges count text lines from 1.
+- Run `./scripts/update.py` to publish locally. Check with
+  `node tests/earnest-browser.cjs` using Playwright and pdftotext.
+
+Preserve the [content attribution](../NOTICE.md#grade-8-literature).

@@ -1,0 +1,31 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="interview">
+  <w:title>Act I · A marriage interview</w:title>
+  <w:example>Lady Bracknell is deciding whether Jack may marry her daughter.
+Jack. I have lost both my parents.
+Lady Bracknell. To lose one parent, Mr. Worthing, may be regarded as a misfortune; to lose both looks like carelessness.</w:example>
+  <w:direction>Use the lines above to support your answers.</w:direction>
+  <w:parent>Where does the humor come from?</w:parent>
+  <w:rubric>Accept supported alternatives. Two marks per task. {answer}</w:rubric>
+  <s:reading lesson="Act I · A marriage interview" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=24">
+    <s:reference id="reader96" role="reader" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=96" />
+    <s:reference id="activity20" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=20" />
+    <s:reference id="activity24" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=24" />
+    <s:reference id="activity28" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=28" />
+    <s:reference id="teacher106" role="teacher" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=106" />
+    <s:reference id="teacher107" role="teacher" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=107" />
+    <s:reference id="teacher108" role="teacher" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=108" />
+    <s:excerpt id="line992" url="https://www.gutenberg.org/cache/epub/844/pg844.txt" lines="992-993" />
+    <s:excerpt id="line995" url="https://www.gutenberg.org/cache/epub/844/pg844.txt" lines="995-997" />
+    <s:assessment id="1" page="24" key="107" />
+    <s:assessment id="2" page="28" key="108" />
+    <s:assessment id="3" page="20" key="106" />
+  </s:reading>
+  <w:gate competency="earnest" level="interview" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="He lost both parents. She treats the loss as a personal failing.">What happened to Jack? What does Lady Bracknell blame him for?</w:item>
+      <w:item id="2" answer="Misfortune means bad luck. She absurdly treats a second loss as proof of negligence.">How does the shift from “misfortune” to “carelessness” make the line witty?</w:item>
+      <w:item id="3" answer="Give a position. Connect a detail to a social habit, such as judging a suitor by his family.">A comedy of manners mocks social habits. Does this interview fit? Defend your view.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

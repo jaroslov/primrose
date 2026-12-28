@@ -1,0 +1,249 @@
+{
+  "index": "https://www.coreknowledge.org/free-resource/ckla-unit-7-the-importance-of-being-earnest/",
+  "documents": {
+    "reader": {
+      "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf",
+      "sha256": "f095bfb9a4b5e1867bc85328c38cdcffd8481a057a91c1fefa4084684b19d2e2",
+      "rights": "© 2022 Core Knowledge Foundation. Reference only.",
+      "pages": 276,
+      "ranges": [
+        [
+          1,
+          276,
+          "reference only"
+        ]
+      ]
+    },
+    "activity": {
+      "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf",
+      "sha256": "cfed1e77ed12a254a42a283ad82394e68510d4b020124537eb5d9babda1ff0e4",
+      "rights": "© 2023 Core Knowledge Foundation · CC BY-NC-SA 4.0",
+      "pages": 138,
+      "ranges": [
+        [
+          1,
+          5,
+          "front matter"
+        ],
+        [
+          6,
+          55,
+          "guided reading and writing"
+        ],
+        [
+          56,
+          57,
+          "excluded performances"
+        ],
+        [
+          58,
+          61,
+          "discussion deferred"
+        ],
+        [
+          62,
+          87,
+          "language and composition"
+        ],
+        [
+          88,
+          138,
+          "assessment and resources deferred"
+        ]
+      ]
+    },
+    "teacher": {
+      "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf",
+      "sha256": "3571551e147de782969fcbbc5e07860e41f33f43f1546773f4522ef97cbd418e",
+      "rights": "© 2023 Core Knowledge Foundation · CC BY-NC-SA 4.0",
+      "pages": 124,
+      "ranges": [
+        [
+          1,
+          96,
+          "lesson support only"
+        ],
+        [
+          97,
+          103,
+          "writing resources"
+        ],
+        [
+          104,
+          119,
+          "answer keys"
+        ],
+        [
+          120,
+          124,
+          "credits"
+        ]
+      ]
+    },
+    "play": {
+      "url": "https://www.gutenberg.org/cache/epub/844/pg844.txt",
+      "sha256": "1b8a58099bb1cdef6a845277a4bacf2f4a268702c165bde30124d4b5105d1851",
+      "rights": "Oscar Wilde · Public domain in the US · Gutenberg 844, November 2025"
+    }
+  },
+  "rooms": [
+    {
+      "id": "interview",
+      "title": "Act I · A marriage interview",
+      "context": "Lady Bracknell is deciding whether Jack may marry her daughter.",
+      "lines": [
+        [
+          992,
+          993
+        ],
+        [
+          995,
+          997,
+          "carelessness."
+        ]
+      ],
+      "reader": {
+        "96": "carelessness"
+      },
+      "items": [
+        {
+          "activity": 24,
+          "teacher": 107,
+          "anchor": "themes of identity",
+          "prompt": "What happened to Jack? What does Lady Bracknell blame him for?",
+          "marks": "He lost both parents. She treats the loss as a personal failing."
+        },
+        {
+          "activity": 28,
+          "teacher": 108,
+          "anchor": "witty remark",
+          "prompt": "How does the shift from “misfortune” to “carelessness” make the line witty?",
+          "marks": "Misfortune means bad luck. She absurdly treats a second loss as proof of negligence."
+        },
+        {
+          "activity": 20,
+          "teacher": 106,
+          "anchor": "comedy of manners",
+          "prompt": "A comedy of manners mocks social habits. Does this interview fit? Defend your view.",
+          "marks": "Give a position. Connect a detail to a social habit, such as judging a suitor by his family."
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "title": "Act II · Tea for rivals",
+      "context": "Cecily and Gwendolen Fairfax each think they are engaged to the same man.",
+      "lines": [
+        [
+          2729,
+          2735
+        ],
+        [
+          2737,
+          2746
+        ]
+      ],
+      "reader": {
+        "194": "sugar"
+      },
+      "items": [
+        {
+          "activity": 39,
+          "teacher": 110,
+          "anchor": "two actions together",
+          "prompt": "How does Cecily defy each of Gwendolen’s two requests?",
+          "marks": "She adds sugar despite the refusal. She sends cake instead of bread and butter."
+        },
+        {
+          "activity": 39,
+          "teacher": 110,
+          "anchor": "how does the dialogue",
+          "prompt": "Which remark about fashion or good houses doubles as an insult? How?",
+          "marks": "Identify a remark. Explain how it makes the hostess seem unfashionable or inferior."
+        },
+        {
+          "activity": 39,
+          "teacher": 110,
+          "anchor": "break the standoff",
+          "prompt": "Show how a stage direction turns polite conversation into a fight. What makes it comic?",
+          "marks": "Cite an action. Explain the clash between polite words and deliberate hostility."
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "title": "Act III · The last word",
+      "context": "Jack used Ernest as a false name. He has just checked his birth name. Earnest means sincere.",
+      "lines": [
+        [
+          3873,
+          3874
+        ],
+        [
+          3907,
+          3912
+        ]
+      ],
+      "reader": {
+        "264": "ernest after all",
+        "266": "triviality"
+      },
+      "items": [
+        {
+          "activity": 52,
+          "teacher": 113,
+          "anchor": "given name at birth",
+          "prompt": "What is Jack’s real name? Why is that a surprise to him?",
+          "marks": "Ernest. He thought he had invented it."
+        },
+        {
+          "activity": 53,
+          "teacher": 113,
+          "anchor": "concluding line",
+          "prompt": "Read Jack’s last word twice. How does each meaning answer his aunt?",
+          "marks": "His name matters to his identity. Sincerity answers the charge of being frivolous."
+        },
+        {
+          "activity": 53,
+          "teacher": 113,
+          "anchor": "trivial play",
+          "prompt": "Wilde called this a trivial comedy for serious people. Does the ending live up to that? Explain.",
+          "marks": "Take a position. Use the exchange to connect the joke to a serious issue such as honesty."
+        }
+      ],
+      "prefix": "Jack. ",
+      "start": "I always told",
+      "omission": true
+    },
+    {
+      "id": "scene",
+      "title": "Write a comic scene",
+      "context": "Dramatic irony lets the audience know something a character misses. Satire exaggerates a habit to make fun of it. Foreshadowing plants a clue that matters later. Choose two of these devices for a short scene on paper.",
+      "lines": [],
+      "reader": {},
+      "items": [
+        {
+          "activity": 72,
+          "teacher": 99,
+          "anchor": "comedic elements",
+          "prompt": "Choose two devices. Plan a moment for each that could make a reader laugh.",
+          "marks": "Give one mark per distinct device with a workable comic moment."
+        },
+        {
+          "activity": 74,
+          "teacher": 99,
+          "anchor": "stage directions",
+          "prompt": "List your characters. Open Act I, Scene 1 with a stage direction that sets the scene.",
+          "marks": "Identify the cast. Give a playable opening direction showing where the characters are."
+        },
+        {
+          "activity": 82,
+          "teacher": 99,
+          "anchor": "through dialogue",
+          "prompt": "Write the scene in dialogue. Label each speaker and use both comic devices.",
+          "marks": "Use labeled dialogue to reveal character. Make both devices visible in the action or lines."
+        }
+      ]
+    }
+  ]
+}

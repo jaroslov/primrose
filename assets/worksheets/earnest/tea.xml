@@ -1,0 +1,30 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tea">
+  <w:title>Act II · Tea for rivals</w:title>
+  <w:example>Cecily and Gwendolen Fairfax each think they are engaged to the same man.
+Cecily. [Sweetly.] Sugar?
+Gwendolen. [Superciliously.] No, thank you. Sugar is not fashionable any more. [Cecily looks angrily at her, takes up the tongs and puts four lumps of sugar into the cup.]
+Cecily. [Severely.] Cake or bread and butter?
+Gwendolen. [In a bored manner.] Bread and butter, please. Cake is rarely seen at the best houses nowadays.
+Cecily. [Cuts a very large slice of cake, and puts it on the tray.] Hand that to Miss Fairfax.</w:example>
+  <w:direction>Use the lines above to support your answers.</w:direction>
+  <w:parent>Where does the humor come from?</w:parent>
+  <w:rubric>Accept supported alternatives. Two marks per task. {answer}</w:rubric>
+  <s:reading lesson="Act II · Tea for rivals" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=39">
+    <s:reference id="reader194" role="reader" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=194" />
+    <s:reference id="activity39" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=39" />
+    <s:reference id="teacher110" role="teacher" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=110" />
+    <s:excerpt id="line2729" url="https://www.gutenberg.org/cache/epub/844/pg844.txt" lines="2729-2735" />
+    <s:excerpt id="line2737" url="https://www.gutenberg.org/cache/epub/844/pg844.txt" lines="2737-2746" />
+    <s:assessment id="1" page="39" key="110" />
+    <s:assessment id="2" page="39" key="110" />
+    <s:assessment id="3" page="39" key="110" />
+  </s:reading>
+  <w:gate competency="earnest" level="tea" after="interview" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="She adds sugar despite the refusal. She sends cake instead of bread and butter.">How does Cecily defy each of Gwendolen’s two requests?</w:item>
+      <w:item id="2" answer="Identify a remark. Explain how it makes the hostess seem unfashionable or inferior.">Which remark about fashion or good houses doubles as an insult? How?</w:item>
+      <w:item id="3" answer="Cite an action. Explain the clash between polite words and deliberate hostility.">Show how a stage direction turns polite conversation into a fight. What makes it comic?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

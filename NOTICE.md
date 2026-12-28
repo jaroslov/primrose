@@ -104,3 +104,22 @@ Primrose condensed the readings and wrote the questions and scoring notes.
 The [catalog](assets/sources/history/catalog.json) records the original links,
 source editions and archive locations. Rights in separately credited resources
 remain with their owners. These content licenses do not change the software license.
+
+## Grade 8 literature
+
+*The Importance of Being Earnest* adapts the [Grade 8 Unit 7 Activity Book
+and Teacher Guide](https://www.coreknowledge.org/free-resource/ckla-unit-7-the-importance-of-being-earnest/),
+© 2023 Core Knowledge Foundation.
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) made available through licensing under a Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+This does not in any way imply that the Core Knowledge Foundation endorses
+this work.
+
+Primrose condensed the tasks, added context and adapted the scoring notes.
+These adaptations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Oscar Wilde’s dialogue comes from the public-domain play in
+[edition 844](https://www.gutenberg.org/ebooks/844), with speaker labels
+restyled and excerpts shortened. The 2022 Core Classics reader is linked
+for reference only. Its editorial material and artwork are excluded.

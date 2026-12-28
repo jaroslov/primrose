@@ -1,0 +1,30 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="name">
+  <w:title>Act III · The last word</w:title>
+  <w:example>Jack used Ernest as a false name. He has just checked his birth name. Earnest means sincere.
+Jack. I always told you, Gwendolen, my name was Ernest, didn’t I? Well, it is Ernest after all. I mean it naturally is Ernest. […]
+Lady Bracknell. My nephew, you seem to be displaying signs of triviality.
+Jack. On the contrary, Aunt Augusta, I’ve now realised for the first time in my life the vital Importance of Being Earnest.</w:example>
+  <w:direction>Use the lines above to support your answers.</w:direction>
+  <w:parent>Where does the humor come from?</w:parent>
+  <w:rubric>Accept supported alternatives. Two marks per task. {answer}</w:rubric>
+  <s:reading lesson="Act III · The last word" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=52">
+    <s:reference id="reader264" role="reader" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=264" />
+    <s:reference id="reader266" role="reader" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=266" />
+    <s:reference id="activity52" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=52" />
+    <s:reference id="activity53" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=53" />
+    <s:reference id="teacher113" role="teacher" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=113" />
+    <s:excerpt id="line3873" url="https://www.gutenberg.org/cache/epub/844/pg844.txt" lines="3873-3874" />
+    <s:excerpt id="line3907" url="https://www.gutenberg.org/cache/epub/844/pg844.txt" lines="3907-3912" />
+    <s:assessment id="1" page="52" key="113" />
+    <s:assessment id="2" page="53" key="113" />
+    <s:assessment id="3" page="53" key="113" />
+  </s:reading>
+  <w:gate competency="earnest" level="name" after="tea" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Ernest. He thought he had invented it.">What is Jack’s real name? Why is that a surprise to him?</w:item>
+      <w:item id="2" answer="His name matters to his identity. Sincerity answers the charge of being frivolous.">Read Jack’s last word twice. How does each meaning answer his aunt?</w:item>
+      <w:item id="3" answer="Take a position. Use the exchange to connect the joke to a serious issue such as honesty.">Wilde called this a trivial comedy for serious people. Does the ending live up to that? Explain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

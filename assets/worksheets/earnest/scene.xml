@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="scene">
+  <w:title>Write a comic scene</w:title>
+  <w:example>Dramatic irony lets the audience know something a character misses. Satire exaggerates a habit to make fun of it. Foreshadowing plants a clue that matters later. Choose two of these devices for a short scene on paper.</w:example>
+  <w:direction>Write an original scene. Add ruled paper as needed.</w:direction>
+  <w:parent>Where does the humor come from?</w:parent>
+  <w:rubric>Accept supported alternatives. Two marks per task. {answer}</w:rubric>
+  <s:reading lesson="Write a comic scene" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=72">
+    <s:reference id="activity72" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=72" />
+    <s:reference id="activity74" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=74" />
+    <s:reference id="activity82" role="activity" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=82" />
+    <s:reference id="teacher99" role="teacher" url="https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=99" />
+    <s:assessment id="1" page="72" key="99" />
+    <s:assessment id="2" page="74" key="99" />
+    <s:assessment id="3" page="82" key="99" />
+  </s:reading>
+  <w:gate competency="earnest" level="scene" after="name" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Give one mark per distinct device with a workable comic moment.">Choose two devices. Plan a moment for each that could make a reader laugh.</w:item>
+      <w:item id="2" answer="Identify the cast. Give a playable opening direction showing where the characters are.">List your characters. Open Act I, Scene 1 with a stage direction that sets the scene.</w:item>
+      <w:item id="3" answer="Use labeled dialogue to reveal character. Make both devices visible in the action or lines.">Write the scene in dialogue. Label each speaker and use both comic devices.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

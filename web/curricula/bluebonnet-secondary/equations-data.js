@@ -159052,6 +159052,262 @@ const practiceBooks = {
     "id": "changingnation",
     "level": "Grade 8 · U.S. History",
     "title": "The Changing Nation"
+  },
+  "earnest": {
+    "entry": "interview",
+    "guidance": {
+      "completion": "You read three scenes and wrote a comedy.",
+      "teacher": "Accept other interpretations grounded in the printed lines.",
+      "parent": "Finding humor in dialogue",
+      "goal": "Explain how a comic scene works.",
+      "activity": "Try the same line with a different stage direction.",
+      "hint": "Compare what a character says with what the character does."
+    },
+    "required": [
+      "interview",
+      "tea",
+      "name",
+      "scene"
+    ],
+    "version": 1,
+    "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2023 Core Knowledge Foundation. Grade 8 Unit 7 activities condensed and rescored by Primrose under CC BY-NC-SA 4.0. Dialogue by Oscar Wilde.",
+    "rooms": {
+      "interview": {
+        "title": "Act I · A marriage interview",
+        "example": "Lady Bracknell is deciding whether Jack may marry her daughter.\nJack. I have lost both my parents.\nLady Bracknell. To lose one parent, Mr. Worthing, may be regarded as a misfortune; to lose both looks like carelessness.",
+        "pass": [
+          "tea"
+        ],
+        "parent": "Where does the humor come from?",
+        "surface": "blank",
+        "direction": "Use the lines above to support your answers.",
+        "rubric": "Accept supported alternatives. Two marks per task. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Act I · A marriage interview",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=24",
+        "sources": [
+          {
+            "label": "Reader p. 96",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=96"
+          },
+          {
+            "label": "Activity p. 20",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=20"
+          },
+          {
+            "label": "Activity p. 24",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=24"
+          },
+          {
+            "label": "Activity p. 28",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=28"
+          },
+          {
+            "label": "Teacher p. 106",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=106"
+          },
+          {
+            "label": "Teacher p. 107",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=107"
+          },
+          {
+            "label": "Teacher p. 108",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=108"
+          }
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "What happened to Jack? What does Lady Bracknell blame him for?",
+              "He lost both parents. She treats the loss as a personal failing."
+            ],
+            [
+              "How does the shift from “misfortune” to “carelessness” make the line witty?",
+              "Misfortune means bad luck. She absurdly treats a second loss as proof of negligence."
+            ],
+            [
+              "A comedy of manners mocks social habits. Does this interview fit? Defend your view.",
+              "Give a position. Connect a detail to a social habit, such as judging a suitor by his family."
+            ]
+          ]
+        ]
+      },
+      "tea": {
+        "title": "Act II · Tea for rivals",
+        "example": "Cecily and Gwendolen Fairfax each think they are engaged to the same man.\nCecily. [Sweetly.] Sugar?\nGwendolen. [Superciliously.] No, thank you. Sugar is not fashionable any more. [Cecily looks angrily at her, takes up the tongs and puts four lumps of sugar into the cup.]\nCecily. [Severely.] Cake or bread and butter?\nGwendolen. [In a bored manner.] Bread and butter, please. Cake is rarely seen at the best houses nowadays.\nCecily. [Cuts a very large slice of cake, and puts it on the tray.] Hand that to Miss Fairfax.",
+        "pass": [
+          "name"
+        ],
+        "parent": "Where does the humor come from?",
+        "surface": "blank",
+        "direction": "Use the lines above to support your answers.",
+        "rubric": "Accept supported alternatives. Two marks per task. {answer}",
+        "prerequisites": [
+          "interview"
+        ],
+        "generated": true,
+        "lesson": "Act II · Tea for rivals",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=39",
+        "sources": [
+          {
+            "label": "Reader p. 194",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=194"
+          },
+          {
+            "label": "Activity p. 39",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=39"
+          },
+          {
+            "label": "Teacher p. 110",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=110"
+          }
+        ],
+        "requires": [
+          "interview"
+        ],
+        "sheets": [
+          [
+            [
+              "How does Cecily defy each of Gwendolen’s two requests?",
+              "She adds sugar despite the refusal. She sends cake instead of bread and butter."
+            ],
+            [
+              "Which remark about fashion or good houses doubles as an insult? How?",
+              "Identify a remark. Explain how it makes the hostess seem unfashionable or inferior."
+            ],
+            [
+              "Show how a stage direction turns polite conversation into a fight. What makes it comic?",
+              "Cite an action. Explain the clash between polite words and deliberate hostility."
+            ]
+          ]
+        ]
+      },
+      "name": {
+        "title": "Act III · The last word",
+        "example": "Jack used Ernest as a false name. He has just checked his birth name. Earnest means sincere.\nJack. I always told you, Gwendolen, my name was Ernest, didn’t I? Well, it is Ernest after all. I mean it naturally is Ernest. […]\nLady Bracknell. My nephew, you seem to be displaying signs of triviality.\nJack. On the contrary, Aunt Augusta, I’ve now realised for the first time in my life the vital Importance of Being Earnest.",
+        "pass": [
+          "scene"
+        ],
+        "parent": "Where does the humor come from?",
+        "surface": "blank",
+        "direction": "Use the lines above to support your answers.",
+        "rubric": "Accept supported alternatives. Two marks per task. {answer}",
+        "prerequisites": [
+          "tea"
+        ],
+        "generated": true,
+        "lesson": "Act III · The last word",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=52",
+        "sources": [
+          {
+            "label": "Reader p. 264",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=264"
+          },
+          {
+            "label": "Reader p. 266",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CC_TheImportanceOfBeingEarnest_Reader.pdf#page=266"
+          },
+          {
+            "label": "Activity p. 52",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=52"
+          },
+          {
+            "label": "Activity p. 53",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=53"
+          },
+          {
+            "label": "Teacher p. 113",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=113"
+          }
+        ],
+        "requires": [
+          "tea"
+        ],
+        "sheets": [
+          [
+            [
+              "What is Jack’s real name? Why is that a surprise to him?",
+              "Ernest. He thought he had invented it."
+            ],
+            [
+              "Read Jack’s last word twice. How does each meaning answer his aunt?",
+              "His name matters to his identity. Sincerity answers the charge of being frivolous."
+            ],
+            [
+              "Wilde called this a trivial comedy for serious people. Does the ending live up to that? Explain.",
+              "Take a position. Use the exchange to connect the joke to a serious issue such as honesty."
+            ]
+          ]
+        ]
+      },
+      "scene": {
+        "title": "Write a comic scene",
+        "example": "Dramatic irony lets the audience know something a character misses. Satire exaggerates a habit to make fun of it. Foreshadowing plants a clue that matters later. Choose two of these devices for a short scene on paper.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Where does the humor come from?",
+        "surface": "blank",
+        "direction": "Write an original scene. Add ruled paper as needed.",
+        "rubric": "Accept supported alternatives. Two marks per task. {answer}",
+        "prerequisites": [
+          "name"
+        ],
+        "generated": true,
+        "lesson": "Write a comic scene",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=72",
+        "sources": [
+          {
+            "label": "Activity p. 72",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=72"
+          },
+          {
+            "label": "Activity p. 74",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=74"
+          },
+          {
+            "label": "Activity p. 82",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_AB.pdf#page=82"
+          },
+          {
+            "label": "Teacher p. 99",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2023/08/CKLA_G8U7_TheImportanceOfBeingEarnest_TG.pdf#page=99"
+          }
+        ],
+        "requires": [
+          "name"
+        ],
+        "sheets": [
+          [
+            [
+              "Choose two devices. Plan a moment for each that could make a reader laugh.",
+              "Give one mark per distinct device with a workable comic moment."
+            ],
+            [
+              "List your characters. Open Act I, Scene 1 with a stage direction that sets the scene.",
+              "Identify the cast. Give a playable opening direction showing where the characters are."
+            ],
+            [
+              "Write the scene in dialogue. Label each speaker and use both comic devices.",
+              "Use labeled dialogue to reveal character. Make both devices visible in the action or lines."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Core Knowledge Language Arts",
+    "subject": "Language Arts",
+    "packet": {
+      "index": "https://www.coreknowledge.org/free-resource/ckla-unit-7-the-importance-of-being-earnest/",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "notice": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2023 Core Knowledge Foundation. Grade 8 Unit 7 activities condensed and rescored by Primrose under CC BY-NC-SA 4.0. Dialogue by Oscar Wilde. https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "Oscar Wilde · CKLA Grade 8 Unit 7 · Core Knowledge Foundation · Adapted · CC BY-NC-SA 4.0"
+    },
+    "id": "earnest",
+    "level": "Grade 8 · Literature",
+    "title": "The Importance of Being Earnest"
   }
 };
 const compiled = typeof document === 'undefined' ? equationBook : practiceBooks[document.currentScript?.dataset.course] || equationBook;
