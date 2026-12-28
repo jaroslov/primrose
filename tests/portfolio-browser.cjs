@@ -13,7 +13,7 @@ const origin=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
     const arithmetic=await writer.evaluate(()=>page.id);
     await writer.goto(origin+'/argument.html');
     await writer.waitForSelector('.paper canvas');
-    await writer.click('button:text("Ruled paper")');
+    await writer.click('button:text("Shared paper")');
     const rect=await writer.locator('.paper canvas').boundingBox();
     await writer.mouse.move(rect.x+112,rect.y+135);
     await writer.mouse.down();

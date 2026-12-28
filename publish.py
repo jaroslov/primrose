@@ -177,6 +177,9 @@ def read_course(base, name, allowed=None):
         require(surface == 'blank' or (name != 'addition' and surface in ('grid','table')),
                 f'{name}/{key}: unsupported answer surface')
         record['surface'] = surface
+        if 'paper' in work.attrib:
+            require(work.get('paper') in ('dotted','graph','ruled'), f'{name}/{key}: invalid paper')
+            record['paperStyle'] = work.get('paper')
         if surface != 'blank':
             for field in ('columns','rows'):
                 record[field] = int(work.attrib[field])

@@ -35,13 +35,15 @@ run `./scripts/update.py` to serve the working checkout, including changes
 to the XML assets. `./scripts/update.py --install-hooks` also enables
 automatic refreshes after Git merges, checkouts, rebases and commits.
 
-1. Write with a stylus or mouse. In writing workshops, swipe left with
-   one finger in the blank answer area or tap the paper button. The question
-   stays above its ruled pages. **Close paper** folds them away. Reopen them
-   with the same gesture. Saved pages print in question order, even when closed.
-   Choose **Ruled paper** on other worksheets to add it. **+ Page** appends a
-   sheet. Finger drags scroll unless **Finger ink** is enabled on ruled paper.
-   Print all pages to PDF and check the ink.
+1. Write with a stylus or mouse. Swipe left with one finger in the answer
+   area or tap **← Paper** to open working paper beneath a question.
+   Use **+ Page** for more space. Switch between ruled, dotted and graph
+   paper without moving the ink. **Close paper** folds the pages away.
+   **Shared paper** is available for the whole assignment. On embedded
+   source sheets, swiping left opens shared paper because the page has
+   no individual question boundaries. Turn on **Finger ink** to draw by
+   touch inside a notebook. Save all PDF pages, including the question
+   pages in order, shared notes and final grading instructions.
 2. Give the file to a visual model that can return PDFs. Ask it to grade
    the work using the final instructions and return a PDF with the requested text line.
 3. Open the graded PDF on the original worksheet. Editing the ink after
@@ -51,12 +53,13 @@ The server binds to loopback by default. To use a tablet on a trusted
 network, supply the computer's LAN address as the first argument to
 `./start.sh`. There is no authentication.
 
-## Swipe left for a math drill
+## Swipe right for a drill
 
-Swipe left with a finger in the answer area or tap a question number
+Swipe right with a finger in the answer area or tap a drill number
 above the worksheet. On a trackpad, point at the answer area and scroll
-horizontally so the content moves left (two fingers left with natural
-scrolling). Click or tap outside the drill to return to the worksheet.
+horizontally so the content moves right for a drill or left for paper.
+A question without a drill ignores right swipes. Click or tap outside
+the drill to return to the worksheet.
 A miss narrows four choices to two, then one.
 **Another problem** stays on the same skill. **Back to worksheet**
 leaves the worksheet, grading ID and progress untouched.

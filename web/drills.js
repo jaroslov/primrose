@@ -106,7 +106,7 @@ function attachDrills(section,room,state,signal){
   const rows=[...section.querySelectorAll('li.task,li.sum')];
   const controls=document.createElement('div');
   controls.className='drill-links';
-  controls.textContent='← Swipe left for a drill or choose a question';
+  controls.textContent='Swipe right for a drill →';
   const target=room.drillSets?.[state.seed] ?? room.drill;
   const routes=rows.map((row,i)=>Array.isArray(target)?target[i]:target);
   const practice=room.practiceSets?.[state.seed] ?? room.practice;
@@ -135,7 +135,7 @@ function attachDrills(section,room,state,signal){
   });
   section.before(controls);
   signal.addEventListener('abort',()=>controls.remove(),{once:true});
-  answerSwipe(section,rows,(row,i,y)=>available(i) && y>row.getBoundingClientRect().top+row.clientHeight*.2,open,signal,{trackpad:true});
+  return i=>{if(available(i)) open(i)};
 }
 
 // Primrose-generated cards run from the worksheet origin. No external deck,

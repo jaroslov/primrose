@@ -7,7 +7,7 @@ const origin=process.env.PRIMROSE_URL||'http://127.0.0.1:8123';
     const page=await browser.newPage({hasTouch:true,isMobile:true,viewport:{width:768,height:1024}});
     page.setDefaultTimeout(6000);
     await page.goto(origin+'/equations.html');
-    await page.click('button:text("Ruled paper")');
+    await page.click('button:text("Shared paper")');
     const canvas=page.locator('.paper canvas');
     const spot={position:{x:180,y:180}};
     await canvas.tap(spot);

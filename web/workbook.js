@@ -218,12 +218,9 @@ function learner() {
     store(current).catch(fail);
   }
   attachInkCanvas($('main section canvas'),strokes,edited,events.signal);
-  attachPaper(current,edited,events.signal,Boolean(worksheetRooms[room].writing));
-  attachDrills($('main section'),worksheetRooms[room],current,events.signal);
-  if(worksheetRooms[room].writing){
-    questionPaper($('main section'),current,edited,events.signal);
-    notice.textContent='Swipe left below a question or tap its paper button. Use Ruled paper for shared notes.';
-  } else notice.textContent = 'Write with Pencil or mouse. Use Ruled paper for extra pages. Save all PDF pages for grading.';
+  worksheetGestures($('main section'),worksheetRooms[room],current,edited,events.signal,
+    typeof compiled==='undefined' ? {} : compiled);
+  notice.textContent='Swipe left for paper. Swipe right for a drill where available. Save all PDF pages for grading.';
 }
 
 function teacher(history) {
@@ -264,7 +261,7 @@ function teacher(history) {
       fillSheet(original,entry);
       details.append(original,...questionSheets(entry));
       for(const [i,strokes] of (entry.paper || []).entries()){
-        details.append(ruledPaper(strokes,i,entry.paper.length));
+        details.append(notebookPage(strokes,i,entry.paper.length,null,entry.paperStyles?.[i]));
       }
       const canvas = original.querySelector('canvas');
       canvas.width = 1280;

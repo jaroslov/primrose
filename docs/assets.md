@@ -510,3 +510,18 @@ Change the defaults in `compiler/thompson_reader.py` and regenerate with
 archive requires reviewing BREAKS against its HTML line numbers, checking
 exercise alignment and updating the digest. The TeX and HTML editions use
 different page numbering. Their readings are matched by topic and exercise ID.
+
+## Working paper
+
+Set the optional `paper` attribute on a worksheet’s `w:work` element to
+`ruled`, `dotted` or `graph` to override its default. Geometry, science
+and coordinate-grid tasks default to graph paper. Language arts and
+social studies use ruled paper. Other math uses dots. This choice is
+independent of the answer surface and drill links. A learner can change
+the ruling on each page without changing the handwriting coordinates.
+Older pages without style metadata remain ruled.
+
+Keep returned PDFs privately. Browser data is a working copy that can be
+cleared. Clearing it removes drafts and progress, including the current
+submission ID needed to import a grade. A portfolio backup preserves
+browser state for transfer. Returned PDFs alone do not restore that state.

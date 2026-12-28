@@ -14,7 +14,7 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     const editor=page.locator('#writing textarea');
     await page.locator('#writing .editor summary').click();
     await editor.waitFor();
-    await page.click('button:text("Ruled paper")');
+    await page.click('button:text("Shared paper")');
     const canvas=page.locator('.paper canvas');
     await canvas.click({position:{x:140,y:150}});
     await page.click('.paper button:text("+ Page")');

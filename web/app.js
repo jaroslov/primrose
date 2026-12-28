@@ -86,8 +86,8 @@ function render() {
   const canvas = select('canvas');
   canvas.width = 1;
   attachInkCanvas(canvas, page.strokes, save, events.signal);
-  attachPaper(page,save,events.signal);
-  attachDrills(select('main section'),room,page,events.signal);
+  worksheetGestures(select('main section'),room,page,save,events.signal);
+  statusLine.textContent='Swipe left for paper. Swipe right for a drill where available. Save all PDF pages for grading.';
 }
 
 eraser.onclick = () => {

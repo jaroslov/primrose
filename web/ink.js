@@ -166,7 +166,14 @@ function attachInkCanvas(canvas, strokes, save, signal) {
 }
 
 // Use vector rules and strokes in print. Only the current page needs a bitmap.
-function ruledPaper(strokes, index, count, question) {
+function paperDefault(room, book={}) {
+  if(room.paperStyle) return room.paperStyle;
+  if(['Language Arts','Social Studies'].includes(book.subject)) return 'ruled';
+  if(book.subject==='Science' || book.level==='Geometry' || room.surface==='grid') return 'graph';
+  return 'dotted';
+}
+
+function notebookPage(strokes, index, count, question, style='ruled') {
   const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
   svg.setAttribute('viewBox','0 0 800 1000');
   svg.setAttribute('class','ruled');
@@ -178,8 +185,19 @@ function ruledPaper(strokes, index, count, question) {
     svg.append(el);
     return el;
   }
-  for(let y=88;y<980;y+=40) shape('line',{x1:0,y1:y,x2:800,y2:y,stroke:'#b3c9d6'});
-  shape('line',{x1:74,y1:0,x2:74,y2:1000,stroke:'#d9958c'});
+  svg.dataset.style=style;
+  if(style==='graph'){
+    for(let x=16;x<800;x+=32) shape('line',{x1:x,y1:64,x2:x,y2:992,stroke:'#b8d0db'});
+    for(let y=64;y<=992;y+=32) shape('line',{x1:16,y1:y,x2:784,y2:y,stroke:'#b8d0db'});
+  } else if(style==='dotted'){
+    // One path keeps even long printed notebooks small.
+    let d='';
+    for(let y=64;y<=992;y+=32) for(let x=16;x<800;x+=32) d+='M'+x+' '+y+'h.01';
+    shape('path',{d,stroke:'#9aafb7','stroke-linecap':'round','stroke-width':3.2});
+  } else {
+    for(let y=88;y<980;y+=40) shape('line',{x1:0,y1:y,x2:800,y2:y,stroke:'#b3c9d6'});
+    shape('line',{x1:74,y1:0,x2:74,y2:1000,stroke:'#d9958c'});
+  }
   shape('text',{x:766,y:45,'text-anchor':'end',fill:'#486257','font-size':16})
     .textContent=prefix+'Page '+(index+1)+' of '+count;
   for(const {points} of strokes) {
@@ -191,7 +209,7 @@ function ruledPaper(strokes, index, count, question) {
   return svg;
 }
 
-function attachPaper(state, save, signal, writing=false, inline=null) {
+function attachPaper(state, save, signal, initial, writing=false, inline=null) {
   const main=document.querySelector('main');
   const holder=document.createElement('div');
   holder.className='paper';
@@ -208,6 +226,13 @@ function attachPaper(state, save, signal, writing=false, inline=null) {
   print.className='paper-print';
   holder.append(toolbar,viewport,print);
   const pages=state.paper || (writing ? [[]] : []);
+  // Older portfolios have stroke arrays with no style. They were always ruled.
+  const styles=state.paperStyles || pages.map(()=>state.paper?'ruled':initial);
+  function persist(){
+    state.paper=pages;
+    state.paperStyles=styles;
+    save();
+  }
   let index=pages.length-1, controller, redraw, finger=false;
   const undoStacks=new Map();
   function button(title,fn,parent=toolbar) {
@@ -218,14 +243,14 @@ function attachPaper(state, save, signal, writing=false, inline=null) {
     return b;
   }
   function append() {
+    styles.push(styles[index] || initial);
     pages.push([]);
-    state.paper=pages;
     index=pages.length-1;
     show();
-    save();
+    persist();
     (inline?.item || toolbar).scrollIntoView({block:'start'});
   }
-  const jump=inline ? null : button('Ruled paper',()=>{
+  const jump=inline ? null : button('Shared paper',()=>{
     if(!pages.length) append();
     else toolbar.scrollIntoView({block:'start'});
   },document.querySelector('#tools') || document.querySelector('header'));
@@ -234,6 +259,16 @@ function attachPaper(state, save, signal, writing=false, inline=null) {
   toolbar.append(counter);
   const forward=button('Next ›',()=>{index++;show()});
   button('+ Page',append);
+  const picker=document.createElement('select');
+  picker.setAttribute('aria-label','Paper style');
+  for(const name of ['Ruled','Dotted','Graph']) picker.add(new Option(name,name.toLowerCase()));
+  picker.onchange=()=>{
+    styles[index]=picker.value;
+    paper.querySelector('svg').replaceWith(notebookPage([],index,pages.length,inline?.number,picker.value));
+    paper.querySelector('canvas').setAttribute('aria-label','Write on '+picker.value+' page '+(index+1));
+    persist();
+  };
+  toolbar.append(picker);
   const eraser=document.querySelector('#eraser');
   const erase=button('Eraser',()=>eraser.click());
   const reflect=()=>erase.setAttribute('aria-pressed',String(eraserMode));
@@ -245,7 +280,7 @@ function attachPaper(state, save, signal, writing=false, inline=null) {
     strokes.splice(0,strokes.length,...stack.pop());
     undo.disabled=!stack.length;
     redraw();
-    save();
+    persist();
   });
   const touch=button('Finger ink',()=>{
     finger=!finger;
@@ -260,7 +295,7 @@ function attachPaper(state, save, signal, writing=false, inline=null) {
   if(inline) button('Close paper',inline.close);
   else button('Assignment ↑',()=>window.scrollTo(0,0));
   function show(){
-    holder.hidden=!pages.length;
+    holder.classList.toggle('empty-notebook',!pages.length);
     if(!pages.length) return;
     controller?.abort();
     controller=new AbortController();
@@ -272,9 +307,10 @@ function attachPaper(state, save, signal, writing=false, inline=null) {
     counter.textContent=(index+1)+' / '+pages.length;
     undo.disabled=!stack.length;
     const canvas=document.createElement('canvas');
-    canvas.setAttribute('aria-label','Write on ruled page '+(index+1));
+    picker.value=styles[index];
+    canvas.setAttribute('aria-label','Write on '+styles[index]+' page '+(index+1));
     canvas.classList.toggle('finger-ink',finger);
-    paper.replaceChildren(ruledPaper([],index,pages.length,inline?.number),canvas);
+    paper.replaceChildren(notebookPage([],index,pages.length,inline?.number,styles[index]),canvas);
     viewport.scrollTo(0,0);
     let before;
     canvas.addEventListener('pointerdown',()=>{before=strokes.slice()},{signal:controller.signal});
@@ -285,30 +321,37 @@ function attachPaper(state, save, signal, writing=false, inline=null) {
         before=null;
       }
       undo.disabled=!stack.length;
-      state.paper=pages;
-      save();
+      persist();
     },controller.signal);
   }
   show();
   if(!inline) window.addEventListener('beforeprint',()=>{
     const answers=questionSheets(state);
     const extra=state.paper || (answers.length ? [] : pages);
-    print.replaceChildren(...answers,...extra.map((strokes,i)=>ruledPaper(strokes,i,extra.length)));
+    print.replaceChildren(...answers,...extra.map((strokes,i)=>notebookPage(strokes,i,extra.length,null,styles[i])));
   },{signal});
   signal.addEventListener('abort',()=>{controller?.abort();holder.remove();jump?.remove()},{once:true});
+  if(jump) holder.openPaper=()=>jump.click();
   return holder;
 }
 
 function questionSheets(state) {
   return Object.entries(state.questionPages || {}).flatMap(([number,pages])=>
-    pages.map((strokes,i)=>ruledPaper(strokes,i,pages.length,number)));
+    pages.map((strokes,i)=>notebookPage(strokes,i,pages.length,number,state.questionStyles?.[number]?.[i])));
 }
 
 // The original sheet stays at 4:5, so saved coordinates always mean the same
 // thing. Move only the rows below the open notebook and a clipped copy of their ink.
-function questionPaper(section,state,save,signal) {
+function worksheetGestures(section,room,state,save,signal,book) {
+  const initial=paperDefault(room,book);
+  const shared=attachPaper(state,save,signal,initial,Boolean(room.writing));
+  if(section.classList.contains('embedded')){
+    answerSwipe(section,[section],()=>true,()=>shared.openPaper(),null,signal);
+    return;
+  }
+  const drill=attachDrills(section,room,state,signal);
   const canvas=section.querySelector(':scope > canvas');
-  const rows=[...section.querySelectorAll('li.task')];
+  const rows=[...section.querySelectorAll('li.task,li.sum')];
   let opened;
   function close(scroll=true) {
     if(!opened) return;
@@ -336,18 +379,21 @@ function questionPaper(section,state,save,signal) {
     opened={controller,row,button};
     button.setAttribute('aria-expanded','true');
     row.classList.add('current-paper');
-    rows.slice(index+1).forEach(item=>item.classList.add('below-paper'));
+    rows.slice(state.sums ? index-index%2+2 : index+1).forEach(item=>item.classList.add('below-paper'));
     const lower=document.createElement('canvas');
     lower.className='lower-ink';
     lower.setAttribute('aria-hidden','true');
     section.append(lower);
-    const answer={paper:state.questionPages?.[number] || [[]]};
+    const saved=state.questionPages?.[number];
+    const answer={paper:saved || [[]],paperStyles:state.questionStyles?.[number] || (saved ? saved.map(()=>'ruled') : [initial])};
     const holder=attachPaper(answer,()=>{
       state.questionPages ??= {};
       state.questionPages[number]=answer.paper;
+      state.questionStyles ??= {};
+      state.questionStyles[number]=answer.paperStyles;
       button.textContent='← Paper · '+answer.paper.length;
       save();
-    },controller.signal,true,{item:row,number,close:()=>close()});
+    },controller.signal,initial,true,{item:row,number,close:()=>close()});
     section.classList.add('paper-open');
     function layout(){
       const sheet=section.getBoundingClientRect();
@@ -358,7 +404,8 @@ function questionPaper(section,state,save,signal) {
       const bottom=(box.bottom-sheet.top)/sheet.height;
       const top=(box.top-sheet.top)/sheet.height;
       const occupied=state.strokes.some(s=>s.points.some(p=>p.y>=top && p.y<=bottom));
-      const inset=occupied?box.height:prompt.bottom-box.top+10;
+      const visual=row.querySelector('.response,.planes,.sentence');
+      const inset=(occupied || state.sums || visual) ? box.height : prompt.bottom-box.top+10;
       holder.style.top=inset+'px';
       section.style.setProperty('--cut',(box.top-sheet.top+inset)+'px');
       section.style.setProperty('--push',Math.max(0,inset+holder.offsetHeight-box.height+12)+'px');
@@ -376,23 +423,29 @@ function questionPaper(section,state,save,signal) {
   rows.forEach((row,i)=>{
     const prompt=document.createElement('span');
     prompt.className='question-text';
-    prompt.append(row.firstChild);
+    if(state.sums) prompt.append(...row.childNodes);
+    else prompt.append(row.firstChild);
     row.prepend(prompt);
     const tab=document.createElement('button');
     tab.className='paper-tab';
     const count=state.questionPages?.[i+1]?.length;
-    tab.textContent=count?'← Paper · '+count:'← Swipe for paper';
-    tab.setAttribute('aria-label','Ruled paper for question '+(i+1));
+    tab.textContent=count?'← Paper · '+count:'← Paper';
+    tab.setAttribute('aria-label','Paper for question '+(i+1));
     tab.setAttribute('aria-expanded','false');
     tab.onclick=()=>expand(i);
     row.append(tab);
   });
   answerSwipe(section,rows,(row,i,y)=>row!==opened?.row &&
-    y>row.querySelector('.question-text').getBoundingClientRect().bottom,expand,signal);
+    y>Math.min(row.querySelector('.question-text').getBoundingClientRect().bottom,
+      row.getBoundingClientRect().top+row.clientHeight*.48),expand,drill,signal);
   signal.addEventListener('abort',()=>close(false),{once:true});
 }
 
-function answerSwipe(section,rows,accepts,open,signal,{trackpad=false}={}) {
+function answerSwipe(section,rows,accepts,paper,drill,signal) {
+  function dispatch(i,dx) {
+    if(dx>0) paper(i);
+    else drill?.(i);
+  }
   let swipe;
   function answerAt(x,y){
     return rows.findIndex((row,i)=>{
@@ -401,34 +454,34 @@ function answerSwipe(section,rows,accepts,open,signal,{trackpad=false}={}) {
         y>=rect.top && y<=rect.bottom && accepts(row,i,y);
     });
   }
-  if(trackpad){
+  {
     // Natural scrolling moves the content left with a positive horizontal
     // delta. Accumulate small events, locking each gesture to its first row.
     let last=-Infinity, index=-1, distance=0;
     section.addEventListener('wheel',event=>{
       const {deltaX,deltaY,timeStamp,deltaMode}=event;
-      if(!deltaX && !deltaY) return;
+      if(event.target.closest('.paper,button,select') || (!deltaX && !deltaY)) return;
       if(timeStamp-last>180){
         index=answerAt(event.clientX,event.clientY);
         distance=0;
       }
       last=timeStamp;
-      if(event.ctrlKey || event.metaKey || eraserMode || deltaX<=2*Math.abs(deltaY)){
+      if(event.ctrlKey || event.metaKey || eraserMode || Math.abs(deltaX)<=2*Math.abs(deltaY)){
         index=-1;
         return;
       }
       if(index<0) return;
       event.preventDefault();
       distance+=deltaX*(deltaMode===1?16:deltaMode===2?section.clientWidth:1);
-      if(distance>=48){
-        open(index);
+      if(Math.abs(distance)>=48){
+        dispatch(index,distance);
         index=-1;
       }
     },{passive:false,signal});
   }
   section.addEventListener('pointerdown',event=>{
     swipe=null;
-    if(event.pointerType!=='touch'||!event.isPrimary||eraserMode||event.target.closest('.paper')) return;
+    if(event.pointerType!=='touch'||!event.isPrimary||eraserMode||event.target.closest('.paper,button,select')) return;
     const {clientX:x,clientY:y}=event;
     const index=answerAt(x,y);
     if(index>=0) swipe={index,x,y,id:event.pointerId};
@@ -439,6 +492,6 @@ function answerSwipe(section,rows,accepts,open,signal,{trackpad=false}={}) {
     const {index,x,y}=swipe;
     swipe=null;
     const distance=x-event.clientX;
-    if(distance>=48 && distance>2*Math.abs(event.clientY-y)) open(index);
+    if(Math.abs(distance)>=48 && Math.abs(distance)>2*Math.abs(event.clientY-y)) dispatch(index,distance);
   },{signal});
 }
