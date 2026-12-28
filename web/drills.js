@@ -101,12 +101,9 @@ function drillBox(route,number,signal,eligible) {
   dialog.showModal();
 }
 
-function attachDrills(section,room,state,signal){
+function drillActions(section,room,state,signal){
   if(!/^https?:$/.test(location.protocol)||section.classList.contains('embedded')) return;
   const rows=[...section.querySelectorAll('li.task,li.sum')];
-  const controls=document.createElement('div');
-  controls.className='drill-links';
-  controls.textContent='Swipe right for a drill →';
   const target=room.drillSets?.[state.seed] ?? room.drill;
   const routes=rows.map((row,i)=>Array.isArray(target)?target[i]:target);
   const practice=room.practiceSets?.[state.seed] ?? room.practice;
@@ -125,17 +122,7 @@ function attachDrills(section,room,state,signal){
     if(practice?.[i]) practiceBox(practice[i],i+1,signal,tutor && {open:tutor,deck:routes[i].split('/')[0]});
     else tutor();
   }
-  routes.forEach((route,i)=>{
-    if(!available(i)) return;
-    const button=document.createElement('button');
-    button.textContent=String(i+1);
-    button.setAttribute('aria-label','Drill for question '+(i+1));
-    button.onclick=()=>open(i);
-    controls.append(button);
-  });
-  section.before(controls);
-  signal.addEventListener('abort',()=>controls.remove(),{once:true});
-  return i=>{if(available(i)) open(i)};
+  return routes.map((route,i)=>available(i)?()=>open(i):null);
 }
 
 // Primrose-generated cards run from the worksheet origin. No external deck,

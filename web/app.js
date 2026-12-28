@@ -85,9 +85,9 @@ function render() {
   eraser.setAttribute('aria-pressed', 'false');
   const canvas = select('canvas');
   canvas.width = 1;
-  attachInkCanvas(canvas, page.strokes, save, events.signal);
+  attachInkCanvas(canvas, page.strokes, save, events.signal,select('main section'));
   worksheetGestures(select('main section'),room,page,save,events.signal);
-  statusLine.textContent='Swipe left for paper. Swipe right for a drill where available. Save all PDF pages for grading.';
+  statusLine.textContent='Write inside the dots. Tap or swipe inward from blue for a drill or green for paper.';
 }
 
 eraser.onclick = () => {

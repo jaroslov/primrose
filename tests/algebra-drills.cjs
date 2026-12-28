@@ -27,9 +27,10 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
     await row.scrollIntoViewIfNeeded();
     const rect=await row.boundingBox();
     await page.mouse.click(rect.x+80,rect.y+rect.height*.65);
+    const rail=await row.locator('.drill-tab').boundingBox();
     const state=await page.evaluate(()=>JSON.stringify(current));
     for(let i=0;i<=6;i++) await cdp.send('Input.dispatchTouchEvent',{type:i?'touchMove':'touchStart',
-      touchPoints:[{x:rect.x+rect.width*.3+i*18,y:rect.y+rect.height*.65}]});
+      touchPoints:[{x:rail.x+rail.width/2+i*18,y:rail.y+rail.height/2}]});
     await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
     await prompt.locator('svg[role=img]').waitFor();
     if(process.env.SNAP) await page.screenshot({path:process.env.SNAP});

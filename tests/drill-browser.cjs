@@ -40,8 +40,9 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
     const rect=await row.boundingBox();
     const x=rect.x+rect.width*.25,y=rect.y+rect.height*.65;
     await page.mouse.click(x,y);
+    const rail=await row.locator('.drill-tab').boundingBox();
     const state=await page.evaluate(()=>JSON.stringify(current));
-    for(let i=0;i<=6;i++)await cdp.send('Input.dispatchTouchEvent',{type:i?'touchMove':'touchStart',touchPoints:[{x:x+i*20,y}]});
+    for(let i=0;i<=6;i++)await cdp.send('Input.dispatchTouchEvent',{type:i?'touchMove':'touchStart',touchPoints:[{x:rail.x+rail.width/2+i*20,y:rail.y+rail.height/2}]});
     await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
     let frame=await card('linear_solve');
     assert.equal(await dialog.locator('b').textContent(),'Question 2');
@@ -81,7 +82,7 @@ const origin=process.env.PRIMROSE_URL || 'http://ha-mbp.local/primrose';
     }
     await page.goto(origin+'/argument.html');
     await page.waitForSelector('.paper-tab');
-    assert.equal(await page.locator('.drill-links').count(),0);
+    assert.equal(await page.locator('.drill-tab:enabled').count(),0);
     for(const deck of new Set(routes.map(r=>r.split('/')[0]))){
       await page.goto(new URL('/autotutor/'+deck+'/',origin).href);
       const families=routes.filter(r=>r.startsWith(deck+'/')).map(r=>r.split('/')[1]);

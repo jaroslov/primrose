@@ -14,7 +14,7 @@ const origin=process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     const active=page.locator('li.current-paper');
     async function swipe(index,direction=-1,kind='touch',prompt=false) {
       await rows.nth(index).scrollIntoViewIfNeeded();
-      const r=await rows.nth(index).boundingBox();
+      const r=await (prompt?rows.nth(index):rows.nth(index).locator(direction>0?'.drill-tab':'.paper-tab')).boundingBox();
       const y=r.y+(prompt?13:r.height*0.58);
       const x=r.x+r.width*0.55;
       for(let i=0;i<=6;i++){

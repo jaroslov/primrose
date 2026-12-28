@@ -35,12 +35,14 @@ run `./scripts/update.py` to serve the working checkout, including changes
 to the XML assets. `./scripts/update.py --install-hooks` also enables
 automatic refreshes after Git merges, checkouts, rebases and commits.
 
-1. Write with a stylus or mouse. Swipe left with one finger in the answer
-   area or tap **← Paper** to open working paper beneath a question.
+1. Write with your finger inside the dotted answer area. A stroke stays
+   ink even if it crosses an edge. Scroll from a question or a margin.
+   Pencil and mouse can also write directly on the worksheet.
+   Tap the green bar on the right or swipe left from it to open paper.
    Use **+ Page** for more space. Switch between ruled, dotted and graph
    paper without moving the ink. **Close paper** folds the pages away.
    **Shared paper** is available for the whole assignment. On embedded
-   source sheets, swiping left opens shared paper because the page has
+   source sheets, the green bar opens shared paper because the page has
    no individual question boundaries. Turn on **Finger ink** to draw by
    touch inside a notebook. Save all PDF pages, including the question
    pages in order, shared notes and final grading instructions.
@@ -55,8 +57,8 @@ network, supply the computer's LAN address as the first argument to
 
 ## Swipe right for a drill
 
-Swipe right with a finger in the answer area or tap a drill number
-above the worksheet. On a trackpad, point at the answer area and scroll
+Tap the blue bar on the left or swipe right from it. A gray bar means
+that question has no drill. On a trackpad, point at the answer area and scroll
 horizontally so the content moves right for a drill or left for paper.
 A question without a drill ignores right swipes. Click or tap outside
 the drill to return to the worksheet.

@@ -217,10 +217,12 @@ function learner() {
     updateCall();
     store(current).catch(fail);
   }
-  attachInkCanvas($('main section canvas'),strokes,edited,events.signal);
+  attachInkCanvas($('main section canvas'),strokes,edited,events.signal,$('main section'));
   worksheetGestures($('main section'),worksheetRooms[room],current,edited,events.signal,
     typeof compiled==='undefined' ? {} : compiled);
-  notice.textContent='Swipe left for paper. Swipe right for a drill where available. Save all PDF pages for grading.';
+  notice.textContent=$('main section').classList.contains('embedded') ?
+    'Write with Pencil or mouse. Tap the green bar for shared paper.' :
+    'Write inside the dots. Tap or swipe inward from blue for a drill or green for paper.';
 }
 
 function teacher(history) {

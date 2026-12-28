@@ -1,11 +1,25 @@
 let eraserMode = false;
 
-function attachInkCanvas(canvas, strokes, save, signal) {
+function attachInkCanvas(canvas, strokes, save, signal, surface=canvas) {
   const context = canvas.getContext("2d");
   let activeStroke = null;
   let erasingPointerId = null;
   let sized = false;
   const touchInk = () => canvas.classList.contains('finger-ink');
+  // The lower rows move as a group when a notebook opens. Ink always
+  // belongs to the original page, regardless of which half received it.
+  let origin=canvas;
+  function bounds(){
+    return origin.isConnected ? origin.getBoundingClientRect() : canvas.getBoundingClientRect();
+  }
+  function mirror(){
+    if(surface===canvas) return;
+    const copy=surface.querySelector(':scope > .lower-ink');
+    if(!copy) return;
+    const ctx=copy.getContext('2d');
+    ctx.clearRect(0,0,copy.width,copy.height);
+    ctx.drawImage(canvas,0,0);
+  }
 
   function draw() {
     const rect = canvas.getBoundingClientRect();
@@ -46,7 +60,7 @@ function attachInkCanvas(canvas, strokes, save, signal) {
   }
 
   function eraseAt(event) {
-    const rect = canvas.getBoundingClientRect();
+    const rect = bounds();
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
     const radius = 13;
@@ -60,6 +74,7 @@ function attachInkCanvas(canvas, strokes, save, signal) {
     if (!removed.length) return;
     for (const stroke of removed) strokes.splice(strokes.indexOf(stroke), 1);
     draw();
+    mirror();
     save();
   }
 
@@ -98,21 +113,29 @@ function attachInkCanvas(canvas, strokes, save, signal) {
     save();
   }
 
-  // On iPad, reserve Pencil contacts for ink while Safari scrolls ordinary finger drags.
+  // Leave the prompt and outer margins available for vertical scrolling.
   function suppressDrawingGesture(event) {
-    if (touchInk() || eraserMode || activeStroke?.pointerType === 'pen' ||
+    if(surface!==canvas && event.target.closest('.paper')) return;
+    if (event.target.closest('.answer-field') || touchInk() || eraserMode || activeStroke?.pointerType === 'pen' ||
         Array.from(event.changedTouches).some(touch => touch.touchType === 'stylus')) {
       if (event.cancelable) event.preventDefault();
     }
   }
-  canvas.addEventListener('touchstart', suppressDrawingGesture, { passive: false, signal });
-  canvas.addEventListener('touchmove', suppressDrawingGesture, { passive: false, signal });
-  canvas.addEventListener('pointerdown', event => {
-    if (event.pointerType === 'touch' && ((!eraserMode && !touchInk()) || activeStroke)) return;
+  surface.addEventListener('touchstart', suppressDrawingGesture, { passive: false, signal });
+  surface.addEventListener('touchmove', suppressDrawingGesture, { passive: false, signal });
+  surface.addEventListener('pointerdown', event => {
+    if(surface!==canvas && event.target.closest('.paper')) return;
+    const rail=event.target.closest('.answer-rail');
+    if(rail && event.pointerType!=='pen') return;
+    const field=event.target.closest('.answer-field');
+    if(event.pointerType==='touch' && (activeStroke || (!field && !touchInk() && !eraserMode))) return;
+    if(event.pointerType==='mouse' && event.button!==0) return;
     if (event.pointerType !== 'pen' && !event.isPrimary) return;
     event.preventDefault();
     // Recover immediately if Safari omitted the previous pen's pointerup.
     if (activeStroke) finishStroke();
+    origin=event.target.closest('.below-paper,.lower-ink') ?
+      surface.querySelector(':scope > .lower-ink') || canvas : canvas;
     if (eraserMode) {
       erasingPointerId = event.pointerId;
       eraseAt(event);
@@ -120,13 +143,14 @@ function attachInkCanvas(canvas, strokes, save, signal) {
     }
     activeStroke = { pointerId: event.pointerId, pointerType: event.pointerType, points: [] };
     resizeCanvas();
-    const rect = canvas.getBoundingClientRect();
+    const rect = bounds();
     activeStroke.points.push(toPoint(event, rect));
     strokes.push(activeStroke);
     drawPoints(activeStroke.points, rect);
+    mirror();
   }, { signal });
   function appendPoints(event) {
-    const rect = canvas.getBoundingClientRect();
+    const rect = bounds();
     const coalesced = event.getCoalescedEvents?.();
     const samples = coalesced?.length ? coalesced : [event];
     const segment = [activeStroke.points.at(-1)];
@@ -138,7 +162,7 @@ function attachInkCanvas(canvas, strokes, save, signal) {
         segment.push(point);
       }
     }
-    if (segment.length > 1) drawPoints(segment, rect);
+    if (segment.length > 1) {drawPoints(segment, rect);mirror()}
   }
   window.addEventListener('pointermove', event => {
     if (erasingPointerId === event.pointerId) {
@@ -331,7 +355,7 @@ function attachPaper(state, save, signal, initial, writing=false, inline=null) {
     print.replaceChildren(...answers,...extra.map((strokes,i)=>notebookPage(strokes,i,extra.length,null,styles[i])));
   },{signal});
   signal.addEventListener('abort',()=>{controller?.abort();holder.remove();jump?.remove()},{once:true});
-  if(jump) holder.openPaper=()=>jump.click();
+  if(jump) return {openPaper:()=>jump.click()};
   return holder;
 }
 
@@ -346,10 +370,12 @@ function worksheetGestures(section,room,state,save,signal,book) {
   const initial=paperDefault(room,book);
   const shared=attachPaper(state,save,signal,initial,Boolean(room.writing));
   if(section.classList.contains('embedded')){
-    answerSwipe(section,[section],()=>true,()=>shared.openPaper(),null,signal);
+    const button=answerRail('paper','Shared paper for this page',()=>shared.openPaper(),signal);
+    section.append(button);
+    signal.addEventListener('abort',()=>button.remove(),{once:true});
     return;
   }
-  const drill=attachDrills(section,room,state,signal);
+  const drill=drillActions(section,room,state,signal);
   const canvas=section.querySelector(':scope > canvas');
   const rows=[...section.querySelectorAll('li.task,li.sum')];
   let opened;
@@ -391,7 +417,7 @@ function worksheetGestures(section,room,state,save,signal,book) {
       state.questionPages[number]=answer.paper;
       state.questionStyles ??= {};
       state.questionStyles[number]=answer.paperStyles;
-      button.textContent='← Paper · '+answer.paper.length;
+      button.title='Paper · '+answer.paper.length+' pages';
       save();
     },controller.signal,initial,true,{item:row,number,close:()=>close()});
     section.classList.add('paper-open');
@@ -399,13 +425,8 @@ function worksheetGestures(section,room,state,save,signal,book) {
       const sheet=section.getBoundingClientRect();
       if(!sheet.height) return;
       const box=row.getBoundingClientRect();
-      const prompt=row.querySelector('.question-text').getBoundingClientRect();
-      // Retain any quick notes already written in this question's answer area.
-      const bottom=(box.bottom-sheet.top)/sheet.height;
-      const top=(box.top-sheet.top)/sheet.height;
-      const occupied=state.strokes.some(s=>s.points.some(p=>p.y>=top && p.y<=bottom));
-      const visual=row.querySelector('.response,.planes,.sentence');
-      const inset=(occupied || state.sums || visual) ? box.height : prompt.bottom-box.top+10;
+      // Keep the compact answer visible and writable above the notebook.
+      const inset=box.height;
       holder.style.top=inset+'px';
       section.style.setProperty('--cut',(box.top-sheet.top+inset)+'px');
       section.style.setProperty('--push',Math.max(0,inset+holder.offsetHeight-box.height+12)+'px');
@@ -426,72 +447,95 @@ function worksheetGestures(section,room,state,save,signal,book) {
     if(state.sums) prompt.append(...row.childNodes);
     else prompt.append(row.firstChild);
     row.prepend(prompt);
-    const tab=document.createElement('button');
-    tab.className='paper-tab';
+    const pad=document.createElement('div');
+    pad.className='answer-pad';
+    const field=document.createElement('div');
+    field.className='answer-field';
+    const left=answerRail('drill','Drill for question '+(i+1),drill?.[i],signal);
+    const right=answerRail('paper','Paper for question '+(i+1),()=>expand(i),signal);
+    right.setAttribute('aria-expanded','false');
     const count=state.questionPages?.[i+1]?.length;
-    tab.textContent=count?'← Paper · '+count:'← Paper';
-    tab.setAttribute('aria-label','Paper for question '+(i+1));
-    tab.setAttribute('aria-expanded','false');
-    tab.onclick=()=>expand(i);
-    row.append(tab);
+    if(count) right.title='Paper · '+count+' pages';
+    pad.append(left,field,right);
+    row.append(pad);
   });
-  answerSwipe(section,rows,(row,i,y)=>row!==opened?.row &&
-    y>Math.min(row.querySelector('.question-text').getBoundingClientRect().bottom,
-      row.getBoundingClientRect().top+row.clientHeight*.48),expand,drill,signal);
-  signal.addEventListener('abort',()=>close(false),{once:true});
+  function positionPads(){
+    for(const row of rows){
+      const box=row.getBoundingClientRect();
+      const prompt=row.querySelector('.question-text').getBoundingClientRect();
+      const pad=row.querySelector('.answer-pad');
+      // Keep the inset proportional between resize events, including rotation.
+      if(box.height) pad.style.top=((prompt.bottom-box.top+2)/box.height*100)+'%';
+    }
+  }
+  const observer=new ResizeObserver(positionPads);
+  rows.forEach(row=>observer.observe(row));
+  window.addEventListener('resize',positionPads,{signal});
+  positionPads();
+  trackpad(section,rows,expand,drill,signal);
+  signal.addEventListener('abort',()=>{observer.disconnect();close(false)},{once:true});
 }
 
-function answerSwipe(section,rows,accepts,paper,drill,signal) {
-  function dispatch(i,dx) {
-    if(dx>0) paper(i);
-    else drill?.(i);
+// Only the starting bar can navigate. A stroke crossing a bar stays ink.
+// Native keyboard and assistive clicks work even without pointer events.
+function answerRail(type,label,action,signal){
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='answer-rail '+type+'-tab';
+  button.setAttribute('aria-label',label);
+  button.title=label;
+  if(!action){
+    button.disabled=true;
+    button.title='No drill for this question';
+    return button;
   }
-  let swipe;
-  function answerAt(x,y){
-    return rows.findIndex((row,i)=>{
-      const rect=row.getBoundingClientRect();
-      return x>=rect.left && x<=rect.right &&
-        y>=rect.top && y<=rect.bottom && accepts(row,i,y);
-    });
-  }
-  {
-    // Natural scrolling moves the content left with a positive horizontal
-    // delta. Accumulate small events, locking each gesture to its first row.
-    let last=-Infinity, index=-1, distance=0;
-    section.addEventListener('wheel',event=>{
-      const {deltaX,deltaY,timeStamp,deltaMode}=event;
-      if(event.target.closest('.paper,button,select') || (!deltaX && !deltaY)) return;
-      if(timeStamp-last>180){
-        index=answerAt(event.clientX,event.clientY);
-        distance=0;
-      }
-      last=timeStamp;
-      if(event.ctrlKey || event.metaKey || eraserMode || Math.abs(deltaX)<=2*Math.abs(deltaY)){
-        index=-1;
-        return;
-      }
-      if(index<0) return;
-      event.preventDefault();
-      distance+=deltaX*(deltaMode===1?16:deltaMode===2?section.clientWidth:1);
-      if(Math.abs(distance)>=48){
-        dispatch(index,distance);
-        index=-1;
-      }
-    },{passive:false,signal});
-  }
-  section.addEventListener('pointerdown',event=>{
-    swipe=null;
-    if(event.pointerType!=='touch'||!event.isPrimary||eraserMode||event.target.closest('.paper,button,select')) return;
-    const {clientX:x,clientY:y}=event;
-    const index=answerAt(x,y);
-    if(index>=0) swipe={index,x,y,id:event.pointerId};
+  let start;
+  button.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary || e.pointerType==='pen' || e.button!==0) return;
+    start={id:e.pointerId,x:e.clientX,y:e.clientY};
+    button.setPointerCapture(e.pointerId);
   },{signal});
-  window.addEventListener('pointercancel',()=>{swipe=null},{signal});
-  window.addEventListener('pointerup',event=>{
-    if(!swipe||event.pointerId!==swipe.id) return;
-    const {index,x,y}=swipe;
-    swipe=null;
-    const distance=x-event.clientX;
-    if(Math.abs(distance)>=48 && Math.abs(distance)>2*Math.abs(event.clientY-y)) dispatch(index,distance);
+  button.addEventListener('pointercancel',()=>{start=null},{signal});
+  button.addEventListener('pointerup',e=>{
+    if(start?.id!==e.pointerId) return;
+    const dx=(e.clientX-start.x)*(type==='paper'?-1:1);
+    const dy=Math.abs(e.clientY-start.y);
+    start=null;
+    if(Math.hypot(dx,dy)<10 || (dx>=32 && dx>2*dy)) action();
   },{signal});
+  button.addEventListener('click',e=>{
+    if(e.detail===0 && e.pointerType!=='pen') action();
+  },{signal});
+  return button;
+}
+
+function trackpad(section,rows,paper,drills,signal){
+  // A two-finger trackpad scroll never draws. Lock the gesture to its
+  // starting answer and ignore scrolling inside an expanded notebook.
+  let last=-Infinity, index=-1, distance=0;
+  section.addEventListener('wheel',event=>{
+    const {deltaX,deltaY,timeStamp,deltaMode}=event;
+    if(event.target.closest('.paper') || (!deltaX && !deltaY)) return;
+    if(timeStamp-last>180){
+      index=rows.findIndex(row=>{
+        const r=row.querySelector('.answer-pad').getBoundingClientRect();
+        return event.clientX>=r.left && event.clientX<=r.right &&
+          event.clientY>=r.top && event.clientY<=r.bottom;
+      });
+      distance=0;
+    }
+    last=timeStamp;
+    if(event.ctrlKey || event.metaKey || eraserMode || Math.abs(deltaX)<=2*Math.abs(deltaY)){
+      index=-1;
+      return;
+    }
+    if(index<0) return;
+    event.preventDefault();
+    distance+=deltaX*(deltaMode===1?16:deltaMode===2?section.clientWidth:1);
+    if(Math.abs(distance)>=48){
+      if(distance>0) paper(index);
+      else drills?.[index]?.();
+      index=-1;
+    }
+  },{passive:false,signal});
 }

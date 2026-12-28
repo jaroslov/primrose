@@ -45,7 +45,7 @@ section:has(.direction) li.task{font:3.4cqw Georgia}
 @media print{#terms{display:block;white-space:nowrap}}
 li.task svg.response{width:54cqw;height:20cqw;margin:0 auto}
 section.embedded{aspect-ratio:auto}
-section.embedded>:not(.source,canvas){display:none}
+section.embedded>:not(.source,canvas,.answer-rail){display:none}
 img.source{display:block;width:100%}
 @media print{
  section.embedded{width:7in}
@@ -96,6 +96,6 @@ section.generated.history-review .example{font:2.2cqw system-ui}
 @media screen and (max-width:560px){
   section.generated.history-review ol{top:21%;bottom:1%}
   section.generated.history-review li.task{line-height:1.17;padding-top:.7cqw}
-  .history-review .paper-tab{bottom:.3cqw;padding:.2em .55em;font-size:11px}
+  .history-review .answer-pad{bottom:.3cqw}
 }
 section.generated.history-review h1{font-size:3.5cqw;line-height:1.12}

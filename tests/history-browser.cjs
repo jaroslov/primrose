@@ -20,6 +20,8 @@ const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
     await page.waitForSelector('main .reading-pair .question-text');
     for(const width of [390,820]){
      await page.setViewportSize({width,height:1150});
+     // Wait for the post-rotation layout and the ResizeObserver callback.
+     await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
      const issues=await page.evaluate(()=>{
       const tasks=[...document.querySelectorAll('main li.task')];
       const issues=[];
@@ -27,6 +29,7 @@ const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
       tasks.forEach((t,i)=>{
        const q=t.querySelector('.question-text').getBoundingClientRect();
        const b=t.querySelector('.paper-tab').getBoundingClientRect();
+       if(b.bottom>t.getBoundingClientRect().bottom+1) issues.push([i,'overflows']);
        if(q.bottom>b.top && q.right>b.left) issues.push([i,Math.round(q.bottom-b.top)]);
       });
       return issues;
