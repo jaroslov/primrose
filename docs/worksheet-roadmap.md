@@ -179,3 +179,32 @@ The remainder of the unit is deferred. There are no multiple-choice drills.
   `node tests/earnest-browser.cjs` using Playwright and pdftotext.
 
 Preserve the [content attribution](../NOTICE.md#grade-8-literature).
+
+## Grade 5 science starter
+
+[Investigating Matter](../assets/sources/cksci/matter.json) follows the unit
+assessment in the [teacher guide](https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=150).
+The five rooms follow assessment order as an editorial practice path.
+Printed pages 144–150 and 155–156 correspond to PDF pages 150–156 and
+161–162. Lessons, investigations and activity sheets remain deferred.
+
+The parser extracts all twelve questions, choices, keys and point values.
+The manifest supplies adaptations and scoring notes. Questions 1 and 4
+use written scenarios in place of figures. Item 1 specifies the remaining
+solid and asks about its volume. The item 2 key omits thermal conductivity,
+a potentially useful material property. The adaptation leaves that option out
+and keeps all five keyed answers. Item 10 supplies the optional element drill.
+
+The source assigns ten points to item 5 as a whole. Primrose allocates
+2, 3, 2 and 3 to parts a, b–c, d–e and f respectively. Room totals are
+12, 9, 10, 11 and 8. The grader reports those points separately from the
+six mastery marks used for routing each sheet. No weighted score is stored
+in the browser. Partial credit and drawing judgments need teacher calibration.
+
+Run `python3 scripts/matter.py --fetch` to download the pinned guide and
+compare extraction with the saved index. Use `--extract` for the offline
+check with pdftotext or pypdf. Combine with `--write` to refresh the
+index and XML after review. Use `--write` alone to regenerate from the
+index. Run without flags for the page ledger and item crosswalk.
+Publish with `./scripts/update.py`. Test with `node tests/matter-browser.cjs`
+using Playwright and pdftotext. Keep the [notice](../NOTICE.md#grade-5-science).

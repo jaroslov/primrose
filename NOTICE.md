@@ -123,3 +123,20 @@ Oscar Wilde’s dialogue comes from the public-domain play in
 [edition 844](https://www.gutenberg.org/ebooks/844), with speaker labels
 restyled and excerpts shortened. The 2022 Core Classics reader is linked
 for reference only. Its editorial material and artwork are excluded.
+
+## Grade 5 science
+
+*Investigating Matter* adapts the Grade 5 Unit 1 assessment and evaluation
+guide from [Core Knowledge Science](https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=150),
+© 2019 Core Knowledge Foundation.
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) made available through licensing under a Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+This does not in any way imply that the Core Knowledge Foundation endorses
+this work.
+
+Primrose condensed questions, replaced figures with written scenarios,
+edited options and divided the gelatin problem into smaller tasks.
+The adaptations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The original illustrations are excluded.

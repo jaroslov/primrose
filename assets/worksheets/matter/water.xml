@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="water">
+  <w:title>Where did the water go?</w:title>
+  <w:example>Water leaves a lake on a sunny day. Wind carries moist air toward a cold mountain. Clouds form and snow falls there.
+For questions 2 and 3, a cook dissolves 3 oz of gelatin powder and 7 oz of sugar in 20 oz of water. Nothing spills or escapes.</w:example>
+  <w:direction>Write or draw your answers. Show your reasoning. (9 points)</w:direction>
+  <w:parent>What evidence supports your answer?</w:parent>
+  <w:rubric>Report points separately. Use two mastery marks per task. {answer}</w:rubric>
+  <s:reading lesson="Where did the water go?" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=152">
+    <s:assessment id="4" page="152" key="161" points="4" />
+    <s:assessment id="5a" page="153" key="161" points="2" />
+    <s:assessment id="5bc" page="153" key="161" points="3" />
+  </s:reading>
+  <w:gate competency="matter" level="water" after="properties" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="4 pt. Evaporation, invisible vapor carried by wind, condensation or ice formation, and falling snow.">Trace the lake water to the snow. Where are the particles when you cannot see them?</w:item>
+      <w:item id="2" answer="2 pt. 30 oz from 3 + 7 + 20.">What does the solution weigh? Show your addition.</w:item>
+      <w:item id="3" answer="3 pt. 30 oz. Changing form adds or removes no matter.">The solution chills into a firm dessert. What does it weigh now? Explain why.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

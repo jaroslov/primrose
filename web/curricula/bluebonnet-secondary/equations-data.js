@@ -159308,6 +159308,299 @@ const practiceBooks = {
     "id": "earnest",
     "level": "Grade 8 · Literature",
     "title": "The Importance of Being Earnest"
+  },
+  "matter": {
+    "entry": "properties",
+    "guidance": {
+      "completion": "You investigated matter from ice cubes to atoms.",
+      "teacher": "Report points separately from mastery. The five sheets total 50 points.",
+      "parent": "Tracking matter through changes",
+      "goal": "Explain what changes and what stays the same.",
+      "activity": "Compare two models. What does each show?",
+      "hint": "Account for every part of the sample."
+    },
+    "required": [
+      "properties",
+      "water",
+      "gelatin",
+      "changes",
+      "particles"
+    ],
+    "version": 1,
+    "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2019 Core Knowledge Foundation. Primrose condensed the assessment, described figures in words, edited choices and split item 5. CC BY-NC-SA 4.0.",
+    "rooms": {
+      "properties": {
+        "title": "What can we tell about matter?",
+        "example": "An ice cube measures 2 inches on each edge. Later, the remaining cube measures 1 inch on each edge. Consider only the solid cube.\nFor the rock question, reflectivity means how well a surface reflects light.",
+        "pass": [
+          "water"
+        ],
+        "parent": "What evidence supports your answer?",
+        "surface": "blank",
+        "direction": "Write or draw your answers. Show your reasoning. (12 points)",
+        "rubric": "Report points separately. Use two mastery marks per task. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "What can we tell about matter?",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=150",
+        "sources": [
+          {
+            "label": "Assessment p. 150",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=150"
+          },
+          {
+            "label": "Assessment p. 151",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=151"
+          },
+          {
+            "label": "Key p. 161",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=161"
+          }
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Which change can you see from the dimensions alone — volume, weight, odor or hardness? Explain.",
+              "2 pt. Volume. The smaller cube takes up less space. Weight requires more information."
+            ],
+            [
+              "Which properties help identify the material in a rock? Choose from hardness, reflectivity, shape, electrical conductivity, size, density, color.",
+              "5 pt. Credit each of hardness, reflectivity, electrical conductivity, density, color. Exclude shape and size. Accept descriptive equivalents."
+            ],
+            [
+              "Draw, label, and describe what happens when a sugar cube is added to warm water.",
+              "5 pt. Show and label the cube before and after stirring. It dissolves and is still present even when invisible."
+            ]
+          ]
+        ]
+      },
+      "water": {
+        "title": "Where did the water go?",
+        "example": "Water leaves a lake on a sunny day. Wind carries moist air toward a cold mountain. Clouds form and snow falls there.\nFor questions 2 and 3, a cook dissolves 3 oz of gelatin powder and 7 oz of sugar in 20 oz of water. Nothing spills or escapes.",
+        "pass": [
+          "gelatin"
+        ],
+        "parent": "What evidence supports your answer?",
+        "surface": "blank",
+        "direction": "Write or draw your answers. Show your reasoning. (9 points)",
+        "rubric": "Report points separately. Use two mastery marks per task. {answer}",
+        "prerequisites": [
+          "properties"
+        ],
+        "generated": true,
+        "lesson": "Where did the water go?",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=152",
+        "sources": [
+          {
+            "label": "Assessment p. 152",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=152"
+          },
+          {
+            "label": "Assessment p. 153",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=153"
+          },
+          {
+            "label": "Key p. 161",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=161"
+          }
+        ],
+        "requires": [
+          "properties"
+        ],
+        "sheets": [
+          [
+            [
+              "Trace the lake water to the snow. Where are the particles when you cannot see them?",
+              "4 pt. Evaporation, invisible vapor carried by wind, condensation or ice formation, and falling snow."
+            ],
+            [
+              "What does the solution weigh? Show your addition.",
+              "2 pt. 30 oz from 3 + 7 + 20."
+            ],
+            [
+              "The solution chills into a firm dessert. What does it weigh now? Explain why.",
+              "3 pt. 30 oz. Changing form adds or removes no matter."
+            ]
+          ]
+        ]
+      },
+      "gelatin": {
+        "title": "Account for every ounce",
+        "example": "A 30 oz dessert contains 20 oz water, 7 oz sugar and 3 oz gelatin powder. It melts on a platter. The part still solid weighs 16 oz. Nothing has escaped yet. Later all the water evaporates, leaving a dry crust.",
+        "pass": [
+          "changes"
+        ],
+        "parent": "What evidence supports your answer?",
+        "surface": "blank",
+        "direction": "Write or draw your answers. Show your reasoning. (10 points)",
+        "rubric": "Report points separately. Use two mastery marks per task. {answer}",
+        "prerequisites": [
+          "water"
+        ],
+        "generated": true,
+        "lesson": "Account for every ounce",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=153",
+        "sources": [
+          {
+            "label": "Assessment p. 153",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=153"
+          },
+          {
+            "label": "Assessment p. 154",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=154"
+          },
+          {
+            "label": "Key p. 161",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=161"
+          }
+        ],
+        "requires": [
+          "water"
+        ],
+        "sheets": [
+          [
+            [
+              "How much liquid is on the platter while 16 oz is still solid? Show how you know.",
+              "2 pt. 14 oz. Subtract 16 from 30."
+            ],
+            [
+              "How much crust is left after evaporation? Explain.",
+              "3 pt. 10 oz. Only the 20 oz of water left. Sugar and gelatin remain."
+            ],
+            [
+              "Draw three labeled circle graphs of the original 30 oz. Show the whole mixture, solid vs. melted, then crust vs. escaped water.",
+              "5 pt. One full circle. Then 16 solid and 14 liquid. Finally 10 crust and 20 water. Accept approximate proportions."
+            ]
+          ]
+        ]
+      },
+      "changes": {
+        "title": "Physical or chemical?",
+        "example": "A chemical change makes one or more new substances with different properties. A physical change can alter the form of a substance while leaving it the same kind of matter.",
+        "pass": [
+          "particles"
+        ],
+        "parent": "What evidence supports your answer?",
+        "surface": "blank",
+        "direction": "Write or draw your answers. Show your reasoning. (11 points)",
+        "rubric": "Report points separately. Use two mastery marks per task. {answer}",
+        "prerequisites": [
+          "gelatin"
+        ],
+        "generated": true,
+        "lesson": "Physical or chemical?",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=155",
+        "sources": [
+          {
+            "label": "Assessment p. 155",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=155"
+          },
+          {
+            "label": "Key p. 162",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=162"
+          }
+        ],
+        "requires": [
+          "gelatin"
+        ],
+        "sheets": [
+          [
+            [
+              "List all physical changes from these examples — grass being cut, baking soda plus vinegar releasing a gas, bread baking in the oven, paper being torn, plastic melting.",
+              "3 pt. Select grass being cut, paper being torn, plastic melting. No new substance forms."
+            ],
+            [
+              "List all chemical changes from these examples — a tree being cut down, a tree burning down, metal rusting, paper being wadded up, milk becoming sour.",
+              "3 pt. Select a tree burning down, metal rusting, milk becoming sour. Each makes new substances."
+            ],
+            [
+              "Describe an example of matter changing into a different type of matter with different properties. What evidence shows that a new substance formed?",
+              "5 pt. Accept any sound example linking the original materials, new substance and changed properties, such as gas produced by vinegar and baking soda."
+            ]
+          ]
+        ]
+      },
+      "particles": {
+        "title": "Inside matter",
+        "example": "For question 1, read these four claims.\na) An element is matter that is made up of different kinds of atoms.\nb) An element is matter that is made up of the same kind of atoms.\nc) An element is matter that is made up of different kinds of molecules.\nd) An element is matter that does not contain atoms.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "What evidence supports your answer?",
+        "surface": "blank",
+        "direction": "Write or draw your answers. Show your reasoning. (8 points)",
+        "rubric": "Report points separately. Use two mastery marks per task. {answer}",
+        "prerequisites": [
+          "changes"
+        ],
+        "generated": true,
+        "lesson": "Inside matter",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=155",
+        "sources": [
+          {
+            "label": "Assessment p. 155",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=155"
+          },
+          {
+            "label": "Assessment p. 156",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=156"
+          },
+          {
+            "label": "Key p. 162",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=162"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which of the following correctly describes an element?",
+              "answers": [
+                "An element is matter that is made up of the same kind of atoms.",
+                "An element is matter that is made up of different kinds of atoms.",
+                "An element is matter that is made up of different kinds of molecules.",
+                "An element is matter that does not contain atoms."
+              ],
+              "hint": "Think about the kinds of atoms.",
+              "work": "Every atom of an element is of the same kind."
+            }
+          ],
+          null,
+          null
+        ],
+        "requires": [
+          "changes"
+        ],
+        "sheets": [
+          [
+            [
+              "Which claim describes an element? Write one letter.",
+              "1 pt. b) An element is matter that is made up of the same kind of atoms."
+            ],
+            [
+              "Write two to three sentences describing the difference between an atom and a molecule.",
+              "2 pt. An atom is one unit of an element. A molecule has two or more atoms bonded together."
+            ],
+            [
+              "Draw simple models of an atom and a molecule to support your descriptions above.",
+              "5 pt. Show a single atom and a separate bonded group of at least two atoms. Accept other clear symbols for bonds."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Core Knowledge Science",
+    "subject": "Science",
+    "packet": {
+      "shortContext": true,
+      "index": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=150",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "notice": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2019 Core Knowledge Foundation. Primrose condensed the assessment, described figures in words, edited choices and split item 5. CC BY-NC-SA 4.0. https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "Investigating Matter · Core Knowledge Foundation · Adapted · CC BY-NC-SA 4.0"
+    },
+    "id": "matter",
+    "level": "Grade 5 · Physical science",
+    "title": "Investigating Matter"
   }
 };
 const compiled = typeof document === 'undefined' ? equationBook : practiceBooks[document.currentScript?.dataset.course] || equationBook;

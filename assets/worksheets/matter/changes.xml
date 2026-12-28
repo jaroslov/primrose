@@ -1,0 +1,20 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="changes">
+  <w:title>Physical or chemical?</w:title>
+  <w:example>A chemical change makes one or more new substances with different properties. A physical change can alter the form of a substance while leaving it the same kind of matter.</w:example>
+  <w:direction>Write or draw your answers. Show your reasoning. (11 points)</w:direction>
+  <w:parent>What evidence supports your answer?</w:parent>
+  <w:rubric>Report points separately. Use two mastery marks per task. {answer}</w:rubric>
+  <s:reading lesson="Physical or chemical?" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=155">
+    <s:assessment id="7" page="155" key="162" points="3" />
+    <s:assessment id="8" page="155" key="162" points="3" />
+    <s:assessment id="9" page="155" key="162" points="5" />
+  </s:reading>
+  <w:gate competency="matter" level="changes" after="gelatin" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="3 pt. Select grass being cut, paper being torn, plastic melting. No new substance forms.">List all physical changes from these examples — grass being cut, baking soda plus vinegar releasing a gas, bread baking in the oven, paper being torn, plastic melting.</w:item>
+      <w:item id="2" answer="3 pt. Select a tree burning down, metal rusting, milk becoming sour. Each makes new substances.">List all chemical changes from these examples — a tree being cut down, a tree burning down, metal rusting, paper being wadded up, milk becoming sour.</w:item>
+      <w:item id="3" answer="5 pt. Accept any sound example linking the original materials, new substance and changed properties, such as gas produced by vinegar and baking soda.">Describe an example of matter changing into a different type of matter with different properties. What evidence shows that a new substance formed?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

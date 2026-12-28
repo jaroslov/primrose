@@ -1,0 +1,68 @@
+{
+  "url": "https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf",
+  "sha256": "6656fc8e94228727de247bb1b8645c686ea4cf14fce6c81355ec0f1a157070bf",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "publisher": "Core Knowledge Foundation",
+  "edition": "2019 Grade 5 Unit 1",
+  "ranges": [
+    [1, 6, "front matter and rights"],
+    [7, 145, "lessons and activities deferred"],
+    [146, 149, "unit review deferred"],
+    [150, 156, "assessment"],
+    [157, 160, "activity keys deferred"],
+    [161, 162, "assessment key"],
+    [163, 173, "glossary, appendices and credits"]
+  ],
+  "rooms": [
+    {
+      "id": "properties",
+      "title": "What can we tell about matter?",
+      "context": "An ice cube measures 2 inches on each edge. Later, the remaining cube measures 1 inch on each edge. Consider only the solid cube.\nFor the rock question, reflectivity means how well a surface reflects light.",
+      "items": [
+        ["1", 2, "Which change can you see from the dimensions alone — volume, weight, odor or hardness? Explain.", "Volume. The smaller cube takes up less space. Weight requires more information."],
+        ["2", 5, "Which properties help identify the material in a rock? Choose from {choices}", "Credit each of {key}. Exclude shape and size. Accept descriptive equivalents."],
+        ["3", 5, "{prompt}", "Show and label the cube before and after stirring. It dissolves and is still present even when invisible."]
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Where did the water go?",
+      "context": "Water leaves a lake on a sunny day. Wind carries moist air toward a cold mountain. Clouds form and snow falls there.\nFor questions 2 and 3, a cook dissolves 3 oz of gelatin powder and 7 oz of sugar in 20 oz of water. Nothing spills or escapes.",
+      "items": [
+        ["4", 4, "Trace the lake water to the snow. Where are the particles when you cannot see them?", "Evaporation, invisible vapor carried by wind, condensation or ice formation, and falling snow."],
+        ["5a", 2, "What does the solution weigh? Show your addition.", "30 oz from 3 + 7 + 20."],
+        ["5bc", 3, "The solution chills into a firm dessert. What does it weigh now? Explain why.", "30 oz. Changing form adds or removes no matter."]
+      ]
+    },
+    {
+      "id": "gelatin",
+      "title": "Account for every ounce",
+      "context": "A 30 oz dessert contains 20 oz water, 7 oz sugar and 3 oz gelatin powder. It melts on a platter. The part still solid weighs 16 oz. Nothing has escaped yet. Later all the water evaporates, leaving a dry crust.",
+      "items": [
+        ["5de", 2, "How much liquid is on the platter while 16 oz is still solid? Show how you know.", "14 oz. Subtract 16 from 30."],
+        ["5f", 3, "How much crust is left after evaporation? Explain.", "10 oz. Only the 20 oz of water left. Sugar and gelatin remain."],
+        ["6", 5, "Draw three labeled circle graphs of the original 30 oz. Show the whole mixture, solid vs. melted, then crust vs. escaped water.", "One full circle. Then 16 solid and 14 liquid. Finally 10 crust and 20 water. Accept approximate proportions."]
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Physical or chemical?",
+      "context": "A chemical change makes one or more new substances with different properties. A physical change can alter the form of a substance while leaving it the same kind of matter.",
+      "items": [
+        ["7", 3, "List all physical changes from these examples — {choices}", "Select {key}. No new substance forms."],
+        ["8", 3, "List all chemical changes from these examples — {choices}", "Select {key}. Each makes new substances."],
+        ["9", 5, "{prompt} What evidence shows that a new substance formed?", "Accept any sound example linking the original materials, new substance and changed properties, such as gas produced by vinegar and baking soda."]
+      ]
+    },
+    {
+      "id": "particles",
+      "title": "Inside matter",
+      "context": "For question 1, read these four claims.",
+      "items": [
+        ["10", 1, "Which claim describes an element? Write one letter.", "{key}"],
+        ["11", 2, "{prompt}", "An atom is one unit of an element. A molecule has two or more atoms bonded together."],
+        ["12", 5, "{prompt}", "Show a single atom and a separate bonded group of at least two atoms. Accept other clear symbols for bonds."]
+      ]
+    }
+  ]
+}

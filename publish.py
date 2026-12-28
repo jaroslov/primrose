@@ -7,7 +7,7 @@ import re
 import warnings
 import subprocess
 
-from compiler import sentence, precalculus, writing, unt, bayou, history, earnest
+from compiler import sentence, precalculus, writing, unt, bayou, history, earnest, matter
 from graph import compile_graph, read_nodes
 from compiler.embedded import CACHE, filename, source_page
 from string import Template
@@ -40,7 +40,7 @@ ROOM_ALLOWLIST = {
     'calculus': None, 'integration': None, 'grammar': None, 'diagrams': None, 'punctuation': None,
     'strategy': None, 'setup': None, 'execute': None,
     **dict.fromkeys(history.COURSES),
-    unt.COURSE: None, bayou.COURSE: None, earnest.COURSE: None,
+    unt.COURSE: None, bayou.COURSE: None, earnest.COURSE: None, matter.COURSE: None,
     'addition': {'small', 'ten', 'bridge'},
     'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
     'equations': {'add', 'multiply', 'twostep', 'balance', 'classify'},
@@ -206,7 +206,9 @@ def equations(base, allowed=None, name='equations'):
     course, nodes, rooms, routes = read_course(base,name,allowed)
     require(course.get('entry') == next(iter(rooms)), 'Equation entry must be first')
     metadata = None
-    if name == earnest.COURSE:
+    if name == matter.COURSE:
+        supplemental, metadata = matter.check(base)
+    elif name == earnest.COURSE:
         supplemental, metadata = earnest.check(base)
     elif name == unt.COURSE:
         packet, refs = unt.check(base)
@@ -512,7 +514,7 @@ def room_map(books):
             groups.setdefault(grade, []).append((key, room))
         for grade, rooms in groups.items():
             subject = book.get('subject', 'Math')
-            require(subject in ('Math', 'Language Arts', 'Social Studies') and subjects.setdefault(grade,subject)==subject,
+            require(subject in ('Math', 'Language Arts', 'Social Studies', 'Science') and subjects.setdefault(grade,subject)==subject,
                     f'Invalid or inconsistent subject for {grade}')
             counts[grade] = counts.get(grade, 0) + len(rooms)
             module = ''
@@ -543,9 +545,9 @@ def room_map(books):
       <div class="line"><a class="resume" href="{url}">Start course</a><a class="reports" href="{url}"></a>{index}</div>
 {children}
     </details>'''))
-    math, language, social = [], [], []
+    math, language, social, science = [], [], [], []
     for level, modules in levels.items():
-        branches = {'Language Arts': language, 'Social Studies': social}.get(subjects.get(level), math)
+        branches = {'Language Arts': language, 'Social Studies': social, 'Science': science}.get(subjects.get(level), math)
         attrs = f'class="level" data-level="{escape(level)}"'
         if not modules:
             branches.append(f'<div {attrs}>{escape(level)} <span>Planned</span></div>')
@@ -564,7 +566,8 @@ def room_map(books):
         branches.append(f'<details {attrs}><summary>{escape(level)} <span>{detail}</span></summary>'
                         + '\n'.join(sections) + '</details>')
     return template.substitute(count=f'{sum(counts.values())} rooms',
-                               branches='\n'.join(math), language='\n'.join(language), social='\n'.join(social))
+                               branches='\n'.join(math), language='\n'.join(language), social='\n'.join(social),
+                               science='\n'.join(science))
 
 
 def edition(base, allowlist=None, images=None):

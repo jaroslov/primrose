@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="matter" version="1" kind="equations" level="Grade 5 · Physical science" subject="Science" title="Investigating Matter" textbook="Core Knowledge Science">
+  <s:credit>This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2019 Core Knowledge Foundation. Primrose condensed the assessment, described figures in words, edited choices and split item 5. CC BY-NC-SA 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You investigated matter from ice cubes to atoms.</c:completion>
+    <c:teacher>Report points separately from mastery. The five sheets total 50 points.</c:teacher>
+    <c:parent>Tracking matter through changes</c:parent>
+    <c:goal>Explain what changes and what stays the same.</c:goal>
+    <c:activity>Compare two models. What does each show?</c:activity>
+    <c:hint>Account for every part of the sample.</c:hint>
+  </c:guidance>
+  <c:mastery required="properties water gelatin changes particles" />
+</c:curriculum>

@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="particles">
+  <w:title>Inside matter</w:title>
+  <w:example>For question 1, read these four claims.
+a) An element is matter that is made up of different kinds of atoms.
+b) An element is matter that is made up of the same kind of atoms.
+c) An element is matter that is made up of different kinds of molecules.
+d) An element is matter that does not contain atoms.</w:example>
+  <w:direction>Write or draw your answers. Show your reasoning. (8 points)</w:direction>
+  <w:parent>What evidence supports your answer?</w:parent>
+  <w:rubric>Report points separately. Use two mastery marks per task. {answer}</w:rubric>
+  <s:reading lesson="Inside matter" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=155">
+    <s:assessment id="10" page="155" key="162" points="1" />
+    <s:assessment id="11" page="156" key="162" points="2" />
+    <s:assessment id="12" page="156" key="162" points="5" />
+  </s:reading>
+  <w:gate competency="matter" level="particles" after="changes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="1 pt. b) An element is matter that is made up of the same kind of atoms.">Which claim describes an element? Write one letter.</w:item>
+      <w:item id="2" answer="2 pt. An atom is one unit of an element. A molecule has two or more atoms bonded together.">Write two to three sentences describing the difference between an atom and a molecule.</w:item>
+      <w:item id="3" answer="5 pt. Show a single atom and a separate bonded group of at least two atoms. Accept other clear symbols for bonds.">Draw simple models of an atom and a molecule to support your descriptions above.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

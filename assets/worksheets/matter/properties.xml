@@ -1,0 +1,21 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="properties">
+  <w:title>What can we tell about matter?</w:title>
+  <w:example>An ice cube measures 2 inches on each edge. Later, the remaining cube measures 1 inch on each edge. Consider only the solid cube.
+For the rock question, reflectivity means how well a surface reflects light.</w:example>
+  <w:direction>Write or draw your answers. Show your reasoning. (12 points)</w:direction>
+  <w:parent>What evidence supports your answer?</w:parent>
+  <w:rubric>Report points separately. Use two mastery marks per task. {answer}</w:rubric>
+  <s:reading lesson="What can we tell about matter?" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2019/09/CKSci_G5U1_Matter_TG.pdf#page=150">
+    <s:assessment id="1" page="150" key="161" points="2" />
+    <s:assessment id="2" page="151" key="161" points="5" />
+    <s:assessment id="3" page="151" key="161" points="5" />
+  </s:reading>
+  <w:gate competency="matter" level="properties" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 pt. Volume. The smaller cube takes up less space. Weight requires more information.">Which change can you see from the dimensions alone — volume, weight, odor or hardness? Explain.</w:item>
+      <w:item id="2" answer="5 pt. Credit each of hardness, reflectivity, electrical conductivity, density, color. Exclude shape and size. Accept descriptive equivalents.">Which properties help identify the material in a rock? Choose from hardness, reflectivity, shape, electrical conductivity, size, density, color.</w:item>
+      <w:item id="3" answer="5 pt. Show and label the cube before and after stirring. It dissolves and is still present even when invisible.">Draw, label, and describe what happens when a sugar cube is added to warm water.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

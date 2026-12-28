@@ -1,0 +1,128 @@
+{
+  "1": {
+    "promptPage": 150,
+    "choices": {
+      "a": "solubility",
+      "b": "density",
+      "c": "state of matter",
+      "d": "weight",
+      "e": "reflectivity",
+      "f": "odor",
+      "g": "volume",
+      "h": "hardness",
+      "i": "conductivity",
+      "j": "magnetism"
+    },
+    "prompt": "Which of the following can you observe to have changed by just looking at this picture? Circle all the correct answers.",
+    "answerPage": 161,
+    "points": 2,
+    "answer": "g"
+  },
+  "2": {
+    "promptPage": 151,
+    "choices": {
+      "a": "hardness",
+      "b": "reflectivity",
+      "c": "shape",
+      "d": "electrical conductivity",
+      "e": "thermal (heat) conductivity",
+      "f": "size",
+      "g": "density",
+      "h": "color"
+    },
+    "prompt": "Which of the following can be used to identify the type of matter that an unknown rock sample is made of? Circle all the correct answers.",
+    "answerPage": 161,
+    "points": 5,
+    "answer": "a, b, d, g, h"
+  },
+  "3": {
+    "promptPage": 151,
+    "prompt": "Draw, label, and describe what happens when a sugar cube is added to warm water.",
+    "answerPage": 161,
+    "points": 5,
+    "answer": "Drawings should depict the apparent disappearance of the solid matter composing the sugar."
+  },
+  "4": {
+    "promptPage": 152,
+    "prompt": "Explain how this picture is a model that represents the following idea: Matter is made up of particles too small to be seen.",
+    "answerPage": 161,
+    "points": 4,
+    "answer": "Student response should indicate that water evaporates into the air. It seems to disappear, but the matter’s small particles are still present in the air and carried to a new place on the wind. Water vapor condenses into liquid water again."
+  },
+  "5": {
+    "promptPage": 153,
+    "prompt": "The recipe on a gelatin dessert tells you to mix the 3 ounces of flavored gelatin powder in the packet with 2 cups of water and 1 cup of sugar. The water you add weighs 20 ounces, and the sugar that you add weighs 7 ounces. You stir the mixture until the sugar and the colored gelatin powder dissolv e. a) How much does the solution weigh? Then, you place the liquid gelatin solution in the refrigerator. When the mixture cools, it turns into a jiggly dessert that keeps the shape of the bowl when you turn the bowl upside down and dump the gelatin onto a platter. b) How much does the dessert weigh? c) Does the weight of the dessert change? Why or why not? It is a warm day, though. And before you can eat any of the gelatin, it begins to melt into a puddle on the platter. It looks like about half of the gelatin has melted. You weigh the part that is still a jiggly lump and find that it weighs 16 ounces. d) What is the weight of the liquid left on the platter? e) How do you know? If you left the dessert to melt the rest of the way on the platter and then waited a few days for the water to evaporate, you would be left with a platter of flavored, sugary, gelatin crust. f) How much would you expect the remaining material to weigh? Why?",
+    "answerPage": 161,
+    "points": 10,
+    "answer": "a) 30 ounces b) 30 ounces c) No, it contains the same amount of matter, even though it is no longer a liquid. d) 14 ounces e) I know because the liquid that is left is the original 30 ounces minus the remaining solid part that weighs 16 ounces. 30 ounces minus 16 ounces equals 14 ounces. f) 10 ounces; the amount of water used was 20 ounces. If all of that has evaporated, the remaining sugar and gelatin powder is what is left. That matter equaled 10 ounces."
+  },
+  "6": {
+    "promptPage": 154,
+    "prompt": "Draw and label circle graphs to show the weight of matter from the gelatin example at these three points: a) when all the matter is mixed and dissolved in the bowl b) when part of the dessert is melted and part is still solid c) when the water is evaporated and the remaining crust is collected from the platter",
+    "answerPage": 161,
+    "points": 5,
+    "answer": "Student drawings do not need to be precise but should reflect the following proportions: a) The whole circle represents the combined amount of matter. b) Slightly more than half of the circle (16/30) represents the solid gelatin; slightly less than half of the circle (14/30) represents the liquid portion. c) Two-thirds of the circle represents the evaporated water; one-third of the circle represents the residual sugar and dried gelatin."
+  },
+  "7": {
+    "promptPage": 155,
+    "choices": {
+      "a": "grass being cut",
+      "b": "baking soda plus vinegar releasing a gas",
+      "c": "bread baking in the oven",
+      "d": "paper being torn",
+      "e": "plastic melting"
+    },
+    "prompt": "Which of the following are examples of physical changes? Circle all the correct answers.",
+    "answerPage": 162,
+    "points": 3,
+    "answer": "a, d, e"
+  },
+  "8": {
+    "promptPage": 155,
+    "choices": {
+      "a": "a tree being cut down",
+      "b": "a tree burning down",
+      "c": "metal rusting",
+      "d": "paper being wadded up",
+      "e": "milk becoming sour"
+    },
+    "prompt": "Chemical change occurs when a substance changes into one or more new substances with different properties. This can happen when certain substances are combined or when energy is applied to a substance. Which are examples of chemical change? Circle all the correct answers.",
+    "answerPage": 162,
+    "points": 3,
+    "answer": "b, c, e"
+  },
+  "9": {
+    "promptPage": 155,
+    "prompt": "Describe an example of matter changing into a different type of matter with different properties.",
+    "answerPage": 162,
+    "points": 5,
+    "answer": "Responses will vary. Students should indicate the change in properties that permit identification of the new type of matter. For example, vinegar and baking soda, a liquid and powdered solid, give off a new type of matter that is a gas."
+  },
+  "10": {
+    "promptPage": 155,
+    "choices": {
+      "a": "An element is matter that is made up of different kinds of atoms.",
+      "b": "An element is matter that is made up of the same kind of atoms.",
+      "c": "An element is matter that is made up of different kinds of molecules.",
+      "d": "An element is matter that does not contain atoms."
+    },
+    "prompt": "Which of the following correctly describes an element?",
+    "answerPage": 162,
+    "points": 1,
+    "answer": "b"
+  },
+  "11": {
+    "promptPage": 156,
+    "prompt": "Write two to three sentences describing the difference between an atom and a molecule.",
+    "answerPage": 162,
+    "points": 2,
+    "answer": "An atom is a small part of a single type of matter. A molecule is a combination of atoms joined together."
+  },
+  "12": {
+    "promptPage": 156,
+    "prompt": "Draw simple models of an atom and a molecule to support your descriptions above.",
+    "answerPage": 162,
+    "points": 5,
+    "answer": "Drawings should show simple particle models representing a single type of atom and a molecule of two or more atoms joined by representation of a bond or bonds."
+  }
+}

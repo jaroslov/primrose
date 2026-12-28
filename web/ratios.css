@@ -90,6 +90,7 @@ section.generated.reading-pair .example{white-space:pre-line;font:2.32cqw/1.35 G
 section.generated.reading-pair ol{top:42%;bottom:4%;grid-template-rows:0.7fr 1.15fr 1.15fr}
 .reading-pair::after{content:attr(data-attribution);position:absolute;bottom:1cqw;left:6%;font:1.65cqw system-ui;color:#475950}
 section.generated.evidence-paragraph ol{grid-template-rows:0.75fr 0.75fr 1.5fr}
+section.generated.short-context ol{top:32%;grid-template-rows:1fr 1fr 1.35fr}
 section.generated.history-review ol{top:23%;grid-template-rows:repeat(3,minmax(0,1fr))}
 section.generated.history-review li.task{font:2cqw/1.27 system-ui;padding-top:1cqw}
 section.generated.history-review .example{font:2.2cqw system-ui}

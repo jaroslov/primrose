@@ -194,9 +194,10 @@ function filterRooms(){
   const shown=branches.filter(b=>!b.closest('.level').hidden);
   const count=shown.reduce((n,b)=>n+b.querySelectorAll('.room').length,0);
   const mathCount=shown.filter(b=>b.closest('#math')).reduce((n,b)=>n+b.querySelectorAll('.room').length,0);
+  const science=root.querySelectorAll('#science .room').length;
   const social=root.querySelectorAll('#social .room').length;
   document.querySelector('#count').textContent=grade.value
-    ? mathCount+' math rooms · '+(count-mathCount-social)+' language arts rooms · '+social+' social studies rooms'
+    ? mathCount+' math rooms · '+(count-mathCount-social-science)+' language arts rooms · '+social+' social studies rooms · '+science+' science rooms'
     : count+(count===1?' room':' rooms');
 }
 grade.onchange=()=>{
