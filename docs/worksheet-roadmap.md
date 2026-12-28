@@ -81,6 +81,33 @@ from the three linked PDFs. The compiler reads those notes offline. It cannot
 detect changes on UNT’s server. Review the page boundaries against the originals
 when changing editions.
 
+### Checking a local UNT packet
+
+Save the three original PDFs in `.runtime/unt/` using UNT’s filenames.
+The source links are [reading](https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/readings-grade-level.pdf),
+[worksheet](https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/worksheet-grade-level.pdf)
+and [key](https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf).
+Use Poppler’s `pdftotext` or Python’s `pypdf`.
+
+```sh
+python3 scripts/unt.py --pdf-dir .runtime/unt --review
+```
+
+For page-separated UTF-8 transcriptions, use `--text-dir .runtime/unt`
+instead. Replace each .pdf extension with .txt and separate pages with
+form feeds. The importer checks all three documents before any XML write.
+It compares page breaks, event numbers, titles, chart structure and dates.
+The local `.runtime/unt/review.json` contains extracted passages, choices
+and key fields grouped by source page with event and room IDs. Keep this
+file out of publication. Review wording and historical claims separately.
+
+The Consultation has no explicit significance letter in the key. Keep its
+written explanation. The convention heading has no separate date and the
+Runaway Scrape has different start months in the reading and key. Preserve
+those distinctions when updating the notes.
+
+### Regenerating the four rooms
+
 Run `python3 scripts/unt.py` to check the generated files and print the page
 and event crosswalk. After editing the notes, run `python3 scripts/unt.py --write`
 and then `./scripts/update.py` to rebuild the local site.

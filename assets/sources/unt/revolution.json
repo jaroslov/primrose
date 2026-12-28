@@ -44,21 +44,21 @@
       "clue": "Delegates backed the constitution of 1824 and chose an army commander."
     },
     {
-      "id": 3, "name": "Siege of the Alamo", "date": "February 23–March 6, 1836",
+      "id": 3, "name": "Siege of the Alamo", "source_name": "Alamo", "date": "February 23–March 6, 1836",
       "reading": "On February 23, 1836, Santa Anna’s army surrounded the Alamo, a former mission in San Antonio. Anglo and Tejano defenders held out until March 6. The assault that day killed the defenders, though some civilians survived. News of the defeat strengthened resistance elsewhere.",
       "facts": "Santa Anna’s forces surrounded the mission and captured it in the final assault.",
       "meaning": "A military defeat became a rallying point for resistance.",
       "clue": "Defenders held a former mission in San Antonio during a siege."
     },
     {
-      "id": 4, "name": "Constitutional Convention", "date": "March 1–17, 1836",
+      "id": 4, "name": "Constitutional Convention", "reading_date": "", "source_name": "Constitutional Convention of 1836", "date": "March 1–17, 1836",
       "reading": "While the siege continued, a constitutional convention met at Washington-on-the-Brazos from March 1 to 17, 1836. Delegates declared independence on March 2. They drafted a constitution and formed an interim government for the new Republic of Texas. Lorenzo de Zavala became vice president.",
       "facts": "Delegates declared independence and created a constitution and interim government.",
       "meaning": "The delegates claimed independent statehood and organized the republic.",
       "clue": "Delegates meeting at Washington-on-the-Brazos declared independence."
     },
     {
-      "id": 5, "name": "Runaway Scrape", "date": "March–April 1836",
+      "id": 5, "name": "Runaway Scrape", "reading_date": "January–April 1836", "date": "March–April 1836",
       "reading": "Some families began packing in January 1836. In March, Sam Houston withdrew east to avoid facing a larger force too soon. Many civilians abandoned their homes. Enslaved people were forced to travel as well. The main flight, called the Runaway Scrape, extended into April.",
       "facts": "Houston withdrew east. Civilians fled and enslaved people were forced on the journey.",
       "meaning": "The retreat bought time for the army while displacing communities.",
