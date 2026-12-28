@@ -117,8 +117,8 @@ async function run(browser){
   assert.equal(await page.locator('#functions a[href*="21754949"]').count(),0);
   await open('equations.html');
   await page.waitForSelector('canvas');
-  const box = await page.locator('canvas').boundingBox();
-  await page.mouse.click(box.x+80,box.y+360);
+  await page.locator('.answer-field').first().click();
+  assert.equal(await page.evaluate(()=>current.strokes.length),1);
   const saved = await page.evaluate(()=>current);
   await page.click('.map-link');
   await page.waitForSelector('[data-course=equations] .current');
