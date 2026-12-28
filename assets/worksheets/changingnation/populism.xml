@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="populism">
+  <w:title>Farmers and political power</w:title>
+  <w:example>Louisiana’s Bourbon Democrats did little to relieve the hardships of farmers and sharecroppers. Farmers’ Alliance members pooled orders in cooperatives to pay less than retail prices.
+
+In 1892 the People’s Party won seats in Congress and hundreds of state and local races. It struggled in the South. By 1896 it backed the Democratic presidential candidate.</w:example>
+  <w:direction>Use the account above. Explain each answer in your own words.</w:direction>
+  <w:parent>Which fact best supports your position?</w:parent>
+  <w:rubric>Accept accurate paraphrases. {answer}</w:rubric>
+  <s:reading lesson="Chapter 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=31" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" pages="31 34 35 36 37" key="98">
+    <s:assessment id="A8" page="72" />
+    <s:assessment id="A10" page="73" />
+    <s:assessment id="B" page="73" />
+  </s:reading>
+  <w:gate competency="changingnation" level="populism" after="industry" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="1 for the idea, 1 for a supporting detail. The party neglected the needs of farmers and sharecroppers.">Why did people in rural areas of Louisiana oppose the Bourbon Democrats?</w:item>
+      <w:item id="2" answer="1 for the idea, 1 for a supporting detail. Buying together lowered prices for members.">How did cooperatives benefit members of the Farmers’ Alliance?</w:item>
+      <w:item id="3" answer="1 for a clear position, 1 for explaining evidence. Either side is valid. Election wins gave farmers a political voice. Limited Southern support and the loss of an independent presidential bid suggest limits.">In a paragraph, support or challenge this claim with evidence. “The People’s Party had a significant impact on American politics.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

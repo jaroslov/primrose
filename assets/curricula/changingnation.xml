@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="changingnation" version="1" kind="equations" level="Grade 8 · U.S. History" subject="Social Studies" title="The Changing Nation" textbook="Bayou Bridges">
+  <s:credit>This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. Primrose condensed the readings, adapted selected questions and evidence paragraphs, and added two-mark grading guidance. Images omitted. CC BY-NC-SA 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You evaluated three claims about a changing nation.</c:completion>
+    <c:teacher>Accept either position when supported by the printed evidence.</c:teacher>
+    <c:parent>Using evidence to weigh a claim</c:parent>
+    <c:goal>Explain how a historical detail supports a conclusion.</c:goal>
+    <c:activity>Ask what evidence might change your mind.</c:activity>
+    <c:hint>A detail can support a claim or show where it falls short.</c:hint>
+  </c:guidance>
+  <c:mastery required="industry populism reform" />
+</c:curriculum>

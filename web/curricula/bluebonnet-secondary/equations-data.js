@@ -147798,6 +147798,14 @@ const practiceBooks = {
           {
             "label": "Key p. 1",
             "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=1"
+          },
+          {
+            "label": "Archived reading p. 1",
+            "url": "https://web.archive.org/web/20251107204911id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf#page=1"
+          },
+          {
+            "label": "Archived worksheet p. 1",
+            "url": "https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf#page=1"
           }
         ],
         "practice": [
@@ -147916,6 +147924,14 @@ const practiceBooks = {
           {
             "label": "Key p. 1",
             "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=1"
+          },
+          {
+            "label": "Archived reading p. 2",
+            "url": "https://web.archive.org/web/20251107204911id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf#page=2"
+          },
+          {
+            "label": "Archived worksheet p. 2",
+            "url": "https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf#page=2"
           }
         ],
         "practice": [
@@ -148040,6 +148056,18 @@ const practiceBooks = {
           {
             "label": "Key p. 2",
             "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=2"
+          },
+          {
+            "label": "Archived reading p. 3",
+            "url": "https://web.archive.org/web/20251107204911id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf#page=3"
+          },
+          {
+            "label": "Archived worksheet p. 2",
+            "url": "https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf#page=2"
+          },
+          {
+            "label": "Archived worksheet p. 3",
+            "url": "https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf#page=3"
           }
         ],
         "practice": [
@@ -148160,6 +148188,14 @@ const practiceBooks = {
           {
             "label": "Key p. 2",
             "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf#page=2"
+          },
+          {
+            "label": "Archived reading p. 4",
+            "url": "https://web.archive.org/web/20251107204911id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf#page=4"
+          },
+          {
+            "label": "Archived worksheet p. 3",
+            "url": "https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf#page=3"
           }
         ],
         "practice": [
@@ -148267,6 +148303,347 @@ const practiceBooks = {
     "id": "texasrevolution",
     "level": "Grade 7 · Texas History",
     "title": "The Texas Revolution"
+  },
+  "changingnation": {
+    "entry": "industry",
+    "guidance": {
+      "completion": "You evaluated three claims about a changing nation.",
+      "teacher": "Accept either position when supported by the printed evidence.",
+      "parent": "Using evidence to weigh a claim",
+      "goal": "Explain how a historical detail supports a conclusion.",
+      "activity": "Ask what evidence might change your mind.",
+      "hint": "A detail can support a claim or show where it falls short."
+    },
+    "required": [
+      "industry",
+      "populism",
+      "reform"
+    ],
+    "version": 1,
+    "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. Primrose condensed the readings, adapted selected questions and evidence paragraphs, and added two-mark grading guidance. Images omitted. CC BY-NC-SA 4.0.",
+    "rooms": {
+      "industry": {
+        "title": "Factories and markets",
+        "example": "Factory wages drew workers to cities. Under laissez-faire policies, governments often left businesses free to expand with few rules.\n\nMachines and assembly lines cut the time and cost of making goods. Railroads cut shipping costs and helped factories reach distant buyers.",
+        "pass": [
+          "populism"
+        ],
+        "parent": "Which fact best supports your position?",
+        "surface": "blank",
+        "direction": "Use the account above. Explain each answer in your own words.",
+        "rubric": "Accept accurate paraphrases. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Chapter 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=10",
+        "practice": [
+          [
+            {
+              "prompt": "How did laissez-faire government contribute to the Second Industrial Revolution?",
+              "answers": [
+                "It left businesses unregulated.",
+                "It increased labor costs.",
+                "It decreased crop production.",
+                "It introduced the system of capitalism."
+              ],
+              "hint": "Use the printed account.",
+              "work": "Officials often set few limits on business activity."
+            }
+          ],
+          [
+            {
+              "prompt": "What is one pull factor that contributed to urbanization?",
+              "answers": [
+                "economic opportunities in factories",
+                "more land for farming",
+                "religious persecution",
+                "political unrest"
+              ],
+              "hint": "Use the printed account.",
+              "work": "Paid factory jobs attracted people to cities."
+            }
+          ]
+        ],
+        "sources": [
+          {
+            "label": "Reader p. 10",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=10"
+          },
+          {
+            "label": "Reader p. 12",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=12"
+          },
+          {
+            "label": "Reader p. 13",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=13"
+          },
+          {
+            "label": "Reader p. 14",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=14"
+          },
+          {
+            "label": "Reader p. 15",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=15"
+          },
+          {
+            "label": "A11 p. 67",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=67"
+          },
+          {
+            "label": "A12 p. 68",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=68"
+          },
+          {
+            "label": "B p. 68",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=68"
+          },
+          {
+            "label": "Key p. 98",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=98"
+          }
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "How did laissez-faire government contribute to the Second Industrial Revolution?",
+              "1 for the idea, 1 for a supporting detail. Officials often set few limits on business activity."
+            ],
+            [
+              "What is one pull factor that contributed to urbanization?",
+              "1 for the idea, 1 for a supporting detail. Paid factory jobs attracted people to cities."
+            ],
+            [
+              "In a paragraph, support or challenge this claim with evidence. “Mechanization was the most important factor in driving the Second Industrial Revolution.”",
+              "1 for a clear position, 1 for explaining evidence. Either side is valid. Faster production lowered costs. A case for railroads could explain how cheaper shipping opened distant markets."
+            ]
+          ]
+        ]
+      },
+      "populism": {
+        "title": "Farmers and political power",
+        "example": "Louisiana’s Bourbon Democrats did little to relieve the hardships of farmers and sharecroppers. Farmers’ Alliance members pooled orders in cooperatives to pay less than retail prices.\n\nIn 1892 the People’s Party won seats in Congress and hundreds of state and local races. It struggled in the South. By 1896 it backed the Democratic presidential candidate.",
+        "pass": [
+          "reform"
+        ],
+        "parent": "Which fact best supports your position?",
+        "surface": "blank",
+        "direction": "Use the account above. Explain each answer in your own words.",
+        "rubric": "Accept accurate paraphrases. {answer}",
+        "prerequisites": [
+          "industry"
+        ],
+        "generated": true,
+        "lesson": "Chapter 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=31",
+        "practice": [
+          [
+            {
+              "prompt": "Why did people in rural areas of Louisiana oppose the Bourbon Democrats?",
+              "answers": [
+                "The Bourbon Democrats did little to help farmers or sharecroppers after the Civil War.",
+                "The Bourbon Democrats introduced Jim Crow laws to the state.",
+                "The Bourbon Democrats were unable to resolve a debt crisis in the state.",
+                "The Bourbon Democrats adopted a new constitution without support from citizens."
+              ],
+              "hint": "Use the printed account.",
+              "work": "The party neglected the needs of farmers and sharecroppers."
+            }
+          ],
+          [
+            {
+              "prompt": "How did cooperatives benefit members of the Farmers’ Alliance?",
+              "answers": [
+                "They offered lower prices than retail suppliers.",
+                "They encouraged states to adopt laissez-faire policies.",
+                "They offered lower interest rates than bank loans.",
+                "They encouraged states to regulate railroads."
+              ],
+              "hint": "Use the printed account.",
+              "work": "Buying together lowered prices for members."
+            }
+          ]
+        ],
+        "sources": [
+          {
+            "label": "Reader p. 31",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=31"
+          },
+          {
+            "label": "Reader p. 34",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=34"
+          },
+          {
+            "label": "Reader p. 35",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=35"
+          },
+          {
+            "label": "Reader p. 36",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=36"
+          },
+          {
+            "label": "Reader p. 37",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=37"
+          },
+          {
+            "label": "A8 p. 72",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=72"
+          },
+          {
+            "label": "A10 p. 73",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=73"
+          },
+          {
+            "label": "B p. 73",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=73"
+          },
+          {
+            "label": "Key p. 98",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=98"
+          }
+        ],
+        "requires": [
+          "industry"
+        ],
+        "sheets": [
+          [
+            [
+              "Why did people in rural areas of Louisiana oppose the Bourbon Democrats?",
+              "1 for the idea, 1 for a supporting detail. The party neglected the needs of farmers and sharecroppers."
+            ],
+            [
+              "How did cooperatives benefit members of the Farmers’ Alliance?",
+              "1 for the idea, 1 for a supporting detail. Buying together lowered prices for members."
+            ],
+            [
+              "In a paragraph, support or challenge this claim with evidence. “The People’s Party had a significant impact on American politics.”",
+              "1 for a clear position, 1 for explaining evidence. Either side is valid. Election wins gave farmers a political voice. Limited Southern support and the loss of an independent presidential bid suggest limits."
+            ]
+          ]
+        ]
+      },
+      "reform": {
+        "title": "Exposing injustice",
+        "example": "Muckrakers brought hidden abuses to public attention. Upton Sinclair described meatpacking conditions, helping spur federal inspection laws. Lewis Hine photographed children working in factories to show the need for reform.\n\nOther reformers changed who held political power. The Seventeenth Amendment let voters elect U.S. senators directly instead of leaving the choice to state legislatures.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which fact best supports your position?",
+        "surface": "blank",
+        "direction": "Use the account above. Explain each answer in your own words.",
+        "rubric": "Accept accurate paraphrases. {answer}",
+        "prerequisites": [
+          "populism"
+        ],
+        "generated": true,
+        "lesson": "Chapter 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=41",
+        "practice": [
+          [
+            {
+              "prompt": "How did the Seventeenth Amendment expand democracy?",
+              "answers": [
+                "It provided for the direct election of U.S. senators.",
+                "It gave voting rights to recent immigrants.",
+                "It required all states to allow initiatives and referendums.",
+                "It enabled state legislatures to choose U.S. representatives."
+              ],
+              "hint": "Use the printed account.",
+              "work": "Voters could choose senators directly."
+            }
+          ],
+          [
+            {
+              "prompt": "How did Lewis Hine contribute to the movement to end child labor?",
+              "answers": [
+                "He took photos that showed working conditions.",
+                "He gave speeches around the United States.",
+                "He overturned an earlier ruling by the Supreme Court.",
+                "He wrote legislation that set a minimum age for workers."
+              ],
+              "hint": "Use the printed account.",
+              "work": "Hine’s photographs showed what working children faced."
+            }
+          ]
+        ],
+        "sources": [
+          {
+            "label": "Reader p. 41",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=41"
+          },
+          {
+            "label": "Reader p. 42",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=42"
+          },
+          {
+            "label": "Reader p. 43",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=43"
+          },
+          {
+            "label": "Reader p. 44",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=44"
+          },
+          {
+            "label": "Reader p. 45",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=45"
+          },
+          {
+            "label": "Reader p. 49",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=49"
+          },
+          {
+            "label": "Reader p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=50"
+          },
+          {
+            "label": "A9 p. 78",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=78"
+          },
+          {
+            "label": "A12 p. 79",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=79"
+          },
+          {
+            "label": "B p. 79",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=79"
+          },
+          {
+            "label": "Key p. 98",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=98"
+          }
+        ],
+        "requires": [
+          "populism"
+        ],
+        "sheets": [
+          [
+            [
+              "How did the Seventeenth Amendment expand democracy?",
+              "1 for the idea, 1 for a supporting detail. Voters could choose senators directly."
+            ],
+            [
+              "How did Lewis Hine contribute to the movement to end child labor?",
+              "1 for the idea, 1 for a supporting detail. Hine’s photographs showed what working children faced."
+            ],
+            [
+              "In a paragraph, support or challenge this claim with evidence. “Compared to other Progressive reform movements, the muckrakers had the greatest impact.”",
+              "1 for a clear position, 1 for explaining evidence. Either side is valid. Sinclair helped change food safety law. Direct elections changed who chose senators. Compare the reach of the reforms."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Bayou Bridges",
+    "subject": "Social Studies",
+    "packet": {
+      "index": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf#page=62",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "Bayou Bridges · Core Knowledge Foundation & Louisiana Dept. of Education · Adapted · CC BY-NC-SA 4.0",
+      "notice": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. Primrose condensed the readings, adapted selected questions and evidence paragraphs, and added two-mark grading guidance. Images omitted. https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "id": "changingnation",
+    "level": "Grade 8 · U.S. History",
+    "title": "The Changing Nation"
   }
 };
 const compiled = typeof document === 'undefined' ? equationBook : practiceBooks[document.currentScript?.dataset.course] || equationBook;

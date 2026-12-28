@@ -117,3 +117,42 @@ entries. Primrose sequences the rooms in reading order for this pilot. Events
 can overlap. Each of three responses earns one mark per account, six in all.
 This scoring convention is Primrose’s. Teacher calibration remains open.
 Part II awaits a reviewed key. The warm-up and exit ticket are outside this pilot.
+
+## Local source archives
+
+Keep the original bytes in the ignored local cache and back up that cache
+separately. Git tracks URLs, SHA-256 checksums, source notes and generated
+assets. A normal rebuild works from the checkout alone. The download
+commands fetch missing files and stop on a checksum mismatch. They preserve
+existing files for review. Extraction needs pdftotext or pypdf.
+
+* `python3 scripts/unt.py --fetch` retrieves the [archived lesson](https://web.archive.org/web/20260114125157/https://education.texashistory.unt.edu/units/7/texas-revolution/whats-the-story/)
+  materials listed in the [capture inventory](../assets/sources/unt/archive.json).
+  Use `--archive` instead to audit .runtime/unt/wayback offline. These seven
+  November 2025 captures use the older /all/ paths. Validate Grade Level
+  against the reviewed event map. Foundations and Advanced have only had
+  page counts and readability checked. The separate /en/ answer key is
+  missing from these captures. Keep the current key references distinct.
+* `python3 scripts/bayou.py --fetch` downloads both Louisiana PDFs into
+  .runtime/bayou and checks the extracted index. Use `--extract` instead
+  to repeat from cache. Add `--write` to regenerate the index and XML.
+  Run `python3 scripts/bayou.py` for the offline report or
+  `python3 scripts/bayou.py --write` to rebuild from the checked-in index.
+  Finish with `./scripts/update.py`.
+
+## Bayou Bridges pilot
+
+[The Changing Nation](../assets/sources/bayou/nation.json) follows the
+three chapters in order. The importer indexes 40 Part A items and three
+Part B claims against the key on PDF page 98. Primrose uses two text-only
+items per chapter as short answers with the original choices available as
+optional drills. It pairs them with the chapter’s evidence paragraph.
+The other 34 items are deferred. The page inventory distinguishes lesson
+support, deferred activities and excluded presentation work from assessments.
+
+Editors condense the reader passages and translate the key into six marks
+per page. Give credit for a correct idea and a supporting detail on each
+short answer. For the paragraph, credit a clear position and an explanation
+of the evidence. Either position can earn both marks. Teacher calibration
+is still open. Keep the [attribution and license](../NOTICE.md#bayou-bridges)
+with adaptations.

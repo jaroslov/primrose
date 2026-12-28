@@ -1,0 +1,52 @@
+{
+  "lesson": "https://web.archive.org/web/20260114125157/https://education.texashistory.unt.edu/units/7/texas-revolution/whats-the-story/",
+  "publisher": "University of North Texas Libraries",
+  "terms": "https://education.texashistory.unt.edu/about/",
+  "missing": [
+    "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/en/answer-key.pdf"
+  ],
+  "documents": [
+    {
+      "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+      "capture": "https://web.archive.org/web/20251107211739id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-grade-level.pdf",
+      "sha256": "ec800da783fc636493fd36fa11a4e7c7b5c5d35b8751ab903ec6d8259fb0c09c",
+      "pages": 4
+    },
+    {
+      "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf",
+      "capture": "https://web.archive.org/web/20251107204911id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-grade-level.pdf",
+      "sha256": "48bbe88b3429bfea89c983f007e76f21643fbe3fd9dccffd8ac8aa77037222a1",
+      "pages": 4
+    },
+    {
+      "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/lesson-plan-and-teacher-guide.pdf",
+      "capture": "https://web.archive.org/web/20251107215646id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/lesson-plan-and-teacher-guide.pdf",
+      "sha256": "435f314faa90be83facc210032bf229661eb15da17715dc0567f7060ba1ec248",
+      "pages": 7
+    },
+    {
+      "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-foundations.pdf",
+      "capture": "https://web.archive.org/web/20251107222959id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-foundations.pdf",
+      "sha256": "294a28e47089c437c1850bfd481f8fcab0e6e769589046c4ce5c0a368adc4be3",
+      "pages": 4
+    },
+    {
+      "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-foundations.pdf",
+      "capture": "https://web.archive.org/web/20251107210501id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-foundations.pdf",
+      "sha256": "78fbd183d0dd4cf436aba578d598359c1c330f39ce57c6b54fec94da43d42485",
+      "pages": 4
+    },
+    {
+      "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-advanced.pdf",
+      "capture": "https://web.archive.org/web/20251107213830id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/readings-advanced.pdf",
+      "sha256": "2e905ddaeb9ffc2fd155a621791d2d59dc7c91c828b940c37743cb2d8b5dddee",
+      "pages": 4
+    },
+    {
+      "url": "https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-advanced.pdf",
+      "capture": "https://web.archive.org/web/20251107210044id_/https://education.texashistory.unt.edu/downloads/documents/7/units/texas-revolution/lessons/whats-the-story/all/worksheet-advanced.pdf",
+      "sha256": "149894e18193d3449cc54725b78b012ae220192c16459b5014144625d8088517",
+      "pages": 4
+    }
+  ]
+}

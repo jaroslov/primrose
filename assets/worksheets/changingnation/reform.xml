@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reform">
+  <w:title>Exposing injustice</w:title>
+  <w:example>Muckrakers brought hidden abuses to public attention. Upton Sinclair described meatpacking conditions, helping spur federal inspection laws. Lewis Hine photographed children working in factories to show the need for reform.
+
+Other reformers changed who held political power. The Seventeenth Amendment let voters elect U.S. senators directly instead of leaving the choice to state legislatures.</w:example>
+  <w:direction>Use the account above. Explain each answer in your own words.</w:direction>
+  <w:parent>Which fact best supports your position?</w:parent>
+  <w:rubric>Accept accurate paraphrases. {answer}</w:rubric>
+  <s:reading lesson="Chapter 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=41" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" pages="41 42 43 44 45 49 50" key="98">
+    <s:assessment id="A9" page="78" />
+    <s:assessment id="A12" page="79" />
+    <s:assessment id="B" page="79" />
+  </s:reading>
+  <w:gate competency="changingnation" level="reform" after="populism" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="1 for the idea, 1 for a supporting detail. Voters could choose senators directly.">How did the Seventeenth Amendment expand democracy?</w:item>
+      <w:item id="2" answer="1 for the idea, 1 for a supporting detail. Hine’s photographs showed what working children faced.">How did Lewis Hine contribute to the movement to end child labor?</w:item>
+      <w:item id="3" answer="1 for a clear position, 1 for explaining evidence. Either side is valid. Sinclair helped change food safety law. Direct elections changed who chose senators. Compare the reach of the reforms.">In a paragraph, support or challenge this claim with evidence. “Compared to other Progressive reform movements, the muckrakers had the greatest impact.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

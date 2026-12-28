@@ -108,6 +108,7 @@ function decorate(section,{room,seed,native,level}) {
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   if(node.writing && level) section.querySelector('small').textContent=courseTitle.toUpperCase()+'  /  '+level.toUpperCase();
   section.classList.toggle('reading-pair', Boolean(compiled.packet));
+  section.classList.toggle('evidence-paragraph', Boolean(compiled.packet?.notice));
   if(compiled.packet) section.dataset.attribution=compiled.packet.attribution;
   section.querySelector('.direction').textContent = node.direction;
   section.classList.toggle('diagram-model', Boolean(node.diagram));
@@ -115,6 +116,7 @@ function decorate(section,{room,seed,native,level}) {
   if (section.closest('main')) {
     const reading=compiled.textbook ? node.lesson : node.lesson+' · PDF p. '+node.page;
     graderReview(courseTitle+' v'+compiled.version+' · '+reading+' · room '+room+' · seed '+seed+'.', node.title+'.');
+    if(compiled.packet?.notice) add($('#review'),'p',compiled.packet.notice);
     $('#original').href = compiled.textbook ? (node.reading?.url || node.url) : node.url+'#page='+node.page;
   }
 }

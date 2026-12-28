@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="industry">
+  <w:title>Factories and markets</w:title>
+  <w:example>Factory wages drew workers to cities. Under laissez-faire policies, governments often left businesses free to expand with few rules.
+
+Machines and assembly lines cut the time and cost of making goods. Railroads cut shipping costs and helped factories reach distant buyers.</w:example>
+  <w:direction>Use the account above. Explain each answer in your own words.</w:direction>
+  <w:parent>Which fact best supports your position?</w:parent>
+  <w:rubric>Accept accurate paraphrases. {answer}</w:rubric>
+  <s:reading lesson="Chapter 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf#page=10" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" pages="10 12 13 14 15" key="98">
+    <s:assessment id="A11" page="67" />
+    <s:assessment id="A12" page="68" />
+    <s:assessment id="B" page="68" />
+  </s:reading>
+  <w:gate competency="changingnation" level="industry" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="1 for the idea, 1 for a supporting detail. Officials often set few limits on business activity.">How did laissez-faire government contribute to the Second Industrial Revolution?</w:item>
+      <w:item id="2" answer="1 for the idea, 1 for a supporting detail. Paid factory jobs attracted people to cities.">What is one pull factor that contributed to urbanization?</w:item>
+      <w:item id="3" answer="1 for a clear position, 1 for explaining evidence. Either side is valid. Faster production lowered costs. A case for railroads could explain how cheaper shipping opened distant markets.">In a paragraph, support or challenge this claim with evidence. “Mechanization was the most important factor in driving the Second Industrial Revolution.”</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

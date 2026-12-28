@@ -7,7 +7,7 @@ import re
 import warnings
 import subprocess
 
-from compiler import sentence, precalculus, writing, unt
+from compiler import sentence, precalculus, writing, unt, bayou
 from graph import compile_graph, read_nodes
 from compiler.embedded import CACHE, filename, source_page
 from string import Template
@@ -39,7 +39,7 @@ ROOM_ALLOWLIST = {
     **dict.fromkeys(writing.BOOKS),
     'calculus': None, 'integration': None, 'grammar': None, 'diagrams': None, 'punctuation': None,
     'strategy': None, 'setup': None, 'execute': None,
-    unt.COURSE: None,
+    unt.COURSE: None, bayou.COURSE: None,
     'addition': {'small', 'ten', 'bridge'},
     'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
     'equations': {'add', 'multiply', 'twostep', 'balance', 'classify'},
@@ -204,6 +204,10 @@ def equations(base, allowed=None, name='equations'):
     if name == unt.COURSE:
         packet, refs = unt.check(base)
         decks = unt.drills(packet['events'])
+        manifest = json.loads((base/'sources/unt/archive.json').read_text())
+        captures = {doc['url'].split('/')[-1]:doc['capture'] for doc in manifest['documents']}
+    elif name == bayou.COURSE:
+        supplemental, metadata = bayou.check(base)
     for key, room in rooms.items():
         node = nodes[key]
         room['direction'] = text(one(node,W+'direction'))
@@ -236,7 +240,13 @@ def equations(base, allowed=None, name='equations'):
                 room['sources'] = [
                     dict(label=f'{role.title()} p. {p}', url=unt.page_url(role,p))
                     for role in ('worksheet','key') for p in sorted({refs[i][role] for i in events})]
+                for role in ('reading','worksheet'):
+                    capture = captures[unt.FILES[role][0]]
+                    for p in sorted({refs[i][role] for i in events}):
+                        room['sources'].append(dict(label=f'Archived {role} p. {p}',url=f'{capture}#page={p}'))
                 room['practice'] = [decks[f'{field}{page-1}'] for field in ('date','clue','meaning')]
+            elif name == bayou.COURSE:
+                room.update(supplemental[key])
             else:
                 require(room['url'].startswith('https://www.gutenberg.org/') or precalculus.source_link(room['url']), f'{key}: invalid reading link')
         else:
@@ -248,7 +258,7 @@ def equations(base, allowed=None, name='equations'):
             require(room['url'].startswith('https://') and room['license'].startswith('https://'),
                     f'{key}: invalid source URL')
         room['requires'] = room.pop('repair')
-        variants = series(one(node,W+'work'), W+'variant','seed',0,1 if name==unt.COURSE else 12)
+        variants = series(one(node,W+'work'), W+'variant','seed',0,1 if name in (unt.COURSE,bayou.COURSE) else 12)
         room['sheets'] = [[practice_item(item)
                            for item in series(variant,W+'item','id',1,3)] for variant in variants]
     required = references_in(one(course,C+'mastery'),'required',rooms)
@@ -261,6 +271,8 @@ def equations(base, allowed=None, name='equations'):
     if name == unt.COURSE:
         book['packet'] = dict(index=packet['index'], license=packet['license'],
                               attribution='Adapted from UNT Libraries · '+packet['series']+' · CC BY-NC 4.0')
+    elif name == bayou.COURSE:
+        book['packet'] = metadata
     if name != 'equations':
         book.update(id=name, level=course.attrib['level'], title=course.attrib['title'])
     return book

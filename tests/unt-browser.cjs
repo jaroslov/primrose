@@ -12,8 +12,9 @@ const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
     await page.goto(origin+'/map.html#teacher/texasrevolution/flight');
     const room=page.locator('#social [data-key="flight"]');
     await room.locator('.info').waitFor();
-    assert.equal(await room.locator('a:text("Worksheet p.")').count(),2);
+    assert.equal(await room.locator('a[href*="/en/worksheet-grade-level.pdf"]').count(),2);
     await room.locator('a:text("Key p. 2")').waitFor();
+    assert.equal(await room.locator('a[href*="web.archive.org"]').count(),3);
     assert.equal(await room.locator('select').count(),0);
     const keys=['beginnings','siege','flight','settlement'];
     for(const [i,key] of keys.entries()){

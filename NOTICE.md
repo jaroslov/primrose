@@ -70,3 +70,19 @@ Primrose pairs and condenses the grade-level accounts, adapts the Part I chart
 and answer guidance, and adds practice and grading criteria. These educational
 adaptations use CC BY-NC 4.0. The original illustrations are omitted. The
 [packet record](assets/sources/unt/revolution.json) identifies each source.
+
+## Bayou Bridges
+
+*The Changing Nation*, Grade 8, Unit 2, adapts the [Teacher Guide](https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf)
+and [Student Reader](https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf).
+The instructional adaptations, including the assessment data and practice
+questions, are distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Primrose abridges readings, adapts prompts, corrects the spelling of Lewis
+Hine, and supplies grading criteria. No third-party images are included.
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) and the additions from the Louisiana Department of
+Education, made available through licensing under a Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License. This does
+not in any way imply that the Core Knowledge Foundation or the Louisiana
+Department of Education endorses this work.

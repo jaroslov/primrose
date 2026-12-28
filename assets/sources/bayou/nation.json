@@ -1,0 +1,42 @@
+{
+  "series": "Bayou Bridges",
+  "title": "The Changing Nation",
+  "edition": "Grade 8, Unit 2 (2024)",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "publisher": "Louisiana Department of Education and Core Knowledge Foundation",
+  "changes": "Primrose condensed the readings, adapted selected questions and evidence paragraphs, and added two-mark grading guidance. Images omitted.",
+  "documents": {
+    "teacher": {
+      "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf",
+      "sha256": "428ed6372f99fedcbae6d07405aa0830e0e149adcff2fd19207eb469dc17c895",
+      "pages": 104,
+      "ranges": [[1,6,"front matter and license"],[7,61,"teacher guidance"],[62,62,"resource index"],[63,79,"chapter assessments"],[80,83,"presentation and planning excluded"],[84,90,"activities deferred"],[91,96,"standards"],[97,100,"answer guidance"],[101,104,"credits and end matter"]]
+    },
+    "reader": {
+      "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf",
+      "sha256": "dca69058d651b3df7233b7537bf3cf07a26e5f334e52d6252315b8d27040ae58",
+      "pages": 62,
+      "ranges": [[1,5,"front matter and license"],[6,27,"chapter 1"],[28,39,"chapter 2"],[40,55,"chapter 3"],[56,57,"glossary"],[58,62,"credits and end matter"]]
+    }
+  },
+  "chapters": [
+    {
+      "id":"industry", "title":"Factories and markets", "reader":[10,12,13,14,15], "items":[11,12],
+      "reading":"Factory wages drew workers to cities. Under laissez-faire policies, governments often left businesses free to expand with few rules.\n\nMachines and assembly lines cut the time and cost of making goods. Railroads cut shipping costs and helped factories reach distant buyers.",
+      "reasons":["Officials often set few limits on business activity.","Paid factory jobs attracted people to cities."],
+      "evidence":"Faster production lowered costs. A case for railroads could explain how cheaper shipping opened distant markets."
+    },
+    {
+      "id":"populism", "title":"Farmers and political power", "reader":[31,34,35,36,37], "items":[8,10],
+      "reading":"Louisiana’s Bourbon Democrats did little to relieve the hardships of farmers and sharecroppers. Farmers’ Alliance members pooled orders in cooperatives to pay less than retail prices.\n\nIn 1892 the People’s Party won seats in Congress and hundreds of state and local races. It struggled in the South. By 1896 it backed the Democratic presidential candidate.",
+      "reasons":["The party neglected the needs of farmers and sharecroppers.","Buying together lowered prices for members."],
+      "evidence":"Election wins gave farmers a political voice. Limited Southern support and the loss of an independent presidential bid suggest limits."
+    },
+    {
+      "id":"reform", "title":"Exposing injustice", "reader":[41,42,43,44,45,49,50], "items":[9,12],
+      "reading":"Muckrakers brought hidden abuses to public attention. Upton Sinclair described meatpacking conditions, helping spur federal inspection laws. Lewis Hine photographed children working in factories to show the need for reform.\n\nOther reformers changed who held political power. The Seventeenth Amendment let voters elect U.S. senators directly instead of leaving the choice to state legislatures.",
+      "reasons":["Voters could choose senators directly.","Hine’s photographs showed what working children faced."],
+      "evidence":"Sinclair helped change food safety law. Direct elections changed who chose senators. Compare the reach of the reforms."
+    }
+  ]
+}

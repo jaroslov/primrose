@@ -17,8 +17,17 @@ if __name__ == '__main__':
     inputs.add_argument('--pdf-dir', type=Path, help='Verify all three original UNT PDFs')
     inputs.add_argument('--text-dir', type=Path, help='Verify UTF-8 text with form-feed page breaks')
     parser.add_argument('--review', action='store_true', help='Save extracted evidence in .runtime/unt')
+    inputs.add_argument('--archive',action='store_true',help='Audit the earlier Wayback edition offline')
+    inputs.add_argument('--fetch',action='store_true',help='Fetch missing Wayback files and audit')
     args = parser.parse_args()
     base = ROOT/'assets'
+    if args.archive or args.fetch:
+        report, missing = unt_source.archived_packet(base, ROOT/'.runtime/unt/wayback', args.fetch)
+        for name, count in report.items():
+            print(name, count, 'pages, checksum verified')
+        print('Archived Grade Level reading and worksheet match the reviewed event map.')
+        for url in missing:
+            print('Missing from archive:',url)
     directory = args.pdf_dir or args.text_dir
     if args.review and not directory:
         parser.error('--review requires --pdf-dir or --text-dir')

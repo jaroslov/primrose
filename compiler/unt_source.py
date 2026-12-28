@@ -1,10 +1,9 @@
 """Extract the Grade Level event chart and its evidence for editorial review."""
 import re
-import shutil
-import subprocess
 import unicodedata
 
 from .unt import FILES
+from .archive import pages
 
 ORDINALS = 'first second third fourth fifth sixth seventh eighth'.split()
 HEADINGS = {
@@ -14,25 +13,6 @@ HEADINGS = {
 }
 FIELDS = re.compile(r'a\.\s*When\s*:\s*(.+?)\s*b\.\s*What happened\s*:\s*(.+?)'
                     r'\s*c\.\s*Significance\s*:\s*(.+)$', re.I)
-
-
-def pages(path):
-    """Poppler uses form feeds to separate pages, including empty ones."""
-    if path.suffix == '.txt':
-        text = path.read_text(encoding='utf-8')
-    elif shutil.which('pdftotext'):
-        text = subprocess.run(['pdftotext', '-', '-'], input=path.read_bytes(),
-                              stdout=subprocess.PIPE, check=True).stdout.decode('utf-8')
-    else:
-        try:
-            from pypdf import PdfReader
-        except ImportError:
-            raise ValueError('Install pypdf or pdftotext to read UNT PDFs') from None
-        return [p.extract_text() for p in PdfReader(str(path)).pages]
-    result = text.split('\f')
-    if not result[-1].strip():
-        result.pop()
-    return result
 
 
 def normalized_date(date):
@@ -110,3 +90,25 @@ def inspect_packet(directory, packet, suffix='.pdf'):
             raise ValueError(f'UNT: missing {path}')
         report[role] = extract(role, pages(path), packet)
     return report
+
+
+def archived_packet(base, directory, fetch=False):
+    """Audit the earlier /all/ edition separately from the current /en/ key."""
+    import json
+    from .archive import cached_pdf
+    from .unt import inventory
+    packet, _ = inventory(base)
+    manifest = json.loads((base/'sources/unt/archive.json').read_text())
+    report = {}
+    for doc in manifest['documents']:
+        path = cached_pdf(directory, doc, fetch)
+        source = pages(path)
+        if len(source) != doc['pages'] or not all(p.strip() for p in source):
+            raise ValueError(f'UNT: check archived pages for {path.name}')
+        report[path.name] = len(source)
+        for role in ('reading','worksheet'):
+            if path.name == FILES[role][0]:
+                extract(role, source, packet)
+    if not all(FILES[r][0] in report for r in ('reading','worksheet')):
+        raise ValueError('UNT: incomplete archived grade-level packet')
+    return report, manifest['missing']

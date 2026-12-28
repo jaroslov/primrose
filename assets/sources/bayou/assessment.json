@@ -1,0 +1,271 @@
+{
+  "checksums": {
+    "teacher": "428ed6372f99fedcbae6d07405aa0830e0e149adcff2fd19207eb469dc17c895",
+    "reader": "dca69058d651b3df7233b7537bf3cf07a26e5f334e52d6252315b8d27040ae58"
+  },
+  "chapters": [
+    {
+      "items": [
+        {
+          "id": 1,
+          "page": 63,
+          "key": "b"
+        },
+        {
+          "id": 2,
+          "page": 63,
+          "key": "a,b"
+        },
+        {
+          "id": 3,
+          "page": 64,
+          "key": "a,e"
+        },
+        {
+          "id": 4,
+          "page": 65,
+          "key": "d"
+        },
+        {
+          "id": 5,
+          "page": 66,
+          "key": "b"
+        },
+        {
+          "id": 6,
+          "page": 66,
+          "key": "d"
+        },
+        {
+          "id": 7,
+          "page": 67,
+          "key": "d"
+        },
+        {
+          "id": 8,
+          "page": 67,
+          "key": "b"
+        },
+        {
+          "id": 9,
+          "page": 67,
+          "key": "a"
+        },
+        {
+          "id": 10,
+          "page": 67,
+          "key": "c"
+        },
+        {
+          "id": 11,
+          "page": 67,
+          "key": "c",
+          "prompt": "How did laissez-faire government contribute to the Second Industrial Revolution?",
+          "choices": [
+            "It increased labor costs.",
+            "It decreased crop production.",
+            "It left businesses unregulated.",
+            "It introduced the system of capitalism."
+          ]
+        },
+        {
+          "id": 12,
+          "page": 68,
+          "key": "a",
+          "prompt": "What is one pull factor that contributed to urbanization?",
+          "choices": [
+            "economic opportunities in factories",
+            "more land for farming",
+            "religious persecution",
+            "political unrest"
+          ]
+        },
+        {
+          "id": 13,
+          "page": 68,
+          "key": "a"
+        },
+        {
+          "id": 14,
+          "page": 68,
+          "key": "a"
+        }
+      ],
+      "claim": "Mechanization was the most important factor in driving the Second Industrial Revolution.",
+      "page": 68,
+      "key": 98
+    },
+    {
+      "items": [
+        {
+          "id": 1,
+          "page": 69,
+          "key": "a,b"
+        },
+        {
+          "id": 2,
+          "page": 70,
+          "key": "d"
+        },
+        {
+          "id": 3,
+          "page": 70,
+          "key": "a"
+        },
+        {
+          "id": 4,
+          "page": 70,
+          "key": "c"
+        },
+        {
+          "id": 5,
+          "page": 72,
+          "key": "b,c,e"
+        },
+        {
+          "id": 6,
+          "page": 72,
+          "key": "a"
+        },
+        {
+          "id": 7,
+          "page": 72,
+          "key": "c"
+        },
+        {
+          "id": 8,
+          "page": 72,
+          "key": "d",
+          "prompt": "Why did people in rural areas of Louisiana oppose the Bourbon Democrats?",
+          "choices": [
+            "The Bourbon Democrats introduced Jim Crow laws to the state.",
+            "The Bourbon Democrats were unable to resolve a debt crisis in the state.",
+            "The Bourbon Democrats adopted a new constitution without support from citizens.",
+            "The Bourbon Democrats did little to help farmers or sharecroppers after the Civil War."
+          ]
+        },
+        {
+          "id": 9,
+          "page": 72,
+          "key": "c"
+        },
+        {
+          "id": 10,
+          "page": 73,
+          "key": "c",
+          "prompt": "How did cooperatives benefit members of the Farmers’ Alliance?",
+          "choices": [
+            "They encouraged states to adopt laissez-faire policies.",
+            "They offered lower interest rates than bank loans.",
+            "They offered lower prices than retail suppliers.",
+            "They encouraged states to regulate railroads."
+          ]
+        },
+        {
+          "id": 11,
+          "page": 73,
+          "key": "b"
+        }
+      ],
+      "claim": "The People’s Party had a significant impact on American politics.",
+      "page": 73,
+      "key": 98
+    },
+    {
+      "items": [
+        {
+          "id": 1,
+          "page": 74,
+          "key": "c"
+        },
+        {
+          "id": 2,
+          "page": 74,
+          "key": "c"
+        },
+        {
+          "id": 3,
+          "page": 75,
+          "key": "b"
+        },
+        {
+          "id": 4,
+          "page": 76,
+          "key": "c,d"
+        },
+        {
+          "id": 5,
+          "page": 77,
+          "key": "a"
+        },
+        {
+          "id": 6,
+          "page": 77,
+          "key": "d"
+        },
+        {
+          "id": 7,
+          "page": 78,
+          "key": "a"
+        },
+        {
+          "id": 8,
+          "page": 78,
+          "key": "c"
+        },
+        {
+          "id": 9,
+          "page": 78,
+          "key": "b",
+          "prompt": "How did the Seventeenth Amendment expand democracy?",
+          "choices": [
+            "It gave voting rights to recent immigrants.",
+            "It provided for the direct election of U.S. senators.",
+            "It required all states to allow initiatives and referendums.",
+            "It enabled state legislatures to choose U.S. representatives."
+          ]
+        },
+        {
+          "id": 10,
+          "page": 78,
+          "key": "a"
+        },
+        {
+          "id": 11,
+          "page": 79,
+          "key": "c,d"
+        },
+        {
+          "id": 12,
+          "page": 79,
+          "key": "b",
+          "prompt": "How did Lewis Hine contribute to the movement to end child labor?",
+          "choices": [
+            "He gave speeches around the United States.",
+            "He took photos that showed working conditions.",
+            "He overturned an earlier ruling by the Supreme Court.",
+            "He wrote legislation that set a minimum age for workers."
+          ]
+        },
+        {
+          "id": 13,
+          "page": 79,
+          "key": "a"
+        },
+        {
+          "id": 14,
+          "page": 79,
+          "key": "d"
+        },
+        {
+          "id": 15,
+          "page": 79,
+          "key": "a"
+        }
+      ],
+      "claim": "Compared to other Progressive reform movements, the muckrakers had the greatest impact.",
+      "page": 79,
+      "key": 98
+    }
+  ]
+}
