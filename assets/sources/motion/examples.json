@@ -1,0 +1,56 @@
+{
+  "2.1.1": {
+    "anchor": "Example_02_01",
+    "solution": "fs-id1167067204853",
+    "digest": "b4682d7e6f6f0a9412aa1ce3bf9d84245f6602d11a2642ad5c4e5d33451d58b6",
+    "section": "https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement"
+  },
+  "2.2.1": {
+    "anchor": "fs-id1167065949831",
+    "solution": "fs-id1167065854834",
+    "digest": "a1f18d5e0d89e21bccc737b79cfe1d7d4ee114d5517c610b0813ad4f11f0e0b3",
+    "section": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity"
+  },
+  "2.2.2": {
+    "anchor": "fs-id1167065784946",
+    "solution": "fs-id1167065879368",
+    "digest": "e3c1e79ccb278e1b2d7c5eda0f3ddc4c2f0bda1d5f00535e8d19572ab4766d68",
+    "section": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity"
+  },
+  "2.2.3": {
+    "anchor": "fs-id1167065938651",
+    "solution": "fs-id1167066089367",
+    "digest": "6b7f4e88901c01f428cd3c09c59041c393a044e6f7bca08bc061396089ede32e",
+    "section": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity"
+  },
+  "2.2.4": {
+    "anchor": "fs-id1167065881408",
+    "solution": "fs-id1167065799679",
+    "digest": "ece9ac8de38ca2993dbae781db00491364b309908666aae15330c60b57eef25d",
+    "section": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity"
+  },
+  "2.3.1": {
+    "anchor": "fs-id1167066847982",
+    "solution": "fs-id1167066854117",
+    "digest": "8cd74f28a44623fae5f9d56da19ea351890224c3366e5d8bb38a76a1397166b6",
+    "section": "https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs"
+  },
+  "2.3.2": {
+    "anchor": "fs-id1167066845021",
+    "solution": "fs-id1167063518872",
+    "digest": "e2e01ea36315d4a087f4f5026038b353e97d502f073c612474aecdb0d5b7ae12",
+    "section": "https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs"
+  },
+  "2.4.1": {
+    "anchor": "fs-id1167065772688",
+    "solution": "fs-id1167065849758",
+    "digest": "06473a8172173c5e912cf756f11a5f69a042d03e0a7cf73b64cdd0d88ea3ebc1",
+    "section": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs"
+  },
+  "2.4.2": {
+    "anchor": "fs-id1167065822408",
+    "solution": "fs-id1167066029853",
+    "digest": "4275de311908522431cd6f62e2e0229d6583f258557b76fae315232aac109b11",
+    "section": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs"
+  }
+}

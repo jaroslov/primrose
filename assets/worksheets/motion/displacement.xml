@@ -1,0 +1,73 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="displacement">
+  <w:title>Distance and displacement</w:title>
+  <w:example>A cyclist rides along a straight east–west road. Take east as positive. Use the same trip for all three questions.</w:example>
+  <w:direction>Show your work. Include units and direction where needed.</w:direction>
+  <w:parent>What does the sign of your answer mean?</w:parent>
+  <w:rubric>Credit method and result separately. Accept reasonable rounding. {answer}</w:rubric>
+  <s:reading lesson="Physics 2.1" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement">
+    <s:reference id="2.1.1" url="https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement#Example_02_01" solution="https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement#fs-id1167067204853" tasks="123" seeds="all" />
+  </s:reading>
+  <w:gate competency="motion" level="displacement" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="−3 + 2 = -1 km, or 1 km west.">The cyclist travels 3 km west, then 2 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 5 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="1 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="−4 + 7 = 3 km, or 3 km east.">The cyclist travels 4 km west, then 7 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 11 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="3 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="−5 + 2 = -3 km, or 3 km west.">The cyclist travels 5 km west, then 2 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 7 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="3 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="−6 + 9 = 3 km, or 3 km east.">The cyclist travels 6 km west, then 9 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 15 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="3 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="−7 + 2 = -5 km, or 5 km west.">The cyclist travels 7 km west, then 2 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 9 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="5 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="−8 + 11 = 3 km, or 3 km east.">The cyclist travels 8 km west, then 11 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 19 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="3 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="−9 + 2 = -7 km, or 7 km west.">The cyclist travels 9 km west, then 2 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 11 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="7 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="−10 + 13 = 3 km, or 3 km east.">The cyclist travels 10 km west, then 13 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 23 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="3 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="−11 + 2 = -9 km, or 9 km west.">The cyclist travels 11 km west, then 2 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 13 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="9 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="−12 + 15 = 3 km, or 3 km east.">The cyclist travels 12 km west, then 15 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 27 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="3 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="−13 + 2 = -11 km, or 11 km west.">The cyclist travels 13 km west, then 2 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 15 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="11 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="−14 + 17 = 3 km, or 3 km east.">The cyclist travels 14 km west, then 17 km east. What is the signed displacement?</w:item>
+      <w:item id="2" answer="Add both lengths for 31 km.">How far did the cyclist ride in all?</w:item>
+      <w:item id="3" answer="3 km. Reversing direction cancels part of the outward journey.">Give the magnitude of the displacement. Why does it differ from distance?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

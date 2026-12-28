@@ -127,6 +127,11 @@ function describe(el,id,key){
     const names=node.prerequisites.map(k=>course.nodes[k].title);
     add(info,'p','Prerequisites · '+(names.join(', ') || 'Entry room'));
     add(info,'small',node.image?'Source questions and criteria':'Questions and key');
+    if(node.figures?.[seed]){
+      const plot=add(info,'div','','source-plot');
+      cartesian(plot,node.figures[seed]);
+    }
+    if(books[id].packet?.variants) add(info,'p',books[id].packet.attribution);
     for(const [task,answer] of node.sheets[seed]) add(info,'div',task+' → '+answer);
     const refs=add(info,'div','','actions');
     for(const ref of node.sources || []) link(refs,ref.label+' ↗',ref.url);

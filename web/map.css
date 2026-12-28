@@ -110,3 +110,5 @@ footer summary:after{display:none}
  summary,.room{break-inside:avoid}
  .subject>summary,.level>summary,.module>summary{break-after:avoid}
 }
+
+.source-plot{max-width:260px}

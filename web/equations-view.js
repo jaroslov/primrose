@@ -107,6 +107,9 @@ function decorate(section,{room,seed,native,level}) {
   }
   section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   if(node.writing && level) section.querySelector('small').textContent=courseTitle.toUpperCase()+'  /  '+level.toUpperCase();
+  const figure=node.figures?.[seed];
+  section.classList.toggle('plotted-example',Boolean(figure));
+  if(figure) cartesian(section.querySelector('.example'),figure);
   section.classList.toggle('reading-pair', Boolean(compiled.packet));
   section.classList.toggle('evidence-paragraph', Boolean(compiled.packet?.notice && !compiled.packet.assessment));
   section.classList.toggle('short-context', Boolean(compiled.packet?.shortContext));

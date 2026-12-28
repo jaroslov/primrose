@@ -7,7 +7,7 @@ import re
 import warnings
 import subprocess
 
-from compiler import sentence, precalculus, writing, unt, bayou, history, earnest, matter
+from compiler import sentence, precalculus, writing, unt, bayou, history, earnest, matter, motion
 from graph import compile_graph, read_nodes
 from compiler.embedded import CACHE, filename, source_page
 from string import Template
@@ -40,7 +40,7 @@ ROOM_ALLOWLIST = {
     'calculus': None, 'integration': None, 'grammar': None, 'diagrams': None, 'punctuation': None,
     'strategy': None, 'setup': None, 'execute': None,
     **dict.fromkeys(history.COURSES),
-    unt.COURSE: None, bayou.COURSE: None, earnest.COURSE: None, matter.COURSE: None,
+    unt.COURSE: None, bayou.COURSE: None, earnest.COURSE: None, matter.COURSE: None, motion.COURSE: None,
     'addition': {'small', 'ten', 'bridge'},
     'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
     'equations': {'add', 'multiply', 'twostep', 'balance', 'classify'},
@@ -206,7 +206,9 @@ def equations(base, allowed=None, name='equations'):
     course, nodes, rooms, routes = read_course(base,name,allowed)
     require(course.get('entry') == next(iter(rooms)), 'Equation entry must be first')
     metadata = None
-    if name == matter.COURSE:
+    if name == motion.COURSE:
+        supplemental, metadata = motion.check(base)
+    elif name == matter.COURSE:
         supplemental, metadata = matter.check(base)
     elif name == earnest.COURSE:
         supplemental, metadata = earnest.check(base)
@@ -269,7 +271,8 @@ def equations(base, allowed=None, name='equations'):
             require(room['url'].startswith('https://') and room['license'].startswith('https://'),
                     f'{key}: invalid source URL')
         room['requires'] = room.pop('repair')
-        variants = series(one(node,W+'work'), W+'variant','seed',0,1 if name == unt.COURSE or metadata is not None else 12)
+        count = metadata.get('variants',1) if metadata else (1 if name == unt.COURSE else 12)
+        variants = series(one(node,W+'work'), W+'variant','seed',0,count)
         room['sheets'] = [[practice_item(item)
                            for item in series(variant,W+'item','id',1,3)] for variant in variants]
     required = references_in(one(course,C+'mastery'),'required',rooms)

@@ -1,0 +1,73 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="position">
+  <w:title>Position over time</w:title>
+  <w:example>The line tracks a car on a straight test track. Time t is in seconds. Position x is in meters, with east positive.</w:example>
+  <w:direction>Show your work. Include units and direction where needed.</w:direction>
+  <w:parent>What does the sign of your answer mean?</w:parent>
+  <w:rubric>Credit method and result separately. Accept reasonable rounding. {answer}</w:rubric>
+  <s:reading lesson="Physics 2.3" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs">
+    <s:reference id="2.3.1" url="https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs#fs-id1167066847982" solution="https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs#fs-id1167066854117" tasks="123" seeds="all" />
+  </s:reading>
+  <w:gate competency="motion" level="position" after="rates" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="2 m and 6 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="6 − 2 = 4 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="4 m ÷ 4 s = 1 m/s, heading east.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="8 m and 4 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="4 − 8 = -4 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="-4 m ÷ 6 s = -0.667 m/s, heading west.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="2 m and 6 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="6 − 2 = 4 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="4 m ÷ 8 s = 0.5 m/s, heading east.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="12 m and 4 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="4 − 12 = -8 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="-8 m ÷ 4 s = -2 m/s, heading west.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="2 m and 10 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="10 − 2 = 8 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="8 m ÷ 6 s = 1.33 m/s, heading east.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="12 m and 4 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="4 − 12 = -8 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="-8 m ÷ 8 s = -1 m/s, heading west.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="2 m and 14 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="14 − 2 = 12 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="12 m ÷ 4 s = 3 m/s, heading east.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="16 m and 4 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="4 − 16 = -12 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="-12 m ÷ 6 s = -2 m/s, heading west.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="2 m and 14 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="14 − 2 = 12 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="12 m ÷ 8 s = 1.5 m/s, heading east.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="10 m and 4 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="4 − 10 = -6 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="-6 m ÷ 4 s = -1.5 m/s, heading west.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="2 m and 8 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="8 − 2 = 6 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="6 m ÷ 6 s = 1 m/s, heading east.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="10 m and 4 m, respectively.">Read the initial and final positions from the graph.</w:item>
+      <w:item id="2" answer="4 − 10 = -6 m.">What is the displacement over the trip?</w:item>
+      <w:item id="3" answer="-6 m ÷ 8 s = -0.75 m/s, heading west.">Use the slope to calculate average velocity. Which way is the car moving?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

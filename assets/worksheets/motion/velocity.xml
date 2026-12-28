@@ -1,0 +1,73 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="velocity">
+  <w:title>Velocity over time</w:title>
+  <w:example>The line tracks a car moving east. Time t is in seconds. Velocity v is in meters per second.</w:example>
+  <w:direction>Show your work. Include units and direction where needed.</w:direction>
+  <w:parent>What does the sign of your answer mean?</w:parent>
+  <w:rubric>Credit method and result separately. Accept reasonable rounding. {answer}</w:rubric>
+  <s:reading lesson="Physics 2.4" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs">
+    <s:reference id="2.4.1" url="https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs#fs-id1167065772688" solution="https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs#fs-id1167065849758" tasks="123" seeds="all" />
+  </s:reading>
+  <w:gate competency="motion" level="velocity" after="position" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="4 m/s and 6 m/s east.">Read the velocity at 2 s and at 4 s.</w:item>
+      <w:item id="2" answer="(6 − 2) ÷ 4 = 1 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="8 + 8 = 16 m east. Divide by 4 s for 4 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="6 m/s and 8 m/s east.">Read the velocity at 3 s and at 6 s.</w:item>
+      <w:item id="2" answer="(8 − 4) ÷ 6 = 0.667 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="24 + 12 = 36 m east. Divide by 6 s for 6 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="4 m/s and 6 m/s east.">Read the velocity at 4 s and at 8 s.</w:item>
+      <w:item id="2" answer="(6 − 2) ÷ 8 = 0.5 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="16 + 16 = 32 m east. Divide by 8 s for 4 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="8 m/s and 12 m/s east.">Read the velocity at 2 s and at 4 s.</w:item>
+      <w:item id="2" answer="(12 − 4) ÷ 4 = 2 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="16 + 16 = 32 m east. Divide by 4 s for 8 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="6 m/s and 10 m/s east.">Read the velocity at 3 s and at 6 s.</w:item>
+      <w:item id="2" answer="(10 − 2) ÷ 6 = 1.33 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="12 + 24 = 36 m east. Divide by 6 s for 6 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="8 m/s and 12 m/s east.">Read the velocity at 4 s and at 8 s.</w:item>
+      <w:item id="2" answer="(12 − 4) ÷ 8 = 1 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="32 + 32 = 64 m east. Divide by 8 s for 8 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="8 m/s and 14 m/s east.">Read the velocity at 2 s and at 4 s.</w:item>
+      <w:item id="2" answer="(14 − 2) ÷ 4 = 3 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="8 + 24 = 32 m east. Divide by 4 s for 8 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="10 m/s and 16 m/s east.">Read the velocity at 3 s and at 6 s.</w:item>
+      <w:item id="2" answer="(16 − 4) ÷ 6 = 2 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="24 + 36 = 60 m east. Divide by 6 s for 10 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="8 m/s and 14 m/s east.">Read the velocity at 4 s and at 8 s.</w:item>
+      <w:item id="2" answer="(14 − 2) ÷ 8 = 1.5 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="16 + 48 = 64 m east. Divide by 8 s for 8 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="7 m/s and 10 m/s east.">Read the velocity at 2 s and at 4 s.</w:item>
+      <w:item id="2" answer="(10 − 4) ÷ 4 = 1.5 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="16 + 12 = 28 m east. Divide by 4 s for 7 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="5 m/s and 8 m/s east.">Read the velocity at 3 s and at 6 s.</w:item>
+      <w:item id="2" answer="(8 − 2) ÷ 6 = 1 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="12 + 18 = 30 m east. Divide by 6 s for 5 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="7 m/s and 10 m/s east.">Read the velocity at 4 s and at 8 s.</w:item>
+      <w:item id="2" answer="(10 − 4) ÷ 8 = 0.75 m/s² east.">Find the acceleration using the slope.</w:item>
+      <w:item id="3" answer="32 + 24 = 56 m east. Divide by 8 s for 7 m/s east.">Find the displacement from the area under the line. Then calculate the average velocity.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

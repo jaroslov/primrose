@@ -208,3 +208,37 @@ index and XML after review. Use `--write` alone to regenerate from the
 index. Run without flags for the page ledger and item crosswalk.
 Publish with `./scripts/update.py`. Test with `node tests/matter-browser.cjs`
 using Playwright and pdftotext. Keep the [notice](../NOTICE.md#grade-5-science).
+
+## High school physics starter
+
+[Motion in one dimension](../assets/sources/motion/examples.json) inventories
+nine public worked examples in [Physics chapter 2](https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement)
+sections 2.1–2.4. The sequence follows the sections. It covers seven examples
+and defers both curved graphs. The chapter review, test prep, labs and
+instructor-only solutions are outside this inventory. See the
+[license and attribution](../NOTICE.md#high-school-physics). The preface
+invites requests about AI uses. No publisher text corpus, training or AI
+service is part of this import.
+
+Run `python3 scripts/motion.py --fetch` to cache missing web sections.
+Use `--extract` to compare cached example text digests, identifiers and
+solution links offline. Choose a new `--cache` directory to check a newer
+edition. Review changes before combining either option with `--write`.
+Use `--write` alone to rebuild the XML from the checked-in index.
+Run without flags for the source crosswalk. Publish with `./scripts/update.py`.
+The browser check is `node tests/motion-browser.cjs` with Playwright and
+pdftotext.
+
+The parser indexes worked examples and their solutions. Reviewed problem
+templates supply the adaptations. Each room has twelve variants, three
+two-mark tasks and one ungraded concept drill. In section 2.2, question 3
+alternates between solving for displacement on even seeds and elapsed time
+on odd seeds. Worksheet references record those choices. The numbering in
+the crosswalk counts worked examples within each section.
+
+In the first example of [section 2.4](https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs),
+the area calculation implies a velocity rise of 140 m/s in 30 s, while
+the reported acceleration is 5 m/s². Preserve the method only. Primrose
+calculates slope, area and mean velocity from the plotted endpoints.
+The teacher map displays the selected graph. Verify rounding and equivalent
+units with a teacher before using these scoring notes for calibration.

@@ -1,0 +1,76 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rates">
+  <w:title>Speed and velocity</w:title>
+  <w:example>Use distance for average speed and signed displacement for average velocity. Treat each journey separately.</w:example>
+  <w:direction>Show your work. Include units and direction where needed.</w:direction>
+  <w:parent>What does the sign of your answer mean?</w:parent>
+  <w:rubric>Credit method and result separately. Accept reasonable rounding. {answer}</w:rubric>
+  <s:reading lesson="Physics 2.2" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://openstax.org/books/physics/pages/2-2-speed-and-velocity">
+    <s:reference id="2.2.1" url="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065949831" solution="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065854834" tasks="1" seeds="all" />
+    <s:reference id="2.2.2" url="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065784946" solution="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065879368" tasks="2" seeds="all" />
+    <s:reference id="2.2.3" url="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065938651" solution="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167066089367" tasks="3" seeds="even" />
+    <s:reference id="2.2.4" url="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065881408" solution="https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065799679" tasks="3" seeds="odd" />
+  </s:reading>
+  <w:gate competency="motion" level="rates" after="displacement" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="6 ÷ 3 = 2 m/s.">A marble rolls 6 m in 3 s. Find its average speed.</w:item>
+      <w:item id="2" answer="60 ÷ 20 = 3 m/s north.">A runner finishes 60 m north of the start after 20 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="2 × 20 = 40 m east.">A jogger averages 2 m/s east for 20 s. Find the displacement.</w:item>
+    </w:variant>
+    <w:variant seed="1">
+      <w:item id="1" answer="12 ÷ 4 = 3 m/s.">A marble rolls 12 m in 4 s. Find its average speed.</w:item>
+      <w:item id="2" answer="84 ÷ 21 = 4 m/s north.">A runner finishes 84 m north of the start after 21 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="42 ÷ 2 = 21 s.">A walker goes 42 m west at 2 m/s west. How long does this take?</w:item>
+    </w:variant>
+    <w:variant seed="2">
+      <w:item id="1" answer="20 ÷ 5 = 4 m/s.">A marble rolls 20 m in 5 s. Find its average speed.</w:item>
+      <w:item id="2" answer="110 ÷ 22 = 5 m/s north.">A runner finishes 110 m north of the start after 22 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="2 × 22 = 44 m east.">A jogger averages 2 m/s east for 22 s. Find the displacement.</w:item>
+    </w:variant>
+    <w:variant seed="3">
+      <w:item id="1" answer="30 ÷ 6 = 5 m/s.">A marble rolls 30 m in 6 s. Find its average speed.</w:item>
+      <w:item id="2" answer="138 ÷ 23 = 6 m/s north.">A runner finishes 138 m north of the start after 23 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="46 ÷ 2 = 23 s.">A walker goes 46 m west at 2 m/s west. How long does this take?</w:item>
+    </w:variant>
+    <w:variant seed="4">
+      <w:item id="1" answer="14 ÷ 7 = 2 m/s.">A marble rolls 14 m in 7 s. Find its average speed.</w:item>
+      <w:item id="2" answer="168 ÷ 24 = 7 m/s north.">A runner finishes 168 m north of the start after 24 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="2 × 24 = 48 m east.">A jogger averages 2 m/s east for 24 s. Find the displacement.</w:item>
+    </w:variant>
+    <w:variant seed="5">
+      <w:item id="1" answer="24 ÷ 8 = 3 m/s.">A marble rolls 24 m in 8 s. Find its average speed.</w:item>
+      <w:item id="2" answer="75 ÷ 25 = 3 m/s north.">A runner finishes 75 m north of the start after 25 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="50 ÷ 2 = 25 s.">A walker goes 50 m west at 2 m/s west. How long does this take?</w:item>
+    </w:variant>
+    <w:variant seed="6">
+      <w:item id="1" answer="36 ÷ 9 = 4 m/s.">A marble rolls 36 m in 9 s. Find its average speed.</w:item>
+      <w:item id="2" answer="104 ÷ 26 = 4 m/s north.">A runner finishes 104 m north of the start after 26 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="2 × 26 = 52 m east.">A jogger averages 2 m/s east for 26 s. Find the displacement.</w:item>
+    </w:variant>
+    <w:variant seed="7">
+      <w:item id="1" answer="50 ÷ 10 = 5 m/s.">A marble rolls 50 m in 10 s. Find its average speed.</w:item>
+      <w:item id="2" answer="135 ÷ 27 = 5 m/s north.">A runner finishes 135 m north of the start after 27 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="54 ÷ 2 = 27 s.">A walker goes 54 m west at 2 m/s west. How long does this take?</w:item>
+    </w:variant>
+    <w:variant seed="8">
+      <w:item id="1" answer="22 ÷ 11 = 2 m/s.">A marble rolls 22 m in 11 s. Find its average speed.</w:item>
+      <w:item id="2" answer="168 ÷ 28 = 6 m/s north.">A runner finishes 168 m north of the start after 28 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="2 × 28 = 56 m east.">A jogger averages 2 m/s east for 28 s. Find the displacement.</w:item>
+    </w:variant>
+    <w:variant seed="9">
+      <w:item id="1" answer="36 ÷ 12 = 3 m/s.">A marble rolls 36 m in 12 s. Find its average speed.</w:item>
+      <w:item id="2" answer="203 ÷ 29 = 7 m/s north.">A runner finishes 203 m north of the start after 29 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="58 ÷ 2 = 29 s.">A walker goes 58 m west at 2 m/s west. How long does this take?</w:item>
+    </w:variant>
+    <w:variant seed="10">
+      <w:item id="1" answer="52 ÷ 13 = 4 m/s.">A marble rolls 52 m in 13 s. Find its average speed.</w:item>
+      <w:item id="2" answer="90 ÷ 30 = 3 m/s north.">A runner finishes 90 m north of the start after 30 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="2 × 30 = 60 m east.">A jogger averages 2 m/s east for 30 s. Find the displacement.</w:item>
+    </w:variant>
+    <w:variant seed="11">
+      <w:item id="1" answer="70 ÷ 14 = 5 m/s.">A marble rolls 70 m in 14 s. Find its average speed.</w:item>
+      <w:item id="2" answer="124 ÷ 31 = 4 m/s north.">A runner finishes 124 m north of the start after 31 s. Find the average velocity.</w:item>
+      <w:item id="3" answer="62 ÷ 2 = 31 s.">A walker goes 62 m west at 2 m/s west. How long does this take?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

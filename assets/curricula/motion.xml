@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="motion" version="1" kind="equations" level="High school · Physics" subject="Science" title="Motion in one dimension" textbook="Physics">
+  <s:credit>Physics · Paul Peter Urone and Roger Hinrichs · OpenStax · © Texas Education Agency. Primrose adapted the worked examples with new values, questions, plots and keys. CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/physics/pages/1-introduction</s:credit>
+  <c:guidance>
+    <c:completion>You analyzed motion with distances, rates and graphs.</c:completion>
+    <c:teacher>Accept equivalent units, signs and clear directional descriptions.</c:teacher>
+    <c:parent>Reading motion graphs</c:parent>
+    <c:goal>Connect displacement, time and velocity.</c:goal>
+    <c:activity>Describe a journey that could produce the graph.</c:activity>
+    <c:hint>Check the units on both axes before interpreting a slope.</c:hint>
+  </c:guidance>
+  <c:mastery required="displacement rates position velocity" />
+</c:curriculum>

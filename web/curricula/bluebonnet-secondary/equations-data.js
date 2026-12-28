@@ -159601,6 +159601,1387 @@ const practiceBooks = {
     "id": "matter",
     "level": "Grade 5 · Physical science",
     "title": "Investigating Matter"
+  },
+  "motion": {
+    "entry": "displacement",
+    "guidance": {
+      "completion": "You analyzed motion with distances, rates and graphs.",
+      "teacher": "Accept equivalent units, signs and clear directional descriptions.",
+      "parent": "Reading motion graphs",
+      "goal": "Connect displacement, time and velocity.",
+      "activity": "Describe a journey that could produce the graph.",
+      "hint": "Check the units on both axes before interpreting a slope."
+    },
+    "required": [
+      "displacement",
+      "rates",
+      "position",
+      "velocity"
+    ],
+    "version": 1,
+    "credit": "Physics · Paul Peter Urone and Roger Hinrichs · OpenStax · © Texas Education Agency. Primrose adapted the worked examples with new values, questions, plots and keys. CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/physics/pages/1-introduction",
+    "rooms": {
+      "displacement": {
+        "title": "Distance and displacement",
+        "example": "A cyclist rides along a straight east–west road. Take east as positive. Use the same trip for all three questions.",
+        "pass": [
+          "rates"
+        ],
+        "parent": "What does the sign of your answer mean?",
+        "surface": "blank",
+        "direction": "Show your work. Include units and direction where needed.",
+        "rubric": "Credit method and result separately. Accept reasonable rounding. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Physics 2.1",
+        "url": "https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement",
+        "sources": [
+          {
+            "label": "Example 2.1.1",
+            "url": "https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement#Example_02_01"
+          },
+          {
+            "label": "Solution 2.1.1",
+            "url": "https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement#fs-id1167067204853"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "East is positive. You walk 8 m west, then 3 m east. What is your signed displacement?",
+              "answers": [
+                "−5 m",
+                "5 m",
+                "11 m",
+                "−11 m"
+              ],
+              "hint": "Assign a sign to each leg.",
+              "work": "Add the signed legs. −8 + 3 = −5 m."
+            }
+          ],
+          null,
+          null
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "The cyclist travels 3 km west, then 2 km east. What is the signed displacement?",
+              "−3 + 2 = -1 km, or 1 km west."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 5 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "1 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 4 km west, then 7 km east. What is the signed displacement?",
+              "−4 + 7 = 3 km, or 3 km east."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 11 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "3 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 5 km west, then 2 km east. What is the signed displacement?",
+              "−5 + 2 = -3 km, or 3 km west."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 7 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "3 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 6 km west, then 9 km east. What is the signed displacement?",
+              "−6 + 9 = 3 km, or 3 km east."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 15 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "3 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 7 km west, then 2 km east. What is the signed displacement?",
+              "−7 + 2 = -5 km, or 5 km west."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 9 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "5 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 8 km west, then 11 km east. What is the signed displacement?",
+              "−8 + 11 = 3 km, or 3 km east."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 19 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "3 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 9 km west, then 2 km east. What is the signed displacement?",
+              "−9 + 2 = -7 km, or 7 km west."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 11 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "7 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 10 km west, then 13 km east. What is the signed displacement?",
+              "−10 + 13 = 3 km, or 3 km east."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 23 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "3 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 11 km west, then 2 km east. What is the signed displacement?",
+              "−11 + 2 = -9 km, or 9 km west."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 13 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "9 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 12 km west, then 15 km east. What is the signed displacement?",
+              "−12 + 15 = 3 km, or 3 km east."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 27 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "3 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 13 km west, then 2 km east. What is the signed displacement?",
+              "−13 + 2 = -11 km, or 11 km west."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 15 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "11 km. Reversing direction cancels part of the outward journey."
+            ]
+          ],
+          [
+            [
+              "The cyclist travels 14 km west, then 17 km east. What is the signed displacement?",
+              "−14 + 17 = 3 km, or 3 km east."
+            ],
+            [
+              "How far did the cyclist ride in all?",
+              "Add both lengths for 31 km."
+            ],
+            [
+              "Give the magnitude of the displacement. Why does it differ from distance?",
+              "3 km. Reversing direction cancels part of the outward journey."
+            ]
+          ]
+        ]
+      },
+      "rates": {
+        "title": "Speed and velocity",
+        "example": "Use distance for average speed and signed displacement for average velocity. Treat each journey separately.",
+        "pass": [
+          "position"
+        ],
+        "parent": "What does the sign of your answer mean?",
+        "surface": "blank",
+        "direction": "Show your work. Include units and direction where needed.",
+        "rubric": "Credit method and result separately. Accept reasonable rounding. {answer}",
+        "prerequisites": [
+          "displacement"
+        ],
+        "generated": true,
+        "lesson": "Physics 2.2",
+        "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+        "sources": [
+          {
+            "label": "Example 2.2.1",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065949831"
+          },
+          {
+            "label": "Solution 2.2.1",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065854834"
+          },
+          {
+            "label": "Example 2.2.2",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065784946"
+          },
+          {
+            "label": "Solution 2.2.2",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065879368"
+          },
+          {
+            "label": "Example 2.2.3",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065938651"
+          },
+          {
+            "label": "Solution 2.2.3",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167066089367"
+          },
+          {
+            "label": "Example 2.2.4",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065881408"
+          },
+          {
+            "label": "Solution 2.2.4",
+            "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity#fs-id1167065799679"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "A ball travels 24 m in 6 s. What is its average speed?",
+              "answers": [
+                "4 m/s",
+                "144 m/s",
+                "0.25 m/s",
+                "18 m/s"
+              ],
+              "hint": "Read the units as meters per second.",
+              "work": "Divide distance by elapsed time. 24 ÷ 6 = 4 m/s."
+            }
+          ],
+          null,
+          null
+        ],
+        "requires": [
+          "displacement"
+        ],
+        "sheets": [
+          [
+            [
+              "A marble rolls 6 m in 3 s. Find its average speed.",
+              "6 ÷ 3 = 2 m/s."
+            ],
+            [
+              "A runner finishes 60 m north of the start after 20 s. Find the average velocity.",
+              "60 ÷ 20 = 3 m/s north."
+            ],
+            [
+              "A jogger averages 2 m/s east for 20 s. Find the displacement.",
+              "2 × 20 = 40 m east."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 12 m in 4 s. Find its average speed.",
+              "12 ÷ 4 = 3 m/s."
+            ],
+            [
+              "A runner finishes 84 m north of the start after 21 s. Find the average velocity.",
+              "84 ÷ 21 = 4 m/s north."
+            ],
+            [
+              "A walker goes 42 m west at 2 m/s west. How long does this take?",
+              "42 ÷ 2 = 21 s."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 20 m in 5 s. Find its average speed.",
+              "20 ÷ 5 = 4 m/s."
+            ],
+            [
+              "A runner finishes 110 m north of the start after 22 s. Find the average velocity.",
+              "110 ÷ 22 = 5 m/s north."
+            ],
+            [
+              "A jogger averages 2 m/s east for 22 s. Find the displacement.",
+              "2 × 22 = 44 m east."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 30 m in 6 s. Find its average speed.",
+              "30 ÷ 6 = 5 m/s."
+            ],
+            [
+              "A runner finishes 138 m north of the start after 23 s. Find the average velocity.",
+              "138 ÷ 23 = 6 m/s north."
+            ],
+            [
+              "A walker goes 46 m west at 2 m/s west. How long does this take?",
+              "46 ÷ 2 = 23 s."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 14 m in 7 s. Find its average speed.",
+              "14 ÷ 7 = 2 m/s."
+            ],
+            [
+              "A runner finishes 168 m north of the start after 24 s. Find the average velocity.",
+              "168 ÷ 24 = 7 m/s north."
+            ],
+            [
+              "A jogger averages 2 m/s east for 24 s. Find the displacement.",
+              "2 × 24 = 48 m east."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 24 m in 8 s. Find its average speed.",
+              "24 ÷ 8 = 3 m/s."
+            ],
+            [
+              "A runner finishes 75 m north of the start after 25 s. Find the average velocity.",
+              "75 ÷ 25 = 3 m/s north."
+            ],
+            [
+              "A walker goes 50 m west at 2 m/s west. How long does this take?",
+              "50 ÷ 2 = 25 s."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 36 m in 9 s. Find its average speed.",
+              "36 ÷ 9 = 4 m/s."
+            ],
+            [
+              "A runner finishes 104 m north of the start after 26 s. Find the average velocity.",
+              "104 ÷ 26 = 4 m/s north."
+            ],
+            [
+              "A jogger averages 2 m/s east for 26 s. Find the displacement.",
+              "2 × 26 = 52 m east."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 50 m in 10 s. Find its average speed.",
+              "50 ÷ 10 = 5 m/s."
+            ],
+            [
+              "A runner finishes 135 m north of the start after 27 s. Find the average velocity.",
+              "135 ÷ 27 = 5 m/s north."
+            ],
+            [
+              "A walker goes 54 m west at 2 m/s west. How long does this take?",
+              "54 ÷ 2 = 27 s."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 22 m in 11 s. Find its average speed.",
+              "22 ÷ 11 = 2 m/s."
+            ],
+            [
+              "A runner finishes 168 m north of the start after 28 s. Find the average velocity.",
+              "168 ÷ 28 = 6 m/s north."
+            ],
+            [
+              "A jogger averages 2 m/s east for 28 s. Find the displacement.",
+              "2 × 28 = 56 m east."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 36 m in 12 s. Find its average speed.",
+              "36 ÷ 12 = 3 m/s."
+            ],
+            [
+              "A runner finishes 203 m north of the start after 29 s. Find the average velocity.",
+              "203 ÷ 29 = 7 m/s north."
+            ],
+            [
+              "A walker goes 58 m west at 2 m/s west. How long does this take?",
+              "58 ÷ 2 = 29 s."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 52 m in 13 s. Find its average speed.",
+              "52 ÷ 13 = 4 m/s."
+            ],
+            [
+              "A runner finishes 90 m north of the start after 30 s. Find the average velocity.",
+              "90 ÷ 30 = 3 m/s north."
+            ],
+            [
+              "A jogger averages 2 m/s east for 30 s. Find the displacement.",
+              "2 × 30 = 60 m east."
+            ]
+          ],
+          [
+            [
+              "A marble rolls 70 m in 14 s. Find its average speed.",
+              "70 ÷ 14 = 5 m/s."
+            ],
+            [
+              "A runner finishes 124 m north of the start after 31 s. Find the average velocity.",
+              "124 ÷ 31 = 4 m/s north."
+            ],
+            [
+              "A walker goes 62 m west at 2 m/s west. How long does this take?",
+              "62 ÷ 2 = 31 s."
+            ]
+          ]
+        ]
+      },
+      "position": {
+        "title": "Position over time",
+        "example": "The line tracks a car on a straight test track. Time t is in seconds. Position x is in meters, with east positive.",
+        "pass": [
+          "velocity"
+        ],
+        "parent": "What does the sign of your answer mean?",
+        "surface": "blank",
+        "direction": "Show your work. Include units and direction where needed.",
+        "rubric": "Credit method and result separately. Accept reasonable rounding. {answer}",
+        "prerequisites": [
+          "rates"
+        ],
+        "generated": true,
+        "lesson": "Physics 2.3",
+        "url": "https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs",
+        "sources": [
+          {
+            "label": "Example 2.3.1",
+            "url": "https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs#fs-id1167066847982"
+          },
+          {
+            "label": "Solution 2.3.1",
+            "url": "https://openstax.org/books/physics/pages/2-3-position-vs-time-graphs#fs-id1167066854117"
+          }
+        ],
+        "practice": [
+          null,
+          null,
+          [
+            {
+              "prompt": "A straight position–time line falls from 9 m to 3 m in 2 s. What is the velocity?",
+              "answers": [
+                "−3 m/s",
+                "3 m/s",
+                "−6 m/s",
+                "1.5 m/s"
+              ],
+              "hint": "Find the signed rise before dividing by time.",
+              "work": "The slope is (3 − 9) ÷ 2 = −3 m/s."
+            }
+          ]
+        ],
+        "figures": [
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 4,
+                "y2": 6
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 8,
+                "x2": 6,
+                "y2": 4
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 8,
+                "y2": 6
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 12,
+                "x2": 4,
+                "y2": 4
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 6,
+                "y2": 10
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 12,
+                "x2": 8,
+                "y2": 4
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 4,
+                "y2": 14
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 16,
+                "x2": 6,
+                "y2": 4
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 8,
+                "y2": 14
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 10,
+                "x2": 4,
+                "y2": 4
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 6,
+                "y2": 8
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "x",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 10,
+                "x2": 8,
+                "y2": 4
+              }
+            ]
+          }
+        ],
+        "requires": [
+          "rates"
+        ],
+        "sheets": [
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "2 m and 6 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "6 − 2 = 4 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "4 m ÷ 4 s = 1 m/s, heading east."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "8 m and 4 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "4 − 8 = -4 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "-4 m ÷ 6 s = -0.667 m/s, heading west."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "2 m and 6 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "6 − 2 = 4 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "4 m ÷ 8 s = 0.5 m/s, heading east."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "12 m and 4 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "4 − 12 = -8 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "-8 m ÷ 4 s = -2 m/s, heading west."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "2 m and 10 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "10 − 2 = 8 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "8 m ÷ 6 s = 1.33 m/s, heading east."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "12 m and 4 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "4 − 12 = -8 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "-8 m ÷ 8 s = -1 m/s, heading west."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "2 m and 14 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "14 − 2 = 12 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "12 m ÷ 4 s = 3 m/s, heading east."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "16 m and 4 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "4 − 16 = -12 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "-12 m ÷ 6 s = -2 m/s, heading west."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "2 m and 14 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "14 − 2 = 12 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "12 m ÷ 8 s = 1.5 m/s, heading east."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "10 m and 4 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "4 − 10 = -6 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "-6 m ÷ 4 s = -1.5 m/s, heading west."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "2 m and 8 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "8 − 2 = 6 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "6 m ÷ 6 s = 1 m/s, heading east."
+            ]
+          ],
+          [
+            [
+              "Read the initial and final positions from the graph.",
+              "10 m and 4 m, respectively."
+            ],
+            [
+              "What is the displacement over the trip?",
+              "4 − 10 = -6 m."
+            ],
+            [
+              "Use the slope to calculate average velocity. Which way is the car moving?",
+              "-6 m ÷ 8 s = -0.75 m/s, heading west."
+            ]
+          ]
+        ]
+      },
+      "velocity": {
+        "title": "Velocity over time",
+        "example": "The line tracks a car moving east. Time t is in seconds. Velocity v is in meters per second.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "What does the sign of your answer mean?",
+        "surface": "blank",
+        "direction": "Show your work. Include units and direction where needed.",
+        "rubric": "Credit method and result separately. Accept reasonable rounding. {answer}",
+        "prerequisites": [
+          "position"
+        ],
+        "generated": true,
+        "lesson": "Physics 2.4",
+        "url": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs",
+        "sources": [
+          {
+            "label": "Example 2.4.1",
+            "url": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs#fs-id1167065772688"
+          },
+          {
+            "label": "Solution 2.4.1",
+            "url": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs#fs-id1167065849758"
+          }
+        ],
+        "practice": [
+          null,
+          null,
+          [
+            {
+              "prompt": "Which quantity gives displacement on a velocity–time graph?",
+              "answers": [
+                "Signed area",
+                "Slope",
+                "Final height",
+                "Change in height"
+              ],
+              "hint": "Look for units of length.",
+              "work": "Velocity multiplied by elapsed time has units of length. Count area below zero as negative."
+            }
+          ]
+        ],
+        "figures": [
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 4,
+                "y2": 6
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 4,
+                "x2": 6,
+                "y2": 8
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 8,
+                "y2": 6
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 4,
+                "x2": 4,
+                "y2": 12
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 6,
+                "y2": 10
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 4,
+                "x2": 8,
+                "y2": 12
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 4,
+                "y2": 14
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 4,
+                "x2": 6,
+                "y2": 16
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 8,
+                "y2": 14
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 4,
+                "x2": 4,
+                "y2": 10
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 2,
+                "x2": 6,
+                "y2": 8
+              }
+            ]
+          },
+          {
+            "bounds": [
+              0,
+              8,
+              0,
+              16
+            ],
+            "xLabel": "t",
+            "yLabel": "v",
+            "plots": [
+              {
+                "kind": "segment",
+                "x1": 0,
+                "y1": 4,
+                "x2": 8,
+                "y2": 10
+              }
+            ]
+          }
+        ],
+        "requires": [
+          "position"
+        ],
+        "sheets": [
+          [
+            [
+              "Read the velocity at 2 s and at 4 s.",
+              "4 m/s and 6 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(6 − 2) ÷ 4 = 1 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "8 + 8 = 16 m east. Divide by 4 s for 4 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 3 s and at 6 s.",
+              "6 m/s and 8 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(8 − 4) ÷ 6 = 0.667 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "24 + 12 = 36 m east. Divide by 6 s for 6 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 4 s and at 8 s.",
+              "4 m/s and 6 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(6 − 2) ÷ 8 = 0.5 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "16 + 16 = 32 m east. Divide by 8 s for 4 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 2 s and at 4 s.",
+              "8 m/s and 12 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(12 − 4) ÷ 4 = 2 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "16 + 16 = 32 m east. Divide by 4 s for 8 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 3 s and at 6 s.",
+              "6 m/s and 10 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(10 − 2) ÷ 6 = 1.33 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "12 + 24 = 36 m east. Divide by 6 s for 6 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 4 s and at 8 s.",
+              "8 m/s and 12 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(12 − 4) ÷ 8 = 1 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "32 + 32 = 64 m east. Divide by 8 s for 8 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 2 s and at 4 s.",
+              "8 m/s and 14 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(14 − 2) ÷ 4 = 3 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "8 + 24 = 32 m east. Divide by 4 s for 8 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 3 s and at 6 s.",
+              "10 m/s and 16 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(16 − 4) ÷ 6 = 2 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "24 + 36 = 60 m east. Divide by 6 s for 10 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 4 s and at 8 s.",
+              "8 m/s and 14 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(14 − 2) ÷ 8 = 1.5 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "16 + 48 = 64 m east. Divide by 8 s for 8 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 2 s and at 4 s.",
+              "7 m/s and 10 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(10 − 4) ÷ 4 = 1.5 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "16 + 12 = 28 m east. Divide by 4 s for 7 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 3 s and at 6 s.",
+              "5 m/s and 8 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(8 − 2) ÷ 6 = 1 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "12 + 18 = 30 m east. Divide by 6 s for 5 m/s east."
+            ]
+          ],
+          [
+            [
+              "Read the velocity at 4 s and at 8 s.",
+              "7 m/s and 10 m/s east."
+            ],
+            [
+              "Find the acceleration using the slope.",
+              "(10 − 4) ÷ 8 = 0.75 m/s² east."
+            ],
+            [
+              "Find the displacement from the area under the line. Then calculate the average velocity.",
+              "32 + 24 = 56 m east. Divide by 8 s for 7 m/s east."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Physics",
+    "subject": "Science",
+    "packet": {
+      "variants": 12,
+      "index": "https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "notice": "Physics · Paul Peter Urone and Roger Hinrichs · OpenStax · © Texas Education Agency. Primrose adapted the worked examples with new values, questions, plots and keys. CC BY-NC-SA 4.0. Access for free at https://openstax.org/books/physics/pages/1-introduction",
+      "attribution": "TEA · Adapted · CC BY-NC-SA 4.0 · Access for free at https://openstax.org/books/physics/pages/1-introduction"
+    },
+    "id": "motion",
+    "level": "High school · Physics",
+    "title": "Motion in one dimension"
   }
 };
 const compiled = typeof document === 'undefined' ? equationBook : practiceBooks[document.currentScript?.dataset.course] || equationBook;

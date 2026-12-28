@@ -140,3 +140,16 @@ Primrose condensed questions, replaced figures with written scenarios,
 edited options and divided the gelatin problem into smaller tasks.
 The adaptations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 The original illustrations are excluded.
+
+## High school physics
+
+*Motion in one dimension* adapts the worked examples from Paul Peter Urone
+and Roger Hinrichs, *Physics*, OpenStax, chapter 2, © Texas Education Agency.
+Access for free at https://openstax.org/books/physics/pages/1-introduction
+
+Primrose changed the scenarios, values and questions and generated new plots,
+scoring notes and practice choices. These adaptations are distributed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+See the [book preface](https://openstax.org/books/physics/pages/preface)
+for attribution and the publisher’s AI reuse guidance. The source HTML,
+publisher illustrations and instructor materials are excluded.
