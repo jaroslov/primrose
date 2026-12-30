@@ -109,6 +109,7 @@ select('input').onchange = async event => {
     const next = destination(rooms[page.room], marks, exit);
     if (next === undefined) throw Error('That exit is unavailable for these marks.');
     if (!preview) localStorage.setItem('primer.trace.' + id, JSON.stringify({...page, marks, exit, assignment, gradedAt: Date.now()}));
+    window.dispatchEvent(new CustomEvent('primrose-use',{detail:'grade'}));
     if (exit === 'defect') {
       page.previous = id;
       save();
