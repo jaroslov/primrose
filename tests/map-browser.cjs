@@ -110,7 +110,7 @@ async function run(browser){
       assert(!front.includes('coordinate grid'));
     }
   }
-  assert.deepEqual(await page.evaluate(async()=>[(await indexedDB.databases()).length,localStorage.length]),[0,0]);
+  assert.deepEqual(await page.evaluate(async()=>[(await indexedDB.databases()).length,Object.keys(localStorage).filter(k=>k!=='primrose.hints.v1').length]),[0,0]);
   await open('map.html#teacher/functions/quantities');
   await page.waitForSelector('#functions a[href$="21754949/download#page=33"]');
   await page.click('[href="#parent"]');

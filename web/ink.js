@@ -111,6 +111,7 @@ function attachInkCanvas(canvas, strokes, save, signal, surface=canvas) {
     if (!activeStroke) return;
     activeStroke = null;
     save();
+    window.dispatchEvent(new CustomEvent('primrose-use',{detail:'write'}));
   }
 
   // Leave the prompt and outer margins available for vertical scrolling.
@@ -370,7 +371,10 @@ function worksheetGestures(section,room,state,save,signal,book) {
   const initial=paperDefault(room,book);
   const shared=attachPaper(state,save,signal,initial,Boolean(room.writing));
   if(section.classList.contains('embedded')){
-    const button=answerRail('paper','Shared paper for this page',()=>shared.openPaper(),signal);
+    const button=answerRail('paper','Shared paper for this page',()=>{
+      shared.openPaper();
+      window.dispatchEvent(new CustomEvent('primrose-use',{detail:'paper'}));
+    },signal);
     section.append(button);
     signal.addEventListener('abort',()=>button.remove(),{once:true});
     return;
@@ -403,6 +407,7 @@ function worksheetGestures(section,room,state,save,signal,book) {
     const number=index+1;
     const button=row.querySelector('.paper-tab');
     opened={controller,row,button};
+    window.dispatchEvent(new CustomEvent('primrose-use',{detail:'paper'}));
     button.setAttribute('aria-expanded','true');
     row.classList.add('current-paper');
     rows.slice(state.sums ? index-index%2+2 : index+1).forEach(item=>item.classList.add('below-paper'));

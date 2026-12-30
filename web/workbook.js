@@ -346,6 +346,7 @@ $('input').onchange = async event=>{
     }
     events?.abort();
     await store(next,{...current,marks,exit,assignment,next:next.room,file,at:Date.now()});
+    window.dispatchEvent(new CustomEvent('primrose-use',{detail:'grade'}));
     current = next;
     render();
     if (exit==='defect') {

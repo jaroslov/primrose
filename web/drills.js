@@ -63,6 +63,7 @@ function drillBox(route,number,signal,eligible) {
             if(card) break;
           }
           if(!card) return unavailable();
+          if(!last) window.dispatchEvent(new CustomEvent('primrose-use',{detail:'drill'}));
           last=card.id;
           tutor.buildQuiz=()=>[card];
           tutor.screenEnd=()=>{
@@ -220,4 +221,5 @@ async function practiceBox(route,number,signal,extra){
     body.scrollTop=0;
   }
   next();
+  window.dispatchEvent(new CustomEvent('primrose-use',{detail:'drill'}));
 }

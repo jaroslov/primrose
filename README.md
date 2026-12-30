@@ -25,6 +25,20 @@ in memory. Leaving or reloading discards the preview. Use **Start** or
 **Resume** on a course to save work. Equation previews also let you select
 a specific worksheet. Addition is a shorter pilot with no separate reports.
 
+**Show me** in the header replays hints for the controls on the current
+page. The map explains how to find a course and try a worksheet. On a
+worksheet you can see where to write, open paper, try an available drill,
+save all pages and bring back a graded PDF. Sending the PDF to a grader
+is a separate step you control.
+
+Automatic hints get shorter after use and retire after three uses of the
+feature. The browser remembers small counters and the automatic hint setting
+in `primrose.hints.v1`, including when you try a preview. These preferences
+are separate from the learner portfolio. **Show me → Reset hints only**
+restores the demonstrations without touching work or grades. The browser
+can report that the print dialog closed, even if you canceled it. Primrose
+only counts a returned PDF once the worksheet accepts it.
+
 For a direct link, open [Grades 6–8 equations](http://127.0.0.1:8123/equations.html).
 You can also open [equivalent ratios](http://127.0.0.1:8123/ratios.html) for the learner,
 teacher and parent views, or [addition](http://127.0.0.1:8123/) for a shorter
