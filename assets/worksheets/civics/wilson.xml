@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="wilson">
+  <w:title>James Wilson defends the Constitution</w:title>
+  <w:example>In 1787 James Wilson answers critics who say the proposed Constitution would destroy state governments. He argues that the federal plan depends on them. State legislatures direct the selection of presidential electors and choose senators. Voters in each state choose representatives. Wilson is describing the original plan.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=36" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Speech in the House Yard · p. 36" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=36" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 37" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=37" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 41" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=41" />
+    <s:assessment id="1" page="37" key="41" />
+    <s:assessment id="2" page="37" key="41" />
+    <s:assessment id="3" page="37" key="41" />
+  </s:reading>
+  <w:gate competency="civics" level="wilson" after="electors" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="They feared a deliberate reduction of state power leading to elimination of state governments.">What did Wilson’s critics fear would happen to state governments?</w:item>
+      <w:item id="2" answer="State legislatures chose senators. State voters elected representatives.">Who chose senators and who chose representatives under this plan?</w:item>
+      <w:item id="3" answer="Shows that a federal office depended on a state institution. Explains why eliminating it would undermine the federal plan itself.">Use one appointment to explain Wilson’s reply to the critics.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

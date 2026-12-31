@@ -1,0 +1,556 @@
+[
+  {
+    "unit": 1,
+    "topic": 1,
+    "start": 1,
+    "title": "from The Haudenosaunee Great Law of Peace",
+    "end": 3,
+    "room": "peace",
+    "passages": [
+      "the two combined bodies of Confederate Lords"
+    ],
+    "questions": [
+      {
+        "page": 2,
+        "source": "What are the \u201cTwo Sides\u201d to which the law refers?",
+        "key": "Mohawk and Seneca"
+      },
+      {
+        "page": 2,
+        "source": "How do the nations of the Haudenosaunee Confederacy make decisions that affect the confederacy as a whole?",
+        "key": "weigh both groups"
+      },
+      {
+        "page": 2,
+        "source": "How does the decision-making process described in this excerpt illustrate the nature of a confederacy?",
+        "key": "no central government"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 1,
+    "start": 4,
+    "title": "from The Republic",
+    "end": 6,
+    "room": "metals",
+    "passages": [
+      "a golden parent may have a silver son"
+    ],
+    "questions": [
+      {
+        "page": 5,
+        "source": "What does it mean in Plato\u2019s myth to be made of \u201cgold,\u201d \u201csilver,\u201d or \u201cbrass and iron\u201d?",
+        "key": "different social ranks"
+      },
+      {
+        "page": 5,
+        "source": "What does Plato propose to do when a ruler\u2019s child is not suited for leadership or when a common person\u2019s child shows a talent for leadership?",
+        "key": "lower social rank"
+      },
+      {
+        "page": 5,
+        "source": "Based on this passage, does Plato favor a hereditary monarchy?",
+        "key": "against a hereditary monarchy"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 1,
+    "start": 7,
+    "title": "John Locke and Patrick Henry on the Duty to Rebel",
+    "end": 9,
+    "room": "resistance",
+    "passages": [
+      "But when shall we be stronger?"
+    ],
+    "questions": [
+      {
+        "page": 8,
+        "source": "According to John Locke, what is the law of nature, and why do individuals form governments?",
+        "key": "preserve their natural rights"
+      },
+      {
+        "page": 8,
+        "source": "How does Locke define the state of war, and under what circumstances do people have the right to disobey the government?",
+        "key": "right to resist"
+      },
+      {
+        "page": 8,
+        "source": "What argument does Patrick Henry acknowledge against rebelling, and how does he refute it?",
+        "key": "longer the colonists wait"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 10,
+    "title": "from \u201cSinners in the Hands of an Angry God\u201d",
+    "end": 12,
+    "room": "sermon",
+    "passages": [
+      "Lake of burning Brimstone"
+    ],
+    "questions": [
+      {
+        "page": 11,
+        "source": "What was Edwards\u2019s goal in writing and delivering this sermon?",
+        "key": "needed God\u2019s help"
+      },
+      {
+        "page": 11,
+        "source": "The Great Awakening is often described as a move away from \u201cacademic\u201d theology toward a more emotional style of preaching and writing. How does this excerpt illustrate this trend?",
+        "key": "frightening imagery"
+      },
+      {
+        "page": 11,
+        "source": "Why does Edwards say that people do not realize the danger of hell?",
+        "key": "preoccupied"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 13,
+    "title": "from \u201cThoughts on Government\u201d",
+    "end": 15,
+    "room": "laws",
+    "passages": [
+      "an Empire of Laws, and not of men"
+    ],
+    "questions": [
+      {
+        "page": 14,
+        "source": "Based on the source, how does Adams define a republic?",
+        "key": "definition of a republic"
+      },
+      {
+        "page": 14,
+        "source": "What is the meaning of the word empire in the phrase \u201can Empire of Laws,\u201d as contrasted with \u201c[an empire of] men\u201d?",
+        "key": "ultimate power"
+      },
+      {
+        "page": 14,
+        "source": "How does Adams describe the best form of government in the passage?",
+        "key": "impartial and exact"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 16,
+    "title": "from The Articles of Confederation",
+    "end": 19,
+    "room": "articles",
+    "passages": [
+      "No State, without the Consent of the united States",
+      "legislatures of every state"
+    ],
+    "questions": [
+      {
+        "page": 18,
+        "source": "Explain the phrase \u201cthe united states\u201d as used in the Articles of Confederation. What does its repeated appearance in the document indicate about its significance?",
+        "key": "membership in the confederation"
+      },
+      {
+        "page": 18,
+        "source": "What does the content of Article VI tell you about the new country\u2019s feelings toward relationships with foreign nations, as well as state autonomy?",
+        "key": "foreign powers"
+      },
+      {
+        "page": 19,
+        "source": "Consider the purpose of Article XIII. What does the language of this article tell you about the flexibility of the Articles?",
+        "key": "very difficult to modify"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 20,
+    "title": "from \u201cReason: A Thought for the Delegates to the Convention, to Be Held at Philadelphia\u201d",
+    "end": 22,
+    "room": "league",
+    "passages": [
+      "a perpetual League or Alliance for mutual defence"
+    ],
+    "questions": [
+      {
+        "page": 21,
+        "source": "What is the author\u2019s main argument regarding the form of government for the United States, and what alternative solution do they propose?",
+        "key": "three republics"
+      },
+      {
+        "page": 21,
+        "source": "According to the author, what would be the basis of the proposed league or alliance between the states, and why do they believe it would be effective?",
+        "key": "self-preservation"
+      },
+      {
+        "page": 21,
+        "source": "What concerns does the author have about the idea of one general government for the United States, and what challenges do they foresee in managing the national affairs of a large and extensive country?",
+        "key": "chief executive"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 23,
+    "title": "from Article II, Section 1, of the U.S. Constitution: The Electoral College",
+    "end": 25,
+    "room": "electors",
+    "passages": [
+      "The Electors shall meet in their respective States"
+    ],
+    "questions": [
+      {
+        "page": 24,
+        "source": "What does the Constitution specify about the appointment of electors in each state?",
+        "key": "each state shall appoint"
+      },
+      {
+        "page": 24,
+        "source": "What is the procedure for counting the electoral votes, according to the Constitution?",
+        "key": "sign and certify"
+      },
+      {
+        "page": 24,
+        "source": "Using the source and your knowledge of the founding of the United States, why might the Founders have chosen to elect a president using the Electoral College and not the popular vote?",
+        "key": "smaller and larger states"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 26,
+    "title": "from Speech in the House Yard",
+    "end": 27,
+    "room": "wilson",
+    "passages": [
+      "if there is no legislature, there can be no senate"
+    ],
+    "questions": [
+      {
+        "page": 27,
+        "source": "What concerns does Wilson address regarding the potential misrepresentations of the Constitution?",
+        "key": "eliminate them"
+      },
+      {
+        "page": 27,
+        "source": "According to the source, what role do the states play in the appointment of the president, the Senate, and the House of Representatives?",
+        "key": "members of the House"
+      },
+      {
+        "page": 27,
+        "source": "How does Wilson counter these misrepresentations of the Constitution to the public?",
+        "key": "Without state legislatures"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 28,
+    "title": "from Letter from John Adams to Benjamin Rush",
+    "end": 30,
+    "room": "cicero",
+    "passages": [
+      "true Character of the times"
+    ],
+    "questions": [
+      {
+        "page": 29,
+        "source": "Why does John Adams believe the period in the history of the world from the time of Marius to the death of Cicero is the best understood?",
+        "key": "letters and orations"
+      },
+      {
+        "page": 29,
+        "source": "What does Adams mean when he says, \u201cChange the Names and every Anecdote will be applicable to Us\u201d?",
+        "key": "relevant to his current time"
+      },
+      {
+        "page": 29,
+        "source": "How does this source reflect Adams\u2019s perspective on historical events and their relevance to the period in which he lived?",
+        "key": "lessons from the past"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "topic": 2,
+    "start": 31,
+    "title": "The Federal Pillars",
+    "end": 33
+  },
+  {
+    "unit": 2,
+    "topic": 1,
+    "start": 34,
+    "title": "from \u201cThoughts on Government\u201d",
+    "end": 36
+  },
+  {
+    "unit": 2,
+    "topic": 1,
+    "start": 37,
+    "title": "Preamble to the U.S. Constitution and Preamble to the Louisiana State Constitution",
+    "end": 39
+  },
+  {
+    "unit": 2,
+    "topic": 1,
+    "start": 40,
+    "title": "from Remarks at the \u201cWe the People\u201d Bicentennial Celebration",
+    "end": 42
+  },
+  {
+    "unit": 2,
+    "topic": 2,
+    "start": 43,
+    "title": "\u201cThe Minority Be D\u2014d!\u201d",
+    "end": 45
+  },
+  {
+    "unit": 2,
+    "topic": 2,
+    "start": 46,
+    "title": "Enacted Legislation, 1973\u20132015",
+    "end": 48
+  },
+  {
+    "unit": 2,
+    "topic": 2,
+    "start": 49,
+    "title": "Executive Order 10730: Desegregation of Central High School",
+    "end": 52
+  },
+  {
+    "unit": 2,
+    "topic": 2,
+    "start": 53,
+    "title": "from Marbury v. Madison",
+    "end": 55
+  },
+  {
+    "unit": 2,
+    "topic": 2,
+    "start": 56,
+    "title": "The Cabinet",
+    "end": 59
+  },
+  {
+    "unit": 2,
+    "topic": 3,
+    "start": 60,
+    "title": "Proclamation 94: Suspending the Writ of Habeas Corpus",
+    "end": 62
+  },
+  {
+    "unit": 2,
+    "topic": 3,
+    "start": 63,
+    "title": "from Plessy v. Ferguson",
+    "end": 66
+  },
+  {
+    "unit": 2,
+    "topic": 3,
+    "start": 67,
+    "title": "Segregation in U.S. Public Schools Before Brown v. Board of Education and from Brown v. Board of Education",
+    "end": 70
+  },
+  {
+    "unit": 2,
+    "topic": 3,
+    "start": 71,
+    "title": "The Interracial Marriage Club and from Loving v. Virginia",
+    "end": 74
+  },
+  {
+    "unit": 2,
+    "topic": 4,
+    "start": 75,
+    "title": "from Hurricane Relief Address from New Orleans",
+    "end": 77
+  },
+  {
+    "unit": 2,
+    "topic": 4,
+    "start": 78,
+    "title": "from Louisiana State Constitutions of 1868 and 1879",
+    "end": 81
+  },
+  {
+    "unit": 2,
+    "topic": 4,
+    "start": 82,
+    "title": "from Cherokee Nation v. Georgia (1831) and from Worcester v. Georgia (1832)",
+    "end": 85
+  },
+  {
+    "unit": 2,
+    "topic": 4,
+    "start": 86,
+    "title": "from Chitimacha Comprehensive Code of Justice, Title I-A: Peacemaker Court",
+    "end": 87
+  },
+  {
+    "unit": 3,
+    "topic": 1,
+    "start": 88,
+    "title": "from \u201cLobbyists\u201d",
+    "end": 90
+  },
+  {
+    "unit": 3,
+    "topic": 1,
+    "start": 91,
+    "title": "Letter to Vice President Johnson",
+    "end": 93
+  },
+  {
+    "unit": 3,
+    "topic": 1,
+    "start": 94,
+    "title": "from The Wealth of Nations",
+    "end": 96
+  },
+  {
+    "unit": 3,
+    "topic": 2,
+    "start": 97,
+    "title": "\u201cA Huge Feeder, but a Poor Milker\u201d",
+    "end": 99
+  },
+  {
+    "unit": 3,
+    "topic": 2,
+    "start": 100,
+    "title": "from Message to Congress on the National Highway Program",
+    "end": 102
+  },
+  {
+    "unit": 3,
+    "topic": 2,
+    "start": 103,
+    "title": "from Commencement Address at Massachusetts Institute of Technology",
+    "end": 105
+  },
+  {
+    "unit": 3,
+    "topic": 3,
+    "start": 106,
+    "title": "Two Cartoons on the League of Nations",
+    "end": 108
+  },
+  {
+    "unit": 3,
+    "topic": 3,
+    "start": 109,
+    "title": "from \u201cWorld Peace Must Be Enforced\u201d",
+    "end": 111
+  },
+  {
+    "unit": 3,
+    "topic": 3,
+    "start": 112,
+    "title": "from Testimony of Charles Lindbergh Before the Senate Foreign Relations Committee",
+    "end": 114
+  },
+  {
+    "unit": 3,
+    "topic": 3,
+    "start": 115,
+    "title": "from Opening Speech of the Nuremberg Trials",
+    "end": 117
+  },
+  {
+    "unit": 4,
+    "topic": 1,
+    "start": 118,
+    "title": "Title IX of the Education Amendments of 1972",
+    "end": 122
+  },
+  {
+    "unit": 4,
+    "topic": 1,
+    "start": 123,
+    "title": "Lunch Counter Sit-In",
+    "end": 125
+  },
+  {
+    "unit": 4,
+    "topic": 1,
+    "start": 126,
+    "title": "Perceptions of Government Anti-Terrorism Policies",
+    "end": 129
+  },
+  {
+    "unit": 4,
+    "topic": 2,
+    "start": 130,
+    "title": "Naturalization Ceremonies",
+    "end": 132
+  },
+  {
+    "unit": 4,
+    "topic": 2,
+    "start": 133,
+    "title": "from Remarks at the Signing of the Immigration Bill, Liberty Island, New York",
+    "end": 136
+  },
+  {
+    "unit": 4,
+    "topic": 2,
+    "start": 137,
+    "title": "from President George W. Bush\u2019s Inaugural Address",
+    "end": 139
+  },
+  {
+    "unit": 5,
+    "topic": 1,
+    "start": 140,
+    "title": "from Baker et al. v. Carr et al",
+    "end": 143
+  },
+  {
+    "unit": 5,
+    "topic": 1,
+    "start": 144,
+    "title": "Campaign Poster",
+    "end": 147
+  },
+  {
+    "unit": 5,
+    "topic": 1,
+    "start": 148,
+    "title": "Voting-Age Population Graphs",
+    "end": 150
+  },
+  {
+    "unit": 5,
+    "topic": 2,
+    "start": 151,
+    "title": "from Federalist No. 10",
+    "end": 154
+  },
+  {
+    "unit": 5,
+    "topic": 2,
+    "start": 155,
+    "title": "from \u201cDeclaration of Conscience\u201d",
+    "end": 157
+  },
+  {
+    "unit": 5,
+    "topic": 2,
+    "start": 158,
+    "title": "Letter from Barack Obama to Howard Dean",
+    "end": 160
+  }
+]

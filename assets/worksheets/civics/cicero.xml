@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="cicero">
+  <w:title>John Adams reads Cicero</w:title>
+  <w:example>Writing to Benjamin Rush in 1805, John Adams says that Cicero’s letters and speeches reveal the “true Character of the times” and the passions of the people who shaped Rome. Reading about Cicero again reminds Adams of the recent history of his own country. “Change the Names and every Anecdote will be applicable to Us.”</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=38" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Letter from John Adams to Benjamin Rush · p. 38" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=38" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 39" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=39" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 43" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=43" />
+    <s:assessment id="1" page="39" key="43" />
+    <s:assessment id="2" page="39" key="43" />
+    <s:assessment id="3" page="39" key="43" />
+  </s:reading>
+  <w:gate competency="civics" level="cicero" after="wilson" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Letters and speeches survive and reveal motives or feelings as well as events.">Why does Adams think we know so much about Cicero’s time?</w:item>
+      <w:item id="2" answer="He sees parallels between Roman stories and events in the American republic despite different people.">What does Adams mean by “Change the Names”?</w:item>
+      <w:item id="3" answer="History can illuminate the present. Supports that inference with his comparison of Rome and the United States.">What does this letter suggest about why Adams read history?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

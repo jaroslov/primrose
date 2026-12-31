@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="laws">
+  <w:title>John Adams and the rule of law</w:title>
+  <w:example>In Thoughts on Government (1776), John Adams defines a republic as “an Empire of Laws, and not of men.” He says the best republic arranges public powers to secure “an impartial and exact execution of the laws.”</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=23" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from “Thoughts on Government” · p. 23" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=23" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 24" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=24" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 28" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=28" />
+    <s:assessment id="1" page="24" key="28" />
+    <s:assessment id="2" page="24" key="28" />
+    <s:assessment id="3" page="24" key="28" />
+  </s:reading>
+  <w:gate competency="civics" level="laws" after="sermon" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Law governs and limits personal rule. Accept an accurate paraphrase.">How does Adams define a republic in your own words?</w:item>
+      <w:item id="2" answer="The term describes ultimate authority, held by laws rather than individual rulers.">Does “Empire” refer to territory here? Explain what holds power.</w:item>
+      <w:item id="3" answer="Impartiality means no favoritism. Exactness means faithful application of the law.">What two qualities would Adams look for in the enforcement of laws?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

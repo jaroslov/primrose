@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="resistance">
+  <w:title>Locke and Henry on resistance</w:title>
+  <w:example>John Locke argues that people form governments to protect life, liberty and property. A government that attacks those rights puts itself in a state of war with the people. In 1775 Patrick Henry answers colonists who say they are too weak to resist Britain. He asks, “But when shall we be stronger?” He imagines a future in which the colonists are disarmed and British guards occupy their homes.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=17" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="John Locke and Patrick Henry on the Duty to Rebel · p. 17" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=17" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 18" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=18" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 22" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=22" />
+    <s:assessment id="1" page="18" key="22" />
+    <s:assessment id="2" page="18" key="22" />
+    <s:assessment id="3" page="18" key="22" />
+  </s:reading>
+  <w:gate competency="civics" level="resistance" after="metals" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Names protection of natural rights and identifies at least one right.">Why do people form governments, according to Locke?</w:item>
+      <w:item id="2" answer="When government attacks the rights it exists to protect. Relates that breach to the state of war.">When would Locke say resistance is justified? Explain.</w:item>
+      <w:item id="3" answer="Colonists fear weakness. A delay could allow disarmament or tighter British control.">What objection does Henry answer, and why might delay make it worse?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,332 @@
+{
+  "documents": {
+    "student": {
+      "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf",
+      "sha256": "d1075eac561d22ae5d672d88b2385e048c96cad2301d8e5f3d63cfc8a7e0c407",
+      "offset": 10,
+      "pages": 174
+    },
+    "teacher": {
+      "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf",
+      "sha256": "a8913015261b908ed8c892fc431a95ad4c1578b30d597f33c54c96e337dbbd66",
+      "offset": 14,
+      "pages": 178
+    }
+  },
+  "title": "Foundations of Freedom",
+  "level": "High school · Civics",
+  "direction": "Read the adapted passage. Support each answer with a detail from it.",
+  "parent": "Which words support your interpretation?",
+  "rooms": [
+    {
+      "id": "peace",
+      "start": 1,
+      "title": "The Great Law of Peace",
+      "context": "In the Haudenosaunee council, the Mohawk and Seneca first agree on a decision. The Oneida and Cayuga then deliberate together. The two sides send their decisions to the Onondaga, the Fire Keepers. If both sides agree, the Fire Keepers confirm the decision. If they disagree, the Fire Keepers can choose one decision or propose another.",
+      "anchor": "the two combined bodies of Confederate Lords",
+      "items": [
+        {
+          "page": 2,
+          "question": "What are the",
+          "key": "Mohawk and Seneca",
+          "prompt": "Which nations make up each side?",
+          "criteria": "Pairs Mohawk with Seneca and Oneida with Cayuga."
+        },
+        {
+          "page": 2,
+          "question": "How do the nations",
+          "key": "weigh both groups",
+          "prompt": "What happens if the two sides disagree?",
+          "criteria": "The Fire Keepers weigh the decisions. They may choose one or propose an alternative."
+        },
+        {
+          "page": 2,
+          "question": "How does the decision",
+          "key": "no central government",
+          "prompt": "How does this process distribute authority among five nations?",
+          "criteria": "All five participate at distinct stages. Explains how the nations share authority in a confederacy."
+        }
+      ],
+      "hint": "Think of the Five Nations."
+    },
+    {
+      "id": "metals",
+      "start": 4,
+      "title": "Plato’s myth of the metals",
+      "context": "In the Republic, Plato imagines a story citizens might be told. Gold marks rulers, silver their helpers, and brass and iron farmers and craftspeople. But “a golden parent may have a silver son, or a silver parent a golden son.” A ruler’s child may move down in rank, and an artisan’s child may rise.",
+      "anchor": "a golden parent may have a silver son",
+      "items": [
+        {
+          "page": 5,
+          "question": "What does it mean",
+          "key": "different social ranks",
+          "prompt": "What do the metals represent? Give two examples.",
+          "criteria": "Identifies roles or ranks and correctly matches two metals to them."
+        },
+        {
+          "page": 5,
+          "question": "What does Plato propose",
+          "key": "lower social rank",
+          "prompt": "What should happen if an artisan’s child has a talent for leadership?",
+          "criteria": "The child should rise in rank because ability can differ from a parent’s."
+        },
+        {
+          "page": 5,
+          "question": "Based on this passage",
+          "key": "against a hereditary monarchy",
+          "prompt": "Does Plato favor inheriting power automatically? Use a phrase from the story.",
+          "criteria": "No. Connects a change of metal across generations to a change of rank."
+        }
+      ],
+      "hint": "Look for a story about inherited rank."
+    },
+    {
+      "id": "resistance",
+      "start": 7,
+      "title": "Locke and Henry on resistance",
+      "context": "John Locke argues that people form governments to protect life, liberty and property. A government that attacks those rights puts itself in a state of war with the people. In 1775 Patrick Henry answers colonists who say they are too weak to resist Britain. He asks, “But when shall we be stronger?” He imagines a future in which the colonists are disarmed and British guards occupy their homes.",
+      "anchor": "But when shall we be stronger?",
+      "items": [
+        {
+          "page": 8,
+          "question": "According to John Locke",
+          "key": "preserve their natural rights",
+          "prompt": "Why do people form governments, according to Locke?",
+          "criteria": "Names protection of natural rights and identifies at least one right."
+        },
+        {
+          "page": 8,
+          "question": "How does Locke define",
+          "key": "right to resist",
+          "prompt": "When would Locke say resistance is justified? Explain.",
+          "criteria": "When government attacks the rights it exists to protect. Relates that breach to the state of war."
+        },
+        {
+          "page": 8,
+          "question": "What argument does Patrick",
+          "key": "longer the colonists wait",
+          "prompt": "What objection does Henry answer, and why might delay make it worse?",
+          "criteria": "Colonists fear weakness. A delay could allow disarmament or tighter British control."
+        }
+      ],
+      "hint": "Who warned that waiting would give Britain an advantage?"
+    },
+    {
+      "id": "sermon",
+      "start": 10,
+      "title": "The rhetoric of Jonathan Edwards",
+      "context": "In a 1741 sermon, Jonathan Edwards tells his listeners that only God holds them above a “Lake of burning Brimstone.” He pictures a pit with a “wide gaping Mouth.” People credit their health and their own precautions for their safety, he says, but these would be as useless as thin air if God withdrew his hand.",
+      "anchor": "Lake of burning Brimstone",
+      "items": [
+        {
+          "page": 11,
+          "question": "What was Edwards’s goal",
+          "key": "needed God’s help",
+          "prompt": "What did Edwards want his listeners to believe about their safety?",
+          "criteria": "Attributes the belief to Edwards. His audience should recognize dependence on divine help."
+        },
+        {
+          "page": 11,
+          "question": "The Great Awakening",
+          "key": "frightening imagery",
+          "prompt": "Choose one image. What feeling might it provoke, and how?",
+          "criteria": "Links a specific image such as the burning lake to fear or urgency. Accept other supported readings."
+        },
+        {
+          "page": 11,
+          "question": "Why does Edwards say",
+          "key": "preoccupied",
+          "prompt": "According to Edwards, why do people underestimate danger?",
+          "criteria": "They credit their own health or care and overlook the protection Edwards attributes to God. Assess interpretation, not belief."
+        }
+      ],
+      "hint": "Recall the speaker who used fear to persuade."
+    },
+    {
+      "id": "laws",
+      "start": 13,
+      "title": "John Adams and the rule of law",
+      "context": "In Thoughts on Government (1776), John Adams defines a republic as “an Empire of Laws, and not of men.” He says the best republic arranges public powers to secure “an impartial and exact execution of the laws.”",
+      "anchor": "an Empire of Laws, and not of men",
+      "items": [
+        {
+          "page": 14,
+          "question": "Based on the source",
+          "key": "definition of a republic",
+          "prompt": "How does Adams define a republic in your own words?",
+          "criteria": "Law governs and limits personal rule. Accept an accurate paraphrase."
+        },
+        {
+          "page": 14,
+          "question": "What is the meaning",
+          "key": "ultimate power",
+          "prompt": "Does “Empire” refer to territory here? Explain what holds power.",
+          "criteria": "The term describes ultimate authority, held by laws rather than individual rulers."
+        },
+        {
+          "page": 14,
+          "question": "How does Adams describe",
+          "key": "impartial and exact",
+          "prompt": "What two qualities would Adams look for in the enforcement of laws?",
+          "criteria": "Impartiality means no favoritism. Exactness means faithful application of the law."
+        }
+      ],
+      "hint": "Which writer defines a republic?"
+    },
+    {
+      "id": "articles",
+      "start": 16,
+      "title": "The Articles of Confederation",
+      "context": "Article VI says no state may make a treaty with a foreign power without the consent of “the united States, in congress assembled.” Article XIII says a change to the Articles needs agreement in Congress and confirmation by the legislatures of every state.",
+      "anchor": "No State, without the Consent of the united States",
+      "items": [
+        {
+          "page": 18,
+          "question": "Explain the phrase",
+          "key": "membership in the confederation",
+          "prompt": "What does “united” suggest about the relationship among the states?",
+          "criteria": "The separate states act together as members of a confederation. Cites a shared decision."
+        },
+        {
+          "page": 18,
+          "question": "What does the content",
+          "key": "foreign powers",
+          "prompt": "How does Article VI limit a state’s independence in foreign affairs?",
+          "criteria": "An individual state needs collective consent for a foreign treaty. Explains the unified approach."
+        },
+        {
+          "page": 19,
+          "question": "Consider the purpose",
+          "key": "very difficult to modify",
+          "prompt": "Could one state block an amendment? Explain using Article XIII.",
+          "criteria": "Yes. Every state legislature must confirm, so one refusal prevents a change."
+        }
+      ],
+      "continued": "legislatures of every state",
+      "hint": "Recall the restriction on treaties."
+    },
+    {
+      "id": "league",
+      "start": 20,
+      "title": "A proposal for three republics",
+      "context": "In 1787 an anonymous writer in “Reason” proposed three republics joined in a permanent alliance for defense. Each would fear being conquered if the others fell. Governing one vast territory, the writer argued, would require great powers, especially for the chief executive, perhaps greater than democracy allowed.",
+      "anchor": "a perpetual League or Alliance for mutual defence",
+      "items": [
+        {
+          "page": 21,
+          "question": "What is the author’s main argument",
+          "key": "three republics",
+          "prompt": "What alternative to one national government does the writer propose?",
+          "criteria": "Three republics joined in a lasting alliance for mutual defense."
+        },
+        {
+          "page": 21,
+          "question": "According to the author",
+          "key": "self-preservation",
+          "prompt": "Why would each republic have a reason to defend the others?",
+          "criteria": "Self-preservation motivates cooperation because the defeat of one increases danger to the others."
+        },
+        {
+          "page": 21,
+          "question": "What concerns does the author",
+          "key": "chief executive",
+          "prompt": "How might the size of the territory threaten democratic government?",
+          "criteria": "Governing a large territory could concentrate excessive power in the executive. Attributes this concern to the writer."
+        }
+      ],
+      "hint": "Think of the anonymous alternative to a single government."
+    },
+    {
+      "id": "electors",
+      "start": 23,
+      "title": "The original Electoral College",
+      "context": "Under the original Article II, each state legislature directed how electors were appointed. Each state received as many electors as its senators and representatives combined. Federal officeholders were excluded. Electors met in their states, voted by ballot and sent signed, certified lists to the president of the Senate. The certificates were opened before both houses and the votes counted.",
+      "anchor": "The Electors shall meet in their respective States",
+      "items": [
+        {
+          "page": 24,
+          "question": "What does the Constitution specify",
+          "key": "each state shall appoint",
+          "prompt": "Who determined how to appoint electors, and how many did each state get?",
+          "criteria": "The state legislature determined the method. The number equaled senators plus representatives."
+        },
+        {
+          "page": 24,
+          "question": "What is the procedure",
+          "key": "sign and certify",
+          "prompt": "Trace the votes from the electors’ meeting to the count.",
+          "criteria": "Mentions state ballots and certified lists sent to the Senate president, then opening and counting before both houses."
+        },
+        {
+          "page": 24,
+          "question": "Using the source",
+          "key": "smaller and larger states",
+          "prompt": "Each state had two senators. How might that part of the formula help smaller states?",
+          "criteria": "The equal two-seat component gives small states weight beyond their population share. Accept equivalent reasoning."
+        }
+      ],
+      "hint": "Which passage traces a ballot to Congress?"
+    },
+    {
+      "id": "wilson",
+      "start": 26,
+      "title": "James Wilson defends the Constitution",
+      "context": "In 1787 James Wilson answers critics who say the proposed Constitution would destroy state governments. He argues that the federal plan depends on them. State legislatures direct the selection of presidential electors and choose senators. Voters in each state choose representatives. Wilson is describing the original plan.",
+      "anchor": "if there is no legislature, there can be no senate",
+      "items": [
+        {
+          "page": 27,
+          "question": "What concerns does Wilson",
+          "key": "eliminate them",
+          "prompt": "What did Wilson’s critics fear would happen to state governments?",
+          "criteria": "They feared a deliberate reduction of state power leading to elimination of state governments."
+        },
+        {
+          "page": 27,
+          "question": "According to the source",
+          "key": "members of the House",
+          "prompt": "Who chose senators and who chose representatives under this plan?",
+          "criteria": "State legislatures chose senators. State voters elected representatives."
+        },
+        {
+          "page": 27,
+          "question": "How does Wilson counter",
+          "key": "Without state legislatures",
+          "prompt": "Use one appointment to explain Wilson’s reply to the critics.",
+          "criteria": "Shows that a federal office depended on a state institution. Explains why eliminating it would undermine the federal plan itself."
+        }
+      ],
+      "hint": "Who argued that the federal plan depended on state governments?"
+    },
+    {
+      "id": "cicero",
+      "start": 28,
+      "title": "John Adams reads Cicero",
+      "context": "Writing to Benjamin Rush in 1805, John Adams says that Cicero’s letters and speeches reveal the “true Character of the times” and the passions of the people who shaped Rome. Reading about Cicero again reminds Adams of the recent history of his own country. “Change the Names and every Anecdote will be applicable to Us.”",
+      "anchor": "true Character of the times",
+      "items": [
+        {
+          "page": 29,
+          "question": "Why does John Adams believe",
+          "key": "letters and orations",
+          "prompt": "Why does Adams think we know so much about Cicero’s time?",
+          "criteria": "Letters and speeches survive and reveal motives or feelings as well as events."
+        },
+        {
+          "page": 29,
+          "question": "What does Adams mean",
+          "key": "relevant to his current time",
+          "prompt": "What does Adams mean by “Change the Names”?",
+          "criteria": "He sees parallels between Roman stories and events in the American republic despite different people."
+        },
+        {
+          "page": 29,
+          "question": "How does this source reflect",
+          "key": "lessons from the past",
+          "prompt": "What does this letter suggest about why Adams read history?",
+          "criteria": "History can illuminate the present. Supports that inference with his comparison of Rome and the United States."
+        }
+      ]
+    }
+  ]
+}

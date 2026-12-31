@@ -165234,6 +165234,1392 @@ const practiceBooks = {
     "level": "Grade 7 · Chemistry",
     "title": "Chemical Reactions and Matter"
   },
+  "civics": {
+    "entry": "peace",
+    "guidance": {
+      "completion": "You compared arguments about government.",
+      "teacher": "Check the interpretation and the evidence separately.",
+      "parent": "Reading civic arguments",
+      "goal": "Explain an argument in its historical setting.",
+      "activity": "Which detail would convince a reader?",
+      "hint": "Distinguish what the author says from what you infer."
+    },
+    "required": [
+      "peace",
+      "metals",
+      "resistance",
+      "sermon",
+      "laws",
+      "articles",
+      "league",
+      "electors",
+      "wilson",
+      "cicero"
+    ],
+    "version": 1,
+    "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. © 2025 Louisiana Department of Education and Core Knowledge Foundation. Primrose condensed and translated texts and questions and adapted scoring notes. CC BY-NC-SA 4.0.",
+    "rooms": {
+      "peace": {
+        "title": "The Great Law of Peace",
+        "example": "In the Haudenosaunee council, the Mohawk and Seneca first agree on a decision. The Oneida and Cayuga then deliberate together. The two sides send their decisions to the Onondaga, the Fire Keepers. If both sides agree, the Fire Keepers confirm the decision. If they disagree, the Fire Keepers can choose one decision or propose another.",
+        "pass": [
+          "metals"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=11",
+        "sources": [
+          {
+            "label": "from The Haudenosaunee Great Law of Peace · p. 11",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=11"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 12",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=12"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 16",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=16"
+          }
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Which nations make up each side?",
+              "Pairs Mohawk with Seneca and Oneida with Cayuga."
+            ],
+            [
+              "What happens if the two sides disagree?",
+              "The Fire Keepers weigh the decisions. They may choose one or propose an alternative."
+            ],
+            [
+              "How does this process distribute authority among five nations?",
+              "All five participate at distinct stages. Explains how the nations share authority in a confederacy."
+            ]
+          ]
+        ]
+      },
+      "metals": {
+        "title": "Plato’s myth of the metals",
+        "example": "In the Republic, Plato imagines a story citizens might be told. Gold marks rulers, silver their helpers, and brass and iron farmers and craftspeople. But “a golden parent may have a silver son, or a silver parent a golden son.” A ruler’s child may move down in rank, and an artisan’s child may rise.",
+        "pass": [
+          "resistance"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "peace"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=14",
+        "sources": [
+          {
+            "label": "from The Republic · p. 14",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=14"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 15",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=15"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 19",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=19"
+          }
+        ],
+        "requires": [
+          "peace"
+        ],
+        "sheets": [
+          [
+            [
+              "What do the metals represent? Give two examples.",
+              "Identifies roles or ranks and correctly matches two metals to them."
+            ],
+            [
+              "What should happen if an artisan’s child has a talent for leadership?",
+              "The child should rise in rank because ability can differ from a parent’s."
+            ],
+            [
+              "Does Plato favor inheriting power automatically? Use a phrase from the story.",
+              "No. Connects a change of metal across generations to a change of rank."
+            ]
+          ]
+        ]
+      },
+      "resistance": {
+        "title": "Locke and Henry on resistance",
+        "example": "John Locke argues that people form governments to protect life, liberty and property. A government that attacks those rights puts itself in a state of war with the people. In 1775 Patrick Henry answers colonists who say they are too weak to resist Britain. He asks, “But when shall we be stronger?” He imagines a future in which the colonists are disarmed and British guards occupy their homes.",
+        "pass": [
+          "sermon"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "metals"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=17",
+        "sources": [
+          {
+            "label": "John Locke and Patrick Henry on the Duty to Rebel · p. 17",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=17"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 18",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=18"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 22",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=22"
+          }
+        ],
+        "requires": [
+          "metals"
+        ],
+        "sheets": [
+          [
+            [
+              "Why do people form governments, according to Locke?",
+              "Names protection of natural rights and identifies at least one right."
+            ],
+            [
+              "When would Locke say resistance is justified? Explain.",
+              "When government attacks the rights it exists to protect. Relates that breach to the state of war."
+            ],
+            [
+              "What objection does Henry answer, and why might delay make it worse?",
+              "Colonists fear weakness. A delay could allow disarmament or tighter British control."
+            ]
+          ]
+        ]
+      },
+      "sermon": {
+        "title": "The rhetoric of Jonathan Edwards",
+        "example": "In a 1741 sermon, Jonathan Edwards tells his listeners that only God holds them above a “Lake of burning Brimstone.” He pictures a pit with a “wide gaping Mouth.” People credit their health and their own precautions for their safety, he says, but these would be as useless as thin air if God withdrew his hand.",
+        "pass": [
+          "laws"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "resistance"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=20",
+        "sources": [
+          {
+            "label": "from “Sinners in the Hands of an Angry God” · p. 20",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=20"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 21",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=21"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 25",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=25"
+          }
+        ],
+        "requires": [
+          "resistance"
+        ],
+        "sheets": [
+          [
+            [
+              "What did Edwards want his listeners to believe about their safety?",
+              "Attributes the belief to Edwards. His audience should recognize dependence on divine help."
+            ],
+            [
+              "Choose one image. What feeling might it provoke, and how?",
+              "Links a specific image such as the burning lake to fear or urgency. Accept other supported readings."
+            ],
+            [
+              "According to Edwards, why do people underestimate danger?",
+              "They credit their own health or care and overlook the protection Edwards attributes to God. Assess interpretation, not belief."
+            ]
+          ]
+        ]
+      },
+      "laws": {
+        "title": "John Adams and the rule of law",
+        "example": "In Thoughts on Government (1776), John Adams defines a republic as “an Empire of Laws, and not of men.” He says the best republic arranges public powers to secure “an impartial and exact execution of the laws.”",
+        "pass": [
+          "articles"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "sermon"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=23",
+        "sources": [
+          {
+            "label": "from “Thoughts on Government” · p. 23",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=23"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 24",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=24"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 28",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=28"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “the two combined bodies of Confederate Lords”?",
+              "answers": [
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Think of the Five Nations.",
+              "work": "The Great Law of Peace"
+            },
+            {
+              "prompt": "Which earlier reading contains “a golden parent may have a silver son”?",
+              "answers": [
+                "Plato’s myth of the metals",
+                "The Great Law of Peace",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Look for a story about inherited rank.",
+              "work": "Plato’s myth of the metals"
+            },
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a golden parent may have a silver son”?",
+              "answers": [
+                "Plato’s myth of the metals",
+                "The Great Law of Peace",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Look for a story about inherited rank.",
+              "work": "Plato’s myth of the metals"
+            },
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “the two combined bodies of Confederate Lords”?",
+              "answers": [
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Think of the Five Nations.",
+              "work": "The Great Law of Peace"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “the two combined bodies of Confederate Lords”?",
+              "answers": [
+                "The Great Law of Peace",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Think of the Five Nations.",
+              "work": "The Great Law of Peace"
+            },
+            {
+              "prompt": "Which earlier reading contains “a golden parent may have a silver son”?",
+              "answers": [
+                "Plato’s myth of the metals",
+                "The Great Law of Peace",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Look for a story about inherited rank.",
+              "work": "Plato’s myth of the metals"
+            }
+          ]
+        ],
+        "requires": [
+          "sermon"
+        ],
+        "sheets": [
+          [
+            [
+              "How does Adams define a republic in your own words?",
+              "Law governs and limits personal rule. Accept an accurate paraphrase."
+            ],
+            [
+              "Does “Empire” refer to territory here? Explain what holds power.",
+              "The term describes ultimate authority, held by laws rather than individual rulers."
+            ],
+            [
+              "What two qualities would Adams look for in the enforcement of laws?",
+              "Impartiality means no favoritism. Exactness means faithful application of the law."
+            ]
+          ]
+        ]
+      },
+      "articles": {
+        "title": "The Articles of Confederation",
+        "example": "Article VI says no state may make a treaty with a foreign power without the consent of “the united States, in congress assembled.” Article XIII says a change to the Articles needs agreement in Congress and confirmation by the legislatures of every state.",
+        "pass": [
+          "league"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "laws"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=26",
+        "sources": [
+          {
+            "label": "from The Articles of Confederation · p. 26",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=26"
+          },
+          {
+            "label": "from The Articles of Confederation · p. 27",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=27"
+          },
+          {
+            "label": "Q1, Q2 · p. 28",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=28"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 32",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=32"
+          },
+          {
+            "label": "Q3 · p. 29",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=29"
+          },
+          {
+            "label": "Key Q3 · p. 33",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=33"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “a golden parent may have a silver son”?",
+              "answers": [
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Look for a story about inherited rank.",
+              "work": "Plato’s myth of the metals"
+            },
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "Plato’s myth of the metals",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "Plato’s myth of the metals",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “a golden parent may have a silver son”?",
+              "answers": [
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Look for a story about inherited rank.",
+              "work": "Plato’s myth of the metals"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “a golden parent may have a silver son”?",
+              "answers": [
+                "Plato’s myth of the metals",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Look for a story about inherited rank.",
+              "work": "Plato’s myth of the metals"
+            },
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "Plato’s myth of the metals",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            }
+          ]
+        ],
+        "requires": [
+          "laws"
+        ],
+        "sheets": [
+          [
+            [
+              "What does “united” suggest about the relationship among the states?",
+              "The separate states act together as members of a confederation. Cites a shared decision."
+            ],
+            [
+              "How does Article VI limit a state’s independence in foreign affairs?",
+              "An individual state needs collective consent for a foreign treaty. Explains the unified approach."
+            ],
+            [
+              "Could one state block an amendment? Explain using Article XIII.",
+              "Yes. Every state legislature must confirm, so one refusal prevents a change."
+            ]
+          ]
+        ]
+      },
+      "league": {
+        "title": "A proposal for three republics",
+        "example": "In 1787 an anonymous writer in “Reason” proposed three republics joined in a permanent alliance for defense. Each would fear being conquered if the others fell. Governing one vast territory, the writer argued, would require great powers, especially for the chief executive, perhaps greater than democracy allowed.",
+        "pass": [
+          "electors"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "articles"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=30",
+        "sources": [
+          {
+            "label": "from “Reason: A Thought for the Delegates to the Convention, to Be Held at Philadelphia” · p. 30",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=30"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 31",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=31"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 35",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=35"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "Locke and Henry on resistance",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "The Articles of Confederation"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "Locke and Henry on resistance",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "The Articles of Confederation"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "The Articles of Confederation"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “But when shall we be stronger?”?",
+              "answers": [
+                "Locke and Henry on resistance",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Who warned that waiting would give Britain an advantage?",
+              "work": "Locke and Henry on resistance"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "Locke and Henry on resistance",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            }
+          ]
+        ],
+        "requires": [
+          "articles"
+        ],
+        "sheets": [
+          [
+            [
+              "What alternative to one national government does the writer propose?",
+              "Three republics joined in a lasting alliance for mutual defense."
+            ],
+            [
+              "Why would each republic have a reason to defend the others?",
+              "Self-preservation motivates cooperation because the defeat of one increases danger to the others."
+            ],
+            [
+              "How might the size of the territory threaten democratic government?",
+              "Governing a large territory could concentrate excessive power in the executive. Attributes this concern to the writer."
+            ]
+          ]
+        ]
+      },
+      "electors": {
+        "title": "The original Electoral College",
+        "example": "Under the original Article II, each state legislature directed how electors were appointed. Each state received as many electors as its senators and representatives combined. Federal officeholders were excluded. Electors met in their states, voted by ballot and sent signed, certified lists to the president of the Senate. The certificates were opened before both houses and the votes counted.",
+        "pass": [
+          "wilson"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "league"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=33",
+        "sources": [
+          {
+            "label": "from Article II, Section 1, of the U.S. Constitution: The Electoral College · p. 33",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=33"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 34",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=34"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 38",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=38"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "The rhetoric of Jonathan Edwards",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "A proposal for three republics"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "The rhetoric of Jonathan Edwards",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "A proposal for three republics"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "A proposal for three republics"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “Lake of burning Brimstone”?",
+              "answers": [
+                "The rhetoric of Jonathan Edwards",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Recall the speaker who used fear to persuade.",
+              "work": "The rhetoric of Jonathan Edwards"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "The rhetoric of Jonathan Edwards",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            }
+          ]
+        ],
+        "requires": [
+          "league"
+        ],
+        "sheets": [
+          [
+            [
+              "Who determined how to appoint electors, and how many did each state get?",
+              "The state legislature determined the method. The number equaled senators plus representatives."
+            ],
+            [
+              "Trace the votes from the electors’ meeting to the count.",
+              "Mentions state ballots and certified lists sent to the Senate president, then opening and counting before both houses."
+            ],
+            [
+              "Each state had two senators. How might that part of the formula help smaller states?",
+              "The equal two-seat component gives small states weight beyond their population share. Accept equivalent reasoning."
+            ]
+          ]
+        ]
+      },
+      "wilson": {
+        "title": "James Wilson defends the Constitution",
+        "example": "In 1787 James Wilson answers critics who say the proposed Constitution would destroy state governments. He argues that the federal plan depends on them. State legislatures direct the selection of presidential electors and choose senators. Voters in each state choose representatives. Wilson is describing the original plan.",
+        "pass": [
+          "cicero"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "electors"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=36",
+        "sources": [
+          {
+            "label": "from Speech in the House Yard · p. 36",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=36"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 37",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=37"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 41",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=41"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "John Adams and the rule of law",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "The original Electoral College"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "John Adams and the rule of law",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "The original Electoral College"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "The original Electoral College"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “an Empire of Laws, and not of men”?",
+              "answers": [
+                "John Adams and the rule of law",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Which writer defines a republic?",
+              "work": "John Adams and the rule of law"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "John Adams and the rule of law",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            }
+          ]
+        ],
+        "requires": [
+          "electors"
+        ],
+        "sheets": [
+          [
+            [
+              "What did Wilson’s critics fear would happen to state governments?",
+              "They feared a deliberate reduction of state power leading to elimination of state governments."
+            ],
+            [
+              "Who chose senators and who chose representatives under this plan?",
+              "State legislatures chose senators. State voters elected representatives."
+            ],
+            [
+              "Use one appointment to explain Wilson’s reply to the critics.",
+              "Shows that a federal office depended on a state institution. Explains why eliminating it would undermine the federal plan itself."
+            ]
+          ]
+        ]
+      },
+      "cicero": {
+        "title": "John Adams reads Cicero",
+        "example": "Writing to Benjamin Rush in 1805, John Adams says that Cicero’s letters and speeches reveal the “true Character of the times” and the passions of the people who shaped Rome. Reading about Cicero again reminds Adams of the recent history of his own country. “Change the Names and every Anecdote will be applicable to Us.”",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "wilson"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=38",
+        "sources": [
+          {
+            "label": "from Letter from John Adams to Benjamin Rush · p. 38",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=38"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 39",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=39"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 43",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=43"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The Articles of Confederation",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The Articles of Confederation",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “No State, without the Consent of the united States”?",
+              "answers": [
+                "The Articles of Confederation",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Recall the restriction on treaties.",
+              "work": "The Articles of Confederation"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The Articles of Confederation",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            }
+          ]
+        ],
+        "requires": [
+          "wilson"
+        ],
+        "sheets": [
+          [
+            [
+              "Why does Adams think we know so much about Cicero’s time?",
+              "Letters and speeches survive and reveal motives or feelings as well as events."
+            ],
+            [
+              "What does Adams mean by “Change the Names”?",
+              "He sees parallels between Roman stories and events in the American republic despite different people."
+            ],
+            [
+              "What does this letter suggest about why Adams read history?",
+              "History can illuminate the present. Supports that inference with his comparison of Rome and the United States."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Foundations of Freedom DBQ Workbook",
+    "subject": "Social Studies",
+    "packet": {
+      "shortContext": true,
+      "index": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "Foundations of Freedom · Core Knowledge Foundation & Louisiana Dept. of Education · Adapted · CC BY-NC-SA 4.0"
+    },
+    "id": "civics",
+    "level": "High school · Civics",
+    "title": "Foundations of Freedom"
+  },
   "motion": {
     "entry": "displacement",
     "guidance": {

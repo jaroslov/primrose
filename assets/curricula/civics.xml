@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="civics" version="1" kind="equations" level="High school · Civics" subject="Social Studies" title="Foundations of Freedom" textbook="Foundations of Freedom DBQ Workbook">
+  <s:credit>This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. © 2025 Louisiana Department of Education and Core Knowledge Foundation. Primrose condensed and translated texts and questions and adapted scoring notes. CC BY-NC-SA 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You compared arguments about government.</c:completion>
+    <c:teacher>Check the interpretation and the evidence separately.</c:teacher>
+    <c:parent>Reading civic arguments</c:parent>
+    <c:goal>Explain an argument in its historical setting.</c:goal>
+    <c:activity>Which detail would convince a reader?</c:activity>
+    <c:hint>Distinguish what the author says from what you infer.</c:hint>
+  </c:guidance>
+  <c:mastery required="peace metals resistance sermon laws articles league electors wilson cicero" />
+</c:curriculum>

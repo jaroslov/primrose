@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="peace">
+  <w:title>The Great Law of Peace</w:title>
+  <w:example>In the Haudenosaunee council, the Mohawk and Seneca first agree on a decision. The Oneida and Cayuga then deliberate together. The two sides send their decisions to the Onondaga, the Fire Keepers. If both sides agree, the Fire Keepers confirm the decision. If they disagree, the Fire Keepers can choose one decision or propose another.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=11" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from The Haudenosaunee Great Law of Peace · p. 11" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=11" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 12" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=12" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 16" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=16" />
+    <s:assessment id="1" page="12" key="16" />
+    <s:assessment id="2" page="12" key="16" />
+    <s:assessment id="3" page="12" key="16" />
+  </s:reading>
+  <w:gate competency="civics" level="peace" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Pairs Mohawk with Seneca and Oneida with Cayuga.">Which nations make up each side?</w:item>
+      <w:item id="2" answer="The Fire Keepers weigh the decisions. They may choose one or propose an alternative.">What happens if the two sides disagree?</w:item>
+      <w:item id="3" answer="All five participate at distinct stages. Explains how the nations share authority in a confederacy.">How does this process distribute authority among five nations?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="articles">
+  <w:title>The Articles of Confederation</w:title>
+  <w:example>Article VI says no state may make a treaty with a foreign power without the consent of “the united States, in congress assembled.” Article XIII says a change to the Articles needs agreement in Congress and confirmation by the legislatures of every state.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=26" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from The Articles of Confederation · p. 26" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=26" />
+    <s:reference id="2" label="from The Articles of Confederation · p. 27" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=27" />
+    <s:reference id="3" label="Q1, Q2 · p. 28" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=28" />
+    <s:reference id="4" label="Key Q1, Q2 · p. 32" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=32" />
+    <s:reference id="5" label="Q3 · p. 29" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=29" />
+    <s:reference id="6" label="Key Q3 · p. 33" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=33" />
+    <s:assessment id="1" page="28" key="32" />
+    <s:assessment id="2" page="28" key="32" />
+    <s:assessment id="3" page="29" key="33" />
+  </s:reading>
+  <w:gate competency="civics" level="articles" after="laws" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The separate states act together as members of a confederation. Cites a shared decision.">What does “united” suggest about the relationship among the states?</w:item>
+      <w:item id="2" answer="An individual state needs collective consent for a foreign treaty. Explains the unified approach.">How does Article VI limit a state’s independence in foreign affairs?</w:item>
+      <w:item id="3" answer="Yes. Every state legislature must confirm, so one refusal prevents a change.">Could one state block an amendment? Explain using Article XIII.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

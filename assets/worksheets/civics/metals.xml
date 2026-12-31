@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="metals">
+  <w:title>Plato’s myth of the metals</w:title>
+  <w:example>In the Republic, Plato imagines a story citizens might be told. Gold marks rulers, silver their helpers, and brass and iron farmers and craftspeople. But “a golden parent may have a silver son, or a silver parent a golden son.” A ruler’s child may move down in rank, and an artisan’s child may rise.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=14" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from The Republic · p. 14" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=14" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 15" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=15" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 19" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=19" />
+    <s:assessment id="1" page="15" key="19" />
+    <s:assessment id="2" page="15" key="19" />
+    <s:assessment id="3" page="15" key="19" />
+  </s:reading>
+  <w:gate competency="civics" level="metals" after="peace" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Identifies roles or ranks and correctly matches two metals to them.">What do the metals represent? Give two examples.</w:item>
+      <w:item id="2" answer="The child should rise in rank because ability can differ from a parent’s.">What should happen if an artisan’s child has a talent for leadership?</w:item>
+      <w:item id="3" answer="No. Connects a change of metal across generations to a change of rank.">Does Plato favor inheriting power automatically? Use a phrase from the story.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

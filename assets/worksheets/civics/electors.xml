@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="electors">
+  <w:title>The original Electoral College</w:title>
+  <w:example>Under the original Article II, each state legislature directed how electors were appointed. Each state received as many electors as its senators and representatives combined. Federal officeholders were excluded. Electors met in their states, voted by ballot and sent signed, certified lists to the president of the Senate. The certificates were opened before both houses and the votes counted.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=33" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Article II, Section 1, of the U.S. Constitution: The Electoral College · p. 33" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=33" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 34" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=34" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 38" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=38" />
+    <s:assessment id="1" page="34" key="38" />
+    <s:assessment id="2" page="34" key="38" />
+    <s:assessment id="3" page="34" key="38" />
+  </s:reading>
+  <w:gate competency="civics" level="electors" after="league" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The state legislature determined the method. The number equaled senators plus representatives.">Who determined how to appoint electors, and how many did each state get?</w:item>
+      <w:item id="2" answer="Mentions state ballots and certified lists sent to the Senate president, then opening and counting before both houses.">Trace the votes from the electors’ meeting to the count.</w:item>
+      <w:item id="3" answer="The equal two-seat component gives small states weight beyond their population share. Accept equivalent reasoning.">Each state had two senators. How might that part of the formula help smaller states?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

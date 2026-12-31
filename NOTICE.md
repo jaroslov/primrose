@@ -175,3 +175,25 @@ to tables, and added practice and grading criteria. The adaptations use
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 The original OpenSciEd material retains [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 No publisher illustrations or original PDFs are distributed with these rooms.
+
+## High school civics
+
+Primrose adapts Unit 1 of the Louisiana Department of Education’s
+[Foundations of Freedom](https://doe.louisiana.gov/educators/instructional-support/foundations-of-freedom)
+DBQ Workbook, [student edition](https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf)
+and [teacher edition](https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf).
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) and the additions from the Louisiana Department
+of Education, made available through licensing under a Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License. This does
+not in any way imply that the Core Knowledge Foundation or the Louisiana
+Department of Education endorses this work.
+
+© 2025 the Louisiana Department of Education for the additions to CKHG and
+the Core Knowledge Foundation for its predecessor work CKHG. Primrose
+condensed and translated selected passages and prompts, adapted grading
+criteria and added source recognition practice. Adaptations use
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+See the cited workbook pages for individual source credits. The original
+maps, cartoons and PDF files are excluded.

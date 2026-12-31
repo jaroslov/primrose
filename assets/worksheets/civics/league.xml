@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="league">
+  <w:title>A proposal for three republics</w:title>
+  <w:example>In 1787 an anonymous writer in “Reason” proposed three republics joined in a permanent alliance for defense. Each would fear being conquered if the others fell. Governing one vast territory, the writer argued, would require great powers, especially for the chief executive, perhaps greater than democracy allowed.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=30" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from “Reason: A Thought for the Delegates to the Convention, to Be Held at Philadelphia” · p. 30" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=30" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 31" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=31" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 35" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=35" />
+    <s:assessment id="1" page="31" key="35" />
+    <s:assessment id="2" page="31" key="35" />
+    <s:assessment id="3" page="31" key="35" />
+  </s:reading>
+  <w:gate competency="civics" level="league" after="articles" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Three republics joined in a lasting alliance for mutual defense.">What alternative to one national government does the writer propose?</w:item>
+      <w:item id="2" answer="Self-preservation motivates cooperation because the defeat of one increases danger to the others.">Why would each republic have a reason to defend the others?</w:item>
+      <w:item id="3" answer="Governing a large territory could concentrate excessive power in the executive. Attributes this concern to the writer.">How might the size of the territory threaten democratic government?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

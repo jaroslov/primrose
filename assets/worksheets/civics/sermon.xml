@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sermon">
+  <w:title>The rhetoric of Jonathan Edwards</w:title>
+  <w:example>In a 1741 sermon, Jonathan Edwards tells his listeners that only God holds them above a “Lake of burning Brimstone.” He pictures a pit with a “wide gaping Mouth.” People credit their health and their own precautions for their safety, he says, but these would be as useless as thin air if God withdrew his hand.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=20" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from “Sinners in the Hands of an Angry God” · p. 20" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=20" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 21" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=21" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 25" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=25" />
+    <s:assessment id="1" page="21" key="25" />
+    <s:assessment id="2" page="21" key="25" />
+    <s:assessment id="3" page="21" key="25" />
+  </s:reading>
+  <w:gate competency="civics" level="sermon" after="resistance" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Attributes the belief to Edwards. His audience should recognize dependence on divine help.">What did Edwards want his listeners to believe about their safety?</w:item>
+      <w:item id="2" answer="Links a specific image such as the burning lake to fear or urgency. Accept other supported readings.">Choose one image. What feeling might it provoke, and how?</w:item>
+      <w:item id="3" answer="They credit their own health or care and overlook the protection Edwards attributes to God. Assess interpretation, not belief.">According to Edwards, why do people underestimate danger?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>
