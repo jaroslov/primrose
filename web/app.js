@@ -87,7 +87,8 @@ function render() {
   canvas.width = 1;
   attachInkCanvas(canvas, page.strokes, save, events.signal,select('main section'));
   worksheetGestures(select('main section'),room,page,save,events.signal);
-  statusLine.textContent='Write inside the dots. Tap or swipe inward from blue for a drill or green for paper.';
+  statusLine.textContent=window.worksheetLocale?.lang==='vi'?'Viết trong khung nét chấm. Vuốt vào từ thanh xanh dương để luyện tập hoặc thanh xanh lá để thêm giấy.':
+    window.worksheetLocale?.lang==='es'?'Escribe dentro del área punteada. Desliza hacia dentro desde la barra azul para practicar o la verde para añadir papel.':'Write inside the dots. Tap or swipe inward from blue for a drill or green for paper.';
 }
 
 eraser.onclick = () => {

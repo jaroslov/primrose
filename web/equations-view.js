@@ -88,7 +88,7 @@ function decorate(section,{room,seed,native,level}) {
       reading.rel='noopener';
     }
     if(node.assignment){
-      const extra=add($('#tools'),'a','Bluebonnet assignment');
+      const extra=add($('#tools'),'a',window.worksheetLocale?.text('Bluebonnet assignment') || 'Bluebonnet assignment');
       extra.id='extra-practice';
       extra.href='assignment.html?course='+courseId+'&room='+room+'&from=learner';
       extra.target='_blank';

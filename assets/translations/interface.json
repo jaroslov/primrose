@@ -1,0 +1,274 @@
+{
+  "Show me": {
+    "es": "Ayuda",
+    "vi": "Hướng dẫn"
+  },
+  "Find a curriculum": {
+    "es": "Busca un curso",
+    "vi": "Tìm chương trình học"
+  },
+  "Open a subject, then a grade or topic. Use Grade to narrow the math list.": {
+    "es": "Abre una materia y elige un grado o tema. Filtra matemáticas por grado.",
+    "vi": "Mở một môn rồi chọn lớp hoặc chủ đề. Lọc các khóa toán theo lớp."
+  },
+  "Open a worksheet": {
+    "es": "Abre una hoja",
+    "vi": "Mở phiếu bài tập"
+  },
+  "Choose a set if available. Preview the page and check the key below.": {
+    "es": "Si hay varias versiones, elige una. Revisa la hoja y las respuestas.",
+    "vi": "Chọn bộ đề nếu có. Xem trước phiếu và kiểm tra đáp án bên dưới."
+  },
+  "Read “Try together” and open a preview. Preview work lasts until you leave.": {
+    "es": "Lee «Para hacer juntos» y abre la vista previa. El trabajo se pierde al salir.",
+    "vi": "Đọc phần “Cùng thử” rồi mở bản xem trước. Bài làm sẽ mất khi rời trang."
+  },
+  "Try worksheet opens a temporary copy. Start or resume the course to keep progress.": {
+    "es": "«Probar hoja» abre una copia temporal. Empieza o continúa el curso para guardar tus avances.",
+    "vi": "“Làm thử” mở một bản tạm thời. Bắt đầu hoặc tiếp tục khóa học để lưu tiến độ."
+  },
+  "Expand the course and pick a room to see its worksheet link.": {
+    "es": "Abre el curso y elige una sala para ver el enlace a la hoja.",
+    "vi": "Mở khóa học và chọn một phòng để xem liên kết đến phiếu bài tập."
+  },
+  "Keep your progress": {
+    "es": "Guarda tu progreso",
+    "vi": "Lưu tiến độ"
+  },
+  "Start or resume a course here. Work stays in this browser on this device.": {
+    "es": "Empieza o continúa un curso aquí. El trabajo se guarda en este navegador y dispositivo.",
+    "vi": "Bắt đầu hoặc tiếp tục khóa học ở đây. Bài làm được lưu trong trình duyệt trên thiết bị này."
+  },
+  "Open a grade and course to find Start course.": {
+    "es": "Elige un grado y un curso para empezar.",
+    "vi": "Mở lớp rồi chọn khóa học để bắt đầu."
+  },
+  "Review graded work": {
+    "es": "Revisa el trabajo calificado",
+    "vi": "Xem bài đã chấm"
+  },
+  "See family progress": {
+    "es": "Consulta el progreso",
+    "vi": "Xem tiến độ"
+  },
+  "Open the course report to inspect returned work.": {
+    "es": "Abre el informe del curso para revisar los trabajos devueltos.",
+    "vi": "Mở báo cáo khóa học để xem bài đã trả."
+  },
+  "Open the family summary for this course.": {
+    "es": "Abre el resumen familiar del curso.",
+    "vi": "Mở bản tóm tắt khóa học cho gia đình."
+  },
+  "Choose a subject on the Room map. Switch roles there.": {
+    "es": "Elige una materia en el mapa de salas. Allí puedes cambiar de función.",
+    "vi": "Chọn môn trên sơ đồ phòng. Em cũng có thể đổi vai trò ở đó."
+  },
+  "Write an answer": {
+    "es": "Escribe una respuesta",
+    "vi": "Viết câu trả lời"
+  },
+  "Write inside the dots with a finger, pen or mouse. Use Eraser to correct a stroke.": {
+    "es": "Escribe dentro del área punteada con el dedo, lápiz o ratón. Usa el borrador para corregir un trazo.",
+    "vi": "Viết trong khung nét chấm bằng ngón tay, bút hoặc chuột. Dùng tẩy để sửa nét viết."
+  },
+  "Use a pen or mouse on the worksheet. Open paper for more space.": {
+    "es": "Usa un lápiz o ratón. Abre una página si necesitas más espacio.",
+    "vi": "Dùng bút hoặc chuột để viết. Mở giấy để có thêm chỗ."
+  },
+  "More writing space": {
+    "es": "Más espacio para escribir",
+    "vi": "Thêm chỗ viết"
+  },
+  "Tap the green edge or swipe left from it. Use + Page for more space.": {
+    "es": "Toca el borde verde o desliza desde él hacia la izquierda. Pulsa + Página para añadir espacio.",
+    "vi": "Chạm vào cạnh xanh lá hoặc vuốt từ đó sang trái. Nhấn + Trang để có thêm chỗ."
+  },
+  "Practice a similar problem": {
+    "es": "Practica un problema parecido",
+    "vi": "Luyện bài tương tự"
+  },
+  "Tap the blue edge or swipe right from it. Drills are ungraded. Tap outside to return.": {
+    "es": "Toca el borde azul o desliza desde él hacia la derecha. La práctica no se califica. Toca fuera para volver.",
+    "vi": "Chạm cạnh xanh dương hoặc vuốt từ đó sang phải. Bài luyện tập không tính điểm. Chạm bên ngoài để quay lại."
+  },
+  "Save a copy": {
+    "es": "Guarda una copia",
+    "vi": "Lưu bản sao"
+  },
+  "This preview disappears when you leave. Open Print and choose Save as PDF. Include every page, especially the grading instructions.": {
+    "es": "La vista previa se pierde al salir. Elige Imprimir y luego Guardar como PDF. Incluye todas las páginas, sobre todo las instrucciones de evaluación.",
+    "vi": "Bản xem trước sẽ mất khi rời trang. Chọn In rồi Lưu dưới dạng PDF. Giữ tất cả các trang, nhất là hướng dẫn chấm bài."
+  },
+  "Drafts stay in this browser. Open Print and choose Save as PDF. Include every page, especially the grading instructions.": {
+    "es": "Los borradores se guardan en este navegador. Elige Imprimir y luego Guardar como PDF. Incluye todas las páginas, sobre todo las instrucciones de evaluación.",
+    "vi": "Bản nháp được lưu trong trình duyệt. Chọn In rồi Lưu dưới dạng PDF. Giữ tất cả các trang, nhất là hướng dẫn chấm bài."
+  },
+  "Get a grade and open it here": {
+    "es": "Solicita una evaluación y ábrela aquí",
+    "vi": "Gửi chấm bài và mở kết quả ở đây"
+  },
+  "Send all pages to your teacher or AI grader. Ask them to follow the last page and return a graded PDF. Open it here before editing your answers.": {
+    "es": "Envía todas las páginas al docente o al evaluador de IA. Pídele que siga la última página y devuelva un PDF calificado. Ábrelo aquí antes de editar tus respuestas.",
+    "vi": "Gửi tất cả các trang cho giáo viên hoặc AI chấm bài. Yêu cầu làm theo hướng dẫn ở trang cuối và trả lại PDF đã chấm. Mở tệp ở đây trước khi sửa bài."
+  },
+  "Turn automatic hints on": {
+    "es": "Activar sugerencias",
+    "vi": "Bật gợi ý tự động"
+  },
+  "Turn automatic hints off": {
+    "es": "Desactivar sugerencias",
+    "vi": "Tắt gợi ý tự động"
+  },
+  "Reset hints only": {
+    "es": "Restablecer solo las sugerencias",
+    "vi": "Chỉ đặt lại gợi ý"
+  },
+  "Shared paper": {
+    "es": "Papel compartido",
+    "vi": "Giấy dùng chung"
+  },
+  "‹ Previous": {
+    "es": "‹ Anterior",
+    "vi": "‹ Trước"
+  },
+  "Next ›": {
+    "es": "Siguiente ›",
+    "vi": "Tiếp ›"
+  },
+  "+ Page": {
+    "es": "+ Página",
+    "vi": "+ Trang"
+  },
+  "Paper style": {
+    "es": "Tipo de papel",
+    "vi": "Loại giấy"
+  },
+  "Ruled": {
+    "es": "Rayado",
+    "vi": "Kẻ dòng"
+  },
+  "Dotted": {
+    "es": "Punteado",
+    "vi": "Chấm"
+  },
+  "Graph": {
+    "es": "Cuadriculado",
+    "vi": "Ô vuông"
+  },
+  "Eraser": {
+    "es": "Borrador",
+    "vi": "Tẩy"
+  },
+  "Undo": {
+    "es": "Deshacer",
+    "vi": "Hoàn tác"
+  },
+  "Finger ink": {
+    "es": "Escribir con el dedo",
+    "vi": "Viết bằng tay"
+  },
+  "Zoom in": {
+    "es": "Ampliar",
+    "vi": "Phóng to"
+  },
+  "Fit page": {
+    "es": "Ajustar página",
+    "vi": "Vừa trang"
+  },
+  "Close paper": {
+    "es": "Cerrar papel",
+    "vi": "Đóng giấy"
+  },
+  "Assignment ↑": {
+    "es": "Tarea ↑",
+    "vi": "Bài tập ↑"
+  },
+  "Current": {
+    "es": "Actual",
+    "vi": "Hiện tại"
+  },
+  "Needs review": {
+    "es": "Requiere revisión",
+    "vi": "Cần xem lại"
+  },
+  "✓ Demonstrated": {
+    "es": "✓ Dominado",
+    "vi": "✓ Đã đạt"
+  },
+  "Start here": {
+    "es": "Empieza aquí",
+    "vi": "Bắt đầu ở đây"
+  },
+  "Review": {
+    "es": "Repasar",
+    "vi": "Ôn tập"
+  },
+  "Try together": {
+    "es": "Para hacer juntos",
+    "vi": "Cùng thử"
+  },
+  "Family summary": {
+    "es": "Resumen familiar",
+    "vi": "Tóm tắt cho gia đình"
+  },
+  "Course report": {
+    "es": "Informe del curso",
+    "vi": "Báo cáo khóa học"
+  },
+  "Original lesson": {
+    "es": "Lección original",
+    "vi": "Bài học gốc"
+  },
+  "Reading index": {
+    "es": "Índice de lecturas",
+    "vi": "Mục lục bài đọc"
+  },
+  "Bluebonnet assignment": {
+    "es": "Tarea de Bluebonnet",
+    "vi": "Bài tập Bluebonnet"
+  },
+  "Practice again": {
+    "es": "Volver a practicar",
+    "vi": "Luyện lại"
+  },
+  "Send all pages to your teacher or AI grader. Ask them to follow the last page and return a graded PDF. Open it here before editing your answers. Keep this preview open.": {
+    "es": "Envía todas las páginas al docente o al evaluador de IA. Pídele que siga la última página y devuelva un PDF calificado. Ábrelo aquí antes de editar tus respuestas. Mantén abierta esta vista previa.",
+    "vi": "Gửi tất cả các trang cho giáo viên hoặc AI chấm bài. Yêu cầu làm theo hướng dẫn ở trang cuối và trả lại PDF đã chấm. Mở tệp ở đây trước khi sửa bài. Giữ bản xem trước này mở."
+  },
+  "Keep the minus sign": {
+    "es": "Conserva el signo menos",
+    "vi": "Giữ dấu trừ"
+  },
+  "Keep the fraction in order": {
+    "es": "Mantén el orden de la fracción",
+    "vi": "Giữ đúng thứ tự tử và mẫu"
+  },
+  "Supporting practice · Ungraded": {
+    "es": "Práctica de apoyo · Sin calificación",
+    "vi": "Bài luyện bổ trợ · Không chấm điểm"
+  },
+  "Print / Save PDF": {
+    "es": "Imprimir / Guardar PDF",
+    "vi": "In / Lưu PDF"
+  },
+  "Room map": {
+    "es": "Mapa de salas",
+    "vi": "Sơ đồ phòng"
+  },
+  "Copy each expression, then simplify it.": {
+    "es": "Copia cada expresión y luego simplifícala.",
+    "vi": "Chép từng biểu thức rồi rút gọn."
+  },
+  "Check your work": {
+    "es": "Comprueba tus resultados",
+    "vi": "Kiểm tra bài làm"
+  },
+  "Copy the whole expression before simplifying. Circle each minus sign. In −(3²) the minus is outside the power. In (−3)² it is part of the base.": {
+    "es": "Copia toda la expresión antes de simplificar. Encierra cada signo menos en un círculo. En −(3²) el signo queda fuera de la potencia. En (−3)² forma parte de la base.",
+    "vi": "Chép cả biểu thức trước khi rút gọn. Khoanh từng dấu trừ. Trong −(3²), dấu trừ nằm ngoài lũy thừa. Trong (−3)², dấu trừ thuộc cơ số."
+  },
+  "Label the top and bottom before you flip. A negative exponent asks for a reciprocal. For example, (2/3)⁻² = (3/2)² = 9/4.": {
+    "es": "Identifica el numerador y el denominador antes de invertir la fracción. Un exponente negativo indica que debes usar el recíproco. Por ejemplo, (2/3)⁻² = (3/2)² = 9/4.",
+    "vi": "Ghi rõ tử và mẫu trước khi đảo phân số. Số mũ âm yêu cầu lấy nghịch đảo. Ví dụ, (2/3)⁻² = (3/2)² = 9/4."
+  }
+}

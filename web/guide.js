@@ -1,5 +1,6 @@
 // Contextual help is private browser UI. No worksheet, grade or learner IDs here.
 (()=>{
+  const translate=s=>window.worksheetLocale?.text(s) || s;
   const find=s=>document.querySelector(s);
   const map=!!find('#branches');
   const preview=!!find('.preview');
@@ -32,7 +33,7 @@
   const tools=make(find('header'),'div');
   tools.id='guide-tools';
   const toggle=make(tools,'button','guide-toggle');
-  toggle.textContent='Show me';
+  toggle.textContent=translate('Show me');
   const menu=make(tools,'div');
   menu.id='guide-menu';
   menu.hidden=true;
@@ -133,8 +134,8 @@
     demonstrated.add(name);
     active=el;
     note.replaceChildren();
-    make(note,'b').textContent=title;
-    if(!familiar) note.append(copy);
+    make(note,'b').textContent=translate(title);
+    if(!familiar) note.append(translate(copy));
     note.className=mark.className=familiar?'familiar':'';
     mark.dataset.tip=name;
     mark.style.setProperty('--travel',({paper:'-74px',drill:'74px'})[name]||'0px');
@@ -150,7 +151,7 @@
   }
   function option(label,action,setting=false){
     const b=make(menu,'button',setting?'guide-setting':'');
-    b.textContent=label;
+    b.textContent=translate(label);
     b.onclick=()=>{close();toggle.focus({preventScroll:true});action()};
   }
   toggle.onclick=()=>{

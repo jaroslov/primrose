@@ -560,7 +560,7 @@ browser state for transfer. Returned PDFs alone do not restore that state.
 ## Worksheet translations
 
 English worksheet assets define the rooms, variants, figures, scoring and routes.
-A practice workbook can opt in to Spanish and Vietnamese through
+Math is included by default. Other practice workbooks can opt in through
 `assets/translations/<course>.json`. Language Arts is independent of this setting.
 
 Run `python3 scripts/translations.py matter > /tmp/matter.json` to prepare
@@ -573,8 +573,25 @@ file in `assets/translations/` and run `python3 publish.py`. Missing translation
 for covered fields stop publication. Run `node tests/translations-browser.cjs`
 against the local site with PRIMROSE_URL set to the site root.
 
-Coverage includes course and room titles, levels, examples, passages, directions,
-parent prompts and questions. Inspect any additional diagrams, drill decks,
-readings and source PDFs separately. Those resources and the grading protocol
-retain their source language. The map selector saves a browser preference.
-A translated worksheet asks the grader to respond in the selected language.
+### Math
+
+Run `python3 scripts/translations.py math > /tmp/math.json` to refresh the
+shared catalog for practice workbooks, Addition, Ratios, Equations and the
+built-in Algebra 1 cards. Review the changes and save them to
+`assets/translations/math.json`. Integer Operations retains its existing
+`integers.json` catalog and the single-expression convention above.
+
+The compiler replaces mathematical spans with numbered slots before lookup.
+For instance, `Solve −2(x+3)≤4.` becomes `Solve {0}.`. Use each slot exactly once
+in order. The publisher restores the original notation for each variant.
+It rejects missing text, changed slot order, extra digits, unbalanced changes
+to parentheses, changes to selected math symbols and duplicate drill choices.
+Check the actual meaning, units, diagram captions, mathematical vocabulary and
+answer choices during review. Automated validation cannot verify translation
+quality. The initial Spanish and Vietnamese catalogs are machine-assisted drafts.
+
+The map remembers the browser language. A direct worksheet URL can override it
+with `?lang=es` or `?lang=vi`. Both versions use the same room, variant, ink,
+grading identity and history. Translated sheets ask for feedback in the selected
+language. Original references, external AutoTutor activities, teacher keys and
+the machine grading protocol retain their source language.

@@ -1,3 +1,4 @@
+import json
 import shutil
 import tempfile
 import unittest
@@ -20,11 +21,20 @@ class AssetTests(unittest.TestCase):
     def test_checked_in_browser_data(self):
         publish.publish(self.base, publish.ROOT/'web', True)
 
+    def translate_edit(self, source, es, vi):
+        from compiler.math_languages import template
+        path = self.base/'translations/math.json'
+        catalog = json.loads(path.read_text())
+        key, _ = template(source)
+        catalog[key] = dict(es=es, vi=vi)
+        path.write_text(json.dumps(catalog))
+
     def test_generated_room_map(self):
         folder = self.base/'worksheets/addition'
         worksheet = ET.parse(folder/'ten.xml')
         worksheet.find(publish.W+'title').text = 'Ten & <more>'
         worksheet.write(folder/'ten.xml')
+        self.translate_edit('Ten & <more>', 'Diez & {0}más>', 'Mười & {0}nữa>')
         worksheet.getroot().set('id', 'extra')
         worksheet.write(folder/'extra.xml')
 
@@ -51,6 +61,7 @@ class AssetTests(unittest.TestCase):
         tree = ET.parse(path)
         tree.find(publish.W+'example').text = 'Reviewed example'
         tree.write(path, encoding='utf-8')
+        self.translate_edit('Reviewed example', 'Ejemplo revisado', 'Ví dụ đã duyệt')
         with patch.object(proposals, 'PROPOSALS', self.base.parent/'proposals'):
             proposals.propose(files)
             proposals.propose(files, check=True)

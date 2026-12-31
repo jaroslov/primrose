@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 import shutil
 import tempfile
@@ -17,6 +18,12 @@ class MergeTests(unittest.TestCase):
         self.base = shutil.copytree(publish.ROOT/'assets', root/'base')
         self.ours = shutil.copytree(self.base, root/'ours')
         self.theirs = shutil.copytree(self.base, root/'theirs')
+        catalog = self.ours/'translations/math.json'
+        localized = json.loads(catalog.read_text())
+        localized.update({'New title':dict(es='Título nuevo', vi='Tiêu đề mới'),
+                          'ours':dict(es='nuestro', vi='của chúng ta'),
+                          'theirs':dict(es='suyo', vi='của họ')})
+        catalog.write_text(json.dumps(localized))
         self.out = root/'review'
         self.name = 'worksheets/equations/add.xml'
 

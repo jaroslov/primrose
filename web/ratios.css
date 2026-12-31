@@ -104,3 +104,8 @@ section.generated.history-review h1{font-size:3.5cqw;line-height:1.12}
 section.generated.plotted-example :is(h1,.example,.direction){margin-right:49cqw}
 section.generated.plotted-example .example>svg{position:absolute;right:6cqw;top:5cqw;width:41cqw;height:41cqw}
 section.generated.plotted-example ol{grid-template-rows:1fr 1fr 1.2fr}
+/* Leave the answer grid fixed so saved strokes keep their coordinates. */
+section[lang]:not([lang=en]).generated:not(.reading-pair) small{padding-top:2.5cqw;letter-spacing:.06em}
+section[lang]:not([lang=en]).generated:not(.reading-pair) h1{font-size:3.65cqw;line-height:1.07}
+section[lang]:not([lang=en]).generated.long-title h1{font-size:3.1cqw}
+section[lang]:not([lang=en]).generated:not(.reading-pair) .direction{margin-top:.8cqw;line-height:1.23}

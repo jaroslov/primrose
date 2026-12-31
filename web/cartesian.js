@@ -1,5 +1,6 @@
 // Plot mathematical coordinates directly in the worksheet's SVG layer.
 function cartesian(parent,{bounds,plots,label,xLabel='x',yLabel='y'}){
+  if(globalThis.worksheetLocale) label=worksheetLocale.graphLabel(label);
   const ns='http://www.w3.org/2000/svg';
   function draw(parent,tag,attrs,text){
     const el=document.createElementNS(ns,tag);

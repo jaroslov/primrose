@@ -252,6 +252,7 @@ function attachPaper(state, save, signal, initial, writing=false, inline=null) {
   holder.append(toolbar,viewport,print);
   const pages=state.paper || (writing ? [[]] : []);
   // Older portfolios have stroke arrays with no style. They were always ruled.
+  const translate=s=>window.worksheetLocale?.text(s) || s;
   const styles=state.paperStyles || pages.map(()=>state.paper?'ruled':initial);
   function persist(){
     state.paper=pages;
@@ -262,7 +263,7 @@ function attachPaper(state, save, signal, initial, writing=false, inline=null) {
   const undoStacks=new Map();
   function button(title,fn,parent=toolbar) {
     const b=document.createElement('button');
-    b.textContent=title;
+    b.textContent=translate(title);
     b.onclick=fn;
     parent.append(b);
     return b;
@@ -285,8 +286,8 @@ function attachPaper(state, save, signal, initial, writing=false, inline=null) {
   const forward=button('Next ›',()=>{index++;show()});
   button('+ Page',append);
   const picker=document.createElement('select');
-  picker.setAttribute('aria-label','Paper style');
-  for(const name of ['Ruled','Dotted','Graph']) picker.add(new Option(name,name.toLowerCase()));
+  picker.setAttribute('aria-label',translate('Paper style'));
+  for(const name of ['Ruled','Dotted','Graph']) picker.add(new Option(translate(name),name.toLowerCase()));
   picker.onchange=()=>{
     styles[index]=picker.value;
     paper.querySelector('svg').replaceWith(notebookPage([],index,pages.length,inline?.number,picker.value));
@@ -315,7 +316,7 @@ function attachPaper(state, save, signal, initial, writing=false, inline=null) {
   touch.setAttribute('aria-pressed','false');
   const zoom=button('Zoom in',()=>{
     const large=paper.classList.toggle('large');
-    zoom.textContent=large?'Fit page':'Zoom in';
+    zoom.textContent=translate(large?'Fit page':'Zoom in');
   });
   if(inline) button('Close paper',inline.close);
   else button('Assignment ↑',()=>window.scrollTo(0,0));

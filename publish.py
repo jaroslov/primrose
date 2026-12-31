@@ -11,6 +11,7 @@ from compiler import sentence, precalculus, writing, unt, bayou, history, earnes
 from graph import compile_graph, read_nodes
 from compiler.embedded import source_page
 from compiler.translations import compile_translations
+from compiler.math_languages import localize
 from string import Template
 import xml.etree.ElementTree as ET
 
@@ -296,7 +297,7 @@ def equations(base, allowed=None, name='equations'):
 
 
 def practice_page(name, book, base):
-    translated = (base/'translations'/f'{name}.json').is_file()
+    translated = book.get('subject','Math') == 'Math' or (base/'translations'/f'{name}.json').is_file()
     if book.get('textbook'):
         footer = f'  <a id="original">{escape(book["textbook"])}</a> · {escape(book["credit"])}\n'
         if book.get('packet'):
@@ -773,8 +774,18 @@ def artifacts(base, allowlist=None):
         from compiler.thompson_reader import render as reader
         pages.update(reader(base,practice))
     translations = compile_translations(base, practice)
+    interface = json.loads((base/'translations/interface.json').read_text())
+    math_catalog = json.loads((base/'translations/math.json').read_text())
+    decks = {}
+    for locale, courses in translations.items():
+        localized, decks[locale] = localize(books, COURSE_PAGES, drills, math_catalog, locale)
+        courses.update(localized)
+        missing = [name for name,book in books.items()
+                   if book.get('subject','Math')=='Math' and name not in courses]
+        require(not missing, f'Missing {locale} math courses: {missing}')
     outputs = {
-        'translations.js': script('worksheetTranslations', translations),
+        'translations.js': script('interfaceTranslations',interface)+'const worksheetTranslations = '+json.dumps(translations, ensure_ascii=False, separators=(',',':'))+';\n',
+        'translated-drills.js': 'export default '+json.dumps(decks, ensure_ascii=False, separators=(',',':'))+';\n',
         **pages,
         'map.html': room_map(books),
         'addition-rooms.js':script('additionBook',books['addition'])+'const rooms = additionBook.rooms;\n',

@@ -76,7 +76,7 @@ function describe(el,id,key){
   const locale=window.worksheetLocale?.translations[id] && window.worksheetLocale;
   const seed=Number(el.dataset.seed || 0);
   if(role==='parent'){
-    add(body,'small','Try together');
+    add(body,'small',locale?.text('Try together') || 'Try together');
     add(body,'p',node.parent);
   }else{
     add(body,'small',locale?.example || (role==='teacher'?'Instruction':'How it works'));
@@ -96,12 +96,13 @@ function describe(el,id,key){
       }
     }
   }
-  if(node.assignment) link(actions,'Bluebonnet assignment',
+  if(node.assignment) link(actions,locale?.text('Bluebonnet assignment') || 'Bluebonnet assignment',
     'assignment.html?course='+id+'&room='+key+'&from='+role);
   if(node.sheets?.length>1 && !node.sourcePDF){
     const select=add(actions,'select');
     select.setAttribute('aria-label','Worksheet variant for '+node.title);
-    node.sheets.forEach((_,i)=>select.add(new Option(role==='teacher'?'Seed '+i:'Set '+(i+1),i)));
+    const label=locale?.lang==='vi'?'Đề ':locale?.lang==='es'?'Serie ':'Set ';
+    node.sheets.forEach((_,i)=>select.add(new Option(role==='teacher'?'Seed '+i:label+(i+1),i)));
     select.value=seed;
     preview.href+='&seed='+seed;
     select.onchange=()=>{
@@ -111,7 +112,7 @@ function describe(el,id,key){
     };
   }
   for(const edge of Object.values(node.remediation || {})){
-    link(actions,edge.title,edge.url);
+    link(actions,locale?.text(edge.title) || edge.title,edge.url);
   }
   if(role!=='learner' && books[id].resources){
     const refs=add(body,'div','','info');
@@ -178,6 +179,11 @@ async function refresh(){
       keys.filter(k=>passed.includes(k)).length+' of '+keys.length+' demonstrated';
     const locale=window.worksheetLocale?.translations[id] && window.worksheetLocale;
     if(locale) branch.querySelector('.resume').href=course.url+'?lang='+locale.lang;
+    if(locale && !failed){
+      const passedCount=keys.filter(k=>passed.includes(k)).length;
+      branch.querySelector('.progress').textContent=locale.lang==='es'?
+        passedCount+' de '+keys.length+' dominadas':'Đã đạt '+passedCount+'/'+keys.length;
+    }
     branch.querySelector('.resume').textContent=failed?'Open course':done?'View completion':
       name?(locale?.resume || 'Resume')+' · '+name:(locale?.start || 'Start')+' · '+course.nodes[course.start].title;
     for(const el of branch.querySelectorAll('.room')){
@@ -186,13 +192,13 @@ async function refresh(){
       el.classList.toggle('current',active);
       const status=active?(state.blocked?'Needs review':'Current'):passed.includes(key)?'✓ Demonstrated':
         !state && !failed && key===course.start?'Start here':id==='addition'&&course.nodes[course.start].back===key?'Review':'';
-      el.querySelector('.status').textContent=[course.nodes[key].grade?'Grade '+course.nodes[key].grade:'',status].filter(Boolean).join(' · ');
+      el.querySelector('.status').textContent=[course.nodes[key].grade?(locale?.level('Grade '+course.nodes[key].grade) || 'Grade '+course.nodes[key].grade):'',locale?.text(status) || status].filter(Boolean).join(' · ');
     }
   }
 }
 const grade=document.querySelector('#grade');
 const levels=new Set(Array.from(levelsOnMap,g=>g.dataset.level));
-for(const level of levels) grade.add(new Option(level,level));
+for(const level of levels) grade.add(new Option(window.worksheetLocale?.level(level) || level,level));
 function filterRooms(){
   for(const group of levelsOnMap){
     group.hidden=!!grade.value && group.dataset.level!==grade.value;
@@ -226,7 +232,8 @@ function navigate(){
     if(a.hash==='#'+role) a.setAttribute('aria-current','page');
     else a.removeAttribute('aria-current');
   }
-  document.querySelector('#help').textContent={
+  document.querySelector('#help').textContent=window.worksheetLocale && role==='learner' ?
+    (window.worksheetLocale.lang==='es'?'Abre una sala para probarla. Empieza o continúa un curso para guardar tu trabajo.':'Mở một phòng để làm thử. Bắt đầu hoặc tiếp tục khóa học để lưu bài làm.') : {
     learner:'Open a room to try it. Start or resume a course to save your work.',
     teacher:'Inspect instructions, prerequisites and source pages. Open a course report for graded work.',
     parent:'Open a room for an activity to try together. The course summary describes the learner’s progress.'
@@ -234,7 +241,8 @@ function navigate(){
   for(const b of branches){
     const report=b.querySelector('.reports');
     report.hidden=role==='learner'||b.dataset.course==='addition';
-    report.textContent=role==='teacher'?'Course report':'Family summary';
+    const reportTitle=role==='teacher'?'Course report':'Family summary';
+    report.textContent=window.worksheetLocale?.text(reportTitle) || reportTitle;
     report.href=courses[b.dataset.course].url+'#'+role;
     for(const el of b.querySelectorAll('.room[open]')) describe(el,b.dataset.course,el.dataset.key);
   }

@@ -129,9 +129,12 @@ function drillActions(section,room,state,signal){
 // Primrose-generated cards run from the worksheet origin. No external deck,
 // grade transaction or worksheet state is needed to play them.
 async function practiceBox(route,number,signal,extra){
+  const lang=window.worksheetLocale?.lang;
+  const label=(en,es,vi)=>lang==='es'?es:lang==='vi'?vi:en;
   const dialog=drillDialog();
   dialog.innerHTML='<div><b></b><button>Back to worksheet</button></div><div class="practice-card"></div>';
-  const title='Question '+number;
+  dialog.querySelector('button').textContent=label('Back to worksheet','Volver a la hoja','Quay lại bài tập');
+  const title=label('Question ','Pregunta ','Câu ')+number;
   dialog.setAttribute('aria-label',title+' practice');
   dialog.querySelector('b').textContent=title;
   const body=dialog.querySelector('.practice-card');
@@ -144,14 +147,19 @@ async function practiceBox(route,number,signal,extra){
   };
   document.body.append(dialog);
   dialog.showModal();
-  body.textContent='Opening practice…';
+  body.textContent=label('Opening practice…','Abriendo práctica…','Đang mở bài luyện tập…');
   const review=typeof route==='string' && route.startsWith('review/');
   let deck;
   try {
     if(Array.isArray(route)) deck=route;
     else {
       const module=await import('./algebra-drills.js');
-      deck=module.default[route.split('/').pop()];
+      const id=route.split('/').pop();
+      deck=module.default[id];
+      if(lang){
+        const localized=(await import('./translated-drills.js')).default[lang][id];
+        deck=deck.map((card,i)=>({...card,...localized[i]}));
+      }
     }
     if(!deck?.length) throw Error('Missing drill');
   } catch {
@@ -171,21 +179,21 @@ async function practiceBox(route,number,signal,extra){
   function next(){
     const card=cards[index++%cards.length];
     body.replaceChildren();
-    add(body,'div',review?'Prerequisite review':'Practice','practice-caption');
+    add(body,'div',review?label('Prerequisite review','Repaso previo','Ôn kiến thức nền'):label('Practice','Práctica','Luyện tập'),'practice-caption');
     const prompt=add(body,'div',card.prompt,'practice-prompt');
     if(card.graph) cartesian(prompt,card.graph);
     const choices=add(body,'div','','practice-choices');
     const feedback=add(body,'div','','practice-feedback');
     feedback.setAttribute('role','status');
     const hints=add(body,'div','','practice-hints');
-    const help=add(hints,'button','Show a hint');
+    const help=add(hints,'button',label('Show a hint','Ver pista','Xem gợi ý'));
     let level=0, misses=0;
     help.onclick=()=>{
       const step=document.createElement('p');
-      step.textContent=level===0?card.hint:card.work+' Answer: '+card.answers[0]+'.';
+      step.textContent=level===0?card.hint:card.work+label(' Answer: ',' Respuesta: ',' Đáp án: ')+card.answers[0]+'.';
       help.before(step);
       if(++level===2) help.remove();
-      else help.textContent='Show worked answer';
+      else help.textContent=label('Show worked answer','Ver solución','Xem lời giải');
       step.scrollIntoView({block:'nearest'});
     };
     const buttons=[];
@@ -198,14 +206,14 @@ async function practiceBox(route,number,signal,extra){
         if(id!==0){
           button.disabled=true;
           if(++misses===1) buttons.slice(1).find(b=>!b.disabled).disabled=true;
-          feedback.textContent=misses===1?'Try one of the two remaining choices.':'Select the remaining answer to finish.';
+          feedback.textContent=misses===1?label('Try one of the two remaining choices.','Prueba una de las dos opciones restantes.','Thử một trong hai lựa chọn còn lại.'):label('Select the remaining answer to finish.','Elige la respuesta restante para terminar.','Chọn đáp án còn lại để hoàn thành.');
           return;
         }
         for(const b of buttons) b.disabled=true;
         button.className='correct';
-        feedback.textContent='Correct. '+card.work;
+        feedback.textContent=label('Correct. ','Correcto. ','Chính xác. ')+card.work;
         hints.replaceChildren();
-        const again=add(hints,'button','Another problem');
+        const again=add(hints,'button',label('Another problem','Otro problema','Bài khác'));
         again.onclick=next;
         if(extra){
           // An independent static edition can omit the sibling AutoTutor site.
