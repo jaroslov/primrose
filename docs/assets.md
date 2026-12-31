@@ -560,8 +560,9 @@ browser state for transfer. Returned PDFs alone do not restore that state.
 ## Worksheet translations
 
 English worksheet assets define the rooms, variants, figures, scoring and routes.
-Math is included by default. Other practice workbooks can opt in through
-`assets/translations/<course>.json`. Language Arts is independent of this setting.
+The publisher requires Spanish and Vietnamese coverage for math, science
+and social studies. Language Arts is independent of this setting.
+Science and social studies use `assets/translations/<course>.json`.
 
 Run `python3 scripts/translations.py matter > /tmp/matter.json` to prepare
 a review copy. Use a separate output path because the tool reads the current
@@ -572,6 +573,22 @@ single `{expression}` slot for generated evaluation questions. Put the reviewed
 file in `assets/translations/` and run `python3 publish.py`. Missing translations
 for covered fields stop publication. Run `node tests/translations-browser.cjs`
 against the local site with PRIMROSE_URL set to the site root.
+
+### Science and social studies
+
+The same command works for each course, including `motion`, `texasrevolution`
+and `ushistoryprimary`. In Motion, preserve the numbered slots in order.
+They carry the original numbers through every variant. Check units, direction,
+the distinction between distance and displacement, and speed versus velocity.
+
+For history multiple-choice sheets, translate the question and each answer
+separately. The publisher supplies the original A–D labels and reuses the
+catalog entries in practice cards, hints and explanations. Preserve paragraph
+breaks and A/B passage markers. Use month names in dates to preserve the
+numeric day and year. The publisher checks the numbers and rejects duplicate
+choices. Review translations against the source and key, including differences
+between intentionally incorrect choices. The catalogs include machine-assisted
+drafts. English source links, credits and grading criteria remain available.
 
 ### Math
 

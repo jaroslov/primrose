@@ -781,8 +781,8 @@ def artifacts(base, allowlist=None):
         localized, decks[locale] = localize(books, COURSE_PAGES, drills, math_catalog, locale)
         courses.update(localized)
         missing = [name for name,book in books.items()
-                   if book.get('subject','Math')=='Math' and name not in courses]
-        require(not missing, f'Missing {locale} math courses: {missing}')
+                   if book.get('subject') != 'Language Arts' and name not in courses]
+        require(not missing, f'Missing {locale} courses: {missing}')
     outputs = {
         'translations.js': script('interfaceTranslations',interface)+'const worksheetTranslations = '+json.dumps(translations, ensure_ascii=False, separators=(',',':'))+';\n',
         'translated-drills.js': 'export default '+json.dumps(decks, ensure_ascii=False, separators=(',',':'))+';\n',

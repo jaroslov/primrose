@@ -1,3 +1,4 @@
+import re
 import json
 import unittest
 from compiler.translations import extract, translate
@@ -63,3 +64,58 @@ class MathTranslationTests(unittest.TestCase):
         catalog = {key:dict(vi='Cả hai') for key in ['Both','Neither']}
         with self.assertRaisesRegex(ValueError, 'duplicate vi'):
             localize({}, {}, {'demo':[card]}, catalog, 'vi')
+
+
+class SubjectTranslationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        base = publish.ROOT/'assets'
+        books = publish.edition(base, publish.ROOM_ALLOWLIST)[2]
+        cls.books = {n:c for n,c in books.items() if c.get('subject') in ('Science','Social Studies')}
+        cls.catalogs = {n:json.loads((base/'translations'/(n+'.json')).read_text()) for n in cls.books}
+
+    def test_complete_catalogs_and_practice(self):
+        for name,book in self.books.items():
+            catalog = self.catalogs[name]
+            self.assertEqual(extract(book,catalog),catalog)
+            for lang in ('es','vi'):
+                course=translate(book,catalog,lang)
+                for key,room in book['rooms'].items():
+                    fields=course['rooms'][key]
+                    for sheet,questions in zip(room['sheets'],fields['questions']):
+                        self.assertEqual(len(sheet),len(questions))
+                        if name.startswith('ushistory'):
+                            for answer in questions:
+                                self.assertEqual([line[:4] for line in answer.splitlines()[1:]],
+                                                 ['A.  ','B.  ','C.  ','D.  '])
+                    for source,localized in zip(room.get('practice',[]),fields.get('practice',[])):
+                        if not source:
+                            self.assertIsNone(localized)
+                            continue
+                        self.assertEqual(len(source),len(localized))
+                        if name.startswith('ushistory'):
+                            for a,b in zip(source,localized):
+                                self.assertEqual(b['answers'],[catalog[x][lang] for x in a['answers']])
+                                self.assertEqual(b['work'],b['answers'][0])
+
+    def test_physics_parameters(self):
+        book=self.books['motion']
+        catalog=self.catalogs['motion']
+        for lang in ('es','vi'):
+            course=translate(book,catalog,lang)
+            for key,room in book['rooms'].items():
+                for variant,questions in zip(room['sheets'],course['rooms'][key]['questions']):
+                    for item,prompt in zip(variant,questions):
+                        self.assertEqual(re.findall(r'\d+\s*(?:km|m/s|m|s)\b',item[0]),
+                                         re.findall(r'\d+\s*(?:km|m/s|m|s)\b',prompt))
+        key=next(k for k in catalog if '{1}' in k)
+        broken={**catalog,key:{'vi':catalog[key]['vi'].replace('{1}','{0}')}}
+        with self.assertRaisesRegex(ValueError,'slots'):
+            translate(book,broken,'vi')
+
+    def test_changed_date_rejected(self):
+        catalog=self.catalogs['ushistoryprimary']
+        key=next(k for k in catalog if '1773' in k)
+        broken={**catalog,key:{'es':catalog[key]['es'].replace('1773','1774')}}
+        with self.assertRaisesRegex(ValueError,'changed numbers'):
+            translate(self.books['ushistoryprimary'],broken,'es')

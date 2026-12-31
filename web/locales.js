@@ -69,11 +69,12 @@
     const list = document.getElementById('translated-courses');
     list.hidden = false;
     list.lang = lang;
-    list.append(es ? 'Cursos en español' : 'Các khóa học bằng tiếng Việt');
+    list.append(es ? 'Matemáticas, ciencias y estudios sociales en español. Prueba una hoja' :
+      'Toán, khoa học tự nhiên và khoa học xã hội bằng tiếng Việt. Làm thử');
     for (const [id, translated] of Object.entries(translations)) {
       const book = {addition:additionBook, ratios:ratioBook, equations:equationBook}[id] || practiceBooks[id];
       apply(book, translated);
-      if (!document.querySelector('#math [data-course="'+id+'"]') || id==='integers') {
+      if (['integers','matter','texaseras'].includes(id)) {
         const a = document.createElement('a');
         a.href = '#'+(location.hash.match(/^#(teacher|parent)/)?.[1] || 'learner')+'/'+id+'/'+translated.entry;
         a.textContent = translated.title;
@@ -82,12 +83,15 @@
       for (const branch of document.querySelectorAll('[data-course="'+id+'"]')) {
         for(const link of branch.querySelectorAll('.line a')) link.textContent=ui.text(link.textContent);
         branch.querySelector('summary b').textContent = translated.title;
+        if(branch.closest('#science,#social')){
+          branch.querySelector('summary small').textContent=translated.level;
+          branch.closest('.level').querySelector('summary').firstChild.data=translated.level+' ';
+        }
         for (const el of branch.querySelectorAll('.room')) {
           el.querySelector('summary').firstChild.data = translated.rooms[el.dataset.key].title;
         }
       }
     }
-    list.append(es ? '. Todas las matemáticas están disponibles en español.' : '. Tất cả các khóa toán đều có bản tiếng Việt.');
     const labels = {
       Foundations: es?'Fundamentos':'Kiến thức nền tảng',
       Geometry: es?'Geometría':'Hình học',

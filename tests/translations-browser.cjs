@@ -30,8 +30,11 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
       const courses = await page.evaluate(()=>window.worksheetLocale.translations);
       assert.equal(await page.locator('#translated-courses a').count(),3);
       assert.equal(await page.locator('#language>summary').innerText(),'Language Arts');
-      const math=await page.locator('#math .branch').evaluateAll(nodes=>nodes.map(n=>n.dataset.course));
-      for (const id of math) assert(courses[id],id);
+      const branches=await page.locator('#math .branch,#science .branch,#social .branch')
+        .evaluateAll(nodes=>nodes.map(n=>[n.dataset.course,n.querySelector('summary b').textContent]));
+      for(const [id,title] of branches) assert.equal(title,courses[id].title,id);
+      const subjectCourses=await page.locator('#social .branch,#science .branch')
+        .evaluateAll(nodes=>nodes.map(n=>n.dataset.course));
       await page.locator('#translated-courses a[href*="/integers/"]').click();
       await page.locator('#integers .room[open] .cta').click();
       await page.waitForSelector('section.generated');
@@ -39,14 +42,16 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
       for (const [id,course] of Object.entries(courses)) {
         const special=['addition','ratios','equations'].includes(id);
         for (const [key,room] of Object.entries(course.rooms)) {
-          if(!special && key!==course.entry && !['matter','texaseras'].includes(id)) continue;
+          if(!special && key!==course.entry && !subjectCourses.includes(id)) continue;
           const target=(id==='addition'?'index':id)+'.html?lang='+lang+'&preview='+key+'&seed=0';
           await page.goto(origin+'/'+target);
           await page.waitForSelector('section h1:not(:empty)');
           assert.equal(await page.locator('section h1').textContent(),room.title);
-          assert.equal(await page.locator('section .example,section #example').textContent(),room.example);
+          assert.equal(await page.locator('section .example,section #example').evaluate(el=>el.firstChild.data),room.example);
           for (const width of [375,1100]) {
             await page.setViewportSize({width,height:950});
+            // Answer pads are repositioned by ResizeObserver after the viewport changes.
+            await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
             const issues=await page.evaluate(()=>{
               const s=document.querySelector('section'), list=s.querySelector('ol');
               const issues=[];
@@ -59,6 +64,20 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
               return issues;
             });
             if(issues.length) errors.push([target,width,issues]);
+          }
+          if(room.practice?.some(Boolean)){
+            const i=room.practice.findIndex(Boolean);
+            const deck=room.practice[i];
+            await page.locator('.drill-tab').nth(i).click();
+            const dialog=page.locator('dialog[open]');
+            const prompt=await dialog.locator('.practice-prompt').textContent();
+            const shown=deck.find(card=>card.prompt===prompt);
+            assert(shown,target+' untranslated drill');
+            const answers=await dialog.locator('.practice-choices button').evaluateAll(els=>els.map(b=>b.lastChild.textContent));
+            assert.deepEqual(answers.sort(),[...shown.answers].sort(),target);
+            await dialog.locator('.practice-hints button').first().click();
+            assert((await dialog.textContent()).includes(shown.hint),target);
+            await dialog.locator('button').first().click();
           }
           if(!special && key===course.entry){
             for(const width of [375,1100]){

@@ -130,5 +130,33 @@
   "Write or draw your answers. Show your reasoning. (8 points)": {
     "es": "Escribe o dibuja tus respuestas. Explica tu razonamiento. (8 puntos)",
     "vi": "Viết hoặc vẽ câu trả lời. Giải thích cách suy luận. (8 điểm)"
+  },
+  "An element is matter that is made up of different kinds of molecules.": {
+    "es": "Un elemento está formado por distintos tipos de moléculas.",
+    "vi": "Một nguyên tố gồm nhiều loại phân tử khác nhau."
+  },
+  "Which of the following correctly describes an element?": {
+    "es": "¿Qué afirmación describe correctamente un elemento?",
+    "vi": "Nhận định nào sau đây mô tả đúng một nguyên tố?"
+  },
+  "An element is matter that is made up of the same kind of atoms.": {
+    "es": "Un elemento está formado por un solo tipo de átomo.",
+    "vi": "Một nguyên tố chỉ gồm một loại nguyên tử."
+  },
+  "Every atom of an element is of the same kind.": {
+    "es": "Todos los átomos de un elemento son del mismo tipo.",
+    "vi": "Các nguyên tử của một nguyên tố đều cùng loại."
+  },
+  "Think about the kinds of atoms.": {
+    "es": "Piensa en los tipos de átomos.",
+    "vi": "Hãy nghĩ đến các loại nguyên tử."
+  },
+  "An element is matter that is made up of different kinds of atoms.": {
+    "es": "Un elemento está formado por distintos tipos de átomos.",
+    "vi": "Một nguyên tố gồm nhiều loại nguyên tử khác nhau."
+  },
+  "An element is matter that does not contain atoms.": {
+    "es": "Un elemento no contiene átomos.",
+    "vi": "Một nguyên tố không chứa nguyên tử."
   }
 }

@@ -1,0 +1,182 @@
+{
+  "Distance and displacement": {
+    "es": "Distancia y desplazamiento",
+    "vi": "Quãng đường và độ dịch chuyển"
+  },
+  "A cyclist rides along a straight east–west road. Take east as positive. Use the same trip for all three questions.": {
+    "es": "Una ciclista recorre una carretera recta con orientación este–oeste. Toma el este como sentido positivo. Usa el mismo recorrido en las tres preguntas.",
+    "vi": "Một người đi xe đạp trên đường thẳng theo trục đông–tây. Chọn chiều dương hướng đông. Dùng cùng một hành trình cho cả ba câu."
+  },
+  "Show your work. Include units and direction where needed.": {
+    "es": "Muestra tus cálculos. Incluye las unidades y el sentido cuando corresponda.",
+    "vi": "Trình bày cách tính. Ghi đơn vị và chiều khi cần."
+  },
+  "What does the sign of your answer mean?": {
+    "es": "¿Qué indica el signo de tu respuesta?",
+    "vi": "Dấu của kết quả cho biết điều gì?"
+  },
+  "The cyclist travels {0} km west, then {1} km east. What is the signed displacement?": {
+    "es": "La ciclista recorre {0} km al oeste y luego {1} km al este. ¿Cuál es el desplazamiento con signo?",
+    "vi": "Người đi xe đạp đi {0} km về phía tây rồi {1} km về phía đông. Độ dịch chuyển có dấu là bao nhiêu?"
+  },
+  "How far did the cyclist ride in all?": {
+    "es": "¿Qué distancia recorrió en total?",
+    "vi": "Tổng quãng đường đi được là bao nhiêu?"
+  },
+  "Give the magnitude of the displacement. Why does it differ from distance?": {
+    "es": "Indica la magnitud del desplazamiento. ¿Por qué difiere de la distancia recorrida?",
+    "vi": "Tìm độ lớn của độ dịch chuyển. Vì sao nó khác quãng đường đi được?"
+  },
+  "−{0} m": {
+    "es": "−{0} m",
+    "vi": "−{0} m"
+  },
+  "{0} m": {
+    "es": "{0} m",
+    "vi": "{0} m"
+  },
+  "East is positive. You walk {0} m west, then {1} m east. What is your signed displacement?": {
+    "es": "El este es positivo. Caminas {0} m al oeste y luego {1} m al este. ¿Cuál es tu desplazamiento con signo?",
+    "vi": "Chọn chiều dương hướng đông. Em đi {0} m về phía tây rồi {1} m về phía đông. Độ dịch chuyển có dấu là bao nhiêu?"
+  },
+  "Assign a sign to each leg.": {
+    "es": "Asigna un signo a cada tramo.",
+    "vi": "Xác định dấu cho mỗi chặng."
+  },
+  "Add the signed legs. −{0} + {1} = −{2} m.": {
+    "es": "Suma los desplazamientos con sus signos. −{0} + {1} = −{2} m.",
+    "vi": "Cộng các độ dịch chuyển có dấu. −{0} + {1} = −{2} m."
+  },
+  "Speed and velocity": {
+    "es": "Rapidez y velocidad",
+    "vi": "Tốc độ và vận tốc"
+  },
+  "Use distance for average speed and signed displacement for average velocity. Treat each journey separately.": {
+    "es": "Usa la distancia para la rapidez media y el desplazamiento con signo para la velocidad media. Analiza cada recorrido por separado.",
+    "vi": "Dùng quãng đường để tính tốc độ trung bình và độ dịch chuyển có dấu để tính vận tốc trung bình. Xét riêng từng hành trình."
+  },
+  "A marble rolls {0} m in {1} s. Find its average speed.": {
+    "es": "Una canica recorre {0} m en {1} s. Calcula su rapidez media.",
+    "vi": "Một viên bi lăn được {0} m trong {1} s. Tính tốc độ trung bình."
+  },
+  "A runner finishes {0} m north of the start after {1} s. Find the average velocity.": {
+    "es": "Un corredor termina {0} m al norte del punto de partida tras {1} s. Calcula su velocidad media.",
+    "vi": "Một người chạy đến đích cách điểm xuất phát {0} m về phía bắc sau {1} s. Tính vận tốc trung bình."
+  },
+  "A jogger averages {0} m/s east for {1} s. Find the displacement.": {
+    "es": "Una persona corre a una velocidad media de {0} m/s al este durante {1} s. Calcula su desplazamiento.",
+    "vi": "Một người chạy với vận tốc trung bình {0} m/s về phía đông trong {1} s. Tính độ dịch chuyển."
+  },
+  "A walker goes {0} m west at {1} m/s west. How long does this take?": {
+    "es": "Una persona camina {0} m al oeste a {1} m/s hacia el oeste. ¿Cuánto tarda?",
+    "vi": "Một người đi bộ {0} m về phía tây với vận tốc {1} m/s về phía tây. Người đó đi mất bao lâu?"
+  },
+  "{0} m/s": {
+    "es": "{0} m/s",
+    "vi": "{0} m/s"
+  },
+  "A ball travels {0} m in {1} s. What is its average speed?": {
+    "es": "Una pelota recorre {0} m en {1} s. ¿Cuál es su rapidez media?",
+    "vi": "Một quả bóng đi được {0} m trong {1} s. Tốc độ trung bình là bao nhiêu?"
+  },
+  "Read the units as meters per second.": {
+    "es": "Lee las unidades como metros por segundo.",
+    "vi": "Đọc đơn vị là mét trên giây."
+  },
+  "Divide distance by elapsed time. {0} ÷ {1} = {2} m/s.": {
+    "es": "Divide la distancia entre el tiempo transcurrido. {0} ÷ {1} = {2} m/s.",
+    "vi": "Chia quãng đường cho thời gian chuyển động. {0} ÷ {1} = {2} m/s."
+  },
+  "Position over time": {
+    "es": "Posición en función del tiempo",
+    "vi": "Vị trí theo thời gian"
+  },
+  "The line tracks a car on a straight test track. Time t is in seconds. Position x is in meters, with east positive.": {
+    "es": "La recta representa un auto en una pista recta. El tiempo t se mide en segundos y la posición x en metros. El este es positivo.",
+    "vi": "Đường thẳng biểu diễn chuyển động của ô tô trên đường thử thẳng. Thời gian t tính bằng giây, vị trí x tính bằng mét. Chiều dương hướng đông."
+  },
+  "Read the initial and final positions from the graph.": {
+    "es": "Lee en la gráfica las posiciones inicial y final.",
+    "vi": "Đọc vị trí ban đầu và vị trí cuối trên đồ thị."
+  },
+  "What is the displacement over the trip?": {
+    "es": "¿Cuál es el desplazamiento durante el recorrido?",
+    "vi": "Độ dịch chuyển trong cả hành trình là bao nhiêu?"
+  },
+  "Use the slope to calculate average velocity. Which way is the car moving?": {
+    "es": "Calcula la velocidad media a partir de la pendiente. ¿En qué sentido se mueve el auto?",
+    "vi": "Dùng hệ số góc để tính vận tốc trung bình. Xe chuyển động theo chiều nào?"
+  },
+  "−{0} m/s": {
+    "es": "−{0} m/s",
+    "vi": "−{0} m/s"
+  },
+  "A straight position–time line falls from {0} m to {1} m in {2} s. What is the velocity?": {
+    "es": "En una gráfica de posición y tiempo, una recta baja de {0} m a {1} m en {2} s. ¿Cuál es la velocidad?",
+    "vi": "Trên đồ thị vị trí–thời gian, đường thẳng đi xuống từ {0} m đến {1} m trong {2} s. Vận tốc là bao nhiêu?"
+  },
+  "Find the signed rise before dividing by time.": {
+    "es": "Determina el cambio vertical con signo antes de dividir entre el tiempo.",
+    "vi": "Tìm độ thay đổi có dấu theo trục đứng trước khi chia cho thời gian."
+  },
+  "The slope is ({0} − {1}) ÷ {2} = −{3} m/s.": {
+    "es": "La pendiente es ({0} − {1}) ÷ {2} = −{3} m/s.",
+    "vi": "Hệ số góc là ({0} − {1}) ÷ {2} = −{3} m/s."
+  },
+  "Velocity over time": {
+    "es": "Velocidad en función del tiempo",
+    "vi": "Vận tốc theo thời gian"
+  },
+  "The line tracks a car moving east. Time t is in seconds. Velocity v is in meters per second.": {
+    "es": "La recta representa un auto que viaja al este. El tiempo t se mide en segundos y la velocidad v en metros por segundo.",
+    "vi": "Đường thẳng biểu diễn chuyển động của ô tô về phía đông. Thời gian t tính bằng giây, vận tốc v tính bằng mét trên giây."
+  },
+  "Read the velocity at {0} s and at {1} s.": {
+    "es": "Lee la velocidad a los {0} s y a los {1} s.",
+    "vi": "Đọc vận tốc tại thời điểm {0} s và {1} s."
+  },
+  "Find the acceleration using the slope.": {
+    "es": "Calcula la aceleración a partir de la pendiente.",
+    "vi": "Dùng hệ số góc để tính gia tốc."
+  },
+  "Find the displacement from the area under the line. Then calculate the average velocity.": {
+    "es": "Calcula el desplazamiento a partir del área bajo la recta. Luego calcula la velocidad media.",
+    "vi": "Tìm độ dịch chuyển từ diện tích dưới đường biểu diễn. Sau đó tính vận tốc trung bình."
+  },
+  "Signed area": {
+    "es": "Área con signo",
+    "vi": "Diện tích có dấu"
+  },
+  "Slope": {
+    "es": "Pendiente",
+    "vi": "Hệ số góc"
+  },
+  "Final height": {
+    "es": "Altura final",
+    "vi": "Độ cao cuối"
+  },
+  "Change in height": {
+    "es": "Cambio de altura",
+    "vi": "Độ thay đổi độ cao"
+  },
+  "Which quantity gives displacement on a velocity–time graph?": {
+    "es": "¿Qué magnitud representa el desplazamiento en una gráfica de velocidad y tiempo?",
+    "vi": "Trên đồ thị vận tốc–thời gian, đại lượng nào biểu thị độ dịch chuyển?"
+  },
+  "Look for units of length.": {
+    "es": "Busca unidades de longitud.",
+    "vi": "Tìm đơn vị đo độ dài."
+  },
+  "Velocity multiplied by elapsed time has units of length. Count area below zero as negative.": {
+    "es": "La velocidad por el tiempo transcurrido da unidades de longitud. El área por debajo de cero cuenta como negativa.",
+    "vi": "Vận tốc nhân với thời gian có đơn vị đo độ dài. Diện tích dưới trục thời gian được tính với dấu âm."
+  },
+  "Motion in one dimension": {
+    "es": "Movimiento en una dimensión",
+    "vi": "Chuyển động một chiều"
+  },
+  "High school · Physics": {
+    "es": "Bachillerato · Física",
+    "vi": "Trung học phổ thông · Vật lý"
+  }
+}
