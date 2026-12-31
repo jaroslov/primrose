@@ -1,4 +1,4 @@
-<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="punctuation" version="1" kind="equations" title="Sentence boundaries" level="Grammar" textbook="The Century Handbook of Writing" subject="Language Arts">
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="punctuation" version="1" kind="equations" title="Sentence boundaries" level="Grammar" textbook="The Century Handbook of Writing" subject="Language Arts" targetLanguage="en" instructionLanguage="en" stage="foundations" entryPathway="native">
   <s:credit>Garland Greever and Easley S. Jones · Project Gutenberg. Practice by Primrose.</s:credit>
   <c:guidance>
     <c:completion>You completed sentence boundaries.</c:completion>

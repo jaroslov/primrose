@@ -66,12 +66,17 @@ def workbook(name, rows, book):
     bridge = name in precalculus.BOOKS
     level = 'Precalculus' if bridge else 'Grammar' if grammar else 'Calculus'
     if name in writing.BOOKS:
-        level = 'Rhetoric and composition'
+        level = {'composition':'Composition', 'argument':'Rhetoric and argumentation'}[name]
     keys = [r['key'] for r in rows]
     if not keys or len(set(keys)) != len(keys) or not all(re.fullmatch('[a-z]+', k) for k in keys):
         raise ValueError(f'Invalid keys in {name}: {keys}')
     course = ET.Element(C+'curriculum', id=name, version='1', kind='equations', title=title,
                         level=level, textbook=book['title'], subject='Language Arts' if grammar or name in writing.BOOKS else 'Math')
+    if grammar or name in writing.BOOKS:
+        course.attrib.update(targetLanguage='en', instructionLanguage='en',
+                             stage='foundations' if grammar else 'advanced')
+        if grammar:
+            course.set('entryPathway','native')
     credit = ' · Selected topics. Lessons and practice by Primrose.' if bridge else ' · Project Gutenberg. Practice by Primrose.'
     ET.SubElement(course,S+'credit').text = book['author'] + credit
     guidance = ET.SubElement(course,C+'guidance')

@@ -1,4 +1,4 @@
-<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="composition" version="1" kind="equations" title="Writing with detail" level="Rhetoric and composition" textbook="English: Composition and Literature" subject="Language Arts">
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="composition" version="1" kind="equations" title="Writing with detail" level="Composition" textbook="English: Composition and Literature" subject="Language Arts" targetLanguage="en" instructionLanguage="en" stage="advanced">
   <s:credit>W. F. Webster · Project Gutenberg. Practice by Primrose.</s:credit>
   <c:guidance>
     <c:completion>You completed writing with detail.</c:completion>

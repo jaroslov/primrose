@@ -132265,8 +132265,11 @@ const practiceBooks = {
     },
     "textbook": "English: Composition and Literature",
     "subject": "Language Arts",
+    "targetLanguage": "en",
+    "instructionLanguage": "en",
+    "stage": "advanced",
     "id": "composition",
-    "level": "Rhetoric and composition",
+    "level": "Composition",
     "title": "Writing with detail"
   },
   "argument": {
@@ -132904,8 +132907,11 @@ const practiceBooks = {
     },
     "textbook": "The Making of Arguments",
     "subject": "Language Arts",
+    "targetLanguage": "en",
+    "instructionLanguage": "en",
+    "stage": "advanced",
     "id": "argument",
-    "level": "Rhetoric and composition",
+    "level": "Rhetoric and argumentation",
     "title": "Rhetoric and argument"
   },
   "calculus": {
@@ -143742,6 +143748,10 @@ const practiceBooks = {
     },
     "textbook": "Graded Lessons in English",
     "subject": "Language Arts",
+    "targetLanguage": "en",
+    "instructionLanguage": "en",
+    "stage": "foundations",
+    "entryPathway": "native",
     "id": "grammar",
     "level": "Grammar",
     "title": "Grammar and sentence analysis"
@@ -144278,6 +144288,10 @@ const practiceBooks = {
     },
     "textbook": "Graded Lessons in English",
     "subject": "Language Arts",
+    "targetLanguage": "en",
+    "instructionLanguage": "en",
+    "stage": "foundations",
+    "entryPathway": "native",
     "id": "diagrams",
     "level": "Grammar",
     "title": "Sentence diagrams"
@@ -144487,6 +144501,10 @@ const practiceBooks = {
     },
     "textbook": "The Century Handbook of Writing",
     "subject": "Language Arts",
+    "targetLanguage": "en",
+    "instructionLanguage": "en",
+    "stage": "foundations",
+    "entryPathway": "native",
     "id": "punctuation",
     "level": "Grammar",
     "title": "Sentence boundaries"
@@ -159921,6 +159939,9 @@ const practiceBooks = {
     },
     "textbook": "Core Knowledge Language Arts",
     "subject": "Language Arts",
+    "targetLanguage": "en",
+    "instructionLanguage": "en",
+    "stage": "advanced",
     "packet": {
       "index": "https://www.coreknowledge.org/free-resource/ckla-unit-7-the-importance-of-being-earnest/",
       "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",

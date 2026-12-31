@@ -1,4 +1,4 @@
-<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="argument" version="1" kind="equations" title="Rhetoric and argument" level="Rhetoric and composition" textbook="The Making of Arguments" subject="Language Arts">
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="argument" version="1" kind="equations" title="Rhetoric and argument" level="Rhetoric and argumentation" textbook="The Making of Arguments" subject="Language Arts" targetLanguage="en" instructionLanguage="en" stage="advanced">
   <s:credit>J. H. Gardiner · Project Gutenberg. Practice by Primrose.</s:credit>
   <c:guidance>
     <c:completion>You completed rhetoric and argument.</c:completion>

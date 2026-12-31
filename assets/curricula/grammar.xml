@@ -1,4 +1,4 @@
-<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="grammar" version="1" kind="equations" title="Grammar and sentence analysis" level="Grammar" textbook="Graded Lessons in English" subject="Language Arts">
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="grammar" version="1" kind="equations" title="Grammar and sentence analysis" level="Grammar" textbook="Graded Lessons in English" subject="Language Arts" targetLanguage="en" instructionLanguage="en" stage="foundations" entryPathway="native">
   <s:credit>Alonzo Reed and Brainerd Kellogg · Project Gutenberg. Practice by Primrose.</s:credit>
   <c:guidance>
     <c:completion>You completed grammar and sentence analysis.</c:completion>

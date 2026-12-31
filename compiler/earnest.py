@@ -80,6 +80,7 @@ def generate(data,index):
     require(len(set(ids))==len(ids)==4 and set(ids)==set(index['readings']), 'room coverage')
     course = ET.Element(C+'curriculum',id=COURSE,version='1',kind='equations',
                         level='Grade 8 · Literature',subject='Language Arts',
+                        targetLanguage='en',instructionLanguage='en',stage='advanced',
                         title='The Importance of Being Earnest',textbook='Core Knowledge Language Arts')
     ET.SubElement(course,S+'credit').text = CREDIT
     guide = ET.SubElement(course,C+'guidance')

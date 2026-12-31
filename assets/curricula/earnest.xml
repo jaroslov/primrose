@@ -1,4 +1,4 @@
-<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="earnest" version="1" kind="equations" level="Grade 8 · Literature" subject="Language Arts" title="The Importance of Being Earnest" textbook="Core Knowledge Language Arts">
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="earnest" version="1" kind="equations" level="Grade 8 · Literature" subject="Language Arts" targetLanguage="en" instructionLanguage="en" stage="advanced" title="The Importance of Being Earnest" textbook="Core Knowledge Language Arts">
   <s:credit>This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2023 Core Knowledge Foundation. Grade 8 Unit 7 activities condensed and rescored by Primrose under CC BY-NC-SA 4.0. Dialogue by Oscar Wilde.</s:credit>
   <c:guidance>
     <c:completion>You read three scenes and wrote a comedy.</c:completion>

@@ -16,7 +16,7 @@ const origin = process.env.PRIMROSE_URL || 'file://'+process.cwd()+'/web';
     await page.selectOption('#grade','Calculus');
     assert(await page.locator('#integration').isVisible());
     assert.equal(await page.locator('#math #grammar').count(),0);
-    await page.locator('#language .level[data-level="Grammar"] > summary').click();
+    await page.locator('#language [data-pathway="native"] > summary').click();
     assert(await page.locator('#grammar').isVisible());
     const rooms = await page.evaluate(()=>Object.values(practiceBooks)
       .filter(book=>book.textbook && !book.packet)

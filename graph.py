@@ -174,9 +174,15 @@ def read_nodes(base, name, allowed=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('edition', nargs='?', type=Path, default=Path(__file__).parent/'assets')
+    parser.add_argument('--languages', action='store_true',
+                        help='Show Language Arts pathways and shared proficiency connections')
     args = parser.parse_args()
     graphs = {}
     try:
+        if args.languages:
+            from compiler.language_arts import inventory
+            print(json.dumps(inventory(args.edition), indent=2))
+            return
         for folder in sorted((args.edition/'worksheets').iterdir()):
             if folder.is_dir():
                 graph = compile_graph(folder.name, read_nodes(args.edition, folder.name), args.edition)

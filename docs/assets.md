@@ -422,6 +422,33 @@ available only as resource links. Status 1 indicates gaps. Status 2
 indicates an input or configuration error. Scan results use the suffix
 `.scan.json` so ordinary lookups preserve the last scan.
 
+## Language Arts pathways
+
+Run `python3 graph.py --languages` to inspect paths in the curriculum XML,
+including reserved paths. The room map uses only published courses and hides
+empty groups. The course generator supplies these curriculum attributes.
+
+| Material | instructionLanguage | targetLanguage | stage | entryPathway |
+|---|---|---|---|---|
+| Current English grammar, punctuation and sentence diagrams | en | en | foundations | native |
+| Future English course taught in Vietnamese | vi | en | foundations | esl |
+| Current English literature, composition and argumentation | en | en | advanced | omit |
+
+The target language determines the branch. Instruction language identifies
+the language of the explanations. Both fields accept `en`, `es` and `vi`.
+The pathway describes the material. A learner can work from either path.
+
+The English foundations paths both provide `en.proficiency`. Advanced
+courses build on that same competency and appear once. This connection
+describes preparation across courses. It does not award proficiency,
+lock rooms or change a learner's progress. Worksheet gates still control
+progress within each course.
+
+For a future ESL import, give each workbook a distinct course ID and use
+the existing source, verification and publication tools. Set its target to
+`en` and its pathway to `esl` regardless of the language of instruction.
+Keep the shared advanced courses and their saved-work IDs unchanged.
+
 ## Calculus and Language Arts
 
 Run `./scripts/classics.py` to build a proposed edition in `.runtime/classics/`.

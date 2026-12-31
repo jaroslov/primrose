@@ -7,7 +7,7 @@ import re
 import warnings
 import subprocess
 
-from compiler import sentence, precalculus, writing, unt, bayou, history, earnest, matter, motion
+from compiler import sentence, precalculus, writing, unt, bayou, history, earnest, matter, motion, language_arts
 from graph import compile_graph, read_nodes
 from compiler.embedded import source_page
 from string import Template
@@ -282,6 +282,8 @@ def equations(base, allowed=None, name='equations'):
 
     if course.get('textbook'):
         book.update(textbook=course.attrib['textbook'], subject=course.attrib['subject'])
+        if book['subject']=='Language Arts':
+            book.update(language_arts.metadata(course))
     if name == unt.COURSE:
         book['packet'] = dict(index=packet['index'], license=packet['license'],
                               attribution='Adapted from UNT Libraries · '+packet['series']+' · CC BY-NC 4.0')
@@ -498,12 +500,41 @@ def script(name, value):
     return f'// Published from assets/ by publish.py\nconst {name} = {payload};\n'
 
 
+def language_tree(books, branches):
+    """Render populated paths only. A shared advanced course appears just once."""
+    def group(title, attr, courses, children=None):
+        count = sum(len(books[name]['rooms']) for name in courses)
+        if not count:
+            return ''
+        if children is None:
+            content = '\n'.join(html for name in courses for _,html in branches[name])
+            body = f'<div class="topics">{content}</div>'
+        else:
+            body = ''.join(children)
+        label = escape(title)
+        detail = f'{count} room' + ('s' if count!=1 else '')
+        return (f'<details {"open " if children is not None else ""}class="level" {attr} data-level="{label}">'
+                f'<summary>{label} <span>{detail}</span></summary>{body}</details>')
+
+    for target,language in language_arts.compile_paths(books).items():
+        paths = language['foundations']
+        foundation = [name for path in paths.values() for name in path['courses']]
+        advanced = language['advanced']['courses']
+        entries = [group(path['title'],f'data-pathway="{key}"',path['courses'])
+                   for key,path in paths.items()]
+        stages = [group('Foundations','data-stage="foundations"',foundation,entries),
+                  group('Advanced','data-stage="advanced"',advanced)]
+        if foundation or advanced:
+            yield group(language['title'],f'data-target="{target}"',foundation+advanced,stages)
+
+
 def room_map(books):
     template = Template((ROOT/'templates/map.html').read_text())
     levels = {name: {} for name in ('Foundations', 'Grade 6', 'Grade 7', 'Grade 8',
                                     'Algebra 1', 'Geometry', 'Algebra 2', 'Precalculus')}
     counts = {}
     subjects = {}
+    language_courses = {}
     for name, book in books.items():
         if name in COURSE_PAGES:
             level, title, url = COURSE_PAGES[name]
@@ -518,9 +549,10 @@ def room_map(books):
             groups.setdefault(grade, []).append((key, room))
         for grade, rooms in groups.items():
             subject = book.get('subject', 'Math')
-            require(subject in ('Math', 'Language Arts', 'Social Studies', 'Science') and subjects.setdefault(grade,subject)==subject,
-                    f'Invalid or inconsistent subject for {grade}')
-            counts[grade] = counts.get(grade, 0) + len(rooms)
+            if subject != 'Language Arts':
+                require(subject in ('Math', 'Social Studies', 'Science') and subjects.setdefault(grade,subject)==subject,
+                        f'Invalid or inconsistent subject for {grade}')
+                counts[grade] = counts.get(grade, 0) + len(rooms)
             module = ''
             heading = level
             if book.get('tranche'):
@@ -531,7 +563,10 @@ def room_map(books):
                 if lesson:
                     module, topic = lesson.groups()
                     heading = f'Topic {topic}'
-            branches = levels.setdefault(grade, {}).setdefault(module, [])
+            if subject == 'Language Arts':
+                branches = language_courses.setdefault(name, [])
+            else:
+                branches = levels.setdefault(grade, {}).setdefault(module, [])
             ident = name if grade == next(reversed(groups)) else name+'-'+grade.replace(' ', '').lower()
             children = '\n'.join(
                 f'''      <details class="room" data-key="{key}" data-level="{escape(grade)}">
@@ -549,9 +584,10 @@ def room_map(books):
       <div class="line"><a class="resume" href="{url}">Start course</a><a class="reports" href="{url}"></a>{index}</div>
 {children}
     </details>'''))
-    math, language, social, science = [], [], [], []
+    math, social, science = [], [], []
+    language = language_tree(books, language_courses)
     for level, modules in levels.items():
-        branches = {'Language Arts': language, 'Social Studies': social, 'Science': science}.get(subjects.get(level), math)
+        branches = {'Social Studies': social, 'Science': science}.get(subjects.get(level), math)
         attrs = f'class="level" data-level="{escape(level)}"'
         if not modules:
             branches.append(f'<div {attrs}>{escape(level)} <span>Planned</span></div>')
@@ -569,7 +605,8 @@ def room_map(books):
         detail += f'{count} room' + ('s' if count != 1 else '')
         branches.append(f'<details {attrs}><summary>{escape(level)} <span>{detail}</span></summary>'
                         + '\n'.join(sections) + '</details>')
-    return template.substitute(count=f'{sum(counts.values())} rooms',
+    total = sum(len(book['rooms']) for book in books.values())
+    return template.substitute(count=f'{total} rooms',
                                branches='\n'.join(math), language='\n'.join(language), social='\n'.join(social),
                                science='\n'.join(science))
 
