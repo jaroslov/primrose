@@ -8,13 +8,13 @@ const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
     const page=await browser.newPage({viewport:{width:820,height:1200},hasTouch:true});
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
-    page.setDefaultTimeout(6000);
+    page.setDefaultTimeout(15000);
     await page.goto(origin+'/map.html#teacher/civics/articles');
     const room=page.locator('#social #civics [data-key="articles"]');
     await room.locator('.info').waitFor();
     for(const p of [26,27,28,29,32,33]) assert(await room.locator('a[href$="#page='+p+'"]').count());
     const keys=await page.locator('#civics .room').evaluateAll(nodes=>nodes.map(n=>n.dataset.key));
-    assert.equal(keys.length,10);
+    assert.equal(keys.length,49);
     for(const lang of ['en','es','vi']) for(const key of keys){
       const id=lang+'/'+key;
       await page.goto(origin+'/civics.html?preview='+key+'&lang='+lang);

@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="suffrage">
+  <w:title>Louisiana voting rules</w:title>
+  <w:example>Both charters required male citizens aged 21 or older with a year in Louisiana and barred those convicted of treason. In 1868 parish residence took ten days and many Confederate supporters were barred. In 1879 it took six months and that political bar disappeared.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 4" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=88" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Louisiana State Constitutions of 1868 and 1879 · p. 88" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=88" />
+    <s:reference id="2" label="from Louisiana State Constitutions of 1868 and 1879 · p. 89" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=89" />
+    <s:reference id="3" label="Q1, Q2, Q3 · p. 90" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=90" />
+    <s:reference id="4" label="Key Q1, Q2, Q3 · p. 94" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=94" />
+    <s:assessment id="1" page="90" key="94" />
+    <s:assessment id="2" page="90" key="94" />
+    <s:assessment id="3" page="90" key="94" />
+  </s:reading>
+  <w:gate competency="civics" level="suffrage" after="katrina" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Parish residence rose from ten days to six months.">Which residence test got stricter?</w:item>
+      <w:item id="2" answer="Treason.">Name a crime that disqualified voters under both.</w:item>
+      <w:item id="3" answer="Previously barred Confederate supporters who met the other requirements.">Who regained eligibility?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

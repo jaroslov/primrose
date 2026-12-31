@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="tribunal">
+  <w:title>Justice at Nuremberg</w:title>
+  <w:example>Jackson described the United States, Britain, France and the Soviet Union as victorious yet wounded. He urged them to choose law over revenge and hold even powerful leaders responsible for aggressive war under international law.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Topic 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=125" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Opening Speech of the Nuremberg Trials · p. 125" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=125" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 126" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=126" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 130" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=130" />
+    <s:assessment id="1" page="126" key="130" />
+    <s:assessment id="2" page="126" key="130" />
+    <s:assessment id="3" page="126" key="130" />
+  </s:reading>
+  <w:gate competency="civics" level="tribunal" after="lendlease" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="United States, Britain, France and Soviet Union.">Name the four victors.</w:item>
+      <w:item id="2" answer="They still bore injuries from the war.">Why might revenge tempt them?</w:item>
+      <w:item id="3" answer="Even senior leaders should answer for aggressive war.">Who should answer for what conduct?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

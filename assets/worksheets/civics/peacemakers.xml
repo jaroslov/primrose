@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="peacemakers">
+  <w:title>Chitimacha Peacemakers</w:title>
+  <w:example>The code supports traditional dispute resolution. Peacemakers must be respected tribal members skilled at solving problems and outside the Tribal Council. The council certifies candidates, but both parties may agree on someone else who qualifies.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 4" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=96" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Chitimacha Comprehensive Code of Justice, Title I-A: Peacemaker Court · p. 96" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=96" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 97" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=97" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 101" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=101" />
+    <s:assessment id="1" page="97" key="101" />
+    <s:assessment id="2" page="97" key="101" />
+    <s:assessment id="3" page="97" key="101" />
+  </s:reading>
+  <w:gate competency="civics" level="peacemakers" after="sovereignty" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Traditional ways of settling disputes.">What practice does the code protect?</w:item>
+      <w:item id="2" answer="No, council membership disqualifies.">Could a respected council member serve? Explain.</w:item>
+      <w:item id="3" answer="Both parties agree on a qualified person.">When can someone serve without certification?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

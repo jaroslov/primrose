@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="bicentennial">
+  <w:title>Reagan looks back</w:title>
+  <w:example>At the Constitution’s bicentennial, Ronald Reagan recalled a young country near economic collapse and threatened from abroad. Despite disagreements, he said, the delegates shared a democratic ideal. They created limits on government and gave each branch ways to restrain the others to protect liberty.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=50" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Remarks at the “We the People” Bicentennial Celebration · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=50" />
+    <s:reference id="2" label="Q1, Q2 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=51" />
+    <s:reference id="3" label="Key Q1, Q2 · p. 55" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=55" />
+    <s:reference id="4" label="Q3 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=52" />
+    <s:reference id="5" label="Key Q3 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=56" />
+    <s:assessment id="1" page="51" key="55" />
+    <s:assessment id="2" page="51" key="55" />
+    <s:assessment id="3" page="52" key="56" />
+  </s:reading>
+  <w:gate competency="civics" level="bicentennial" after="preambles" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Economic peril at home and threats from foreign powers.">What pressures did Reagan describe?</w:item>
+      <w:item id="2" answer="A common democratic vision gave grounds for compromise.">What helped delegates overcome disagreement?</w:item>
+      <w:item id="3" answer="Limited government and mutual checks keep any one branch from unrestricted power.">Which safeguards does he credit with protecting liberty?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="cabinet">
+  <w:title>Growth of the Cabinet</w:title>
+  <w:example>The president’s advisers lead executive departments. Washington began with four. Of fifteen in the workbook, nine joined in the twentieth century. Examples include Labor, Transportation and Energy. Cabinet officers also appear in the line of presidential succession.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=66" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="The Cabinet · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=66" />
+    <s:reference id="2" label="The Cabinet · p. 67" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=67" />
+    <s:reference id="3" label="Q1, Q2 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=68" />
+    <s:reference id="4" label="Key Q1, Q2 · p. 72" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=72" />
+    <s:reference id="5" label="Q3 · p. 69" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=69" />
+    <s:reference id="6" label="Key Q3 · p. 73" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=73" />
+    <s:assessment id="1" page="68" key="72" />
+    <s:assessment id="2" page="68" key="72" />
+    <s:assessment id="3" page="69" key="73" />
+  </s:reading>
+  <w:gate competency="civics" level="cabinet" after="review" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The federal role broadened into additional policy areas such as transportation.">What does growth suggest about federal responsibilities?</w:item>
+      <w:item id="2" answer="Nine of fifteen joined during the twentieth century, a majority.">When did most of these departments join? Give evidence.</w:item>
+      <w:item id="3" answer="Advising the president gives knowledge of government priorities and decisions.">Why might a Cabinet officer be prepared to succeed a president?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

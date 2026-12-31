@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="suspension">
+  <w:title>Lincoln’s wartime proclamation</w:title>
+  <w:example>During the Civil War Lincoln argued that ordinary law could not contain rebellion. He placed rebels, their helpers and people resisting the draft under military authority. He also suspended access to a court challenge to detention for those covered.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=70" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Proclamation 94: Suspending the Writ of Habeas Corpus · p. 70" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=70" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=71" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 75" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=75" />
+    <s:assessment id="1" page="71" key="75" />
+    <s:assessment id="2" page="71" key="75" />
+    <s:assessment id="3" page="71" key="75" />
+  </s:reading>
+  <w:gate competency="civics" level="suspension" after="cabinet" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="He claimed ordinary legal procedures could not suppress the rebellion.">Why did Lincoln claim special measures were needed?</w:item>
+      <w:item id="2" answer="Supporters and people resisting the draft were also included.">Who besides fighters came under military authority?</w:item>
+      <w:item id="3" answer="The label frames opposition as an emergency threatening government, supporting his rationale for exceptional measures.">How might calling opponents rebels help his argument?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

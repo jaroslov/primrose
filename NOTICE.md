@@ -178,7 +178,7 @@ No publisher illustrations or original PDFs are distributed with these rooms.
 
 ## High school civics
 
-Primrose adapts Unit 1 of the Louisiana Department of Education’s
+Primrose adapts all five units of the Louisiana Department of Education’s
 [Foundations of Freedom](https://doe.louisiana.gov/educators/instructional-support/foundations-of-freedom)
 DBQ Workbook, [student edition](https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf)
 and [teacher edition](https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf).
@@ -192,7 +192,8 @@ Department of Education endorses this work.
 
 © 2025 the Louisiana Department of Education for the additions to CKHG and
 the Core Knowledge Foundation for its predecessor work CKHG. Primrose
-condensed and translated selected passages and prompts, adapted grading
+condensed and translated selected passages and prompts, described images,
+tabulated selected graph values, adapted grading
 criteria and added source recognition practice. Adaptations use
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 See the cited workbook pages for individual source credits. The original

@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="satellites">
+  <w:title>Satellite policy</w:title>
+  <w:example>During the Cold War, Kennedy asked Vice President Johnson to coordinate agencies and recommend a communications satellite plan. He wanted developing nations to share the benefits and the system to serve the public.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=101" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Letter to Vice President Johnson · p. 101" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=101" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 102" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=102" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 106" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=106" />
+    <s:assessment id="1" page="102" key="106" />
+    <s:assessment id="2" page="102" key="106" />
+    <s:assessment id="3" page="102" key="106" />
+  </s:reading>
+  <w:gate competency="civics" level="satellites" after="lobbying" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Coordinate agencies and advise the president.">What two jobs did Johnson have?</w:item>
+      <w:item id="2" answer="Possible alliances or less reliance on the Soviet Union, identified as inference.">What Cold War advantage might sharing bring?</w:item>
+      <w:item id="3" answer="Accept plausible communication benefits such as emergency broadcasts.">Suggest a public use of the system.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

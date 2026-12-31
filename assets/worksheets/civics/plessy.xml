@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="plessy">
+  <w:title>Two views in Plessy</w:title>
+  <w:example>In 1896 the Plessy majority upheld segregated railway cars, distinguishing political equality from social equality. Justice Harlan dissented. He argued that civil freedom included movement and that the law aimed to exclude Black passengers from spaces reserved for white passengers.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=73" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Plessy v. Ferguson · p. 73" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=73" />
+    <s:reference id="2" label="from Plessy v. Ferguson · p. 74" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=74" />
+    <s:reference id="3" label="Q1, Q2 · p. 75" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=75" />
+    <s:reference id="4" label="Key Q1, Q2 · p. 79" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=79" />
+    <s:reference id="5" label="Q3 · p. 76" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=76" />
+    <s:reference id="6" label="Key Q3 · p. 80" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=80" />
+    <s:assessment id="1" page="75" key="79" />
+    <s:assessment id="2" page="75" key="79" />
+    <s:assessment id="3" page="76" key="80" />
+  </s:reading>
+  <w:gate competency="civics" level="plessy" after="suspension" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The historical majority distinguished political equality from social equality to uphold segregation.">What distinction did the majority make?</w:item>
+      <w:item id="2" answer="Civil liberty includes freedom of movement without racial restraint.">What liberty did Harlan emphasize?</w:item>
+      <w:item id="3" answer="The exclusion targeted Black passengers, so the separation was unequal in purpose and effect.">Why did Harlan reject the claim of equal treatment?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

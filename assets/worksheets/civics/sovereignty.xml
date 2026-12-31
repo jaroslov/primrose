@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sovereignty">
+  <w:title>Cherokee sovereignty</w:title>
+  <w:example>Treaties assigned trade with the Cherokee to the United States. In Cherokee Nation the Court emphasized dependence on federal protection. In Worcester it called the Cherokee a distinct community where Georgia law had no force.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 4" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=92" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Cherokee Nation v. Georgia (1831) and from Worcester v. Georgia (1832) · p. 92" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=92" />
+    <s:reference id="2" label="from Cherokee Nation v. Georgia (1831) and from Worcester v. Georgia (1832) · p. 93" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=93" />
+    <s:reference id="3" label="Q1, Q2, Q3 · p. 94" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=94" />
+    <s:reference id="4" label="Key Q1, Q2, Q3 · p. 98" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=98" />
+    <s:assessment id="1" page="94" key="98" />
+    <s:assessment id="2" page="94" key="98" />
+    <s:assessment id="3" page="94" key="98" />
+  </s:reading>
+  <w:gate competency="civics" level="sovereignty" after="suffrage" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The federal government.">Who regulated trade under the treaties?</w:item>
+      <w:item id="2" answer="Dependence on federal protection.">What relationship did the first ruling emphasize?</w:item>
+      <w:item id="3" answer="Georgia could not impose its laws in Cherokee territory.">How did Worcester limit state power?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

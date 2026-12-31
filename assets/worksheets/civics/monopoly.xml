@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="monopoly">
+  <w:title>A hungry monopoly</w:title>
+  <w:example>In Rogers’s cartoon a privately owned monopoly appears in Uncle Sam’s stable as a cow with many hungry heads. Lady Liberty gets little milk. Uncle Sam considers getting rid of the beast.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=107" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="“A Huge Feeder, but a Poor Milker” · p. 107" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=107" />
+    <s:reference id="2" label="Q1, Q2 · p. 108" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=108" />
+    <s:reference id="3" label="Key Q1, Q2 · p. 112" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=112" />
+    <s:reference id="4" label="Q3 · p. 109" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=109" />
+    <s:reference id="5" label="Key Q3 · p. 113" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=113" />
+    <s:assessment id="1" page="108" key="112" />
+    <s:assessment id="2" page="108" key="112" />
+    <s:assessment id="3" page="109" key="113" />
+  </s:reading>
+  <w:gate competency="civics" level="monopoly" after="markets" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Large resource use for little public benefit.">What do the feed and milk represent?</w:item>
+      <w:item id="2" answer="Its effects concern the public.">Why put a private cow in Uncle Sam’s stable?</w:item>
+      <w:item id="3" answer="Accept either judgment tied to the feeding heads or meager milk.">Does the image make a convincing criticism? Explain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

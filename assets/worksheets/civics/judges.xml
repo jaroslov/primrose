@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="judges">
+  <w:title>Adams on independent judges</w:title>
+  <w:example>John Adams argued that judges must be independent of lawmakers and executives. Courts should restrain those branches, and both should restrain the courts. Judges should serve during good behavior so that decisions do not depend on pleasing those in power.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=44" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from “Thoughts on Government” · p. 44" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=44" />
+    <s:reference id="2" label="Q1, Q2 · p. 45" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=45" />
+    <s:reference id="3" label="Key Q1, Q2 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=49" />
+    <s:reference id="4" label="Q3 · p. 46" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=46" />
+    <s:reference id="5" label="Key Q3 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=50" />
+    <s:assessment id="1" page="45" key="49" />
+    <s:assessment id="2" page="45" key="49" />
+    <s:assessment id="3" page="46" key="50" />
+  </s:reading>
+  <w:gate competency="civics" level="judges" after="pillars" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Separation of powers and checks and balances, each tied to the passage.">Name two principles in this arrangement.</w:item>
+      <w:item id="2" answer="Courts must be free to check the other branches without depending on their approval.">Why does independence matter here?</w:item>
+      <w:item id="3" answer="Yes, conditional on good conduct and responsible service.">Could a judge serve for life? On what condition?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

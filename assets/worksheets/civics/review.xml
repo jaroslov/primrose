@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="review">
+  <w:title>Marbury and judicial review</w:title>
+  <w:example>Chief Justice Marshall argued that a written constitution sets limits on lawmakers. If an ordinary law conflicts with it, judges must decide which rule governs the case. Giving priority to the statute would let lawmakers erase those limits.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=63" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Marbury v. Madison · p. 63" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=63" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 64" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=64" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=68" />
+    <s:assessment id="1" page="64" key="68" />
+    <s:assessment id="2" page="64" key="68" />
+    <s:assessment id="3" page="64" key="68" />
+  </s:reading>
+  <w:gate competency="civics" level="review" after="rock" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The Constitution is supreme because it sets the legislature’s limits.">Which law has higher authority? Why?</w:item>
+      <w:item id="2" answer="Interpret both and decide which governs the case.">What must judges do when two rules conflict?</w:item>
+      <w:item id="3" answer="A court can refuse to apply a conflicting statute, preventing lawmakers from overriding the Constitution.">How does judicial review preserve a written limit?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

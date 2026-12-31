@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="lobbying">
+  <w:title>Who speaks for voters?</w:title>
+  <w:example>Senator Byrd warned that powerful groups could organize supposedly grassroots campaigns. Yet Congress should listen widely, and lobbyists bring neglected issues to lawmakers’ attention.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=98" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from “Lobbyists” · p. 98" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=98" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 99" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=99" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 103" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=103" />
+    <s:assessment id="1" page="99" key="103" />
+    <s:assessment id="2" page="99" key="103" />
+    <s:assessment id="3" page="99" key="103" />
+  </s:reading>
+  <w:gate competency="civics" level="lobbying" after="peacemakers" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Powerful organizations may direct apparently citizen-led efforts.">Why question the grassroots label?</w:item>
+      <w:item id="2" answer="Draw attention to overlooked issues.">How can lobbying help Congress?</w:item>
+      <w:item id="3" answer="No, he values hearing diverse concerns despite possible manipulation.">Is Byrd entirely opposed? Give evidence.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

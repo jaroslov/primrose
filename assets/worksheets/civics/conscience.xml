@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="conscience">
+  <w:title>Smith’s warning</w:title>
+  <w:example>Senator Margaret Chase Smith defended speech and protest. She warned that public accusations could frighten critics into silence and called on Republicans and Democrats alike to defend basic rights.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=165" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from “Declaration of Conscience” · p. 165" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=165" />
+    <s:reference id="2" label="Q1, Q2, Q3 · p. 166" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=166" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 · p. 170" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=170" />
+    <s:assessment id="1" page="166" key="170" />
+    <s:assessment id="2" page="166" key="170" />
+    <s:assessment id="3" page="166" key="170" />
+  </s:reading>
+  <w:gate competency="civics" level="conscience" after="factions" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Speech and protest.">Name two freedoms Smith defended.</w:item>
+      <w:item id="2" answer="Fear of public accusations could silence critics.">How could speech discourage speech?</w:item>
+      <w:item id="3" answer="Rights require shared protection across party lines.">Why appeal to both parties?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

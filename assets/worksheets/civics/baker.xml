@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="baker">
+  <w:title>Baker v. Carr</w:title>
+  <w:example>In a dispute over legislative districts, Brennan listed reasons courts must leave certain questions to other branches. None applied here. He examined the particular facts and cited earlier voting cases. Political consequences alone did not bar review.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=150" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Baker et al. v. Carr et al · p. 150" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=150" />
+    <s:reference id="2" label="from Baker et al. v. Carr et al · p. 151" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=151" />
+    <s:reference id="3" label="Q1, Q2 · p. 152" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=152" />
+    <s:reference id="4" label="Key Q1, Q2 · p. 156" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=156" />
+    <s:reference id="5" label="Q3 · p. 153" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=153" />
+    <s:reference id="6" label="Key Q3 · p. 157" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=157" />
+    <s:assessment id="1" page="152" key="156" />
+    <s:assessment id="2" page="152" key="156" />
+    <s:assessment id="3" page="153" key="157" />
+  </s:reading>
+  <w:gate competency="civics" level="baker" after="participation" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Whether a question lay outside judicial decision.">What did the list test?</w:item>
+      <w:item id="2" answer="Political impact alone did not trigger any exclusion.">Why could a politically important case proceed?</w:item>
+      <w:item id="3" answer="They support the court’s authority in a similar dispute.">Why cite earlier voting cases?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

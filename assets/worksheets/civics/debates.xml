@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="debates">
+  <w:title>Opening the debates</w:title>
+  <w:example>Senator Obama backed a bipartisan group of scholars, bloggers and activists asking Howard Dean to make debate recordings freely available online. He hoped more people, especially younger voters, would participate.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=168" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Letter from Barack Obama to Howard Dean · p. 168" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=168" />
+    <s:reference id="2" label="Q1, Q2 · p. 169" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=169" />
+    <s:reference id="3" label="Key Q1, Q2 · p. 173" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=173" />
+    <s:reference id="4" label="Q3 · p. 170" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=170" />
+    <s:reference id="5" label="Key Q3 · p. 174" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=174" />
+    <s:assessment id="1" page="169" key="173" />
+    <s:assessment id="2" page="169" key="173" />
+    <s:assessment id="3" page="170" key="174" />
+  </s:reading>
+  <w:gate competency="civics" level="debates" after="conscience" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Bipartisan scholars, bloggers and activists.">Whose request did Obama support?</w:item>
+      <w:item id="2" answer="More civic participation, especially by younger voters.">What change did he hope for?</w:item>
+      <w:item id="3" answer="Infer greater internet use among younger voters at the time.">Why might online access reach younger voters?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

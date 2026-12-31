@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="schools">
+  <w:title>School segregation and Brown</w:title>
+  <w:example>Before Brown, Southern states required school segregation. Much of the Northeast and Midwest prohibited it. Elsewhere some states left it optional or had no law. In 1954 the Court found that separating children by race created unequal educational opportunities even with similar facilities.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=77" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Segregation in U.S. Public Schools Before Brown v. Board of Education and from Brown v. Board of Education · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=77" />
+    <s:reference id="2" label="Segregation in U.S. Public Schools Before Brown v. Board of Education and from Brown v. Board of Education · p. 78" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=78" />
+    <s:reference id="3" label="Q1, Q2, Q3 · p. 79" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=79" />
+    <s:reference id="4" label="Key Q1, Q2, Q3 · p. 83" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=83" />
+    <s:assessment id="1" page="79" key="83" />
+    <s:assessment id="2" page="79" key="83" />
+    <s:assessment id="3" page="79" key="83" />
+  </s:reading>
+  <w:gate competency="civics" level="schools" after="plessy" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Segregation was mandatory in the South and prohibited in much of the Northeast.">Contrast the South with much of the Northeast.</w:item>
+      <w:item id="2" answer="The South because state laws required what the ruling prohibited.">Where did the ruling most directly challenge state laws?</w:item>
+      <w:item id="3" answer="The separation itself denied equal educational opportunity, regardless of physical facilities.">Why would similar buildings fail to resolve the problem?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

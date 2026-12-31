@@ -18,8 +18,8 @@ class CivicsTests(unittest.TestCase):
         self.assertEqual(len({(role,page) for role,page,_ in audit}),352)
         self.assertEqual(len(audit),352)
         self.assertEqual({e['unit'] for e in self.entries},{1,2,3,4,5})
-        self.assertEqual(sum('room' in e for e in self.entries),10)
-        self.assertIn(('student',41,'deferred: cartoon and ratification timeline'),audit)
+        self.assertEqual(sum('room' in e for e in self.entries),49)
+        self.assertIn(('student',41,'pillars passage'),audit)
         self.assertIn(('teacher',33,'articles Q3'),audit)
         self.assertIn(('student',29,'articles Q3'),audit)
 
@@ -52,6 +52,22 @@ class CivicsTests(unittest.TestCase):
                         self.assertEqual(set(card['answers']),set(titles[-4:]))
             titles.append(r['title'])
 
+    def test_tables(self):
+        rooms,_=civics.check(self.base)
+        tables={key:r['evidenceTable'] for key,r in rooms.items() if 'evidenceTable' in r}
+        self.assertEqual(set(tables),{'bills','privacy','turnout'})
+        for key,table in tables.items():
+            sheet=ET.parse(self.base/'worksheets/civics'/f'{key}.xml')
+            self.assertEqual([[cell.text for cell in row] for row in sheet.find('{*}table')],table)
+        next(r for r in self.data['rooms'] if 'table' in r)['table'][1].pop()
+        with self.assertRaisesRegex(ValueError,'incomplete table'):
+            civics.generate(self.data,self.entries)
+
+    def test_missing_room(self):
+        self.data['rooms'].pop()
+        with self.assertRaisesRegex(ValueError,'coverage'):
+            civics.generate(self.data,self.entries)
+
     def test_wrong_key(self):
         self.entries[0]['questions'][0]['key']='wrong answer'
         with self.assertRaisesRegex(ValueError,'question or key'):
@@ -63,6 +79,6 @@ class CivicsTests(unittest.TestCase):
             civics.generate(self.data,self.entries)
 
     def test_gap_in_deferred_material(self):
-        self.entries[-1]['end']-=1
+        self.entries[0]["end"]-=1
         with self.assertRaisesRegex(ValueError,'missing document or page'):
             civics.generate(self.data,self.entries)

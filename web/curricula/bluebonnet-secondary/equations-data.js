@@ -165254,7 +165254,46 @@ const practiceBooks = {
       "league",
       "electors",
       "wilson",
-      "cicero"
+      "cicero",
+      "pillars",
+      "judges",
+      "preambles",
+      "bicentennial",
+      "reed",
+      "bills",
+      "rock",
+      "review",
+      "cabinet",
+      "suspension",
+      "plessy",
+      "schools",
+      "loving",
+      "katrina",
+      "suffrage",
+      "sovereignty",
+      "peacemakers",
+      "lobbying",
+      "satellites",
+      "markets",
+      "monopoly",
+      "highways",
+      "access",
+      "dove",
+      "seas",
+      "lendlease",
+      "tribunal",
+      "titleix",
+      "sitin",
+      "privacy",
+      "ceremonies",
+      "quotas",
+      "participation",
+      "baker",
+      "poster",
+      "turnout",
+      "factions",
+      "conscience",
+      "debates"
     ],
     "version": 1,
     "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. © 2025 Louisiana Department of Education and Core Knowledge Foundation. Primrose condensed and translated texts and questions and adapted scoring notes. CC BY-NC-SA 4.0.",
@@ -166421,7 +166460,7 @@ const practiceBooks = {
         "title": "John Adams reads Cicero",
         "example": "Writing to Benjamin Rush in 1805, John Adams says that Cicero’s letters and speeches reveal the “true Character of the times” and the passions of the people who shaped Rome. Reading about Cicero again reminds Adams of the recent history of his own country. “Change the Names and every Anecdote will be applicable to Us.”",
         "pass": [
-          "finish"
+          "pillars"
         ],
         "parent": "Which words support your interpretation?",
         "surface": "blank",
@@ -166603,6 +166642,7672 @@ const practiceBooks = {
             [
               "What does this letter suggest about why Adams read history?",
               "History can illuminate the present. Supports that inference with his comparison of Rome and the United States."
+            ]
+          ]
+        ]
+      },
+      "pillars": {
+        "title": "The Federal Pillars",
+        "example": "In a ratification cartoon, eleven upright pillars bear the names of states that have approved the Constitution. A hand lowers North Carolina’s pillar into place. At the far right, Rhode Island’s pillar is crumbling. The accompanying poem imagines a beautiful dome above the pillars and predicts lasting peace.",
+        "pass": [
+          "judges"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "cicero"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=41",
+        "sources": [
+          {
+            "label": "The Federal Pillars · p. 41",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=41"
+          },
+          {
+            "label": "Q1, Q2 · p. 42",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=42"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 46",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=46"
+          },
+          {
+            "label": "Q3 · p. 43",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=43"
+          },
+          {
+            "label": "Key Q3 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=47"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "A proposal for three republics",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "A proposal for three republics",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “a perpetual League or Alliance for mutual defence”?",
+              "answers": [
+                "A proposal for three republics",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Think of the anonymous alternative to a single government.",
+              "work": "A proposal for three republics"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "A proposal for three republics",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            }
+          ]
+        ],
+        "requires": [
+          "cicero"
+        ],
+        "sheets": [
+          [
+            [
+              "Why use pillars for states?",
+              "Each state supports the constitutional structure just as a pillar supports a building."
+            ],
+            [
+              "What doubt does the crumbling pillar express?",
+              "Rhode Island might withhold support by failing to ratify."
+            ],
+            [
+              "Is the poem hopeful or doubtful? Explain.",
+              "Optimistic. Cite the completed dome or expectation of peace."
+            ]
+          ]
+        ]
+      },
+      "judges": {
+        "title": "Adams on independent judges",
+        "example": "John Adams argued that judges must be independent of lawmakers and executives. Courts should restrain those branches, and both should restrain the courts. Judges should serve during good behavior so that decisions do not depend on pleasing those in power.",
+        "pass": [
+          "preambles"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "pillars"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=44",
+        "sources": [
+          {
+            "label": "from “Thoughts on Government” · p. 44",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=44"
+          },
+          {
+            "label": "Q1, Q2 · p. 45",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=45"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 49",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=49"
+          },
+          {
+            "label": "Q3 · p. 46",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=46"
+          },
+          {
+            "label": "Key Q3 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=50"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "The original Electoral College",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "The Federal Pillars"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "The original Electoral College",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "The Federal Pillars"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "The Federal Pillars"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “The Electors shall meet in their respective States”?",
+              "answers": [
+                "The original Electoral College",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Which passage traces a ballot to Congress?",
+              "work": "The original Electoral College"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "The original Electoral College",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            }
+          ]
+        ],
+        "requires": [
+          "pillars"
+        ],
+        "sheets": [
+          [
+            [
+              "Name two principles in this arrangement.",
+              "Separation of powers and checks and balances, each tied to the passage."
+            ],
+            [
+              "Why does independence matter here?",
+              "Courts must be free to check the other branches without depending on their approval."
+            ],
+            [
+              "Could a judge serve for life? On what condition?",
+              "Yes, conditional on good conduct and responsible service."
+            ]
+          ]
+        ]
+      },
+      "preambles": {
+        "title": "Two preambles",
+        "example": "The federal Constitution speaks for the people of the United States. Louisiana’s constitution speaks for the people of that state. Both begin with “We, the people” and name domestic peace and common defense among their aims.",
+        "pass": [
+          "bicentennial"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "judges"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=47",
+        "sources": [
+          {
+            "label": "Preamble to the U.S. Constitution and Preamble to the Louisiana State Constitution · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=47"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=48"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 52",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=52"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "James Wilson defends the Constitution",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "James Wilson defends the Constitution",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “if there is no legislature, there can be no senate”?",
+              "answers": [
+                "James Wilson defends the Constitution",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Who argued that the federal plan depended on state governments?",
+              "work": "James Wilson defends the Constitution"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "James Wilson defends the Constitution",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            }
+          ]
+        ],
+        "requires": [
+          "judges"
+        ],
+        "sheets": [
+          [
+            [
+              "Who claims authority in the federal preamble?",
+              "The people of the entire country, speaking collectively."
+            ],
+            [
+              "How does Louisiana narrow that claim?",
+              "The state speaks for its own people, a smaller political community."
+            ],
+            [
+              "What suggests that one text influenced the other?",
+              "The repeated opening or shared goals suggest a model. Similarity alone cannot prove borrowing."
+            ]
+          ]
+        ]
+      },
+      "bicentennial": {
+        "title": "Reagan looks back",
+        "example": "At the Constitution’s bicentennial, Ronald Reagan recalled a young country near economic collapse and threatened from abroad. Despite disagreements, he said, the delegates shared a democratic ideal. They created limits on government and gave each branch ways to restrain the others to protect liberty.",
+        "pass": [
+          "reed"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "preambles"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=50",
+        "sources": [
+          {
+            "label": "from Remarks at the “We the People” Bicentennial Celebration · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=50"
+          },
+          {
+            "label": "Q1, Q2 · p. 51",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=51"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 55",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=55"
+          },
+          {
+            "label": "Q3 · p. 52",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=52"
+          },
+          {
+            "label": "Key Q3 · p. 56",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=56"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "John Adams reads Cicero",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Two preambles"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "John Adams reads Cicero",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Two preambles"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Two preambles"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “true Character of the times”?",
+              "answers": [
+                "John Adams reads Cicero",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "John Adams reads Cicero"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "John Adams reads Cicero",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            }
+          ]
+        ],
+        "requires": [
+          "preambles"
+        ],
+        "sheets": [
+          [
+            [
+              "What pressures did Reagan describe?",
+              "Economic peril at home and threats from foreign powers."
+            ],
+            [
+              "What helped delegates overcome disagreement?",
+              "A common democratic vision gave grounds for compromise."
+            ],
+            [
+              "Which safeguards does he credit with protecting liberty?",
+              "Limited government and mutual checks keep any one branch from unrestricted power."
+            ]
+          ]
+        ]
+      },
+      "reed": {
+        "title": "A cartoon about House rules",
+        "example": "Speaker Thomas Reed, a Republican, said his new House rules would make Congress more efficient. Louis Dalrymple drew Reed as a king in royal robes. Democrats crouch under a cone labeled “To extinguish the minority.” The cartoon calls the rules arbitrary.",
+        "pass": [
+          "bills"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "bicentennial"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=53",
+        "sources": [
+          {
+            "label": "“The Minority Be D—d!” · p. 53",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=53"
+          },
+          {
+            "label": "Q1, Q2 · p. 54",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=54"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 58",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=58"
+          },
+          {
+            "label": "Q3 · p. 55",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=55"
+          },
+          {
+            "label": "Key Q3 · p. 59",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=59"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "The Federal Pillars",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "The Federal Pillars",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “eleven upright pillars”?",
+              "answers": [
+                "The Federal Pillars",
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 1, topic 2.",
+              "work": "The Federal Pillars"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "The Federal Pillars",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            }
+          ]
+        ],
+        "requires": [
+          "bicentennial"
+        ],
+        "sheets": [
+          [
+            [
+              "Which party does the artist seem to favor? Why?",
+              "The imagery suggests sympathy for Democrats by depicting Republican Reed as a tyrant. Membership is uncertain."
+            ],
+            [
+              "What does the cone suggest about minority influence?",
+              "The minority is being silenced or losing influence, as the label suggests."
+            ],
+            [
+              "Contrast Reed’s explanation with the artist’s.",
+              "Reed cites efficiency. The artist sees an effort to suppress opposition."
+            ]
+          ]
+        ]
+      },
+      "bills": {
+        "title": "Which bills became law?",
+        "example": "The graph records the percentage of bills enacted in each Congress. Here are selected points, including every low and the peak.",
+        "pass": [
+          "rock"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "reed"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=56",
+        "sources": [
+          {
+            "label": "Enacted Legislation, 1973–2015 · p. 56",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=56"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 57",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=57"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 61",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=61"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Congress",
+            "93",
+            "94",
+            "95",
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "107",
+            "112",
+            "113"
+          ],
+          [
+            "Rate (%)",
+            "4",
+            "4",
+            "5",
+            "6",
+            "5",
+            "7",
+            "8",
+            "9",
+            "4",
+            "4",
+            "4"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "Adams on independent judges",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "Adams on independent judges",
+                "Two preambles",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "Adams on independent judges",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "Adams on independent judges",
+                "Two preambles",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "Adams on independent judges",
+                "Two preambles",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “during good behavior”?",
+              "answers": [
+                "Adams on independent judges",
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Adams on independent judges"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "Adams on independent judges",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            }
+          ]
+        ],
+        "requires": [
+          "reed"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the minimum and list every Congress at that level.",
+              "4% in the 93rd, 94th, 107th, 112th and 113th Congresses."
+            ],
+            [
+              "Which Congress had the highest rate?",
+              "The 100th at 9%."
+            ],
+            [
+              "Describe the trend from Congress 94 to 100. Was the rise uninterrupted?",
+              "Overall rise from 4% to 9% with a dip from 6% to 5% at the 97th. Use plotted values over the key’s simplified trend."
+            ]
+          ]
+        ]
+      },
+      "rock": {
+        "title": "Little Rock and federal power",
+        "example": "In 1957 Arkansas officials obstructed court orders to integrate schools in Little Rock. President Eisenhower authorized the defense secretary to call up the Arkansas National Guard and use armed forces to enforce the orders.",
+        "pass": [
+          "review"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "bills"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=59",
+        "sources": [
+          {
+            "label": "Executive Order 10730: Desegregation of Central High School · p. 59",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=59"
+          },
+          {
+            "label": "Executive Order 10730: Desegregation of Central High School · p. 60",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=60"
+          },
+          {
+            "label": "Q1, Q2 · p. 61",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=61"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 65",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=65"
+          },
+          {
+            "label": "Q3 · p. 62",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=62"
+          },
+          {
+            "label": "Key Q3 · p. 66",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=66"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "Two preambles",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Two preambles",
+                "Reagan looks back",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "Two preambles",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Two preambles",
+                "Reagan looks back",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Two preambles",
+                "Reagan looks back",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “the people of the United States”?",
+              "answers": [
+                "Two preambles",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Two preambles"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "Two preambles",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            }
+          ]
+        ],
+        "requires": [
+          "bills"
+        ],
+        "sheets": [
+          [
+            [
+              "Which presidential role is evident here?",
+              "Commander in chief, shown by military direction."
+            ],
+            [
+              "What power did the defense secretary receive?",
+              "Mobilize the Arkansas Guard to enforce the order."
+            ],
+            [
+              "What does this conflict show about federal power?",
+              "State obstruction could not override the federal court order. Federal authority was used to enforce it."
+            ]
+          ]
+        ]
+      },
+      "review": {
+        "title": "Marbury and judicial review",
+        "example": "Chief Justice Marshall argued that a written constitution sets limits on lawmakers. If an ordinary law conflicts with it, judges must decide which rule governs the case. Giving priority to the statute would let lawmakers erase those limits.",
+        "pass": [
+          "cabinet"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "rock"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=63",
+        "sources": [
+          {
+            "label": "from Marbury v. Madison · p. 63",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=63"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 64",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=64"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 68",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=68"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Reagan looks back",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Reagan looks back",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “economic collapse”?",
+              "answers": [
+                "Reagan looks back",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 1.",
+              "work": "Reagan looks back"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Reagan looks back",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            }
+          ]
+        ],
+        "requires": [
+          "rock"
+        ],
+        "sheets": [
+          [
+            [
+              "Which law has higher authority? Why?",
+              "The Constitution is supreme because it sets the legislature’s limits."
+            ],
+            [
+              "What must judges do when two rules conflict?",
+              "Interpret both and decide which governs the case."
+            ],
+            [
+              "How does judicial review preserve a written limit?",
+              "A court can refuse to apply a conflicting statute, preventing lawmakers from overriding the Constitution."
+            ]
+          ]
+        ]
+      },
+      "cabinet": {
+        "title": "Growth of the Cabinet",
+        "example": "The president’s advisers lead executive departments. Washington began with four. Of fifteen in the workbook, nine joined in the twentieth century. Examples include Labor, Transportation and Energy. Cabinet officers also appear in the line of presidential succession.",
+        "pass": [
+          "suspension"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "review"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=66",
+        "sources": [
+          {
+            "label": "The Cabinet · p. 66",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=66"
+          },
+          {
+            "label": "The Cabinet · p. 67",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=67"
+          },
+          {
+            "label": "Q1, Q2 · p. 68",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=68"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 72",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=72"
+          },
+          {
+            "label": "Q3 · p. 69",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=69"
+          },
+          {
+            "label": "Key Q3 · p. 73",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=73"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "A cartoon about House rules",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "A cartoon about House rules",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “a king in royal robes”?",
+              "answers": [
+                "A cartoon about House rules",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "A cartoon about House rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "A cartoon about House rules",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            }
+          ]
+        ],
+        "requires": [
+          "review"
+        ],
+        "sheets": [
+          [
+            [
+              "What does growth suggest about federal responsibilities?",
+              "The federal role broadened into additional policy areas such as transportation."
+            ],
+            [
+              "When did most of these departments join? Give evidence.",
+              "Nine of fifteen joined during the twentieth century, a majority."
+            ],
+            [
+              "Why might a Cabinet officer be prepared to succeed a president?",
+              "Advising the president gives knowledge of government priorities and decisions."
+            ]
+          ]
+        ]
+      },
+      "suspension": {
+        "title": "Lincoln’s wartime proclamation",
+        "example": "During the Civil War Lincoln argued that ordinary law could not contain rebellion. He placed rebels, their helpers and people resisting the draft under military authority. He also suspended access to a court challenge to detention for those covered.",
+        "pass": [
+          "plessy"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "cabinet"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=70",
+        "sources": [
+          {
+            "label": "Proclamation 94: Suspending the Writ of Habeas Corpus · p. 70",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=70"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 71",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=71"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 75",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=75"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Which bills became law?",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Which bills became law?",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “the percentage of bills enacted”?",
+              "answers": [
+                "Which bills became law?",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Which bills became law?"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Which bills became law?",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            }
+          ]
+        ],
+        "requires": [
+          "cabinet"
+        ],
+        "sheets": [
+          [
+            [
+              "Why did Lincoln claim special measures were needed?",
+              "He claimed ordinary legal procedures could not suppress the rebellion."
+            ],
+            [
+              "Who besides fighters came under military authority?",
+              "Supporters and people resisting the draft were also included."
+            ],
+            [
+              "How might calling opponents rebels help his argument?",
+              "The label frames opposition as an emergency threatening government, supporting his rationale for exceptional measures."
+            ]
+          ]
+        ]
+      },
+      "plessy": {
+        "title": "Two views in Plessy",
+        "example": "In 1896 the Plessy majority upheld segregated railway cars, distinguishing political equality from social equality. Justice Harlan dissented. He argued that civil freedom included movement and that the law aimed to exclude Black passengers from spaces reserved for white passengers.",
+        "pass": [
+          "schools"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "suspension"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=73",
+        "sources": [
+          {
+            "label": "from Plessy v. Ferguson · p. 73",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=73"
+          },
+          {
+            "label": "from Plessy v. Ferguson · p. 74",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=74"
+          },
+          {
+            "label": "Q1, Q2 · p. 75",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=75"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 79",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=79"
+          },
+          {
+            "label": "Q3 · p. 76",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=76"
+          },
+          {
+            "label": "Key Q3 · p. 80",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=80"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Little Rock and federal power",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Little Rock and federal power",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “call up the Arkansas National Guard”?",
+              "answers": [
+                "Little Rock and federal power",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Little Rock and federal power"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Little Rock and federal power",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            }
+          ]
+        ],
+        "requires": [
+          "suspension"
+        ],
+        "sheets": [
+          [
+            [
+              "What distinction did the majority make?",
+              "The historical majority distinguished political equality from social equality to uphold segregation."
+            ],
+            [
+              "What liberty did Harlan emphasize?",
+              "Civil liberty includes freedom of movement without racial restraint."
+            ],
+            [
+              "Why did Harlan reject the claim of equal treatment?",
+              "The exclusion targeted Black passengers, so the separation was unequal in purpose and effect."
+            ]
+          ]
+        ]
+      },
+      "schools": {
+        "title": "School segregation and Brown",
+        "example": "Before Brown, Southern states required school segregation. Much of the Northeast and Midwest prohibited it. Elsewhere some states left it optional or had no law. In 1954 the Court found that separating children by race created unequal educational opportunities even with similar facilities.",
+        "pass": [
+          "loving"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "plessy"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=77",
+        "sources": [
+          {
+            "label": "Segregation in U.S. Public Schools Before Brown v. Board of Education and from Brown v. Board of Education · p. 77",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=77"
+          },
+          {
+            "label": "Segregation in U.S. Public Schools Before Brown v. Board of Education and from Brown v. Board of Education · p. 78",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=78"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 79",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=79"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 83",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=83"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Marbury and judicial review",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Marbury and judicial review",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “judges must decide which rule governs”?",
+              "answers": [
+                "Marbury and judicial review",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Marbury and judicial review"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Marbury and judicial review",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            }
+          ]
+        ],
+        "requires": [
+          "plessy"
+        ],
+        "sheets": [
+          [
+            [
+              "Contrast the South with much of the Northeast.",
+              "Segregation was mandatory in the South and prohibited in much of the Northeast."
+            ],
+            [
+              "Where did the ruling most directly challenge state laws?",
+              "The South because state laws required what the ruling prohibited."
+            ],
+            [
+              "Why would similar buildings fail to resolve the problem?",
+              "The separation itself denied equal educational opportunity, regardless of physical facilities."
+            ]
+          ]
+        ]
+      },
+      "loving": {
+        "title": "Marriage and equal protection",
+        "example": "In Loving v. Virginia, the Court noted that sixteen states banned interracial marriage. Virginia classified couples solely by race. The Court described marriage as a fundamental right and the Fourteenth Amendment as a safeguard against racial discrimination by states.",
+        "pass": [
+          "katrina"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "schools"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=81",
+        "sources": [
+          {
+            "label": "The Interracial Marriage Club and from Loving v. Virginia · p. 81",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=81"
+          },
+          {
+            "label": "The Interracial Marriage Club and from Loving v. Virginia · p. 82",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=82"
+          },
+          {
+            "label": "Q1 · p. 83",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=83"
+          },
+          {
+            "label": "Key Q1 · p. 87",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=87"
+          },
+          {
+            "label": "Q2, Q3 · p. 84",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=84"
+          },
+          {
+            "label": "Key Q2, Q3 · p. 88",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=88"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Growth of the Cabinet",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Growth of the Cabinet",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “executive departments”?",
+              "answers": [
+                "Growth of the Cabinet",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 2.",
+              "work": "Growth of the Cabinet"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Growth of the Cabinet",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            }
+          ]
+        ],
+        "requires": [
+          "schools"
+        ],
+        "sheets": [
+          [
+            [
+              "How widespread were such bans at the time?",
+              "Sixteen states, indicating a problem extending beyond Virginia."
+            ],
+            [
+              "What state action does the amendment guard against here?",
+              "Official racial discrimination, including race-based marriage restrictions."
+            ],
+            [
+              "Why did the Court rule for the Lovings?",
+              "The state restricted a fundamental right on racial grounds without legitimate justification."
+            ]
+          ]
+        ]
+      },
+      "katrina": {
+        "title": "After Katrina",
+        "example": "Bush called Katrina an unprecedented crisis. Congress approved his request for federal funds to rebuild roads and other public works. Governors and mayors would lead local recovery.",
+        "pass": [
+          "suffrage"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "loving"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 4",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=85",
+        "sources": [
+          {
+            "label": "from Hurricane Relief Address from New Orleans · p. 85",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=85"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 86",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=86"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 90",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=90"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Lincoln’s wartime proclamation",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Lincoln’s wartime proclamation",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “military authority”?",
+              "answers": [
+                "Lincoln’s wartime proclamation",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Lincoln’s wartime proclamation"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "Lincoln’s wartime proclamation",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            }
+          ]
+        ],
+        "requires": [
+          "loving"
+        ],
+        "sheets": [
+          [
+            [
+              "How serious was the crisis in Bush’s view?",
+              "Unprecedented, requiring extraordinary help."
+            ],
+            [
+              "Who approved the president’s request?",
+              "Congress authorized funds."
+            ],
+            [
+              "How did the levels of government share the work?",
+              "Federal money backed state and local leadership."
+            ]
+          ]
+        ]
+      },
+      "suffrage": {
+        "title": "Louisiana voting rules",
+        "example": "Both charters required male citizens aged 21 or older with a year in Louisiana and barred those convicted of treason. In 1868 parish residence took ten days and many Confederate supporters were barred. In 1879 it took six months and that political bar disappeared.",
+        "pass": [
+          "sovereignty"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "katrina"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 4",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=88",
+        "sources": [
+          {
+            "label": "from Louisiana State Constitutions of 1868 and 1879 · p. 88",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=88"
+          },
+          {
+            "label": "from Louisiana State Constitutions of 1868 and 1879 · p. 89",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=89"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 90",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=90"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 94",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=94"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Two views in Plessy",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Two views in Plessy",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “segregated railway cars”?",
+              "answers": [
+                "Two views in Plessy",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Two views in Plessy"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Two views in Plessy",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            }
+          ]
+        ],
+        "requires": [
+          "katrina"
+        ],
+        "sheets": [
+          [
+            [
+              "Which residence test got stricter?",
+              "Parish residence rose from ten days to six months."
+            ],
+            [
+              "Name a crime that disqualified voters under both.",
+              "Treason."
+            ],
+            [
+              "Who regained eligibility?",
+              "Previously barred Confederate supporters who met the other requirements."
+            ]
+          ]
+        ]
+      },
+      "sovereignty": {
+        "title": "Cherokee sovereignty",
+        "example": "Treaties assigned trade with the Cherokee to the United States. In Cherokee Nation the Court emphasized dependence on federal protection. In Worcester it called the Cherokee a distinct community where Georgia law had no force.",
+        "pass": [
+          "peacemakers"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "suffrage"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 4",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=92",
+        "sources": [
+          {
+            "label": "from Cherokee Nation v. Georgia (1831) and from Worcester v. Georgia (1832) · p. 92",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=92"
+          },
+          {
+            "label": "from Cherokee Nation v. Georgia (1831) and from Worcester v. Georgia (1832) · p. 93",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=93"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 94",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=94"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 98",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=98"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "School segregation and Brown",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "School segregation and Brown",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “Southern states required school segregation”?",
+              "answers": [
+                "School segregation and Brown",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "School segregation and Brown"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "School segregation and Brown",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            }
+          ]
+        ],
+        "requires": [
+          "suffrage"
+        ],
+        "sheets": [
+          [
+            [
+              "Who regulated trade under the treaties?",
+              "The federal government."
+            ],
+            [
+              "What relationship did the first ruling emphasize?",
+              "Dependence on federal protection."
+            ],
+            [
+              "How did Worcester limit state power?",
+              "Georgia could not impose its laws in Cherokee territory."
+            ]
+          ]
+        ]
+      },
+      "peacemakers": {
+        "title": "Chitimacha Peacemakers",
+        "example": "The code supports traditional dispute resolution. Peacemakers must be respected tribal members skilled at solving problems and outside the Tribal Council. The council certifies candidates, but both parties may agree on someone else who qualifies.",
+        "pass": [
+          "lobbying"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "sovereignty"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Topic 4",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=96",
+        "sources": [
+          {
+            "label": "from Chitimacha Comprehensive Code of Justice, Title I-A: Peacemaker Court · p. 96",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=96"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 97",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=97"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 101",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=101"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Marriage and equal protection",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Marriage and equal protection",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “sixteen states banned interracial marriage”?",
+              "answers": [
+                "Marriage and equal protection",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 3.",
+              "work": "Marriage and equal protection"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Marriage and equal protection",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            }
+          ]
+        ],
+        "requires": [
+          "sovereignty"
+        ],
+        "sheets": [
+          [
+            [
+              "What practice does the code protect?",
+              "Traditional ways of settling disputes."
+            ],
+            [
+              "Could a respected council member serve? Explain.",
+              "No, council membership disqualifies."
+            ],
+            [
+              "When can someone serve without certification?",
+              "Both parties agree on a qualified person."
+            ]
+          ]
+        ]
+      },
+      "lobbying": {
+        "title": "Who speaks for voters?",
+        "example": "Senator Byrd warned that powerful groups could organize supposedly grassroots campaigns. Yet Congress should listen widely, and lobbyists bring neglected issues to lawmakers’ attention.",
+        "pass": [
+          "satellites"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "peacemakers"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=98",
+        "sources": [
+          {
+            "label": "from “Lobbyists” · p. 98",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=98"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 99",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=99"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 103",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=103"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "After Katrina",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "After Katrina",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal funds”?",
+              "answers": [
+                "After Katrina",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "After Katrina"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "After Katrina",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            }
+          ]
+        ],
+        "requires": [
+          "peacemakers"
+        ],
+        "sheets": [
+          [
+            [
+              "Why question the grassroots label?",
+              "Powerful organizations may direct apparently citizen-led efforts."
+            ],
+            [
+              "How can lobbying help Congress?",
+              "Draw attention to overlooked issues."
+            ],
+            [
+              "Is Byrd entirely opposed? Give evidence.",
+              "No, he values hearing diverse concerns despite possible manipulation."
+            ]
+          ]
+        ]
+      },
+      "satellites": {
+        "title": "Satellite policy",
+        "example": "During the Cold War, Kennedy asked Vice President Johnson to coordinate agencies and recommend a communications satellite plan. He wanted developing nations to share the benefits and the system to serve the public.",
+        "pass": [
+          "markets"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "lobbying"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=101",
+        "sources": [
+          {
+            "label": "Letter to Vice President Johnson · p. 101",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=101"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 102",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=102"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 106",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=106"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Louisiana voting rules",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Louisiana voting rules",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “a year in Louisiana”?",
+              "answers": [
+                "Louisiana voting rules",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Louisiana voting rules"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Louisiana voting rules",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            }
+          ]
+        ],
+        "requires": [
+          "lobbying"
+        ],
+        "sheets": [
+          [
+            [
+              "What two jobs did Johnson have?",
+              "Coordinate agencies and advise the president."
+            ],
+            [
+              "What Cold War advantage might sharing bring?",
+              "Possible alliances or less reliance on the Soviet Union, identified as inference."
+            ],
+            [
+              "Suggest a public use of the system.",
+              "Accept plausible communication benefits such as emergency broadcasts."
+            ]
+          ]
+        ]
+      },
+      "markets": {
+        "title": "Smith’s invisible hand",
+        "example": "Smith imagines an investor choosing local industry for personal security and seeking the greatest value from its goods. The resulting gains can help society even when that was never the investor’s aim.",
+        "pass": [
+          "monopoly"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "satellites"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=104",
+        "sources": [
+          {
+            "label": "from The Wealth of Nations · p. 104",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=104"
+          },
+          {
+            "label": "Q1, Q2 · p. 105",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=105"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 109",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=109"
+          },
+          {
+            "label": "Q3 · p. 106",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=106"
+          },
+          {
+            "label": "Key Q3 · p. 110",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=110"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Cherokee sovereignty",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Cherokee sovereignty",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “federal protection”?",
+              "answers": [
+                "Cherokee sovereignty",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Cherokee sovereignty"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Cherokee sovereignty",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            }
+          ]
+        ],
+        "requires": [
+          "satellites"
+        ],
+        "sheets": [
+          [
+            [
+              "Why invest locally?",
+              "The investor feels safer."
+            ],
+            [
+              "Must helping society be the goal?",
+              "No, private aims may yield public gains."
+            ],
+            [
+              "What does the invisible hand represent?",
+              "Market forces connecting private choices to unintended social benefits."
+            ]
+          ]
+        ]
+      },
+      "monopoly": {
+        "title": "A hungry monopoly",
+        "example": "In Rogers’s cartoon a privately owned monopoly appears in Uncle Sam’s stable as a cow with many hungry heads. Lady Liberty gets little milk. Uncle Sam considers getting rid of the beast.",
+        "pass": [
+          "highways"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "markets"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=107",
+        "sources": [
+          {
+            "label": "“A Huge Feeder, but a Poor Milker” · p. 107",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=107"
+          },
+          {
+            "label": "Q1, Q2 · p. 108",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=108"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 112",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=112"
+          },
+          {
+            "label": "Q3 · p. 109",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=109"
+          },
+          {
+            "label": "Key Q3 · p. 113",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=113"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Chitimacha Peacemakers",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Chitimacha Peacemakers",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “traditional dispute resolution”?",
+              "answers": [
+                "Chitimacha Peacemakers",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 2, topic 4.",
+              "work": "Chitimacha Peacemakers"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Chitimacha Peacemakers",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            }
+          ]
+        ],
+        "requires": [
+          "markets"
+        ],
+        "sheets": [
+          [
+            [
+              "What do the feed and milk represent?",
+              "Large resource use for little public benefit."
+            ],
+            [
+              "Why put a private cow in Uncle Sam’s stable?",
+              "Its effects concern the public."
+            ],
+            [
+              "Does the image make a convincing criticism? Explain.",
+              "Accept either judgment tied to the feeding heads or meager milk."
+            ]
+          ]
+        ]
+      },
+      "highways": {
+        "title": "The highway proposal",
+        "example": "Studies found unsafe roads, rising transport costs and risks to defense. Eisenhower asked Congress to fund highway repairs and upgrades. His press secretary shared the message with the public.",
+        "pass": [
+          "access"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "monopoly"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=110",
+        "sources": [
+          {
+            "label": "from Message to Congress on the National Highway Program · p. 110",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=110"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 111",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=111"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 115",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=115"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Who speaks for voters?",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Who speaks for voters?",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “grassroots campaigns”?",
+              "answers": [
+                "Who speaks for voters?",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Who speaks for voters?"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Who speaks for voters?",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            }
+          ]
+        ],
+        "requires": [
+          "monopoly"
+        ],
+        "sheets": [
+          [
+            [
+              "Why address Congress?",
+              "Congress controls funding."
+            ],
+            [
+              "Why publicize the request?",
+              "Public backing could encourage approval."
+            ],
+            [
+              "Name two problems the studies found.",
+              "Any two of safety, costs and defense."
+            ]
+          ]
+        ]
+      },
+      "access": {
+        "title": "Internet access",
+        "example": "Clinton saw online learning as a route to jobs but warned that poorer children might miss out. E-Rate used fees from telecommunications companies to lower connection costs for schools and libraries.",
+        "pass": [
+          "dove"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "highways"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=113",
+        "sources": [
+          {
+            "label": "from Commencement Address at Massachusetts Institute of Technology · p. 113",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=113"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 114",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=114"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 118",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=118"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Satellite policy",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Satellite policy",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “coordinate agencies”?",
+              "answers": [
+                "Satellite policy",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Satellite policy"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "Satellite policy",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            }
+          ]
+        ],
+        "requires": [
+          "highways"
+        ],
+        "sheets": [
+          [
+            [
+              "What opportunity did Clinton see?",
+              "Learning job skills online."
+            ],
+            [
+              "Who paid and who benefited?",
+              "Telecom fees subsidized schools and libraries."
+            ],
+            [
+              "Why intervene?",
+              "Unequal access could worsen economic disadvantage."
+            ]
+          ]
+        ]
+      },
+      "dove": {
+        "title": "Wilson and the League",
+        "example": "Two cartoons show Wilson promoting the League of Nations. In one he offers a startled dove a heavy olive branch. In the other he passes the Senate to knock on a door marked American People. The caption calls them the boss.",
+        "pass": [
+          "seas"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "access"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=116",
+        "sources": [
+          {
+            "label": "Two Cartoons on the League of Nations · p. 116",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=116"
+          },
+          {
+            "label": "Q1, Q2 · p. 117",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=117"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 121",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=121"
+          },
+          {
+            "label": "Q3 · p. 118",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=118"
+          },
+          {
+            "label": "Key Q3 · p. 122",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=122"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Smith’s invisible hand",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Smith’s invisible hand",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “personal security”?",
+              "answers": [
+                "Smith’s invisible hand",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 1.",
+              "work": "Smith’s invisible hand"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "Smith’s invisible hand",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            }
+          ]
+        ],
+        "requires": [
+          "access"
+        ],
+        "sheets": [
+          [
+            [
+              "What does the branch’s weight suggest?",
+              "The peace plan may be too burdensome."
+            ],
+            [
+              "Who is the boss and why approach them?",
+              "Citizens could influence the Senate through public pressure."
+            ],
+            [
+              "What obstacle does each cartoon suggest?",
+              "Practical burdens in one, political approval in the other."
+            ]
+          ]
+        ]
+      },
+      "seas": {
+        "title": "Keeping order at sea",
+        "example": "Knox argued that twice the United States tried to stay out of foreign wars and failed. He feared another war without order at sea and wanted American naval power to enforce peace.",
+        "pass": [
+          "lendlease"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "dove"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=119",
+        "sources": [
+          {
+            "label": "from “World Peace Must Be Enforced” · p. 119",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=119"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 120",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=120"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 124",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=124"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "A hungry monopoly",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "A hungry monopoly",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “many hungry heads”?",
+              "answers": [
+                "A hungry monopoly",
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "A hungry monopoly"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "A hungry monopoly",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            }
+          ]
+        ],
+        "requires": [
+          "dove"
+        ],
+        "sheets": [
+          [
+            [
+              "What danger did Knox predict?",
+              "Disorder at sea could lead to another world war."
+            ],
+            [
+              "What policy did he think had failed twice?",
+              "Staying out of foreign conflicts."
+            ],
+            [
+              "Should the US Navy enforce peace? Give a reason.",
+              "Accept a reasoned position weighing prevention, authority or risks."
+            ]
+          ]
+        ]
+      },
+      "lendlease": {
+        "title": "Debating Lend-Lease",
+        "example": "Lindbergh, a famous military pilot, opposed sending weapons to Britain. He doubted aid could secure victory and feared a longer war and weaker American defenses.",
+        "pass": [
+          "tribunal"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "seas"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=122",
+        "sources": [
+          {
+            "label": "from Testimony of Charles Lindbergh Before the Senate Foreign Relations Committee · p. 122",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=122"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 123",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=123"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 127",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=127"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "The highway proposal",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "The highway proposal",
+                "Internet access",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "The highway proposal",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "The highway proposal",
+                "Internet access",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "The highway proposal",
+                "Internet access",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “highway repairs”?",
+              "answers": [
+                "The highway proposal",
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "The highway proposal"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "The highway proposal",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            }
+          ]
+        ],
+        "requires": [
+          "seas"
+        ],
+        "sheets": [
+          [
+            [
+              "What result did Lindbergh expect in Britain?",
+              "Delay and prolonged fighting without victory."
+            ],
+            [
+              "How could aid weaken the United States?",
+              "Fewer arms would remain for defense."
+            ],
+            [
+              "Why might people listen to him?",
+              "Military experience or fame attracted attention."
+            ]
+          ]
+        ]
+      },
+      "tribunal": {
+        "title": "Justice at Nuremberg",
+        "example": "Jackson described the United States, Britain, France and the Soviet Union as victorious yet wounded. He urged them to choose law over revenge and hold even powerful leaders responsible for aggressive war under international law.",
+        "pass": [
+          "titleix"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "lendlease"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Topic 3",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=125",
+        "sources": [
+          {
+            "label": "from Opening Speech of the Nuremberg Trials · p. 125",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=125"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 126",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=126"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 130",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=130"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "Internet access",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Internet access",
+                "Wilson and the League",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "Internet access",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Internet access",
+                "Wilson and the League",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Internet access",
+                "Wilson and the League",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “online learning”?",
+              "answers": [
+                "Internet access",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 2.",
+              "work": "Internet access"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "Internet access",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            }
+          ]
+        ],
+        "requires": [
+          "lendlease"
+        ],
+        "sheets": [
+          [
+            [
+              "Name the four victors.",
+              "United States, Britain, France and Soviet Union."
+            ],
+            [
+              "Why might revenge tempt them?",
+              "They still bore injuries from the war."
+            ],
+            [
+              "Who should answer for what conduct?",
+              "Even senior leaders should answer for aggressive war."
+            ]
+          ]
+        ]
+      },
+      "titleix": {
+        "title": "Changing admissions",
+        "example": "Title IX limits sex discrimination in admissions at federally funded vocational, professional, graduate and public undergraduate institutions, with exceptions. Some single-sex schools had a transition period to admit students of both sexes.",
+        "pass": [
+          "sitin"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "tribunal"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=128",
+        "sources": [
+          {
+            "label": "Title IX of the Education Amendments of 1972 · p. 128",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=128"
+          },
+          {
+            "label": "Title IX of the Education Amendments of 1972 · p. 129",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=129"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 130",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=130"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 134",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=134"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Wilson and the League",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Wilson and the League",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a heavy olive branch”?",
+              "answers": [
+                "Wilson and the League",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Wilson and the League"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Wilson and the League",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            }
+          ]
+        ],
+        "requires": [
+          "tribunal"
+        ],
+        "sheets": [
+          [
+            [
+              "Name two covered types of institution.",
+              "Any two listed types with funding condition understood."
+            ],
+            [
+              "What change was planned?",
+              "Move from single-sex to mixed admissions."
+            ],
+            [
+              "Why allow time for the change?",
+              "Schools needed to adjust admissions practices."
+            ]
+          ]
+        ]
+      },
+      "sitin": {
+        "title": "Greensboro sit-in",
+        "example": "Denied service at a segregated lunch counter, Black students stayed seated and returned the next day. In a photograph taken across the counter, one rests his chin on his hand.",
+        "pass": [
+          "privacy"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "titleix"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=133",
+        "sources": [
+          {
+            "label": "Lunch Counter Sit-In · p. 133",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=133"
+          },
+          {
+            "label": "Q1, Q2 · p. 134",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=134"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 138",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=138"
+          },
+          {
+            "label": "Q3 · p. 135",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=135"
+          },
+          {
+            "label": "Key Q3 · p. 139",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=139"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Keeping order at sea",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Keeping order at sea",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “order at sea”?",
+              "answers": [
+                "Keeping order at sea",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Keeping order at sea"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Keeping order at sea",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            }
+          ]
+        ],
+        "requires": [
+          "titleix"
+        ],
+        "sheets": [
+          [
+            [
+              "What might the posture suggest about protest?",
+              "Waiting might be tiring or tedious. Accept other grounded inferences."
+            ],
+            [
+              "What can this viewpoint leave out?",
+              "One moment cannot establish feelings or the full sequence."
+            ],
+            [
+              "What source could fill that gap? How?",
+              "Link a specific source such as a participant diary to missing evidence."
+            ]
+          ]
+        ]
+      },
+      "privacy": {
+        "title": "Security and liberty",
+        "example": "Pew asked which concern about anti-terrorism policy mattered more. Security means too little protection. Rights means too many restrictions on civil liberties. Figures are percentages at the start and end of the chart.",
+        "pass": [
+          "ceremonies"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "sitin"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=136",
+        "sources": [
+          {
+            "label": "Perceptions of Government Anti-Terrorism Policies · p. 136",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=136"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 137",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=137"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 141",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=141"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Year",
+            "Security",
+            "Rights"
+          ],
+          [
+            "2004",
+            "49",
+            "29"
+          ],
+          [
+            "2016",
+            "49",
+            "33"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Debating Lend-Lease",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Debating Lend-Lease",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “weaker American defenses”?",
+              "answers": [
+                "Debating Lend-Lease",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Debating Lend-Lease"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Debating Lend-Lease",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            }
+          ]
+        ],
+        "requires": [
+          "sitin"
+        ],
+        "sheets": [
+          [
+            [
+              "Which concern led at both endpoints?",
+              "Insufficient security in both years."
+            ],
+            [
+              "Compare both percentages in 2004.",
+              "Security 49 versus rights 29, a plurality below half."
+            ],
+            [
+              "How did each share change by 2016?",
+              "Security unchanged, rights up four percentage points."
+            ]
+          ]
+        ]
+      },
+      "ceremonies": {
+        "title": "New citizens",
+        "example": "Two photos show people gaining citizenship. In Utah a smiling woman raises her hand among people of various ages. At an airfield in Afghanistan, smiling service members in uniform display certificates.",
+        "pass": [
+          "quotas"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "privacy"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=140",
+        "sources": [
+          {
+            "label": "Naturalization Ceremonies · p. 140",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=140"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 141",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=141"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 145",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=145"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Justice at Nuremberg",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Justice at Nuremberg",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “law over revenge”?",
+              "answers": [
+                "Justice at Nuremberg",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 3, topic 3.",
+              "work": "Justice at Nuremberg"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Justice at Nuremberg",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            }
+          ]
+        ],
+        "requires": [
+          "privacy"
+        ],
+        "sheets": [
+          [
+            [
+              "What expression appears in both?",
+              "Smiles."
+            ],
+            [
+              "What might that suggest about citizenship?",
+              "Smiles suggest joy or pride in the milestone."
+            ],
+            [
+              "How do the groups differ?",
+              "Mixed ages in Utah versus uniformed service members abroad."
+            ]
+          ]
+        ]
+      },
+      "quotas": {
+        "title": "Ending national quotas",
+        "example": "Johnson called immigration reform important but hardly revolutionary. Under national origins quotas, three countries had 70% of the slots. He argued that many cultures helped the nation thrive.",
+        "pass": [
+          "participation"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "ceremonies"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=143",
+        "sources": [
+          {
+            "label": "from Remarks at the Signing of the Immigration Bill, Liberty Island, New York · p. 143",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=143"
+          },
+          {
+            "label": "from Remarks at the Signing of the Immigration Bill, Liberty Island, New York · p. 144",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=144"
+          },
+          {
+            "label": "Q1, Q2 · p. 145",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=145"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 149",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=149"
+          },
+          {
+            "label": "Q3 · p. 146",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=146"
+          },
+          {
+            "label": "Key Q3 · p. 150",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=150"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Changing admissions",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Changing admissions",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “a transition period”?",
+              "answers": [
+                "Changing admissions",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Changing admissions"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Changing admissions",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            }
+          ]
+        ],
+        "requires": [
+          "ceremonies"
+        ],
+        "sheets": [
+          [
+            [
+              "How did Johnson rate the reform?",
+              "Important despite limited upheaval."
+            ],
+            [
+              "How did the old rules favor a few countries?",
+              "Three countries had 70 percent of slots."
+            ],
+            [
+              "Why value immigration?",
+              "He links varied cultures to national prosperity."
+            ]
+          ]
+        ]
+      },
+      "participation": {
+        "title": "Citizens in action",
+        "example": "In his inaugural address Bush urged citizens to respect different beliefs and take part in democracy instead of watching. He argued that immigrants who uphold American ideals strengthen the country’s identity.",
+        "pass": [
+          "baker"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "quotas"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=147",
+        "sources": [
+          {
+            "label": "from President George W. Bush’s Inaugural Address · p. 147",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=147"
+          },
+          {
+            "label": "Q1, Q2 · p. 148",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=148"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 152",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=152"
+          },
+          {
+            "label": "Q3 · p. 149",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=149"
+          },
+          {
+            "label": "Key Q3 · p. 153",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=153"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Greensboro sit-in",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Greensboro sit-in",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “stayed seated”?",
+              "answers": [
+                "Greensboro sit-in",
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Greensboro sit-in"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "Greensboro sit-in",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            }
+          ]
+        ],
+        "requires": [
+          "quotas"
+        ],
+        "sheets": [
+          [
+            [
+              "How should citizens treat disagreement?",
+              "Respect others’ beliefs and rights."
+            ],
+            [
+              "How can immigrants strengthen identity?",
+              "Uphold shared ideals."
+            ],
+            [
+              "Give an example of moving beyond watching.",
+              "Accept voting, addressing a council or similar civic participation."
+            ]
+          ]
+        ]
+      },
+      "baker": {
+        "title": "Baker v. Carr",
+        "example": "In a dispute over legislative districts, Brennan listed reasons courts must leave certain questions to other branches. None applied here. He examined the particular facts and cited earlier voting cases. Political consequences alone did not bar review.",
+        "pass": [
+          "poster"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "participation"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=150",
+        "sources": [
+          {
+            "label": "from Baker et al. v. Carr et al · p. 150",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=150"
+          },
+          {
+            "label": "from Baker et al. v. Carr et al · p. 151",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=151"
+          },
+          {
+            "label": "Q1, Q2 · p. 152",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=152"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 156",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=156"
+          },
+          {
+            "label": "Q3 · p. 153",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=153"
+          },
+          {
+            "label": "Key Q3 · p. 157",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=157"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Security and liberty",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Security and liberty",
+                "New citizens",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Security and liberty",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Security and liberty",
+                "New citizens",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Security and liberty",
+                "New citizens",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “too little protection”?",
+              "answers": [
+                "Security and liberty",
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 1.",
+              "work": "Security and liberty"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Security and liberty",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            }
+          ]
+        ],
+        "requires": [
+          "participation"
+        ],
+        "sheets": [
+          [
+            [
+              "What did the list test?",
+              "Whether a question lay outside judicial decision."
+            ],
+            [
+              "Why could a politically important case proceed?",
+              "Political impact alone did not trigger any exclusion."
+            ],
+            [
+              "Why cite earlier voting cases?",
+              "They support the court’s authority in a similar dispute."
+            ]
+          ]
+        ]
+      },
+      "poster": {
+        "title": "Campaign portraits",
+        "example": "On a Republican poster, flags and an eagle frame Garfield and Arthur. Biographies name Ohio as Garfield’s birthplace and Vermont as Arthur’s. They describe military and legal service but offer few policy details.",
+        "pass": [
+          "turnout"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "baker"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=154",
+        "sources": [
+          {
+            "label": "Campaign Poster · p. 154",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=154"
+          },
+          {
+            "label": "Campaign Poster · p. 155",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=155"
+          },
+          {
+            "label": "Q1, Q2 · p. 156",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=156"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 160",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=160"
+          },
+          {
+            "label": "Q3 · p. 157",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=157"
+          },
+          {
+            "label": "Key Q3 · p. 161",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=161"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "New citizens",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "New citizens",
+                "Ending national quotas",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "New citizens",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "New citizens",
+                "Ending national quotas",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "New citizens",
+                "Ending national quotas",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “an airfield in Afghanistan”?",
+              "answers": [
+                "New citizens",
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "New citizens"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "New citizens",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            }
+          ]
+        ],
+        "requires": [
+          "baker"
+        ],
+        "sheets": [
+          [
+            [
+              "What do the national symbols suggest?",
+              "An appeal to patriotism."
+            ],
+            [
+              "Match each candidate to his birthplace.",
+              "Garfield Ohio, Arthur Vermont."
+            ],
+            [
+              "What would you add for undecided voters? Why?",
+              "Accept a useful addition with a reason such as policies to compare plans."
+            ]
+          ]
+        ]
+      },
+      "turnout": {
+        "title": "Who turns out?",
+        "example": "Census charts show ages 18–29 and 65+ often form smaller groups than those in between. The table estimates turnout within each group in percent. The younger band here ends at 24.",
+        "pass": [
+          "factions"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "poster"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Topic 1",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=158",
+        "sources": [
+          {
+            "label": "Voting-Age Population Graphs · p. 158",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=158"
+          },
+          {
+            "label": "Q1 · p. 159",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=159"
+          },
+          {
+            "label": "Key Q1 · p. 163",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=163"
+          },
+          {
+            "label": "Q2, Q3 · p. 160",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=160"
+          },
+          {
+            "label": "Key Q2, Q3 · p. 164",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=164"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Year",
+            "Ages 18–24",
+            "Ages 65+"
+          ],
+          [
+            "2000",
+            "≈32",
+            "≈67"
+          ],
+          [
+            "2020",
+            "≈48",
+            "≈72"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Ending national quotas",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Ending national quotas",
+                "Citizens in action",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Ending national quotas",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Ending national quotas",
+                "Citizens in action",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Ending national quotas",
+                "Citizens in action",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “national origins quotas”?",
+              "answers": [
+                "Ending national quotas",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Ending national quotas"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Ending national quotas",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            }
+          ]
+        ],
+        "requires": [
+          "poster"
+        ],
+        "sheets": [
+          [
+            [
+              "Which two population groups were often smaller?",
+              "Ages 18–29 and 65+, distinguish population from turnout."
+            ],
+            [
+              "Compare turnout in the first year shown here.",
+              "In 2000 about 67 versus 32 percent, roughly double for older voters."
+            ],
+            [
+              "Why might a campaign target younger voters?",
+              "Lower turnout leaves more potential new voters."
+            ]
+          ]
+        ]
+      },
+      "factions": {
+        "title": "Madison on factions",
+        "example": "For Madison, a faction joins people around an interest hostile to others’ rights or the common good. Ending factions would require abolishing liberty or making everyone think alike. A majority can defeat a minority faction by voting.",
+        "pass": [
+          "conscience"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "turnout"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=161",
+        "sources": [
+          {
+            "label": "from Federalist No. 10 · p. 161",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=161"
+          },
+          {
+            "label": "from Federalist No. 10 · p. 162",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=162"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 163",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=163"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 167",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=167"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Citizens in action",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Citizens in action",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            },
+            {
+              "prompt": "Which earlier reading contains “take part in democracy”?",
+              "answers": [
+                "Citizens in action",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 4, topic 2.",
+              "work": "Citizens in action"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Citizens in action",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            }
+          ]
+        ],
+        "requires": [
+          "turnout"
+        ],
+        "sheets": [
+          [
+            [
+              "What makes a group a faction here?",
+              "Shared interest harmful to rights or public welfare."
+            ],
+            [
+              "Name two costs of removing the causes.",
+              "Lost liberty or forced uniformity."
+            ],
+            [
+              "How can voters limit a minority faction?",
+              "Defeat its proposals by majority vote."
+            ]
+          ]
+        ]
+      },
+      "conscience": {
+        "title": "Smith’s warning",
+        "example": "Senator Margaret Chase Smith defended speech and protest. She warned that public accusations could frighten critics into silence and called on Republicans and Democrats alike to defend basic rights.",
+        "pass": [
+          "debates"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "factions"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=165",
+        "sources": [
+          {
+            "label": "from “Declaration of Conscience” · p. 165",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=165"
+          },
+          {
+            "label": "Q1, Q2, Q3 · p. 166",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=166"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 · p. 170",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=170"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Baker v. Carr",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            },
+            {
+              "prompt": "Which earlier reading contains “the common good”?",
+              "answers": [
+                "Madison on factions",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Madison on factions"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Baker v. Carr",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            },
+            {
+              "prompt": "Which earlier reading contains “the common good”?",
+              "answers": [
+                "Madison on factions",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Madison on factions"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            },
+            {
+              "prompt": "Which earlier reading contains “the common good”?",
+              "answers": [
+                "Madison on factions",
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Madison on factions"
+            },
+            {
+              "prompt": "Which earlier reading contains “the particular facts”?",
+              "answers": [
+                "Baker v. Carr",
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Baker v. Carr"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Baker v. Carr",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            }
+          ]
+        ],
+        "requires": [
+          "factions"
+        ],
+        "sheets": [
+          [
+            [
+              "Name two freedoms Smith defended.",
+              "Speech and protest."
+            ],
+            [
+              "How could speech discourage speech?",
+              "Fear of public accusations could silence critics."
+            ],
+            [
+              "Why appeal to both parties?",
+              "Rights require shared protection across party lines."
+            ]
+          ]
+        ]
+      },
+      "debates": {
+        "title": "Opening the debates",
+        "example": "Senator Obama backed a bipartisan group of scholars, bloggers and activists asking Howard Dean to make debate recordings freely available online. He hoped more people, especially younger voters, would participate.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which words support your interpretation?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Mark interpretation and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "conscience"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Topic 2",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=168",
+        "sources": [
+          {
+            "label": "Letter from Barack Obama to Howard Dean · p. 168",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=168"
+          },
+          {
+            "label": "Q1, Q2 · p. 169",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=169"
+          },
+          {
+            "label": "Key Q1, Q2 · p. 173",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=173"
+          },
+          {
+            "label": "Q3 · p. 170",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=170"
+          },
+          {
+            "label": "Key Q3 · p. 174",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=174"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Campaign portraits",
+                "Madison on factions",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            },
+            {
+              "prompt": "Which earlier reading contains “the common good”?",
+              "answers": [
+                "Madison on factions",
+                "Campaign portraits",
+                "Who turns out?",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Madison on factions"
+            },
+            {
+              "prompt": "Which earlier reading contains “speech and protest”?",
+              "answers": [
+                "Smith’s warning",
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Smith’s warning"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Campaign portraits",
+                "Madison on factions",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            },
+            {
+              "prompt": "Which earlier reading contains “the common good”?",
+              "answers": [
+                "Madison on factions",
+                "Campaign portraits",
+                "Who turns out?",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Madison on factions"
+            },
+            {
+              "prompt": "Which earlier reading contains “speech and protest”?",
+              "answers": [
+                "Smith’s warning",
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Smith’s warning"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “the common good”?",
+              "answers": [
+                "Madison on factions",
+                "Campaign portraits",
+                "Who turns out?",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Madison on factions"
+            },
+            {
+              "prompt": "Which earlier reading contains “speech and protest”?",
+              "answers": [
+                "Smith’s warning",
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions"
+              ],
+              "hint": "Review unit 5, topic 2.",
+              "work": "Smith’s warning"
+            },
+            {
+              "prompt": "Which earlier reading contains “flags and an eagle”?",
+              "answers": [
+                "Campaign portraits",
+                "Who turns out?",
+                "Madison on factions",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Campaign portraits"
+            },
+            {
+              "prompt": "Which earlier reading contains “turnout within each group”?",
+              "answers": [
+                "Who turns out?",
+                "Campaign portraits",
+                "Madison on factions",
+                "Smith’s warning"
+              ],
+              "hint": "Review unit 5, topic 1.",
+              "work": "Who turns out?"
+            }
+          ]
+        ],
+        "requires": [
+          "conscience"
+        ],
+        "sheets": [
+          [
+            [
+              "Whose request did Obama support?",
+              "Bipartisan scholars, bloggers and activists."
+            ],
+            [
+              "What change did he hope for?",
+              "More civic participation, especially by younger voters."
+            ],
+            [
+              "Why might online access reach younger voters?",
+              "Infer greater internet use among younger voters at the time."
             ]
           ]
         ]

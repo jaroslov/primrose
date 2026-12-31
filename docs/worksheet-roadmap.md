@@ -60,8 +60,9 @@ from redistributable content. This plan changes no software licenses.
 
 The first [history recovery](history.md) added 59 questions. The first
 [Grade 7 chemistry selection](chemistry.md) adds nine rooms with printed
-evidence tables. The [high school civics selection](civics.md) covers ten
-document sets from Unit 1 of Foundations of Freedom. All three are partial imports.
+evidence tables. The [high school civics selection](civics.md) covers all 49
+document sets in Foundations of Freedom with three questions per set.
+All three courses select exercises from their sources.
 
 1. Extend the compiler to support multiple selections and sets of questions
    sharing passages, maps, diagrams or data tables. Link each question to

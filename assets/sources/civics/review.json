@@ -326,6 +326,1329 @@
           "prompt": "What does this letter suggest about why Adams read history?",
           "criteria": "History can illuminate the present. Supports that inference with his comparison of Rome and the United States."
         }
+      ],
+      "hint": "Review unit 1, topic 2."
+    },
+    {
+      "id": "pillars",
+      "start": 31,
+      "title": "The Federal Pillars",
+      "context": "In a ratification cartoon, eleven upright pillars bear the names of states that have approved the Constitution. A hand lowers North Carolina’s pillar into place. At the far right, Rhode Island’s pillar is crumbling. The accompanying poem imagines a beautiful dome above the pillars and predicts lasting peace.",
+      "anchor": "After a majority of the delegates at the Constitutional Convention in Philadelphia approved the Constitution, it was sent",
+      "items": [
+        {
+          "page": 32,
+          "question": "Why does the artist",
+          "key": "symbol of strength",
+          "prompt": "Why use pillars for states?",
+          "criteria": "Each state supports the constitutional structure just as a pillar supports a building."
+        },
+        {
+          "page": 32,
+          "question": "How is the pillar",
+          "key": "might not ratify",
+          "prompt": "What doubt does the crumbling pillar express?",
+          "criteria": "Rhode Island might withhold support by failing to ratify."
+        },
+        {
+          "page": 33,
+          "question": "What does the tone",
+          "key": "hopeful",
+          "prompt": "Is the poem hopeful or doubtful? Explain.",
+          "criteria": "Optimistic. Cite the completed dome or expectation of peace."
+        }
+      ],
+      "cue": "eleven upright pillars",
+      "hint": "Review unit 1, topic 2."
+    },
+    {
+      "id": "judges",
+      "start": 34,
+      "title": "Adams on independent judges",
+      "context": "John Adams argued that judges must be independent of lawmakers and executives. Courts should restrain those branches, and both should restrain the courts. Judges should serve during good behavior so that decisions do not depend on pleasing those in power.",
+      "anchor": "In January 1776, John Adams wrote a proclamation on behalf of the Massachusetts General Court that called citizens",
+      "items": [
+        {
+          "page": 35,
+          "question": "What constitutional",
+          "key": "separation of powers",
+          "prompt": "Name two principles in this arrangement.",
+          "criteria": "Separation of powers and checks and balances, each tied to the passage."
+        },
+        {
+          "page": 35,
+          "question": "Why did John",
+          "key": "check their power",
+          "prompt": "Why does independence matter here?",
+          "criteria": "Courts must be free to check the other branches without depending on their approval."
+        },
+        {
+          "page": 36,
+          "question": "How long",
+          "key": "lifetime terms",
+          "prompt": "Could a judge serve for life? On what condition?",
+          "criteria": "Yes, conditional on good conduct and responsible service."
+        }
+      ],
+      "cue": "during good behavior",
+      "hint": "Review unit 2, topic 1."
+    },
+    {
+      "id": "preambles",
+      "start": 37,
+      "title": "Two preambles",
+      "context": "The federal Constitution speaks for the people of the United States. Louisiana’s constitution speaks for the people of that state. Both begin with “We, the people” and name domestic peace and common defense among their aims.",
+      "anchor": "The preamble is the first paragraph of the U.S. Constitution. Likewise, the preamble to the Louisiana State Constitution",
+      "items": [
+        {
+          "page": 38,
+          "question": "According to the",
+          "key": "entire United States",
+          "prompt": "Who claims authority in the federal preamble?",
+          "criteria": "The people of the entire country, speaking collectively."
+        },
+        {
+          "page": 38,
+          "question": "How does this",
+          "key": "people living in the state",
+          "prompt": "How does Louisiana narrow that claim?",
+          "criteria": "The state speaks for its own people, a smaller political community."
+        },
+        {
+          "page": 38,
+          "question": "What evidence",
+          "key": "similar or identical",
+          "prompt": "What suggests that one text influenced the other?",
+          "criteria": "The repeated opening or shared goals suggest a model. Similarity alone cannot prove borrowing."
+        }
+      ],
+      "cue": "the people of the United States",
+      "hint": "Review unit 2, topic 1."
+    },
+    {
+      "id": "bicentennial",
+      "start": 40,
+      "title": "Reagan looks back",
+      "context": "At the Constitution’s bicentennial, Ronald Reagan recalled a young country near economic collapse and threatened from abroad. Despite disagreements, he said, the delegates shared a democratic ideal. They created limits on government and gave each branch ways to restrain the others to protect liberty.",
+      "anchor": "On September 17, 1987, President Ronald Reagan delivered a speech at the “We the People” Bicentennial Celebration in",
+      "items": [
+        {
+          "page": 41,
+          "question": "How does Reagan",
+          "key": "economic ruin",
+          "prompt": "What pressures did Reagan describe?",
+          "criteria": "Economic peril at home and threats from foreign powers."
+        },
+        {
+          "page": 41,
+          "question": "According to Reagan",
+          "key": "shared vision",
+          "prompt": "What helped delegates overcome disagreement?",
+          "criteria": "A common democratic vision gave grounds for compromise."
+        },
+        {
+          "page": 42,
+          "question": "What constitutional",
+          "key": "checks and balances",
+          "prompt": "Which safeguards does he credit with protecting liberty?",
+          "criteria": "Limited government and mutual checks keep any one branch from unrestricted power."
+        }
+      ],
+      "cue": "economic collapse",
+      "hint": "Review unit 2, topic 1."
+    },
+    {
+      "id": "reed",
+      "start": 43,
+      "title": "A cartoon about House rules",
+      "context": "Speaker Thomas Reed, a Republican, said his new House rules would make Congress more efficient. Louis Dalrymple drew Reed as a king in royal robes. Democrats crouch under a cone labeled “To extinguish the minority.” The cartoon calls the rules arbitrary.",
+      "anchor": "Thomas Brackett Reed was a Republican congressman who served as Speaker of the House from 1889 to 1891",
+      "items": [
+        {
+          "page": 44,
+          "question": "Which party",
+          "key": "Democratic Party",
+          "prompt": "Which party does the artist seem to favor? Why?",
+          "criteria": "The imagery suggests sympathy for Democrats by depicting Republican Reed as a tyrant. Membership is uncertain."
+        },
+        {
+          "page": 44,
+          "question": "According to the cartoon",
+          "key": "diminished",
+          "prompt": "What does the cone suggest about minority influence?",
+          "criteria": "The minority is being silenced or losing influence, as the label suggests."
+        },
+        {
+          "page": 45,
+          "question": "How does this",
+          "key": "more efficient",
+          "prompt": "Contrast Reed’s explanation with the artist’s.",
+          "criteria": "Reed cites efficiency. The artist sees an effort to suppress opposition."
+        }
+      ],
+      "cue": "a king in royal robes",
+      "hint": "Review unit 2, topic 2."
+    },
+    {
+      "id": "bills",
+      "start": 46,
+      "title": "Which bills became law?",
+      "context": "The graph records the percentage of bills enacted in each Congress. Here are selected points, including every low and the peak.",
+      "anchor": "Thousands of bills are introduced to Congress each year; however, only a small percentage of them are actually",
+      "items": [
+        {
+          "page": 47,
+          "question": "What is the lowest",
+          "key": "4 percent",
+          "prompt": "Find the minimum and list every Congress at that level.",
+          "criteria": "4% in the 93rd, 94th, 107th, 112th and 113th Congresses."
+        },
+        {
+          "page": 47,
+          "question": "During which Congress did",
+          "key": "peak during",
+          "prompt": "Which Congress had the highest rate?",
+          "criteria": "The 100th at 9%."
+        },
+        {
+          "page": 47,
+          "question": "What trend",
+          "key": "increases",
+          "prompt": "Describe the trend from Congress 94 to 100. Was the rise uninterrupted?",
+          "criteria": "Overall rise from 4% to 9% with a dip from 6% to 5% at the 97th. Use plotted values over the key’s simplified trend."
+        }
+      ],
+      "cue": "the percentage of bills enacted",
+      "hint": "Review unit 2, topic 2.",
+      "table": [
+        [
+          "Congress",
+          "93",
+          "94",
+          "95",
+          "96",
+          "97",
+          "98",
+          "99",
+          "100",
+          "107",
+          "112",
+          "113"
+        ],
+        [
+          "Rate (%)",
+          "4",
+          "4",
+          "5",
+          "6",
+          "5",
+          "7",
+          "8",
+          "9",
+          "4",
+          "4",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "rock",
+      "start": 49,
+      "title": "Little Rock and federal power",
+      "context": "In 1957 Arkansas officials obstructed court orders to integrate schools in Little Rock. President Eisenhower authorized the defense secretary to call up the Arkansas National Guard and use armed forces to enforce the orders.",
+      "anchor": "The Supreme Court decision in Brown v. Board of Education made segregation in public schooling illegal. Despite this,",
+      "items": [
+        {
+          "page": 51,
+          "question": "In which presidential",
+          "key": "commander in chief",
+          "prompt": "Which presidential role is evident here?",
+          "criteria": "Commander in chief, shown by military direction."
+        },
+        {
+          "page": 51,
+          "question": "What is the purpose",
+          "key": "call up",
+          "prompt": "What power did the defense secretary receive?",
+          "criteria": "Mobilize the Arkansas Guard to enforce the order."
+        },
+        {
+          "page": 52,
+          "question": "What does this",
+          "key": "supremacy",
+          "prompt": "What does this conflict show about federal power?",
+          "criteria": "State obstruction could not override the federal court order. Federal authority was used to enforce it."
+        }
+      ],
+      "continued": "50 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS SEC. 3. In furtherance of the enforcement of the",
+      "cue": "call up the Arkansas National Guard",
+      "hint": "Review unit 2, topic 2."
+    },
+    {
+      "id": "review",
+      "start": 53,
+      "title": "Marbury and judicial review",
+      "context": "Chief Justice Marshall argued that a written constitution sets limits on lawmakers. If an ordinary law conflicts with it, judges must decide which rule governs the case. Giving priority to the statute would let lawmakers erase those limits.",
+      "anchor": "Marbury v. Madison (1803) was a landmark U.S. Supreme Court case that established the principle of judicial review",
+      "items": [
+        {
+          "page": 54,
+          "question": "How does Chief",
+          "key": "fundamental and supreme",
+          "prompt": "Which law has higher authority? Why?",
+          "criteria": "The Constitution is supreme because it sets the legislature’s limits."
+        },
+        {
+          "page": 54,
+          "question": "What role",
+          "key": "duty of the judicial",
+          "prompt": "What must judges do when two rules conflict?",
+          "criteria": "Interpret both and decide which governs the case."
+        },
+        {
+          "page": 54,
+          "question": "How does Marshall",
+          "key": "justifies judicial review",
+          "prompt": "How does judicial review preserve a written limit?",
+          "criteria": "A court can refuse to apply a conflicting statute, preventing lawmakers from overriding the Constitution."
+        }
+      ],
+      "cue": "judges must decide which rule governs",
+      "hint": "Review unit 2, topic 2."
+    },
+    {
+      "id": "cabinet",
+      "start": 56,
+      "title": "Growth of the Cabinet",
+      "context": "The president’s advisers lead executive departments. Washington began with four. Of fifteen in the workbook, nine joined in the twentieth century. Examples include Labor, Transportation and Energy. Cabinet officers also appear in the line of presidential succession.",
+      "anchor": "The cabinet is a panel of advisors to the president. It is composed of the leaders of fifteen",
+      "items": [
+        {
+          "page": 58,
+          "question": "What does the expansion",
+          "key": "expansion in the role",
+          "prompt": "What does growth suggest about federal responsibilities?",
+          "criteria": "The federal role broadened into additional policy areas such as transportation."
+        },
+        {
+          "page": 58,
+          "question": "Examine the dates",
+          "key": "Nine of the fifteen",
+          "prompt": "When did most of these departments join? Give evidence.",
+          "criteria": "Nine of fifteen joined during the twentieth century, a majority."
+        },
+        {
+          "page": 59,
+          "question": "Presidential Succession",
+          "key": "well-acquainted",
+          "prompt": "Why might a Cabinet officer be prepared to succeed a president?",
+          "criteria": "Advising the president gives knowledge of government priorities and decisions."
+        }
+      ],
+      "continued": "57TOPIC 2: STRUCTURES, POWERS, AND FUNCTIONS OF THE U.S. GOVERNMENT",
+      "cue": "executive departments",
+      "hint": "Review unit 2, topic 2."
+    },
+    {
+      "id": "suspension",
+      "start": 60,
+      "title": "Lincoln’s wartime proclamation",
+      "context": "During the Civil War Lincoln argued that ordinary law could not contain rebellion. He placed rebels, their helpers and people resisting the draft under military authority. He also suspended access to a court challenge to detention for those covered.",
+      "anchor": "According to Article I, Section 9, of the Constitution, “the Privilege of the Writ of Habeas Corpus shall",
+      "items": [
+        {
+          "page": 61,
+          "question": "What purpose does the first",
+          "key": "ordinary processes",
+          "prompt": "Why did Lincoln claim special measures were needed?",
+          "criteria": "He claimed ordinary legal procedures could not suppress the rebellion."
+        },
+        {
+          "page": 61,
+          "question": "What purpose does the second",
+          "key": "resist the draft",
+          "prompt": "Who besides fighters came under military authority?",
+          "criteria": "Supporters and people resisting the draft were also included."
+        },
+        {
+          "page": 61,
+          "question": "What words",
+          "key": "Rebels and Insurgents",
+          "prompt": "How might calling opponents rebels help his argument?",
+          "criteria": "The label frames opposition as an emergency threatening government, supporting his rationale for exceptional measures."
+        }
+      ],
+      "cue": "military authority",
+      "hint": "Review unit 2, topic 3."
+    },
+    {
+      "id": "plessy",
+      "start": 63,
+      "title": "Two views in Plessy",
+      "context": "In 1896 the Plessy majority upheld segregated railway cars, distinguishing political equality from social equality. Justice Harlan dissented. He argued that civil freedom included movement and that the law aimed to exclude Black passengers from spaces reserved for white passengers.",
+      "anchor": "In 1890, Louisiana passed a law that segregated railroad cars within the state, separating African American passengers from",
+      "items": [
+        {
+          "page": 65,
+          "question": "According to Justice",
+          "key": "political equality",
+          "prompt": "What distinction did the majority make?",
+          "criteria": "The historical majority distinguished political equality from social equality to uphold segregation."
+        },
+        {
+          "page": 65,
+          "question": "How does Justice",
+          "key": "personal liberty",
+          "prompt": "What liberty did Harlan emphasize?",
+          "criteria": "Civil liberty includes freedom of movement without racial restraint."
+        },
+        {
+          "page": 66,
+          "question": "How does Justice",
+          "key": "unequal from the start",
+          "prompt": "Why did Harlan reject the claim of equal treatment?",
+          "criteria": "The exclusion targeted Black passengers, so the separation was unequal in purpose and effect."
+        }
+      ],
+      "continued": "64 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS it was followed by the Fourteenth Amendment, which added",
+      "cue": "segregated railway cars",
+      "hint": "Review unit 2, topic 3."
+    },
+    {
+      "id": "schools",
+      "start": 67,
+      "title": "School segregation and Brown",
+      "context": "Before Brown, Southern states required school segregation. Much of the Northeast and Midwest prohibited it. Elsewhere some states left it optional or had no law. In 1954 the Court found that separating children by race created unequal educational opportunities even with similar facilities.",
+      "anchor": "In its milestone decision in Brown v. Board of Education (1954), the Supreme Court ruled that separating children",
+      "items": [
+        {
+          "page": 69,
+          "question": "Based on the map",
+          "key": "illegal in most",
+          "prompt": "Contrast the South with much of the Northeast.",
+          "criteria": "Segregation was mandatory in the South and prohibited in much of the Northeast."
+        },
+        {
+          "page": 69,
+          "question": "Based on both",
+          "key": "impact on the South",
+          "prompt": "Where did the ruling most directly challenge state laws?",
+          "criteria": "The South because state laws required what the ruling prohibited."
+        },
+        {
+          "page": 69,
+          "question": "According to the excerpt",
+          "key": "inherently unequal",
+          "prompt": "Why would similar buildings fail to resolve the problem?",
+          "criteria": "The separation itself denied equal educational opportunity, regardless of physical facilities."
+        }
+      ],
+      "continued": "68 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS . . . To separate [children] from others of",
+      "cue": "Southern states required school segregation",
+      "hint": "Review unit 2, topic 3."
+    },
+    {
+      "id": "loving",
+      "start": 71,
+      "title": "Marriage and equal protection",
+      "context": "In Loving v. Virginia, the Court noted that sixteen states banned interracial marriage. Virginia classified couples solely by race. The Court described marriage as a fundamental right and the Fourteenth Amendment as a safeguard against racial discrimination by states.",
+      "anchor": "Richard Loving (a white man) and Mildred Jeter (an African American woman) got married in Washington, D.C., in",
+      "items": [
+        {
+          "page": 73,
+          "question": "According to the excerpt",
+          "key": "sixteen states",
+          "prompt": "How widespread were such bans at the time?",
+          "criteria": "Sixteen states, indicating a problem extending beyond Virginia."
+        },
+        {
+          "page": 74,
+          "question": "According to the excerpt",
+          "key": "official state sources",
+          "prompt": "What state action does the amendment guard against here?",
+          "criteria": "Official racial discrimination, including race-based marriage restrictions."
+        },
+        {
+          "page": 74,
+          "question": "What reasoning",
+          "key": "fundamental right",
+          "prompt": "Why did the Court rule for the Lovings?",
+          "criteria": "The state restricted a fundamental right on racial grounds without legitimate justification."
+        }
+      ],
+      "continued": "72 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS Loving v. Virginia, Majority Opinion, Chief Justice Earl Warren",
+      "cue": "sixteen states banned interracial marriage",
+      "hint": "Review unit 2, topic 3."
+    },
+    {
+      "id": "katrina",
+      "start": 75,
+      "title": "After Katrina",
+      "context": "Bush called Katrina an unprecedented crisis. Congress approved his request for federal funds to rebuild roads and other public works. Governors and mayors would lead local recovery.",
+      "anchor": "Following the devastation of Hurricane Katrina in late August 2005, President George W. Bush spoke from Jackson Square",
+      "items": [
+        {
+          "page": 76,
+          "question": "How does President",
+          "key": "unprecedented response",
+          "prompt": "How serious was the crisis in Bush’s view?",
+          "criteria": "Unprecedented, requiring extraordinary help."
+        },
+        {
+          "page": 76,
+          "question": "What does",
+          "key": "request has been approved",
+          "prompt": "Who approved the president’s request?",
+          "criteria": "Congress authorized funds."
+        },
+        {
+          "page": 76,
+          "question": "How is the idea",
+          "key": "close partnership",
+          "prompt": "How did the levels of government share the work?",
+          "criteria": "Federal money backed state and local leadership."
+        }
+      ],
+      "cue": "federal funds",
+      "hint": "Review unit 2, topic 4."
+    },
+    {
+      "id": "suffrage",
+      "start": 78,
+      "title": "Louisiana voting rules",
+      "context": "Both charters required male citizens aged 21 or older with a year in Louisiana and barred those convicted of treason. In 1868 parish residence took ten days and many Confederate supporters were barred. In 1879 it took six months and that political bar disappeared.",
+      "anchor": "The Louisiana Constitution of 1868 was adopted during Reconstruction by a constitutional convention comprising African American delegates and",
+      "items": [
+        {
+          "page": 80,
+          "question": "How are the voting",
+          "key": "ten days",
+          "prompt": "Which residence test got stricter?",
+          "criteria": "Parish residence rose from ten days to six months."
+        },
+        {
+          "page": 80,
+          "question": "Which groups",
+          "key": "treason and bribery",
+          "prompt": "Name a crime that disqualified voters under both.",
+          "criteria": "Treason."
+        },
+        {
+          "page": 80,
+          "question": "What other groups",
+          "key": "supported the Confederacy",
+          "prompt": "Who regained eligibility?",
+          "criteria": "Previously barred Confederate supporters who met the other requirements."
+        }
+      ],
+      "continued": "79 Louisiana Constitution of 1879 Art. 185. Every male citizen of the United States, and every male person",
+      "cue": "a year in Louisiana",
+      "hint": "Review unit 2, topic 4."
+    },
+    {
+      "id": "sovereignty",
+      "start": 82,
+      "title": "Cherokee sovereignty",
+      "context": "Treaties assigned trade with the Cherokee to the United States. In Cherokee Nation the Court emphasized dependence on federal protection. In Worcester it called the Cherokee a distinct community where Georgia law had no force.",
+      "anchor": "In the case of Cherokee Nation v. Georgia , the Cherokee Nation asked the Supreme Court to stop",
+      "items": [
+        {
+          "page": 84,
+          "question": "According to the sources, how do treaties",
+          "key": "regulating the trade",
+          "prompt": "Who regulated trade under the treaties?",
+          "criteria": "The federal government."
+        },
+        {
+          "page": 84,
+          "question": "According to Cherokee",
+          "key": "domestic dependent",
+          "prompt": "What relationship did the first ruling emphasize?",
+          "criteria": "Dependence on federal protection."
+        },
+        {
+          "page": 84,
+          "question": "How did the Supreme",
+          "key": "tribal sovereignty",
+          "prompt": "How did Worcester limit state power?",
+          "criteria": "Georgia could not impose its laws in Cherokee territory."
+        }
+      ],
+      "continued": "83 Worcester v. Georgia, Majority Opinion, Chief Justice John Marshall The Cherokee nation, then, is a distinct community",
+      "cue": "federal protection",
+      "hint": "Review unit 2, topic 4."
+    },
+    {
+      "id": "peacemakers",
+      "start": 86,
+      "title": "Chitimacha Peacemakers",
+      "context": "The code supports traditional dispute resolution. Peacemakers must be respected tribal members skilled at solving problems and outside the Tribal Council. The council certifies candidates, but both parties may agree on someone else who qualifies.",
+      "anchor": "Many tribal governments share elements with the federal and state governments, including a judicial branch. Through its Comprehensive",
+      "items": [
+        {
+          "page": 87,
+          "question": "According to the source, what is the intent",
+          "key": "traditional ways",
+          "prompt": "What practice does the code protect?",
+          "criteria": "Traditional ways of settling disputes."
+        },
+        {
+          "page": 87,
+          "question": "According to the source, who can be",
+          "key": "positive reputation",
+          "prompt": "Could a respected council member serve? Explain.",
+          "criteria": "No, council membership disqualifies."
+        },
+        {
+          "page": 87,
+          "question": "Do Peacemakers",
+          "key": "mutually agree",
+          "prompt": "When can someone serve without certification?",
+          "criteria": "Both parties agree on a qualified person."
+        }
+      ],
+      "cue": "traditional dispute resolution",
+      "hint": "Review unit 2, topic 4."
+    },
+    {
+      "id": "lobbying",
+      "start": 88,
+      "title": "Who speaks for voters?",
+      "context": "Senator Byrd warned that powerful groups could organize supposedly grassroots campaigns. Yet Congress should listen widely, and lobbyists bring neglected issues to lawmakers’ attention.",
+      "anchor": "This 1987 speech, later revised as an essay, was part of a long-running project by Senator Robert C.",
+      "items": [
+        {
+          "page": 89,
+          "question": "A grassroots",
+          "key": "powerful companies",
+          "prompt": "Why question the grassroots label?",
+          "criteria": "Powerful organizations may direct apparently citizen-led efforts."
+        },
+        {
+          "page": 89,
+          "question": "In what ways",
+          "key": "attention of Congress",
+          "prompt": "How can lobbying help Congress?",
+          "criteria": "Draw attention to overlooked issues."
+        },
+        {
+          "page": 89,
+          "question": "Overall",
+          "key": "neither pro",
+          "prompt": "Is Byrd entirely opposed? Give evidence.",
+          "criteria": "No, he values hearing diverse concerns despite possible manipulation."
+        }
+      ],
+      "cue": "grassroots campaigns",
+      "hint": "Review unit 3, topic 1."
+    },
+    {
+      "id": "satellites",
+      "start": 91,
+      "title": "Satellite policy",
+      "context": "During the Cold War, Kennedy asked Vice President Johnson to coordinate agencies and recommend a communications satellite plan. He wanted developing nations to share the benefits and the system to serve the public.",
+      "anchor": "In this 1961 letter to Vice President Lyndon B. Johnson, President John F. Kennedy calls for progress on",
+      "items": [
+        {
+          "page": 92,
+          "question": "According to this letter",
+          "key": "coordinator",
+          "prompt": "What two jobs did Johnson have?",
+          "criteria": "Coordinate agencies and advise the president."
+        },
+        {
+          "page": 92,
+          "question": "This letter",
+          "key": "allies",
+          "prompt": "What Cold War advantage might sharing bring?",
+          "criteria": "Possible alliances or less reliance on the Soviet Union, identified as inference."
+        },
+        {
+          "page": 92,
+          "question": "What possible",
+          "key": "scientific research",
+          "prompt": "Suggest a public use of the system.",
+          "criteria": "Accept plausible communication benefits such as emergency broadcasts."
+        }
+      ],
+      "cue": "coordinate agencies",
+      "hint": "Review unit 3, topic 1."
+    },
+    {
+      "id": "markets",
+      "start": 94,
+      "title": "Smith’s invisible hand",
+      "context": "Smith imagines an investor choosing local industry for personal security and seeking the greatest value from its goods. The resulting gains can help society even when that was never the investor’s aim.",
+      "anchor": "The Wealth of Nations is often considered to mark the birth of economics as a distinct social science.",
+      "items": [
+        {
+          "page": 95,
+          "question": "Why does Smith",
+          "key": "financial security",
+          "prompt": "Why invest locally?",
+          "criteria": "The investor feels safer."
+        },
+        {
+          "page": 95,
+          "question": "According to Smith",
+          "key": "inadvertently do",
+          "prompt": "Must helping society be the goal?",
+          "criteria": "No, private aims may yield public gains."
+        },
+        {
+          "page": 96,
+          "question": "Why does Adam",
+          "key": "market forces",
+          "prompt": "What does the invisible hand represent?",
+          "criteria": "Market forces connecting private choices to unintended social benefits."
+        }
+      ],
+      "cue": "personal security",
+      "hint": "Review unit 3, topic 1."
+    },
+    {
+      "id": "monopoly",
+      "start": 97,
+      "title": "A hungry monopoly",
+      "context": "In Rogers’s cartoon a privately owned monopoly appears in Uncle Sam’s stable as a cow with many hungry heads. Lady Liberty gets little milk. Uncle Sam considers getting rid of the beast.",
+      "anchor": "This 1887 political cartoon by W. A. Rogers depicts a monopoly as a fanciful beast somewhere between a",
+      "items": [
+        {
+          "page": 98,
+          "question": "What does the expression",
+          "key": "little useful result",
+          "prompt": "What do the feed and milk represent?",
+          "criteria": "Large resource use for little public benefit."
+        },
+        {
+          "page": 98,
+          "question": "Why do you think",
+          "key": "public problem",
+          "prompt": "Why put a private cow in Uncle Sam’s stable?",
+          "criteria": "Its effects concern the public."
+        },
+        {
+          "page": 99,
+          "question": "Do you think this cartoon",
+          "key": "enriching themselves",
+          "prompt": "Does the image make a convincing criticism? Explain.",
+          "criteria": "Accept either judgment tied to the feeding heads or meager milk."
+        }
+      ],
+      "cue": "many hungry heads",
+      "hint": "Review unit 3, topic 2."
+    },
+    {
+      "id": "highways",
+      "start": 100,
+      "title": "The highway proposal",
+      "context": "Studies found unsafe roads, rising transport costs and risks to defense. Eisenhower asked Congress to fund highway repairs and upgrades. His press secretary shared the message with the public.",
+      "anchor": "This 1955 message to Congress was also circulated to American journalists and disseminated to the public via newspapers",
+      "items": [
+        {
+          "page": 101,
+          "question": "Why did President",
+          "key": "power of Congress",
+          "prompt": "Why address Congress?",
+          "criteria": "Congress controls funding."
+        },
+        {
+          "page": 101,
+          "question": "Eisenhower, through",
+          "key": "popular support",
+          "prompt": "Why publicize the request?",
+          "criteria": "Public backing could encourage approval."
+        },
+        {
+          "page": 101,
+          "question": "What were the major",
+          "key": "security risks",
+          "prompt": "Name two problems the studies found.",
+          "criteria": "Any two of safety, costs and defense."
+        }
+      ],
+      "cue": "highway repairs",
+      "hint": "Review unit 3, topic 2."
+    },
+    {
+      "id": "access",
+      "start": 103,
+      "title": "Internet access",
+      "context": "Clinton saw online learning as a route to jobs but warned that poorer children might miss out. E-Rate used fees from telecommunications companies to lower connection costs for schools and libraries.",
+      "anchor": "These remarks were delivered by President Bill Clinton to the Massachusetts Institute of Technology (MIT) class of 1998.",
+      "items": [
+        {
+          "page": 104,
+          "question": "Based on the problems",
+          "key": "educational opportunities",
+          "prompt": "What opportunity did Clinton see?",
+          "criteria": "Learning job skills online."
+        },
+        {
+          "page": 104,
+          "question": "How is the E-Rate",
+          "key": "subsidy program",
+          "prompt": "Who paid and who benefited?",
+          "criteria": "Telecom fees subsidized schools and libraries."
+        },
+        {
+          "page": 104,
+          "question": "What justifications",
+          "key": "socioeconomic inequality",
+          "prompt": "Why intervene?",
+          "criteria": "Unequal access could worsen economic disadvantage."
+        }
+      ],
+      "cue": "online learning",
+      "hint": "Review unit 3, topic 2."
+    },
+    {
+      "id": "dove",
+      "start": 106,
+      "title": "Wilson and the League",
+      "context": "Two cartoons show Wilson promoting the League of Nations. In one he offers a startled dove a heavy olive branch. In the other he passes the Senate to knock on a door marked American People. The caption calls them the boss.",
+      "anchor": "These cartoons, both published in 1919, show two reactions to President Woodrow Wilson’s conception of the League of",
+      "items": [
+        {
+          "page": 107,
+          "question": "The creator",
+          "key": "burdensome",
+          "prompt": "What does the branch’s weight suggest?",
+          "criteria": "The peace plan may be too burdensome."
+        },
+        {
+          "page": 107,
+          "question": "The second cartoon",
+          "key": "ultimate power",
+          "prompt": "Who is the boss and why approach them?",
+          "criteria": "Citizens could influence the Senate through public pressure."
+        },
+        {
+          "page": 108,
+          "question": "How do the two",
+          "key": "both suggest",
+          "prompt": "What obstacle does each cartoon suggest?",
+          "criteria": "Practical burdens in one, political approval in the other."
+        }
+      ],
+      "cue": "a heavy olive branch",
+      "hint": "Review unit 3, topic 3."
+    },
+    {
+      "id": "seas",
+      "start": 109,
+      "title": "Keeping order at sea",
+      "context": "Knox argued that twice the United States tried to stay out of foreign wars and failed. He feared another war without order at sea and wanted American naval power to enforce peace.",
+      "anchor": "This excerpt comes from a speech made by the secretary of the Navy, Frank Knox, to the American",
+      "items": [
+        {
+          "page": 110,
+          "question": "Why does Secretary",
+          "key": "another world war",
+          "prompt": "What danger did Knox predict?",
+          "criteria": "Disorder at sea could lead to another world war."
+        },
+        {
+          "page": 110,
+          "question": "Knox says",
+          "key": "isolationism",
+          "prompt": "What policy did he think had failed twice?",
+          "criteria": "Staying out of foreign conflicts."
+        },
+        {
+          "page": 110,
+          "question": "Do you agree",
+          "key": "Answers will vary",
+          "prompt": "Should the US Navy enforce peace? Give a reason.",
+          "criteria": "Accept a reasoned position weighing prevention, authority or risks."
+        }
+      ],
+      "cue": "order at sea",
+      "hint": "Review unit 3, topic 3."
+    },
+    {
+      "id": "lendlease",
+      "start": 112,
+      "title": "Debating Lend-Lease",
+      "context": "Lindbergh, a famous military pilot, opposed sending weapons to Britain. He doubted aid could secure victory and feared a longer war and weaker American defenses.",
+      "anchor": "The aviator Charles Lindbergh joined the U.S. Army Air Service (predecessor to the Air Force) in 1924 and",
+      "items": [
+        {
+          "page": 113,
+          "question": "What are Colonel",
+          "key": "buying time",
+          "prompt": "What result did Lindbergh expect in Britain?",
+          "criteria": "Delay and prolonged fighting without victory."
+        },
+        {
+          "page": 113,
+          "question": "Lindbergh says",
+          "key": "preparedness",
+          "prompt": "How could aid weaken the United States?",
+          "criteria": "Fewer arms would remain for defense."
+        },
+        {
+          "page": 113,
+          "question": "What role",
+          "key": "celebrity",
+          "prompt": "Why might people listen to him?",
+          "criteria": "Military experience or fame attracted attention."
+        }
+      ],
+      "cue": "weaker American defenses",
+      "hint": "Review unit 3, topic 3."
+    },
+    {
+      "id": "tribunal",
+      "start": 115,
+      "title": "Justice at Nuremberg",
+      "context": "Jackson described the United States, Britain, France and the Soviet Union as victorious yet wounded. He urged them to choose law over revenge and hold even powerful leaders responsible for aggressive war under international law.",
+      "anchor": "Following World War II, the United States, France, Great Britain, and the Soviet Union agreed to form the",
+      "items": [
+        {
+          "page": 116,
+          "question": "Which countries",
+          "key": "formed the International",
+          "prompt": "Name the four victors.",
+          "criteria": "United States, Britain, France and Soviet Union."
+        },
+        {
+          "page": 116,
+          "question": "What does this indicate",
+          "key": "wounds of war",
+          "prompt": "Why might revenge tempt them?",
+          "criteria": "They still bore injuries from the war."
+        },
+        {
+          "page": 116,
+          "question": "What does Jackson say",
+          "key": "highest positions",
+          "prompt": "Who should answer for what conduct?",
+          "criteria": "Even senior leaders should answer for aggressive war."
+        }
+      ],
+      "cue": "law over revenge",
+      "hint": "Review unit 3, topic 3."
+    },
+    {
+      "id": "titleix",
+      "start": 118,
+      "title": "Changing admissions",
+      "context": "Title IX limits sex discrimination in admissions at federally funded vocational, professional, graduate and public undergraduate institutions, with exceptions. Some single-sex schools had a transition period to admit students of both sexes.",
+      "anchor": "In 1972, President Richard Nixon signed Title IX of the Education Amendments into law. Representative Patsy Takemoto Mink",
+      "items": [
+        {
+          "page": 120,
+          "question": "According to the source, which classes",
+          "key": "vocational education",
+          "prompt": "Name two covered types of institution.",
+          "criteria": "Any two listed types with funding condition understood."
+        },
+        {
+          "page": 120,
+          "question": "What does the source mean",
+          "key": "more inclusive",
+          "prompt": "What change was planned?",
+          "criteria": "Move from single-sex to mixed admissions."
+        },
+        {
+          "page": 120,
+          "question": "Why do you think",
+          "key": "adequate time",
+          "prompt": "Why allow time for the change?",
+          "criteria": "Schools needed to adjust admissions practices."
+        }
+      ],
+      "continued": "119 TOPIC 1: CIVIL RIGHTS AND CIVIL LIBERTIES (6) Social fraternities or sororities; voluntary youth service organizations this",
+      "cue": "a transition period",
+      "hint": "Review unit 4, topic 1."
+    },
+    {
+      "id": "sitin",
+      "start": 123,
+      "title": "Greensboro sit-in",
+      "context": "Denied service at a segregated lunch counter, Black students stayed seated and returned the next day. In a photograph taken across the counter, one rests his chin on his hand.",
+      "anchor": "African American college students played an important role in organizing peaceful protests during the Civil Rights Movement of",
+      "items": [
+        {
+          "page": 124,
+          "question": "What conclusions",
+          "key": "tedious",
+          "prompt": "What might the posture suggest about protest?",
+          "criteria": "Waiting might be tiring or tedious. Accept other grounded inferences."
+        },
+        {
+          "page": 124,
+          "question": "How does this",
+          "key": "one-sided view",
+          "prompt": "What can this viewpoint leave out?",
+          "criteria": "One moment cannot establish feelings or the full sequence."
+        },
+        {
+          "page": 125,
+          "question": "What other sources",
+          "key": "journal entries",
+          "prompt": "What source could fill that gap? How?",
+          "criteria": "Link a specific source such as a participant diary to missing evidence."
+        }
+      ],
+      "cue": "stayed seated",
+      "hint": "Review unit 4, topic 1."
+    },
+    {
+      "id": "privacy",
+      "start": 126,
+      "title": "Security and liberty",
+      "context": "Pew asked which concern about anti-terrorism policy mattered more. Security means too little protection. Rights means too many restrictions on civil liberties. Figures are percentages at the start and end of the chart.",
+      "anchor": "Following the terrorist attack on September 11, 2001, Congress passed the USA PATRIOT Act in October of that",
+      "items": [
+        {
+          "page": 127,
+          "question": "According to the source, which stance",
+          "key": "not done enough",
+          "prompt": "Which concern led at both endpoints?",
+          "criteria": "Insufficient security in both years."
+        },
+        {
+          "page": 127,
+          "question": "What were most",
+          "key": "29 percent",
+          "prompt": "Compare both percentages in 2004.",
+          "criteria": "Security 49 versus rights 29, a plurality below half."
+        },
+        {
+          "page": 127,
+          "question": "How does this compare",
+          "key": "four more",
+          "prompt": "How did each share change by 2016?",
+          "criteria": "Security unchanged, rights up four percentage points."
+        }
+      ],
+      "cue": "too little protection",
+      "hint": "Review unit 4, topic 1.",
+      "table": [
+        [
+          "Year",
+          "Security",
+          "Rights"
+        ],
+        [
+          "2004",
+          "49",
+          "29"
+        ],
+        [
+          "2016",
+          "49",
+          "33"
+        ]
+      ]
+    },
+    {
+      "id": "ceremonies",
+      "start": 130,
+      "title": "New citizens",
+      "context": "Two photos show people gaining citizenship. In Utah a smiling woman raises her hand among people of various ages. At an airfield in Afghanistan, smiling service members in uniform display certificates.",
+      "anchor": "The United States recognizes two pathways to citizenship: through birthright (by being born either in the United States",
+      "items": [
+        {
+          "page": 131,
+          "question": "How are the naturalization ceremonies in these photographs similar",
+          "key": "joyful",
+          "prompt": "What expression appears in both?",
+          "criteria": "Smiles."
+        },
+        {
+          "page": 131,
+          "question": "What does this suggest",
+          "key": "really excited",
+          "prompt": "What might that suggest about citizenship?",
+          "criteria": "Smiles suggest joy or pride in the milestone."
+        },
+        {
+          "page": 131,
+          "question": "How are the naturalization ceremonies in these photographs different",
+          "key": "military becoming",
+          "prompt": "How do the groups differ?",
+          "criteria": "Mixed ages in Utah versus uniformed service members abroad."
+        }
+      ],
+      "cue": "an airfield in Afghanistan",
+      "hint": "Review unit 4, topic 2."
+    },
+    {
+      "id": "quotas",
+      "start": 133,
+      "title": "Ending national quotas",
+      "context": "Johnson called immigration reform important but hardly revolutionary. Under national origins quotas, three countries had 70% of the slots. He argued that many cultures helped the nation thrive.",
+      "anchor": "On October 3, 1965, President Lyndon B. Johnson signed the Immigration and Nationality Act of 1965 into law.",
+      "items": [
+        {
+          "page": 135,
+          "question": "How does President",
+          "key": "most important acts",
+          "prompt": "How did Johnson rate the reform?",
+          "criteria": "Important despite limited upheaval."
+        },
+        {
+          "page": 135,
+          "question": "According to Johnson",
+          "key": "3 countries",
+          "prompt": "How did the old rules favor a few countries?",
+          "criteria": "Three countries had 70 percent of slots."
+        },
+        {
+          "page": 136,
+          "question": "According to Johnson",
+          "key": "many cultures",
+          "prompt": "Why value immigration?",
+          "criteria": "He links varied cultures to national prosperity."
+        }
+      ],
+      "continued": "134 UNIT 4: BEING A CITIZEN OF THE UNITED STATES The land flourished because it was fed from",
+      "cue": "national origins quotas",
+      "hint": "Review unit 4, topic 2."
+    },
+    {
+      "id": "participation",
+      "start": 137,
+      "title": "Citizens in action",
+      "context": "In his inaugural address Bush urged citizens to respect different beliefs and take part in democracy instead of watching. He argued that immigrants who uphold American ideals strengthen the country’s identity.",
+      "anchor": "While not required by the U.S. Constitution, it’s customary for presidents to give an inaugural address after they",
+      "items": [
+        {
+          "page": 138,
+          "question": "What responsibility",
+          "key": "respect the opinions",
+          "prompt": "How should citizens treat disagreement?",
+          "criteria": "Respect others’ beliefs and rights."
+        },
+        {
+          "page": 138,
+          "question": "According to the source, what role",
+          "key": "uphold the country",
+          "prompt": "How can immigrants strengthen identity?",
+          "criteria": "Uphold shared ideals."
+        },
+        {
+          "page": 139,
+          "question": "What does Bush mean",
+          "key": "actively participate",
+          "prompt": "Give an example of moving beyond watching.",
+          "criteria": "Accept voting, addressing a council or similar civic participation."
+        }
+      ],
+      "cue": "take part in democracy",
+      "hint": "Review unit 4, topic 2."
+    },
+    {
+      "id": "baker",
+      "start": 140,
+      "title": "Baker v. Carr",
+      "context": "In a dispute over legislative districts, Brennan listed reasons courts must leave certain questions to other branches. None applied here. He examined the particular facts and cited earlier voting cases. Political consequences alone did not bar review.",
+      "anchor": "Between 1901 and 1961, Tennessee’s total population grew from 2 million people to 3.5 million. Meanwhile, its eligible",
+      "items": [
+        {
+          "page": 142,
+          "question": "What purpose",
+          "key": "should not rule",
+          "prompt": "What did the list test?",
+          "criteria": "Whether a question lay outside judicial decision."
+        },
+        {
+          "page": 142,
+          "question": "Why do you think",
+          "key": "constitutional issues",
+          "prompt": "Why could a politically important case proceed?",
+          "criteria": "Political impact alone did not trigger any exclusion."
+        },
+        {
+          "page": 143,
+          "question": "Why do you think",
+          "key": "jurisdiction",
+          "prompt": "Why cite earlier voting cases?",
+          "criteria": "They support the court’s authority in a similar dispute."
+        }
+      ],
+      "continued": "141 TOPIC 1: ELECTIONS, VOTING, AND REPRESENTATION Amendment’s due process guaranty, and held on the merits that they",
+      "cue": "the particular facts",
+      "hint": "Review unit 5, topic 1."
+    },
+    {
+      "id": "poster",
+      "start": 144,
+      "title": "Campaign portraits",
+      "context": "On a Republican poster, flags and an eagle frame Garfield and Arthur. Biographies name Ohio as Garfield’s birthplace and Vermont as Arthur’s. They describe military and legal service but offer few policy details.",
+      "anchor": "In June 1880, the members of the Republican Party met in Chicago to nominate a candidate for the",
+      "items": [
+        {
+          "page": 146,
+          "question": "What symbols are featured",
+          "key": "patriotism",
+          "prompt": "What do the national symbols suggest?",
+          "criteria": "An appeal to patriotism."
+        },
+        {
+          "page": 146,
+          "question": "According to the biographies",
+          "key": "born in Ohio",
+          "prompt": "Match each candidate to his birthplace.",
+          "criteria": "Garfield Ohio, Arthur Vermont."
+        },
+        {
+          "page": 147,
+          "question": "If you could improve",
+          "key": "specific ideologies",
+          "prompt": "What would you add for undecided voters? Why?",
+          "criteria": "Accept a useful addition with a reason such as policies to compare plans."
+        }
+      ],
+      "continued": "145 TOPIC 1: ELECTIONS, VOTING, AND REPRESENTATION celebrated Lemmon Slave Case of 1852, and, with his associate, Wm.",
+      "cue": "flags and an eagle",
+      "hint": "Review unit 5, topic 1."
+    },
+    {
+      "id": "turnout",
+      "start": 148,
+      "title": "Who turns out?",
+      "context": "Census charts show ages 18–29 and 65+ often form smaller groups than those in between. The table estimates turnout within each group in percent. The younger band here ends at 24.",
+      "anchor": "In addition to conducting the decennial census, the U.S. Census Bureau collects and estimates data on a range",
+      "items": [
+        {
+          "page": 149,
+          "question": "According to the first graph, which two",
+          "key": "18–29 and 65+ age groups",
+          "prompt": "Which two population groups were often smaller?",
+          "criteria": "Ages 18–29 and 65+, distinguish population from turnout."
+        },
+        {
+          "page": 150,
+          "question": "According to the second",
+          "key": "twice as likely",
+          "prompt": "Compare turnout in the first year shown here.",
+          "criteria": "In 2000 about 67 versus 32 percent, roughly double for older voters."
+        },
+        {
+          "page": 150,
+          "question": "Based on the graphs",
+          "key": "encouraging more",
+          "prompt": "Why might a campaign target younger voters?",
+          "criteria": "Lower turnout leaves more potential new voters."
+        }
+      ],
+      "cue": "turnout within each group",
+      "hint": "Review unit 5, topic 1.",
+      "table": [
+        [
+          "Year",
+          "Ages 18–24",
+          "Ages 65+"
+        ],
+        [
+          "2000",
+          "≈32",
+          "≈67"
+        ],
+        [
+          "2020",
+          "≈48",
+          "≈72"
+        ]
+      ]
+    },
+    {
+      "id": "factions",
+      "start": 151,
+      "title": "Madison on factions",
+      "context": "For Madison, a faction joins people around an interest hostile to others’ rights or the common good. Ending factions would require abolishing liberty or making everyone think alike. A majority can defeat a minority faction by voting.",
+      "anchor": "The Federalist Papers are a collection of eighty-five articles and essays written by Alexander Hamilton, James Madison, and",
+      "items": [
+        {
+          "page": 153,
+          "question": "According to Madison, what is a faction",
+          "key": "rights of other citizens",
+          "prompt": "What makes a group a faction here?",
+          "criteria": "Shared interest harmful to rights or public welfare."
+        },
+        {
+          "page": 153,
+          "question": "According to Madison, what are two ways",
+          "key": "destroy liberty",
+          "prompt": "Name two costs of removing the causes.",
+          "criteria": "Lost liberty or forced uniformity."
+        },
+        {
+          "page": 153,
+          "question": "According to Madison, how can a republican",
+          "key": "sinister views",
+          "prompt": "How can voters limit a minority faction?",
+          "criteria": "Defeat its proposals by majority vote."
+        }
+      ],
+      "continued": "152 UNIT 5: ELECTIONS AND POLITICS The effect of the first difference is, on the one hand, to",
+      "cue": "the common good",
+      "hint": "Review unit 5, topic 2."
+    },
+    {
+      "id": "conscience",
+      "start": 155,
+      "title": "Smith’s warning",
+      "context": "Senator Margaret Chase Smith defended speech and protest. She warned that public accusations could frighten critics into silence and called on Republicans and Democrats alike to defend basic rights.",
+      "anchor": "Margaret Chase Smith was a Republican politician from Maine. She served in the U.S. House of Representatives from",
+      "items": [
+        {
+          "page": 156,
+          "question": "What individual rights",
+          "key": "freedom of protest",
+          "prompt": "Name two freedoms Smith defended.",
+          "criteria": "Speech and protest."
+        },
+        {
+          "page": 156,
+          "question": "What does Smith mean",
+          "key": "frighten others",
+          "prompt": "How could speech discourage speech?",
+          "criteria": "Fear of public accusations could silence critics."
+        },
+        {
+          "page": 156,
+          "question": "Why does Smith",
+          "key": "both parties",
+          "prompt": "Why appeal to both parties?",
+          "criteria": "Rights require shared protection across party lines."
+        }
+      ],
+      "cue": "speech and protest",
+      "hint": "Review unit 5, topic 2."
+    },
+    {
+      "id": "debates",
+      "start": 158,
+      "title": "Opening the debates",
+      "context": "Senator Obama backed a bipartisan group of scholars, bloggers and activists asking Howard Dean to make debate recordings freely available online. He hoped more people, especially younger voters, would participate.",
+      "anchor": "In May 2007, Barack Obama—then a U.S. senator from Illinois and a candidate for the Democratic Party’s presidential",
+      "items": [
+        {
+          "page": 159,
+          "question": "According to the source, who is Senator",
+          "key": "bipartisan coalition",
+          "prompt": "Whose request did Obama support?",
+          "criteria": "Bipartisan scholars, bloggers and activists."
+        },
+        {
+          "page": 159,
+          "question": "Why does Obama",
+          "key": "civic participation",
+          "prompt": "What change did he hope for?",
+          "criteria": "More civic participation, especially by younger voters."
+        },
+        {
+          "page": 160,
+          "question": "Obama wrote",
+          "key": "more likely to use",
+          "prompt": "Why might online access reach younger voters?",
+          "criteria": "Infer greater internet use among younger voters at the time."
+        }
       ]
     }
   ]

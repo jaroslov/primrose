@@ -97,19 +97,21 @@ def extract(data, volumes):
 def audit(data,entries):
     require(set(data['documents'])=={'student','teacher'},'missing workbook')
     selected={r['start']:r for r in data['rooms']}
-    require(len(entries)==49 and len(selected)==len(data['rooms'])==len({r['id'] for r in data['rooms']}),'coverage')
+    require(len(entries)==49==len(selected)==len(data['rooms'])==len({r['id'] for r in data['rooms']}),'coverage')
     by_page={}
     for entry in entries:
         start=entry['start']
         for n in range(start,entry['end']+1):
             require(n not in by_page,'overlapping ranges')
-            by_page[n]='deferred: '+('cartoon and ratification timeline' if start==31 else
-                                    'unselected task in '+entry['title'] if start in selected else
-                                    'unit '+str(entry['unit'])+' pending review')
+            by_page[n]='deferred: unselected task in '+entry['title']
         room=selected.pop(start,None)
-        require(entry.get('room')==(room and room['id']),'room mismatch')
-        if not room:
-            continue
+        require(room and entry.get('room')==room['id'],'room mismatch')
+        if 'cue' in room:
+            require(room['cue'] and room['cue'] in room['context'],'missing practice phrase')
+        if 'table' in room:
+            table=room['table']
+            require(len(table)>1 and len(table[0])>=2 and
+                    all(len(row)==len(table[0]) and all(row) for row in table),'incomplete table')
         key=room['id']
         require(entry['passages']==[room['anchor']]+([room['continued']] if 'continued' in room else []),'source drift')
         for n in range(start,start+len(entry['passages'])):
@@ -147,14 +149,18 @@ def generate(data,entries):
     earlier=[]
     previous=None
     for entry in entries:
-        if 'room' not in entry:
-            continue
         key=entry['room']
         room=next(r for r in data['rooms'] if r['id']==key)
         node=ET.Element(W+'worksheet',id=key)
         for tag,value in dict(title=room['title'],example=room['context'],direction=data['direction'],parent=data['parent'],
                               rubric='Mark interpretation and supporting evidence separately. {answer}').items():
             ET.SubElement(node,W+tag).text=value
+        if 'table' in room:
+            evidence=ET.SubElement(node,W+'table')
+            for row_id,row in enumerate(room['table'],1):
+                line=ET.SubElement(evidence,W+'row',id=str(row_id))
+                for column,value in enumerate(row,1):
+                    ET.SubElement(line,W+'cell',id=str(column)).text=value
         sources=[]
         def link(role,n,label):
             doc=data['documents'][role]
@@ -178,6 +184,8 @@ def generate(data,entries):
             ET.SubElement(ref,S+'assessment',id=str(j),page=str(item['page']+10),key=str(item['page']+14))
         files[f'worksheets/{COURSE}/{key}.xml']=xml(node)
         rooms[key]=dict(sources=sources)
+        if 'table' in room:
+            rooms[key]['evidenceTable']=room['table']
         # Keep the current document out of its own retrieval practice.
         if len(earlier)>=4:
             pool=earlier[-4:]
@@ -185,7 +193,7 @@ def generate(data,entries):
             for prior in pool:
                 choices=[prior['title']]+[r['title'] for r in pool if r!=prior]
                 require(len(set(choices))==4 and prior.get('hint'),'practice choices')
-                cards.append(dict(prompt=f"Which earlier reading contains “{prior['anchor']}”?",
+                cards.append(dict(prompt=f"Which earlier reading contains “{prior.get('cue',prior['anchor'])}”?",
                                   answers=choices,hint=prior['hint'],work=prior['title']))
             rooms[key]['practice']=[cards[i:]+cards[:i] for i in range(3)]
         earlier.append(room)

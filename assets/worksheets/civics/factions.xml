@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="factions">
+  <w:title>Madison on factions</w:title>
+  <w:example>For Madison, a faction joins people around an interest hostile to others’ rights or the common good. Ending factions would require abolishing liberty or making everyone think alike. A majority can defeat a minority faction by voting.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=161" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="from Federalist No. 10 · p. 161" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=161" />
+    <s:reference id="2" label="from Federalist No. 10 · p. 162" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=162" />
+    <s:reference id="3" label="Q1, Q2, Q3 · p. 163" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=163" />
+    <s:reference id="4" label="Key Q1, Q2, Q3 · p. 167" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=167" />
+    <s:assessment id="1" page="163" key="167" />
+    <s:assessment id="2" page="163" key="167" />
+    <s:assessment id="3" page="163" key="167" />
+  </s:reading>
+  <w:gate competency="civics" level="factions" after="turnout" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Shared interest harmful to rights or public welfare.">What makes a group a faction here?</w:item>
+      <w:item id="2" answer="Lost liberty or forced uniformity.">Name two costs of removing the causes.</w:item>
+      <w:item id="3" answer="Defeat its proposals by majority vote.">How can voters limit a minority faction?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

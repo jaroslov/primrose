@@ -1,0 +1,42 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="turnout">
+  <w:title>Who turns out?</w:title>
+  <w:example>Census charts show ages 18–29 and 65+ often form smaller groups than those in between. The table estimates turnout within each group in percent. The younger band here ends at 24.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Year</w:cell>
+      <w:cell id="2">Ages 18–24</w:cell>
+      <w:cell id="3">Ages 65+</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">2000</w:cell>
+      <w:cell id="2">≈32</w:cell>
+      <w:cell id="3">≈67</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">2020</w:cell>
+      <w:cell id="2">≈48</w:cell>
+      <w:cell id="3">≈72</w:cell>
+    </w:row>
+  </w:table>
+  <s:reading lesson="Unit 5 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=158" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Voting-Age Population Graphs · p. 158" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=158" />
+    <s:reference id="2" label="Q1 · p. 159" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=159" />
+    <s:reference id="3" label="Key Q1 · p. 163" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=163" />
+    <s:reference id="4" label="Q2, Q3 · p. 160" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=160" />
+    <s:reference id="5" label="Key Q2, Q3 · p. 164" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=164" />
+    <s:assessment id="1" page="159" key="163" />
+    <s:assessment id="2" page="160" key="164" />
+    <s:assessment id="3" page="160" key="164" />
+  </s:reading>
+  <w:gate competency="civics" level="turnout" after="poster" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Ages 18–29 and 65+, distinguish population from turnout.">Which two population groups were often smaller?</w:item>
+      <w:item id="2" answer="In 2000 about 67 versus 32 percent, roughly double for older voters.">Compare turnout in the first year shown here.</w:item>
+      <w:item id="3" answer="Lower turnout leaves more potential new voters.">Why might a campaign target younger voters?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

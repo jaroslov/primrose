@@ -285,272 +285,1103 @@
     "topic": 2,
     "start": 31,
     "title": "The Federal Pillars",
-    "end": 33
+    "end": 33,
+    "room": "pillars",
+    "passages": [
+      "After a majority of the delegates at the Constitutional Convention in Philadelphia approved the Constitution, it was sent"
+    ],
+    "questions": [
+      {
+        "page": 32,
+        "source": "Why does the artist of this piece use pillars to represent each of the states that have ratified the Constitution?",
+        "key": "symbol of strength"
+      },
+      {
+        "page": 32,
+        "source": "How is the pillar drawn, and why did the artist present it that way?",
+        "key": "might not ratify"
+      },
+      {
+        "page": 33,
+        "source": "What does the tone of the poem suggest about the author\u2019s attitude about the future of the country?",
+        "key": "hopeful"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 1,
     "start": 34,
     "title": "from \u201cThoughts on Government\u201d",
-    "end": 36
+    "end": 36,
+    "room": "judges",
+    "passages": [
+      "In January 1776, John Adams wrote a proclamation on behalf of the Massachusetts General Court that called citizens"
+    ],
+    "questions": [
+      {
+        "page": 35,
+        "source": "What constitutional principles is Adams describing in this excerpt?",
+        "key": "separation of powers"
+      },
+      {
+        "page": 35,
+        "source": "Why did John Adams believe that the judicial branch should be separate from the other two branches?",
+        "key": "check their power"
+      },
+      {
+        "page": 36,
+        "source": "How long does Adams suggest that judges serve for?",
+        "key": "lifetime terms"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 1,
     "start": 37,
     "title": "Preamble to the U.S. Constitution and Preamble to the Louisiana State Constitution",
-    "end": 39
+    "end": 39,
+    "room": "preambles",
+    "passages": [
+      "The preamble is the first paragraph of the U.S. Constitution. Likewise, the preamble to the Louisiana State Constitution"
+    ],
+    "questions": [
+      {
+        "page": 38,
+        "source": "According to the preamble to the U.S. Constitution, who is the government for and by?",
+        "key": "entire United States"
+      },
+      {
+        "page": 38,
+        "source": "How does this compare to the preamble to the Louisiana State Constitution?",
+        "key": "people living in the state"
+      },
+      {
+        "page": 38,
+        "source": "What evidence suggests that the preamble to the Louisiana State Constitution was modeled after the preamble to the U.S. Constitution?",
+        "key": "similar or identical"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 1,
     "start": 40,
     "title": "from Remarks at the \u201cWe the People\u201d Bicentennial Celebration",
-    "end": 42
+    "end": 42,
+    "room": "bicentennial",
+    "passages": [
+      "On September 17, 1987, President Ronald Reagan delivered a speech at the \u201cWe the People\u201d Bicentennial Celebration in"
+    ],
+    "questions": [
+      {
+        "page": 41,
+        "source": "How does Reagan describe the context of the creation of the U.S. Constitution?",
+        "key": "economic ruin"
+      },
+      {
+        "page": 41,
+        "source": "According to Reagan, how did the Founders move past their differences to create the Constitution?",
+        "key": "shared vision"
+      },
+      {
+        "page": 42,
+        "source": "What constitutional principles does Reagan mention in his speech?",
+        "key": "checks and balances"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 2,
     "start": 43,
     "title": "\u201cThe Minority Be D\u2014d!\u201d",
-    "end": 45
+    "end": 45,
+    "room": "reed",
+    "passages": [
+      "Thomas Brackett Reed was a Republican congressman who served as Speaker of the House from 1889 to 1891"
+    ],
+    "questions": [
+      {
+        "page": 44,
+        "source": "Which party did Louis Dalrymple, the creator of the political cartoon, belong to?",
+        "key": "Democratic Party"
+      },
+      {
+        "page": 44,
+        "source": "According to the cartoon, what effect did the Reed Rules have on the House?",
+        "key": "diminished"
+      },
+      {
+        "page": 45,
+        "source": "How does this compare with Reed\u2019s explanation?",
+        "key": "more efficient"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 2,
     "start": 46,
     "title": "Enacted Legislation, 1973\u20132015",
-    "end": 48
+    "end": 48,
+    "room": "bills",
+    "passages": [
+      "Thousands of bills are introduced to Congress each year; however, only a small percentage of them are actually"
+    ],
+    "questions": [
+      {
+        "page": 47,
+        "source": "What is the lowest percentage of legislation enacted between 1973 and 2015?",
+        "key": "4 percent"
+      },
+      {
+        "page": 47,
+        "source": "During which Congress did the percentage of enacted legislation reach its peak?",
+        "key": "peak during"
+      },
+      {
+        "page": 47,
+        "source": "What trend occurs between the 94th Congress and the 100th Congress?",
+        "key": "increases"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 2,
     "start": 49,
     "title": "Executive Order 10730: Desegregation of Central High School",
-    "end": 52
+    "end": 52,
+    "room": "rock",
+    "passages": [
+      "The Supreme Court decision in Brown v. Board of Education made segregation in public schooling illegal. Despite this,",
+      "50 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS SEC. 3. In furtherance of the enforcement of the"
+    ],
+    "questions": [
+      {
+        "page": 51,
+        "source": "In which presidential capacity is Dwight D. Eisenhower acting by issuing this order?",
+        "key": "commander in chief"
+      },
+      {
+        "page": 51,
+        "source": "What is the purpose of Section 1 of the executive order?",
+        "key": "call up"
+      },
+      {
+        "page": 52,
+        "source": "What does this executive order show about the federal system of the United States?",
+        "key": "supremacy"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 2,
     "start": 53,
     "title": "from Marbury v. Madison",
-    "end": 55
+    "end": 55,
+    "room": "review",
+    "passages": [
+      "Marbury v. Madison (1803) was a landmark U.S. Supreme Court case that established the principle of judicial review"
+    ],
+    "questions": [
+      {
+        "page": 54,
+        "source": "How does Chief Justice Marshall describe the Founders\u2019 views of the Constitution?",
+        "key": "fundamental and supreme"
+      },
+      {
+        "page": 54,
+        "source": "What role does Marshall assign to the judicial branch in interpreting the law?",
+        "key": "duty of the judicial"
+      },
+      {
+        "page": 54,
+        "source": "How does Marshall interpret and establish the concept of judicial review?",
+        "key": "justifies judicial review"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 2,
     "start": 56,
     "title": "The Cabinet",
-    "end": 59
+    "end": 59,
+    "room": "cabinet",
+    "passages": [
+      "The cabinet is a panel of advisors to the president. It is composed of the leaders of fifteen",
+      "57TOPIC 2: STRUCTURES, POWERS, AND FUNCTIONS OF THE U.S. GOVERNMENT"
+    ],
+    "questions": [
+      {
+        "page": 58,
+        "source": "What does the expansion of membership in the cabinet indicate about the role of the executive branch and the federal government as a whole?",
+        "key": "expansion in the role"
+      },
+      {
+        "page": 58,
+        "source": "Examine the dates that cabinet departments were created. Were more departments added in certain time periods than in others?",
+        "key": "Nine of the fifteen"
+      },
+      {
+        "page": 59,
+        "source": "Presidential Succession Act to determine the continuation of the line of succession. Why do you think Congress decided that cabinet members, starting with the State, Treasury, Defense, and Justice Departments, should be next in line for the presidency after the vice president and Speaker of the House?",
+        "key": "well-acquainted"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 3,
     "start": 60,
     "title": "Proclamation 94: Suspending the Writ of Habeas Corpus",
-    "end": 62
+    "end": 62,
+    "room": "suspension",
+    "passages": [
+      "According to Article I, Section 9, of the Constitution, \u201cthe Privilege of the Writ of Habeas Corpus shall"
+    ],
+    "questions": [
+      {
+        "page": 61,
+        "source": "What purpose does the first paragraph of the source serve?",
+        "key": "ordinary processes"
+      },
+      {
+        "page": 61,
+        "source": "What purpose does the second paragraph in the source serve?",
+        "key": "resist the draft"
+      },
+      {
+        "page": 61,
+        "source": "What words does Lincoln use to describe people supporting the Confederacy?",
+        "key": "Rebels and Insurgents"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 3,
     "start": 63,
     "title": "from Plessy v. Ferguson",
-    "end": 66
+    "end": 66,
+    "room": "plessy",
+    "passages": [
+      "In 1890, Louisiana passed a law that segregated railroad cars within the state, separating African American passengers from",
+      "64 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS it was followed by the Fourteenth Amendment, which added"
+    ],
+    "questions": [
+      {
+        "page": 65,
+        "source": "According to Justice Brown\u2019s majority opinion, how did the Supreme Court justices interpret the protections of the Fourteenth Amendment in regard to racial equality?",
+        "key": "political equality"
+      },
+      {
+        "page": 65,
+        "source": "How does Justice Harlan\u2019s dissenting opinion challenge the majority\u2019s interpretation of the Fourteenth Amendment?",
+        "key": "personal liberty"
+      },
+      {
+        "page": 66,
+        "source": "How does Justice Harlan\u2019s dissenting opinion challenge the notion of separate but equal facilities?",
+        "key": "unequal from the start"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 3,
     "start": 67,
     "title": "Segregation in U.S. Public Schools Before Brown v. Board of Education and from Brown v. Board of Education",
-    "end": 70
+    "end": 70,
+    "room": "schools",
+    "passages": [
+      "In its milestone decision in Brown v. Board of Education (1954), the Supreme Court ruled that separating children",
+      "68 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS . . . To separate [children] from others of"
+    ],
+    "questions": [
+      {
+        "page": 69,
+        "source": "Based on the map, how did the laws in the South compare to other parts of the country?",
+        "key": "illegal in most"
+      },
+      {
+        "page": 69,
+        "source": "Based on both sources, where did the ruling in Brown v. Board of Education have the greatest impact?",
+        "key": "impact on the South"
+      },
+      {
+        "page": 69,
+        "source": "According to the excerpt, why did the court reject the findings of Plessy v. Ferguson?",
+        "key": "inherently unequal"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 3,
     "start": 71,
     "title": "The Interracial Marriage Club and from Loving v. Virginia",
-    "end": 74
+    "end": 74,
+    "room": "loving",
+    "passages": [
+      "Richard Loving (a white man) and Mildred Jeter (an African American woman) got married in Washington, D.C., in",
+      "72 UNIT 2: GOVERNMENT STRUCTURES, POWERS, FUNCTIONS, AND INTERACTIONS Loving v. Virginia, Majority Opinion, Chief Justice Earl Warren"
+    ],
+    "questions": [
+      {
+        "page": 73,
+        "source": "According to the excerpt from the Loving decision, how many states, including Virginia, had banned interracial marriage at the time of the ruling?",
+        "key": "sixteen states"
+      },
+      {
+        "page": 74,
+        "source": "According to the excerpt, what is the purpose of the Fourteenth Amendment?",
+        "key": "official state sources"
+      },
+      {
+        "page": 74,
+        "source": "What reasoning does the court use to support its ruling in favor of the Lovings?",
+        "key": "fundamental right"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 4,
     "start": 75,
     "title": "from Hurricane Relief Address from New Orleans",
-    "end": 77
+    "end": 77,
+    "room": "katrina",
+    "passages": [
+      "Following the devastation of Hurricane Katrina in late August 2005, President George W. Bush spoke from Jackson Square"
+    ],
+    "questions": [
+      {
+        "page": 76,
+        "source": "How does President George W. Bush acknowledge the breadth of the crisis brought about by Hurricane Katrina?",
+        "key": "unprecedented response"
+      },
+      {
+        "page": 76,
+        "source": "What does Bush say about the federal government\u2019s involvement in the relief efforts?",
+        "key": "request has been approved"
+      },
+      {
+        "page": 76,
+        "source": "How is the idea of federalism expressed in this speech?",
+        "key": "close partnership"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 4,
     "start": 78,
     "title": "from Louisiana State Constitutions of 1868 and 1879",
-    "end": 81
+    "end": 81,
+    "room": "suffrage",
+    "passages": [
+      "The Louisiana Constitution of 1868 was adopted during Reconstruction by a constitutional convention comprising African American delegates and",
+      "79 Louisiana Constitution of 1879 Art. 185. Every male citizen of the United States, and every male person"
+    ],
+    "questions": [
+      {
+        "page": 80,
+        "source": "How are the voting requirements in the Constitutions of 1868 and 1879 similar and different?",
+        "key": "ten days"
+      },
+      {
+        "page": 80,
+        "source": "Which groups do both constitutions exclude from voting?",
+        "key": "treason and bribery"
+      },
+      {
+        "page": 80,
+        "source": "What other groups does the 1868 constitution exclude from voting that the 1879 constitution does not?",
+        "key": "supported the Confederacy"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 4,
     "start": 82,
     "title": "from Cherokee Nation v. Georgia (1831) and from Worcester v. Georgia (1832)",
-    "end": 85
+    "end": 85,
+    "room": "sovereignty",
+    "passages": [
+      "In the case of Cherokee Nation v. Georgia , the Cherokee Nation asked the Supreme Court to stop",
+      "83 Worcester v. Georgia, Majority Opinion, Chief Justice John Marshall The Cherokee nation, then, is a distinct community"
+    ],
+    "questions": [
+      {
+        "page": 84,
+        "source": "According to the sources, how do treaties shape the interactions between tribal nations and the United States government?",
+        "key": "regulating the trade"
+      },
+      {
+        "page": 84,
+        "source": "According to Cherokee Nation v. Georgia, how does the Supreme Court define the relationship between the Cherokee and the federal government?",
+        "key": "domestic dependent"
+      },
+      {
+        "page": 84,
+        "source": "How did the Supreme Court change its view of the relationship between the Cherokee and the federal government in Worcester v. Georgia?",
+        "key": "tribal sovereignty"
+      }
+    ]
   },
   {
     "unit": 2,
     "topic": 4,
     "start": 86,
     "title": "from Chitimacha Comprehensive Code of Justice, Title I-A: Peacemaker Court",
-    "end": 87
+    "end": 87,
+    "room": "peacemakers",
+    "passages": [
+      "Many tribal governments share elements with the federal and state governments, including a judicial branch. Through its Comprehensive"
+    ],
+    "questions": [
+      {
+        "page": 87,
+        "source": "According to the source, what is the intent of the rules for the tribal court system?",
+        "key": "traditional ways"
+      },
+      {
+        "page": 87,
+        "source": "According to the source, who can be a Peacemaker?",
+        "key": "positive reputation"
+      },
+      {
+        "page": 87,
+        "source": "Do Peacemakers have to be appointed or certified by the Chitimacha Tribal Council?",
+        "key": "mutually agree"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 1,
     "start": 88,
     "title": "from \u201cLobbyists\u201d",
-    "end": 90
+    "end": 90,
+    "room": "lobbying",
+    "passages": [
+      "This 1987 speech, later revised as an essay, was part of a long-running project by Senator Robert C."
+    ],
+    "questions": [
+      {
+        "page": 89,
+        "source": "A grassroots campaign is an often political movement beginning with and coming from ordinary people. In the second paragraph, Byrd puts the word grassroots in quotation marks. Why does he do so, and what does this imply about his attitude toward these lobbying campaigns?",
+        "key": "powerful companies"
+      },
+      {
+        "page": 89,
+        "source": "In what ways does Byrd consider lobbyists to be beneficial?",
+        "key": "attention of Congress"
+      },
+      {
+        "page": 89,
+        "source": "Overall, is Byrd in favor of lobbyists, against them, or neither?",
+        "key": "neither pro"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 1,
     "start": 91,
     "title": "Letter to Vice President Johnson",
-    "end": 93
+    "end": 93,
+    "room": "satellites",
+    "passages": [
+      "In this 1961 letter to Vice President Lyndon B. Johnson, President John F. Kennedy calls for progress on"
+    ],
+    "questions": [
+      {
+        "page": 92,
+        "source": "According to this letter, what will the vice president\u2019s role be in the development of the communications satellites?",
+        "key": "coordinator"
+      },
+      {
+        "page": 92,
+        "source": "This letter was sent during the Cold War, a period of serious political tension between the United States and the Soviet Union. Given this context, why might Kennedy have been interested in providing satellite technology for use by \u201cnewly developing nations?",
+        "key": "allies"
+      },
+      {
+        "page": 92,
+        "source": "What possible \u201cpublic interest objectives\u201d might Kennedy be referring to?",
+        "key": "scientific research"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 1,
     "start": 94,
     "title": "from The Wealth of Nations",
-    "end": 96
+    "end": 96,
+    "room": "markets",
+    "passages": [
+      "The Wealth of Nations is often considered to mark the birth of economics as a distinct social science."
+    ],
+    "questions": [
+      {
+        "page": 95,
+        "source": "Why does Smith say that a person might prefer to invest in companies and projects in their own country (\u201cdomestic industry\u201d) rather than abroad?",
+        "key": "financial security"
+      },
+      {
+        "page": 95,
+        "source": "According to Smith, does a person need to consciously work for the public good in order to be of benefit to society?",
+        "key": "inadvertently do"
+      },
+      {
+        "page": 96,
+        "source": "Why does Adam Smith claim that individuals in a market economy operate as if they were guided by an invisible hand?",
+        "key": "market forces"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 2,
     "start": 97,
     "title": "\u201cA Huge Feeder, but a Poor Milker\u201d",
-    "end": 99
+    "end": 99,
+    "room": "monopoly",
+    "passages": [
+      "This 1887 political cartoon by W. A. Rogers depicts a monopoly as a fanciful beast somewhere between a"
+    ],
+    "questions": [
+      {
+        "page": 98,
+        "source": "What does the expression \u201ca huge feeder, but a poor milker\u201d mean in reference to monopolies?",
+        "key": "little useful result"
+      },
+      {
+        "page": 98,
+        "source": "Why do you think Rogers depicted the \u201cbeast\u201d as belonging to Uncle Sam, even though the monopolies of the day were typically privately owned?",
+        "key": "public problem"
+      },
+      {
+        "page": 99,
+        "source": "Do you think this cartoon does an effective job of showing the problems caused by monopolies in the late nineteenth century?",
+        "key": "enriching themselves"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 2,
     "start": 100,
     "title": "from Message to Congress on the National Highway Program",
-    "end": 102
+    "end": 102,
+    "room": "highways",
+    "passages": [
+      "This 1955 message to Congress was also circulated to American journalists and disseminated to the public via newspapers"
+    ],
+    "questions": [
+      {
+        "page": 101,
+        "source": "Why did President Eisenhower choose to bring this information before Congress?",
+        "key": "power of Congress"
+      },
+      {
+        "page": 101,
+        "source": "Eisenhower, through his press secretary, also released this message to the American public via print and broadcast media. Why did he choose to share this particular message so widely?",
+        "key": "popular support"
+      },
+      {
+        "page": 101,
+        "source": "What were the major findings of the groups that Eisenhower tasked with studying the highway system?",
+        "key": "security risks"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 2,
     "start": 103,
     "title": "from Commencement Address at Massachusetts Institute of Technology",
-    "end": 105
+    "end": 105,
+    "room": "access",
+    "passages": [
+      "These remarks were delivered by President Bill Clinton to the Massachusetts Institute of Technology (MIT) class of 1998."
+    ],
+    "questions": [
+      {
+        "page": 104,
+        "source": "Based on the problems he proceeds to discuss, in what sense did President Clinton view the turn of the millennium as an \u201cage of opportunity\u201d?",
+        "key": "educational opportunities"
+      },
+      {
+        "page": 104,
+        "source": "How is the E-Rate program, which Clinton describes and defends in the fifth and sixth paragraphs, an example of federal intervention in the marketplace?",
+        "key": "subsidy program"
+      },
+      {
+        "page": 104,
+        "source": "What justifications does Clinton offer for the federal government to intervene in this way?",
+        "key": "socioeconomic inequality"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 3,
     "start": 106,
     "title": "Two Cartoons on the League of Nations",
-    "end": 108
+    "end": 108,
+    "room": "dove",
+    "passages": [
+      "These cartoons, both published in 1919, show two reactions to President Woodrow Wilson\u2019s conception of the League of"
+    ],
+    "questions": [
+      {
+        "page": 107,
+        "source": "The creator of the first cartoon captioned it \u201cOverweighted.\u201d In it, Wilson is shown holding a large olive branch in front of a dove\u2014two traditional symbols of peace. How does the caption, along with visual details of the cartoon itself, inform your understanding of the artist\u2019s message?",
+        "key": "burdensome"
+      },
+      {
+        "page": 107,
+        "source": "The second cartoon originally appeared in print with the caption \u201cGoing to Talk to the Boss.\u201d What does that caption suggest about Wilson\u2019s tactics in promoting the League of Nations?",
+        "key": "ultimate power"
+      },
+      {
+        "page": 108,
+        "source": "How do the two cartoons, viewed side by side, help illustrate contemporary attitudes toward the League of Nations?",
+        "key": "both suggest"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 3,
     "start": 109,
     "title": "from \u201cWorld Peace Must Be Enforced\u201d",
-    "end": 111
+    "end": 111,
+    "room": "seas",
+    "passages": [
+      "This excerpt comes from a speech made by the secretary of the Navy, Frank Knox, to the American"
+    ],
+    "questions": [
+      {
+        "page": 110,
+        "source": "Why does Secretary Knox believe that the United States must \u201cpolice the seven seas\u201d with its navy?",
+        "key": "another world war"
+      },
+      {
+        "page": 110,
+        "source": "Knox says that the United States has \u201ctwice . . . learned\u201d that the world is too \u201csmall\u201d and \u201cinterrelated\u201d for it to \u201cescape.\u201d What does he mean by this remark?",
+        "key": "isolationism"
+      },
+      {
+        "page": 110,
+        "source": "Do you agree with Knox that the United States has the right and responsibility to patrol the seas?",
+        "key": "Answers will vary"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 3,
     "start": 112,
     "title": "from Testimony of Charles Lindbergh Before the Senate Foreign Relations Committee",
-    "end": 114
+    "end": 114,
+    "room": "lendlease",
+    "passages": [
+      "The aviator Charles Lindbergh joined the U.S. Army Air Service (predecessor to the Air Force) in 1924 and"
+    ],
+    "questions": [
+      {
+        "page": 113,
+        "source": "What are Colonel Lindbergh\u2019s main reasons for objecting to the Lend-Lease Act?",
+        "key": "buying time"
+      },
+      {
+        "page": 113,
+        "source": "Lindbergh says that the Lend-Lease Act \u201cwill weaken rather than strengthen our Nation.\u201d How does he support this argument?",
+        "key": "preparedness"
+      },
+      {
+        "page": 113,
+        "source": "What role did Lindbergh\u2019s career background likely play in the Senate\u2019s decision to request his testimony?",
+        "key": "celebrity"
+      }
+    ]
   },
   {
     "unit": 3,
     "topic": 3,
     "start": 115,
     "title": "from Opening Speech of the Nuremberg Trials",
-    "end": 117
+    "end": 117,
+    "room": "tribunal",
+    "passages": [
+      "Following World War II, the United States, France, Great Britain, and the Soviet Union agreed to form the"
+    ],
+    "questions": [
+      {
+        "page": 116,
+        "source": "Which countries took part in the trials, and how does Justice Jackson describe them?",
+        "key": "formed the International"
+      },
+      {
+        "page": 116,
+        "source": "What does this indicate about the perspective of these countries on World War II and its aftermath?",
+        "key": "wounds of war"
+      },
+      {
+        "page": 116,
+        "source": "What does Jackson say about the role of international of law and to whom and what it should apply?",
+        "key": "highest positions"
+      }
+    ]
   },
   {
     "unit": 4,
     "topic": 1,
     "start": 118,
     "title": "Title IX of the Education Amendments of 1972",
-    "end": 122
+    "end": 122,
+    "room": "titleix",
+    "passages": [
+      "In 1972, President Richard Nixon signed Title IX of the Education Amendments into law. Representative Patsy Takemoto Mink",
+      "119 TOPIC 1: CIVIL RIGHTS AND CIVIL LIBERTIES (6) Social fraternities or sororities; voluntary youth service organizations this"
+    ],
+    "questions": [
+      {
+        "page": 120,
+        "source": "According to the source, which classes of education institutions are subject to the prohibition against discrimination?",
+        "key": "vocational education"
+      },
+      {
+        "page": 120,
+        "source": "What does the source mean by \u201cplanned change in admissions\u201d?",
+        "key": "more inclusive"
+      },
+      {
+        "page": 120,
+        "source": "Why do you think Title IX includes specific time frames for implementation for these institutions?",
+        "key": "adequate time"
+      }
+    ]
   },
   {
     "unit": 4,
     "topic": 1,
     "start": 123,
     "title": "Lunch Counter Sit-In",
-    "end": 125
+    "end": 125,
+    "room": "sitin",
+    "passages": [
+      "African American college students played an important role in organizing peaceful protests during the Civil Rights Movement of"
+    ],
+    "questions": [
+      {
+        "page": 124,
+        "source": "What conclusions about protesting can you draw from the photograph?",
+        "key": "tedious"
+      },
+      {
+        "page": 124,
+        "source": "How does this influence or limit interpretations of the event?",
+        "key": "one-sided view"
+      },
+      {
+        "page": 125,
+        "source": "What other sources or accounts would be helpful to better understand this event?",
+        "key": "journal entries"
+      }
+    ]
   },
   {
     "unit": 4,
     "topic": 1,
     "start": 126,
     "title": "Perceptions of Government Anti-Terrorism Policies",
-    "end": 129
+    "end": 129,
+    "room": "privacy",
+    "passages": [
+      "Following the terrorist attack on September 11, 2001, Congress passed the USA PATRIOT Act in October of that"
+    ],
+    "questions": [
+      {
+        "page": 127,
+        "source": "According to the source, which stance on anti-terrorism policies are more Americans likely to agree with?",
+        "key": "not done enough"
+      },
+      {
+        "page": 127,
+        "source": "What were most respondents concerned about in 2004?",
+        "key": "29 percent"
+      },
+      {
+        "page": 127,
+        "source": "How does this compare to respondents\u2019 views in 2016?",
+        "key": "four more"
+      }
+    ]
   },
   {
     "unit": 4,
     "topic": 2,
     "start": 130,
     "title": "Naturalization Ceremonies",
-    "end": 132
+    "end": 132,
+    "room": "ceremonies",
+    "passages": [
+      "The United States recognizes two pathways to citizenship: through birthright (by being born either in the United States"
+    ],
+    "questions": [
+      {
+        "page": 131,
+        "source": "How are the naturalization ceremonies in these photographs similar?",
+        "key": "joyful"
+      },
+      {
+        "page": 131,
+        "source": "What does this suggest about naturalization?",
+        "key": "really excited"
+      },
+      {
+        "page": 131,
+        "source": "How are the naturalization ceremonies in these photographs different from each other?",
+        "key": "military becoming"
+      }
+    ]
   },
   {
     "unit": 4,
     "topic": 2,
     "start": 133,
     "title": "from Remarks at the Signing of the Immigration Bill, Liberty Island, New York",
-    "end": 136
+    "end": 136,
+    "room": "quotas",
+    "passages": [
+      "On October 3, 1965, President Lyndon B. Johnson signed the Immigration and Nationality Act of 1965 into law.",
+      "134 UNIT 4: BEING A CITIZEN OF THE UNITED STATES The land flourished because it was fed from"
+    ],
+    "questions": [
+      {
+        "page": 135,
+        "source": "How does President Johnson characterize the Immigration and Nationality Act of 1965?",
+        "key": "most important acts"
+      },
+      {
+        "page": 135,
+        "source": "According to Johnson, how did the national origins quota system influence immigration?",
+        "key": "3 countries"
+      },
+      {
+        "page": 136,
+        "source": "According to Johnson, why is immigration to the United States important?",
+        "key": "many cultures"
+      }
+    ]
   },
   {
     "unit": 4,
     "topic": 2,
     "start": 137,
     "title": "from President George W. Bush\u2019s Inaugural Address",
-    "end": 139
+    "end": 139,
+    "room": "participation",
+    "passages": [
+      "While not required by the U.S. Constitution, it\u2019s customary for presidents to give an inaugural address after they"
+    ],
+    "questions": [
+      {
+        "page": 138,
+        "source": "What responsibility of citizens is President Bush referring to when he discusses civility?",
+        "key": "respect the opinions"
+      },
+      {
+        "page": 138,
+        "source": "According to the source, what role do immigrants play in the United States?",
+        "key": "uphold the country"
+      },
+      {
+        "page": 139,
+        "source": "What does Bush mean when he asks people to be \u201ccitizens, not spectators\u201d?",
+        "key": "actively participate"
+      }
+    ]
   },
   {
     "unit": 5,
     "topic": 1,
     "start": 140,
     "title": "from Baker et al. v. Carr et al",
-    "end": 143
+    "end": 143,
+    "room": "baker",
+    "passages": [
+      "Between 1901 and 1961, Tennessee\u2019s total population grew from 2 million people to 3.5 million. Meanwhile, its eligible",
+      "141 TOPIC 1: ELECTIONS, VOTING, AND REPRESENTATION Amendment\u2019s due process guaranty, and held on the merits that they"
+    ],
+    "questions": [
+      {
+        "page": 142,
+        "source": "What purpose does the list of criteria in the first paragraph serve?",
+        "key": "should not rule"
+      },
+      {
+        "page": 142,
+        "source": "Why do you think the opinion makes the distinction between \u201cpolitical questions\u201d and \u201cpolitical cases\u201d?",
+        "key": "constitutional issues"
+      },
+      {
+        "page": 143,
+        "source": "Why do you think Justice Brennan included the second-to-last paragraph in the excerpt?",
+        "key": "jurisdiction"
+      }
+    ]
   },
   {
     "unit": 5,
     "topic": 1,
     "start": 144,
     "title": "Campaign Poster",
-    "end": 147
+    "end": 147,
+    "room": "poster",
+    "passages": [
+      "In June 1880, the members of the Republican Party met in Chicago to nominate a candidate for the",
+      "145 TOPIC 1: ELECTIONS, VOTING, AND REPRESENTATION celebrated Lemmon Slave Case of 1852, and, with his associate, Wm."
+    ],
+    "questions": [
+      {
+        "page": 146,
+        "source": "What symbols are featured in the campaign poster?",
+        "key": "patriotism"
+      },
+      {
+        "page": 146,
+        "source": "According to the biographies, where was each candidate born?",
+        "key": "born in Ohio"
+      },
+      {
+        "page": 147,
+        "source": "If you could improve this campaign poster, what information would you add and why?",
+        "key": "specific ideologies"
+      }
+    ]
   },
   {
     "unit": 5,
     "topic": 1,
     "start": 148,
     "title": "Voting-Age Population Graphs",
-    "end": 150
+    "end": 150,
+    "room": "turnout",
+    "passages": [
+      "In addition to conducting the decennial census, the U.S. Census Bureau collects and estimates data on a range"
+    ],
+    "questions": [
+      {
+        "page": 149,
+        "source": "According to the first graph, which two groups made up the smallest voting-age populations between 1980 and 2020?",
+        "key": "18\u201329 and 65+ age groups"
+      },
+      {
+        "page": 150,
+        "source": "According to the second graph, how does the turnout of voters aged 18\u201324 compare to the turnout of voters aged 65 and over?",
+        "key": "twice as likely"
+      },
+      {
+        "page": 150,
+        "source": "Based on the graphs, why do you think it is a priority for candidates to target certain voter age groups?",
+        "key": "encouraging more"
+      }
+    ]
   },
   {
     "unit": 5,
     "topic": 2,
     "start": 151,
     "title": "from Federalist No. 10",
-    "end": 154
+    "end": 154,
+    "room": "factions",
+    "passages": [
+      "The Federalist Papers are a collection of eighty-five articles and essays written by Alexander Hamilton, James Madison, and",
+      "152 UNIT 5: ELECTIONS AND POLITICS The effect of the first difference is, on the one hand, to"
+    ],
+    "questions": [
+      {
+        "page": 153,
+        "source": "According to Madison, what is a faction?",
+        "key": "rights of other citizens"
+      },
+      {
+        "page": 153,
+        "source": "According to Madison, what are two ways to \u201cremov[e] the causes of faction\u201d?",
+        "key": "destroy liberty"
+      },
+      {
+        "page": 153,
+        "source": "According to Madison, how can a republican form of government help treat the effects of factions?",
+        "key": "sinister views"
+      }
+    ]
   },
   {
     "unit": 5,
     "topic": 2,
     "start": 155,
     "title": "from \u201cDeclaration of Conscience\u201d",
-    "end": 157
+    "end": 157,
+    "room": "conscience",
+    "passages": [
+      "Margaret Chase Smith was a Republican politician from Maine. She served in the U.S. House of Representatives from"
+    ],
+    "questions": [
+      {
+        "page": 156,
+        "source": "What individual rights does Smith remind her audience of in the speech?",
+        "key": "freedom of protest"
+      },
+      {
+        "page": 156,
+        "source": "What does Smith mean when she says freedom of speech \u201chas been so abused by some that it is not exercised by others\u201d?",
+        "key": "frighten others"
+      },
+      {
+        "page": 156,
+        "source": "Why does Smith address both Republicans and Democrats in her speech?",
+        "key": "both parties"
+      }
+    ]
   },
   {
     "unit": 5,
     "topic": 2,
     "start": 158,
     "title": "Letter from Barack Obama to Howard Dean",
-    "end": 160
+    "end": 160,
+    "room": "debates",
+    "passages": [
+      "In May 2007, Barack Obama\u2014then a U.S. senator from Illinois and a candidate for the Democratic Party\u2019s presidential"
+    ],
+    "questions": [
+      {
+        "page": 159,
+        "source": "According to the source, who is Senator Obama writing in support of?",
+        "key": "bipartisan coalition"
+      },
+      {
+        "page": 159,
+        "source": "Why does Obama advocate for releasing the videos into the public domain or licensing them under a Creative Commons (Attribution) license?",
+        "key": "civic participation"
+      },
+      {
+        "page": 160,
+        "source": "Obama wrote this letter at a time when he was running to be the Democratic Party\u2019s presidential candidate. Based on this information and the source, what group of voters do you think he was trying to appeal to?",
+        "key": "more likely to use"
+      }
+    ]
   }
 ]

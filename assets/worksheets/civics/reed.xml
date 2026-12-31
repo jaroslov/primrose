@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reed">
+  <w:title>A cartoon about House rules</w:title>
+  <w:example>Speaker Thomas Reed, a Republican, said his new House rules would make Congress more efficient. Louis Dalrymple drew Reed as a king in royal robes. Democrats crouch under a cone labeled “To extinguish the minority.” The cartoon calls the rules arbitrary.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=53" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="“The Minority Be D—d!” · p. 53" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=53" />
+    <s:reference id="2" label="Q1, Q2 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=54" />
+    <s:reference id="3" label="Key Q1, Q2 · p. 58" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=58" />
+    <s:reference id="4" label="Q3 · p. 55" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=55" />
+    <s:reference id="5" label="Key Q3 · p. 59" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=59" />
+    <s:assessment id="1" page="54" key="58" />
+    <s:assessment id="2" page="54" key="58" />
+    <s:assessment id="3" page="55" key="59" />
+  </s:reading>
+  <w:gate competency="civics" level="reed" after="bicentennial" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The imagery suggests sympathy for Democrats by depicting Republican Reed as a tyrant. Membership is uncertain.">Which party does the artist seem to favor? Why?</w:item>
+      <w:item id="2" answer="The minority is being silenced or losing influence, as the label suggests.">What does the cone suggest about minority influence?</w:item>
+      <w:item id="3" answer="Reed cites efficiency. The artist sees an effort to suppress opposition.">Contrast Reed’s explanation with the artist’s.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

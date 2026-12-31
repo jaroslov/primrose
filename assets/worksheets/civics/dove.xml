@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="dove">
+  <w:title>Wilson and the League</w:title>
+  <w:example>Two cartoons show Wilson promoting the League of Nations. In one he offers a startled dove a heavy olive branch. In the other he passes the Senate to knock on a door marked American People. The caption calls them the boss.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Topic 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=116" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Two Cartoons on the League of Nations · p. 116" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=116" />
+    <s:reference id="2" label="Q1, Q2 · p. 117" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=117" />
+    <s:reference id="3" label="Key Q1, Q2 · p. 121" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=121" />
+    <s:reference id="4" label="Q3 · p. 118" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=118" />
+    <s:reference id="5" label="Key Q3 · p. 122" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=122" />
+    <s:assessment id="1" page="117" key="121" />
+    <s:assessment id="2" page="117" key="121" />
+    <s:assessment id="3" page="118" key="122" />
+  </s:reading>
+  <w:gate competency="civics" level="dove" after="access" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The peace plan may be too burdensome.">What does the branch’s weight suggest?</w:item>
+      <w:item id="2" answer="Citizens could influence the Senate through public pressure.">Who is the boss and why approach them?</w:item>
+      <w:item id="3" answer="Practical burdens in one, political approval in the other.">What obstacle does each cartoon suggest?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

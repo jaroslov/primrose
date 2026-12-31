@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="loving">
+  <w:title>Marriage and equal protection</w:title>
+  <w:example>In Loving v. Virginia, the Court noted that sixteen states banned interracial marriage. Virginia classified couples solely by race. The Court described marriage as a fundamental right and the Fourteenth Amendment as a safeguard against racial discrimination by states.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Topic 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=81" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="The Interracial Marriage Club and from Loving v. Virginia · p. 81" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=81" />
+    <s:reference id="2" label="The Interracial Marriage Club and from Loving v. Virginia · p. 82" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=82" />
+    <s:reference id="3" label="Q1 · p. 83" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=83" />
+    <s:reference id="4" label="Key Q1 · p. 87" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=87" />
+    <s:reference id="5" label="Q2, Q3 · p. 84" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=84" />
+    <s:reference id="6" label="Key Q2, Q3 · p. 88" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=88" />
+    <s:assessment id="1" page="83" key="87" />
+    <s:assessment id="2" page="84" key="88" />
+    <s:assessment id="3" page="84" key="88" />
+  </s:reading>
+  <w:gate competency="civics" level="loving" after="schools" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Sixteen states, indicating a problem extending beyond Virginia.">How widespread were such bans at the time?</w:item>
+      <w:item id="2" answer="Official racial discrimination, including race-based marriage restrictions.">What state action does the amendment guard against here?</w:item>
+      <w:item id="3" answer="The state restricted a fundamental right on racial grounds without legitimate justification.">Why did the Court rule for the Lovings?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

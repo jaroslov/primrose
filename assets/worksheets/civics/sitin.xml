@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sitin">
+  <w:title>Greensboro sit-in</w:title>
+  <w:example>Denied service at a segregated lunch counter, Black students stayed seated and returned the next day. In a photograph taken across the counter, one rests his chin on his hand.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which words support your interpretation?</w:parent>
+  <w:rubric>Mark interpretation and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Topic 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=133" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Lunch Counter Sit-In · p. 133" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=133" />
+    <s:reference id="2" label="Q1, Q2 · p. 134" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=134" />
+    <s:reference id="3" label="Key Q1, Q2 · p. 138" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=138" />
+    <s:reference id="4" label="Q3 · p. 135" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-student-edition.pdf#page=135" />
+    <s:reference id="5" label="Key Q3 · p. 139" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/foundations-of-freedom-dbq-workbook-teacher-edition.pdf#page=139" />
+    <s:assessment id="1" page="134" key="138" />
+    <s:assessment id="2" page="134" key="138" />
+    <s:assessment id="3" page="135" key="139" />
+  </s:reading>
+  <w:gate competency="civics" level="sitin" after="titleix" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Waiting might be tiring or tedious. Accept other grounded inferences.">What might the posture suggest about protest?</w:item>
+      <w:item id="2" answer="One moment cannot establish feelings or the full sequence.">What can this viewpoint leave out?</w:item>
+      <w:item id="3" answer="Link a specific source such as a participant diary to missing evidence.">What source could fill that gap? How?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>
