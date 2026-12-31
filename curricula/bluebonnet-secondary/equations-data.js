@@ -209,18 +209,19 @@ const equationBook = {
           ]
         ]
       ],
+      "pageCount": 617,
       "assignment": [
         {
           "page": 178,
-          "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-178.png"
+          "url": "https://tealearn.instructure.com/files/21754626/download#page=178"
         },
         {
           "page": 179,
-          "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-179.png"
+          "url": "https://tealearn.instructure.com/files/21754626/download#page=179"
         },
         {
           "page": 180,
-          "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-180.png"
+          "url": "https://tealearn.instructure.com/files/21754626/download#page=180"
         }
       ],
       "excludedPages": [
@@ -424,22 +425,23 @@ const equationBook = {
           ]
         ]
       ],
+      "pageCount": 617,
       "assignment": [
         {
           "page": 202,
-          "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-202.png"
+          "url": "https://tealearn.instructure.com/files/21754626/download#page=202"
         },
         {
           "page": 203,
-          "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-203.png"
+          "url": "https://tealearn.instructure.com/files/21754626/download#page=203"
         },
         {
           "page": 204,
-          "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-204.png"
+          "url": "https://tealearn.instructure.com/files/21754626/download#page=204"
         },
         {
           "page": 205,
-          "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-205.png"
+          "url": "https://tealearn.instructure.com/files/21754626/download#page=205"
         }
       ],
       "drill": "numeracy/coefficient_equation"
@@ -639,30 +641,31 @@ const equationBook = {
           ]
         ]
       ],
+      "pageCount": 641,
       "assignment": [
         {
           "page": 524,
-          "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-524.png"
+          "url": "https://tealearn.instructure.com/files/21754730/download#page=524"
         },
         {
           "page": 525,
-          "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-525.png"
+          "url": "https://tealearn.instructure.com/files/21754730/download#page=525"
         },
         {
           "page": 526,
-          "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-526.png"
+          "url": "https://tealearn.instructure.com/files/21754730/download#page=526"
         },
         {
           "page": 527,
-          "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-527.png"
+          "url": "https://tealearn.instructure.com/files/21754730/download#page=527"
         },
         {
           "page": 528,
-          "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-528.png"
+          "url": "https://tealearn.instructure.com/files/21754730/download#page=528"
         },
         {
           "page": 529,
-          "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-529.png"
+          "url": "https://tealearn.instructure.com/files/21754730/download#page=529"
         }
       ],
       "drill": "algebra/linear_solve"
@@ -867,14 +870,15 @@ const equationBook = {
           ]
         ]
       ],
+      "pageCount": 635,
       "assignment": [
         {
           "page": 220,
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-220.png"
+          "url": "https://tealearn.instructure.com/files/21754882/download#page=220"
         },
         {
           "page": 221,
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-221.png"
+          "url": "https://tealearn.instructure.com/files/21754882/download#page=221"
         }
       ],
       "drill": "algebra/linear_solve"
@@ -1072,18 +1076,19 @@ const equationBook = {
           ]
         ]
       ],
+      "pageCount": 635,
       "assignment": [
         {
           "page": 234,
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-234.png"
+          "url": "https://tealearn.instructure.com/files/21754882/download#page=234"
         },
         {
           "page": 235,
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-235.png"
+          "url": "https://tealearn.instructure.com/files/21754882/download#page=235"
         },
         {
           "page": 236,
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-236.png"
+          "url": "https://tealearn.instructure.com/files/21754882/download#page=236"
         }
       ],
       "excludedPages": [
@@ -1329,14 +1334,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 54,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-54.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=54"
           },
           {
             "page": 55,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-55.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=55"
           }
         ]
       },
@@ -1569,18 +1576,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 70,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-70.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=70"
           },
           {
             "page": 71,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-71.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=71"
           },
           {
             "page": 72,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-72.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=72"
           }
         ],
         "excludedPages": [
@@ -1820,14 +1829,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 86,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-86.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=86"
           },
           {
             "page": 87,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-87.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=87"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -2061,22 +2072,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 96,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-96.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=96"
           },
           {
             "page": 97,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-97.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=97"
           },
           {
             "page": 98,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-98.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=98"
           },
           {
             "page": 99,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-99.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=99"
           }
         ],
         "drill": "numeracy/decimal_fraction"
@@ -2310,14 +2323,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 108,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-108.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=108"
           },
           {
             "page": 109,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-109.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=109"
           }
         ],
         "drill": "numeracy/fraction_multiply_reduce"
@@ -2551,14 +2566,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 126,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-126.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=126"
           },
           {
             "page": 127,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-127.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=127"
           }
         ]
       }
@@ -2814,14 +2831,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 150,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-150.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=150"
           },
           {
             "page": 151,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-151.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=151"
           }
         ]
       },
@@ -3054,22 +3073,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 158,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-158.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=158"
           },
           {
             "page": 159,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-159.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=159"
           },
           {
             "page": 160,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-160.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=160"
           },
           {
             "page": 161,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-161.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=161"
           }
         ]
       },
@@ -3302,18 +3323,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 178,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-178.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=178"
           },
           {
             "page": 179,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-179.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=179"
           },
           {
             "page": 180,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-180.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=180"
           }
         ],
         "excludedPages": [
@@ -3553,18 +3576,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 192,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-192.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=192"
           },
           {
             "page": 193,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-193.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=193"
           },
           {
             "page": 194,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-194.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=194"
           }
         ],
         "excludedPages": [
@@ -3825,14 +3850,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 212,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-212.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=212"
           },
           {
             "page": 213,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-213.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=213"
           }
         ]
       },
@@ -4065,18 +4092,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 222,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-222.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=222"
           },
           {
             "page": 223,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-223.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=223"
           },
           {
             "page": 224,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-224.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=224"
           }
         ],
         "excludedPages": [
@@ -4316,18 +4345,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 240,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-240.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=240"
           },
           {
             "page": 241,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-241.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=241"
           },
           {
             "page": 242,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-242.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=242"
           }
         ],
         "excludedPages": [
@@ -4587,14 +4618,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 270,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-270.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=270"
           },
           {
             "page": 271,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-271.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=271"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -4828,14 +4861,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 282,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-282.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=282"
           },
           {
             "page": 283,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-283.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=283"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -5069,22 +5104,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 302,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-302.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=302"
           },
           {
             "page": 303,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-303.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=303"
           },
           {
             "page": 304,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-304.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=304"
           },
           {
             "page": 305,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-305.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=305"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -5318,14 +5355,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 320,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-320.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=320"
           },
           {
             "page": 321,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-321.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=321"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -6135,22 +6174,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 338,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-338.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=338"
           },
           {
             "page": 339,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-339.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=339"
           },
           {
             "page": 340,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-340.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=340"
           },
           {
             "page": 341,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-341.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=341"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -6384,14 +6425,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 356,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-356.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=356"
           },
           {
             "page": 357,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-357.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=357"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -6648,18 +6691,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 386,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-386.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=386"
           },
           {
             "page": 387,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-387.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=387"
           },
           {
             "page": 388,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-388.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=388"
           }
         ],
         "excludedPages": [
@@ -6899,14 +6944,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 404,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-404.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=404"
           },
           {
             "page": 405,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-405.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=405"
           }
         ],
         "drill": "numeracy/percent"
@@ -7140,18 +7187,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 424,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-424.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=424"
           },
           {
             "page": 425,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-425.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=425"
           },
           {
             "page": 426,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-426.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=426"
           }
         ],
         "excludedPages": [
@@ -7411,18 +7460,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 454,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-454.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=454"
           },
           {
             "page": 455,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-455.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=455"
           },
           {
             "page": 456,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-456.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=456"
           }
         ],
         "excludedPages": [
@@ -7661,18 +7712,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 472,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-472.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=472"
           },
           {
             "page": 473,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-473.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=473"
           },
           {
             "page": 474,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-474.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=474"
           }
         ],
         "excludedPages": [
@@ -8775,14 +8828,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 484,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-484.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=484"
           },
           {
             "page": 485,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-485.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=485"
           }
         ]
       }
@@ -9035,18 +9090,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 512,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-512.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=512"
           },
           {
             "page": 513,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-513.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=513"
           },
           {
             "page": 514,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-514.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=514"
           }
         ],
         "excludedPages": [
@@ -9285,34 +9342,36 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 528,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-528.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=528"
           },
           {
             "page": 529,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-529.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=529"
           },
           {
             "page": 530,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-530.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=530"
           },
           {
             "page": 531,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-531.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=531"
           },
           {
             "page": 532,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-532.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=532"
           },
           {
             "page": 533,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-533.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=533"
           },
           {
             "page": 534,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-534.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=534"
           }
         ],
         "excludedPages": [
@@ -9551,18 +9610,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 548,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-548.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=548"
           },
           {
             "page": 549,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-549.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=549"
           },
           {
             "page": 550,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-550.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=550"
           }
         ],
         "excludedPages": [
@@ -10521,22 +10582,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 568,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-568.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=568"
           },
           {
             "page": 569,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-569.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=569"
           },
           {
             "page": 570,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-570.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=570"
           },
           {
             "page": 571,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-571.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=571"
           }
         ]
       }
@@ -10790,18 +10853,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 596,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-596.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=596"
           },
           {
             "page": 597,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-597.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=597"
           },
           {
             "page": 598,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-598.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=598"
           }
         ],
         "excludedPages": [
@@ -11040,22 +11105,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 612,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-612.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=612"
           },
           {
             "page": 613,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-613.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=613"
           },
           {
             "page": 614,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-614.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=614"
           },
           {
             "page": 615,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-615.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=615"
           }
         ],
         "drill": "numeracy/add"
@@ -11289,22 +11356,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 638,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-638.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=638"
           },
           {
             "page": 639,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-639.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=639"
           },
           {
             "page": 640,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-640.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=640"
           },
           {
             "page": 641,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-641.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=641"
           }
         ],
         "drill": "numeracy/add"
@@ -11538,26 +11607,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 670,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-670.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=670"
           },
           {
             "page": 671,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-671.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=671"
           },
           {
             "page": 672,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-672.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=672"
           },
           {
             "page": 673,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-673.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=673"
           },
           {
             "page": 674,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-674.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=674"
           }
         ],
         "excludedPages": [
@@ -11797,30 +11868,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318",
+        "pageCount": 731,
         "assignment": [
           {
             "page": 694,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-694.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=694"
           },
           {
             "page": 695,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-695.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=695"
           },
           {
             "page": 696,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-696.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=696"
           },
           {
             "page": 697,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-697.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=697"
           },
           {
             "page": 698,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-698.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=698"
           },
           {
             "page": 699,
-            "image": "source-pages/394f8ebe3fd3ead716973533ca12ce84fb67c45ad5998614acf506bde7d5f318-699.png"
+            "url": "https://tealearn.instructure.com/files/21754627/download#page=699"
           }
         ],
         "drill": "numeracy/multiply"
@@ -12076,14 +12149,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 60,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-60.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-61.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=61"
           }
         ],
         "drill": "numeracy/order"
@@ -12317,22 +12392,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 74,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-74.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=74"
           },
           {
             "page": 75,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-75.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=75"
           },
           {
             "page": 76,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-76.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=76"
           },
           {
             "page": 77,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-77.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=77"
           }
         ],
         "drill": "numeracy/plug_and_play"
@@ -12566,22 +12643,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 102,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-102.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=102"
           },
           {
             "page": 103,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-103.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=103"
           },
           {
             "page": 104,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-104.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=104"
           },
           {
             "page": 105,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-105.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=105"
           }
         ],
         "drill": "algebra/combine_like_terms"
@@ -12815,26 +12894,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 124,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-124.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=124"
           },
           {
             "page": 125,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-125.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=125"
           },
           {
             "page": 126,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-126.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=126"
           },
           {
             "page": 127,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-127.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=127"
           },
           {
             "page": 128,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-128.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=128"
           }
         ],
         "excludedPages": [
@@ -13094,18 +13175,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 162,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-162.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=162"
           },
           {
             "page": 163,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-163.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=163"
           },
           {
             "page": 164,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-164.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=164"
           }
         ],
         "excludedPages": [
@@ -13345,18 +13428,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 214,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-214.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=214"
           },
           {
             "page": 215,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-215.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=215"
           },
           {
             "page": 216,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-216.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=216"
           }
         ],
         "excludedPages": [
@@ -13596,18 +13681,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 238,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-238.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=238"
           },
           {
             "page": 239,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-239.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=239"
           },
           {
             "page": 240,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-240.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=240"
           }
         ],
         "excludedPages": [
@@ -13867,22 +13954,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 276,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-276.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=276"
           },
           {
             "page": 277,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-277.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=277"
           },
           {
             "page": 278,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-278.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=278"
           },
           {
             "page": 279,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-279.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=279"
           }
         ]
       },
@@ -14691,18 +14780,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 290,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-290.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=290"
           },
           {
             "page": 291,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-291.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=291"
           },
           {
             "page": 292,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-292.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=292"
           }
         ],
         "excludedPages": [
@@ -15301,22 +15392,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 310,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-310.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=310"
           },
           {
             "page": 311,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-311.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=311"
           },
           {
             "page": 312,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-312.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=312"
           },
           {
             "page": 313,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-313.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=313"
           }
         ]
       },
@@ -15549,26 +15642,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 326,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-326.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=326"
           },
           {
             "page": 327,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-327.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=327"
           },
           {
             "page": 328,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-328.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=328"
           },
           {
             "page": 329,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-329.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=329"
           },
           {
             "page": 330,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-330.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=330"
           }
         ],
         "excludedPages": [
@@ -16527,34 +16622,36 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 342,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-342.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=342"
           },
           {
             "page": 343,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-343.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=343"
           },
           {
             "page": 344,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-344.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=344"
           },
           {
             "page": 345,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-345.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=345"
           },
           {
             "page": 346,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-346.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=346"
           },
           {
             "page": 347,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-347.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=347"
           },
           {
             "page": 348,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-348.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=348"
           }
         ],
         "excludedPages": [
@@ -16815,30 +16912,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 374,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-374.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=374"
           },
           {
             "page": 375,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-375.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=375"
           },
           {
             "page": 376,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-376.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=376"
           },
           {
             "page": 377,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-377.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=377"
           },
           {
             "page": 378,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-378.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=378"
           },
           {
             "page": 379,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-379.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=379"
           }
         ]
       },
@@ -17071,22 +17170,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 392,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-392.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=392"
           },
           {
             "page": 393,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-393.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=393"
           },
           {
             "page": 394,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-394.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=394"
           },
           {
             "page": 395,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-395.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=395"
           }
         ]
       },
@@ -17319,18 +17420,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 406,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-406.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=406"
           },
           {
             "page": 407,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-407.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=407"
           },
           {
             "page": 408,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-408.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=408"
           }
         ],
         "excludedPages": [
@@ -17569,18 +17672,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 422,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-422.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=422"
           },
           {
             "page": 423,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-423.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=423"
           },
           {
             "page": 424,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-424.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=424"
           }
         ],
         "excludedPages": [
@@ -17819,22 +17924,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 434,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-434.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=434"
           },
           {
             "page": 435,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-435.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=435"
           },
           {
             "page": 436,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-436.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=436"
           },
           {
             "page": 437,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-437.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=437"
           }
         ]
       }
@@ -18089,30 +18196,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 468,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-468.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=468"
           },
           {
             "page": 469,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-469.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=469"
           },
           {
             "page": 470,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-470.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=470"
           },
           {
             "page": 471,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-471.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=471"
           },
           {
             "page": 472,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-472.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=472"
           },
           {
             "page": 473,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-473.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=473"
           }
         ]
       },
@@ -18345,18 +18454,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 494,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-494.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=494"
           },
           {
             "page": 495,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-495.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=495"
           },
           {
             "page": 496,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-496.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=496"
           }
         ],
         "excludedPages": [
@@ -18595,22 +18706,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 514,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-514.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=514"
           },
           {
             "page": 515,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-515.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=515"
           },
           {
             "page": 516,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-516.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=516"
           },
           {
             "page": 517,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-517.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=517"
           }
         ]
       }
@@ -18863,30 +18976,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 542,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-542.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=542"
           },
           {
             "page": 543,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-543.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=543"
           },
           {
             "page": 544,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-544.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=544"
           },
           {
             "page": 545,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-545.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=545"
           },
           {
             "page": 546,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-546.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=546"
           },
           {
             "page": 547,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-547.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=547"
           }
         ]
       },
@@ -19119,30 +19234,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 564,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-564.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=564"
           },
           {
             "page": 565,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-565.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=565"
           },
           {
             "page": 566,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-566.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=566"
           },
           {
             "page": 567,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-567.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=567"
           },
           {
             "page": 568,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-568.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=568"
           },
           {
             "page": 569,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-569.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=569"
           }
         ]
       },
@@ -19375,30 +19492,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727",
+        "pageCount": 617,
         "assignment": [
           {
             "page": 582,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-582.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=582"
           },
           {
             "page": 583,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-583.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=583"
           },
           {
             "page": 584,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-584.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=584"
           },
           {
             "page": 585,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-585.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=585"
           },
           {
             "page": 586,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-586.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=586"
           },
           {
             "page": 587,
-            "image": "source-pages/83c8640ecac9e87618c04508aac008f92f96274d6acd52b27c96e651f6278727-587.png"
+            "url": "https://tealearn.instructure.com/files/21754626/download#page=587"
           }
         ]
       }
@@ -19651,14 +19770,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 58,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-58.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=58"
           },
           {
             "page": 59,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-59.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=59"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -20348,18 +20469,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 72,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-72.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=72"
           },
           {
             "page": 73,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-73.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=73"
           },
           {
             "page": 74,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-74.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=74"
           }
         ],
         "excludedPages": [
@@ -20599,14 +20722,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 84,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-84.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=84"
           },
           {
             "page": 85,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-85.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=85"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -20860,18 +20985,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 100,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-100.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=100"
           },
           {
             "page": 101,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-101.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=101"
           },
           {
             "page": 102,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-102.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=102"
           }
         ],
         "excludedPages": [
@@ -21111,14 +21238,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 116,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-116.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=116"
           },
           {
             "page": 117,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-117.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=117"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -21352,14 +21481,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 130,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-130.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=130"
           },
           {
             "page": 131,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-131.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=131"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -21613,22 +21744,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 156,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-156.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=156"
           },
           {
             "page": 157,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-157.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=157"
           },
           {
             "page": 158,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-158.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=158"
           },
           {
             "page": 159,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-159.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=159"
           }
         ]
       },
@@ -21861,22 +21994,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 174,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-174.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=174"
           },
           {
             "page": 175,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-175.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=175"
           },
           {
             "page": 176,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-176.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=176"
           },
           {
             "page": 177,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-177.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=177"
           }
         ]
       },
@@ -22817,22 +22952,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 190,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-190.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=190"
           },
           {
             "page": 191,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-191.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=191"
           },
           {
             "page": 192,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-192.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=192"
           },
           {
             "page": 193,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-193.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=193"
           }
         ]
       },
@@ -23065,18 +23202,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 206,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-206.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=206"
           },
           {
             "page": 207,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-207.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=207"
           },
           {
             "page": 208,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-208.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=208"
           }
         ],
         "excludedPages": [
@@ -23336,18 +23475,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 236,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-236.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=236"
           },
           {
             "page": 237,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-237.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=237"
           },
           {
             "page": 238,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-238.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=238"
           }
         ],
         "drill": "numeracy/percent"
@@ -23581,26 +23722,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 256,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-256.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=256"
           },
           {
             "page": 257,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-257.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=257"
           },
           {
             "page": 258,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-258.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=258"
           },
           {
             "page": 259,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-259.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=259"
           },
           {
             "page": 260,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-260.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=260"
           }
         ],
         "excludedPages": [
@@ -23840,18 +23983,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 272,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-272.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=272"
           },
           {
             "page": 273,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-273.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=273"
           },
           {
             "page": 274,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-274.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=274"
           }
         ],
         "excludedPages": [
@@ -24091,14 +24236,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 286,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-286.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=286"
           },
           {
             "page": 287,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-287.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=287"
           }
         ],
         "drill": "numeracy/percent"
@@ -24332,18 +24479,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 302,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-302.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=302"
           },
           {
             "page": 303,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-303.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=303"
           },
           {
             "page": 304,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-304.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=304"
           }
         ],
         "excludedPages": [
@@ -24605,22 +24754,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 328,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-328.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=328"
           },
           {
             "page": 329,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-329.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=329"
           },
           {
             "page": 330,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-330.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=330"
           },
           {
             "page": 331,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-331.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=331"
           }
         ],
         "drill": "numeracy/percent"
@@ -24854,30 +25005,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 340,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-340.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=340"
           },
           {
             "page": 341,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-341.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=341"
           },
           {
             "page": 342,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-342.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=342"
           },
           {
             "page": 343,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-343.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=343"
           },
           {
             "page": 344,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-344.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=344"
           },
           {
             "page": 345,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-345.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=345"
           }
         ]
       },
@@ -25110,22 +25263,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 356,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-356.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=356"
           },
           {
             "page": 357,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-357.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=357"
           },
           {
             "page": 358,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-358.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=358"
           },
           {
             "page": 359,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-359.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=359"
           }
         ]
       }
@@ -25378,14 +25533,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 380,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-380.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=380"
           },
           {
             "page": 381,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-381.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=381"
           }
         ],
         "drill": "numeracy/add"
@@ -25619,18 +25776,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 388,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-388.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=388"
           },
           {
             "page": 389,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-389.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=389"
           },
           {
             "page": 390,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-390.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=390"
           }
         ],
         "excludedPages": [
@@ -25870,18 +26029,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 402,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-402.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=402"
           },
           {
             "page": 403,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-403.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=403"
           },
           {
             "page": 404,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-404.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=404"
           }
         ],
         "excludedPages": [
@@ -26121,14 +26282,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 414,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-414.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=414"
           },
           {
             "page": 415,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-415.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=415"
           }
         ]
       },
@@ -26361,14 +26524,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 426,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-426.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=426"
           },
           {
             "page": 427,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-427.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=427"
           }
         ],
         "drill": "numeracy/order"
@@ -26602,18 +26767,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 442,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-442.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=442"
           },
           {
             "page": 443,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-443.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=443"
           },
           {
             "page": 444,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-444.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=444"
           }
         ],
         "excludedPages": [
@@ -26875,14 +27042,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 468,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-468.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=468"
           },
           {
             "page": 469,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-469.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=469"
           }
         ],
         "drill": "numeracy/isolate"
@@ -27116,26 +27285,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 492,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-492.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=492"
           },
           {
             "page": 493,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-493.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=493"
           },
           {
             "page": 494,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-494.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=494"
           },
           {
             "page": 495,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-495.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=495"
           },
           {
             "page": 496,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-496.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=496"
           }
         ],
         "excludedPages": [
@@ -27375,14 +27546,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 508,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-508.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=508"
           },
           {
             "page": 509,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-509.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=509"
           }
         ],
         "drill": "numeracy/isolate"
@@ -27616,18 +27789,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 544,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-544.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=544"
           },
           {
             "page": 545,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-545.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=545"
           },
           {
             "page": 546,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-546.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=546"
           }
         ],
         "excludedPages": [
@@ -28320,46 +28495,48 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 574,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-574.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=574"
           },
           {
             "page": 575,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-575.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=575"
           },
           {
             "page": 576,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-576.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=576"
           },
           {
             "page": 577,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-577.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=577"
           },
           {
             "page": 578,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-578.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=578"
           },
           {
             "page": 579,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-579.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=579"
           },
           {
             "page": 580,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-580.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=580"
           },
           {
             "page": 581,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-581.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=581"
           },
           {
             "page": 582,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-582.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=582"
           },
           {
             "page": 583,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-583.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=583"
           }
         ]
       },
@@ -28592,22 +28769,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 598,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-598.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=598"
           },
           {
             "page": 599,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-599.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=599"
           },
           {
             "page": 600,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-600.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=600"
           },
           {
             "page": 601,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-601.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=601"
           }
         ]
       },
@@ -29272,18 +29451,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404",
+        "pageCount": 641,
         "assignment": [
           {
             "page": 616,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-616.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=616"
           },
           {
             "page": 617,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-617.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=617"
           },
           {
             "page": 618,
-            "image": "source-pages/753e9b6354cd8828fcdce55411d5378d96ac2e32da7be5a1d04164bbd4e9d404-618.png"
+            "url": "https://tealearn.instructure.com/files/21754730/download#page=618"
           }
         ],
         "excludedPages": [
@@ -29542,26 +29723,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 58,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-58.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=58"
           },
           {
             "page": 59,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-59.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=59"
           },
           {
             "page": 60,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-60.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-61.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=61"
           },
           {
             "page": 62,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-62.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=62"
           }
         ],
         "excludedPages": [
@@ -29800,22 +29983,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 74,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-74.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=74"
           },
           {
             "page": 75,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-75.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=75"
           },
           {
             "page": 76,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-76.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=76"
           },
           {
             "page": 77,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-77.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=77"
           }
         ]
       },
@@ -30048,22 +30233,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 96,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-96.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=96"
           },
           {
             "page": 97,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-97.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=97"
           },
           {
             "page": 98,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-98.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=98"
           },
           {
             "page": 99,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-99.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=99"
           }
         ]
       },
@@ -30296,18 +30483,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 116,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-116.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=116"
           },
           {
             "page": 117,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-117.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=117"
           },
           {
             "page": 118,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-118.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=118"
           }
         ],
         "excludedPages": [
@@ -30567,22 +30756,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 144,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-144.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=144"
           },
           {
             "page": 145,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-145.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=145"
           },
           {
             "page": 146,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-146.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=146"
           },
           {
             "page": 147,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-147.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=147"
           }
         ]
       },
@@ -30815,22 +31006,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 160,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-160.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=160"
           },
           {
             "page": 161,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-161.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=161"
           },
           {
             "page": 162,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-162.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=162"
           },
           {
             "page": 163,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-163.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=163"
           }
         ]
       },
@@ -31063,18 +31256,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 178,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-178.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=178"
           },
           {
             "page": 179,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-179.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=179"
           },
           {
             "page": 180,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-180.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=180"
           }
         ],
         "excludedPages": [
@@ -31313,38 +31508,40 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 196,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-196.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=196"
           },
           {
             "page": 197,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-197.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=197"
           },
           {
             "page": 198,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-198.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=198"
           },
           {
             "page": 199,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-199.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=199"
           },
           {
             "page": 200,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-200.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=200"
           },
           {
             "page": 201,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-201.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=201"
           },
           {
             "page": 202,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-202.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=202"
           },
           {
             "page": 203,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-203.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=203"
           }
         ]
       }
@@ -31598,30 +31795,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 230,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-230.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=230"
           },
           {
             "page": 231,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-231.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=231"
           },
           {
             "page": 232,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-232.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=232"
           },
           {
             "page": 233,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-233.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=233"
           },
           {
             "page": 234,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-234.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=234"
           },
           {
             "page": 235,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-235.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=235"
           }
         ]
       },
@@ -31854,34 +32053,36 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 252,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-252.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=252"
           },
           {
             "page": 253,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-253.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=253"
           },
           {
             "page": 254,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-254.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=254"
           },
           {
             "page": 255,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-255.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=255"
           },
           {
             "page": 256,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-256.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=256"
           },
           {
             "page": 257,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-257.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=257"
           },
           {
             "page": 258,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-258.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=258"
           }
         ],
         "excludedPages": [
@@ -33020,26 +33221,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 282,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-282.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=282"
           },
           {
             "page": 283,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-283.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=283"
           },
           {
             "page": 284,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-284.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=284"
           },
           {
             "page": 285,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-285.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=285"
           },
           {
             "page": 286,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-286.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=286"
           }
         ],
         "excludedPages": [
@@ -33278,22 +33481,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 300,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-300.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=300"
           },
           {
             "page": 301,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-301.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=301"
           },
           {
             "page": 302,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-302.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=302"
           },
           {
             "page": 303,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-303.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=303"
           }
         ]
       },
@@ -33526,26 +33731,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 328,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-328.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=328"
           },
           {
             "page": 329,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-329.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=329"
           },
           {
             "page": 330,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-330.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=330"
           },
           {
             "page": 331,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-331.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=331"
           },
           {
             "page": 332,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-332.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=332"
           }
         ],
         "excludedPages": [
@@ -33806,18 +34013,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 354,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-354.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=354"
           },
           {
             "page": 355,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-355.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=355"
           },
           {
             "page": 356,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-356.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=356"
           }
         ],
         "excludedPages": [
@@ -34056,18 +34265,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 370,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-370.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=370"
           },
           {
             "page": 371,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-371.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=371"
           },
           {
             "page": 372,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-372.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=372"
           }
         ],
         "excludedPages": [
@@ -34310,26 +34521,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 388,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-388.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=388"
           },
           {
             "page": 389,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-389.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=389"
           },
           {
             "page": 390,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-390.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=390"
           },
           {
             "page": 391,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-391.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=391"
           },
           {
             "page": 392,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-392.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=392"
           }
         ],
         "excludedPages": [
@@ -34592,14 +34805,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 410,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-410.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=410"
           },
           {
             "page": 411,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-411.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=411"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -34833,22 +35048,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 430,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-430.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=430"
           },
           {
             "page": 431,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-431.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=431"
           },
           {
             "page": 432,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-432.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=432"
           },
           {
             "page": 433,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-433.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=433"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -35082,14 +35299,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 452,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-452.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=452"
           },
           {
             "page": 453,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-453.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=453"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -35323,14 +35542,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779",
+        "pageCount": 489,
         "assignment": [
           {
             "page": 466,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-466.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=466"
           },
           {
             "page": 467,
-            "image": "source-pages/ec32b552490aad937f44aac3430708595aba75d50722b575c5f587bd42b6f779-467.png"
+            "url": "https://tealearn.instructure.com/files/21754729/download#page=467"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -35373,6 +35594,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -36267,7 +36490,7 @@ const practiceBooks = {
           "rigid"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-56.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=56",
           "sheets": [
             [
               [
@@ -36291,11 +36514,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 56,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-56.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=56"
           },
           {
             "page": 57,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-57.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=57"
           }
         ]
       },
@@ -36316,6 +36539,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -36994,7 +37219,7 @@ const practiceBooks = {
           "slide"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-78.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=78",
           "sheets": [
             [
               [
@@ -37018,19 +37243,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 78,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-78.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=78"
           },
           {
             "page": 79,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-79.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=79"
           },
           {
             "page": 80,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-80.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=80"
           },
           {
             "page": 81,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-81.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=81"
           }
         ]
       },
@@ -37051,6 +37276,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -37981,7 +38208,7 @@ const practiceBooks = {
           "mirror"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-94.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=94",
           "sheets": [
             [
               [
@@ -38005,11 +38232,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 94,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-94.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=94"
           },
           {
             "page": 95,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-95.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=95"
           }
         ]
       },
@@ -38030,6 +38257,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -38960,7 +39189,7 @@ const practiceBooks = {
           "turn"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-108.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=108",
           "sheets": [
             [
               [
@@ -38984,15 +39213,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 108,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-108.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=108"
           },
           {
             "page": 109,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-109.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=109"
           },
           {
             "page": 110,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-110.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=110"
           }
         ],
         "excludedPages": [
@@ -39019,6 +39248,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -39949,7 +40180,7 @@ const practiceBooks = {
           "verify"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-128.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=128",
           "sheets": [
             [
               [
@@ -39973,11 +40204,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 128,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-128.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=128"
           },
           {
             "page": 129,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-129.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=129"
           }
         ]
       },
@@ -39998,6 +40229,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -41576,7 +41809,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-144.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=144",
           "sheets": [
             [
               [
@@ -41600,19 +41833,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 144,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-144.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=144"
           },
           {
             "page": 145,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-145.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=145"
           },
           {
             "page": 146,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-146.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=146"
           },
           {
             "page": 147,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-147.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=147"
           }
         ]
       }
@@ -41656,6 +41889,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -42586,7 +42821,7 @@ const practiceBooks = {
           "coordinates"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-172.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=172",
           "sheets": [
             [
               [
@@ -42610,19 +42845,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 172,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-172.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=172"
           },
           {
             "page": 173,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-173.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=173"
           },
           {
             "page": 174,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-174.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=174"
           },
           {
             "page": 175,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-175.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=175"
           }
         ]
       },
@@ -42643,6 +42878,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -43105,7 +43342,7 @@ const practiceBooks = {
           "similar"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-186.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=186",
           "sheets": [
             [
               [
@@ -43129,19 +43366,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 186,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-186.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=186"
           },
           {
             "page": 187,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-187.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=187"
           },
           {
             "page": 188,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-188.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=188"
           },
           {
             "page": 189,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-189.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=189"
           }
         ]
       },
@@ -43162,6 +43399,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -43372,7 +43611,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-200.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=200",
           "sheets": [
             [
               [
@@ -43396,11 +43635,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 200,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-200.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=200"
           },
           {
             "page": 201,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-201.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=201"
           }
         ]
       }
@@ -43441,6 +43680,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -43651,7 +43892,7 @@ const practiceBooks = {
           "transversal"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-220.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=220",
           "sheets": [
             [
               [
@@ -43675,19 +43916,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 220,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-220.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=220"
           },
           {
             "page": 221,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-221.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=221"
           },
           {
             "page": 222,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-222.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=222"
           },
           {
             "page": 223,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-223.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=223"
           }
         ]
       },
@@ -43708,6 +43949,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -45106,7 +45349,7 @@ const practiceBooks = {
           "similarity"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-242.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=242",
           "sheets": [
             [
               [
@@ -45130,19 +45373,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 242,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-242.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=242"
           },
           {
             "page": 243,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-243.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=243"
           },
           {
             "page": 244,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-244.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=244"
           },
           {
             "page": 245,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-245.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=245"
           }
         ]
       },
@@ -45163,6 +45406,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -45373,7 +45618,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-254.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=254",
           "sheets": [
             [
               [
@@ -45397,11 +45642,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 254,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-254.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=254"
           },
           {
             "page": 255,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-255.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=255"
           }
         ]
       }
@@ -45442,6 +45687,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -45652,7 +45899,7 @@ const practiceBooks = {
           "rate"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-280.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=280",
           "sheets": [
             [
               [
@@ -45676,31 +45923,31 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 280,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-280.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=280"
           },
           {
             "page": 281,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-281.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=281"
           },
           {
             "page": 282,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-282.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=282"
           },
           {
             "page": 283,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-283.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=283"
           },
           {
             "page": 284,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-284.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=284"
           },
           {
             "page": 285,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-285.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=285"
           },
           {
             "page": 286,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-286.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=286"
           }
         ],
         "excludedPages": [
@@ -45728,6 +45975,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -45938,7 +46187,7 @@ const practiceBooks = {
           "triangles"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-306.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=306",
           "sheets": [
             [
               [
@@ -45962,15 +46211,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 306,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-306.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=306"
           },
           {
             "page": 307,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-307.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=307"
           },
           {
             "page": 308,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-308.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=308"
           }
         ],
         "excludedPages": [
@@ -45998,6 +46247,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -46784,7 +47035,7 @@ const practiceBooks = {
           "changes"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-318.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=318",
           "sheets": [
             [
               [
@@ -46808,11 +47059,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 318,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-318.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=318"
           },
           {
             "page": 319,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-319.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=319"
           }
         ],
         "drill": "algebra/slope_two_points"
@@ -46834,6 +47085,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -47620,7 +47873,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-338.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=338",
           "sheets": [
             [
               [
@@ -47644,11 +47897,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 338,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-338.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=338"
           },
           {
             "page": 339,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-339.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=339"
           }
         ],
         "drill": "algebra/slope_two_points"
@@ -47691,6 +47944,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -47901,7 +48156,7 @@ const practiceBooks = {
           "differences"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-358.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=358",
           "sheets": [
             [
               [
@@ -47925,15 +48180,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 358,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-358.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=358"
           },
           {
             "page": 359,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-359.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=359"
           },
           {
             "page": 360,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-360.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=360"
           }
         ],
         "excludedPages": [
@@ -47960,6 +48215,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -48170,7 +48427,7 @@ const practiceBooks = {
           "context"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-378.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=378",
           "sheets": [
             [
               [
@@ -48194,11 +48451,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 378,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-378.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=378"
           },
           {
             "page": 379,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-379.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=379"
           }
         ],
         "drill": "algebra/slope_two_points"
@@ -48220,6 +48477,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -48430,7 +48689,7 @@ const practiceBooks = {
           "intercept"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-390.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=390",
           "sheets": [
             [
               [
@@ -48454,15 +48713,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 390,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-390.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=390"
           },
           {
             "page": 391,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-391.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=391"
           },
           {
             "page": 392,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-392.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=392"
           }
         ],
         "excludedPages": [
@@ -48489,6 +48748,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -49275,7 +49536,7 @@ const practiceBooks = {
           "functions"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-408.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=408",
           "sheets": [
             [
               [
@@ -49299,23 +49560,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 408,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-408.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=408"
           },
           {
             "page": 409,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-409.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=409"
           },
           {
             "page": 410,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-410.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=410"
           },
           {
             "page": 411,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-411.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=411"
           },
           {
             "page": 412,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-412.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=412"
           }
         ],
         "excludedPages": [
@@ -49342,6 +49603,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6",
+        "pageCount": 467,
         "sheets": [
           [
             [
@@ -50560,7 +50823,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-434.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754884/download#page=434",
           "sheets": [
             [
               [
@@ -50584,27 +50847,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 434,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-434.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=434"
           },
           {
             "page": 435,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-435.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=435"
           },
           {
             "page": 436,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-436.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=436"
           },
           {
             "page": 437,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-437.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=437"
           },
           {
             "page": 438,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-438.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=438"
           },
           {
             "page": 439,
-            "image": "source-pages/9ddc40789d51a0d1bc9e54c34866271cb8cb265402353f4591aadb6d078b84a6-439.png"
+            "url": "https://tealearn.instructure.com/files/21754884/download#page=439"
           }
         ],
         "drill": "algebra/growth_type"
@@ -50648,6 +50911,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -52442,7 +52707,7 @@ const practiceBooks = {
           "fit"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-58.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=58",
           "sheets": [
             [
               [
@@ -52466,31 +52731,31 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 58,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-58.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=58"
           },
           {
             "page": 59,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-59.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=59"
           },
           {
             "page": 60,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-60.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-61.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=61"
           },
           {
             "page": 62,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-62.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=62"
           },
           {
             "page": 63,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-63.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=63"
           },
           {
             "page": 64,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-64.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=64"
           }
         ],
         "excludedPages": [
@@ -52517,6 +52782,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -54023,7 +54290,7 @@ const practiceBooks = {
           "rates"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-80.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=80",
           "sheets": [
             [
               [
@@ -54047,27 +54314,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 80,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-80.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=80"
           },
           {
             "page": 81,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-81.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=81"
           },
           {
             "page": 82,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-82.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=82"
           },
           {
             "page": 83,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-83.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=83"
           },
           {
             "page": 84,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-84.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=84"
           },
           {
             "page": 85,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-85.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=85"
           }
         ]
       },
@@ -54088,6 +54355,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -54298,7 +54567,7 @@ const practiceBooks = {
           "experiment"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-96.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=96",
           "sheets": [
             [
               [
@@ -54322,35 +54591,35 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 96,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-96.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=96"
           },
           {
             "page": 97,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-97.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=97"
           },
           {
             "page": 98,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-98.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=98"
           },
           {
             "page": 99,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-99.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=99"
           },
           {
             "page": 100,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-100.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=100"
           },
           {
             "page": 101,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-101.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=101"
           },
           {
             "page": 102,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-102.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=102"
           },
           {
             "page": 103,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-103.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=103"
           }
         ]
       },
@@ -54371,6 +54640,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -54581,7 +54852,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-110.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=110",
           "sheets": [
             [
               [
@@ -54605,19 +54876,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 110,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-110.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=110"
           },
           {
             "page": 111,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-111.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=111"
           },
           {
             "page": 112,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-112.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=112"
           },
           {
             "page": 113,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-113.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=113"
           }
         ]
       }
@@ -54659,6 +54930,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -54869,7 +55142,7 @@ const practiceBooks = {
           "random"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-134.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=134",
           "sheets": [
             [
               [
@@ -54893,19 +55166,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 134,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-134.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=134"
           },
           {
             "page": 135,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-135.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=135"
           },
           {
             "page": 136,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-136.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=136"
           },
           {
             "page": 137,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-137.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=137"
           }
         ]
       },
@@ -54926,6 +55199,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -55136,7 +55411,7 @@ const practiceBooks = {
           "population"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-166.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=166",
           "sheets": [
             [
               [
@@ -55160,27 +55435,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 166,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-166.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=166"
           },
           {
             "page": 167,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-167.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=167"
           },
           {
             "page": 168,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-168.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=168"
           },
           {
             "page": 169,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-169.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=169"
           },
           {
             "page": 170,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-170.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=170"
           },
           {
             "page": 171,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-171.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=171"
           }
         ]
       },
@@ -55201,6 +55476,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -55411,7 +55688,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-192.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=192",
           "sheets": [
             [
               [
@@ -55435,15 +55712,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 192,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-192.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=192"
           },
           {
             "page": 193,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-193.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=193"
           },
           {
             "page": 194,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-194.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=194"
           }
         ],
         "excludedPages": [
@@ -55490,6 +55767,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -55700,7 +55979,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-246.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=246",
           "sheets": [
             [
               [
@@ -55724,11 +56003,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 246,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-246.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=246"
           },
           {
             "page": 247,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-247.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=247"
           }
         ],
         "drill": "numeracy/isolate"
@@ -55768,6 +56047,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -56734,7 +57015,7 @@ const practiceBooks = {
           "tanks"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-270.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=270",
           "sheets": [
             [
               [
@@ -56758,27 +57039,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 270,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-270.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=270"
           },
           {
             "page": 271,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-271.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=271"
           },
           {
             "page": 272,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-272.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=272"
           },
           {
             "page": 273,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-273.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=273"
           },
           {
             "page": 274,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-274.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=274"
           },
           {
             "page": 275,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-275.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=275"
           }
         ],
         "drill": "algebra/linear_solve"
@@ -56800,6 +57081,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -57766,7 +58049,7 @@ const practiceBooks = {
           "rental"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-296.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=296",
           "sheets": [
             [
               [
@@ -57790,19 +58073,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 296,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-296.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=296"
           },
           {
             "page": 297,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-297.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=297"
           },
           {
             "page": 298,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-298.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=298"
           },
           {
             "page": 299,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-299.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=299"
           }
         ],
         "drill": "algebra/logical_translation"
@@ -57824,6 +58107,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -58790,7 +59075,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-310.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=310",
           "sheets": [
             [
               [
@@ -58814,19 +59099,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 310,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-310.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=310"
           },
           {
             "page": 311,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-311.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=311"
           },
           {
             "page": 312,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-312.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=312"
           },
           {
             "page": 313,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-313.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=313"
           }
         ],
         "drill": "algebra/logical_translation"
@@ -58868,6 +59153,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -59078,7 +59365,7 @@ const practiceBooks = {
           "rational"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-332.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=332",
           "sheets": [
             [
               [
@@ -59102,11 +59389,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 332,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-332.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=332"
           },
           {
             "page": 333,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-333.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=333"
           }
         ]
       },
@@ -59127,6 +59414,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -59337,7 +59626,7 @@ const practiceBooks = {
           "sets"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-346.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=346",
           "sheets": [
             [
               [
@@ -59361,19 +59650,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 346,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-346.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=346"
           },
           {
             "page": 347,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-347.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=347"
           },
           {
             "page": 348,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-348.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=348"
           },
           {
             "page": 349,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-349.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=349"
           }
         ],
         "drill": "numeracy/decimal_fraction"
@@ -59395,6 +59684,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -59605,7 +59896,7 @@ const practiceBooks = {
           "notation"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-362.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=362",
           "sheets": [
             [
               [
@@ -59629,11 +59920,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 362,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-362.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=362"
           },
           {
             "page": 363,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-363.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=363"
           }
         ]
       },
@@ -59654,6 +59945,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -59864,7 +60157,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-382.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=382",
           "sheets": [
             [
               [
@@ -59888,15 +60181,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 382,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-382.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=382"
           },
           {
             "page": 383,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-383.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=383"
           },
           {
             "page": 384,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-384.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=384"
           }
         ],
         "excludedPages": [
@@ -59945,6 +60238,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -60155,7 +60450,7 @@ const practiceBooks = {
           "converse"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-414.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=414",
           "sheets": [
             [
               [
@@ -60179,19 +60474,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 414,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-414.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=414"
           },
           {
             "page": 415,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-415.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=415"
           },
           {
             "page": 416,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-416.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=416"
           },
           {
             "page": 417,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-417.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=417"
           }
         ]
       },
@@ -60212,6 +60507,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -60422,7 +60719,7 @@ const practiceBooks = {
           "distance"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-428.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=428",
           "sheets": [
             [
               [
@@ -60446,19 +60743,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 428,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-428.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=428"
           },
           {
             "page": 429,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-429.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=429"
           },
           {
             "page": 430,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-430.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=430"
           },
           {
             "page": 431,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-431.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=431"
           }
         ]
       },
@@ -60479,6 +60776,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -61049,7 +61348,7 @@ const practiceBooks = {
           "diagonals"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-442.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=442",
           "sheets": [
             [
               [
@@ -61073,11 +61372,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 442,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-442.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=442"
           },
           {
             "page": 443,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-443.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=443"
           }
         ]
       },
@@ -61098,6 +61397,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -61704,7 +62005,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-456.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=456",
           "sheets": [
             [
               [
@@ -61728,15 +62029,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 456,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-456.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=456"
           },
           {
             "page": 457,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-457.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=457"
           },
           {
             "page": 458,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-458.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=458"
           }
         ],
         "excludedPages": [
@@ -61784,6 +62085,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -61994,7 +62297,7 @@ const practiceBooks = {
           "loans"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-478.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=478",
           "sheets": [
             [
               [
@@ -62018,19 +62321,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 478,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-478.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=478"
           },
           {
             "page": 479,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-479.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=479"
           },
           {
             "page": 480,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-480.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=480"
           },
           {
             "page": 481,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-481.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=481"
           }
         ],
         "drill": "numeracy/percent"
@@ -62052,6 +62355,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -62262,7 +62567,7 @@ const practiceBooks = {
           "calculators"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-492.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=492",
           "sheets": [
             [
               [
@@ -62286,19 +62591,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 492,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-492.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=492"
           },
           {
             "page": 493,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-493.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=493"
           },
           {
             "page": 494,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-494.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=494"
           },
           {
             "page": 495,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-495.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=495"
           }
         ],
         "drill": "numeracy/percent"
@@ -62320,6 +62625,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -62530,7 +62837,7 @@ const practiceBooks = {
           "education"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-510.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=510",
           "sheets": [
             [
               [
@@ -62554,23 +62861,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 510,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-510.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=510"
           },
           {
             "page": 511,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-511.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=511"
           },
           {
             "page": 512,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-512.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=512"
           },
           {
             "page": 513,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-513.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=513"
           },
           {
             "page": 514,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-514.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=514"
           }
         ],
         "excludedPages": [
@@ -62598,6 +62905,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -62808,7 +63117,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-528.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=528",
           "sheets": [
             [
               [
@@ -62832,23 +63141,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 528,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-528.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=528"
           },
           {
             "page": 529,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-529.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=529"
           },
           {
             "page": 530,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-530.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=530"
           },
           {
             "page": 531,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-531.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=531"
           },
           {
             "page": 532,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-532.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=532"
           }
         ],
         "excludedPages": [
@@ -62897,6 +63206,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -63107,7 +63418,7 @@ const practiceBooks = {
           "cones"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-556.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=556",
           "sheets": [
             [
               [
@@ -63131,19 +63442,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 556,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-556.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=556"
           },
           {
             "page": 557,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-557.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=557"
           },
           {
             "page": 558,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-558.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=558"
           },
           {
             "page": 559,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-559.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=559"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -63165,6 +63476,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -63375,7 +63688,7 @@ const practiceBooks = {
           "spheres"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-574.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=574",
           "sheets": [
             [
               [
@@ -63399,19 +63712,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 574,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-574.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=574"
           },
           {
             "page": 575,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-575.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=575"
           },
           {
             "page": 576,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-576.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=576"
           },
           {
             "page": 577,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-577.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=577"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -63433,6 +63746,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -63643,7 +63958,7 @@ const practiceBooks = {
           "composite"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-586.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=586",
           "sheets": [
             [
               [
@@ -63667,15 +63982,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 586,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-586.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=586"
           },
           {
             "page": 587,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-587.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=587"
           },
           {
             "page": 588,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-588.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=588"
           }
         ],
         "excludedPages": [
@@ -63703,6 +64018,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2",
+        "pageCount": 635,
         "sheets": [
           [
             [
@@ -63913,7 +64230,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-604.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754882/download#page=604",
           "sheets": [
             [
               [
@@ -63937,19 +64254,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 604,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-604.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=604"
           },
           {
             "page": 605,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-605.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=605"
           },
           {
             "page": 606,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-606.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=606"
           },
           {
             "page": 607,
-            "image": "source-pages/9d7d6a91637cd9abbfb5956f02a7b8c72674a9716ce3b551795bcb3bf9e54cc2-607.png"
+            "url": "https://tealearn.instructure.com/files/21754882/download#page=607"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -63992,6 +64309,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -65018,7 +65337,7 @@ const practiceBooks = {
           "sorting"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-60.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=60",
           "sheets": [
             [
               [
@@ -65042,15 +65361,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 60,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-60.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-61.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=61"
           },
           {
             "page": 62,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-62.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=62"
           }
         ],
         "excludedPages": [
@@ -65082,6 +65401,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -66348,7 +66669,7 @@ const practiceBooks = {
           "families"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-78.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=78",
           "sheets": [
             [
               [
@@ -66372,11 +66693,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 78,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-78.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=78"
           },
           {
             "page": 79,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-79.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=79"
           }
         ],
         "practice": [
@@ -66402,6 +66723,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -66612,7 +66935,7 @@ const practiceBooks = {
           "features"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-101.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=101",
           "sheets": [
             [
               [
@@ -66636,11 +66959,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 100,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-100.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=100"
           },
           {
             "page": 101,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-101.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=101"
           }
         ],
         "drill": "algebra/growth_type",
@@ -66667,6 +66990,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -66877,7 +67202,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-112.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=112",
           "sheets": [
             [
               [
@@ -66901,15 +67226,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 112,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-112.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=112"
           },
           {
             "page": 113,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-113.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=113"
           },
           {
             "page": 114,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-114.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=114"
           }
         ],
         "excludedPages": [
@@ -67313,14 +67638,15 @@ const practiceBooks = {
             ]
           ]
         ],
+        "pageCount": 571,
         "assignment": [
           {
             "page": 136,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-136.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=136"
           },
           {
             "page": 137,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-137.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=137"
           }
         ],
         "drill": "algebra/growth_type",
@@ -67521,18 +67847,19 @@ const practiceBooks = {
             ]
           ]
         ],
+        "pageCount": 571,
         "assignment": [
           {
             "page": 158,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-158.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=158"
           },
           {
             "page": 159,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-159.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=159"
           },
           {
             "page": 160,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-160.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=160"
           }
         ],
         "excludedPages": [
@@ -67796,18 +68123,19 @@ const practiceBooks = {
             ]
           ]
         ],
+        "pageCount": 571,
         "assignment": [
           {
             "page": 178,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-178.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=178"
           },
           {
             "page": 179,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-179.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=179"
           },
           {
             "page": 180,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-180.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=180"
           }
         ],
         "excludedPages": [
@@ -67905,6 +68233,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -69291,7 +69621,7 @@ const practiceBooks = {
           "correlation"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-203.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=203",
           "sheets": [
             [
               [
@@ -69315,23 +69645,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 202,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-202.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=202"
           },
           {
             "page": 203,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-203.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=203"
           },
           {
             "page": 204,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-204.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=204"
           },
           {
             "page": 205,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-205.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=205"
           },
           {
             "page": 206,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-206.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=206"
           }
         ],
         "excludedPages": [
@@ -69363,6 +69693,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -69705,7 +70037,7 @@ const practiceBooks = {
           "arithmetic"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-220.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=220",
           "sheets": [
             [
               [
@@ -69729,15 +70061,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 220,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-220.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=220"
           },
           {
             "page": 221,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-221.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=221"
           },
           {
             "page": 222,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-222.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=222"
           }
         ],
         "practice": [
@@ -69763,6 +70095,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -70105,7 +70439,7 @@ const practiceBooks = {
           "pointslope"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-240.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=240",
           "sheets": [
             [
               [
@@ -70129,15 +70463,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 240,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-240.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=240"
           },
           {
             "page": 241,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-241.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=241"
           },
           {
             "page": 242,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-242.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=242"
           }
         ],
         "excludedPages": [
@@ -70181,6 +70515,8 @@ const practiceBooks = {
             "url": "remedy-reciprocal.html"
           }
         },
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -70523,7 +70859,7 @@ const practiceBooks = {
           "graphlines"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-258.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=258",
           "sheets": [
             [
               [
@@ -70547,11 +70883,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 258,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-258.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=258"
           },
           {
             "page": 259,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-259.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=259"
           }
         ],
         "drill": "algebra/slope_two_points",
@@ -70584,6 +70920,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -71046,7 +71384,7 @@ const practiceBooks = {
           "represent"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-278.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=278",
           "sheets": [
             [
               [
@@ -71070,15 +71408,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 278,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-278.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=278"
           },
           {
             "page": 279,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-279.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=279"
           },
           {
             "page": 280,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-280.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=280"
           }
         ],
         "excludedPages": [
@@ -71111,6 +71449,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -71729,7 +72069,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-298.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=298",
           "sheets": [
             [
               [
@@ -71753,11 +72093,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 298,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-298.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=298"
           },
           {
             "page": 299,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-299.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=299"
           }
         ],
         "drill": [
@@ -71811,6 +72151,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -72273,7 +72615,7 @@ const practiceBooks = {
           "translations"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-328.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=328",
           "sheets": [
             [
               [
@@ -72297,11 +72639,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 328,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-328.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=328"
           },
           {
             "page": 329,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-329.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=329"
           }
         ],
         "practice": [
@@ -72327,6 +72669,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -72537,7 +72881,7 @@ const practiceBooks = {
           "perpendicular"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-346.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=346",
           "sheets": [
             [
               [
@@ -72561,11 +72905,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 346,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-346.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=346"
           },
           {
             "page": 347,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-347.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=347"
           }
         ],
         "practice": [
@@ -72602,6 +72946,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -73064,7 +73410,7 @@ const practiceBooks = {
           "compare"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-358.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=358",
           "sheets": [
             [
               [
@@ -73088,15 +73434,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 358,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-358.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=358"
           },
           {
             "page": 359,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-359.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=359"
           },
           {
             "page": 360,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-360.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=360"
           }
         ],
         "excludedPages": [
@@ -73129,6 +73475,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -73879,7 +74227,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-370.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=370",
           "sheets": [
             [
               [
@@ -73903,19 +74251,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 370,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-370.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=370"
           },
           {
             "page": 371,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-371.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=371"
           },
           {
             "page": 372,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-372.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=372"
           },
           {
             "page": 373,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-373.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=373"
           }
         ],
         "drill": "algebra/slope_two_points",
@@ -73974,6 +74322,8 @@ const practiceBooks = {
             "url": "remedy-reciprocal.html"
           }
         },
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -74184,7 +74534,7 @@ const practiceBooks = {
           "literal"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-400.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=400",
           "sheets": [
             [
               [
@@ -74208,11 +74558,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 400,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-400.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=400"
           },
           {
             "page": 401,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-401.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=401"
           }
         ],
         "drill": [
@@ -74249,6 +74599,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -74459,7 +74811,7 @@ const practiceBooks = {
           "limits"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-414.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=414",
           "sheets": [
             [
               [
@@ -74483,11 +74835,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 414,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-414.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=414"
           },
           {
             "page": 415,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-415.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=415"
           }
         ],
         "drill": "algebra/equation_strategy_symbolic",
@@ -74514,6 +74866,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -74724,7 +75078,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-428.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=428",
           "sheets": [
             [
               [
@@ -74748,15 +75102,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 428,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-428.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=428"
           },
           {
             "page": 429,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-429.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=429"
           },
           {
             "page": 430,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-430.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=430"
           }
         ],
         "excludedPages": [
@@ -74809,6 +75163,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -75523,7 +75879,7 @@ const practiceBooks = {
           "substitution"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-453.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=453",
           "sheets": [
             [
               [
@@ -75547,15 +75903,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 452,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-452.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=452"
           },
           {
             "page": 453,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-453.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=453"
           },
           {
             "page": 454,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-454.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=454"
           }
         ],
         "excludedPages": [
@@ -75592,6 +75948,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -75802,7 +76160,7 @@ const practiceBooks = {
           "eliminate"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-472.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=472",
           "sheets": [
             [
               [
@@ -75826,23 +76184,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 472,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-472.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=472"
           },
           {
             "page": 473,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-473.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=473"
           },
           {
             "page": 474,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-474.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=474"
           },
           {
             "page": 475,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-475.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=475"
           },
           {
             "page": 476,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-476.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=476"
           }
         ],
         "excludedPages": [
@@ -75885,6 +76243,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -76095,7 +76455,7 @@ const practiceBooks = {
           "halfplanes"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-490.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=490",
           "sheets": [
             [
               [
@@ -76119,15 +76479,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 490,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-490.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=490"
           },
           {
             "page": 491,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-491.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=491"
           },
           {
             "page": 492,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-492.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=492"
           }
         ],
         "excludedPages": [
@@ -76166,6 +76526,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -76496,7 +76858,7 @@ const practiceBooks = {
           "constraints"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-510.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=510",
           "sheets": [
             [
               [
@@ -76520,15 +76882,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 508,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-508.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=508"
           },
           {
             "page": 509,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-509.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=509"
           },
           {
             "page": 510,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-510.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=510"
           }
         ],
         "excludedPages": [
@@ -76560,6 +76922,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -76770,7 +77134,7 @@ const practiceBooks = {
           "decisions"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-524.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=524",
           "sheets": [
             [
               [
@@ -76794,23 +77158,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 524,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-524.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=524"
           },
           {
             "page": 525,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-525.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=525"
           },
           {
             "page": 526,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-526.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=526"
           },
           {
             "page": 527,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-527.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=527"
           },
           {
             "page": 528,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-528.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=528"
           }
         ],
         "excludedPages": [
@@ -76843,6 +77207,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3",
+        "pageCount": 571,
         "sheets": [
           [
             [
@@ -77053,7 +77419,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-538.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754941/download#page=538",
           "sheets": [
             [
               [
@@ -77077,15 +77443,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 538,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-538.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=538"
           },
           {
             "page": 539,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-539.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=539"
           },
           {
             "page": 540,
-            "image": "source-pages/3cbd874bb69dce5b9b193e3996bf9547ca0f8f712446333574aa33de7d2cceb3-540.png"
+            "url": "https://tealearn.instructure.com/files/21754941/download#page=540"
           }
         ],
         "excludedPages": [
@@ -77151,6 +77517,8 @@ const practiceBooks = {
             "url": "remedy-reciprocal.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -77361,7 +77729,7 @@ const practiceBooks = {
           "properties"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-64.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=64",
           "sheets": [
             [
               [
@@ -77385,27 +77753,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 60,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-60.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-61.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=61"
           },
           {
             "page": 62,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-62.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=62"
           },
           {
             "page": 63,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-63.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=63"
           },
           {
             "page": 64,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-64.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=64"
           },
           {
             "page": 65,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-65.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=65"
           }
         ],
         "drill": "algebra/exponent_rules",
@@ -77438,6 +77806,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -77648,7 +78018,7 @@ const practiceBooks = {
           "geometric"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-78.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=78",
           "sheets": [
             [
               [
@@ -77672,11 +78042,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 78,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-78.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=78"
           },
           {
             "page": 79,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-79.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=79"
           }
         ],
         "drill": "algebra/exponent_rules",
@@ -77709,6 +78079,8 @@ const practiceBooks = {
             "url": "remedy-reciprocal.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -77919,7 +78291,7 @@ const practiceBooks = {
           "roots"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-94.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=94",
           "sheets": [
             [
               [
@@ -77943,11 +78315,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 94,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-94.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=94"
           },
           {
             "page": 95,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-95.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=95"
           }
         ],
         "drill": "algebra/growth_type",
@@ -77974,6 +78346,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -78184,7 +78558,7 @@ const practiceBooks = {
           "rational"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-106.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=106",
           "sheets": [
             [
               [
@@ -78208,11 +78582,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 106,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-106.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=106"
           },
           {
             "page": 107,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-107.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=107"
           }
         ],
         "drill": "numeracy/factorize",
@@ -78245,6 +78619,8 @@ const practiceBooks = {
             "url": "remedy-reciprocal.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -78455,7 +78831,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-126.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=126",
           "sheets": [
             [
               [
@@ -78479,11 +78855,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 126,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-126.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=126"
           },
           {
             "page": 127,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-127.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=127"
           }
         ],
         "drill": "algebra/exponent_rules",
@@ -78532,6 +78908,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -78742,7 +79120,7 @@ const practiceBooks = {
           "parameters"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-148.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=148",
           "sheets": [
             [
               [
@@ -78766,19 +79144,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 148,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-148.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=148"
           },
           {
             "page": 149,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-149.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=149"
           },
           {
             "page": 150,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-150.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=150"
           },
           {
             "page": 151,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-151.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=151"
           }
         ],
         "drill": "numeracy/percent",
@@ -78805,6 +79183,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -79015,7 +79395,7 @@ const practiceBooks = {
           "fit"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-162.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=162",
           "sheets": [
             [
               [
@@ -79039,15 +79419,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 162,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-162.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=162"
           },
           {
             "page": 163,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-163.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=163"
           },
           {
             "page": 164,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-164.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=164"
           }
         ],
         "excludedPages": [
@@ -79080,6 +79460,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -79290,7 +79672,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-174.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=174",
           "sheets": [
             [
               [
@@ -79314,11 +79696,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 174,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-174.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=174"
           },
           {
             "page": 175,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-175.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=175"
           }
         ],
         "drill": "algebra/growth_type",
@@ -79365,6 +79747,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -79575,7 +79959,7 @@ const practiceBooks = {
           "features"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-202.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=202",
           "sheets": [
             [
               [
@@ -79599,11 +79983,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 202,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-202.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=202"
           },
           {
             "page": 203,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-203.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=203"
           }
         ],
         "drill": "algebra/quadratic_table",
@@ -79636,6 +80020,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -79966,7 +80352,7 @@ const practiceBooks = {
           "vertical"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-228.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=228",
           "sheets": [
             [
               [
@@ -79990,19 +80376,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 228,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-228.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=228"
           },
           {
             "page": 229,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-229.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=229"
           },
           {
             "page": 230,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-230.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=230"
           },
           {
             "page": 231,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-231.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=231"
           }
         ],
         "drill": "algebra/quadratic_evaluate",
@@ -80029,6 +80415,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -80359,7 +80747,7 @@ const practiceBooks = {
           "vertex"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-248.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=248",
           "sheets": [
             [
               [
@@ -80383,15 +80771,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 248,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-248.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=248"
           },
           {
             "page": 249,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-249.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=249"
           },
           {
             "page": 250,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-250.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=250"
           }
         ],
         "excludedPages": [
@@ -80430,6 +80818,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -80760,7 +81150,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-274.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=274",
           "sheets": [
             [
               [
@@ -80784,11 +81174,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 274,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-274.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=274"
           },
           {
             "page": 275,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-275.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=275"
           }
         ],
         "drill": "algebra/function_transform_graph",
@@ -80842,6 +81232,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -81052,7 +81444,7 @@ const practiceBooks = {
           "products"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-309.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=309",
           "sheets": [
             [
               [
@@ -81076,19 +81468,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 306,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-306.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=306"
           },
           {
             "page": 307,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-307.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=307"
           },
           {
             "page": 308,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-308.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=308"
           },
           {
             "page": 309,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-309.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=309"
           }
         ],
         "drill": "algebra/combine_like_terms",
@@ -81121,6 +81513,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -81331,7 +81725,7 @@ const practiceBooks = {
           "divide"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-328.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=328",
           "sheets": [
             [
               [
@@ -81355,11 +81749,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 328,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-328.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=328"
           },
           {
             "page": 329,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-329.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=329"
           }
         ],
         "drill": "algebra/multiply_binomials",
@@ -81392,6 +81786,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -81602,7 +81998,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-343.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=343",
           "sheets": [
             [
               [
@@ -81626,15 +82022,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 342,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-342.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=342"
           },
           {
             "page": 343,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-343.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=343"
           },
           {
             "page": 344,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-344.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=344"
           }
         ],
         "excludedPages": [
@@ -81686,6 +82082,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -82100,7 +82498,7 @@ const practiceBooks = {
           "vertexform"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-370.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=370",
           "sheets": [
             [
               [
@@ -82124,11 +82522,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 370,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-370.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=370"
           },
           {
             "page": 371,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-371.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=371"
           }
         ],
         "drill": "algebra/solve_quadratic",
@@ -82161,6 +82559,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -82491,7 +82891,7 @@ const practiceBooks = {
           "factor"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-382.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=382",
           "sheets": [
             [
               [
@@ -82515,11 +82915,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 382,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-382.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=382"
           },
           {
             "page": 383,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-383.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=383"
           }
         ],
         "drill": [
@@ -82556,6 +82956,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -82766,7 +83168,7 @@ const practiceBooks = {
           "formula"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-404.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=404",
           "sheets": [
             [
               [
@@ -82790,19 +83192,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 404,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-404.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=404"
           },
           {
             "page": 405,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-405.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=405"
           },
           {
             "page": 406,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-406.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=406"
           },
           {
             "page": 407,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-407.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=407"
           }
         ],
         "drill": [
@@ -82839,6 +83241,8 @@ const practiceBooks = {
             "url": "remedy-signs.html"
           }
         },
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -83049,7 +83453,7 @@ const practiceBooks = {
           "model"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-427.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=427",
           "sheets": [
             [
               [
@@ -83073,15 +83477,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 426,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-426.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=426"
           },
           {
             "page": 427,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-427.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=427"
           },
           {
             "page": 428,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-428.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=428"
           }
         ],
         "excludedPages": [
@@ -83118,6 +83522,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a",
+        "pageCount": 469,
         "sheets": [
           [
             [
@@ -83760,7 +84166,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-438.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21754939/download#page=438",
           "sheets": [
             [
               [
@@ -83784,15 +84190,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 438,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-438.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=438"
           },
           {
             "page": 439,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-439.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=439"
           },
           {
             "page": 440,
-            "image": "source-pages/c12350eab17a650eac92172ec54c9a3635f3f6797b57bef882abba486da30a6a-440.png"
+            "url": "https://tealearn.instructure.com/files/21754939/download#page=440"
           }
         ],
         "excludedPages": [
@@ -83847,6 +84253,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -84057,7 +84465,7 @@ const practiceBooks = {
           "logic"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-60.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=60",
           "sheets": [
             [
               [
@@ -84081,19 +84489,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 60,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-60.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-61.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=61"
           },
           {
             "page": 62,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-62.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=62"
           },
           {
             "page": 63,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-63.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=63"
           }
         ]
       },
@@ -84114,6 +84522,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -84324,7 +84734,7 @@ const practiceBooks = {
           "conjectures"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-78.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=78",
           "sheets": [
             [
               [
@@ -84348,15 +84758,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 78,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-78.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=78"
           },
           {
             "page": 79,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-79.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=79"
           },
           {
             "page": 80,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-80.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=80"
           }
         ],
         "excludedPages": [
@@ -84383,6 +84793,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -84593,7 +85005,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-96.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=96",
           "sheets": [
             [
               [
@@ -84617,11 +85029,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 96,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-96.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=96"
           },
           {
             "page": 97,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-97.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=97"
           }
         ]
       }
@@ -84662,6 +85074,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -85124,7 +85538,7 @@ const practiceBooks = {
           "lines"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-126.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=126",
           "sheets": [
             [
               [
@@ -85148,19 +85562,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 126,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-126.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=126"
           },
           {
             "page": 127,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-127.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=127"
           },
           {
             "page": 128,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-128.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=128"
           },
           {
             "page": 129,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-129.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=129"
           }
         ]
       },
@@ -85181,6 +85595,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -85691,7 +86107,7 @@ const practiceBooks = {
           "quadrilaterals"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-146.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=146",
           "sheets": [
             [
               [
@@ -85715,23 +86131,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 146,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-146.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=146"
           },
           {
             "page": 147,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-147.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=147"
           },
           {
             "page": 148,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-148.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=148"
           },
           {
             "page": 149,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-149.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=149"
           },
           {
             "page": 150,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-150.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=150"
           }
         ],
         "excludedPages": [
@@ -85759,6 +86175,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -86365,7 +86783,7 @@ const practiceBooks = {
           "triangles"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-176.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=176",
           "sheets": [
             [
               [
@@ -86389,27 +86807,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 176,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-176.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=176"
           },
           {
             "page": 177,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-177.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=177"
           },
           {
             "page": 178,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-178.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=178"
           },
           {
             "page": 179,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-179.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=179"
           },
           {
             "page": 180,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-180.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=180"
           },
           {
             "page": 181,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-181.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=181"
           }
         ]
       },
@@ -86430,6 +86848,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -86988,7 +87408,7 @@ const practiceBooks = {
           "measurement"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-196.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=196",
           "sheets": [
             [
               [
@@ -87012,15 +87432,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 196,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-196.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=196"
           },
           {
             "page": 197,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-197.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=197"
           },
           {
             "page": 198,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-198.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=198"
           }
         ],
         "excludedPages": [
@@ -87047,6 +87467,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -87653,7 +88075,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-234.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=234",
           "sheets": [
             [
               [
@@ -87677,19 +88099,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 234,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-234.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=234"
           },
           {
             "page": 235,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-235.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=235"
           },
           {
             "page": 236,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-236.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=236"
           },
           {
             "page": 237,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-237.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=237"
           }
         ]
       }
@@ -87732,6 +88154,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -88782,7 +89206,7 @@ const practiceBooks = {
           "sequences"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-268.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=268",
           "sheets": [
             [
               [
@@ -88806,19 +89230,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 268,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-268.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=268"
           },
           {
             "page": 269,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-269.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=269"
           },
           {
             "page": 270,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-270.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=270"
           },
           {
             "page": 271,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-271.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=271"
           }
         ]
       },
@@ -88839,6 +89263,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -89049,7 +89475,7 @@ const practiceBooks = {
           "reflect"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-282.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=282",
           "sheets": [
             [
               [
@@ -89073,19 +89499,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 282,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-282.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=282"
           },
           {
             "page": 283,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-283.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=283"
           },
           {
             "page": 284,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-284.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=284"
           },
           {
             "page": 285,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-285.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=285"
           }
         ]
       },
@@ -89106,6 +89532,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -90156,7 +90584,7 @@ const practiceBooks = {
           "rotate"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-308.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=308",
           "sheets": [
             [
               [
@@ -90180,19 +90608,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 308,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-308.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=308"
           },
           {
             "page": 309,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-309.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=309"
           },
           {
             "page": 310,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-310.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=310"
           },
           {
             "page": 311,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-311.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=311"
           }
         ]
       },
@@ -90213,6 +90641,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -91263,7 +91693,7 @@ const practiceBooks = {
           "compose"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-332.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=332",
           "sheets": [
             [
               [
@@ -91287,15 +91717,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 332,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-332.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=332"
           },
           {
             "page": 333,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-333.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=333"
           },
           {
             "page": 334,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-334.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=334"
           }
         ],
         "excludedPages": [
@@ -91322,6 +91752,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -91532,7 +91964,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-346.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=346",
           "sheets": [
             [
               [
@@ -91556,15 +91988,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 346,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-346.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=346"
           },
           {
             "page": 347,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-347.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=347"
           },
           {
             "page": 348,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-348.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=348"
           }
         ]
       }
@@ -91607,6 +92039,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -91817,7 +92251,7 @@ const practiceBooks = {
           "theorems"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-374.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=374",
           "sheets": [
             [
               [
@@ -91841,15 +92275,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 374,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-374.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=374"
           },
           {
             "page": 375,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-375.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=375"
           },
           {
             "page": 376,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-376.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=376"
           }
         ],
         "excludedPages": [
@@ -91876,6 +92310,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -94354,7 +94790,7 @@ const practiceBooks = {
           "applications"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-401.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=401",
           "sheets": [
             [
               [
@@ -94378,15 +94814,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 400,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-400.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=400"
           },
           {
             "page": 401,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-401.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=401"
           },
           {
             "page": 402,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-402.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=402"
           }
         ],
         "excludedPages": [
@@ -94413,6 +94849,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -95379,7 +95817,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-414.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=414",
           "sheets": [
             [
               [
@@ -95403,23 +95841,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 414,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-414.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=414"
           },
           {
             "page": 415,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-415.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=415"
           },
           {
             "page": 416,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-416.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=416"
           },
           {
             "page": 417,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-417.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=417"
           },
           {
             "page": 418,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-418.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=418"
           }
         ],
         "excludedPages": [
@@ -95466,6 +95904,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -95676,7 +96116,7 @@ const practiceBooks = {
           "quadrilaterals"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-446.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=446",
           "sheets": [
             [
               [
@@ -95700,19 +96140,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 446,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-446.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=446"
           },
           {
             "page": 447,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-447.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=447"
           },
           {
             "page": 448,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-448.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=448"
           },
           {
             "page": 449,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-449.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=449"
           }
         ]
       },
@@ -95733,6 +96173,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -95943,7 +96385,7 @@ const practiceBooks = {
           "polygons"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-470.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=470",
           "sheets": [
             [
               [
@@ -95967,15 +96409,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 470,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-470.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=470"
           },
           {
             "page": 471,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-471.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=471"
           },
           {
             "page": 472,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-472.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=472"
           }
         ],
         "excludedPages": [
@@ -96002,6 +96444,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -96212,7 +96656,7 @@ const practiceBooks = {
           "triangles"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-484.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=484",
           "sheets": [
             [
               [
@@ -96236,19 +96680,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 484,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-484.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=484"
           },
           {
             "page": 485,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-485.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=485"
           },
           {
             "page": 486,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-486.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=486"
           },
           {
             "page": 487,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-487.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=487"
           }
         ]
       },
@@ -96269,6 +96713,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -96479,7 +96925,7 @@ const practiceBooks = {
           "concurrency"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-502.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=502",
           "sheets": [
             [
               [
@@ -96503,19 +96949,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 502,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-502.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=502"
           },
           {
             "page": 503,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-503.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=503"
           },
           {
             "page": 504,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-504.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=504"
           },
           {
             "page": 505,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-505.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=505"
           }
         ]
       },
@@ -96536,6 +96982,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -96746,7 +97194,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-522.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=522",
           "sheets": [
             [
               [
@@ -96770,15 +97218,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 522,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-522.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=522"
           },
           {
             "page": 523,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-523.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=523"
           },
           {
             "page": 524,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-524.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=524"
           }
         ],
         "excludedPages": [
@@ -96827,6 +97275,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -97037,7 +97487,7 @@ const practiceBooks = {
           "parallel"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-560.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=560",
           "sheets": [
             [
               [
@@ -97061,15 +97511,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 560,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-560.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=560"
           },
           {
             "page": 561,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-561.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=561"
           },
           {
             "page": 562,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-562.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=562"
           }
         ],
         "excludedPages": [
@@ -97096,6 +97546,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -97306,7 +97758,7 @@ const practiceBooks = {
           "polygons"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-588.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=588",
           "sheets": [
             [
               [
@@ -97330,15 +97782,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 588,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-588.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=588"
           },
           {
             "page": 589,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-589.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=589"
           },
           {
             "page": 590,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-590.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=590"
           }
         ],
         "excludedPages": [
@@ -97365,6 +97817,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -97575,7 +98029,7 @@ const practiceBooks = {
           "bisectors"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-606.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=606",
           "sheets": [
             [
               [
@@ -97599,15 +98053,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 606,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-606.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=606"
           },
           {
             "page": 607,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-607.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=607"
           },
           {
             "page": 608,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-608.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=608"
           }
         ],
         "excludedPages": [
@@ -97634,6 +98088,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -97844,7 +98300,7 @@ const practiceBooks = {
           "logic"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-630.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=630",
           "sheets": [
             [
               [
@@ -97868,23 +98324,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 630,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-630.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=630"
           },
           {
             "page": 631,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-631.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=631"
           },
           {
             "page": 632,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-632.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=632"
           },
           {
             "page": 633,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-633.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=633"
           },
           {
             "page": 634,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-634.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=634"
           }
         ],
         "excludedPages": [
@@ -97911,6 +98367,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -98121,7 +98579,7 @@ const practiceBooks = {
           "circles"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-655.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=655",
           "sheets": [
             [
               [
@@ -98145,23 +98603,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 654,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-654.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=654"
           },
           {
             "page": 655,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-655.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=655"
           },
           {
             "page": 656,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-656.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=656"
           },
           {
             "page": 657,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-657.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=657"
           },
           {
             "page": 658,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-658.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=658"
           }
         ],
         "excludedPages": [
@@ -98188,6 +98646,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -98398,7 +98858,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-690.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=690",
           "sheets": [
             [
               [
@@ -98422,19 +98882,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 690,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-690.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=690"
           },
           {
             "page": 691,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-691.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=691"
           },
           {
             "page": 692,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-692.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=692"
           },
           {
             "page": 693,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-693.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=693"
           }
         ]
       }
@@ -98478,6 +98938,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -99444,7 +99906,7 @@ const practiceBooks = {
           "chords"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-718.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=718",
           "sheets": [
             [
               [
@@ -99468,15 +99930,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 718,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-718.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=718"
           },
           {
             "page": 719,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-719.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=719"
           },
           {
             "page": 720,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-720.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=720"
           }
         ],
         "excludedPages": [
@@ -99503,6 +99965,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -99713,7 +100177,7 @@ const practiceBooks = {
           "quadrilaterals"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-738.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=738",
           "sheets": [
             [
               [
@@ -99737,23 +100201,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 738,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-738.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=738"
           },
           {
             "page": 739,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-739.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=739"
           },
           {
             "page": 740,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-740.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=740"
           },
           {
             "page": 741,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-741.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=741"
           },
           {
             "page": 742,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-742.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=742"
           }
         ],
         "excludedPages": [
@@ -99780,6 +100244,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4",
+        "pageCount": 838,
         "sheets": [
           [
             [
@@ -99990,7 +100456,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-772.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21970038/download#page=772",
           "sheets": [
             [
               [
@@ -100014,15 +100480,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 772,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-772.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=772"
           },
           {
             "page": 773,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-773.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=773"
           },
           {
             "page": 774,
-            "image": "source-pages/a24067e7c849177deca8739d2043a10c2c39605e1d855fac81c6eed07954d9c4-774.png"
+            "url": "https://tealearn.instructure.com/files/21970038/download#page=774"
           }
         ],
         "excludedPages": [
@@ -100069,6 +100535,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -100747,7 +101215,7 @@ const practiceBooks = {
           "criteria"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-62.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=62",
           "sheets": [
             [
               [
@@ -100771,23 +101239,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 62,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-62.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=62"
           },
           {
             "page": 63,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-63.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=63"
           },
           {
             "page": 64,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-64.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=64"
           },
           {
             "page": 65,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-65.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=65"
           },
           {
             "page": 66,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-66.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=66"
           }
         ],
         "excludedPages": [
@@ -100814,6 +101282,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -101024,7 +101494,7 @@ const practiceBooks = {
           "proportions"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-80.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=80",
           "sheets": [
             [
               [
@@ -101048,23 +101518,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 80,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-80.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=80"
           },
           {
             "page": 81,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-81.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=81"
           },
           {
             "page": 82,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-82.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=82"
           },
           {
             "page": 83,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-83.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=83"
           },
           {
             "page": 84,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-84.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=84"
           }
         ]
       },
@@ -101085,6 +101555,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -101295,7 +101767,7 @@ const practiceBooks = {
           "means"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-114.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=114",
           "sheets": [
             [
               [
@@ -101319,27 +101791,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 114,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-114.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=114"
           },
           {
             "page": 115,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-115.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=115"
           },
           {
             "page": 116,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-116.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=116"
           },
           {
             "page": 117,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-117.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=117"
           },
           {
             "page": 118,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-118.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=118"
           },
           {
             "page": 119,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-119.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=119"
           }
         ],
         "drill": "numeracy/simplify_fraction"
@@ -101361,6 +101833,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -101571,7 +102045,7 @@ const practiceBooks = {
           "indirect"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-130.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=130",
           "sheets": [
             [
               [
@@ -101595,19 +102069,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 130,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-130.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=130"
           },
           {
             "page": 131,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-131.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=131"
           },
           {
             "page": 132,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-132.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=132"
           },
           {
             "page": 133,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-133.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=133"
           }
         ]
       },
@@ -101628,6 +102102,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -101838,7 +102314,7 @@ const practiceBooks = {
           "partition"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-148.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=148",
           "sheets": [
             [
               [
@@ -101862,11 +102338,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 148,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-148.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=148"
           },
           {
             "page": 149,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-149.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=149"
           }
         ]
       },
@@ -101887,6 +102363,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -102097,7 +102575,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-166.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=166",
           "sheets": [
             [
               [
@@ -102121,27 +102599,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 166,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-166.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=166"
           },
           {
             "page": 167,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-167.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=167"
           },
           {
             "page": 168,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-168.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=168"
           },
           {
             "page": 169,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-169.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=169"
           },
           {
             "page": 170,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-170.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=170"
           },
           {
             "page": 171,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-171.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=171"
           }
         ]
       }
@@ -102185,6 +102663,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -102395,7 +102875,7 @@ const practiceBooks = {
           "tangent"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-196.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=196",
           "sheets": [
             [
               [
@@ -102419,15 +102899,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 196,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-196.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=196"
           },
           {
             "page": 197,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-197.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=197"
           },
           {
             "page": 198,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-198.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=198"
           }
         ],
         "excludedPages": [
@@ -102454,6 +102934,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -102664,7 +103146,7 @@ const practiceBooks = {
           "sine"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-214.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=214",
           "sheets": [
             [
               [
@@ -102688,23 +103170,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 214,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-214.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=214"
           },
           {
             "page": 215,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-215.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=215"
           },
           {
             "page": 216,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-216.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=216"
           },
           {
             "page": 217,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-217.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=217"
           },
           {
             "page": 218,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-218.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=218"
           }
         ],
         "excludedPages": [
@@ -102731,6 +103213,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -102941,7 +103425,7 @@ const practiceBooks = {
           "complements"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-242.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=242",
           "sheets": [
             [
               [
@@ -102965,23 +103449,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 242,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-242.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=242"
           },
           {
             "page": 243,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-243.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=243"
           },
           {
             "page": 244,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-244.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=244"
           },
           {
             "page": 245,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-245.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=245"
           },
           {
             "page": 246,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-246.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=246"
           }
         ],
         "excludedPages": [
@@ -103008,6 +103492,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -103218,7 +103704,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-264.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=264",
           "sheets": [
             [
               [
@@ -103242,23 +103728,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 264,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-264.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=264"
           },
           {
             "page": 265,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-265.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=265"
           },
           {
             "page": 266,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-266.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=266"
           },
           {
             "page": 267,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-267.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=267"
           },
           {
             "page": 268,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-268.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=268"
           }
         ],
         "excludedPages": [
@@ -103306,6 +103792,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -103516,7 +104004,7 @@ const practiceBooks = {
           "similarity"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-294.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=294",
           "sheets": [
             [
               [
@@ -103540,15 +104028,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 294,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-294.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=294"
           },
           {
             "page": 295,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-295.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=295"
           },
           {
             "page": 296,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-296.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=296"
           }
         ],
         "excludedPages": [
@@ -103575,6 +104063,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -103785,7 +104275,7 @@ const practiceBooks = {
           "sectors"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-314.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=314",
           "sheets": [
             [
               [
@@ -103809,19 +104299,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 314,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-314.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=314"
           },
           {
             "page": 315,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-315.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=315"
           },
           {
             "page": 316,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-316.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=316"
           },
           {
             "page": 317,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-317.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=317"
           }
         ]
       },
@@ -103842,6 +104332,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -104052,7 +104544,7 @@ const practiceBooks = {
           "equations"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-338.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=338",
           "sheets": [
             [
               [
@@ -104076,15 +104568,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 338,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-338.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=338"
           },
           {
             "page": 339,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-339.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=339"
           },
           {
             "page": 340,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-340.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=340"
           }
         ],
         "excludedPages": [
@@ -104111,6 +104603,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -104969,7 +105463,7 @@ const practiceBooks = {
           "points"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-355.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=355",
           "sheets": [
             [
               [
@@ -104993,23 +105487,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 354,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-354.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=354"
           },
           {
             "page": 355,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-355.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=355"
           },
           {
             "page": 356,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-356.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=356"
           },
           {
             "page": 357,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-357.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=357"
           },
           {
             "page": 358,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-358.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=358"
           }
         ],
         "excludedPages": [
@@ -105036,6 +105530,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -106218,7 +106714,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-370.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=370",
           "sheets": [
             [
               [
@@ -106242,19 +106738,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 370,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-370.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=370"
           },
           {
             "page": 371,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-371.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=371"
           },
           {
             "page": 372,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-372.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=372"
           },
           {
             "page": 373,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-373.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=373"
           }
         ]
       }
@@ -106297,6 +106793,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -106507,7 +107005,7 @@ const practiceBooks = {
           "sections"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-400.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=400",
           "sheets": [
             [
               [
@@ -106531,11 +107029,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 400,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-400.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=400"
           },
           {
             "page": 401,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-401.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=401"
           }
         ]
       },
@@ -106556,6 +107054,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -106766,7 +107266,7 @@ const practiceBooks = {
           "volume"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-416.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=416",
           "sheets": [
             [
               [
@@ -106790,15 +107290,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 416,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-416.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=416"
           },
           {
             "page": 417,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-417.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=417"
           },
           {
             "page": 418,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-418.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=418"
           }
         ],
         "excludedPages": [
@@ -106825,6 +107325,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -107035,7 +107537,7 @@ const practiceBooks = {
           "surface"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-438.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=438",
           "sheets": [
             [
               [
@@ -107059,19 +107561,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 438,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-438.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=438"
           },
           {
             "page": 439,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-439.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=439"
           },
           {
             "page": 440,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-440.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=440"
           },
           {
             "page": 441,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-441.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=441"
           }
         ],
         "drill": "numeracy/select_formula"
@@ -107093,6 +107595,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -107303,7 +107807,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-462.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=462",
           "sheets": [
             [
               [
@@ -107327,23 +107831,23 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 462,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-462.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=462"
           },
           {
             "page": 463,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-463.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=463"
           },
           {
             "page": 464,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-464.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=464"
           },
           {
             "page": 465,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-465.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=465"
           },
           {
             "page": 466,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-466.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=466"
           }
         ],
         "excludedPages": [
@@ -107392,6 +107896,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -107602,7 +108108,7 @@ const practiceBooks = {
           "andevents"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-506.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=506",
           "sheets": [
             [
               [
@@ -107626,27 +108132,27 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 506,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-506.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=506"
           },
           {
             "page": 507,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-507.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=507"
           },
           {
             "page": 508,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-508.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=508"
           },
           {
             "page": 509,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-509.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=509"
           },
           {
             "page": 510,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-510.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=510"
           },
           {
             "page": 511,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-511.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=511"
           }
         ]
       },
@@ -107667,6 +108173,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -107877,7 +108385,7 @@ const practiceBooks = {
           "orevents"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-528.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=528",
           "sheets": [
             [
               [
@@ -107901,19 +108409,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 528,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-528.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=528"
           },
           {
             "page": 529,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-529.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=529"
           },
           {
             "page": 530,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-530.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=530"
           },
           {
             "page": 531,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-531.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=531"
           }
         ]
       },
@@ -107934,6 +108442,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -108144,7 +108654,7 @@ const practiceBooks = {
           "compound"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-550.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=550",
           "sheets": [
             [
               [
@@ -108168,15 +108678,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 550,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-550.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=550"
           },
           {
             "page": 551,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-551.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=551"
           },
           {
             "page": 552,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-552.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=552"
           }
         ],
         "excludedPages": [
@@ -108203,6 +108713,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -108413,7 +108925,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-564.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=564",
           "sheets": [
             [
               [
@@ -108437,15 +108949,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 564,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-564.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=564"
           },
           {
             "page": 565,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-565.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=565"
           },
           {
             "page": 566,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-566.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=566"
           }
         ],
         "excludedPages": [
@@ -108493,6 +109005,8 @@ const practiceBooks = {
         "requires": [],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -108703,7 +109217,7 @@ const practiceBooks = {
           "conditional"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-594.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=594",
           "sheets": [
             [
               [
@@ -108727,19 +109241,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 594,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-594.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=594"
           },
           {
             "page": 595,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-595.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=595"
           },
           {
             "page": 596,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-596.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=596"
           },
           {
             "page": 597,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-597.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=597"
           }
         ]
       },
@@ -108760,6 +109274,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -108970,7 +109486,7 @@ const practiceBooks = {
           "counting"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-614.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=614",
           "sheets": [
             [
               [
@@ -108994,15 +109510,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 614,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-614.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=614"
           },
           {
             "page": 615,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-615.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=615"
           },
           {
             "page": 616,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-616.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=616"
           }
         ],
         "excludedPages": [
@@ -109029,6 +109545,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -109239,7 +109757,7 @@ const practiceBooks = {
           "trials"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-642.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=642",
           "sheets": [
             [
               [
@@ -109263,19 +109781,19 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 642,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-642.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=642"
           },
           {
             "page": 643,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-643.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=643"
           },
           {
             "page": 644,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-644.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=644"
           },
           {
             "page": 645,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-645.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=645"
           }
         ]
       },
@@ -109296,6 +109814,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -109506,7 +110026,7 @@ const practiceBooks = {
           "expected"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-664.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=664",
           "sheets": [
             [
               [
@@ -109530,11 +110050,11 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 664,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-664.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=664"
           },
           {
             "page": 665,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-665.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=665"
           }
         ]
       },
@@ -109555,6 +110075,8 @@ const practiceBooks = {
         ],
         "surface": "blank",
         "remediation": {},
+        "sha256": "5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348",
+        "pageCount": 750,
         "sheets": [
           [
             [
@@ -109765,7 +110287,7 @@ const practiceBooks = {
           "finish"
         ],
         "legacy": {
-          "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-680.png",
+          "sourcePDF": "https://tealearn.instructure.com/files/21979368/download#page=680",
           "sheets": [
             [
               [
@@ -109789,15 +110311,15 @@ const practiceBooks = {
         "assignment": [
           {
             "page": 680,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-680.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=680"
           },
           {
             "page": 681,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-681.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=681"
           },
           {
             "page": 682,
-            "image": "source-pages/5421ecbafe202837ca4a8abe9789b894e103b2f17f8dd491106698b1af5fb348-682.png"
+            "url": "https://tealearn.instructure.com/files/21979368/download#page=682"
           }
         ],
         "excludedPages": [
@@ -110394,22 +110916,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 59,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-59.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=59"
           },
           {
             "page": 60,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-60.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-61.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=61"
           },
           {
             "page": 62,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-62.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=62"
           }
         ]
       },
@@ -110642,14 +111166,16 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 83,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-83.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=83"
           },
           {
             "page": 84,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-84.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=84"
           }
         ]
       },
@@ -110882,22 +111408,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 101,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-101.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=101"
           },
           {
             "page": 102,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-102.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=102"
           },
           {
             "page": 103,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-103.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=103"
           },
           {
             "page": 104,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-104.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=104"
           }
         ]
       }
@@ -111150,18 +111678,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 137,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-137.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=137"
           },
           {
             "page": 138,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-138.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=138"
           },
           {
             "page": 139,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-139.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=139"
           }
         ],
         "excludedPages": [
@@ -111400,26 +111930,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 157,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-157.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=157"
           },
           {
             "page": 158,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-158.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=158"
           },
           {
             "page": 159,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-159.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=159"
           },
           {
             "page": 160,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-160.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=160"
           },
           {
             "page": 161,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-161.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=161"
           }
         ],
         "excludedPages": [
@@ -111658,22 +112190,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 181,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-181.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=181"
           },
           {
             "page": 182,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-182.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=182"
           },
           {
             "page": 183,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-183.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=183"
           },
           {
             "page": 184,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-184.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=184"
           }
         ]
       },
@@ -111906,22 +112440,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 203,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-203.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=203"
           },
           {
             "page": 204,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-204.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=204"
           },
           {
             "page": 205,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-205.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=205"
           },
           {
             "page": 206,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-206.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=206"
           }
         ]
       }
@@ -112175,22 +112711,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 245,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-245.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=245"
           },
           {
             "page": 246,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-246.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=246"
           },
           {
             "page": 247,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-247.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=247"
           },
           {
             "page": 248,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-248.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=248"
           }
         ],
         "drill": "algebra/quadratic_recognition"
@@ -112424,18 +112962,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 263,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-263.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=263"
           },
           {
             "page": 264,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-264.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=264"
           },
           {
             "page": 265,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-265.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=265"
           }
         ],
         "excludedPages": [
@@ -112679,18 +113219,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 279,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-279.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=279"
           },
           {
             "page": 280,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-280.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=280"
           },
           {
             "page": 281,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-281.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=281"
           }
         ],
         "excludedPages": [
@@ -112930,26 +113472,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 309,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-309.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=309"
           },
           {
             "page": 310,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-310.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=310"
           },
           {
             "page": 311,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-311.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=311"
           },
           {
             "page": 312,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-312.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=312"
           },
           {
             "page": 313,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-313.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=313"
           }
         ],
         "excludedPages": [
@@ -113209,18 +113753,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 339,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-339.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=339"
           },
           {
             "page": 340,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-340.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=340"
           },
           {
             "page": 341,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-341.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=341"
           }
         ],
         "excludedPages": [
@@ -113723,34 +114269,36 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 355,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-355.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=355"
           },
           {
             "page": 356,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-356.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=356"
           },
           {
             "page": 357,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-357.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=357"
           },
           {
             "page": 358,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-358.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=358"
           },
           {
             "page": 359,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-359.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=359"
           },
           {
             "page": 360,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-360.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=360"
           },
           {
             "page": 361,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-361.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=361"
           }
         ],
         "excludedPages": [
@@ -113989,46 +114537,48 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 383,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-383.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=383"
           },
           {
             "page": 384,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-384.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=384"
           },
           {
             "page": 385,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-385.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=385"
           },
           {
             "page": 386,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-386.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=386"
           },
           {
             "page": 387,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-387.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=387"
           },
           {
             "page": 388,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-388.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=388"
           },
           {
             "page": 389,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-389.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=389"
           },
           {
             "page": 390,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-390.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=390"
           },
           {
             "page": 391,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-391.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=391"
           },
           {
             "page": 392,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-392.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=392"
           }
         ]
       },
@@ -114261,22 +114811,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 419,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-419.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=419"
           },
           {
             "page": 420,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-420.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=420"
           },
           {
             "page": 421,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-421.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=421"
           },
           {
             "page": 422,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-422.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=422"
           }
         ]
       }
@@ -114530,22 +115082,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 447,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-447.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=447"
           },
           {
             "page": 448,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-448.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=448"
           },
           {
             "page": 449,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-449.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=449"
           },
           {
             "page": 450,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-450.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=450"
           }
         ]
       },
@@ -114778,18 +115332,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 467,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-467.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=467"
           },
           {
             "page": 468,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-468.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=468"
           },
           {
             "page": 469,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-469.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=469"
           }
         ],
         "excludedPages": [
@@ -115028,22 +115584,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 487,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-487.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=487"
           },
           {
             "page": 488,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-488.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=488"
           },
           {
             "page": 489,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-489.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=489"
           },
           {
             "page": 490,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-490.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=490"
           }
         ]
       },
@@ -115276,22 +115834,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 507,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-507.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=507"
           },
           {
             "page": 508,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-508.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=508"
           },
           {
             "page": 509,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-509.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=509"
           },
           {
             "page": 510,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-510.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=510"
           }
         ]
       }
@@ -115545,22 +116105,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 531,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-531.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=531"
           },
           {
             "page": 532,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-532.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=532"
           },
           {
             "page": 533,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-533.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=533"
           },
           {
             "page": 534,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-534.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=534"
           }
         ]
       },
@@ -115793,38 +116355,40 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 563,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-563.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=563"
           },
           {
             "page": 564,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-564.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=564"
           },
           {
             "page": 565,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-565.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=565"
           },
           {
             "page": 566,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-566.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=566"
           },
           {
             "page": 567,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-567.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=567"
           },
           {
             "page": 568,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-568.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=568"
           },
           {
             "page": 569,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-569.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=569"
           },
           {
             "page": 570,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-570.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=570"
           }
         ]
       },
@@ -116273,18 +116837,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 589,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-589.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=589"
           },
           {
             "page": 590,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-590.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=590"
           },
           {
             "page": 591,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-591.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=591"
           }
         ],
         "excludedPages": [
@@ -116543,22 +117109,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 613,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-613.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=613"
           },
           {
             "page": 614,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-614.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=614"
           },
           {
             "page": 615,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-615.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=615"
           },
           {
             "page": 616,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-616.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=616"
           }
         ],
         "drill": "algebra/combine_like_terms"
@@ -116792,18 +117360,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 637,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-637.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=637"
           },
           {
             "page": 638,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-638.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=638"
           },
           {
             "page": 639,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-639.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=639"
           }
         ],
         "excludedPages": [
@@ -117043,18 +117613,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 665,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-665.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=665"
           },
           {
             "page": 666,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-666.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=666"
           },
           {
             "page": 667,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-667.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=667"
           }
         ],
         "excludedPages": [
@@ -117293,22 +117865,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba",
+        "pageCount": 714,
         "assignment": [
           {
             "page": 681,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-681.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=681"
           },
           {
             "page": 682,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-682.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=682"
           },
           {
             "page": 683,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-683.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=683"
           },
           {
             "page": 684,
-            "image": "source-pages/192e8429a8cfb4bbf6c671ba7af420f4dc13d25d80150f5415a6e8ae91f977ba-684.png"
+            "url": "https://tealearn.instructure.com/files/23176983/download#page=684"
           }
         ],
         "drill": "algebra/factor_cubic"
@@ -117563,22 +118137,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 58,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-58.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=58"
           },
           {
             "page": 59,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-59.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=59"
           },
           {
             "page": 60,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-60.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=60"
           },
           {
             "page": 61,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-61.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=61"
           }
         ]
       },
@@ -117811,22 +118387,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 84,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-84.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=84"
           },
           {
             "page": 85,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-85.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=85"
           },
           {
             "page": 86,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-86.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=86"
           },
           {
             "page": 87,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-87.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=87"
           }
         ]
       },
@@ -118455,22 +119033,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 104,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-104.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=104"
           },
           {
             "page": 105,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-105.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=105"
           },
           {
             "page": 106,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-106.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=106"
           },
           {
             "page": 107,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-107.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=107"
           }
         ]
       },
@@ -118703,22 +119283,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 128,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-128.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=128"
           },
           {
             "page": 129,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-129.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=129"
           },
           {
             "page": 130,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-130.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=130"
           },
           {
             "page": 131,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-131.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=131"
           }
         ],
         "drill": "algebra/factor_method"
@@ -118952,18 +119534,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 152,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-152.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=152"
           },
           {
             "page": 153,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-153.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=153"
           },
           {
             "page": 154,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-154.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=154"
           }
         ],
         "excludedPages": [
@@ -119202,22 +119786,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 172,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-172.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=172"
           },
           {
             "page": 173,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-173.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=173"
           },
           {
             "page": 174,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-174.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=174"
           },
           {
             "page": 175,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-175.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=175"
           }
         ]
       }
@@ -119473,22 +120059,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 202,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-202.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=202"
           },
           {
             "page": 203,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-203.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=203"
           },
           {
             "page": 204,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-204.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=204"
           },
           {
             "page": 205,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-205.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=205"
           }
         ]
       },
@@ -119721,30 +120309,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 232,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-232.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=232"
           },
           {
             "page": 233,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-233.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=233"
           },
           {
             "page": 234,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-234.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=234"
           },
           {
             "page": 235,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-235.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=235"
           },
           {
             "page": 236,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-236.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=236"
           },
           {
             "page": 237,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-237.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=237"
           }
         ],
         "drill": "algebra/exponent_rules"
@@ -120590,26 +121180,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 254,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-254.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=254"
           },
           {
             "page": 255,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-255.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=255"
           },
           {
             "page": 256,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-256.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=256"
           },
           {
             "page": 257,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-257.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=257"
           },
           {
             "page": 258,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-258.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=258"
           }
         ],
         "excludedPages": [
@@ -120848,22 +121440,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 274,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-274.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=274"
           },
           {
             "page": 275,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-275.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=275"
           },
           {
             "page": 276,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-276.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=276"
           },
           {
             "page": 277,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-277.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=277"
           }
         ]
       }
@@ -121117,18 +121711,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 310,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-310.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=310"
           },
           {
             "page": 311,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-311.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=311"
           },
           {
             "page": 312,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-312.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=312"
           }
         ],
         "excludedPages": [
@@ -121367,22 +121963,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 328,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-328.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=328"
           },
           {
             "page": 329,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-329.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=329"
           },
           {
             "page": 330,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-330.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=330"
           },
           {
             "page": 331,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-331.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=331"
           }
         ]
       },
@@ -121615,22 +122213,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 342,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-342.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=342"
           },
           {
             "page": 343,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-343.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=343"
           },
           {
             "page": 344,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-344.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=344"
           },
           {
             "page": 345,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-345.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=345"
           }
         ]
       }
@@ -121883,22 +122483,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 372,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-372.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=372"
           },
           {
             "page": 373,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-373.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=373"
           },
           {
             "page": 374,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-374.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=374"
           },
           {
             "page": 375,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-375.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=375"
           }
         ],
         "drill": "algebra/growth_type"
@@ -122744,34 +123346,36 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 394,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-394.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=394"
           },
           {
             "page": 395,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-395.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=395"
           },
           {
             "page": 396,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-396.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=396"
           },
           {
             "page": 397,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-397.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=397"
           },
           {
             "page": 398,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-398.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=398"
           },
           {
             "page": 399,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-399.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=399"
           },
           {
             "page": 400,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-400.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=400"
           }
         ],
         "excludedPages": [
@@ -123011,30 +123615,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 422,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-422.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=422"
           },
           {
             "page": 423,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-423.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=423"
           },
           {
             "page": 424,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-424.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=424"
           },
           {
             "page": 425,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-425.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=425"
           },
           {
             "page": 426,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-426.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=426"
           },
           {
             "page": 427,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-427.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=427"
           }
         ]
       },
@@ -123267,26 +123873,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 438,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-438.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=438"
           },
           {
             "page": 439,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-439.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=439"
           },
           {
             "page": 440,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-440.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=440"
           },
           {
             "page": 441,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-441.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=441"
           },
           {
             "page": 442,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-442.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=442"
           }
         ],
         "excludedPages": [
@@ -123526,34 +124134,36 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 456,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-456.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=456"
           },
           {
             "page": 457,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-457.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=457"
           },
           {
             "page": 458,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-458.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=458"
           },
           {
             "page": 459,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-459.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=459"
           },
           {
             "page": 460,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-460.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=460"
           },
           {
             "page": 461,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-461.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=461"
           },
           {
             "page": 462,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-462.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=462"
           }
         ],
         "excludedPages": [
@@ -123792,30 +124402,32 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 492,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-492.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=492"
           },
           {
             "page": 493,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-493.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=493"
           },
           {
             "page": 494,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-494.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=494"
           },
           {
             "page": 495,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-495.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=495"
           },
           {
             "page": 496,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-496.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=496"
           },
           {
             "page": 497,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-497.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=497"
           }
         ]
       }
@@ -124071,22 +124683,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 526,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-526.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=526"
           },
           {
             "page": 527,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-527.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=527"
           },
           {
             "page": 528,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-528.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=528"
           },
           {
             "page": 529,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-529.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=529"
           }
         ]
       },
@@ -124319,18 +124933,20 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 542,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-542.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=542"
           },
           {
             "page": 543,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-543.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=543"
           },
           {
             "page": 544,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-544.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=544"
           }
         ],
         "excludedPages": [
@@ -124570,22 +125186,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 556,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-556.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=556"
           },
           {
             "page": 557,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-557.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=557"
           },
           {
             "page": 558,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-558.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=558"
           },
           {
             "page": 559,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-559.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=559"
           }
         ]
       },
@@ -124818,26 +125436,28 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 574,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-574.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=574"
           },
           {
             "page": 575,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-575.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=575"
           },
           {
             "page": 576,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-576.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=576"
           },
           {
             "page": 577,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-577.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=577"
           },
           {
             "page": 578,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-578.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=578"
           }
         ],
         "excludedPages": [
@@ -126228,22 +126848,24 @@ const practiceBooks = {
         ],
         "direction": "Show your reasoning. Give exact answers unless asked to estimate.",
         "rubric": "Check the reasoning and result. {answer}",
+        "sha256": "9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598",
+        "pageCount": 631,
         "assignment": [
           {
             "page": 598,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-598.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=598"
           },
           {
             "page": 599,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-599.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=599"
           },
           {
             "page": 600,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-600.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=600"
           },
           {
             "page": 601,
-            "image": "source-pages/9c3588cf1375eccedb317ea50e95c070f183ec1f65a6e1a259c8af2c04bd6598-601.png"
+            "url": "https://tealearn.instructure.com/files/21968586/download#page=601"
           }
         ]
       }

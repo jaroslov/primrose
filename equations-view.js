@@ -34,7 +34,7 @@ function newSheet(frontier, previous) {
 }
 function sheet({room,seed,native}) {
   if (rooms[room].legacy && !native) return rooms[room].legacy.sheets[seed];
-  if (rooms[room].image) return rooms[room].sheets[seed];
+  if (rooms[room].sourcePDF) return rooms[room].sheets[seed];
   return rooms[room].sheets[seed].map(([problem,answer,...visuals])=>[
     problem, rooms[room].rubric.replace('{answer}',()=>answer), ...visuals
   ]);
@@ -95,7 +95,7 @@ function decorate(section,{room,seed,native,level}) {
       extra.rel='noopener';
     }
   }
-  if (node.image || (node.legacy && !native)) {
+  if (node.sourcePDF || (node.legacy && !native)) {
     if (section.closest('main')) {
       graderReview(node.lesson+' · PDF p. '+node.page+' · room '+courseId+'/'+room+'.', 'Grade the three groups listed below.');
       const request = document.createElement('p');
