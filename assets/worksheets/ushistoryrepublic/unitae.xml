@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitae">
+  <w:title>Governing the New Nation · 5</w:title>
+  <w:example>“The judicial power of the United States is extended to all cases arising under the constitution.” —John Marshall, Marbury v. Madison (1803)</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=22" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A10 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=51" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=66" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=22" />
+    <s:reference id="4" label="Q2 · Ch. 1 A2 · p. 45" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=45" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A5 · p. 46" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=46" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitae" after="unitad" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. judicial review — One mark for the answer and one for accurate reasoning.">To what precedent is Justice John Marshall referring to here?
+A.  court appointments
+B.  judicial review
+C.  the Electoral College
+D.  the supremacy clause</w:item>
+      <w:item id="2" answer="A. three — One mark for the answer and one for accurate reasoning.">How many executive departments did the first Congress create?
+A.  three
+B.  five
+C.  ten
+D.  fifteen</w:item>
+      <w:item id="3" answer="A. Two political parties formed. — One mark for the answer and one for accurate reasoning.">Which event resulted from disagreements between Alexander Hamilton and Thomas Jefferson?
+A.  Two political parties formed.
+B.  Hamilton left the government.
+C.  The men became good friends.
+D.  Washington dismissed both of them.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,38 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitac">
+  <w:title>The Exploration and Settlement of North America · 3</w:title>
+  <w:example>the Mayflower Compact — “. . . and by virtue hereof to enact, constitute, and frame such just and equal laws, ordinances, acts, constitutions and offices, from time to time, as shall be thought most meet and convenient for the general good of the Colony unto which we promise all due submission and obedience.”</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=20" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A10 · p. 60" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=60" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=83" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=20" />
+    <s:reference id="4" label="Q2 · Ch. 1 A1 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=52" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A8 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=54" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitac" after="unitab" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. to follow certain rules to maintain order — One mark for the answer and one for accurate reasoning.">In this excerpt, to what do the signers agree?
+A.  to help each other maintain a food supply
+B.  to follow certain rules to maintain order
+C.  to protect each other from enemies
+D.  to support each other’s businesses</w:item>
+      <w:item id="2" answer="B. the desire for cheaper spices / C. the desire for gold / E. the desire to spread Catholicism — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">What were the driving forces of European exploration? Select the three correct answers.
+A.  the need for new places to live
+B.  the desire for cheaper spices
+C.  the desire for gold
+D.  the need for land
+E.  the desire to spread Catholicism
+F.  curiosity about other cultures</w:item>
+      <w:item id="3" answer="C. New Orleans / D. Quebec — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which cities were founded by the French? Select the two correct answers.
+A.  New Amsterdam
+B.  St. Augustine
+C.  New Orleans
+D.  Quebec
+E.  Albany</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

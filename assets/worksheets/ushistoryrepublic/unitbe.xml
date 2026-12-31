@@ -1,0 +1,38 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbe">
+  <w:title>Growth of the New Nation · 5</w:title>
+  <w:example>Unit 2 · Review 5</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=18" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A1 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=52" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=74" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=18" />
+    <s:reference id="4" label="Q2 · Ch. 2 A9 · p. 55" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=55" />
+    <s:reference id="5" label="Q3 · Ch. 3 A3 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=56" />
+    <s:reference id="6" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitbe" after="unitbd" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. American settlers revolted and overthrew the Spanish. / C. The United States annexed the region where it was located. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">What happened to the Spanish fort at Baton Rouge? Select the two correct answers.
+A.  American settlers revolted and overthrew the Spanish.
+B.  It was destroyed during an uprising led by Charles Deslondes.
+C.  The United States annexed the region where it was located.
+D.  It was sold to the United States as part of the Louisiana Purchase.
+E.  It was incorporated into the Neutral Ground between the United States and New Spain.</w:item>
+      <w:item id="2" answer="B. He led Louisiana’s first constitutional convention. / D. He served as president of the legislative council of Orleans Territory. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which of the following statements describe Julien de Lallande Poydras’s role in Louisiana history? Select the two correct answers.
+A.  He was the first governor of the state of Louisiana.
+B.  He led Louisiana’s first constitutional convention.
+C.  He negotiated Louisiana’s admission to the United States.
+D.  He served as president of the legislative council of Orleans Territory.
+E.  He determined the border between Orleans Territory and the District of Louisiana.</w:item>
+      <w:item id="3" answer="B. young men who had not taken part in the American Revolution / C. congressional politicians who wanted to enter the War of 1812 — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which of the following phrases describe the “war hawks” associated with the War of 1812? Select the two correct answers.
+A.  Native Americans who fought during the War of 1812
+B.  young men who had not taken part in the American Revolution
+C.  congressional politicians who wanted to enter the War of 1812
+D.  pirates who took part in the War of 1812 by bypassing blockades
+E.  British troops who burned American cities and destroyed American artifacts</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

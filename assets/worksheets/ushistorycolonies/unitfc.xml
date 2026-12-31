@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfc">
+  <w:title>The Government of the New Nation · 3</w:title>
+  <w:example>Article I, Section 8 of the Constitution reads: “Congress shall have the power . . . to regulate commerce with foreign Nations, and among the several States, and with the Indian Tribes.”</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A3 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=72" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A5 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47" />
+    <s:reference id="5" label="Q3 · Ch. 1 A7 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitfc" after="unitfb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. It established Native American tribes as sovereign nations. — One mark for the answer and one for accurate reasoning.">What effect did this clause have?
+A.  It caused the national government to go into debt.
+B.  It established Native American tribes as sovereign nations.
+C.  It closed all banks run by the states and replaced them with federal ones.
+D.  It split the Constitutional Convention into the Federalists and Anti-Federalists.</w:item>
+      <w:item id="2" answer="A. He thought it took power from the states. / D. He worried the government would overreach in forming “a more perfect union.” — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Why was Patrick Henry worried about the wording of the preamble to the Constitution? Select the two correct answers.
+A.  He thought it took power from the states.
+B.  He worried it gave the states too much power.
+C.  He thought it was too similar to the Articles of Confederation.
+D.  He worried the government would overreach in forming “a more perfect union.”
+E.  He thought it represented the majority and would not protect minority rights.</w:item>
+      <w:item id="3" answer="B. people accused of a crime — One mark for the answer and one for accurate reasoning.">Four of the ten amendments in the Bill of Rights specifically protect whom?
+A.  people who owe money
+B.  people accused of a crime
+C.  people serving in public office
+D.  people born in the United States</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

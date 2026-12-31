@@ -12,7 +12,7 @@
     <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16" />
     <s:reference id="6" label="Q3 · Ch. 2 A8 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=71" />
   </s:reading>
-  <w:gate competency="ushistorycolonies" level="unitda" after="unitcc" />
+  <w:gate competency="ushistorycolonies" level="unitda" after="unitce" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="A. Spain — One mark for the answer and one for accurate reasoning.">In 1763, which country controlled the land west of the Mississippi River?

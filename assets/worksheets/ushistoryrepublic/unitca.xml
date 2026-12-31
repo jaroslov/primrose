@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A6 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=66" />
     <s:reference id="5" label="Q3 · Ch. 1 A7 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-developing-and-expanding-nation-teacher-guide.pdf?sfvrsn=8d706118_2#page=66" />
   </s:reading>
-  <w:gate competency="ushistoryrepublic" level="unitca" after="unitbd" />
+  <w:gate competency="ushistoryrepublic" level="unitca" after="unitbf" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="B. The U.S. government forced them to move because settlers wanted their lands. — One mark for the answer and one for accurate reasoning.">Why had most Native Americans in the East moved west of the Mississippi River by 1830?

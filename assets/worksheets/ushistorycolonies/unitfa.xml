@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A6 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47" />
     <s:reference id="5" label="Q3 · Ch. 1 A10 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=48" />
   </s:reading>
-  <w:gate competency="ushistorycolonies" level="unitfa" after="unitea" />
+  <w:gate competency="ushistorycolonies" level="unitfa" after="unitec" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="D. a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it — One mark for the answer and one for accurate reasoning.">What was The Federalist Papers?

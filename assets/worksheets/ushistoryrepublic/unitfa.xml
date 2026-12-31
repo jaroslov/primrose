@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A3 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=57" />
     <s:reference id="5" label="Q3 · Ch. 1 A5 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=57" />
   </s:reading>
-  <w:gate competency="ushistoryrepublic" level="unitfa" after="unitec" />
+  <w:gate competency="ushistoryrepublic" level="unitfa" after="united" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="B. African Americans would receive equal rights under the law. — One mark for the answer and one for accurate reasoning.">Which of the following was a provision of the Wade-Davis Bill?

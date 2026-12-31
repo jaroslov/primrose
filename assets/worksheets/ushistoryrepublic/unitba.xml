@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A2 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=48" />
     <s:reference id="5" label="Q3 · Ch. 1 A4 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=49" />
   </s:reading>
-  <w:gate competency="ushistoryrepublic" level="unitba" after="unitac" />
+  <w:gate competency="ushistoryrepublic" level="unitba" after="unitae" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="D. He cleared a pass through the Appalachian Mountains. — One mark for the answer and one for accurate reasoning.">How did Daniel Boone help encourage settlement of the West?

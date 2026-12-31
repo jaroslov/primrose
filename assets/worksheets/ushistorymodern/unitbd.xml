@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbd">
+  <w:title>The Changing Nation · 4</w:title>
+  <w:example>“America’s future will be determined by the home and the school. The child becomes largely what he is taught; hence we must watch what we teach, and how we live.” —Jane Addams</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A5 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=77" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=98" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40" />
+    <s:reference id="4" label="Q2 · Ch. 1 A10 · p. 67" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=67" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A13 · p. 68" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=68" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitbd" after="unitbc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. Settlement houses are important centers of community and learning. — One mark for the answer and one for accurate reasoning.">Which statement would the author of the quote agree with?
+A.  Settlement houses are important centers of community and learning.
+B.  Society would benefit from better institutional mental health care.
+C.  Public ownership of corporations would expand democracy.
+D.  Tenement buildings should be improved in major cities.</w:item>
+      <w:item id="2" answer="C. She was a role model for self-made women entrepreneurs. — One mark for the answer and one for accurate reasoning.">Why is Madam C. J. Walker significant?
+A.  She organized a labor union for garment workers.
+B.  She started a successful business producing clothing.
+C.  She was a role model for self-made women entrepreneurs.
+D.  She donated hundreds of millions of dollars to build libraries.</w:item>
+      <w:item id="3" answer="A. to obtain better working conditions — One mark for the answer and one for accurate reasoning.">What was one goal of collective bargaining?
+A.  to obtain better working conditions
+B.  to teach a trade to unskilled workers
+C.  to obtain injunctions against business owners
+D.  to force business owners to meet worker demands</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

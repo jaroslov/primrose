@@ -150986,16 +150986,28 @@ const practiceBooks = {
     "required": [
       "unitaa",
       "unitab",
+      "unitac",
       "unitba",
       "unitbb",
+      "unitbc",
+      "unitbd",
       "unitca",
       "unitcb",
       "unitcc",
+      "unitcd",
+      "unitce",
       "unitda",
       "unitdb",
+      "unitdc",
+      "unitdd",
+      "unitde",
       "unitea",
+      "uniteb",
+      "unitec",
       "unitfa",
-      "unitfb"
+      "unitfb",
+      "unitfc",
+      "unitfd"
     ],
     "version": 1,
     "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. Primrose selected and reformatted assessment items and added reasoning marks and practice. CC BY-NC-SA 4.0.",
@@ -151132,7 +151144,7 @@ const practiceBooks = {
         "title": "The Exploration and Settlement of North America · 2",
         "example": "Unit 1 · Review 2",
         "pass": [
-          "unitba"
+          "unitac"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -151264,6 +151276,143 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitac": {
+        "title": "The Exploration and Settlement of North America · 3",
+        "example": "the Mayflower Compact — “. . . and by virtue hereof to enact, constitute, and frame such just and equal laws, ordinances, acts, constitutions and offices, from time to time, as shall be thought most meet and convenient for the general good of the Colony unto which we promise all due submission and obedience.”",
+        "pass": [
+          "unitba"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitab"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=20",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A10 · p. 60",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=60"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=83"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=20"
+          },
+          {
+            "label": "Q2 · Ch. 1 A1 · p. 52",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=52"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-student-reader.pdf?sfvrsn=770c6118_0#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A8 · p. 54",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-the-exploration-and-settlement-of-north-america-teacher-guide.pdf?sfvrsn=760c6118_3#page=54"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What was one result of Spanish exploration and colonization in South America and the Caribbean?",
+              "answers": [
+                "Other European nations sought land and wealth in the Americas.",
+                "Native peoples grew wealthy from Spanish trade.",
+                "Other European nations tried to conquer Spain.",
+                "Spain replaced Asia as the center of the spice trade."
+              ],
+              "hint": "Review chapter 1 of The Exploration and Settlement of North America.",
+              "work": "Other European nations sought land and wealth in the Americas."
+            },
+            {
+              "prompt": "Which European country was the first to send explorers to the Americas?",
+              "answers": [
+                "Spain",
+                "Netherlands",
+                "England",
+                "France"
+              ],
+              "hint": "Review chapter 1 of The Exploration and Settlement of North America.",
+              "work": "Spain"
+            }
+          ],
+          [
+            {
+              "prompt": "What was one result of Spanish exploration and colonization in South America and the Caribbean?",
+              "answers": [
+                "Other European nations sought land and wealth in the Americas.",
+                "Native peoples grew wealthy from Spanish trade.",
+                "Other European nations tried to conquer Spain.",
+                "Spain replaced Asia as the center of the spice trade."
+              ],
+              "hint": "Review chapter 1 of The Exploration and Settlement of North America.",
+              "work": "Other European nations sought land and wealth in the Americas."
+            },
+            {
+              "prompt": "Which European country was the first to send explorers to the Americas?",
+              "answers": [
+                "Spain",
+                "Netherlands",
+                "England",
+                "France"
+              ],
+              "hint": "Review chapter 1 of The Exploration and Settlement of North America.",
+              "work": "Spain"
+            }
+          ],
+          [
+            {
+              "prompt": "What was one result of Spanish exploration and colonization in South America and the Caribbean?",
+              "answers": [
+                "Other European nations sought land and wealth in the Americas.",
+                "Native peoples grew wealthy from Spanish trade.",
+                "Other European nations tried to conquer Spain.",
+                "Spain replaced Asia as the center of the spice trade."
+              ],
+              "hint": "Review chapter 1 of The Exploration and Settlement of North America.",
+              "work": "Other European nations sought land and wealth in the Americas."
+            },
+            {
+              "prompt": "Which European country was the first to send explorers to the Americas?",
+              "answers": [
+                "Spain",
+                "Netherlands",
+                "England",
+                "France"
+              ],
+              "hint": "Review chapter 1 of The Exploration and Settlement of North America.",
+              "work": "Spain"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitab"
+        ],
+        "sheets": [
+          [
+            [
+              "In this excerpt, to what do the signers agree?\nA.  to help each other maintain a food supply\nB.  to follow certain rules to maintain order\nC.  to protect each other from enemies\nD.  to support each other’s businesses",
+              "B. to follow certain rules to maintain order — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "What were the driving forces of European exploration? Select the three correct answers.\nA.  the need for new places to live\nB.  the desire for cheaper spices\nC.  the desire for gold\nD.  the need for land\nE.  the desire to spread Catholicism\nF.  curiosity about other cultures",
+              "B. the desire for cheaper spices / C. the desire for gold / E. the desire to spread Catholicism — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which cities were founded by the French? Select the two correct answers.\nA.  New Amsterdam\nB.  St. Augustine\nC.  New Orleans\nD.  Quebec\nE.  Albany",
+              "C. New Orleans / D. Quebec — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitba": {
         "title": "Colonial America · 1",
         "example": "Unit 2 · Review 1",
@@ -151275,7 +151424,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitab"
+          "unitac"
         ],
         "generated": true,
         "lesson": "Unit 2 · Student Reader",
@@ -151377,7 +151526,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitab"
+          "unitac"
         ],
         "sheets": [
           [
@@ -151400,7 +151549,7 @@ const practiceBooks = {
         "title": "Colonial America · 2",
         "example": "Unit 2 · Review 2",
         "pass": [
-          "unitca"
+          "unitbc"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -151528,6 +151677,276 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitbc": {
+        "title": "Colonial America · 3",
+        "example": "Unit 2 · Review 3",
+        "pass": [
+          "unitbd"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitbb"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A5 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=47"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=74"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A6 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=47"
+          },
+          {
+            "label": "Q3 · Ch. 1 A8 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=48"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What important idea from the Magna Carta influenced the colonists?",
+              "answers": [
+                "The king was not above the law.",
+                "Parliament could make decisions about taxes and spending.",
+                "Town meetings ensured everyone could participate.",
+                "People had the right to gather peacefully."
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "The king was not above the law."
+            },
+            {
+              "prompt": "In which region did Native American groups such as the Massachusett and Mohegan live?",
+              "answers": [
+                "New England colonies",
+                "Middle colonies",
+                "Ohio River valley",
+                "Southern colonies"
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "New England colonies"
+            }
+          ],
+          [
+            {
+              "prompt": "What important idea from the Magna Carta influenced the colonists?",
+              "answers": [
+                "The king was not above the law.",
+                "Parliament could make decisions about taxes and spending.",
+                "Town meetings ensured everyone could participate.",
+                "People had the right to gather peacefully."
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "The king was not above the law."
+            },
+            {
+              "prompt": "In which region did Native American groups such as the Massachusett and Mohegan live?",
+              "answers": [
+                "New England colonies",
+                "Middle colonies",
+                "Ohio River valley",
+                "Southern colonies"
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "New England colonies"
+            }
+          ],
+          [
+            {
+              "prompt": "What important idea from the Magna Carta influenced the colonists?",
+              "answers": [
+                "The king was not above the law.",
+                "Parliament could make decisions about taxes and spending.",
+                "Town meetings ensured everyone could participate.",
+                "People had the right to gather peacefully."
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "The king was not above the law."
+            },
+            {
+              "prompt": "In which region did Native American groups such as the Massachusett and Mohegan live?",
+              "answers": [
+                "New England colonies",
+                "Middle colonies",
+                "Ohio River valley",
+                "Southern colonies"
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "New England colonies"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitbb"
+        ],
+        "sheets": [
+          [
+            [
+              "Why was the colony of Georgia founded? Select the two correct answers.\nA.  to make money for a joint-stock company\nB.  to give English Catholics religious freedom\nC.  to give prisoners and debtors a fresh start\nD.  to serve as a buffer zone against Spanish territory\nE.  to reward James Oglethorpe for his service to the king",
+              "C. to give prisoners and debtors a fresh start / D. to serve as a buffer zone against Spanish territory — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Fertile soil benefited which colony the most?\nA.  Massachusetts\nB.  Rhode Island\nC.  Connecticut\nD.  South Carolina",
+              "D. South Carolina — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which of these states were part of the Middle colonies? Select the two correct answers.\nA.  Georgia\nB.  Massachusetts\nC.  New Jersey\nD.  Pennsylvania\nE.  Rhode Island\nF.  South Carolina",
+              "C. New Jersey / D. Pennsylvania — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitbd": {
+        "title": "Colonial America · 4",
+        "example": "Unit 2 · Review 4",
+        "pass": [
+          "unitca"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitbc"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=20",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A4 · p. 52",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=52"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=74"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=20"
+          },
+          {
+            "label": "Q2 · Ch. 1 A4 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=47"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A7 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=48"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What important idea from the Magna Carta influenced the colonists?",
+              "answers": [
+                "The king was not above the law.",
+                "Parliament could make decisions about taxes and spending.",
+                "Town meetings ensured everyone could participate.",
+                "People had the right to gather peacefully."
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "The king was not above the law."
+            },
+            {
+              "prompt": "In which region did Native American groups such as the Massachusett and Mohegan live?",
+              "answers": [
+                "New England colonies",
+                "Middle colonies",
+                "Ohio River valley",
+                "Southern colonies"
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "New England colonies"
+            }
+          ],
+          [
+            {
+              "prompt": "In which region did Native American groups such as the Massachusett and Mohegan live?",
+              "answers": [
+                "New England colonies",
+                "Middle colonies",
+                "Ohio River valley",
+                "Southern colonies"
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "New England colonies"
+            },
+            {
+              "prompt": "How did the Middle colonies differ from New England?",
+              "answers": [
+                "The Middle colonies were more religiously tolerant than New England.",
+                "The Middle colonies were less religiously tolerant than New England.",
+                "The Middle colonies had more forested land than New England.",
+                "The Middle colonies had less forested land than New England."
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "The Middle colonies were more religiously tolerant than New England."
+            }
+          ],
+          [
+            {
+              "prompt": "What important idea from the Magna Carta influenced the colonists?",
+              "answers": [
+                "The king was not above the law.",
+                "Parliament could make decisions about taxes and spending.",
+                "Town meetings ensured everyone could participate.",
+                "People had the right to gather peacefully."
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "The king was not above the law."
+            },
+            {
+              "prompt": "How did the Middle colonies differ from New England?",
+              "answers": [
+                "The Middle colonies were more religiously tolerant than New England.",
+                "The Middle colonies were less religiously tolerant than New England.",
+                "The Middle colonies had more forested land than New England.",
+                "The Middle colonies had less forested land than New England."
+              ],
+              "hint": "Review chapter 1 of Colonial America.",
+              "work": "The Middle colonies were more religiously tolerant than New England."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitbc"
+        ],
+        "sheets": [
+          [
+            [
+              "How did enslaved workers resist slavery? Select the three correct answers.\nA.  They broke tools.\nB.  They refused to speak.\nC.  They organized rebellions.\nD.  They attempted to escape.\nE.  They learned to read and write.\nF.  They purchased their own freedom.",
+              "A. They broke tools. / C. They organized rebellions. / D. They attempted to escape. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "What important idea from the Magna Carta influenced the colonists?\nA.  Parliament could make decisions about taxes and spending.\nB.  Town meetings ensured everyone could participate.\nC.  People had the right to gather peacefully.\nD.  The king was not above the law.",
+              "D. The king was not above the law. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "In which region did Native American groups such as the Massachusett and Mohegan live?\nA.  Middle colonies\nB.  Ohio River valley\nC.  Southern colonies\nD.  New England colonies",
+              "D. New England colonies — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitca": {
         "title": "Colonial Louisiana · 1",
         "example": "Unit 3 · Review 1",
@@ -151539,7 +151958,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitbb"
+          "unitbd"
         ],
         "generated": true,
         "lesson": "Unit 3 · Student Reader",
@@ -151645,7 +152064,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitbb"
+          "unitbd"
         ],
         "sheets": [
           [
@@ -151800,7 +152219,7 @@ const practiceBooks = {
         "title": "Colonial Louisiana · 3",
         "example": "Unit 3 · Review 3",
         "pass": [
-          "unitda"
+          "unitcd"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -151928,6 +152347,276 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitcd": {
+        "title": "Colonial Louisiana · 4",
+        "example": "Unit 3 · Review 4",
+        "pass": [
+          "unitce"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitcc"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A4 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=47"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=66"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A6 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=48"
+          },
+          {
+            "label": "Q3 · Ch. 1 A8 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=48"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What accomplishment is Bienville best known for?",
+              "answers": [
+                "founding settlements such as Mobile and New Orleans",
+                "writing the Code Noir",
+                "signing the Treaty of Fontainebleau",
+                "instituting Louisiana’s civil law system"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "founding settlements such as Mobile and New Orleans"
+            },
+            {
+              "prompt": "Which phrase best describes a Creole person?",
+              "answers": [
+                "a person born in the Louisiana colony",
+                "a person of Spanish descent",
+                "a person born in Europe but living in Louisiana",
+                "a child born to one enslaved person and one free person"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "a person born in the Louisiana colony"
+            }
+          ],
+          [
+            {
+              "prompt": "What accomplishment is Bienville best known for?",
+              "answers": [
+                "founding settlements such as Mobile and New Orleans",
+                "writing the Code Noir",
+                "signing the Treaty of Fontainebleau",
+                "instituting Louisiana’s civil law system"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "founding settlements such as Mobile and New Orleans"
+            },
+            {
+              "prompt": "Which phrase best describes a Creole person?",
+              "answers": [
+                "a person born in the Louisiana colony",
+                "a person of Spanish descent",
+                "a person born in Europe but living in Louisiana",
+                "a child born to one enslaved person and one free person"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "a person born in the Louisiana colony"
+            }
+          ],
+          [
+            {
+              "prompt": "What accomplishment is Bienville best known for?",
+              "answers": [
+                "founding settlements such as Mobile and New Orleans",
+                "writing the Code Noir",
+                "signing the Treaty of Fontainebleau",
+                "instituting Louisiana’s civil law system"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "founding settlements such as Mobile and New Orleans"
+            },
+            {
+              "prompt": "Which phrase best describes a Creole person?",
+              "answers": [
+                "a person born in the Louisiana colony",
+                "a person of Spanish descent",
+                "a person born in Europe but living in Louisiana",
+                "a child born to one enslaved person and one free person"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "a person born in the Louisiana colony"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitcc"
+        ],
+        "sheets": [
+          [
+            [
+              "Under the Code Noir, what rights did les gens de couleur libres have? Select the two correct answers.\nA.  voting rights\nB.  marriage rights\nC.  property ownership rights\nD.  equal education opportunities\nE.  the right to hold political office",
+              "B. marriage rights / C. property ownership rights — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "John Law granted land in Louisiana to many people from which country?\nA.  Spain\nB.  England\nC.  Scotland\nD.  Germany",
+              "D. Germany — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which countries had control of Louisiana at some point during the Seven Years’ War? Select the two correct answers.\nA.  Spain\nB.  France\nC.  Germany\nD.  Great Britain\nE.  the United States",
+              "A. Spain / B. France — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitce": {
+        "title": "Colonial Louisiana · 5",
+        "example": "Unit 3 · Review 5",
+        "pass": [
+          "unitda"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitcd"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=22",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A2 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=50"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=66"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=22"
+          },
+          {
+            "label": "Q2 · Ch. 2 A4 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=50"
+          },
+          {
+            "label": "Q3 · Ch. 1 A2 · p. 46",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=46"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=6"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What accomplishment is Bienville best known for?",
+              "answers": [
+                "founding settlements such as Mobile and New Orleans",
+                "writing the Code Noir",
+                "signing the Treaty of Fontainebleau",
+                "instituting Louisiana’s civil law system"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "founding settlements such as Mobile and New Orleans"
+            },
+            {
+              "prompt": "Which phrase best describes a Creole person?",
+              "answers": [
+                "a person born in the Louisiana colony",
+                "a person of Spanish descent",
+                "a person born in Europe but living in Louisiana",
+                "a child born to one enslaved person and one free person"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "a person born in the Louisiana colony"
+            }
+          ],
+          [
+            {
+              "prompt": "What accomplishment is Bienville best known for?",
+              "answers": [
+                "founding settlements such as Mobile and New Orleans",
+                "writing the Code Noir",
+                "signing the Treaty of Fontainebleau",
+                "instituting Louisiana’s civil law system"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "founding settlements such as Mobile and New Orleans"
+            },
+            {
+              "prompt": "Which phrase best describes a Creole person?",
+              "answers": [
+                "a person born in the Louisiana colony",
+                "a person of Spanish descent",
+                "a person born in Europe but living in Louisiana",
+                "a child born to one enslaved person and one free person"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "a person born in the Louisiana colony"
+            }
+          ],
+          [
+            {
+              "prompt": "Which phrase best describes a Creole person?",
+              "answers": [
+                "a person born in the Louisiana colony",
+                "a person of Spanish descent",
+                "a person born in Europe but living in Louisiana",
+                "a child born to one enslaved person and one free person"
+              ],
+              "hint": "Review chapter 1 of Colonial Louisiana.",
+              "work": "a person born in the Louisiana colony"
+            },
+            {
+              "prompt": "What was Hernando de Soto’s expedition looking for when it first reached what would later become the Louisiana colony?",
+              "answers": [
+                "gold",
+                "furs",
+                "the Northwest Passage",
+                "a place to move Spanish colonists out of Florida"
+              ],
+              "hint": "Review chapter 2 of Colonial Louisiana.",
+              "work": "gold"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitcd"
+        ],
+        "sheets": [
+          [
+            [
+              "Which words or phrases best describe the Louisiana colony when Spain first acquired it under the Treaty of Fontainebleau? Select the two correct answers.\nA.  remote\nB.  rich in gold\nC.  French-speaking\nD.  a busy port colony\nE.  densely populated",
+              "A. remote / C. French-speaking — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Why was Alejandro O’Reilly sent to the Louisiana colony? Select the two correct answers.\nA.  to study local plants and wildlife\nB.  to explore the upper Mississippi River\nC.  to enforce Spanish rule as governor\nD.  to put down the rebellion against the king\nE.  to negotiate a peace treaty with the French",
+              "C. to enforce Spanish rule as governor / D. to put down the rebellion against the king — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "What accomplishment is Bienville best known for?\nA.  writing the Code Noir\nB.  signing the Treaty of Fontainebleau\nC.  instituting Louisiana’s civil law system\nD.  founding settlements such as Mobile and New Orleans",
+              "D. founding settlements such as Mobile and New Orleans — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitda": {
         "title": "The Road to Independence · 1",
         "example": "Unit 4 · Review 1",
@@ -151939,7 +152628,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitcc"
+          "unitce"
         ],
         "generated": true,
         "lesson": "Unit 4 · Student Reader",
@@ -152045,7 +152734,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitcc"
+          "unitce"
         ],
         "sheets": [
           [
@@ -152068,7 +152757,7 @@ const practiceBooks = {
         "title": "The Road to Independence · 2",
         "example": "Unit 4 · Review 2",
         "pass": [
-          "unitea"
+          "unitdc"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -152200,18 +152889,433 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitdc": {
+        "title": "The Road to Independence · 3",
+        "example": "James Otis — “The very act of taxing, exercised over those who are not represented, appears to me to be depriving them of one of their most essential rights, as freemen; and if continued, seems to be in effect an entire disfranchisement of every civil right.”",
+        "pass": [
+          "unitdd"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitdb"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A3 · p. 70",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=70"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=95"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16"
+          },
+          {
+            "label": "Q2 · Ch. 1 A8 · p. 66",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=66"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A9 · p. 67",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=67"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ],
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ],
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitdb"
+        ],
+        "sheets": [
+          [
+            [
+              "Which statement would James Otis agree with?\nA.  King George III is unfit to rule over the British Empire and should be deposed.\nB.  Colonists should be able to impose laws on the British.\nC.  The colonists should pay their fair share of French and Indian War debts.\nD.  Taxation without representation goes against the rights of Englishmen.",
+              "D. Taxation without representation goes against the rights of Englishmen. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Why was Edward Braddock an ineffective leader during the French and Indian War? Select the two correct answers.\nA.  He was unskilled at building forts.\nB.  He had little experience as a general.\nC.  He was unfamiliar with the North American terrain.\nD.  He was unwilling to take advice from the colonists.\nE.  He ignored the warnings of Native American allies.",
+              "C. He was unfamiliar with the North American terrain. / D. He was unwilling to take advice from the colonists. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "What mistakes did George Washington make in 1754? Select the three correct answers.\nA.  He built a makeshift fort on low ground.\nB.  He got lost navigating the dense forest.\nC.  He required his soldiers to wear red uniforms in the woods.\nD.  He brought too few soldiers to fight the French and their allies.\nE.  He signed a statement taking responsibility for fighting against the French.\nF.  He traveled on foot instead of on horseback.",
+              "A. He built a makeshift fort on low ground. / D. He brought too few soldiers to fight the French and their allies. / E. He signed a statement taking responsibility for fighting against the French. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitdd": {
+        "title": "The Road to Independence · 4",
+        "example": "Unit 4 · Review 4",
+        "pass": [
+          "unitde"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitdc"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A10 · p. 67",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=67"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=95"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 2 A7 · p. 71",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=71"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16"
+          },
+          {
+            "label": "Q3 · Ch. 3 A8 · p. 77",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=77"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=30"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ],
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ],
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitdc"
+        ],
+        "sheets": [
+          [
+            [
+              "Competing claims over which area were central to the French and Indian War?\nA.  the Ohio River valley\nB.  the St. Lawrence River\nC.  the port of New Orleans\nD.  the Appalachian Mountains",
+              "A. the Ohio River valley — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "What were the effects of the Boston Tea Party? Select the two correct answers.\nA.  Parliament passed the Intolerable Acts.\nB.  Delegates met at the First Continental Congress.\nC.  The colonists were required to pay a new tax on tea.\nD.  Colonists taunted and threw snowballs at British soldiers.\nE.  The Sons of Liberty organized the Committee of Correspondence.",
+              "A. Parliament passed the Intolerable Acts. / B. Delegates met at the First Continental Congress. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Why was the Battle of Saratoga significant? Select the two correct answers.\nA.  It was the first major American victory in the war.\nB.  It resulted in the British withdrawal from New Jersey.\nC.  It prevented a British attack on the port of New Orleans.\nD.  It expanded Spanish control over the Louisiana Territory.\nE.  It encouraged France to form an alliance with the United States.",
+              "A. It was the first major American victory in the war. / E. It encouraged France to form an alliance with the United States. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitde": {
+        "title": "The Road to Independence · 5",
+        "example": "Unit 4 · Review 5",
+        "pass": [
+          "unitea"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitdd"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=30",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 3 A10 · p. 77",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=77"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=95"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=30"
+          },
+          {
+            "label": "Q2 · Ch. 3 A12 · p. 78",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=78"
+          },
+          {
+            "label": "Q3 · Ch. 1 A3 · p. 64",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=64"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ],
+          [
+            {
+              "prompt": "In 1763, which country controlled the land west of the Mississippi River?",
+              "answers": [
+                "Spain",
+                "France",
+                "Great Britain",
+                "the Netherlands"
+              ],
+              "hint": "Review chapter 1 of The Road to Independence.",
+              "work": "Spain"
+            },
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            }
+          ],
+          [
+            {
+              "prompt": "What was the purpose of colonial militias?",
+              "answers": [
+                "to protect local communities from British attack",
+                "to organize a permanent standing army",
+                "to protect trade from British interference",
+                "to quickly communicate information between cities"
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "to protect local communities from British attack"
+            },
+            {
+              "prompt": "Why is Crispus Attucks important to U.S. history?",
+              "answers": [
+                "He is considered the first person to die for American independence.",
+                "He organized numerous boycotts of British products.",
+                "He is believed to be the original organizer of the minutemen.",
+                "He distributed pamphlets that spoke out against British taxation."
+              ],
+              "hint": "Review chapter 2 of The Road to Independence.",
+              "work": "He is considered the first person to die for American independence."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitdd"
+        ],
+        "sheets": [
+          [
+            [
+              "What provisions were included in the 1783 Peace of Paris? Select the two correct answers.\nA.  Florida was returned from Spain to Great Britain.\nB.  Great Britain recognized American independence.\nC.  Great Britain was required to pay debts to France and Spain.\nD.  The United States gained control over the Louisiana Territory.\nE.  Hostilities between Great Britain and the United States officially ended.",
+              "B. Great Britain recognized American independence. / E. Hostilities between Great Britain and the United States officially ended. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Why was the Declaration of Independence a significant document? Select the two correct answers.\nA.  It encouraged Loyalists to resist unfair laws passed by Parliament.\nB.  It motivated people toward the goal of freedom from Great Britain.\nC.  It inspired new ideas for how government should work.\nD.  It suggested putting an end to slavery in America.\nE.  It expanded the territory of the new country.",
+              "B. It motivated people toward the goal of freedom from Great Britain. / C. It inspired new ideas for how government should work. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "In 1763, which country controlled the land west of the Mississippi River?\nA.  Spain\nB.  France\nC.  Great Britain\nD.  the Netherlands",
+              "A. Spain — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitea": {
         "title": "Founding a New Nation · 1",
         "example": "Unit 5 · Review 1",
         "pass": [
-          "unitfa"
+          "uniteb"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitdb"
+          "unitde"
         ],
         "generated": true,
         "lesson": "Unit 5 · Student Reader",
@@ -152317,7 +153421,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitdb"
+          "unitde"
         ],
         "sheets": [
           [
@@ -152336,6 +153440,280 @@ const practiceBooks = {
           ]
         ]
       },
+      "uniteb": {
+        "title": "Founding a New Nation · 2",
+        "example": "“It does me no injury for my neighbor to say there are twenty gods or no god. It neither picks my pocket, nor breaks my leg.” —Thomas Jefferson",
+        "pass": [
+          "unitec"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitea"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A2 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=50"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=70"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A1 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=50"
+          },
+          {
+            "label": "Q3 · Ch. 2 A1 · p. 54",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=54"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=20"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Who was Elizabeth Freeman?",
+              "answers": [
+                "an enslaved woman who used the Massachusetts constitution to gain her freedom",
+                "a pastor who wrote Virginia’s Statute for Religious Freedom",
+                "a lawyer who helped enslaved people in northern states win their freedom",
+                "a delegate to the Second Continental Congress who helped write America’s first constitution"
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "an enslaved woman who used the Massachusetts constitution to gain her freedom"
+            },
+            {
+              "prompt": "Which of the following was a major weakness of the Articles of Confederation?",
+              "answers": [
+                "Congress lacked the ability to tax the states.",
+                "The president had too much power.",
+                "The executive and judicial branches had too much power.",
+                "The national government could force citizens to serve in the military."
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "Congress lacked the ability to tax the states."
+            }
+          ],
+          [
+            {
+              "prompt": "Who was Elizabeth Freeman?",
+              "answers": [
+                "an enslaved woman who used the Massachusetts constitution to gain her freedom",
+                "a pastor who wrote Virginia’s Statute for Religious Freedom",
+                "a lawyer who helped enslaved people in northern states win their freedom",
+                "a delegate to the Second Continental Congress who helped write America’s first constitution"
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "an enslaved woman who used the Massachusetts constitution to gain her freedom"
+            },
+            {
+              "prompt": "Which of the following was a major weakness of the Articles of Confederation?",
+              "answers": [
+                "Congress lacked the ability to tax the states.",
+                "The president had too much power.",
+                "The executive and judicial branches had too much power.",
+                "The national government could force citizens to serve in the military."
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "Congress lacked the ability to tax the states."
+            }
+          ],
+          [
+            {
+              "prompt": "Who was Elizabeth Freeman?",
+              "answers": [
+                "an enslaved woman who used the Massachusetts constitution to gain her freedom",
+                "a pastor who wrote Virginia’s Statute for Religious Freedom",
+                "a lawyer who helped enslaved people in northern states win their freedom",
+                "a delegate to the Second Continental Congress who helped write America’s first constitution"
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "an enslaved woman who used the Massachusetts constitution to gain her freedom"
+            },
+            {
+              "prompt": "Which of the following was a major weakness of the Articles of Confederation?",
+              "answers": [
+                "Congress lacked the ability to tax the states.",
+                "The president had too much power.",
+                "The executive and judicial branches had too much power.",
+                "The national government could force citizens to serve in the military."
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "Congress lacked the ability to tax the states."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitea"
+        ],
+        "sheets": [
+          [
+            [
+              "Jefferson’s statement is most closely related to which right?\nA.  self-rule\nB.  trial by jury\nC.  freedom of religion\nD.  freedom of assembly",
+              "C. freedom of religion — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which provisions were included in all early state constitutions? Select the two correct answers.\nA.  It was illegal to enslave people.\nB.  State governments could not keep a person in jail without a trial.\nC.  State governments had the right to declare war on another state.\nD.  State governments needed a good reason to search a person’s home.\nE.  Women were guaranteed the right to vote in state elections.",
+              "B. State governments could not keep a person in jail without a trial. / D. State governments needed a good reason to search a person’s home. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which of these statements would both James Madison and Alexander Hamilton have agreed with?\nA.  The Articles of Confederation gave the national government too much power.\nB.  Individual state constitutions were sufficient to run the country.\nC.  The Articles of Confederation needed to be amended slightly.\nD.  The United States needed a strong central government.",
+              "D. The United States needed a strong central government. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitec": {
+        "title": "Founding a New Nation · 3",
+        "example": "Unit 5 · Review 3",
+        "pass": [
+          "unitfa"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "uniteb"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=20",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A7 · p. 56",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=56"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=70"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=20"
+          },
+          {
+            "label": "Q2 · Ch. 1 A3 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=50"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A6 · p. 51",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=51"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Who was Elizabeth Freeman?",
+              "answers": [
+                "an enslaved woman who used the Massachusetts constitution to gain her freedom",
+                "a pastor who wrote Virginia’s Statute for Religious Freedom",
+                "a lawyer who helped enslaved people in northern states win their freedom",
+                "a delegate to the Second Continental Congress who helped write America’s first constitution"
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "an enslaved woman who used the Massachusetts constitution to gain her freedom"
+            },
+            {
+              "prompt": "Which of the following was a major weakness of the Articles of Confederation?",
+              "answers": [
+                "Congress lacked the ability to tax the states.",
+                "The president had too much power.",
+                "The executive and judicial branches had too much power.",
+                "The national government could force citizens to serve in the military."
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "Congress lacked the ability to tax the states."
+            }
+          ],
+          [
+            {
+              "prompt": "Which of the following was a major weakness of the Articles of Confederation?",
+              "answers": [
+                "Congress lacked the ability to tax the states.",
+                "The president had too much power.",
+                "The executive and judicial branches had too much power.",
+                "The national government could force citizens to serve in the military."
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "Congress lacked the ability to tax the states."
+            },
+            {
+              "prompt": "In which city was the Constitutional Convention of 1787 held?",
+              "answers": [
+                "Philadelphia",
+                "Boston",
+                "New York",
+                "Washington, D.C."
+              ],
+              "hint": "Review chapter 2 of Founding a New Nation.",
+              "work": "Philadelphia"
+            }
+          ],
+          [
+            {
+              "prompt": "Who was Elizabeth Freeman?",
+              "answers": [
+                "an enslaved woman who used the Massachusetts constitution to gain her freedom",
+                "a pastor who wrote Virginia’s Statute for Religious Freedom",
+                "a lawyer who helped enslaved people in northern states win their freedom",
+                "a delegate to the Second Continental Congress who helped write America’s first constitution"
+              ],
+              "hint": "Review chapter 1 of Founding a New Nation.",
+              "work": "an enslaved woman who used the Massachusetts constitution to gain her freedom"
+            },
+            {
+              "prompt": "In which city was the Constitutional Convention of 1787 held?",
+              "answers": [
+                "Philadelphia",
+                "Boston",
+                "New York",
+                "Washington, D.C."
+              ],
+              "hint": "Review chapter 2 of Founding a New Nation.",
+              "work": "Philadelphia"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "uniteb"
+        ],
+        "sheets": [
+          [
+            [
+              "Which of the following were components of the Great Compromise? Select the two correct answers.\nA.  Each state has one senator in Congress.\nB.  The executive branch consists of one president.\nC.  All members of Congress serve two-year terms.\nD.  Representation in the Senate is equal for all states.\nE.  Representation in the House of Representatives is based on population.",
+              "D. Representation in the Senate is equal for all states. / E. Representation in the House of Representatives is based on population. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Who was Elizabeth Freeman?\nA.  a pastor who wrote Virginia’s Statute for Religious Freedom\nB.  a lawyer who helped enslaved people in northern states win their freedom\nC.  an enslaved woman who used the Massachusetts constitution to gain her freedom\nD.  a delegate to the Second Continental Congress who helped write America’s first constitution",
+              "C. an enslaved woman who used the Massachusetts constitution to gain her freedom — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which of the following was a major weakness of the Articles of Confederation?\nA.  The president had too much power.\nB.  Congress lacked the ability to tax the states.\nC.  The executive and judicial branches had too much power.\nD.  The national government could force citizens to serve in the military.",
+              "B. Congress lacked the ability to tax the states. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitfa": {
         "title": "The Government of the New Nation · 1",
         "example": "Unit 6 · Review 1",
@@ -152347,7 +153725,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitea"
+          "unitec"
         ],
         "generated": true,
         "lesson": "Unit 6 · Student Reader",
@@ -152449,7 +153827,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitea"
+          "unitec"
         ],
         "sheets": [
           [
@@ -152472,7 +153850,7 @@ const practiceBooks = {
         "title": "The Government of the New Nation · 2",
         "example": "Unit 6 · Review 2",
         "pass": [
-          "finish"
+          "unitfc"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -152603,6 +153981,272 @@ const practiceBooks = {
             ]
           ]
         ]
+      },
+      "unitfc": {
+        "title": "The Government of the New Nation · 3",
+        "example": "Article I, Section 8 of the Constitution reads: “Congress shall have the power . . . to regulate commerce with foreign Nations, and among the several States, and with the Indian Tribes.”",
+        "pass": [
+          "unitfd"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitfb"
+        ],
+        "generated": true,
+        "lesson": "Unit 6 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A3 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=72"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A5 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47"
+          },
+          {
+            "label": "Q3 · Ch. 1 A7 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What was The Federalist Papers?",
+              "answers": [
+                "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it",
+                "a series of essays on the Articles of Confederation",
+                "a name given to the rough draft of the Constitution before it was ratified",
+                "a list of the names of the Federalists and personal information about each of them"
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it"
+            },
+            {
+              "prompt": "How did John Hancock and James Madison convince Anti-Federalists to vote for ratification of the Constitution?",
+              "answers": [
+                "They promised to add a bill of rights protecting individual freedoms after ratification.",
+                "They wrote flyers that they passed out in states that were against ratification.",
+                "They led meetings in every state explaining the need for the Constitution.",
+                "They explained that the preamble to the Constitution guaranteed individual freedom."
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "They promised to add a bill of rights protecting individual freedoms after ratification."
+            }
+          ],
+          [
+            {
+              "prompt": "What was The Federalist Papers?",
+              "answers": [
+                "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it",
+                "a series of essays on the Articles of Confederation",
+                "a name given to the rough draft of the Constitution before it was ratified",
+                "a list of the names of the Federalists and personal information about each of them"
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it"
+            },
+            {
+              "prompt": "How did John Hancock and James Madison convince Anti-Federalists to vote for ratification of the Constitution?",
+              "answers": [
+                "They promised to add a bill of rights protecting individual freedoms after ratification.",
+                "They wrote flyers that they passed out in states that were against ratification.",
+                "They led meetings in every state explaining the need for the Constitution.",
+                "They explained that the preamble to the Constitution guaranteed individual freedom."
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "They promised to add a bill of rights protecting individual freedoms after ratification."
+            }
+          ],
+          [
+            {
+              "prompt": "What was The Federalist Papers?",
+              "answers": [
+                "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it",
+                "a series of essays on the Articles of Confederation",
+                "a name given to the rough draft of the Constitution before it was ratified",
+                "a list of the names of the Federalists and personal information about each of them"
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it"
+            },
+            {
+              "prompt": "How did John Hancock and James Madison convince Anti-Federalists to vote for ratification of the Constitution?",
+              "answers": [
+                "They promised to add a bill of rights protecting individual freedoms after ratification.",
+                "They wrote flyers that they passed out in states that were against ratification.",
+                "They led meetings in every state explaining the need for the Constitution.",
+                "They explained that the preamble to the Constitution guaranteed individual freedom."
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "They promised to add a bill of rights protecting individual freedoms after ratification."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitfb"
+        ],
+        "sheets": [
+          [
+            [
+              "What effect did this clause have?\nA.  It caused the national government to go into debt.\nB.  It established Native American tribes as sovereign nations.\nC.  It closed all banks run by the states and replaced them with federal ones.\nD.  It split the Constitutional Convention into the Federalists and Anti-Federalists.",
+              "B. It established Native American tribes as sovereign nations. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Why was Patrick Henry worried about the wording of the preamble to the Constitution? Select the two correct answers.\nA.  He thought it took power from the states.\nB.  He worried it gave the states too much power.\nC.  He thought it was too similar to the Articles of Confederation.\nD.  He worried the government would overreach in forming “a more perfect union.”\nE.  He thought it represented the majority and would not protect minority rights.",
+              "A. He thought it took power from the states. / D. He worried the government would overreach in forming “a more perfect union.” — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Four of the ten amendments in the Bill of Rights specifically protect whom?\nA.  people who owe money\nB.  people accused of a crime\nC.  people serving in public office\nD.  people born in the United States",
+              "B. people accused of a crime — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitfd": {
+        "title": "The Government of the New Nation · 4",
+        "example": "Unit 6 · Review 4",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitfc"
+        ],
+        "generated": true,
+        "lesson": "Unit 6 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A9 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=48"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=72"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-student-reader.pdf?sfvrsn=9a476118_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A4 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47"
+          },
+          {
+            "label": "Q3 · Ch. 1 A6 · p. 47",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-government-of-the-new-nation-teacher-guide1191e6e7-1140-40fe-9a19-1e306a78bdfe.pdf?sfvrsn=3f4c2a9e_4#page=47"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What was The Federalist Papers?",
+              "answers": [
+                "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it",
+                "a series of essays on the Articles of Confederation",
+                "a name given to the rough draft of the Constitution before it was ratified",
+                "a list of the names of the Federalists and personal information about each of them"
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it"
+            },
+            {
+              "prompt": "How did John Hancock and James Madison convince Anti-Federalists to vote for ratification of the Constitution?",
+              "answers": [
+                "They promised to add a bill of rights protecting individual freedoms after ratification.",
+                "They wrote flyers that they passed out in states that were against ratification.",
+                "They led meetings in every state explaining the need for the Constitution.",
+                "They explained that the preamble to the Constitution guaranteed individual freedom."
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "They promised to add a bill of rights protecting individual freedoms after ratification."
+            }
+          ],
+          [
+            {
+              "prompt": "How did John Hancock and James Madison convince Anti-Federalists to vote for ratification of the Constitution?",
+              "answers": [
+                "They promised to add a bill of rights protecting individual freedoms after ratification.",
+                "They wrote flyers that they passed out in states that were against ratification.",
+                "They led meetings in every state explaining the need for the Constitution.",
+                "They explained that the preamble to the Constitution guaranteed individual freedom."
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "They promised to add a bill of rights protecting individual freedoms after ratification."
+            },
+            {
+              "prompt": "What do the Ninth and Tenth Amendments do?",
+              "answers": [
+                "limit the powers of the federal government",
+                "specify the number of rights people should have",
+                "cancel parts of the Constitution that were already written",
+                "explain the difference between federal and state constitutions"
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "limit the powers of the federal government"
+            }
+          ],
+          [
+            {
+              "prompt": "What was The Federalist Papers?",
+              "answers": [
+                "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it",
+                "a series of essays on the Articles of Confederation",
+                "a name given to the rough draft of the Constitution before it was ratified",
+                "a list of the names of the Federalists and personal information about each of them"
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it"
+            },
+            {
+              "prompt": "What do the Ninth and Tenth Amendments do?",
+              "answers": [
+                "limit the powers of the federal government",
+                "specify the number of rights people should have",
+                "cancel parts of the Constitution that were already written",
+                "explain the difference between federal and state constitutions"
+              ],
+              "hint": "Review chapter 1 of The Government of the New Nation.",
+              "work": "limit the powers of the federal government"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitfc"
+        ],
+        "sheets": [
+          [
+            [
+              "Under the First Amendment, which of the following can a person do?\nA.  convince someone else to commit violence\nB.  start a political party based on their church\nC.  write a newspaper article telling lies about another person\nD.  post on social media why they think the president is doing a bad job",
+              "D. post on social media why they think the president is doing a bad job — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "What was The Federalist Papers?\nA.  a series of essays on the Articles of Confederation\nB.  a name given to the rough draft of the Constitution before it was ratified\nC.  a list of the names of the Federalists and personal information about each of them\nD.  a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it",
+              "D. a series of newspaper articles written to educate people about the Constitution and get them to vote in favor of it — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "How did John Hancock and James Madison convince Anti-Federalists to vote for ratification of the Constitution?\nA.  They wrote flyers that they passed out in states that were against ratification.\nB.  They led meetings in every state explaining the need for the Constitution.\nC.  They promised to add a bill of rights protecting individual freedoms after ratification.\nD.  They explained that the preamble to the Constitution guaranteed individual freedom.",
+              "C. They promised to add a bill of rights protecting individual freedoms after ratification. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
       }
     },
     "textbook": "Bayou Bridges",
@@ -152632,21 +154276,29 @@ const practiceBooks = {
       "unitaa",
       "unitab",
       "unitac",
+      "unitad",
+      "unitae",
       "unitba",
       "unitbb",
       "unitbc",
       "unitbd",
+      "unitbe",
+      "unitbf",
       "unitca",
       "unitcb",
       "unitcc",
       "unitcd",
       "unitda",
+      "unitdb",
+      "unitdc",
       "unitea",
       "uniteb",
       "unitec",
+      "united",
       "unitfa",
       "unitfb",
-      "unitfc"
+      "unitfc",
+      "unitfd"
     ],
     "version": 1,
     "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. Primrose selected and reformatted assessment items and added reasoning marks and practice. CC BY-NC-SA 4.0.",
@@ -152915,7 +154567,7 @@ const practiceBooks = {
         "title": "Governing the New Nation · 3",
         "example": "Unit 1 · Review 3",
         "pass": [
-          "unitba"
+          "unitad"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -153043,6 +154695,280 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitad": {
+        "title": "Governing the New Nation · 4",
+        "example": "“I walk on untrodden ground.”",
+        "pass": [
+          "unitae"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitac"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A1 · p. 45",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=45"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=66"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 2 A7 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=50"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=22"
+          },
+          {
+            "label": "Q3 · Ch. 1 A2 · p. 45",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=45"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How many executive departments did the first Congress create?",
+              "answers": [
+                "three",
+                "five",
+                "ten",
+                "fifteen"
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "three"
+            },
+            {
+              "prompt": "Which event resulted from disagreements between Alexander Hamilton and Thomas Jefferson?",
+              "answers": [
+                "Two political parties formed.",
+                "Hamilton left the government.",
+                "The men became good friends.",
+                "Washington dismissed both of them."
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "Two political parties formed."
+            }
+          ],
+          [
+            {
+              "prompt": "How many executive departments did the first Congress create?",
+              "answers": [
+                "three",
+                "five",
+                "ten",
+                "fifteen"
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "three"
+            },
+            {
+              "prompt": "Which event resulted from disagreements between Alexander Hamilton and Thomas Jefferson?",
+              "answers": [
+                "Two political parties formed.",
+                "Hamilton left the government.",
+                "The men became good friends.",
+                "Washington dismissed both of them."
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "Two political parties formed."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event resulted from disagreements between Alexander Hamilton and Thomas Jefferson?",
+              "answers": [
+                "Two political parties formed.",
+                "Hamilton left the government.",
+                "The men became good friends.",
+                "Washington dismissed both of them."
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "Two political parties formed."
+            },
+            {
+              "prompt": "What event sparked the Whiskey Rebellion?",
+              "answers": [
+                "a tax placed on whiskey",
+                "a law prohibiting whiskey production",
+                "a limit on how much whiskey could be exported",
+                "a law controlling how whiskey was transported"
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "a tax placed on whiskey"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitac"
+        ],
+        "sheets": [
+          [
+            [
+              "To what was George Washington referring when he said this?\nA.  the lack of precedents for the presidency\nB.  the idea that he would be viewed as a king\nC.  the political rivals that he had to deal with\nD.  the fact that his cabinet did not get along",
+              "A. the lack of precedents for the presidency — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which of the following is true about how the number of electors in the Electoral College is decided for each state? Select the two correct answers.\nA.  It is the same number as the state’s members of Congress.\nB.  It is decided by elected leaders of the state government.\nC.  It is the number of representatives the state has.\nD.  It is based on the past voting record of the state.\nE.  It is based on the population of the state.",
+              "A. It is the same number as the state’s members of Congress. / E. It is based on the population of the state. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "How many executive departments did the first Congress create?\nA.  three\nB.  five\nC.  ten\nD.  fifteen",
+              "A. three — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitae": {
+        "title": "Governing the New Nation · 5",
+        "example": "“The judicial power of the United States is extended to all cases arising under the constitution.” —John Marshall, Marbury v. Madison (1803)",
+        "pass": [
+          "unitba"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitad"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=22",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A10 · p. 51",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=51"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=66"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=22"
+          },
+          {
+            "label": "Q2 · Ch. 1 A2 · p. 45",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=45"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-student-reader.pdf?sfvrsn=4f446118_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A5 · p. 46",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-governing-the-new-nation-teacher-guide.pdf?sfvrsn=48446118_0#page=46"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How many executive departments did the first Congress create?",
+              "answers": [
+                "three",
+                "five",
+                "ten",
+                "fifteen"
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "three"
+            },
+            {
+              "prompt": "Which event resulted from disagreements between Alexander Hamilton and Thomas Jefferson?",
+              "answers": [
+                "Two political parties formed.",
+                "Hamilton left the government.",
+                "The men became good friends.",
+                "Washington dismissed both of them."
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "Two political parties formed."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event resulted from disagreements between Alexander Hamilton and Thomas Jefferson?",
+              "answers": [
+                "Two political parties formed.",
+                "Hamilton left the government.",
+                "The men became good friends.",
+                "Washington dismissed both of them."
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "Two political parties formed."
+            },
+            {
+              "prompt": "What event sparked the Whiskey Rebellion?",
+              "answers": [
+                "a tax placed on whiskey",
+                "a law prohibiting whiskey production",
+                "a limit on how much whiskey could be exported",
+                "a law controlling how whiskey was transported"
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "a tax placed on whiskey"
+            }
+          ],
+          [
+            {
+              "prompt": "How many executive departments did the first Congress create?",
+              "answers": [
+                "three",
+                "five",
+                "ten",
+                "fifteen"
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "three"
+            },
+            {
+              "prompt": "What event sparked the Whiskey Rebellion?",
+              "answers": [
+                "a tax placed on whiskey",
+                "a law prohibiting whiskey production",
+                "a limit on how much whiskey could be exported",
+                "a law controlling how whiskey was transported"
+              ],
+              "hint": "Review chapter 1 of Governing the New Nation.",
+              "work": "a tax placed on whiskey"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitad"
+        ],
+        "sheets": [
+          [
+            [
+              "To what precedent is Justice John Marshall referring to here?\nA.  court appointments\nB.  judicial review\nC.  the Electoral College\nD.  the supremacy clause",
+              "B. judicial review — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "How many executive departments did the first Congress create?\nA.  three\nB.  five\nC.  ten\nD.  fifteen",
+              "A. three — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which event resulted from disagreements between Alexander Hamilton and Thomas Jefferson?\nA.  Two political parties formed.\nB.  Hamilton left the government.\nC.  The men became good friends.\nD.  Washington dismissed both of them.",
+              "A. Two political parties formed. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitba": {
         "title": "Growth of the New Nation · 1",
         "example": "Unit 2 · Review 1",
@@ -153054,7 +154980,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitac"
+          "unitae"
         ],
         "generated": true,
         "lesson": "Unit 2 · Student Reader",
@@ -153156,7 +155082,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitac"
+          "unitae"
         ],
         "sheets": [
           [
@@ -153451,7 +155377,7 @@ const practiceBooks = {
         "title": "Growth of the New Nation · 4",
         "example": "Unit 2 · Review 4",
         "pass": [
-          "unitca"
+          "unitbe"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -153579,6 +155505,284 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitbe": {
+        "title": "Growth of the New Nation · 5",
+        "example": "Unit 2 · Review 5",
+        "pass": [
+          "unitbf"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitbd"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=18",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A1 · p. 52",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=52"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=74"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=18"
+          },
+          {
+            "label": "Q2 · Ch. 2 A9 · p. 55",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=55"
+          },
+          {
+            "label": "Q3 · Ch. 3 A3 · p. 56",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=56"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How did Daniel Boone help encourage settlement of the West?",
+              "answers": [
+                "He cleared a pass through the Appalachian Mountains.",
+                "He led wagon trains out west.",
+                "He traveled around and spoke about the West.",
+                "He helped build the first railroad through Kentucky."
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "He cleared a pass through the Appalachian Mountains."
+            },
+            {
+              "prompt": "What was primary purpose of the Dunbar-Hunter expedition?",
+              "answers": [
+                "To chart the course of the Red River and the Arkansas River",
+                "To mine valuable minerals like iron and silver",
+                "To discover new energy sources",
+                "To plant new crops in the Mississippi Delta"
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "To chart the course of the Red River and the Arkansas River"
+            }
+          ],
+          [
+            {
+              "prompt": "How did Daniel Boone help encourage settlement of the West?",
+              "answers": [
+                "He cleared a pass through the Appalachian Mountains.",
+                "He led wagon trains out west.",
+                "He traveled around and spoke about the West.",
+                "He helped build the first railroad through Kentucky."
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "He cleared a pass through the Appalachian Mountains."
+            },
+            {
+              "prompt": "What was primary purpose of the Dunbar-Hunter expedition?",
+              "answers": [
+                "To chart the course of the Red River and the Arkansas River",
+                "To mine valuable minerals like iron and silver",
+                "To discover new energy sources",
+                "To plant new crops in the Mississippi Delta"
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "To chart the course of the Red River and the Arkansas River"
+            }
+          ],
+          [
+            {
+              "prompt": "How did Daniel Boone help encourage settlement of the West?",
+              "answers": [
+                "He cleared a pass through the Appalachian Mountains.",
+                "He led wagon trains out west.",
+                "He traveled around and spoke about the West.",
+                "He helped build the first railroad through Kentucky."
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "He cleared a pass through the Appalachian Mountains."
+            },
+            {
+              "prompt": "What was primary purpose of the Dunbar-Hunter expedition?",
+              "answers": [
+                "To chart the course of the Red River and the Arkansas River",
+                "To mine valuable minerals like iron and silver",
+                "To discover new energy sources",
+                "To plant new crops in the Mississippi Delta"
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "To chart the course of the Red River and the Arkansas River"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitbd"
+        ],
+        "sheets": [
+          [
+            [
+              "What happened to the Spanish fort at Baton Rouge? Select the two correct answers.\nA.  American settlers revolted and overthrew the Spanish.\nB.  It was destroyed during an uprising led by Charles Deslondes.\nC.  The United States annexed the region where it was located.\nD.  It was sold to the United States as part of the Louisiana Purchase.\nE.  It was incorporated into the Neutral Ground between the United States and New Spain.",
+              "A. American settlers revolted and overthrew the Spanish. / C. The United States annexed the region where it was located. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which of the following statements describe Julien de Lallande Poydras’s role in Louisiana history? Select the two correct answers.\nA.  He was the first governor of the state of Louisiana.\nB.  He led Louisiana’s first constitutional convention.\nC.  He negotiated Louisiana’s admission to the United States.\nD.  He served as president of the legislative council of Orleans Territory.\nE.  He determined the border between Orleans Territory and the District of Louisiana.",
+              "B. He led Louisiana’s first constitutional convention. / D. He served as president of the legislative council of Orleans Territory. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which of the following phrases describe the “war hawks” associated with the War of 1812? Select the two correct answers.\nA.  Native Americans who fought during the War of 1812\nB.  young men who had not taken part in the American Revolution\nC.  congressional politicians who wanted to enter the War of 1812\nD.  pirates who took part in the War of 1812 by bypassing blockades\nE.  British troops who burned American cities and destroyed American artifacts",
+              "B. young men who had not taken part in the American Revolution / C. congressional politicians who wanted to enter the War of 1812 — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitbf": {
+        "title": "Growth of the New Nation · 6",
+        "example": "Unit 2 · Review 6",
+        "pass": [
+          "unitca"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitbe"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 3 A10 · p. 60",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=60"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=74"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30"
+          },
+          {
+            "label": "Q2 · Ch. 1 A1 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=48"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=73"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A2 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=48"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How did Daniel Boone help encourage settlement of the West?",
+              "answers": [
+                "He cleared a pass through the Appalachian Mountains.",
+                "He led wagon trains out west.",
+                "He traveled around and spoke about the West.",
+                "He helped build the first railroad through Kentucky."
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "He cleared a pass through the Appalachian Mountains."
+            },
+            {
+              "prompt": "What was primary purpose of the Dunbar-Hunter expedition?",
+              "answers": [
+                "To chart the course of the Red River and the Arkansas River",
+                "To mine valuable minerals like iron and silver",
+                "To discover new energy sources",
+                "To plant new crops in the Mississippi Delta"
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "To chart the course of the Red River and the Arkansas River"
+            }
+          ],
+          [
+            {
+              "prompt": "What was primary purpose of the Dunbar-Hunter expedition?",
+              "answers": [
+                "To chart the course of the Red River and the Arkansas River",
+                "To mine valuable minerals like iron and silver",
+                "To discover new energy sources",
+                "To plant new crops in the Mississippi Delta"
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "To chart the course of the Red River and the Arkansas River"
+            },
+            {
+              "prompt": "How did Sacagawea help Lewis and Clark?",
+              "answers": [
+                "She acted as a guide and interpreter.",
+                "She took care of their children.",
+                "She told them how to stay warm in the winter.",
+                "She made maps for them to give to the president."
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "She acted as a guide and interpreter."
+            }
+          ],
+          [
+            {
+              "prompt": "How did Daniel Boone help encourage settlement of the West?",
+              "answers": [
+                "He cleared a pass through the Appalachian Mountains.",
+                "He led wagon trains out west.",
+                "He traveled around and spoke about the West.",
+                "He helped build the first railroad through Kentucky."
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "He cleared a pass through the Appalachian Mountains."
+            },
+            {
+              "prompt": "How did Sacagawea help Lewis and Clark?",
+              "answers": [
+                "She acted as a guide and interpreter.",
+                "She took care of their children.",
+                "She told them how to stay warm in the winter.",
+                "She made maps for them to give to the president."
+              ],
+              "hint": "Review chapter 1 of Growth of the New Nation.",
+              "work": "She acted as a guide and interpreter."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitbe"
+        ],
+        "sheets": [
+          [
+            [
+              "Which political parties emerged in the 1820s? Select the two correct answers.\nA.  the Whig Party\nB.  the Federalist Party\nC.  the Democratic Party\nD.  the Anti-Federalist Party\nE.  the Democratic-Republican Party",
+              "A. the Whig Party / D. the Anti-Federalist Party — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "How did Daniel Boone help encourage settlement of the West?\nA.  He led wagon trains out west.\nB.  He traveled around and spoke about the West.\nC.  He helped build the first railroad through Kentucky.\nD.  He cleared a pass through the Appalachian Mountains.",
+              "D. He cleared a pass through the Appalachian Mountains. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "What was primary purpose of the Dunbar-Hunter expedition?\nA.  To chart the course of the Red River and the Arkansas River\nB.  To mine valuable minerals like iron and silver\nC.  To discover new energy sources\nD.  To plant new crops in the Mississippi Delta",
+              "A. To chart the course of the Red River and the Arkansas River — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitca": {
         "title": "The Developing and Expanding Nation · 1",
         "example": "Unit 3 · Review 1",
@@ -153590,7 +155794,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitbd"
+          "unitbf"
         ],
         "generated": true,
         "lesson": "Unit 3 · Student Reader",
@@ -153692,7 +155896,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitbd"
+          "unitbf"
         ],
         "sheets": [
           [
@@ -154123,7 +156327,7 @@ const practiceBooks = {
         "title": "A New Spirit of Change · 1",
         "example": "Unit 4 · Review 1",
         "pass": [
-          "unitea"
+          "unitdb"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -154255,6 +156459,280 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitdb": {
+        "title": "A New Spirit of Change · 2",
+        "example": "the Declaration of Sentiments — “We hold these truths to be self-evident: that all men and women are created equal.”",
+        "pass": [
+          "unitdc"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitda"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A4 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=48"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=72"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A3 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=48"
+          },
+          {
+            "label": "Q3 · Ch. 2 A6 · p. 54",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=54"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=24"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which problem did Horace Mann seek to address through his work as a reformer?",
+              "answers": [
+                "Public schools were not commonplace, and the ones that existed were not very good.",
+                "Slavery was an institution in the South.",
+                "Women did not have equal rights with men and were not allowed to vote.",
+                "Effective treatments for mental illness were nonexistent in the era, and many people who were unwell were housed in prisons rather than hospitals or asylums."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "Public schools were not commonplace, and the ones that existed were not very good."
+            },
+            {
+              "prompt": "Why was Dorothea Dix inspired to fight for mental health reform?",
+              "answers": [
+                "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill.",
+                "She experienced mental health struggles of her own.",
+                "She believed alcohol was the cause of many social problems and mental illnesses.",
+                "She discovered that poor children were more likely to end up in asylums than wealthy children."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill."
+            }
+          ],
+          [
+            {
+              "prompt": "Which problem did Horace Mann seek to address through his work as a reformer?",
+              "answers": [
+                "Public schools were not commonplace, and the ones that existed were not very good.",
+                "Slavery was an institution in the South.",
+                "Women did not have equal rights with men and were not allowed to vote.",
+                "Effective treatments for mental illness were nonexistent in the era, and many people who were unwell were housed in prisons rather than hospitals or asylums."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "Public schools were not commonplace, and the ones that existed were not very good."
+            },
+            {
+              "prompt": "Why was Dorothea Dix inspired to fight for mental health reform?",
+              "answers": [
+                "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill.",
+                "She experienced mental health struggles of her own.",
+                "She believed alcohol was the cause of many social problems and mental illnesses.",
+                "She discovered that poor children were more likely to end up in asylums than wealthy children."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill."
+            }
+          ],
+          [
+            {
+              "prompt": "Which problem did Horace Mann seek to address through his work as a reformer?",
+              "answers": [
+                "Public schools were not commonplace, and the ones that existed were not very good.",
+                "Slavery was an institution in the South.",
+                "Women did not have equal rights with men and were not allowed to vote.",
+                "Effective treatments for mental illness were nonexistent in the era, and many people who were unwell were housed in prisons rather than hospitals or asylums."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "Public schools were not commonplace, and the ones that existed were not very good."
+            },
+            {
+              "prompt": "Why was Dorothea Dix inspired to fight for mental health reform?",
+              "answers": [
+                "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill.",
+                "She experienced mental health struggles of her own.",
+                "She believed alcohol was the cause of many social problems and mental illnesses.",
+                "She discovered that poor children were more likely to end up in asylums than wealthy children."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitda"
+        ],
+        "sheets": [
+          [
+            [
+              "Which belief does this quote emphasize?\nA.  Men do not want women to be equal.\nB.  Men and women should have equal rights.\nC.  Women should have more rights than men.\nD.  Women should be treated differently from men.",
+              "B. Men and women should have equal rights. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "How did the World Anti-Slavery Convention lead to a fight for women’s rights? Select the two correct answers.\nA.  The convention declared that women also experienced a form of enslavement.\nB.  Reformers were outraged by the treatment of women at the convention.\nC.  Women were denied equal access to the convention despite being active abolitionists.\nD.  The convention expelled women from the abolitionist movement.\nE.  Representatives insisted on admitting women as leaders of the abolitionist movement.",
+              "B. Reformers were outraged by the treatment of women at the convention. / C. Women were denied equal access to the convention despite being active abolitionists. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which changes were direct results of the Compromise of 1850? Select the two correct answers.\nA.  The Fugitive Slave Law was repealed.\nB.  The slave trade was banned in Washington, D.C.\nC.  California was admitted to the Union as a free state.\nD.  The federal government banned slavery in all new territories.\nE.  The people of each territory would decide the issue of slavery for themselves.",
+              "B. The slave trade was banned in Washington, D.C. / C. California was admitted to the Union as a free state. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitdc": {
+        "title": "A New Spirit of Change · 3",
+        "example": "Unit 4 · Review 3",
+        "pass": [
+          "unitea"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitdb"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=24",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A7 · p. 54",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=54"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=72"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=24"
+          },
+          {
+            "label": "Q2 · Ch. 1 A9 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=50"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A10 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=50"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which problem did Horace Mann seek to address through his work as a reformer?",
+              "answers": [
+                "Public schools were not commonplace, and the ones that existed were not very good.",
+                "Slavery was an institution in the South.",
+                "Women did not have equal rights with men and were not allowed to vote.",
+                "Effective treatments for mental illness were nonexistent in the era, and many people who were unwell were housed in prisons rather than hospitals or asylums."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "Public schools were not commonplace, and the ones that existed were not very good."
+            },
+            {
+              "prompt": "Why was Dorothea Dix inspired to fight for mental health reform?",
+              "answers": [
+                "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill.",
+                "She experienced mental health struggles of her own.",
+                "She believed alcohol was the cause of many social problems and mental illnesses.",
+                "She discovered that poor children were more likely to end up in asylums than wealthy children."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill."
+            }
+          ],
+          [
+            {
+              "prompt": "Why was Dorothea Dix inspired to fight for mental health reform?",
+              "answers": [
+                "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill.",
+                "She experienced mental health struggles of her own.",
+                "She believed alcohol was the cause of many social problems and mental illnesses.",
+                "She discovered that poor children were more likely to end up in asylums than wealthy children."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill."
+            },
+            {
+              "prompt": "What was the outcome of John Brown’s raid at Harpers Ferry in 1859?",
+              "answers": [
+                "the capture and execution of John Brown and associates",
+                "the successful capture and permanent control of the arsenal by John Brown’s group",
+                "the peaceful negotiation and resolution of the conflict without any casualties",
+                "a large-scale slave revolt that spread throughout the South"
+              ],
+              "hint": "Review chapter 2 of A New Spirit of Change.",
+              "work": "the capture and execution of John Brown and associates"
+            }
+          ],
+          [
+            {
+              "prompt": "Which problem did Horace Mann seek to address through his work as a reformer?",
+              "answers": [
+                "Public schools were not commonplace, and the ones that existed were not very good.",
+                "Slavery was an institution in the South.",
+                "Women did not have equal rights with men and were not allowed to vote.",
+                "Effective treatments for mental illness were nonexistent in the era, and many people who were unwell were housed in prisons rather than hospitals or asylums."
+              ],
+              "hint": "Review chapter 1 of A New Spirit of Change.",
+              "work": "Public schools were not commonplace, and the ones that existed were not very good."
+            },
+            {
+              "prompt": "What was the outcome of John Brown’s raid at Harpers Ferry in 1859?",
+              "answers": [
+                "the capture and execution of John Brown and associates",
+                "the successful capture and permanent control of the arsenal by John Brown’s group",
+                "the peaceful negotiation and resolution of the conflict without any casualties",
+                "a large-scale slave revolt that spread throughout the South"
+              ],
+              "hint": "Review chapter 2 of A New Spirit of Change.",
+              "work": "the capture and execution of John Brown and associates"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitdb"
+        ],
+        "sheets": [
+          [
+            [
+              "How did enslaved people resist slavery? Select the two correct answers.\nA.  organized rebellions\nB.  speaking in code language\nC.  silent protests and hunger strikes\nD.  written petitions to the government\nE.  breaking tools and working slowly",
+              "A. organized rebellions / E. breaking tools and working slowly — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which problem did Horace Mann seek to address through his work as a reformer?\nA.  Slavery was an institution in the South.\nB.  Women did not have equal rights with men and were not allowed to vote.\nC.  Public schools were not commonplace, and the ones that existed were not very good.\nD.  Effective treatments for mental illness were nonexistent in the era, and many people who were unwell were housed in prisons rather than hospitals or asylums.",
+              "C. Public schools were not commonplace, and the ones that existed were not very good. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Why was Dorothea Dix inspired to fight for mental health reform?\nA.  She experienced mental health struggles of her own.\nB.  She believed alcohol was the cause of many social problems and mental illnesses.\nC.  She discovered that poor children were more likely to end up in asylums than wealthy children.\nD.  She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill.",
+              "D. She witnessed the dire conditions of prisoners who had not committed crimes but were mentally ill. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitea": {
         "title": "A Nation at War · 1",
         "example": "Unit 5 · Review 1",
@@ -154266,7 +156744,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitda"
+          "unitdc"
         ],
         "generated": true,
         "lesson": "Unit 5 · Student Reader",
@@ -154368,7 +156846,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitda"
+          "unitdc"
         ],
         "sheets": [
           [
@@ -154523,7 +157001,7 @@ const practiceBooks = {
         "title": "A Nation at War · 3",
         "example": "Unit 5 · Review 3",
         "pass": [
-          "unitfa"
+          "united"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -154651,6 +157129,139 @@ const practiceBooks = {
           ]
         ]
       },
+      "united": {
+        "title": "A Nation at War · 4",
+        "example": "Unit 5 · Review 4",
+        "pass": [
+          "unitfa"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitec"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-student-reader.pdf?sfvrsn=236b6118_2#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A7 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=50"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=76"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-student-reader.pdf?sfvrsn=236b6118_2#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A8 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=50"
+          },
+          {
+            "label": "Q3 · Ch. 1 A9 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=50"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which state was first to secede from the Union?",
+              "answers": [
+                "South Carolina",
+                "Arkansas",
+                "Georgia",
+                "Virginia"
+              ],
+              "hint": "Review chapter 1 of A Nation at War.",
+              "work": "South Carolina"
+            },
+            {
+              "prompt": "Which event made secession more popular among Louisianans?",
+              "answers": [
+                "the election of President Abraham Lincoln",
+                "the seizure of the mint in New Orleans",
+                "the impeachment of Governor Thomas O. Moore",
+                "the formation of the Confederate States of America"
+              ],
+              "hint": "Review chapter 1 of A Nation at War.",
+              "work": "the election of President Abraham Lincoln"
+            }
+          ],
+          [
+            {
+              "prompt": "Which event made secession more popular among Louisianans?",
+              "answers": [
+                "the election of President Abraham Lincoln",
+                "the seizure of the mint in New Orleans",
+                "the impeachment of Governor Thomas O. Moore",
+                "the formation of the Confederate States of America"
+              ],
+              "hint": "Review chapter 1 of A Nation at War.",
+              "work": "the election of President Abraham Lincoln"
+            },
+            {
+              "prompt": "Why did Confederate states take over U.S. forts, arsenals, and post offices?",
+              "answers": [
+                "They believed the U.S. government no longer had any rights within their states.",
+                "They worried the U.S. government would encourage enslaved people to rebel.",
+                "They had no other way of defending themselves from a Union invasion.",
+                "They needed ways to print money to fund a war against the Union."
+              ],
+              "hint": "Review chapter 1 of A Nation at War.",
+              "work": "They believed the U.S. government no longer had any rights within their states."
+            }
+          ],
+          [
+            {
+              "prompt": "Which state was first to secede from the Union?",
+              "answers": [
+                "South Carolina",
+                "Arkansas",
+                "Georgia",
+                "Virginia"
+              ],
+              "hint": "Review chapter 1 of A Nation at War.",
+              "work": "South Carolina"
+            },
+            {
+              "prompt": "Why did Confederate states take over U.S. forts, arsenals, and post offices?",
+              "answers": [
+                "They believed the U.S. government no longer had any rights within their states.",
+                "They worried the U.S. government would encourage enslaved people to rebel.",
+                "They had no other way of defending themselves from a Union invasion.",
+                "They needed ways to print money to fund a war against the Union."
+              ],
+              "hint": "Review chapter 1 of A Nation at War.",
+              "work": "They believed the U.S. government no longer had any rights within their states."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitec"
+        ],
+        "sheets": [
+          [
+            [
+              "Which promises were part of the Republican platform during the presidential election of 1860? Select the two correct answers.\nA.  to guarantee slavery wherever it currently exists\nB.  to prevent slavery from spreading to the territories\nC.  to expand slavery into all areas of the country\nD.  to allow the territories to decide the issue of slavery through popular sovereignty\nE.  to allow individual states to decide the issue of slavery through states’ rights",
+              "A. to guarantee slavery wherever it currently exists / B. to prevent slavery from spreading to the territories — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which state was first to secede from the Union?\nA.  Arkansas\nB.  Georgia\nC.  South Carolina\nD.  Virginia",
+              "C. South Carolina — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which event made secession more popular among Louisianans?\nA.  the seizure of the mint in New Orleans\nB.  the election of President Abraham Lincoln\nC.  the impeachment of Governor Thomas O. Moore\nD.  the formation of the Confederate States of America",
+              "B. the election of President Abraham Lincoln — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitfa": {
         "title": "Reconstructing the Nation · 1",
         "example": "Unit 6 · Review 1",
@@ -154662,7 +157273,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitec"
+          "united"
         ],
         "generated": true,
         "lesson": "Unit 6 · Student Reader",
@@ -154764,7 +157375,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitec"
+          "united"
         ],
         "sheets": [
           [
@@ -154927,7 +157538,7 @@ const practiceBooks = {
         "title": "Reconstructing the Nation · 3",
         "example": "Unit 6 · Review 3",
         "pass": [
-          "finish"
+          "unitfd"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -155058,6 +157669,139 @@ const practiceBooks = {
             ]
           ]
         ]
+      },
+      "unitfd": {
+        "title": "Reconstructing the Nation · 4",
+        "example": "Unit 6 · Review 4",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitfc"
+        ],
+        "generated": true,
+        "lesson": "Unit 6 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A4 · p. 57",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=57"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=83"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A1 · p. 56",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=56"
+          },
+          {
+            "label": "Q3 · Ch. 1 A3 · p. 57",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=57"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which of the following was a provision of the Wade-Davis Bill?",
+              "answers": [
+                "African Americans would receive equal rights under the law.",
+                "Former Confederates would be stripped of their U.S. citizenship.",
+                "Formerly enslaved people would each receive government land to farm.",
+                "Ten percent of a state’s voters would have to swear a loyalty oath to the Union."
+              ],
+              "hint": "Review chapter 1 of Reconstructing the Nation.",
+              "work": "African Americans would receive equal rights under the law."
+            },
+            {
+              "prompt": "How did congressional Republicans react to Andrew Johnson’s Presidential Reconstruction plan?",
+              "answers": [
+                "They thought the plan was far too lenient on the Southern states.",
+                "They supported the idea that the Union should be restored quickly.",
+                "They believed the plan forced Southern states to make too many changes.",
+                "They were pleasantly surprised by Johnson’s views on civil rights for African Americans."
+              ],
+              "hint": "Review chapter 1 of Reconstructing the Nation.",
+              "work": "They thought the plan was far too lenient on the Southern states."
+            }
+          ],
+          [
+            {
+              "prompt": "How did congressional Republicans react to Andrew Johnson’s Presidential Reconstruction plan?",
+              "answers": [
+                "They thought the plan was far too lenient on the Southern states.",
+                "They supported the idea that the Union should be restored quickly.",
+                "They believed the plan forced Southern states to make too many changes.",
+                "They were pleasantly surprised by Johnson’s views on civil rights for African Americans."
+              ],
+              "hint": "Review chapter 1 of Reconstructing the Nation.",
+              "work": "They thought the plan was far too lenient on the Southern states."
+            },
+            {
+              "prompt": "What did the Fourteenth Amendment do?",
+              "answers": [
+                "It made all formerly enslaved people citizens of the United States.",
+                "It banned private ownership of enslaved individuals.",
+                "It granted voting rights to African Americans over the age of eighteen.",
+                "It required all employers to pay employees equal pay for equal work."
+              ],
+              "hint": "Review chapter 1 of Reconstructing the Nation.",
+              "work": "It made all formerly enslaved people citizens of the United States."
+            }
+          ],
+          [
+            {
+              "prompt": "Which of the following was a provision of the Wade-Davis Bill?",
+              "answers": [
+                "African Americans would receive equal rights under the law.",
+                "Former Confederates would be stripped of their U.S. citizenship.",
+                "Formerly enslaved people would each receive government land to farm.",
+                "Ten percent of a state’s voters would have to swear a loyalty oath to the Union."
+              ],
+              "hint": "Review chapter 1 of Reconstructing the Nation.",
+              "work": "African Americans would receive equal rights under the law."
+            },
+            {
+              "prompt": "What did the Fourteenth Amendment do?",
+              "answers": [
+                "It made all formerly enslaved people citizens of the United States.",
+                "It banned private ownership of enslaved individuals.",
+                "It granted voting rights to African Americans over the age of eighteen.",
+                "It required all employers to pay employees equal pay for equal work."
+              ],
+              "hint": "Review chapter 1 of Reconstructing the Nation.",
+              "work": "It made all formerly enslaved people citizens of the United States."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitfc"
+        ],
+        "sheets": [
+          [
+            [
+              "Which of the following statements about Black Codes are accurate? Select the two correct answers.\nA.  Black Codes repealed the Thirteenth and Fourteenth Amendments throughout the South.\nB.  Black Codes were intended to keep African Americans as close to enslavement as possible.\nC.  Black Codes limited the rights of African Americans to own property, conduct business, and travel freely.\nD.  Black Codes were an attempt by Republicans to increase the political participation of formerly enslaved people.\nE.  Under Congressional Reconstruction, Southern states had to pass Black Codes in order to be readmitted to the Union.",
+              "B. Black Codes were intended to keep African Americans as close to enslavement as possible. / C. Black Codes limited the rights of African Americans to own property, conduct business, and travel freely. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which of the following was a provision of the Wade-Davis Bill?\nA.  Former Confederates would be stripped of their U.S. citizenship.\nB.  African Americans would receive equal rights under the law.\nC.  Formerly enslaved people would each receive government land to farm.\nD.  Ten percent of a state’s voters would have to swear a loyalty oath to the Union.",
+              "B. African Americans would receive equal rights under the law. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "How did congressional Republicans react to Andrew Johnson’s Presidential Reconstruction plan?\nA.  They thought the plan was far too lenient on the Southern states.\nB.  They supported the idea that the Union should be restored quickly.\nC.  They believed the plan forced Southern states to make too many changes.\nD.  They were pleasantly surprised by Johnson’s views on civil rights for African Americans.",
+              "A. They thought the plan was far too lenient on the Southern states. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
       }
     },
     "textbook": "Bayou Bridges",
@@ -155087,8 +157831,11 @@ const practiceBooks = {
       "unitaa",
       "unitab",
       "unitac",
+      "unitad",
       "unitba",
       "unitbb",
+      "unitbc",
+      "unitbd",
       "unitca",
       "unitcb",
       "unitcc",
@@ -155096,17 +157843,23 @@ const practiceBooks = {
       "unitdb",
       "unitdc",
       "unitdd",
+      "unitde",
+      "unitdf",
       "unitea",
       "uniteb",
       "unitec",
       "united",
+      "unitee",
       "unitfa",
       "unitfb",
       "unitfc",
       "unitfd",
       "unitfe",
+      "unitff",
+      "unitfg",
       "unitga",
-      "unitgb"
+      "unitgb",
+      "unitgc"
     ],
     "version": 1,
     "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) and the additions from the Louisiana Department of Education, made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation or the Louisiana Department of Education endorses this work. Primrose selected and reformatted assessment items and added reasoning marks and practice. CC BY-NC-SA 4.0.",
@@ -155379,7 +158132,7 @@ const practiceBooks = {
         "title": "A Nation in Conflict · 3",
         "example": "Unit 1 · Review 3",
         "pass": [
-          "unitba"
+          "unitad"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -155507,6 +158260,143 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitad": {
+        "title": "A Nation in Conflict · 4",
+        "example": "“If the civil and political rights of both races be equal, one cannot be inferior to the other civilly or politically. If one race be inferior to the other socially, the Constitution of the United States cannot put them upon the same plane.” —Justice Brown, Plessy v. Ferguson",
+        "pass": [
+          "unitba"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitac"
+        ],
+        "generated": true,
+        "lesson": "Unit 1 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=24",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A3 · p. 51",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=51"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=70"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=24"
+          },
+          {
+            "label": "Q2 · Ch. 1 A8 · p. 49",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=49"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A1 · p. 46",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=46"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "What did historian Frederick Jackson Turner think was most important in the development of American history?",
+              "answers": [
+                "the frontier",
+                "voting rights",
+                "the railroad",
+                "cattle"
+              ],
+              "hint": "Review chapter 1 of A Nation in Conflict.",
+              "work": "the frontier"
+            },
+            {
+              "prompt": "What set the events of the Sand Creek Massacre in motion?",
+              "answers": [
+                "A rumor spread that Native Americans were responsible for the murder of a mining family.",
+                "Native American leaders took the governor up on his offer of protection and food.",
+                "Native American leaders voluntarily left Fort Lyon to relocate to Sand Creek.",
+                "U.S. troops were sent to Sand Creek."
+              ],
+              "hint": "Review chapter 1 of A Nation in Conflict.",
+              "work": "A rumor spread that Native Americans were responsible for the murder of a mining family."
+            }
+          ],
+          [
+            {
+              "prompt": "What did historian Frederick Jackson Turner think was most important in the development of American history?",
+              "answers": [
+                "the frontier",
+                "voting rights",
+                "the railroad",
+                "cattle"
+              ],
+              "hint": "Review chapter 1 of A Nation in Conflict.",
+              "work": "the frontier"
+            },
+            {
+              "prompt": "What set the events of the Sand Creek Massacre in motion?",
+              "answers": [
+                "A rumor spread that Native Americans were responsible for the murder of a mining family.",
+                "Native American leaders took the governor up on his offer of protection and food.",
+                "Native American leaders voluntarily left Fort Lyon to relocate to Sand Creek.",
+                "U.S. troops were sent to Sand Creek."
+              ],
+              "hint": "Review chapter 1 of A Nation in Conflict.",
+              "work": "A rumor spread that Native Americans were responsible for the murder of a mining family."
+            }
+          ],
+          [
+            {
+              "prompt": "What set the events of the Sand Creek Massacre in motion?",
+              "answers": [
+                "A rumor spread that Native Americans were responsible for the murder of a mining family.",
+                "Native American leaders took the governor up on his offer of protection and food.",
+                "Native American leaders voluntarily left Fort Lyon to relocate to Sand Creek.",
+                "U.S. troops were sent to Sand Creek."
+              ],
+              "hint": "Review chapter 1 of A Nation in Conflict.",
+              "work": "A rumor spread that Native Americans were responsible for the murder of a mining family."
+            },
+            {
+              "prompt": "Why did the United States government break the Second Treaty of Fort Laramie?",
+              "answers": [
+                "Gold was discovered in the Black Hills.",
+                "General Custer was killed in battle.",
+                "Native American leaders threatened to start a war.",
+                "Sitting Bull claimed the Montana Territory for the Sioux."
+              ],
+              "hint": "Review chapter 1 of A Nation in Conflict.",
+              "work": "Gold was discovered in the Black Hills."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitac"
+        ],
+        "sheets": [
+          [
+            [
+              "What practice is referred to in this excerpt?\nA.  public education\nB.  separate but equal\nC.  granting citizenship\nD.  political disenfranchisement",
+              "B. separate but equal — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "What were the consequences of the Dawes Act for Native Americans? Select the two correct answers.\nA.  Sitting Bull was arrested by the Bureau of Indian Affairs.\nB.  The Sioux people tried to protect Sitting Bull from arrest.\nC.  Native Americans had to abandon their communal way of life.\nD.  American officials banned the Ghost Dance in Dakota Territory.\nE.  Many Native Americans sold their land to white settlers for less than the land was worth.",
+              "C. Native Americans had to abandon their communal way of life. / E. Many Native Americans sold their land to white settlers for less than the land was worth. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "What did historian Frederick Jackson Turner think was most important in the development of American history?\nA.  voting rights\nB.  the railroad\nC.  the frontier\nD.  cattle",
+              "C. the frontier — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitba": {
         "title": "The Changing Nation · 1",
         "example": "Unit 2 · Review 1",
@@ -155518,7 +158408,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitac"
+          "unitad"
         ],
         "generated": true,
         "lesson": "Unit 2 · Student Reader",
@@ -155624,7 +158514,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitac"
+          "unitad"
         ],
         "sheets": [
           [
@@ -155647,7 +158537,7 @@ const practiceBooks = {
         "title": "The Changing Nation · 2",
         "example": "Unit 2 · Review 2",
         "pass": [
-          "unitca"
+          "unitbc"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -155775,6 +158665,280 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitbc": {
+        "title": "The Changing Nation · 3",
+        "example": "“You shall not press down upon the brow of labor this crown of thorns; you shall not crucify mankind upon a cross of gold.”",
+        "pass": [
+          "unitbd"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitbb"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=28",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A4 · p. 70",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=70"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=98"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=28"
+          },
+          {
+            "label": "Q2 · Ch. 3 A10 · p. 78",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=78"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40"
+          },
+          {
+            "label": "Q3 · Ch. 3 A11 · p. 79",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=79"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Why is Madam C. J. Walker significant?",
+              "answers": [
+                "She was a role model for self-made women entrepreneurs.",
+                "She organized a labor union for garment workers.",
+                "She started a successful business producing clothing.",
+                "She donated hundreds of millions of dollars to build libraries."
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "She was a role model for self-made women entrepreneurs."
+            },
+            {
+              "prompt": "What was one goal of collective bargaining?",
+              "answers": [
+                "to obtain better working conditions",
+                "to teach a trade to unskilled workers",
+                "to obtain injunctions against business owners",
+                "to force business owners to meet worker demands"
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "to obtain better working conditions"
+            }
+          ],
+          [
+            {
+              "prompt": "Why is Madam C. J. Walker significant?",
+              "answers": [
+                "She was a role model for self-made women entrepreneurs.",
+                "She organized a labor union for garment workers.",
+                "She started a successful business producing clothing.",
+                "She donated hundreds of millions of dollars to build libraries."
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "She was a role model for self-made women entrepreneurs."
+            },
+            {
+              "prompt": "What was one goal of collective bargaining?",
+              "answers": [
+                "to obtain better working conditions",
+                "to teach a trade to unskilled workers",
+                "to obtain injunctions against business owners",
+                "to force business owners to meet worker demands"
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "to obtain better working conditions"
+            }
+          ],
+          [
+            {
+              "prompt": "Why is Madam C. J. Walker significant?",
+              "answers": [
+                "She was a role model for self-made women entrepreneurs.",
+                "She organized a labor union for garment workers.",
+                "She started a successful business producing clothing.",
+                "She donated hundreds of millions of dollars to build libraries."
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "She was a role model for self-made women entrepreneurs."
+            },
+            {
+              "prompt": "What was one goal of collective bargaining?",
+              "answers": [
+                "to obtain better working conditions",
+                "to teach a trade to unskilled workers",
+                "to obtain injunctions against business owners",
+                "to force business owners to meet worker demands"
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "to obtain better working conditions"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitbb"
+        ],
+        "sheets": [
+          [
+            [
+              "Which statement would the speaker of the quote agree with?\nA.  Farmers need a way to print their own money.\nB.  Farmers need a place to socialize with each other.\nC.  The United States government should adopt bimetallism.\nD.  The United States government should buy surplus crops.",
+              "C. The United States government should adopt bimetallism. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which individual’s work resulted in the passage of antitrust laws?\nA.  Ida Tarbell\nB.  Dorothea Dix\nC.  Upton Sinclair\nD.  Eugene V. Debs",
+              "A. Ida Tarbell — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which factors contributed to the Triangle Shirtwaist Factory fire? Select the two correct answers.\nA.  The windows were locked from the outside.\nB.  Workers toiled for thirteen hours a day.\nC.  The building had only one fire escape.\nD.  The factory lacked fire extinguishers.\nE.  Firefighters were slow to arrive.",
+              "C. The building had only one fire escape. / D. The factory lacked fire extinguishers. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitbd": {
+        "title": "The Changing Nation · 4",
+        "example": "“America’s future will be determined by the home and the school. The child becomes largely what he is taught; hence we must watch what we teach, and how we live.” —Jane Addams",
+        "pass": [
+          "unitca"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitbc"
+        ],
+        "generated": true,
+        "lesson": "Unit 2 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 3 A5 · p. 77",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=77"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=98"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40"
+          },
+          {
+            "label": "Q2 · Ch. 1 A10 · p. 67",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=67"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A13 · p. 68",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=68"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Why is Madam C. J. Walker significant?",
+              "answers": [
+                "She was a role model for self-made women entrepreneurs.",
+                "She organized a labor union for garment workers.",
+                "She started a successful business producing clothing.",
+                "She donated hundreds of millions of dollars to build libraries."
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "She was a role model for self-made women entrepreneurs."
+            },
+            {
+              "prompt": "What was one goal of collective bargaining?",
+              "answers": [
+                "to obtain better working conditions",
+                "to teach a trade to unskilled workers",
+                "to obtain injunctions against business owners",
+                "to force business owners to meet worker demands"
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "to obtain better working conditions"
+            }
+          ],
+          [
+            {
+              "prompt": "What was one goal of collective bargaining?",
+              "answers": [
+                "to obtain better working conditions",
+                "to teach a trade to unskilled workers",
+                "to obtain injunctions against business owners",
+                "to force business owners to meet worker demands"
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "to obtain better working conditions"
+            },
+            {
+              "prompt": "Why do some historians refer to the period from the 1870s to the 1890s as the Gilded Age?",
+              "answers": [
+                "A few Americans were extremely wealthy while many others lived in poverty.",
+                "Reforms improved society in a variety of ways.",
+                "Reforms brought an end to laissez-faire government.",
+                "A few American businesses manufactured most of the goods for the entire world."
+              ],
+              "hint": "Review chapter 3 of The Changing Nation.",
+              "work": "A few Americans were extremely wealthy while many others lived in poverty."
+            }
+          ],
+          [
+            {
+              "prompt": "Why is Madam C. J. Walker significant?",
+              "answers": [
+                "She was a role model for self-made women entrepreneurs.",
+                "She organized a labor union for garment workers.",
+                "She started a successful business producing clothing.",
+                "She donated hundreds of millions of dollars to build libraries."
+              ],
+              "hint": "Review chapter 1 of The Changing Nation.",
+              "work": "She was a role model for self-made women entrepreneurs."
+            },
+            {
+              "prompt": "Why do some historians refer to the period from the 1870s to the 1890s as the Gilded Age?",
+              "answers": [
+                "A few Americans were extremely wealthy while many others lived in poverty.",
+                "Reforms improved society in a variety of ways.",
+                "Reforms brought an end to laissez-faire government.",
+                "A few American businesses manufactured most of the goods for the entire world."
+              ],
+              "hint": "Review chapter 3 of The Changing Nation.",
+              "work": "A few Americans were extremely wealthy while many others lived in poverty."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitbc"
+        ],
+        "sheets": [
+          [
+            [
+              "Which statement would the author of the quote agree with?\nA.  Settlement houses are important centers of community and learning.\nB.  Society would benefit from better institutional mental health care.\nC.  Public ownership of corporations would expand democracy.\nD.  Tenement buildings should be improved in major cities.",
+              "A. Settlement houses are important centers of community and learning. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Why is Madam C. J. Walker significant?\nA.  She organized a labor union for garment workers.\nB.  She started a successful business producing clothing.\nC.  She was a role model for self-made women entrepreneurs.\nD.  She donated hundreds of millions of dollars to build libraries.",
+              "C. She was a role model for self-made women entrepreneurs. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "What was one goal of collective bargaining?\nA.  to obtain better working conditions\nB.  to teach a trade to unskilled workers\nC.  to obtain injunctions against business owners\nD.  to force business owners to meet worker demands",
+              "A. to obtain better working conditions — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitca": {
         "title": "The Changing World · 1",
         "example": "Unit 3 · Review 1",
@@ -155786,7 +158950,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitbb"
+          "unitbd"
         ],
         "generated": true,
         "lesson": "Unit 3 · Student Reader",
@@ -155888,7 +159052,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitbb"
+          "unitbd"
         ],
         "sheets": [
           [
@@ -156595,7 +159759,7 @@ const practiceBooks = {
         "title": "Prosperity and Decline · 4",
         "example": "Unit 4 · Review 4",
         "pass": [
-          "unitea"
+          "unitde"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -156723,6 +159887,292 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitde": {
+        "title": "Prosperity and Decline · 5",
+        "example": "Unit 4 · Review 5",
+        "pass": [
+          "unitdf"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitdd"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A6 · p. 66",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=66"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=100"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 2 A3 · p. 70",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=70"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=101"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=26"
+          },
+          {
+            "label": "Q3 · Ch. 3 A2 · p. 75",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=75"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Why was the decade of the 1920s called the “Roaring Twenties”?",
+              "answers": [
+                "The economy and culture of the United States were booming.",
+                "Motorcars became popular and made a lot of noise.",
+                "Popular jazz music was said to make a roaring sound.",
+                "People more openly expressed anger about society’s injustices."
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "The economy and culture of the United States were booming."
+            },
+            {
+              "prompt": "Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?",
+              "answers": [
+                "radio",
+                "television",
+                "newspapers",
+                "the suffrage movement"
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "radio"
+            }
+          ],
+          [
+            {
+              "prompt": "Why was the decade of the 1920s called the “Roaring Twenties”?",
+              "answers": [
+                "The economy and culture of the United States were booming.",
+                "Motorcars became popular and made a lot of noise.",
+                "Popular jazz music was said to make a roaring sound.",
+                "People more openly expressed anger about society’s injustices."
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "The economy and culture of the United States were booming."
+            },
+            {
+              "prompt": "Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?",
+              "answers": [
+                "radio",
+                "television",
+                "newspapers",
+                "the suffrage movement"
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "radio"
+            }
+          ],
+          [
+            {
+              "prompt": "Why was the decade of the 1920s called the “Roaring Twenties”?",
+              "answers": [
+                "The economy and culture of the United States were booming.",
+                "Motorcars became popular and made a lot of noise.",
+                "Popular jazz music was said to make a roaring sound.",
+                "People more openly expressed anger about society’s injustices."
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "The economy and culture of the United States were booming."
+            },
+            {
+              "prompt": "Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?",
+              "answers": [
+                "radio",
+                "television",
+                "newspapers",
+                "the suffrage movement"
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "radio"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitdd"
+        ],
+        "sheets": [
+          [
+            [
+              "The Great Migration is most closely associated with which of the following?\nA.  the Eighteenth Amendment\nB.  the Harlem Renaissance\nC.  the Lost Generation\nD.  the Nineteenth Amendment",
+              "B. the Harlem Renaissance — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which of the following are examples of environmental footprints left by Louisiana’s timber, oil, and gas industries? Select the two correct answers.\nA.  massive clouds of dust that blackened the skies\nB.  widespread coastal erosion and contaminated soils and water\nC.  barren farmland that could no longer support crops or livestock\nD.  a dramatic loss in the acreage of virgin forests throughout the state\nE.  the rise of company towns that left workers dependent on their employers",
+              "B. widespread coastal erosion and contaminated soils and water / D. a dramatic loss in the acreage of virgin forests throughout the state — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which statements about the stock market during the year and a half before the 1929 stock market crash are correct? Select the two correct answers.\nA.  The average price of most stock increased dramatically.\nB.  Cash payment in full was required for all stock purchases.\nC.  There was a widespread speculative frenzy among investors.\nD.  Relatively few Americans had money invested in the stock market.",
+              "A. The average price of most stock increased dramatically. / C. There was a widespread speculative frenzy among investors. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitdf": {
+        "title": "Prosperity and Decline · 6",
+        "example": "Unit 4 · Review 6",
+        "pass": [
+          "unitea"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitde"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 3 A9 · p. 77",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=77"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=101"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42"
+          },
+          {
+            "label": "Q2 · Ch. 1 A1 · p. 65",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=65"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=100"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A3 · p. 65",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=65"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Why was the decade of the 1920s called the “Roaring Twenties”?",
+              "answers": [
+                "The economy and culture of the United States were booming.",
+                "Motorcars became popular and made a lot of noise.",
+                "Popular jazz music was said to make a roaring sound.",
+                "People more openly expressed anger about society’s injustices."
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "The economy and culture of the United States were booming."
+            },
+            {
+              "prompt": "Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?",
+              "answers": [
+                "radio",
+                "television",
+                "newspapers",
+                "the suffrage movement"
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "radio"
+            }
+          ],
+          [
+            {
+              "prompt": "Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?",
+              "answers": [
+                "radio",
+                "television",
+                "newspapers",
+                "the suffrage movement"
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "radio"
+            },
+            {
+              "prompt": "Which of the following was an effect of Prohibition?",
+              "answers": [
+                "increased government corruption as police officials took bribes from gangsters",
+                "a drop in the crime rate because fewer people were becoming intoxicated",
+                "a decrease in the number of bootleggers and speakeasies across the nation",
+                "an increase in the national debt due to the loss of revenue from the taxation of alcohol"
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "increased government corruption as police officials took bribes from gangsters"
+            }
+          ],
+          [
+            {
+              "prompt": "Why was the decade of the 1920s called the “Roaring Twenties”?",
+              "answers": [
+                "The economy and culture of the United States were booming.",
+                "Motorcars became popular and made a lot of noise.",
+                "Popular jazz music was said to make a roaring sound.",
+                "People more openly expressed anger about society’s injustices."
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "The economy and culture of the United States were booming."
+            },
+            {
+              "prompt": "Which of the following was an effect of Prohibition?",
+              "answers": [
+                "increased government corruption as police officials took bribes from gangsters",
+                "a drop in the crime rate because fewer people were becoming intoxicated",
+                "a decrease in the number of bootleggers and speakeasies across the nation",
+                "an increase in the national debt due to the loss of revenue from the taxation of alcohol"
+              ],
+              "hint": "Review chapter 1 of Prosperity and Decline.",
+              "work": "increased government corruption as police officials took bribes from gangsters"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitde"
+        ],
+        "sheets": [
+          [
+            [
+              "Which of these programs was created in the Second New Deal?\nA.  Reconstruction Finance Corporation\nB.  Tennessee Valley Authority\nC.  Social Security\nD.  Glass-Steagall",
+              "C. Social Security — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Why was the decade of the 1920s called the “Roaring Twenties”?\nA.  Motorcars became popular and made a lot of noise.\nB.  Popular jazz music was said to make a roaring sound.\nC.  The economy and culture of the United States were booming.\nD.  People more openly expressed anger about society’s injustices.",
+              "C. The economy and culture of the United States were booming. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?\nA.  radio\nB.  television\nC.  newspapers\nD.  the suffrage movement",
+              "A. radio — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitea": {
         "title": "The World at War · 1",
         "example": "Unit 5 · Review 1",
@@ -156734,7 +160184,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitdd"
+          "unitdf"
         ],
         "generated": true,
         "lesson": "Unit 5 · Student Reader",
@@ -156836,7 +160286,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitdd"
+          "unitdf"
         ],
         "sheets": [
           [
@@ -157131,7 +160581,7 @@ const practiceBooks = {
         "title": "The World at War · 4",
         "example": "Unit 5 · Review 4",
         "pass": [
-          "unitfa"
+          "unitee"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -157259,6 +160709,139 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitee": {
+        "title": "The World at War · 5",
+        "example": "Unit 5 · Review 5",
+        "pass": [
+          "unitfa"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "united"
+        ],
+        "generated": true,
+        "lesson": "Unit 5 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A1 · p. 60",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=60"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=90"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 1 A2 · p. 60",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=60"
+          },
+          {
+            "label": "Q3 · Ch. 1 A4 · p. 61",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=61"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which of the following is a component of Nazi ideology?",
+              "answers": [
+                "So-called non-Aryan people should be removed from Germany.",
+                "The Germans created their own economic hardship.",
+                "Agriculture should be collectivized into large government-owned farms.",
+                "Enemies should be exiled or executed after being subjected to show trials."
+              ],
+              "hint": "Review chapter 1 of The World at War.",
+              "work": "So-called non-Aryan people should be removed from Germany."
+            },
+            {
+              "prompt": "Which industry resisted Stalin’s Five-Year Plan to achieve a socialist economy in Russia?",
+              "answers": [
+                "agriculture",
+                "coal",
+                "oil",
+                "steel"
+              ],
+              "hint": "Review chapter 1 of The World at War.",
+              "work": "agriculture"
+            }
+          ],
+          [
+            {
+              "prompt": "Which industry resisted Stalin’s Five-Year Plan to achieve a socialist economy in Russia?",
+              "answers": [
+                "agriculture",
+                "coal",
+                "oil",
+                "steel"
+              ],
+              "hint": "Review chapter 1 of The World at War.",
+              "work": "agriculture"
+            },
+            {
+              "prompt": "Which was one of the effects of the Nuremberg Laws?",
+              "answers": [
+                "Jewish people were stripped of their citizenship.",
+                "Germans were required to attend Hitler’s propaganda rallies.",
+                "Nazis were ordered to destroy Jewish businesses.",
+                "Jewish people were forced to live in ghettos."
+              ],
+              "hint": "Review chapter 1 of The World at War.",
+              "work": "Jewish people were stripped of their citizenship."
+            }
+          ],
+          [
+            {
+              "prompt": "Which of the following is a component of Nazi ideology?",
+              "answers": [
+                "So-called non-Aryan people should be removed from Germany.",
+                "The Germans created their own economic hardship.",
+                "Agriculture should be collectivized into large government-owned farms.",
+                "Enemies should be exiled or executed after being subjected to show trials."
+              ],
+              "hint": "Review chapter 1 of The World at War.",
+              "work": "So-called non-Aryan people should be removed from Germany."
+            },
+            {
+              "prompt": "Which was one of the effects of the Nuremberg Laws?",
+              "answers": [
+                "Jewish people were stripped of their citizenship.",
+                "Germans were required to attend Hitler’s propaganda rallies.",
+                "Nazis were ordered to destroy Jewish businesses.",
+                "Jewish people were forced to live in ghettos."
+              ],
+              "hint": "Review chapter 1 of The World at War.",
+              "work": "Jewish people were stripped of their citizenship."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "united"
+        ],
+        "sheets": [
+          [
+            [
+              "What was life like in the Weimar Republic after World War I? Select the two correct answers.\nA.  The German economy and government were thriving.\nB.  Germans faced high unemployment and malnutrition.\nC.  Germans were proud of the outcome of World War I.\nD.  The German currency became almost worthless.\nE.  Germans became united within the republic.",
+              "B. Germans faced high unemployment and malnutrition. / D. The German currency became almost worthless. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "Which of the following is a component of Nazi ideology?\nA.  The Germans created their own economic hardship.\nB.  So-called non-Aryan people should be removed from Germany.\nC.  Agriculture should be collectivized into large government-owned farms.\nD.  Enemies should be exiled or executed after being subjected to show trials.",
+              "B. So-called non-Aryan people should be removed from Germany. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which industry resisted Stalin’s Five-Year Plan to achieve a socialist economy in Russia?\nA.  agriculture\nB.  coal\nC.  oil\nD.  steel",
+              "A. agriculture — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitfa": {
         "title": "The Postwar Era · 1",
         "example": "Unit 6 · Review 1",
@@ -157270,7 +160853,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "united"
+          "unitee"
         ],
         "generated": true,
         "lesson": "Unit 6 · Student Reader",
@@ -157372,7 +160955,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "united"
+          "unitee"
         ],
         "sheets": [
           [
@@ -157795,7 +161378,7 @@ const practiceBooks = {
         "title": "The Postwar Era · 5",
         "example": "Unit 6 · Review 5",
         "pass": [
-          "unitga"
+          "unitff"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -157923,6 +161506,284 @@ const practiceBooks = {
           ]
         ]
       },
+      "unitff": {
+        "title": "The Postwar Era · 6",
+        "example": "In the field of public education, the doctrine of “separate but equal” has no place. Separate educational facilities are inherently unequal. —U.S. Supreme Court, 1954",
+        "pass": [
+          "unitfg"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Use the passage for Q1. Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitfe"
+        ],
+        "generated": true,
+        "lesson": "Unit 6 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=28",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 2 A3 · p. 74",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=74"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=28"
+          },
+          {
+            "label": "Q2 · Ch. 1 A14 · p. 71",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 3 A8 · p. 83",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=83"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How did the Marshall Plan affect countries in Europe?",
+              "answers": [
+                "It gave them money to rebuild their economies after World War II.",
+                "It constructed defenses to prevent a future Soviet invasion.",
+                "It required them to purchase goods from American companies.",
+                "It reduced payments on goods supplied through the Lend-Lease Act."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "It gave them money to rebuild their economies after World War II."
+            },
+            {
+              "prompt": "Which event led to the Suez Crisis?",
+              "answers": [
+                "The United States and Great Britain went back on their promise to fund a dam in Egypt.",
+                "France and Great Britain invaded Egypt to gain control of the Suez Canal.",
+                "The Egyptian government formed a close relationship with the Soviet Union.",
+                "Gamal Abdel Nasser collected revenues from ships passing through the Suez Canal."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "The United States and Great Britain went back on their promise to fund a dam in Egypt."
+            }
+          ],
+          [
+            {
+              "prompt": "How did the Marshall Plan affect countries in Europe?",
+              "answers": [
+                "It gave them money to rebuild their economies after World War II.",
+                "It constructed defenses to prevent a future Soviet invasion.",
+                "It required them to purchase goods from American companies.",
+                "It reduced payments on goods supplied through the Lend-Lease Act."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "It gave them money to rebuild their economies after World War II."
+            },
+            {
+              "prompt": "Which event led to the Suez Crisis?",
+              "answers": [
+                "The United States and Great Britain went back on their promise to fund a dam in Egypt.",
+                "France and Great Britain invaded Egypt to gain control of the Suez Canal.",
+                "The Egyptian government formed a close relationship with the Soviet Union.",
+                "Gamal Abdel Nasser collected revenues from ships passing through the Suez Canal."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "The United States and Great Britain went back on their promise to fund a dam in Egypt."
+            }
+          ],
+          [
+            {
+              "prompt": "How did the Marshall Plan affect countries in Europe?",
+              "answers": [
+                "It gave them money to rebuild their economies after World War II.",
+                "It constructed defenses to prevent a future Soviet invasion.",
+                "It required them to purchase goods from American companies.",
+                "It reduced payments on goods supplied through the Lend-Lease Act."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "It gave them money to rebuild their economies after World War II."
+            },
+            {
+              "prompt": "Which event led to the Suez Crisis?",
+              "answers": [
+                "The United States and Great Britain went back on their promise to fund a dam in Egypt.",
+                "France and Great Britain invaded Egypt to gain control of the Suez Canal.",
+                "The Egyptian government formed a close relationship with the Soviet Union.",
+                "Gamal Abdel Nasser collected revenues from ships passing through the Suez Canal."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "The United States and Great Britain went back on their promise to fund a dam in Egypt."
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitfe"
+        ],
+        "sheets": [
+          [
+            [
+              "Based on the quotation, why was the ruling in this case significant?\nA.  It forced public transportation to integrate.\nB.  It made segregation in public schools illegal.\nC.  It ended discrimination in the housing market.\nD.  It required stores to hire people of different races.",
+              "B. It made segregation in public schools illegal. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "How was the Cuban Missile Crisis resolved? Select the two correct answers.\nA.  The Soviet Union lifted an embargo on Cuba.\nB.  The United States agreed to continue its Cuban blockade.\nC.  The United States promised not to invade Cuba again.\nD.  The Soviet Union removed nuclear missiles from Cuba.\nE.  The Soviet Union escorted American ships away from Cuba.",
+              "C. The United States promised not to invade Cuba again. / D. The Soviet Union removed nuclear missiles from Cuba. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "How did the Pentagon Papers damage public opinion of the Vietnam War? Select the two correct answers.\nA.  They documented human rights violations by U.S.-backed dictatorships.\nB.  They showed that military leaders thought the war was unwinnable.\nC.  They detailed the amount of money spent on troops and weapons.\nD.  They explained how communists had infiltrated the CIA and FBI.\nE.  They revealed the government had misled the American people.",
+              "B. They showed that military leaders thought the war was unwinnable. / E. They revealed the government had misled the American people. — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitfg": {
+        "title": "The Postwar Era · 7",
+        "example": "Unit 6 · Review 7",
+        "pass": [
+          "unitga"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitff"
+        ],
+        "generated": true,
+        "lesson": "Unit 6 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 3 A11 · p. 84",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=84"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103"
+          },
+          {
+            "label": "Reader ch. 3",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48"
+          },
+          {
+            "label": "Q2 · Ch. 1 A9 · p. 71",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=6"
+          },
+          {
+            "label": "Q3 · Ch. 1 A10 · p. 71",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How did the Marshall Plan affect countries in Europe?",
+              "answers": [
+                "It gave them money to rebuild their economies after World War II.",
+                "It constructed defenses to prevent a future Soviet invasion.",
+                "It required them to purchase goods from American companies.",
+                "It reduced payments on goods supplied through the Lend-Lease Act."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "It gave them money to rebuild their economies after World War II."
+            },
+            {
+              "prompt": "Which event led to the Suez Crisis?",
+              "answers": [
+                "The United States and Great Britain went back on their promise to fund a dam in Egypt.",
+                "France and Great Britain invaded Egypt to gain control of the Suez Canal.",
+                "The Egyptian government formed a close relationship with the Soviet Union.",
+                "Gamal Abdel Nasser collected revenues from ships passing through the Suez Canal."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "The United States and Great Britain went back on their promise to fund a dam in Egypt."
+            }
+          ],
+          [
+            {
+              "prompt": "Which event led to the Suez Crisis?",
+              "answers": [
+                "The United States and Great Britain went back on their promise to fund a dam in Egypt.",
+                "France and Great Britain invaded Egypt to gain control of the Suez Canal.",
+                "The Egyptian government formed a close relationship with the Soviet Union.",
+                "Gamal Abdel Nasser collected revenues from ships passing through the Suez Canal."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "The United States and Great Britain went back on their promise to fund a dam in Egypt."
+            },
+            {
+              "prompt": "How did the House Un-American Activities Committee (HUAC) attempt to protect the country from communism?",
+              "answers": [
+                "by investigating certain citizens",
+                "by monitoring international agencies",
+                "by organizing product boycotts",
+                "by creating television programming"
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "by investigating certain citizens"
+            }
+          ],
+          [
+            {
+              "prompt": "How did the Marshall Plan affect countries in Europe?",
+              "answers": [
+                "It gave them money to rebuild their economies after World War II.",
+                "It constructed defenses to prevent a future Soviet invasion.",
+                "It required them to purchase goods from American companies.",
+                "It reduced payments on goods supplied through the Lend-Lease Act."
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "It gave them money to rebuild their economies after World War II."
+            },
+            {
+              "prompt": "How did the House Un-American Activities Committee (HUAC) attempt to protect the country from communism?",
+              "answers": [
+                "by investigating certain citizens",
+                "by monitoring international agencies",
+                "by organizing product boycotts",
+                "by creating television programming"
+              ],
+              "hint": "Review chapter 1 of The Postwar Era.",
+              "work": "by investigating certain citizens"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitff"
+        ],
+        "sheets": [
+          [
+            [
+              "Which were effects of Reaganomics? Select the two correct answers.\nA.  less regulation\nB.  less deregulation\nC.  more national debt\nD.  more school choice\nE.  less defense spending",
+              "A. less regulation / C. more national debt — One mark for exactly these choices in any order, without extras and one for accurate reasoning."
+            ],
+            [
+              "How did the Marshall Plan affect countries in Europe?\nA.  It constructed defenses to prevent a future Soviet invasion.\nB.  It required them to purchase goods from American companies.\nC.  It gave them money to rebuild their economies after World War II.\nD.  It reduced payments on goods supplied through the Lend-Lease Act.",
+              "C. It gave them money to rebuild their economies after World War II. — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "Which event led to the Suez Crisis?\nA.  France and Great Britain invaded Egypt to gain control of the Suez Canal.\nB.  The Egyptian government formed a close relationship with the Soviet Union.\nC.  Gamal Abdel Nasser collected revenues from ships passing through the Suez Canal.\nD.  The United States and Great Britain went back on their promise to fund a dam in Egypt.",
+              "D. The United States and Great Britain went back on their promise to fund a dam in Egypt. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
       "unitga": {
         "title": "The Modern Era · 1",
         "example": "Unit 7 · Review 1",
@@ -157934,7 +161795,7 @@ const practiceBooks = {
         "direction": "Write the letter of each answer and explain your choice. Use paper for more space.",
         "rubric": "Accept equivalent reasoning. {answer}",
         "prerequisites": [
-          "unitfe"
+          "unitfg"
         ],
         "generated": true,
         "lesson": "Unit 7 · Student Reader",
@@ -158036,7 +161897,7 @@ const practiceBooks = {
           ]
         ],
         "requires": [
-          "unitfe"
+          "unitfg"
         ],
         "sheets": [
           [
@@ -158059,7 +161920,7 @@ const practiceBooks = {
         "title": "The Modern Era · 2",
         "example": "Unit 7 · Review 2",
         "pass": [
-          "finish"
+          "unitgc"
         ],
         "parent": "Which detail supports your answer?",
         "surface": "blank",
@@ -158187,6 +162048,143 @@ const practiceBooks = {
             [
               "Which of the following is an example of globalization?\nA.  An automaker gives its workers a 5-percent wage increase.\nB.  Congress raises tariffs on imports to protect domestic industries.\nC.  A U.S. computer company offshores its manufacturing operations to Mexico.\nD.  The U.S. government negotiates a new trade agreement with China.",
               "C. A U.S. computer company offshores its manufacturing operations to Mexico. — One mark for the answer and one for accurate reasoning."
+            ]
+          ]
+        ]
+      },
+      "unitgc": {
+        "title": "The Modern Era · 3",
+        "example": "Unit 7 · Review 3",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Write all correct letters for each question. Explain your choices.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "unitgb"
+        ],
+        "generated": true,
+        "lesson": "Unit 7 · Student Reader",
+        "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=6",
+        "sources": [
+          {
+            "label": "Q1 · Ch. 1 A1 · p. 43",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=43"
+          },
+          {
+            "label": "Key",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=68"
+          },
+          {
+            "label": "Reader ch. 1",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=6"
+          },
+          {
+            "label": "Q2 · Ch. 2 A3 · p. 48",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=48"
+          },
+          {
+            "label": "Reader ch. 2",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=24"
+          },
+          {
+            "label": "Q3 · Ch. 2 A9 · p. 50",
+            "url": "https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=50"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which of the following illustrates confirmation bias?",
+              "answers": [
+                "Jorge usually watches news programs and visits websites that express opinions he agrees with.",
+                "Kate tries to avoid buying consumer products that are not manufactured in the United States.",
+                "Hannah will vote for the person she thinks is the best for the job, regardless of their political party.",
+                "Andre uses social media every day to communicate with friends and to conduct business."
+              ],
+              "hint": "Review chapter 1 of The Modern Era.",
+              "work": "Jorge usually watches news programs and visits websites that express opinions he agrees with."
+            },
+            {
+              "prompt": "What was the root cause of the Great Recession?",
+              "answers": [
+                "excessive mortgage lending to unqualified borrowers",
+                "loss of American manufacturing jobs to offshoring",
+                "the growing income gap between rich and poor Americans",
+                "tariffs that increased the price of imported consumer goods"
+              ],
+              "hint": "Review chapter 1 of The Modern Era.",
+              "work": "excessive mortgage lending to unqualified borrowers"
+            }
+          ],
+          [
+            {
+              "prompt": "Which of the following illustrates confirmation bias?",
+              "answers": [
+                "Jorge usually watches news programs and visits websites that express opinions he agrees with.",
+                "Kate tries to avoid buying consumer products that are not manufactured in the United States.",
+                "Hannah will vote for the person she thinks is the best for the job, regardless of their political party.",
+                "Andre uses social media every day to communicate with friends and to conduct business."
+              ],
+              "hint": "Review chapter 1 of The Modern Era.",
+              "work": "Jorge usually watches news programs and visits websites that express opinions he agrees with."
+            },
+            {
+              "prompt": "What was the root cause of the Great Recession?",
+              "answers": [
+                "excessive mortgage lending to unqualified borrowers",
+                "loss of American manufacturing jobs to offshoring",
+                "the growing income gap between rich and poor Americans",
+                "tariffs that increased the price of imported consumer goods"
+              ],
+              "hint": "Review chapter 1 of The Modern Era.",
+              "work": "excessive mortgage lending to unqualified borrowers"
+            }
+          ],
+          [
+            {
+              "prompt": "Which of the following illustrates confirmation bias?",
+              "answers": [
+                "Jorge usually watches news programs and visits websites that express opinions he agrees with.",
+                "Kate tries to avoid buying consumer products that are not manufactured in the United States.",
+                "Hannah will vote for the person she thinks is the best for the job, regardless of their political party.",
+                "Andre uses social media every day to communicate with friends and to conduct business."
+              ],
+              "hint": "Review chapter 1 of The Modern Era.",
+              "work": "Jorge usually watches news programs and visits websites that express opinions he agrees with."
+            },
+            {
+              "prompt": "What was the root cause of the Great Recession?",
+              "answers": [
+                "excessive mortgage lending to unqualified borrowers",
+                "loss of American manufacturing jobs to offshoring",
+                "the growing income gap between rich and poor Americans",
+                "tariffs that increased the price of imported consumer goods"
+              ],
+              "hint": "Review chapter 1 of The Modern Era.",
+              "work": "excessive mortgage lending to unqualified borrowers"
+            }
+          ]
+        ],
+        "extendedReview": true,
+        "requires": [
+          "unitgb"
+        ],
+        "sheets": [
+          [
+            [
+              "President Bill Clinton could best be described as a political _____.\nA.  conservative\nB.  extremist\nC.  moderate\nD.  liberal",
+              "C. moderate — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "In the 1990s, ethnic hostilities in the Balkans involved Bosnian Muslims, Croats, and _____.\nA.  Czechs\nB.  Hutus\nC.  Serbs\nD.  Tutsis",
+              "C. Serbs — One mark for the answer and one for accurate reasoning."
+            ],
+            [
+              "One possible consequence of an increase in world population is ____.\nA.  less reliance on technology\nB.  air and water pollution\nC.  an overall decrease in sea levels\nD.  fewer hurricanes and tornadoes in the United States",
+              "B. air and water pollution — One mark for the answer and one for accurate reasoning."
             ]
           ]
         ]

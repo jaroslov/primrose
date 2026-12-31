@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A7 · p. 45" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=45" />
     <s:reference id="5" label="Q3 · Ch. 1 A8 · p. 45" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=45" />
   </s:reading>
-  <w:gate competency="ushistorymodern" level="unitga" after="unitfe" />
+  <w:gate competency="ushistorymodern" level="unitga" after="unitfg" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="B. Jorge usually watches news programs and visits websites that express opinions he agrees with. — One mark for the answer and one for accurate reasoning.">Which of the following illustrates confirmation bias?

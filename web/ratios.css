@@ -99,6 +99,12 @@ section.generated.history-review .example{font:2.2cqw system-ui}
   section.generated.history-review li.task{line-height:1.17;padding-top:.7cqw}
   .history-review .answer-pad{bottom:.3cqw}
 }
+/* Let the passage and each question take their natural height. The grid
+   divides the remaining writing space equally among the three answers. */
+section.generated.extended-review{display:flex;flex-direction:column}
+section.generated.extended-review ol{position:static;flex:1;margin:0 6cqw 5cqw;grid-template-rows:repeat(3,auto)}
+section.generated.extended-review .example{font:2.15cqw/1.2 Georgia,serif}
+section.generated.extended-review li.task{font-size:1.95cqw;line-height:1.18}
 section.generated.history-review h1{font-size:3.5cqw;line-height:1.12}
 
 section.generated.plotted-example :is(h1,.example,.direction){margin-right:49cqw}

@@ -114,6 +114,7 @@ function decorate(section,{room,seed,native,level}) {
   section.classList.toggle('evidence-paragraph', Boolean(compiled.packet?.notice && !compiled.packet.assessment));
   section.classList.toggle('short-context', Boolean(compiled.packet?.shortContext));
   section.classList.toggle('history-review', Boolean(compiled.packet?.assessment));
+  section.classList.toggle('extended-review', Boolean(node.extendedReview));
   if(compiled.packet) section.dataset.attribution=compiled.packet.attribution;
   section.querySelector('.direction').textContent = node.direction;
   section.classList.toggle('diagram-model', Boolean(node.diagram));

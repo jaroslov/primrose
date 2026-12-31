@@ -1,0 +1,37 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbc">
+  <w:title>Colonial America · 3</w:title>
+  <w:example>Unit 2 · Review 3</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A5 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=47" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=74" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A6 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=47" />
+    <s:reference id="5" label="Q3 · Ch. 1 A8 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=48" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitbc" after="unitbb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. to give prisoners and debtors a fresh start / D. to serve as a buffer zone against Spanish territory — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Why was the colony of Georgia founded? Select the two correct answers.
+A.  to make money for a joint-stock company
+B.  to give English Catholics religious freedom
+C.  to give prisoners and debtors a fresh start
+D.  to serve as a buffer zone against Spanish territory
+E.  to reward James Oglethorpe for his service to the king</w:item>
+      <w:item id="2" answer="D. South Carolina — One mark for the answer and one for accurate reasoning.">Fertile soil benefited which colony the most?
+A.  Massachusetts
+B.  Rhode Island
+C.  Connecticut
+D.  South Carolina</w:item>
+      <w:item id="3" answer="C. New Jersey / D. Pennsylvania — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which of these states were part of the Middle colonies? Select the two correct answers.
+A.  Georgia
+B.  Massachusetts
+C.  New Jersey
+D.  Pennsylvania
+E.  Rhode Island
+F.  South Carolina</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

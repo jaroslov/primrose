@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitad">
+  <w:title>A Nation in Conflict · 4</w:title>
+  <w:example>“If the civil and political rights of both races be equal, one cannot be inferior to the other civilly or politically. If one race be inferior to the other socially, the Constitution of the United States cannot put them upon the same plane.” —Justice Brown, Plessy v. Ferguson</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 1 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=24" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A3 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=51" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=70" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=24" />
+    <s:reference id="4" label="Q2 · Ch. 1 A8 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=49" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-student-reader.pdf?sfvrsn=696c6118_1#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A1 · p. 46" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-1-a-nation-in-conflict-teacher-guide.pdf?sfvrsn=6a6c6118_1#page=46" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitad" after="unitac" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. separate but equal — One mark for the answer and one for accurate reasoning.">What practice is referred to in this excerpt?
+A.  public education
+B.  separate but equal
+C.  granting citizenship
+D.  political disenfranchisement</w:item>
+      <w:item id="2" answer="C. Native Americans had to abandon their communal way of life. / E. Many Native Americans sold their land to white settlers for less than the land was worth. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">What were the consequences of the Dawes Act for Native Americans? Select the two correct answers.
+A.  Sitting Bull was arrested by the Bureau of Indian Affairs.
+B.  The Sioux people tried to protect Sitting Bull from arrest.
+C.  Native Americans had to abandon their communal way of life.
+D.  American officials banned the Ghost Dance in Dakota Territory.
+E.  Many Native Americans sold their land to white settlers for less than the land was worth.</w:item>
+      <w:item id="3" answer="C. the frontier — One mark for the answer and one for accurate reasoning.">What did historian Frederick Jackson Turner think was most important in the development of American history?
+A.  voting rights
+B.  the railroad
+C.  the frontier
+D.  cattle</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

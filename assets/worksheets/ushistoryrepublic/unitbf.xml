@@ -1,0 +1,37 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbf">
+  <w:title>Growth of the New Nation · 6</w:title>
+  <w:example>Unit 2 · Review 6</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A10 · p. 60" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=60" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=74" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=30" />
+    <s:reference id="4" label="Q2 · Ch. 1 A1 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=48" />
+    <s:reference id="5" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=73" />
+    <s:reference id="6" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-student-reader.pdf?sfvrsn=99736118_2#page=6" />
+    <s:reference id="7" label="Q3 · Ch. 1 A2 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-growth-of-the-new-nation-teacher-guide.pdf?sfvrsn=9b736118_5#page=48" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitbf" after="unitbe" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. the Whig Party / D. the Anti-Federalist Party — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which political parties emerged in the 1820s? Select the two correct answers.
+A.  the Whig Party
+B.  the Federalist Party
+C.  the Democratic Party
+D.  the Anti-Federalist Party
+E.  the Democratic-Republican Party</w:item>
+      <w:item id="2" answer="D. He cleared a pass through the Appalachian Mountains. — One mark for the answer and one for accurate reasoning.">How did Daniel Boone help encourage settlement of the West?
+A.  He led wagon trains out west.
+B.  He traveled around and spoke about the West.
+C.  He helped build the first railroad through Kentucky.
+D.  He cleared a pass through the Appalachian Mountains.</w:item>
+      <w:item id="3" answer="A. To chart the course of the Red River and the Arkansas River — One mark for the answer and one for accurate reasoning.">What was primary purpose of the Dunbar-Hunter expedition?
+A.  To chart the course of the Red River and the Arkansas River
+B.  To mine valuable minerals like iron and silver
+C.  To discover new energy sources
+D.  To plant new crops in the Mississippi Delta</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfd">
+  <w:title>Reconstructing the Nation · 4</w:title>
+  <w:example>Unit 6 · Review 4</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A4 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=57" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=83" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-student-reader.pdf?sfvrsn=de6d6118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A1 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=56" />
+    <s:reference id="5" label="Q3 · Ch. 1 A3 · p. 57" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-reconstructing-the-nation-teacher-guide.pdf?sfvrsn=dd6d6118_1#page=57" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitfd" after="unitfc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. Black Codes were intended to keep African Americans as close to enslavement as possible. / C. Black Codes limited the rights of African Americans to own property, conduct business, and travel freely. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which of the following statements about Black Codes are accurate? Select the two correct answers.
+A.  Black Codes repealed the Thirteenth and Fourteenth Amendments throughout the South.
+B.  Black Codes were intended to keep African Americans as close to enslavement as possible.
+C.  Black Codes limited the rights of African Americans to own property, conduct business, and travel freely.
+D.  Black Codes were an attempt by Republicans to increase the political participation of formerly enslaved people.
+E.  Under Congressional Reconstruction, Southern states had to pass Black Codes in order to be readmitted to the Union.</w:item>
+      <w:item id="2" answer="B. African Americans would receive equal rights under the law. — One mark for the answer and one for accurate reasoning.">Which of the following was a provision of the Wade-Davis Bill?
+A.  Former Confederates would be stripped of their U.S. citizenship.
+B.  African Americans would receive equal rights under the law.
+C.  Formerly enslaved people would each receive government land to farm.
+D.  Ten percent of a state’s voters would have to swear a loyalty oath to the Union.</w:item>
+      <w:item id="3" answer="A. They thought the plan was far too lenient on the Southern states. — One mark for the answer and one for accurate reasoning.">How did congressional Republicans react to Andrew Johnson’s Presidential Reconstruction plan?
+A.  They thought the plan was far too lenient on the Southern states.
+B.  They supported the idea that the Union should be restored quickly.
+C.  They believed the plan forced Southern states to make too many changes.
+D.  They were pleasantly surprised by Johnson’s views on civil rights for African Americans.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

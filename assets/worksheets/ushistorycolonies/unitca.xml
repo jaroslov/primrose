@@ -12,7 +12,7 @@
     <s:reference id="5" label="Q3 · Ch. 2 A1 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-teacher-guide.pdf?sfvrsn=1e226118_1#page=50" />
     <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-colonial-louisiana-student-reader.pdf?sfvrsn=daee6e18_1#page=22" />
   </s:reading>
-  <w:gate competency="ushistorycolonies" level="unitca" after="unitbb" />
+  <w:gate competency="ushistorycolonies" level="unitca" after="unitbd" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="D. founding settlements such as Mobile and New Orleans — One mark for the answer and one for accurate reasoning.">What accomplishment is Bienville best known for?

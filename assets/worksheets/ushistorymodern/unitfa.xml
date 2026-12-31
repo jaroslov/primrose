@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A10 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71" />
     <s:reference id="5" label="Q3 · Ch. 1 A11 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71" />
   </s:reading>
-  <w:gate competency="ushistorymodern" level="unitfa" after="united" />
+  <w:gate competency="ushistorymodern" level="unitfa" after="unitee" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="C. It gave them money to rebuild their economies after World War II. — One mark for the answer and one for accurate reasoning.">How did the Marshall Plan affect countries in Europe?

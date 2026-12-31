@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A7 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=48" />
     <s:reference id="5" label="Q3 · Ch. 1 A9 · p. 49" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=49" />
   </s:reading>
-  <w:gate competency="ushistorycolonies" level="unitba" after="unitab" />
+  <w:gate competency="ushistorycolonies" level="unitba" after="unitac" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="D. The king was not above the law. — One mark for the answer and one for accurate reasoning.">What important idea from the Magna Carta influenced the colonists?

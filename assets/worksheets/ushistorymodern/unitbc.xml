@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbc">
+  <w:title>The Changing Nation · 3</w:title>
+  <w:example>“You shall not press down upon the brow of labor this crown of thorns; you shall not crucify mankind upon a cross of gold.”</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=28" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A4 · p. 70" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=70" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=98" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=28" />
+    <s:reference id="4" label="Q2 · Ch. 3 A10 · p. 78" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=78" />
+    <s:reference id="5" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40" />
+    <s:reference id="6" label="Q3 · Ch. 3 A11 · p. 79" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=79" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitbc" after="unitbb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. The United States government should adopt bimetallism. — One mark for the answer and one for accurate reasoning.">Which statement would the speaker of the quote agree with?
+A.  Farmers need a way to print their own money.
+B.  Farmers need a place to socialize with each other.
+C.  The United States government should adopt bimetallism.
+D.  The United States government should buy surplus crops.</w:item>
+      <w:item id="2" answer="A. Ida Tarbell — One mark for the answer and one for accurate reasoning.">Which individual’s work resulted in the passage of antitrust laws?
+A.  Ida Tarbell
+B.  Dorothea Dix
+C.  Upton Sinclair
+D.  Eugene V. Debs</w:item>
+      <w:item id="3" answer="C. The building had only one fire escape. / D. The factory lacked fire extinguishers. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which factors contributed to the Triangle Shirtwaist Factory fire? Select the two correct answers.
+A.  The windows were locked from the outside.
+B.  Workers toiled for thirteen hours a day.
+C.  The building had only one fire escape.
+D.  The factory lacked fire extinguishers.
+E.  Firefighters were slow to arrive.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

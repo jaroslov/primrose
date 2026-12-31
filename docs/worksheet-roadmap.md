@@ -4,6 +4,10 @@ Primrose produces printable assignments and makes a teacher’s grading easier.
 Use the source authors’ sequence, prompts, evidence and scoring guidance. When
 we find ourselves designing a curriculum, look for a better source.
 
+Focus new curriculum work on **grades 6–12**. Include grade 5 where it helps
+learners enter middle school. Retain existing foundations and earlier-grade
+materials. College courses are outside the scope of Primrose.
+
 A learner must be able to complete every published assignment with the supplied
 pages, pencil and paper. Put readings, tables, maps and static diagrams in the
 packet. No video, audio, simulations, performances, group work, required
@@ -52,10 +56,31 @@ from redistributable content. This plan changes no software licenses.
 | [Bayou Bridges](https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf) | Grade 8, The Changing Nation | Chapter assessments, keys and evidence paragraphs. Exclude the presentation and its ungraded planning sheet. |
 | [OpenStax Physics](https://openstax.org/books/physics/pages/preface) | Motion | Units, graphs, quantitative reasoning and coverage of public solutions. Review edition-specific reuse and AI terms. |
 
-Then survey Bluebonnet elementary ELAR, Louisiana ELA Guidebooks, Foundations
-of Freedom, world and US history, biology, chemistry and economics. Check
-high-school suitability, source rights and answer availability before making
-coverage claims. OpenSciEd is lower priority because of investigation dependencies.
+## Science and history expansion order
+
+1. Extend the compiler to support multiple selections and sets of questions
+   sharing passages, maps, diagrams or data tables. Link each question to
+   its evidence and the source author's key, acceptable evidence or rubric.
+2. Revisit the 430 deferred Bayou Bridges items in grades 6–8. The initial
+   audit flagged 302 for source or context review, 80 for multiple selections,
+   43 for written responses and 5 for other issues. Record why any remaining
+   items cannot be published. Several items may share a worksheet.
+3. Expand Core Knowledge Science across grades 6–8, starting with grade 7
+   [Chemical Reactions and Matter](https://www.coreknowledge.org/free-resource/cksci-unit-1-chemical-reactions-and-matter/).
+4. Port [Core Knowledge World History](https://www.coreknowledge.org/free-resource/world-history/)
+   and Louisiana’s [Foundations of Freedom](https://doe.louisiana.gov/educators/instructional-support/foundations-of-freedom)
+   for civics, starting with document-based questions.
+5. Inventory New Visions high school [science](https://www.newvisions.org/curriculum/science)
+   and [social studies](https://www.newvisions.org/curriculum/social-studies).
+6. Use OpenStax selectively for high school physics, chemistry and advanced
+   biology where public solutions and reuse terms support the assignment.
+7. Review [New York C3 inquiries](https://c3teachers.org/hub/new-york/) for
+   historical reasoning and economics.
+
+Check rights, printable evidence and grading guidance for each candidate.
+Verify coverage in both directions between source pages and worksheets.
+Plan English, Spanish and Vietnamese editions for math, science and social
+studies. Keep English language arts in English for now.
 
 ## Advanced ELAR reading list
 

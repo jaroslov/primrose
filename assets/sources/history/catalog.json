@@ -1787,7 +1787,16 @@
               "page": 52,
               "key": "b,c,e",
               "keyPage": 83,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "What were the driving forces of European exploration? Select the three correct answers.",
+              "choices": [
+                "the need for new places to live",
+                "the desire for cheaper spices",
+                "the desire for gold",
+                "the need for land",
+                "the desire to spread Catholicism",
+                "curiosity about other cultures"
+              ]
             },
             {
               "number": 2,
@@ -1860,7 +1869,15 @@
               "page": 54,
               "key": "c,d",
               "keyPage": 83,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which cities were founded by the French? Select the two correct answers.",
+              "choices": [
+                "New Amsterdam",
+                "St. Augustine",
+                "New Orleans",
+                "Quebec",
+                "Albany"
+              ]
             },
             {
               "number": 9,
@@ -1974,7 +1991,15 @@
               "page": 60,
               "key": "b",
               "keyPage": 83,
-              "defer": "source or context review"
+              "evidence": "the Mayflower Compact — “. . . and by virtue hereof to enact, constitute, and frame such just and equal laws, ordinances, acts, constitutions and offices, from time to time, as shall be thought most meet and convenient for the general good of the Colony unto which we promise all due submission and obedience.”",
+              "review": "source or context review",
+              "prompt": "In this excerpt, to what do the signers agree?",
+              "choices": [
+                "to help each other maintain a food supply",
+                "to follow certain rules to maintain order",
+                "to protect each other from enemies",
+                "to support each other’s businesses"
+              ]
             },
             {
               "number": 11,
@@ -2057,14 +2082,29 @@
               "page": 47,
               "key": "c,d",
               "keyPage": 74,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Why was the colony of Georgia founded? Select the two correct answers.",
+              "choices": [
+                "to make money for a joint-stock company",
+                "to give English Catholics religious freedom",
+                "to give prisoners and debtors a fresh start",
+                "to serve as a buffer zone against Spanish territory",
+                "to reward James Oglethorpe for his service to the king"
+              ]
             },
             {
               "number": 6,
               "page": 47,
               "key": "d",
               "keyPage": 74,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "Fertile soil benefited which colony the most?",
+              "choices": [
+                "Massachusetts",
+                "Rhode Island",
+                "Connecticut",
+                "South Carolina"
+              ]
             },
             {
               "number": 7,
@@ -2084,7 +2124,16 @@
               "page": 48,
               "key": "c,d",
               "keyPage": 74,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which of these states were part of the Middle colonies? Select the two correct answers.",
+              "choices": [
+                "Georgia",
+                "Massachusetts",
+                "New Jersey",
+                "Pennsylvania",
+                "Rhode Island",
+                "South Carolina"
+              ]
             },
             {
               "number": 9,
@@ -2143,7 +2192,16 @@
               "page": 52,
               "key": "a,c,d",
               "keyPage": 74,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "How did enslaved workers resist slavery? Select the three correct answers.",
+              "choices": [
+                "They broke tools.",
+                "They refused to speak.",
+                "They organized rebellions.",
+                "They attempted to escape.",
+                "They learned to read and write.",
+                "They purchased their own freedom."
+              ]
             },
             {
               "number": 5,
@@ -2272,7 +2330,15 @@
               "page": 47,
               "key": "b,c",
               "keyPage": 66,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Under the Code Noir, what rights did les gens de couleur libres have? Select the two correct answers.",
+              "choices": [
+                "voting rights",
+                "marriage rights",
+                "property ownership rights",
+                "equal education opportunities",
+                "the right to hold political office"
+              ]
             },
             {
               "number": 5,
@@ -2292,7 +2358,14 @@
               "page": 48,
               "key": "d",
               "keyPage": 66,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "John Law granted land in Louisiana to many people from which country?",
+              "choices": [
+                "Spain",
+                "England",
+                "Scotland",
+                "Germany"
+              ]
             },
             {
               "number": 7,
@@ -2306,7 +2379,15 @@
               "page": 48,
               "key": "a,b",
               "keyPage": 66,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which countries had control of Louisiana at some point during the Seven Years’ War? Select the two correct answers.",
+              "choices": [
+                "Spain",
+                "France",
+                "Germany",
+                "Great Britain",
+                "the United States"
+              ]
             },
             {
               "number": 9,
@@ -2351,7 +2432,15 @@
               "page": 50,
               "key": "a,c",
               "keyPage": 66,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which words or phrases best describe the Louisiana colony when Spain first acquired it under the Treaty of Fontainebleau? Select the two correct answers.",
+              "choices": [
+                "remote",
+                "rich in gold",
+                "French-speaking",
+                "a busy port colony",
+                "densely populated"
+              ]
             },
             {
               "number": 3,
@@ -2371,7 +2460,15 @@
               "page": 50,
               "key": "c,d",
               "keyPage": 66,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Why was Alejandro O’Reilly sent to the Louisiana colony? Select the two correct answers.",
+              "choices": [
+                "to study local plants and wildlife",
+                "to explore the upper Mississippi River",
+                "to enforce Spanish rule as governor",
+                "to put down the rebellion against the king",
+                "to negotiate a peace treaty with the French"
+              ]
             },
             {
               "number": 5,
@@ -2535,21 +2632,45 @@
               "page": 66,
               "key": "c,d",
               "keyPage": 95,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Why was Edward Braddock an ineffective leader during the French and Indian War? Select the two correct answers.",
+              "choices": [
+                "He was unskilled at building forts.",
+                "He had little experience as a general.",
+                "He was unfamiliar with the North American terrain.",
+                "He was unwilling to take advice from the colonists.",
+                "He ignored the warnings of Native American allies."
+              ]
             },
             {
               "number": 9,
               "page": 67,
               "key": "a,d,e",
               "keyPage": 95,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "What mistakes did George Washington make in 1754? Select the three correct answers.",
+              "choices": [
+                "He built a makeshift fort on low ground.",
+                "He got lost navigating the dense forest.",
+                "He required his soldiers to wear red uniforms in the woods.",
+                "He brought too few soldiers to fight the French and their allies.",
+                "He signed a statement taking responsibility for fighting against the French.",
+                "He traveled on foot instead of on horseback."
+              ]
             },
             {
               "number": 10,
               "page": 67,
               "key": "a",
               "keyPage": 95,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "Competing claims over which area were central to the French and Indian War?",
+              "choices": [
+                "the Ohio River valley",
+                "the St. Lawrence River",
+                "the port of New Orleans",
+                "the Appalachian Mountains"
+              ]
             }
           ]
         },
@@ -2581,7 +2702,15 @@
               "page": 70,
               "key": "d",
               "keyPage": 95,
-              "defer": "source or context review"
+              "evidence": "James Otis — “The very act of taxing, exercised over those who are not represented, appears to me to be depriving them of one of their most essential rights, as freemen; and if continued, seems to be in effect an entire disfranchisement of every civil right.”",
+              "review": "source or context review",
+              "prompt": "Which statement would James Otis agree with?",
+              "choices": [
+                "King George III is unfit to rule over the British Empire and should be deposed.",
+                "Colonists should be able to impose laws on the British.",
+                "The colonists should pay their fair share of French and Indian War debts.",
+                "Taxation without representation goes against the rights of Englishmen."
+              ]
             },
             {
               "number": 4,
@@ -2615,7 +2744,15 @@
               "page": 71,
               "key": "a,b",
               "keyPage": 95,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "What were the effects of the Boston Tea Party? Select the two correct answers.",
+              "choices": [
+                "Parliament passed the Intolerable Acts.",
+                "Delegates met at the First Continental Congress.",
+                "The colonists were required to pay a new tax on tea.",
+                "Colonists taunted and threw snowballs at British soldiers.",
+                "The Sons of Liberty organized the Committee of Correspondence."
+              ]
             },
             {
               "number": 8,
@@ -2721,7 +2858,15 @@
               "page": 77,
               "key": "a,e",
               "keyPage": 95,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Why was the Battle of Saratoga significant? Select the two correct answers.",
+              "choices": [
+                "It was the first major American victory in the war.",
+                "It resulted in the British withdrawal from New Jersey.",
+                "It prevented a British attack on the port of New Orleans.",
+                "It expanded Spanish control over the Louisiana Territory.",
+                "It encouraged France to form an alliance with the United States."
+              ]
             },
             {
               "number": 9,
@@ -2741,7 +2886,15 @@
               "page": 77,
               "key": "b,e",
               "keyPage": 95,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "What provisions were included in the 1783 Peace of Paris? Select the two correct answers.",
+              "choices": [
+                "Florida was returned from Spain to Great Britain.",
+                "Great Britain recognized American independence.",
+                "Great Britain was required to pay debts to France and Spain.",
+                "The United States gained control over the Louisiana Territory.",
+                "Hostilities between Great Britain and the United States officially ended."
+              ]
             },
             {
               "number": 11,
@@ -2755,7 +2908,15 @@
               "page": 78,
               "key": "b,c",
               "keyPage": 95,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Why was the Declaration of Independence a significant document? Select the two correct answers.",
+              "choices": [
+                "It encouraged Loyalists to resist unfair laws passed by Parliament.",
+                "It motivated people toward the goal of freedom from Great Britain.",
+                "It inspired new ideas for how government should work.",
+                "It suggested putting an end to slavery in America.",
+                "It expanded the territory of the new country."
+              ]
             }
           ]
         }
@@ -2797,14 +2958,30 @@
               "page": 50,
               "key": "b,d",
               "keyPage": 70,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which provisions were included in all early state constitutions? Select the two correct answers.",
+              "choices": [
+                "It was illegal to enslave people.",
+                "State governments could not keep a person in jail without a trial.",
+                "State governments had the right to declare war on another state.",
+                "State governments needed a good reason to search a person’s home.",
+                "Women were guaranteed the right to vote in state elections."
+              ]
             },
             {
               "number": 2,
               "page": 50,
               "key": "c",
               "keyPage": 70,
-              "defer": "source or context review"
+              "evidence": "“It does me no injury for my neighbor to say there are twenty gods or no god. It neither picks my pocket, nor breaks my leg.” —Thomas Jefferson",
+              "review": "source or context review",
+              "prompt": "Jefferson’s statement is most closely related to which right?",
+              "choices": [
+                "self-rule",
+                "trial by jury",
+                "freedom of religion",
+                "freedom of assembly"
+              ]
             },
             {
               "number": 3,
@@ -2890,7 +3067,14 @@
               "page": 54,
               "key": "d",
               "keyPage": 70,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "Which of these statements would both James Madison and Alexander Hamilton have agreed with?",
+              "choices": [
+                "The Articles of Confederation gave the national government too much power.",
+                "Individual state constitutions were sufficient to run the country.",
+                "The Articles of Confederation needed to be amended slightly.",
+                "The United States needed a strong central government."
+              ]
             },
             {
               "number": 2,
@@ -2938,7 +3122,15 @@
               "page": 56,
               "key": "d,e",
               "keyPage": 70,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which of the following were components of the Great Compromise? Select the two correct answers.",
+              "choices": [
+                "Each state has one senator in Congress.",
+                "The executive branch consists of one president.",
+                "All members of Congress serve two-year terms.",
+                "Representation in the Senate is equal for all states.",
+                "Representation in the House of Representatives is based on population."
+              ]
             },
             {
               "number": 8,
@@ -3022,7 +3214,15 @@
               "page": 47,
               "key": "b",
               "keyPage": 72,
-              "defer": "source or context review"
+              "evidence": "Article I, Section 8 of the Constitution reads: “Congress shall have the power . . . to regulate commerce with foreign Nations, and among the several States, and with the Indian Tribes.”",
+              "review": "source or context review",
+              "prompt": "What effect did this clause have?",
+              "choices": [
+                "It caused the national government to go into debt.",
+                "It established Native American tribes as sovereign nations.",
+                "It closed all banks run by the states and replaced them with federal ones.",
+                "It split the Constitutional Convention into the Federalists and Anti-Federalists."
+              ]
             },
             {
               "number": 4,
@@ -3042,7 +3242,15 @@
               "page": 47,
               "key": "a,d",
               "keyPage": 72,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Why was Patrick Henry worried about the wording of the preamble to the Constitution? Select the two correct answers.",
+              "choices": [
+                "He thought it took power from the states.",
+                "He worried it gave the states too much power.",
+                "He thought it was too similar to the Articles of Confederation.",
+                "He worried the government would overreach in forming “a more perfect union.”",
+                "He thought it represented the majority and would not protect minority rights."
+              ]
             },
             {
               "number": 6,
@@ -3062,7 +3270,14 @@
               "page": 47,
               "key": "b",
               "keyPage": 72,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "Four of the ten amendments in the Bill of Rights specifically protect whom?",
+              "choices": [
+                "people who owe money",
+                "people accused of a crime",
+                "people serving in public office",
+                "people born in the United States"
+              ]
             },
             {
               "number": 8,
@@ -3076,7 +3291,14 @@
               "page": 48,
               "key": "d",
               "keyPage": 72,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "Under the First Amendment, which of the following can a person do?",
+              "choices": [
+                "convince someone else to commit violence",
+                "start a political party based on their church",
+                "write a newspaper article telling lies about another person",
+                "post on social media why they think the president is doing a bad job"
+              ]
             },
             {
               "number": 10,
@@ -3224,7 +3446,15 @@
               "page": 45,
               "key": "a",
               "keyPage": 66,
-              "defer": "source or context review"
+              "evidence": "“I walk on untrodden ground.”",
+              "review": "source or context review",
+              "prompt": "To what was George Washington referring when he said this?",
+              "choices": [
+                "the lack of precedents for the presidency",
+                "the idea that he would be viewed as a king",
+                "the political rivals that he had to deal with",
+                "the fact that his cabinet did not get along"
+              ]
             },
             {
               "number": 2,
@@ -3395,7 +3625,15 @@
               "page": 50,
               "key": "a,e",
               "keyPage": 66,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which of the following is true about how the number of electors in the Electoral College is decided for each state? Select the two correct answers.",
+              "choices": [
+                "It is the same number as the state’s members of Congress.",
+                "It is decided by elected leaders of the state government.",
+                "It is the number of representatives the state has.",
+                "It is based on the past voting record of the state.",
+                "It is based on the population of the state."
+              ]
             },
             {
               "number": 8,
@@ -3416,7 +3654,15 @@
               "page": 51,
               "key": "b",
               "keyPage": 66,
-              "defer": "source or context review"
+              "evidence": "“The judicial power of the United States is extended to all cases arising under the constitution.” —John Marshall, Marbury v. Madison (1803)",
+              "review": "source or context review",
+              "prompt": "To what precedent is Justice John Marshall referring to here?",
+              "choices": [
+                "court appointments",
+                "judicial review",
+                "the Electoral College",
+                "the supremacy clause"
+              ]
             },
             {
               "number": 11,
@@ -3577,7 +3823,15 @@
               "page": 52,
               "key": "a,c",
               "keyPage": 74,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "What happened to the Spanish fort at Baton Rouge? Select the two correct answers.",
+              "choices": [
+                "American settlers revolted and overthrew the Spanish.",
+                "It was destroyed during an uprising led by Charles Deslondes.",
+                "The United States annexed the region where it was located.",
+                "It was sold to the United States as part of the Louisiana Purchase.",
+                "It was incorporated into the Neutral Ground between the United States and New Spain."
+              ]
             },
             {
               "number": 2,
@@ -3645,7 +3899,15 @@
               "page": 55,
               "key": "b,d",
               "keyPage": 74,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which of the following statements describe Julien de Lallande Poydras’s role in Louisiana history? Select the two correct answers.",
+              "choices": [
+                "He was the first governor of the state of Louisiana.",
+                "He led Louisiana’s first constitutional convention.",
+                "He negotiated Louisiana’s admission to the United States.",
+                "He served as president of the legislative council of Orleans Territory.",
+                "He determined the border between Orleans Territory and the District of Louisiana."
+              ]
             },
             {
               "number": 10,
@@ -3690,7 +3952,15 @@
               "page": 56,
               "key": "b,c",
               "keyPage": 74,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which of the following phrases describe the “war hawks” associated with the War of 1812? Select the two correct answers.",
+              "choices": [
+                "Native Americans who fought during the War of 1812",
+                "young men who had not taken part in the American Revolution",
+                "congressional politicians who wanted to enter the War of 1812",
+                "pirates who took part in the War of 1812 by bypassing blockades",
+                "British troops who burned American cities and destroyed American artifacts"
+              ]
             },
             {
               "number": 4,
@@ -3751,7 +4021,15 @@
               "page": 60,
               "key": "a,d",
               "keyPage": 74,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which political parties emerged in the 1820s? Select the two correct answers.",
+              "choices": [
+                "the Whig Party",
+                "the Federalist Party",
+                "the Democratic Party",
+                "the Anti-Federalist Party",
+                "the Democratic-Republican Party"
+              ]
             },
             {
               "number": 11,
@@ -4188,14 +4466,30 @@
               "page": 48,
               "key": "b,c",
               "keyPage": 72,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "How did the World Anti-Slavery Convention lead to a fight for women’s rights? Select the two correct answers.",
+              "choices": [
+                "The convention declared that women also experienced a form of enslavement.",
+                "Reformers were outraged by the treatment of women at the convention.",
+                "Women were denied equal access to the convention despite being active abolitionists.",
+                "The convention expelled women from the abolitionist movement.",
+                "Representatives insisted on admitting women as leaders of the abolitionist movement."
+              ]
             },
             {
               "number": 4,
               "page": 48,
               "key": "b",
               "keyPage": 72,
-              "defer": "source or context review"
+              "evidence": "the Declaration of Sentiments — “We hold these truths to be self-evident: that all men and women are created equal.”",
+              "review": "source or context review",
+              "prompt": "Which belief does this quote emphasize?",
+              "choices": [
+                "Men do not want women to be equal.",
+                "Men and women should have equal rights.",
+                "Women should have more rights than men.",
+                "Women should be treated differently from men."
+              ]
             },
             {
               "number": 5,
@@ -4302,14 +4596,30 @@
               "page": 54,
               "key": "b,c",
               "keyPage": 72,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which changes were direct results of the Compromise of 1850? Select the two correct answers.",
+              "choices": [
+                "The Fugitive Slave Law was repealed.",
+                "The slave trade was banned in Washington, D.C.",
+                "California was admitted to the Union as a free state.",
+                "The federal government banned slavery in all new territories.",
+                "The people of each territory would decide the issue of slavery for themselves."
+              ]
             },
             {
               "number": 7,
               "page": 54,
               "key": "a,e",
               "keyPage": 72,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "How did enslaved people resist slavery? Select the two correct answers.",
+              "choices": [
+                "organized rebellions",
+                "speaking in code language",
+                "silent protests and hunger strikes",
+                "written petitions to the government",
+                "breaking tools and working slowly"
+              ]
             },
             {
               "number": 8,
@@ -4420,7 +4730,15 @@
               "page": 50,
               "key": "a,b",
               "keyPage": 76,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which promises were part of the Republican platform during the presidential election of 1860? Select the two correct answers.",
+              "choices": [
+                "to guarantee slavery wherever it currently exists",
+                "to prevent slavery from spreading to the territories",
+                "to expand slavery into all areas of the country",
+                "to allow the territories to decide the issue of slavery through popular sovereignty",
+                "to allow individual states to decide the issue of slavery through states’ rights"
+              ]
             },
             {
               "number": 8,
@@ -4688,7 +5006,15 @@
               "page": 57,
               "key": "b,c",
               "keyPage": 83,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which of the following statements about Black Codes are accurate? Select the two correct answers.",
+              "choices": [
+                "Black Codes repealed the Thirteenth and Fourteenth Amendments throughout the South.",
+                "Black Codes were intended to keep African Americans as close to enslavement as possible.",
+                "Black Codes limited the rights of African Americans to own property, conduct business, and travel freely.",
+                "Black Codes were an attempt by Republicans to increase the political participation of formerly enslaved people.",
+                "Under Congressional Reconstruction, Southern states had to pass Black Codes in order to be readmitted to the Union."
+              ]
             },
             {
               "number": 5,
@@ -5052,7 +5378,15 @@
               "page": 49,
               "key": "c,e",
               "keyPage": 70,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "What were the consequences of the Dawes Act for Native Americans? Select the two correct answers.",
+              "choices": [
+                "Sitting Bull was arrested by the Bureau of Indian Affairs.",
+                "The Sioux people tried to protect Sitting Bull from arrest.",
+                "Native Americans had to abandon their communal way of life.",
+                "American officials banned the Ghost Dance in Dakota Territory.",
+                "Many Native Americans sold their land to white settlers for less than the land was worth."
+              ]
             },
             {
               "number": 9,
@@ -5124,7 +5458,15 @@
               "page": 51,
               "key": "b",
               "keyPage": 70,
-              "defer": "source or context review"
+              "evidence": "“If the civil and political rights of both races be equal, one cannot be inferior to the other civilly or politically. If one race be inferior to the other socially, the Constitution of the United States cannot put them upon the same plane.” —Justice Brown, Plessy v. Ferguson",
+              "review": "source or context review",
+              "prompt": "What practice is referred to in this excerpt?",
+              "choices": [
+                "public education",
+                "separate but equal",
+                "granting citizenship",
+                "political disenfranchisement"
+              ]
             },
             {
               "number": 4,
@@ -5395,7 +5737,15 @@
               "page": 70,
               "key": "c",
               "keyPage": 98,
-              "defer": "source or context review"
+              "evidence": "“You shall not press down upon the brow of labor this crown of thorns; you shall not crucify mankind upon a cross of gold.”",
+              "review": "source or context review",
+              "prompt": "Which statement would the speaker of the quote agree with?",
+              "choices": [
+                "Farmers need a way to print their own money.",
+                "Farmers need a place to socialize with each other.",
+                "The United States government should adopt bimetallism.",
+                "The United States government should buy surplus crops."
+              ]
             },
             {
               "number": 5,
@@ -5490,7 +5840,15 @@
               "page": 77,
               "key": "a",
               "keyPage": 98,
-              "defer": "source or context review"
+              "evidence": "“America’s future will be determined by the home and the school. The child becomes largely what he is taught; hence we must watch what we teach, and how we live.” —Jane Addams",
+              "review": "source or context review",
+              "prompt": "Which statement would the author of the quote agree with?",
+              "choices": [
+                "Settlement houses are important centers of community and learning.",
+                "Society would benefit from better institutional mental health care.",
+                "Public ownership of corporations would expand democracy.",
+                "Tenement buildings should be improved in major cities."
+              ]
             },
             {
               "number": 6,
@@ -5531,14 +5889,29 @@
               "page": 78,
               "key": "a",
               "keyPage": 98,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "Which individual’s work resulted in the passage of antitrust laws?",
+              "choices": [
+                "Ida Tarbell",
+                "Dorothea Dix",
+                "Upton Sinclair",
+                "Eugene V. Debs"
+              ]
             },
             {
               "number": 11,
               "page": 79,
               "key": "c,d",
               "keyPage": 98,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which factors contributed to the Triangle Shirtwaist Factory fire? Select the two correct answers.",
+              "choices": [
+                "The windows were locked from the outside.",
+                "Workers toiled for thirteen hours a day.",
+                "The building had only one fire escape.",
+                "The factory lacked fire extinguishers.",
+                "Firefighters were slow to arrive."
+              ]
             },
             {
               "number": 12,
@@ -5976,7 +6349,14 @@
               "page": 66,
               "key": "b",
               "keyPage": 100,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "The Great Migration is most closely associated with which of the following?",
+              "choices": [
+                "the Eighteenth Amendment",
+                "the Harlem Renaissance",
+                "the Lost Generation",
+                "the Nineteenth Amendment"
+              ]
             },
             {
               "number": 7,
@@ -6075,7 +6455,15 @@
               "page": 70,
               "key": "b,d",
               "keyPage": 101,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which of the following are examples of environmental footprints left by Louisiana’s timber, oil, and gas industries? Select the two correct answers.",
+              "choices": [
+                "massive clouds of dust that blackened the skies",
+                "widespread coastal erosion and contaminated soils and water",
+                "barren farmland that could no longer support crops or livestock",
+                "a dramatic loss in the acreage of virgin forests throughout the state",
+                "the rise of company towns that left workers dependent on their employers"
+              ]
             },
             {
               "number": 4,
@@ -6174,7 +6562,14 @@
               "page": 75,
               "key": "a,c",
               "keyPage": 101,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which statements about the stock market during the year and a half before the 1929 stock market crash are correct? Select the two correct answers.",
+              "choices": [
+                "The average price of most stock increased dramatically.",
+                "Cash payment in full was required for all stock purchases.",
+                "There was a widespread speculative frenzy among investors.",
+                "Relatively few Americans had money invested in the stock market."
+              ]
             },
             {
               "number": 3,
@@ -6235,7 +6630,14 @@
               "page": 77,
               "key": "c",
               "keyPage": 101,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "Which of these programs was created in the Second New Deal?",
+              "choices": [
+                "Reconstruction Finance Corporation",
+                "Tennessee Valley Authority",
+                "Social Security",
+                "Glass-Steagall"
+              ]
             },
             {
               "number": 10,
@@ -6339,7 +6741,15 @@
               "page": 60,
               "key": "b,d",
               "keyPage": 90,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "What was life like in the Weimar Republic after World War I? Select the two correct answers.",
+              "choices": [
+                "The German economy and government were thriving.",
+                "Germans faced high unemployment and malnutrition.",
+                "Germans were proud of the outcome of World War I.",
+                "The German currency became almost worthless.",
+                "Germans became united within the republic."
+              ]
             },
             {
               "number": 2,
@@ -6782,7 +7192,15 @@
               "page": 71,
               "key": "c,d",
               "keyPage": 103,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "How was the Cuban Missile Crisis resolved? Select the two correct answers.",
+              "choices": [
+                "The Soviet Union lifted an embargo on Cuba.",
+                "The United States agreed to continue its Cuban blockade.",
+                "The United States promised not to invade Cuba again.",
+                "The Soviet Union removed nuclear missiles from Cuba.",
+                "The Soviet Union escorted American ships away from Cuba."
+              ]
             },
             {
               "number": 15,
@@ -6828,7 +7246,15 @@
               "page": 74,
               "key": "b",
               "keyPage": 103,
-              "defer": "source or context review"
+              "evidence": "In the field of public education, the doctrine of “separate but equal” has no place. Separate educational facilities are inherently unequal. —U.S. Supreme Court, 1954",
+              "review": "source or context review",
+              "prompt": "Based on the quotation, why was the ruling in this case significant?",
+              "choices": [
+                "It forced public transportation to integrate.",
+                "It made segregation in public schools illegal.",
+                "It ended discrimination in the housing market.",
+                "It required stores to hire people of different races."
+              ]
             },
             {
               "number": 4,
@@ -7009,7 +7435,15 @@
               "page": 83,
               "key": "b,e",
               "keyPage": 103,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "How did the Pentagon Papers damage public opinion of the Vietnam War? Select the two correct answers.",
+              "choices": [
+                "They documented human rights violations by U.S.-backed dictatorships.",
+                "They showed that military leaders thought the war was unwinnable.",
+                "They detailed the amount of money spent on troops and weapons.",
+                "They explained how communists had infiltrated the CIA and FBI.",
+                "They revealed the government had misled the American people."
+              ]
             },
             {
               "number": 9,
@@ -7042,7 +7476,15 @@
               "page": 84,
               "key": "a,c",
               "keyPage": 103,
-              "defer": "multiple selections"
+              "review": "multiple selections",
+              "prompt": "Which were effects of Reaganomics? Select the two correct answers.",
+              "choices": [
+                "less regulation",
+                "less deregulation",
+                "more national debt",
+                "more school choice",
+                "less defense spending"
+              ]
             },
             {
               "number": 12,
@@ -7130,7 +7572,14 @@
               "page": 43,
               "key": "c",
               "keyPage": 68,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "President Bill Clinton could best be described as a political _____.",
+              "choices": [
+                "conservative",
+                "extremist",
+                "moderate",
+                "liberal"
+              ]
             },
             {
               "number": 2,
@@ -7256,7 +7705,14 @@
               "page": 48,
               "key": "c",
               "keyPage": 68,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "In the 1990s, ethnic hostilities in the Balkans involved Bosnian Muslims, Croats, and _____.",
+              "choices": [
+                "Czechs",
+                "Hutus",
+                "Serbs",
+                "Tutsis"
+              ]
             },
             {
               "number": 4,
@@ -7310,7 +7766,14 @@
               "page": 50,
               "key": "b",
               "keyPage": 68,
-              "defer": "source or context review"
+              "review": "source or context review",
+              "prompt": "One possible consequence of an increase in world population is ____.",
+              "choices": [
+                "less reliance on technology",
+                "air and water pollution",
+                "an overall decrease in sea levels",
+                "fewer hurricanes and tornadoes in the United States"
+              ]
             },
             {
               "number": 10,

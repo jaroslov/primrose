@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitee">
+  <w:title>The World at War · 5</w:title>
+  <w:example>Unit 5 · Review 5</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A1 · p. 60" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=60" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=90" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-student-reader.pdf?sfvrsn=a78a6e18_0#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A2 · p. 60" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=60" />
+    <s:reference id="5" label="Q3 · Ch. 1 A4 · p. 61" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=61" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitee" after="united" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. Germans faced high unemployment and malnutrition. / D. The German currency became almost worthless. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">What was life like in the Weimar Republic after World War I? Select the two correct answers.
+A.  The German economy and government were thriving.
+B.  Germans faced high unemployment and malnutrition.
+C.  Germans were proud of the outcome of World War I.
+D.  The German currency became almost worthless.
+E.  Germans became united within the republic.</w:item>
+      <w:item id="2" answer="B. So-called non-Aryan people should be removed from Germany. — One mark for the answer and one for accurate reasoning.">Which of the following is a component of Nazi ideology?
+A.  The Germans created their own economic hardship.
+B.  So-called non-Aryan people should be removed from Germany.
+C.  Agriculture should be collectivized into large government-owned farms.
+D.  Enemies should be exiled or executed after being subjected to show trials.</w:item>
+      <w:item id="3" answer="A. agriculture — One mark for the answer and one for accurate reasoning.">Which industry resisted Stalin’s Five-Year Plan to achieve a socialist economy in Russia?
+A.  agriculture
+B.  coal
+C.  oil
+D.  steel</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

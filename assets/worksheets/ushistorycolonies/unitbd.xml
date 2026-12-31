@@ -1,0 +1,37 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitbd">
+  <w:title>Colonial America · 4</w:title>
+  <w:example>Unit 2 · Review 4</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 2 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=20" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A4 · p. 52" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=52" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=74" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=20" />
+    <s:reference id="4" label="Q2 · Ch. 1 A4 · p. 47" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=47" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-student-reader.pdf?sfvrsn=77226118_2#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A7 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-colonial-america-teacher-guide.pdf?sfvrsn=6a226118_2#page=48" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitbd" after="unitbc" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. They broke tools. / C. They organized rebellions. / D. They attempted to escape. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">How did enslaved workers resist slavery? Select the three correct answers.
+A.  They broke tools.
+B.  They refused to speak.
+C.  They organized rebellions.
+D.  They attempted to escape.
+E.  They learned to read and write.
+F.  They purchased their own freedom.</w:item>
+      <w:item id="2" answer="D. The king was not above the law. — One mark for the answer and one for accurate reasoning.">What important idea from the Magna Carta influenced the colonists?
+A.  Parliament could make decisions about taxes and spending.
+B.  Town meetings ensured everyone could participate.
+C.  People had the right to gather peacefully.
+D.  The king was not above the law.</w:item>
+      <w:item id="3" answer="D. New England colonies — One mark for the answer and one for accurate reasoning.">In which region did Native American groups such as the Massachusett and Mohegan live?
+A.  Middle colonies
+B.  Ohio River valley
+C.  Southern colonies
+D.  New England colonies</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

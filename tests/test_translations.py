@@ -85,9 +85,10 @@ class SubjectTranslationTests(unittest.TestCase):
                     for sheet,questions in zip(room['sheets'],fields['questions']):
                         self.assertEqual(len(sheet),len(questions))
                         if name.startswith('ushistory'):
-                            for answer in questions:
-                                self.assertEqual([line[:4] for line in answer.splitlines()[1:]],
-                                                 ['A.  ','B.  ','C.  ','D.  '])
+                            for item,answer in zip(sheet,questions):
+                                labels=[line[:4] for line in item[0].splitlines()[1:]]
+                                self.assertIn(len(labels),(4,5,6))
+                                self.assertEqual([line[:4] for line in answer.splitlines()[1:]],labels)
                     for source,localized in zip(room.get('practice',[]),fields.get('practice',[])):
                         if not source:
                             self.assertIsNone(localized)
@@ -112,6 +113,13 @@ class SubjectTranslationTests(unittest.TestCase):
         broken={**catalog,key:{'vi':catalog[key]['vi'].replace('{1}','{0}')}}
         with self.assertRaisesRegex(ValueError,'slots'):
             translate(book,broken,'vi')
+
+    def test_lost_selection_count(self):
+        catalog=self.catalogs['ushistorycolonies']
+        key=next(k for k in catalog if 'Select the three' in k)
+        broken={**catalog,key:{'vi':catalog[key]['vi'].replace('ba đáp án','hai đáp án')}}
+        with self.assertRaisesRegex(ValueError,'selection count'):
+            translate(self.books['ushistorycolonies'],broken,'vi')
 
     def test_changed_date_rejected(self):
         catalog=self.catalogs['ushistoryprimary']

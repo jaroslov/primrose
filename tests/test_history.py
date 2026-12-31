@@ -25,6 +25,31 @@ class HistoryTests(unittest.TestCase):
                 covered.update(refs)
             self.assertEqual(covered,expected)
 
+    def test_multi_answer_key(self):
+        item=dict(prompt='Which? Select the two correct answers.',
+                  choices=list('ABCDE'),key='a,e')
+        self.assertEqual(history.selection(item),['A','E'])
+        for key in ('a','a,a','a,f','a,b,e'):
+            with self.assertRaisesRegex(ValueError,'selection count'):
+                history.selection(dict(item,key=key))
+
+    def test_reviewed_passage(self):
+        unit=next(u for u in self.data['us'] if u['grade']==6)
+        papers=list(history.groups([unit]))
+        items=papers[-1][2]
+        self.assertIn('Mayflower Compact',items[0][2]['evidence'])
+        self.assertEqual([i['key'] for _,_,i in items],['b','b,c,e','c,d'])
+        files,rooms,_=history.generate(self.base,'ushistorycolonies')
+        sheet=files['worksheets/ushistorycolonies/unitac.xml']
+        self.assertIn(items[0][2]['evidence'],sheet)
+        self.assertIn('without extras',sheet)
+        self.assertIn('E.  Albany',sheet)
+        for (_,_,item),deck in zip(items,rooms['unitac']['practice']):
+            self.assertFalse(any(card['prompt']==item['prompt'] for card in deck))
+        with self.assertRaisesRegex(ValueError,'missing passage'):
+            history.reviewed({'defer':'source or context review'},'Use the map to answer the question.',
+                             list('abcd'),list('ABCD'))
+
     def test_misplaced_key(self):
         unit = self.data['us'][0]
         unit['chapters'][0]['items'][0]['keyPage'] = 1

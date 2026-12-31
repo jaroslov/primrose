@@ -17,7 +17,38 @@ def clean(s):
     return ' '.join(s.replace('\u00ad','').split())
 
 
-def us_chapters(teacher,reader):
+def selection(item):
+    options = item['choices']
+    letters = 'abcdef'[:len(options)]
+    keys = item['key'].split(',')
+    count = re.search(r'Select the (two|three) correct answers\.$', item['prompt'])
+    expected = {'two':2, 'three':3}[count[1]] if count else 1
+    require(4 <= len(options) <= 6 and len(set(options)) == len(options) and all(options)
+            and len(keys) == len(set(keys)) == expected
+            and all(k in list(letters) for k in keys), 'invalid choices or selection count')
+    return [options[letters.index(k)] for k in keys]
+
+
+def reviewed(row, prompt, labels, options):
+    require(labels == list('abcdef'[:len(options)]) and
+            not any(re.search(r'LABB|\ufffd|\bUse the\b|\bquestions? \d', x) for x in options),
+            'review choice extraction')
+    if prompt.startswith('Use '):
+        # Only reviewed, self-contained text sources. Preserve the attribution
+        # whether it appears in the instruction or follows the quotation.
+        match = re.fullmatch(
+            r'Use (?:this|the) (?:excerpt|quote|quotation)(?: from (.+?))? '
+            r'to answer the (?:following )?question\. (.+?) ((?:Which|What|In this|To what|Jefferson’s|Based on).+\?)',
+            prompt)
+        require(match, 'review missing passage')
+        row['evidence'] = (match[1] + ' — ' if match[1] else '') + match[2]
+        prompt = match[3]
+    row['review'] = row.pop('defer')
+    row.update(prompt=prompt, choices=options)
+    selection(row)
+
+
+def us_chapters(teacher,reader,review=()):
     text = '\f'.join(teacher)
     headings = list(re.finditer(r'(?m)(?:^|\f)Chapter Assessments[ \t]*$',text))
     require(headings, 'no assessment key')
@@ -66,6 +97,9 @@ def us_chapters(teacher,reader):
                     row['defer']='print review'
                 else:
                     row.update(prompt=prompt.replace('Lewis Hines','Lewis Hine'),choices=choices)
+                if f'{n}.{i}' in review:
+                    require('defer' in row, 'review no longer needed')
+                    reviewed(row,prompt,fields[1::2],choices)
                 items.append(row)
         require(len(items)==len(answers), f'{n} item count {len(items)} vs {len(answers)}')
         yield dict(title=title,reader=readings[n-1]+1,paragraph=paragraphs[0],
@@ -97,6 +131,8 @@ def validate(unit):
         for n,item in enumerate(chapter['items'],1):
             require(n==item['number'] and chapter['start']<=item['page']<=chapter['end']
                     and chapter['end']<item['keyPage']<=total, 'question or key reference')
+            if 'prompt' in item:
+                selection(item)
             require(sum(field in item for field in ('pilot','defer','prompt'))==1, 'item disposition')
 
 
@@ -107,11 +143,24 @@ def groups(data):
         pool = []
         for n,ch in enumerate(unit['chapters'],1):
             for item in ch['items']:
-                if 'prompt' in item:
+                if 'prompt' in item and 'review' not in item:
                     pool.append((n,ch,item))
         require(len(pool)>=3, f"too few independent items for {unit['title']}")
         for start in range(0,len(pool),3):
             yield unit,start//3,pool[min(start,len(pool)-3):][:3]
+
+        # Append extra sheets without renumbering or reshuffling any old sheet.
+        extra = [(n,ch,item) for n,ch in enumerate(unit['chapters'],1)
+                 for item in ch['items'] if 'review' in item]
+        documents = [entry for entry in extra if 'evidence' in entry[2]]
+        independent = [entry for entry in extra if 'evidence' not in entry[2]]
+        part = (len(pool)+2)//3
+        while documents or independent:
+            paper = [documents.pop(0)] if documents else []
+            while independent and len(paper)<3:
+                paper.append(independent.pop(0))
+            yield unit,part,paper+pool[:3-len(paper)]
+            part += 1
 
 
 def generate(base,name):
@@ -121,8 +170,13 @@ def generate(base,name):
     if us:
         units = [u for u in catalog['us'] if u['grade']==grade]
         require([u['unit'] for u in units]==list(range(1,8 if grade in (3,8) else 7)), 'missing unit')
+        reviews=json.loads((base/SOURCE/'review.json').read_text())
         for u in units:
             validate(u)
+            selected=reviews.get(f"{grade}-{u['unit']}",{})
+            actual={f"{n}.{item['number']}":'passage' if item.get('evidence') else 'independent'
+                    for n,ch in enumerate(u['chapters'],1) for item in ch['items'] if 'review' in item}
+            require(actual==selected, 'review manifest or passage mismatch')
         series = 'Bayou Bridges'
         credit = bayou.CREDIT+' Primrose selected and reformatted assessment items and added reasoning marks and practice. CC BY-NC-SA 4.0.'
         packet = dict(index=catalog['louisiana'],license=bayou.LICENSE,notice=credit+' '+bayou.LICENSE,
@@ -166,6 +220,7 @@ def generate(base,name):
         if drills:
             rooms[key]['practice']=drills
     if us:
+        unit_cards={}
         for u,part,items in groups(units):
             teacher=u['teacher']['url']
             reader=u['reader']['url']
@@ -174,24 +229,37 @@ def generate(base,name):
             require(u['license']==bayou.LICENSE,'review unit license')
             for j,(n,ch,item) in enumerate(items,1):
                 opts=item['choices']
-                require(len(set(opts))==len(opts)==4 and item['key'] in list('abcd'),'invalid choices')
-                answer=opts[ord(item['key'])-97]
-                choices='\n'.join(f'{letter}.  {text}' for letter,text in zip('ABCD',opts))
+                answers=selection(item)
+                choices='\n'.join(f'{letter}.  {text}' for letter,text in zip('ABCDEF',opts))
+                keyed=' / '.join(f'{k.upper()}. {value}' for k,value in zip(item['key'].split(','),answers))
+                rule = ('One mark for exactly these choices in any order, without extras' if len(answers)>1
+                        else 'One mark for the answer')
                 questions.append((item['prompt']+'\n'+choices,
-                                  f"{item['key'].upper()}. {answer} — One mark for the answer and one for accurate reasoning."))
-                # Practice the other questions in the same set, never reveal
-                # the requested question's answer in its own drill.
-                cards.append(dict(prompt=item['prompt'],answers=[answer]+[o for o in opts if o!=answer],
-                                  hint=f"Review chapter {n} of {u['title']}.",work=answer))
+                                  f"{keyed} — {rule} and one for accurate reasoning."))
+                if 'review' not in item:
+                    cards.append(dict(prompt=item['prompt'],answers=answers+[o for o in opts if o not in answers],
+                                      hint=f"Review chapter {n} of {u['title']}.",work=answers[0]))
                 refs.append(source_link(f"Q{j} · Ch. {n} A{item['number']} · p. {item['page']}",teacher+f"#page={item['page']}"))
                 for label,url in [('Key',teacher+f"#page={item['keyPage']}"),(f'Reader ch. {n}',reader+f"#page={ch['reader']}")]:
                     link=source_link(label,url)
                     if link not in refs: refs.append(link)
             key='unit'+chr(96+number)+chr(97+part)
-            sheet(key,u['title']+f' · {part+1}',f'Unit {number} · Review {part+1}',
-                  'Write the letter of each answer and explain your choice. Use paper for more space.',
-                  f'Unit {number} · Student Reader',reader+f"#page={items[0][1]['reader']}",refs,questions,
-                  [[card for k,card in enumerate(cards) if k!=i] for i in range(3)])
+            example=f'Unit {number} · Review {part+1}'
+            direction='Write the letter of each answer and explain your choice. Use paper for more space.'
+            if len(cards)==3:
+                unit_cards.setdefault(number,{}).update((c['prompt'],c) for c in cards)
+                decks=[[card for k,card in enumerate(cards) if k!=i] for i in range(3)]
+            else:
+                evidence=items[0][2].get('evidence')
+                if evidence:
+                    example=evidence
+                direction=('Use the passage for Q1. ' if evidence else '')+'Write all correct letters for each question. Explain your choices.'
+                decks=[[card for prompt,card in unit_cards[number].items() if prompt!=item['prompt']][:2]
+                       for _,_,item in items]
+            sheet(key,u['title']+f' · {part+1}',example,direction,
+                  f'Unit {number} · Student Reader',reader+f"#page={items[0][1]['reader']}",refs,questions,decks)
+            if len(cards)!=3:
+                rooms[key]['extendedReview']=True
     else:
         plans=json.loads((base/SOURCE/'texas-resources.json').read_text())
         packets=json.loads((base/SOURCE/'texas-packets.json').read_text())

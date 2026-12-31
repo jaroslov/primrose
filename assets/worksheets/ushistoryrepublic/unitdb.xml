@@ -1,0 +1,37 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitdb">
+  <w:title>A New Spirit of Change · 2</w:title>
+  <w:example>the Declaration of Sentiments — “We hold these truths to be self-evident: that all men and women are created equal.”</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A4 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=48" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=72" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A3 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=48" />
+    <s:reference id="5" label="Q3 · Ch. 2 A6 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-teacher-guide.pdf?sfvrsn=386b6118_2#page=54" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-a-new-spirit-of-change-student-reader.pdf?sfvrsn=396b6118_1#page=24" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="unitdb" after="unitda" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. Men and women should have equal rights. — One mark for the answer and one for accurate reasoning.">Which belief does this quote emphasize?
+A.  Men do not want women to be equal.
+B.  Men and women should have equal rights.
+C.  Women should have more rights than men.
+D.  Women should be treated differently from men.</w:item>
+      <w:item id="2" answer="B. Reformers were outraged by the treatment of women at the convention. / C. Women were denied equal access to the convention despite being active abolitionists. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">How did the World Anti-Slavery Convention lead to a fight for women’s rights? Select the two correct answers.
+A.  The convention declared that women also experienced a form of enslavement.
+B.  Reformers were outraged by the treatment of women at the convention.
+C.  Women were denied equal access to the convention despite being active abolitionists.
+D.  The convention expelled women from the abolitionist movement.
+E.  Representatives insisted on admitting women as leaders of the abolitionist movement.</w:item>
+      <w:item id="3" answer="B. The slave trade was banned in Washington, D.C. / C. California was admitted to the Union as a free state. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which changes were direct results of the Compromise of 1850? Select the two correct answers.
+A.  The Fugitive Slave Law was repealed.
+B.  The slave trade was banned in Washington, D.C.
+C.  California was admitted to the Union as a free state.
+D.  The federal government banned slavery in all new territories.
+E.  The people of each territory would decide the issue of slavery for themselves.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

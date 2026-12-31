@@ -1,0 +1,37 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitde">
+  <w:title>The Road to Independence · 5</w:title>
+  <w:example>Unit 4 · Review 5</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=30" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A10 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=77" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=95" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=30" />
+    <s:reference id="4" label="Q2 · Ch. 3 A12 · p. 78" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=78" />
+    <s:reference id="5" label="Q3 · Ch. 1 A3 · p. 64" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=64" />
+    <s:reference id="6" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitde" after="unitdd" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. Great Britain recognized American independence. / E. Hostilities between Great Britain and the United States officially ended. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">What provisions were included in the 1783 Peace of Paris? Select the two correct answers.
+A.  Florida was returned from Spain to Great Britain.
+B.  Great Britain recognized American independence.
+C.  Great Britain was required to pay debts to France and Spain.
+D.  The United States gained control over the Louisiana Territory.
+E.  Hostilities between Great Britain and the United States officially ended.</w:item>
+      <w:item id="2" answer="B. It motivated people toward the goal of freedom from Great Britain. / C. It inspired new ideas for how government should work. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Why was the Declaration of Independence a significant document? Select the two correct answers.
+A.  It encouraged Loyalists to resist unfair laws passed by Parliament.
+B.  It motivated people toward the goal of freedom from Great Britain.
+C.  It inspired new ideas for how government should work.
+D.  It suggested putting an end to slavery in America.
+E.  It expanded the territory of the new country.</w:item>
+      <w:item id="3" answer="A. Spain — One mark for the answer and one for accurate reasoning.">In 1763, which country controlled the land west of the Mississippi River?
+A.  Spain
+B.  France
+C.  Great Britain
+D.  the Netherlands</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

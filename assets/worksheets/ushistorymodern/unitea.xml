@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A4 · p. 61" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=61" />
     <s:reference id="5" label="Q3 · Ch. 1 A5 · p. 61" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-the-world-at-war-teacher-guide.pdf?sfvrsn=9a8a6e18_1#page=61" />
   </s:reading>
-  <w:gate competency="ushistorymodern" level="unitea" after="unitdd" />
+  <w:gate competency="ushistorymodern" level="unitea" after="unitdf" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="B. So-called non-Aryan people should be removed from Germany. — One mark for the answer and one for accurate reasoning.">Which of the following is a component of Nazi ideology?

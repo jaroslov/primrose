@@ -8,7 +8,7 @@ EVALUATE = re.compile(r'Evaluate ([-+×÷()0-9. /]+)')
 
 
 NUMBER = re.compile(r'\d+(?:\.\d+)?')
-CHOICES = ('A.  ', 'B.  ', 'C.  ', 'D.  ')
+CHOICES = ('A.  ', 'B.  ', 'C.  ', 'D.  ', 'E.  ', 'F.  ')
 
 
 def source_key(book, text):
@@ -41,6 +41,14 @@ def translate(book, catalog, locale):
         if book.get('subject') == 'Social Studies':
             def numbers(text):
                 return sorted(re.findall(r'\d+', re.sub(r'(?<=\d)[,. ](?=\d{3}\b)', '', text)))
+            count = re.search(r'Select the (two|three) correct answers\.$', source)
+            if count:
+                words = {'es': ('dos', 'tres'), 'vi': ('hai', 'ba')}
+                number = words[locale][int(count[1]=='three')]
+                suffix = (f'{number} respuestas correctas.' if locale=='es'
+                          else f'{number} đáp án đúng.')
+                if '?' not in value or not value.endswith(suffix):
+                    raise ValueError(f"{book['id']} {locale}: lost selection count in {key!r}")
             if numbers(value) != numbers(source):
                 raise ValueError(f"{book['id']} {locale}: changed numbers in {key!r}")
         return value
@@ -68,10 +76,10 @@ def project(book, lookup):
         # Keep the order and lettering used by the grader. Share each choice
         # with the same text in the other rooms' practice cards.
         lines = text.splitlines()
-        if tuple(line[:4] for line in lines[1:]) != CHOICES:
+        if len(lines)<5 or tuple(line[:4] for line in lines[1:]) != CHOICES[:len(lines)-1]:
             return lookup(text)
         options = [lookup(line[4:]) for line in lines[1:]]
-        if len({s.strip().casefold() for s in options}) != 4:
+        if len({s.strip().casefold() for s in options}) != len(options):
             raise ValueError(f"{book['id']}: duplicate translated choices for {lines[0]}")
         return '\n'.join([lookup(lines[0])] + [line[:4]+choice for line,choice in zip(lines[1:],options)])
 

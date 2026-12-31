@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A9 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=50" />
     <s:reference id="5" label="Q3 · Ch. 1 A10 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=51" />
   </s:reading>
-  <w:gate competency="ushistoryrepublic" level="unitea" after="unitda" />
+  <w:gate competency="ushistoryrepublic" level="unitea" after="unitdc" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="C. South Carolina — One mark for the answer and one for accurate reasoning.">Which state was first to secede from the Union?

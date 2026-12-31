@@ -11,7 +11,7 @@
     <s:reference id="4" label="Q2 · Ch. 1 A2 · p. 58" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-teacher-guide---copy.pdf?sfvrsn=6a646118_2#page=58" />
     <s:reference id="5" label="Q3 · Ch. 1 A5 · p. 59" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-3-the-changing-world-teacher-guide---copy.pdf?sfvrsn=6a646118_2#page=59" />
   </s:reading>
-  <w:gate competency="ushistorymodern" level="unitca" after="unitbb" />
+  <w:gate competency="ushistorymodern" level="unitca" after="unitbd" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="C. Seizing land and announcing control over entire groups of people goes against core American values of freedom and democracy. — One mark for the answer and one for accurate reasoning.">Which statement would an anti-imperialist most likely agree with?

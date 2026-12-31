@@ -1,0 +1,38 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitde">
+  <w:title>Prosperity and Decline · 5</w:title>
+  <w:example>Unit 4 · Review 5</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A6 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=66" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=100" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A3 · p. 70" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=70" />
+    <s:reference id="5" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=101" />
+    <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=26" />
+    <s:reference id="7" label="Q3 · Ch. 3 A2 · p. 75" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=75" />
+    <s:reference id="8" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitde" after="unitdd" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. the Harlem Renaissance — One mark for the answer and one for accurate reasoning.">The Great Migration is most closely associated with which of the following?
+A.  the Eighteenth Amendment
+B.  the Harlem Renaissance
+C.  the Lost Generation
+D.  the Nineteenth Amendment</w:item>
+      <w:item id="2" answer="B. widespread coastal erosion and contaminated soils and water / D. a dramatic loss in the acreage of virgin forests throughout the state — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which of the following are examples of environmental footprints left by Louisiana’s timber, oil, and gas industries? Select the two correct answers.
+A.  massive clouds of dust that blackened the skies
+B.  widespread coastal erosion and contaminated soils and water
+C.  barren farmland that could no longer support crops or livestock
+D.  a dramatic loss in the acreage of virgin forests throughout the state
+E.  the rise of company towns that left workers dependent on their employers</w:item>
+      <w:item id="3" answer="A. The average price of most stock increased dramatically. / C. There was a widespread speculative frenzy among investors. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which statements about the stock market during the year and a half before the 1929 stock market crash are correct? Select the two correct answers.
+A.  The average price of most stock increased dramatically.
+B.  Cash payment in full was required for all stock purchases.
+C.  There was a widespread speculative frenzy among investors.
+D.  Relatively few Americans had money invested in the stock market.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

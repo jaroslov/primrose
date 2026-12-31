@@ -127,6 +127,7 @@ def document(path,url):
 
 def index():
     catalog=dict(louisiana=LA,unt='https://education.texashistory.unt.edu/units/',us=[],tx=[])
+    reviews=json.loads((OUT/'review.json').read_text())
     for key,url,title in sorted(louisiana()):
         if not key.endswith('teacher.pdf'):
             continue
@@ -146,7 +147,8 @@ def index():
                 unit[role]=dict(document(path,link),pages=len(body))
             else:
                 unit[role]=link
-        unit['chapters']=list(history.us_chapters(**bodies))
+        review = reviews.pop(f'{grade}-{number}', {})
+        unit['chapters']=list(history.us_chapters(**bodies,review=review))
         if (grade,number)==(8,2):
             for ch,selected in zip(unit['chapters'],bayou.inventory(ROOT/'assets')['chapters']):
                 for item in ch['items']:
@@ -155,6 +157,8 @@ def index():
                         item.pop('choices',None)
                         item.pop('prompt',None)
         catalog['us'].append(unit)
+    if reviews:
+        raise ValueError(f'Unknown units in review manifest {list(reviews)}')
     for i,unit in enumerate(units(),1):
         path=CACHE/f'tx/{unit}.html'
         html=path.read_text()

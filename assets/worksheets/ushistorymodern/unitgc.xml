@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitgc">
+  <w:title>The Modern Era · 3</w:title>
+  <w:example>Unit 7 · Review 3</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 7 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A1 · p. 43" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=43" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=68" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 2 A3 · p. 48" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=48" />
+    <s:reference id="5" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-student-reader.pdf?sfvrsn=a816e18_2#page=24" />
+    <s:reference id="6" label="Q3 · Ch. 2 A9 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-7-the-modern-era-teacher-guide.pdf?sfvrsn=fd816e18_1#page=50" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitgc" after="unitgb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. moderate — One mark for the answer and one for accurate reasoning.">President Bill Clinton could best be described as a political _____.
+A.  conservative
+B.  extremist
+C.  moderate
+D.  liberal</w:item>
+      <w:item id="2" answer="C. Serbs — One mark for the answer and one for accurate reasoning.">In the 1990s, ethnic hostilities in the Balkans involved Bosnian Muslims, Croats, and _____.
+A.  Czechs
+B.  Hutus
+C.  Serbs
+D.  Tutsis</w:item>
+      <w:item id="3" answer="B. air and water pollution — One mark for the answer and one for accurate reasoning.">One possible consequence of an increase in world population is ____.
+A.  less reliance on technology
+B.  air and water pollution
+C.  an overall decrease in sea levels
+D.  fewer hurricanes and tornadoes in the United States</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

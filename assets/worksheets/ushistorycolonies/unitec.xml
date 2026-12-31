@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitec">
+  <w:title>Founding a New Nation · 3</w:title>
+  <w:example>Unit 5 · Review 3</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=20" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A7 · p. 56" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=56" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=70" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=20" />
+    <s:reference id="4" label="Q2 · Ch. 1 A3 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=50" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A6 · p. 51" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=51" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitec" after="uniteb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. Representation in the Senate is equal for all states. / E. Representation in the House of Representatives is based on population. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which of the following were components of the Great Compromise? Select the two correct answers.
+A.  Each state has one senator in Congress.
+B.  The executive branch consists of one president.
+C.  All members of Congress serve two-year terms.
+D.  Representation in the Senate is equal for all states.
+E.  Representation in the House of Representatives is based on population.</w:item>
+      <w:item id="2" answer="C. an enslaved woman who used the Massachusetts constitution to gain her freedom — One mark for the answer and one for accurate reasoning.">Who was Elizabeth Freeman?
+A.  a pastor who wrote Virginia’s Statute for Religious Freedom
+B.  a lawyer who helped enslaved people in northern states win their freedom
+C.  an enslaved woman who used the Massachusetts constitution to gain her freedom
+D.  a delegate to the Second Continental Congress who helped write America’s first constitution</w:item>
+      <w:item id="3" answer="B. Congress lacked the ability to tax the states. — One mark for the answer and one for accurate reasoning.">Which of the following was a major weakness of the Articles of Confederation?
+A.  The president had too much power.
+B.  Congress lacked the ability to tax the states.
+C.  The executive and judicial branches had too much power.
+D.  The national government could force citizens to serve in the military.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

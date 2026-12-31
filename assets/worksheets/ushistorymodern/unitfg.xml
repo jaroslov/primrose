@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitfg">
+  <w:title>The Postwar Era · 7</w:title>
+  <w:example>Unit 6 · Review 7</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A11 · p. 84" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=84" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48" />
+    <s:reference id="4" label="Q2 · Ch. 1 A9 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A10 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitfg" after="unitff" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. less regulation / C. more national debt — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which were effects of Reaganomics? Select the two correct answers.
+A.  less regulation
+B.  less deregulation
+C.  more national debt
+D.  more school choice
+E.  less defense spending</w:item>
+      <w:item id="2" answer="C. It gave them money to rebuild their economies after World War II. — One mark for the answer and one for accurate reasoning.">How did the Marshall Plan affect countries in Europe?
+A.  It constructed defenses to prevent a future Soviet invasion.
+B.  It required them to purchase goods from American companies.
+C.  It gave them money to rebuild their economies after World War II.
+D.  It reduced payments on goods supplied through the Lend-Lease Act.</w:item>
+      <w:item id="3" answer="D. The United States and Great Britain went back on their promise to fund a dam in Egypt. — One mark for the answer and one for accurate reasoning.">Which event led to the Suez Crisis?
+A.  France and Great Britain invaded Egypt to gain control of the Suez Canal.
+B.  The Egyptian government formed a close relationship with the Soviet Union.
+C.  Gamal Abdel Nasser collected revenues from ships passing through the Suez Canal.
+D.  The United States and Great Britain went back on their promise to fund a dam in Egypt.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

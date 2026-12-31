@@ -1,0 +1,38 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitff">
+  <w:title>The Postwar Era · 6</w:title>
+  <w:example>In the field of public education, the doctrine of “separate but equal” has no place. Separate educational facilities are inherently unequal. —U.S. Supreme Court, 1954</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 6 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=28" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A3 · p. 74" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=74" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=103" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=28" />
+    <s:reference id="4" label="Q2 · Ch. 1 A14 · p. 71" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=71" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 3 A8 · p. 83" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-teacher-guide.pdf?sfvrsn=49816e18_0#page=83" />
+    <s:reference id="7" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-6-the-postwar-era-student-reader.pdf?sfvrsn=56816e18_1#page=48" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitff" after="unitfe" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="B. It made segregation in public schools illegal. — One mark for the answer and one for accurate reasoning.">Based on the quotation, why was the ruling in this case significant?
+A.  It forced public transportation to integrate.
+B.  It made segregation in public schools illegal.
+C.  It ended discrimination in the housing market.
+D.  It required stores to hire people of different races.</w:item>
+      <w:item id="2" answer="C. The United States promised not to invade Cuba again. / D. The Soviet Union removed nuclear missiles from Cuba. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">How was the Cuban Missile Crisis resolved? Select the two correct answers.
+A.  The Soviet Union lifted an embargo on Cuba.
+B.  The United States agreed to continue its Cuban blockade.
+C.  The United States promised not to invade Cuba again.
+D.  The Soviet Union removed nuclear missiles from Cuba.
+E.  The Soviet Union escorted American ships away from Cuba.</w:item>
+      <w:item id="3" answer="B. They showed that military leaders thought the war was unwinnable. / E. They revealed the government had misled the American people. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">How did the Pentagon Papers damage public opinion of the Vietnam War? Select the two correct answers.
+A.  They documented human rights violations by U.S.-backed dictatorships.
+B.  They showed that military leaders thought the war was unwinnable.
+C.  They detailed the amount of money spent on troops and weapons.
+D.  They explained how communists had infiltrated the CIA and FBI.
+E.  They revealed the government had misled the American people.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

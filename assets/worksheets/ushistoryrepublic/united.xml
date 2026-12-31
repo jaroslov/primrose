@@ -1,0 +1,35 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="united">
+  <w:title>A Nation at War · 4</w:title>
+  <w:example>Unit 5 · Review 4</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 5 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-student-reader.pdf?sfvrsn=236b6118_2#page=6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 1 A7 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=50" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=76" />
+    <s:reference id="3" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-student-reader.pdf?sfvrsn=236b6118_2#page=6" />
+    <s:reference id="4" label="Q2 · Ch. 1 A8 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=50" />
+    <s:reference id="5" label="Q3 · Ch. 1 A9 · p. 50" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-a-nation-at-war-teacher-guide.pdf?sfvrsn=3c6b6118_3#page=50" />
+  </s:reading>
+  <w:gate competency="ushistoryrepublic" level="united" after="unitec" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A. to guarantee slavery wherever it currently exists / B. to prevent slavery from spreading to the territories — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Which promises were part of the Republican platform during the presidential election of 1860? Select the two correct answers.
+A.  to guarantee slavery wherever it currently exists
+B.  to prevent slavery from spreading to the territories
+C.  to expand slavery into all areas of the country
+D.  to allow the territories to decide the issue of slavery through popular sovereignty
+E.  to allow individual states to decide the issue of slavery through states’ rights</w:item>
+      <w:item id="2" answer="C. South Carolina — One mark for the answer and one for accurate reasoning.">Which state was first to secede from the Union?
+A.  Arkansas
+B.  Georgia
+C.  South Carolina
+D.  Virginia</w:item>
+      <w:item id="3" answer="B. the election of President Abraham Lincoln — One mark for the answer and one for accurate reasoning.">Which event made secession more popular among Louisianans?
+A.  the seizure of the mint in New Orleans
+B.  the election of President Abraham Lincoln
+C.  the impeachment of Governor Thomas O. Moore
+D.  the formation of the Confederate States of America</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

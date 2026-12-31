@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitdf">
+  <w:title>Prosperity and Decline · 6</w:title>
+  <w:example>Unit 4 · Review 6</w:example>
+  <w:direction>Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 3 A9 · p. 77" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=77" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=101" />
+    <s:reference id="3" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=42" />
+    <s:reference id="4" label="Q2 · Ch. 1 A1 · p. 65" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=65" />
+    <s:reference id="5" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=100" />
+    <s:reference id="6" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-student-reader.pdf?sfvrsn=2f996e18_2#page=6" />
+    <s:reference id="7" label="Q3 · Ch. 1 A3 · p. 65" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-prosperity-and-decline-teacher-guide.pdf?sfvrsn=2996e18_4#page=65" />
+  </s:reading>
+  <w:gate competency="ushistorymodern" level="unitdf" after="unitde" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="C. Social Security — One mark for the answer and one for accurate reasoning.">Which of these programs was created in the Second New Deal?
+A.  Reconstruction Finance Corporation
+B.  Tennessee Valley Authority
+C.  Social Security
+D.  Glass-Steagall</w:item>
+      <w:item id="2" answer="C. The economy and culture of the United States were booming. — One mark for the answer and one for accurate reasoning.">Why was the decade of the 1920s called the “Roaring Twenties”?
+A.  Motorcars became popular and made a lot of noise.
+B.  Popular jazz music was said to make a roaring sound.
+C.  The economy and culture of the United States were booming.
+D.  People more openly expressed anger about society’s injustices.</w:item>
+      <w:item id="3" answer="A. radio — One mark for the answer and one for accurate reasoning.">Which of the following had the most impact in creating a common national popular culture in the United States in the 1920s?
+A.  radio
+B.  television
+C.  newspapers
+D.  the suffrage movement</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

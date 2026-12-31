@@ -12,7 +12,7 @@
     <s:reference id="5" label="Q3 · Ch. 3 A8 · p. 78" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-teacher-guide.pdf?sfvrsn=2c626118_1#page=78" />
     <s:reference id="6" label="Reader ch. 3" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-2-the-changing-nation-student-reader.pdf?sfvrsn=2e626118_1#page=40" />
   </s:reading>
-  <w:gate competency="ushistorymodern" level="unitba" after="unitac" />
+  <w:gate competency="ushistorymodern" level="unitba" after="unitad" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="C. She was a role model for self-made women entrepreneurs. — One mark for the answer and one for accurate reasoning.">Why is Madam C. J. Walker significant?

@@ -8,5 +8,5 @@
     <c:activity>Ask which fact best supports an answer.</c:activity>
     <c:hint>Look for a cause or consequence.</c:hint>
   </c:guidance>
-  <c:mastery required="unitaa unitab unitba unitbb unitca unitcb unitcc unitda unitdb unitea unitfa unitfb" />
+  <c:mastery required="unitaa unitab unitac unitba unitbb unitbc unitbd unitca unitcb unitcc unitcd unitce unitda unitdb unitdc unitdd unitde unitea uniteb unitec unitfa unitfb unitfc unitfd" />
 </c:curriculum>

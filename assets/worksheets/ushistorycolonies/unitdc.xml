@@ -1,0 +1,38 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="unitdc">
+  <w:title>The Road to Independence · 3</w:title>
+  <w:example>James Otis — “The very act of taxing, exercised over those who are not represented, appears to me to be depriving them of one of their most essential rights, as freemen; and if continued, seems to be in effect an entire disfranchisement of every civil right.”</w:example>
+  <w:direction>Use the passage for Q1. Write all correct letters for each question. Explain your choices.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Student Reader" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16" license="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+    <s:reference id="1" label="Q1 · Ch. 2 A3 · p. 70" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=70" />
+    <s:reference id="2" label="Key" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=95" />
+    <s:reference id="3" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=16" />
+    <s:reference id="4" label="Q2 · Ch. 1 A8 · p. 66" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=66" />
+    <s:reference id="5" label="Reader ch. 1" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-student-reader.pdf?sfvrsn=445a6118_1#page=6" />
+    <s:reference id="6" label="Q3 · Ch. 1 A9 · p. 67" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-4-the-road-to-independence-teacher-guide.pdf?sfvrsn=3f5a6118_1#page=67" />
+  </s:reading>
+  <w:gate competency="ushistorycolonies" level="unitdc" after="unitdb" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="D. Taxation without representation goes against the rights of Englishmen. — One mark for the answer and one for accurate reasoning.">Which statement would James Otis agree with?
+A.  King George III is unfit to rule over the British Empire and should be deposed.
+B.  Colonists should be able to impose laws on the British.
+C.  The colonists should pay their fair share of French and Indian War debts.
+D.  Taxation without representation goes against the rights of Englishmen.</w:item>
+      <w:item id="2" answer="C. He was unfamiliar with the North American terrain. / D. He was unwilling to take advice from the colonists. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">Why was Edward Braddock an ineffective leader during the French and Indian War? Select the two correct answers.
+A.  He was unskilled at building forts.
+B.  He had little experience as a general.
+C.  He was unfamiliar with the North American terrain.
+D.  He was unwilling to take advice from the colonists.
+E.  He ignored the warnings of Native American allies.</w:item>
+      <w:item id="3" answer="A. He built a makeshift fort on low ground. / D. He brought too few soldiers to fight the French and their allies. / E. He signed a statement taking responsibility for fighting against the French. — One mark for exactly these choices in any order, without extras and one for accurate reasoning.">What mistakes did George Washington make in 1754? Select the three correct answers.
+A.  He built a makeshift fort on low ground.
+B.  He got lost navigating the dense forest.
+C.  He required his soldiers to wear red uniforms in the woods.
+D.  He brought too few soldiers to fight the French and their allies.
+E.  He signed a statement taking responsibility for fighting against the French.
+F.  He traveled on foot instead of on horseback.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -26,31 +26,47 @@ Their tools and assignments are described in the [roadmap](worksheet-roadmap.md)
 
 ## U.S. history
 
-| Grade | Units | Chapters | Indexed Part A | Newly used items | New rooms |
+| Grade | Units | Chapters | Indexed Part A | Distinct items outside pilot | Rooms outside pilot |
 |---|---:|---:|---:|---:|---:|
 | 3 | 7 | 15 | 157 | 53 | 19 |
-| 6 | 6 | 13 | 136 | 33 | 12 |
-| 7 | 6 | 15 | 168 | 46 | 18 |
-| 8 | 7 | 18 | 232 | 64 | 23 |
+| 6 | 6 | 13 | 136 | 61 | 24 |
+| 7 | 6 | 15 | 168 | 59 | 26 |
+| 8 | 7 | 18 | 232 | 82 | 32 |
 
 The 52 reader and teacher PDFs contain 3,400 pages. Page references count
 from the PDF cover. The importer joins chapter order, question numbering
 and key locations, allowing a chapter key to cross a page break. A reader
 link points to the chapter opening. It does not claim sentence-level evidence.
 
-The compiler selects independent four-choice questions, using a conservative
-text filter. It retains reasons for deferring stimulus-dependent items,
-multi-answer tasks, multipart questions, uncertain layouts and long choices. It also locates all
-61 written-response prompts and key pages. The earlier Grade 8 pilot uses
-six Part A items and three paragraph prompts. The other 491 Part A items
-and 58 written prompts remain deferred.
+The first pass takes independent four-choice questions. A second pass uses
+[review.json](../assets/sources/history/review.json) to recover selected
+items from the same PDFs. Keys name the grade and unit, then the chapter and
+Part A question. Mark a reviewed item `independent` or `passage`. Review the
+actual page, including instructions preceding the item, the key and rights.
+With the archived PDFs and decoded pages present, run the following before
+the normal build.
 
-Each room has three questions in source order. A short final group revisits
-earlier questions from that unit, giving 216 question positions for 196 distinct
-new items. The other two questions on the sheet supply optional practice with
-shuffled choices. Count one mark for the answer and one for sound reasoning.
-That second mark and the ordering gates are Primrose editorial decisions.
-The compiler cannot establish grading accuracy or historical accuracy.
+```sh
+python3 scripts/history.py verify
+python3 scripts/history.py index
+```
+
+The first recovery pass adds 59 items in 29 rooms across grades 6–8.
+Of those, 36 require multiple selections, 11 include a passage and 12 are
+independent single-answer items. The passage appears above question 1.
+Source and key pages remain in the audit. The 371 remaining deferrals
+include 279 context reviews, 44 multi-answer items, 43 written prompts and
+5 other cases. Across all four grades, 432 Part A items and 58 written
+prompts remain deferred. The separate Changing Nation pilot uses six
+Part A questions and three written prompts.
+
+Extra reviews follow the existing rooms in each unit. They use earlier
+questions from the unit to fill short sheets and provide four-choice
+practice. Each of the 101 rooms has three questions, covering 255 distinct
+items. Award one mark for the exact set of letters in any order and one
+for sound reasoning. The reasoning mark and gates are Primrose editorial
+decisions. The compiler checks the number and range of keyed choices.
+Historical accuracy and translated wording still require human review.
 
 ## Texas history
 

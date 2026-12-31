@@ -12,7 +12,7 @@
     <s:reference id="5" label="Q3 · Ch. 2 A3 · p. 54" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-teacher-guide.pdf?sfvrsn=71536118_2#page=54" />
     <s:reference id="6" label="Reader ch. 2" url="https://doe.louisiana.gov/docs/default-source/academic-curriculum/unit-5-founding-a-new-nation-student-reader.pdf?sfvrsn=8c5c6118_1#page=20" />
   </s:reading>
-  <w:gate competency="ushistorycolonies" level="unitea" after="unitdb" />
+  <w:gate competency="ushistorycolonies" level="unitea" after="unitde" />
   <w:work kind="equations" surface="blank">
     <w:variant seed="0">
       <w:item id="1" answer="C. an enslaved woman who used the Massachusetts constitution to gain her freedom — One mark for the answer and one for accurate reasoning.">Who was Elizabeth Freeman?
