@@ -7,11 +7,16 @@ EXPRESSION = 'Evaluate {expression}'
 EVALUATE = re.compile(r'Evaluate ([-+×÷()0-9. /]+)')
 
 
+FORMULA = re.compile(r'(?:[A-Z][a-z]?[₀-₉]*)+')
+OXYGEN = 'How many oxygen atoms are in {formula}?'
+OXYGEN_PROMPT = re.compile(r'How many oxygen atoms are in ('+FORMULA.pattern+r')\?')
 NUMBER = re.compile(r'\d+(?:\.\d+)?')
 CHOICES = ('A.  ', 'B.  ', 'C.  ', 'D.  ', 'E.  ', 'F.  ')
 
 
 def source_key(book, text):
+    if book['id']=='chemistry' and OXYGEN_PROMPT.fullmatch(text):
+        return OXYGEN
     if EVALUATE.fullmatch(text):
         return EXPRESSION
     if book['id'] == 'motion':
@@ -28,6 +33,15 @@ def translate(book, catalog, locale):
         value = catalog.get(key, {}).get(locale)
         if not isinstance(value, str) or not value.strip():
             raise ValueError(f"{book['id']} {locale}: missing translation for {key!r}")
+        if book['id']=='chemistry':
+            if key==OXYGEN:
+                if value.count('{formula}')!=1:
+                    raise ValueError('Missing formula in practice')
+                return value.replace('{formula}',OXYGEN_PROMPT.fullmatch(source)[1])
+            def facts(s):
+                return re.findall(r'\([A-Z][a-zA-Z₀-₉]+\)|\d+(?:\.\d+)?',s.replace(',','.'))
+            if facts(source)!=facts(value):
+                raise ValueError('Changed chemistry data in '+source)
         if match:
             if value.count('{expression}') != 1:
                 raise ValueError(f"{book['id']} {locale}: expected one expression")
@@ -83,17 +97,25 @@ def project(book, lookup):
             raise ValueError(f"{book['id']}: duplicate translated choices for {lines[0]}")
         return '\n'.join([lookup(lines[0])] + [line[:4]+choice for line,choice in zip(lines[1:],options)])
 
+    def cell(value):
+        if FORMULA.fullmatch(value) or re.fullmatch(r'≈?\d+(?:\.\d+)?',value):
+            return value
+        return lookup(value)
+
     def card(item):
-        answers = [lookup(answer) for answer in item['answers']]
+        field = cell if book['id']=='chemistry' else lookup
+        answers = [field(answer) for answer in item['answers']]
         if len({s.strip().casefold() for s in answers}) != 4:
             raise ValueError(f"{book['id']}: duplicate translated drill choices for {item['prompt']}")
         return dict(prompt=lookup(item['prompt']), answers=answers,
-                    hint=lookup(item['hint']), work=lookup(item['work']))
+                    hint=lookup(item['hint']), work=field(item['work']))
 
     rooms = {}
     for key, room in book['rooms'].items():
         rooms[key] = {field: lookup(room[field]) for field in ('title','example','direction','parent')}
         rooms[key]['questions'] = [[question(item[0]) for item in variant] for variant in room['sheets']]
+        if room.get('evidenceTable'):
+            rooms[key]['evidenceTable'] = [[cell(v) for v in row] for row in room['evidenceTable']]
         if room.get('practice'):
             rooms[key]['practice'] = [[card(item) for item in deck] if deck else None
                                       for deck in room['practice']]

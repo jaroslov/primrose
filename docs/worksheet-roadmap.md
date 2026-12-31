@@ -58,6 +58,10 @@ from redistributable content. This plan changes no software licenses.
 
 ## Science and history expansion order
 
+The first [history recovery](history.md) added 59 questions. The first
+[Grade 7 chemistry selection](chemistry.md) adds nine rooms with printed
+evidence tables. Both are partial imports.
+
 1. Extend the compiler to support multiple selections and sets of questions
    sharing passages, maps, diagrams or data tables. Link each question to
    its evidence and the source author's key, acceptable evidence or rubric.
@@ -267,3 +271,8 @@ the reported acceleration is 5 m/s². Preserve the method only. Primrose
 calculates slope, area and mean velocity from the plotted endpoints.
 The teacher map displays the selected graph. Verify rounding and equivalent
 units with a teacher before using these scoring notes for calibration.
+
+## Ideas for later
+
+[microKanban](microkanban.md) is a separate calendar and work-tracking proposal.
+Its only planned connection to Primrose is assignment handoff and PDF submission.

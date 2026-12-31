@@ -1,0 +1,46 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rust">
+  <w:title>Iron in a sealed bottle</w:title>
+  <w:example>Iron, water and air were sealed in a bottle. The contents were mixed and left for one day. The last weighing included the removed cap.</w:example>
+  <w:direction>Use the evidence above. Explain each answer.</w:direction>
+  <w:parent>Which observation supports your explanation?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Lesson 14" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=364">
+    <s:reference id="1" label="Teacher guide p. 364" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=364" />
+    <s:reference id="2" label="Teacher guide p. 365" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=365" />
+    <s:reference id="3" label="Key Q1 p. 374" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=374" />
+    <s:reference id="4" label="Key Q2, Q3 p. 375" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=375" />
+    <s:assessment id="1" key="374" />
+    <s:assessment id="2" key="375" />
+    <s:assessment id="3" key="375" />
+  </s:reading>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Stage</w:cell>
+      <w:cell id="2">Solid</w:cell>
+      <w:cell id="3">Total mass</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">Before mixing</w:cell>
+      <w:cell id="2">Shiny gray metal</w:cell>
+      <w:cell id="3">Initial value</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">One day, sealed</w:cell>
+      <w:cell id="2">Reddish-brown powder</w:cell>
+      <w:cell id="3">Unchanged</w:cell>
+    </w:row>
+    <w:row id="4">
+      <w:cell id="1">Opened</w:cell>
+      <w:cell id="2">Reddish-brown powder</w:cell>
+      <w:cell id="3">Increased</w:cell>
+    </w:row>
+  </w:table>
+  <w:gate competency="chemistry" level="rust" after="marble" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Color and texture changed from shiny gray metal to reddish-brown powder, evidence of a different substance.">What observations support the formation of a new substance?</w:item>
+      <w:item id="2" answer="Atoms already inside, including iron and oxygen, rearranged. No net change in sealed mass.">Where did the matter in the powder come from? Use the sealed mass result.</w:item>
+      <w:item id="3" answer="More matter entered than left. Air entering is a plausible explanation since gases have mass.">What must have happened when the bottle was opened? Explain the increase.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

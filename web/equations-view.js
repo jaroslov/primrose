@@ -110,6 +110,23 @@ function decorate(section,{room,seed,native,level}) {
   const figure=node.figures?.[seed];
   section.classList.toggle('plotted-example',Boolean(figure));
   if(figure) cartesian(section.querySelector('.example'),figure);
+  section.querySelector('table.evidence')?.remove();
+  if(node.evidenceTable){
+    const table=document.createElement('table');
+    table.className='evidence';
+    table.setAttribute('aria-label',node.title);
+    const head=table.createTHead(), body=table.createTBody();
+    node.evidenceTable.forEach((cells,i)=>{
+      const row=(i ? body : head).insertRow();
+      cells.forEach((value,j)=>{
+        const cell=document.createElement(i && j ? 'td' : 'th');
+        if(!i || !j) cell.scope=i ? 'row' : 'col';
+        cell.textContent=value;
+        row.append(cell);
+      });
+    });
+    section.querySelector('.example').after(table);
+  }
   section.classList.toggle('reading-pair', Boolean(compiled.packet));
   section.classList.toggle('evidence-paragraph', Boolean(compiled.packet?.notice && !compiled.packet.assessment));
   section.classList.toggle('short-context', Boolean(compiled.packet?.shortContext));

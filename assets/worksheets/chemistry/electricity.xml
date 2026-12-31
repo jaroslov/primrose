@@ -1,0 +1,39 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="electricity">
+  <w:title>Two ways to make bubbles</w:title>
+  <w:example>Two classes supplied energy to water in different ways. These are their recorded observations.</w:example>
+  <w:direction>Use the evidence above. Explain each answer.</w:direction>
+  <w:parent>Which observation supports your explanation?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Lesson 10" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SPG.pdf#page=41">
+    <s:reference id="1" label="Student procedure guide p. 41" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SPG.pdf#page=41" />
+    <s:reference id="2" label="Key Q1, Q2, Q3 p. 340" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=340" />
+    <s:assessment id="1" key="340" />
+    <s:assessment id="2" key="340" />
+    <s:assessment id="3" key="340" />
+  </s:reading>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Energy source</w:cell>
+      <w:cell id="2">After cooling</w:cell>
+      <w:cell id="3">Effect on a flame</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">Heat</w:cell>
+      <w:cell id="2">Liquid formed</w:cell>
+      <w:cell id="3">Went out</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">Battery</w:cell>
+      <w:cell id="2">Two gases remained</w:cell>
+      <w:cell id="3">One brightened it, one popped</w:cell>
+    </w:row>
+  </w:table>
+  <w:gate competency="chemistry" level="electricity" after="vapor" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The heated sample condensed. Both battery products remained gases.">How did the samples differ at room temperature?</w:item>
+      <w:item id="2" answer="Contrasts extinction with brightening or popping. Different behavior supports different substances.">How does the flame evidence help distinguish the products?</w:item>
+      <w:item id="3" answer="No. Heating changed state while electrical energy allowed atoms to rearrange into new substances.">Did both methods produce the same particles? Explain your model.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

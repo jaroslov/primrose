@@ -1,0 +1,40 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="water">
+  <w:title>Extra water</w:title>
+  <w:example>After baking soda and citric acid reacted in water, students recovered 4.3 g more water than they started with.</w:example>
+  <w:direction>Use the evidence above. Explain each answer.</w:direction>
+  <w:parent>Which observation supports your explanation?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Lesson 12" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=344">
+    <s:reference id="1" label="Teacher guide p. 344" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=344" />
+    <s:reference id="2" label="Key Q1, Q2, Q3 p. 348" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=348" />
+    <s:assessment id="1" key="348" />
+    <s:assessment id="2" key="348" />
+    <s:assessment id="3" key="348" />
+  </s:reading>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Substance</w:cell>
+      <w:cell id="2">Formula</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">Water</w:cell>
+      <w:cell id="2">H₂O</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">Baking soda</w:cell>
+      <w:cell id="2">NaHCO₃</w:cell>
+    </w:row>
+    <w:row id="4">
+      <w:cell id="1">Citric acid</w:cell>
+      <w:cell id="2">C₆H₈O₇</w:cell>
+    </w:row>
+  </w:table>
+  <w:gate competency="chemistry" level="water" after="electricity" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Shows one molecule with two H atoms and one O atom. Geometry is not assessed.">Draw one water molecule. Label each atom.</w:item>
+      <w:item id="2" answer="Both baking soda and citric acid. Each formula includes H and O.">Which starting powders contain both kinds of atoms you drew?</w:item>
+      <w:item id="3" answer="Atoms from reactants rearranged into additional water molecules. No atoms were created.">How could more water form without adding matter?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

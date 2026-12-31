@@ -164243,6 +164243,997 @@ const practiceBooks = {
     "level": "Grade 5 · Physical science",
     "title": "Investigating Matter"
   },
+  "chemistry": {
+    "entry": "bubbles",
+    "guidance": {
+      "completion": "You explained changes in matter.",
+      "teacher": "Check each claim against the supplied evidence.",
+      "parent": "Evidence for chemical change",
+      "goal": "Connect observations to a particle model.",
+      "activity": "Ask what changed and what stayed the same.",
+      "hint": "Compare the rows of the table."
+    },
+    "required": [
+      "bubbles",
+      "vapor",
+      "electricity",
+      "water",
+      "powder",
+      "products",
+      "rain",
+      "marble",
+      "rust"
+    ],
+    "version": 1,
+    "credit": "CKSci 6–8 was originally developed and authored by OpenSciEd*, https://www.openscied.org, Copyright 2019. It is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The OpenSciEd 6–8 Science Curriculum is available at https://www.openscied.org/access-the-materials/ Additions marked “Core Knowledge Science Literacy” © 2022 Core Knowledge® Foundation (www.coreknowledge.org), CC BY-NC-SA 4.0. Primrose condensed and translated selected questions, tabulated reported results, and added practice and scoring notes. CC BY-NC-SA 4.0.",
+    "rooms": {
+      "bubbles": {
+        "title": "Where did the gas come from?",
+        "example": "A bath bomb and water were sealed in a bottle before mixing. The same bottle was weighed at each stage.",
+        "pass": [
+          "vapor"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Lesson 2",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SPG.pdf#page=13",
+        "sources": [
+          {
+            "label": "Student procedure guide p. 13",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SPG.pdf#page=13"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 p. 315",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=315"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Stage",
+            "Observation",
+            "Total mass"
+          ],
+          [
+            "Mixed, still sealed",
+            "Bubbles formed",
+            "Unchanged"
+          ],
+          [
+            "Opened",
+            "A hiss",
+            "Decreased"
+          ]
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "What evidence suggests that gas formed inside the bottle?",
+              "Identifies bubbles and relates them to gas in the liquid."
+            ],
+            [
+              "Did the bubbles add new matter to the sealed bottle? Explain.",
+              "No. The mass stayed constant. Matter in the gas came from the original contents."
+            ],
+            [
+              "Explain the change in mass when the bottle was opened.",
+              "Gas escaped, consistent with the hiss. Gas has mass, so the measured mass fell."
+            ]
+          ]
+        ]
+      },
+      "vapor": {
+        "title": "What is in a bubble of steam?",
+        "example": "A class collected gas from boiling water and cooled it. Compare the resulting liquid with a water sample at the same temperature.",
+        "pass": [
+          "electricity"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "bubbles"
+        ],
+        "generated": true,
+        "lesson": "Lesson 9",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SWP-1.pdf#page=29",
+        "sources": [
+          {
+            "label": "Student work pages p. 29",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SWP-1.pdf#page=29"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 p. 332",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=332"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Sample",
+            "Appearance",
+            "Mean density (g/mL)"
+          ],
+          [
+            "Water",
+            "Clear liquid",
+            "≈1.0"
+          ],
+          [
+            "Cooled sample",
+            "Clear liquid",
+            "≈1.0"
+          ]
+        ],
+        "requires": [
+          "bubbles"
+        ],
+        "sheets": [
+          [
+            [
+              "Which measurement supports the claim that the gas was water vapor?",
+              "Names density and compares both values near 1.0 g/mL."
+            ],
+            [
+              "Why is that comparison useful for identifying a substance?",
+              "Density is characteristic at the same conditions. A match supports, but does not prove, identity."
+            ],
+            [
+              "Explain what happened to the water particles as the gas cooled.",
+              "They condensed to liquid water. The particles remained water through the change of state."
+            ]
+          ]
+        ]
+      },
+      "electricity": {
+        "title": "Two ways to make bubbles",
+        "example": "Two classes supplied energy to water in different ways. These are their recorded observations.",
+        "pass": [
+          "water"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "vapor"
+        ],
+        "generated": true,
+        "lesson": "Lesson 10",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SPG.pdf#page=41",
+        "sources": [
+          {
+            "label": "Student procedure guide p. 41",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SPG.pdf#page=41"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 p. 340",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=340"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Energy source",
+            "After cooling",
+            "Effect on a flame"
+          ],
+          [
+            "Heat",
+            "Liquid formed",
+            "Went out"
+          ],
+          [
+            "Battery",
+            "Two gases remained",
+            "One brightened it, one popped"
+          ]
+        ],
+        "requires": [
+          "vapor"
+        ],
+        "sheets": [
+          [
+            [
+              "How did the samples differ at room temperature?",
+              "The heated sample condensed. Both battery products remained gases."
+            ],
+            [
+              "How does the flame evidence help distinguish the products?",
+              "Contrasts extinction with brightening or popping. Different behavior supports different substances."
+            ],
+            [
+              "Did both methods produce the same particles? Explain your model.",
+              "No. Heating changed state while electrical energy allowed atoms to rearrange into new substances."
+            ]
+          ]
+        ]
+      },
+      "water": {
+        "title": "Extra water",
+        "example": "After baking soda and citric acid reacted in water, students recovered 4.3 g more water than they started with.",
+        "pass": [
+          "powder"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "electricity"
+        ],
+        "generated": true,
+        "lesson": "Lesson 12",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=344",
+        "sources": [
+          {
+            "label": "Teacher guide p. 344",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=344"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 p. 348",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=348"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Substance",
+            "Formula"
+          ],
+          [
+            "Water",
+            "H₂O"
+          ],
+          [
+            "Baking soda",
+            "NaHCO₃"
+          ],
+          [
+            "Citric acid",
+            "C₆H₈O₇"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How many oxygen atoms are in NaHCO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in C₆H₈O₇?",
+              "answers": [
+                "7",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "7"
+            },
+            {
+              "prompt": "How many oxygen atoms are in H₂O?",
+              "answers": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "1"
+            }
+          ],
+          [
+            {
+              "prompt": "How many oxygen atoms are in C₆H₈O₇?",
+              "answers": [
+                "7",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "7"
+            },
+            {
+              "prompt": "How many oxygen atoms are in NaHCO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in H₂O?",
+              "answers": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "1"
+            }
+          ],
+          [
+            {
+              "prompt": "How many oxygen atoms are in H₂O?",
+              "answers": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "1"
+            },
+            {
+              "prompt": "How many oxygen atoms are in NaHCO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in C₆H₈O₇?",
+              "answers": [
+                "7",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "7"
+            }
+          ]
+        ],
+        "requires": [
+          "electricity"
+        ],
+        "sheets": [
+          [
+            [
+              "Draw one water molecule. Label each atom.",
+              "Shows one molecule with two H atoms and one O atom. Geometry is not assessed."
+            ],
+            [
+              "Which starting powders contain both kinds of atoms you drew?",
+              "Both baking soda and citric acid. Each formula includes H and O."
+            ],
+            [
+              "How could more water form without adding matter?",
+              "Atoms from reactants rearranged into additional water molecules. No atoms were created."
+            ]
+          ]
+        ]
+      },
+      "powder": {
+        "title": "An unknown powder",
+        "example": "Baking soda and citric acid reacted in water. A white powder remained when the water evaporated. All three powders are white and dissolve readily in water.",
+        "pass": [
+          "products"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "water"
+        ],
+        "generated": true,
+        "lesson": "Lesson 12",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=345",
+        "sources": [
+          {
+            "label": "Teacher guide p. 345",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=345"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 p. 349",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=349"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Sample",
+            "Density (g/cm³)",
+            "In rubbing alcohol"
+          ],
+          [
+            "Baking soda",
+            "2.20",
+            "Slightly soluble"
+          ],
+          [
+            "Citric acid",
+            "1.66",
+            "Very soluble"
+          ],
+          [
+            "Unknown",
+            "1.70",
+            "Insoluble"
+          ]
+        ],
+        "requires": [
+          "water"
+        ],
+        "sheets": [
+          [
+            [
+              "Why can’t color or solubility in water identify the powder?",
+              "All three powders are white and readily water soluble. Neither observation distinguishes them."
+            ],
+            [
+              "Compare the unknown with each starting powder using one other property.",
+              "Compare 1.70 with 2.20 and 1.66 g/cm³, or insoluble with slightly and very soluble in alcohol."
+            ],
+            [
+              "Does the evidence support a new substance? Defend your claim.",
+              "Differences from both starting powders support a new product. Accept a qualified conclusion about purity or uncertainty."
+            ]
+          ]
+        ]
+      },
+      "products": {
+        "title": "Which product is possible?",
+        "example": "The only starting substances are baking soda (NaHCO₃), citric acid (C₆H₈O₇) and water (H₂O). Compare these proposed products.",
+        "pass": [
+          "rain"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "powder"
+        ],
+        "generated": true,
+        "lesson": "Lesson 12",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=346",
+        "sources": [
+          {
+            "label": "Teacher guide p. 346",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=346"
+          },
+          {
+            "label": "Teacher guide p. 347",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=347"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 p. 350",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=350"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Proposed product",
+            "Formula"
+          ],
+          [
+            "Sodium citrate",
+            "Na₃C₆H₅O₇"
+          ],
+          [
+            "Sodium nitrate",
+            "NaNO₃"
+          ],
+          [
+            "Ammonium nitrate",
+            "NH₄NO₃"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How many oxygen atoms are in NaNO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in NH₄NO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in Na₃C₆H₅O₇?",
+              "answers": [
+                "7",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "7"
+            }
+          ],
+          [
+            {
+              "prompt": "How many oxygen atoms are in NH₄NO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in NaNO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in Na₃C₆H₅O₇?",
+              "answers": [
+                "7",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "7"
+            }
+          ],
+          [
+            {
+              "prompt": "How many oxygen atoms are in Na₃C₆H₅O₇?",
+              "answers": [
+                "7",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "7"
+            },
+            {
+              "prompt": "How many oxygen atoms are in NaNO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            },
+            {
+              "prompt": "How many oxygen atoms are in NH₄NO₃?",
+              "answers": [
+                "3",
+                "1",
+                "2",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "3"
+            }
+          ]
+        ],
+        "requires": [
+          "powder"
+        ],
+        "sheets": [
+          [
+            [
+              "List the elements in the starting substances. Treat Na as one symbol.",
+              "Includes Na, H, C and O with no N. Na is sodium."
+            ],
+            [
+              "Which two products can you rule out? Identify the missing element.",
+              "Both nitrates require nitrogen, absent from the reactants."
+            ],
+            [
+              "Explain why the remaining product passes this test.",
+              "Sodium citrate uses only available elements. Atoms can rearrange. This test alone does not prove production."
+            ]
+          ]
+        ]
+      },
+      "rain": {
+        "title": "Acid rain and marble",
+        "example": "Marble (CaCO₃) reacts separately with sulfuric acid (H₂SO₄) and nitric acid (HNO₃). Test each proposed product by its elements.",
+        "pass": [
+          "marble"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "products"
+        ],
+        "generated": true,
+        "lesson": "Lesson 14",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=358",
+        "sources": [
+          {
+            "label": "Teacher guide p. 358",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=358"
+          },
+          {
+            "label": "Teacher guide p. 359",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=359"
+          },
+          {
+            "label": "Key Q1, Q2, Q3 p. 371",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=371"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Proposed product",
+            "Formula"
+          ],
+          [
+            "Calcium nitrate",
+            "CaN₂O₆"
+          ],
+          [
+            "Calcium sulfate",
+            "CaSO₄"
+          ],
+          [
+            "Water",
+            "H₂O"
+          ],
+          [
+            "Carbon dioxide",
+            "CO₂"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "How many oxygen atoms are in CaSO₄?",
+              "answers": [
+                "4",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "4"
+            },
+            {
+              "prompt": "How many oxygen atoms are in H₂O?",
+              "answers": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "1"
+            },
+            {
+              "prompt": "How many oxygen atoms are in CO₂?",
+              "answers": [
+                "2",
+                "1",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "2"
+            },
+            {
+              "prompt": "How many oxygen atoms are in CaN₂O₆?",
+              "answers": [
+                "6",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "6"
+            }
+          ],
+          [
+            {
+              "prompt": "How many oxygen atoms are in CO₂?",
+              "answers": [
+                "2",
+                "1",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "2"
+            },
+            {
+              "prompt": "How many oxygen atoms are in H₂O?",
+              "answers": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "1"
+            },
+            {
+              "prompt": "How many oxygen atoms are in CaSO₄?",
+              "answers": [
+                "4",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "4"
+            },
+            {
+              "prompt": "How many oxygen atoms are in CaN₂O₆?",
+              "answers": [
+                "6",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "6"
+            }
+          ],
+          [
+            {
+              "prompt": "How many oxygen atoms are in CaN₂O₆?",
+              "answers": [
+                "6",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "6"
+            },
+            {
+              "prompt": "How many oxygen atoms are in CaSO₄?",
+              "answers": [
+                "4",
+                "1",
+                "2",
+                "3"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "4"
+            },
+            {
+              "prompt": "How many oxygen atoms are in H₂O?",
+              "answers": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "1"
+            },
+            {
+              "prompt": "How many oxygen atoms are in CO₂?",
+              "answers": [
+                "2",
+                "1",
+                "3",
+                "4"
+              ],
+              "hint": "Read the subscript after O. No subscript means one.",
+              "work": "2"
+            }
+          ]
+        ],
+        "requires": [
+          "products"
+        ],
+        "sheets": [
+          [
+            [
+              "Which product is impossible with sulfuric acid? Why?",
+              "Calcium nitrate requires N. Neither reactant contains it."
+            ],
+            [
+              "Which product is impossible with nitric acid? Why?",
+              "Calcium sulfate requires S. Neither reactant contains it."
+            ],
+            [
+              "Which two products pass the element test in both reactions?",
+              "Water and carbon dioxide. H, O and C are available in both sets of reactants."
+            ]
+          ]
+        ]
+      },
+      "marble": {
+        "title": "Why marble wears away",
+        "example": "The Taj Mahal is faced with marble. Acid rain can change calcium carbonate at its surface into either of the other solids below.",
+        "pass": [
+          "rust"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "rain"
+        ],
+        "generated": true,
+        "lesson": "Lesson 14",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=360",
+        "sources": [
+          {
+            "label": "Teacher guide p. 360",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=360"
+          },
+          {
+            "label": "Key Q1 p. 371",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=371"
+          },
+          {
+            "label": "Key Q2, Q3 p. 372",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=372"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "White solid",
+            "Solubility in water"
+          ],
+          [
+            "Calcium carbonate",
+            "Insoluble"
+          ],
+          [
+            "Calcium nitrate",
+            "Very soluble"
+          ],
+          [
+            "Calcium sulfate",
+            "Slightly soluble"
+          ]
+        ],
+        "requires": [
+          "rain"
+        ],
+        "sheets": [
+          [
+            [
+              "Why would marble resist washing away in plain water?",
+              "Calcium carbonate has very low solubility, so little dissolves in plain water."
+            ],
+            [
+              "What happens when rain falls on a surface changed to calcium nitrate?",
+              "The very soluble nitrate dissolves readily and can wash away with rainwater."
+            ],
+            [
+              "Compare that with calcium sulfate over repeated rains.",
+              "Sulfate is slightly soluble. Repeated rain can remove some material, more slowly under comparable conditions."
+            ]
+          ]
+        ]
+      },
+      "rust": {
+        "title": "Iron in a sealed bottle",
+        "example": "Iron, water and air were sealed in a bottle. The contents were mixed and left for one day. The last weighing included the removed cap.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which observation supports your explanation?",
+        "surface": "blank",
+        "direction": "Use the evidence above. Explain each answer.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "marble"
+        ],
+        "generated": true,
+        "lesson": "Lesson 14",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=364",
+        "sources": [
+          {
+            "label": "Teacher guide p. 364",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=364"
+          },
+          {
+            "label": "Teacher guide p. 365",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=365"
+          },
+          {
+            "label": "Key Q1 p. 374",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=374"
+          },
+          {
+            "label": "Key Q2, Q3 p. 375",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=375"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Stage",
+            "Solid",
+            "Total mass"
+          ],
+          [
+            "Before mixing",
+            "Shiny gray metal",
+            "Initial value"
+          ],
+          [
+            "One day, sealed",
+            "Reddish-brown powder",
+            "Unchanged"
+          ],
+          [
+            "Opened",
+            "Reddish-brown powder",
+            "Increased"
+          ]
+        ],
+        "requires": [
+          "marble"
+        ],
+        "sheets": [
+          [
+            [
+              "What observations support the formation of a new substance?",
+              "Color and texture changed from shiny gray metal to reddish-brown powder, evidence of a different substance."
+            ],
+            [
+              "Where did the matter in the powder come from? Use the sealed mass result.",
+              "Atoms already inside, including iron and oxygen, rearranged. No net change in sealed mass."
+            ],
+            [
+              "What must have happened when the bottle was opened? Explain the increase.",
+              "More matter entered than left. Air entering is a plausible explanation since gases have mass."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Core Knowledge Science",
+    "subject": "Science",
+    "packet": {
+      "index": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "CKSci 7.1 · OpenSciEd & Core Knowledge Foundation · Adapted · CC BY-NC-SA 4.0"
+    },
+    "id": "chemistry",
+    "level": "Grade 7 · Chemistry",
+    "title": "Chemical Reactions and Matter"
+  },
   "motion": {
     "entry": "displacement",
     "guidance": {

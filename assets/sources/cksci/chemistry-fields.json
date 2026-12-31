@@ -1,0 +1,15 @@
+{
+  "water": "H2O",
+  "soda": "NaHCO3",
+  "acid": "C6H8O7",
+  "sodaDensity": "2.20",
+  "acidDensity": "1.66",
+  "unknownDensity": "1.70",
+  "citrate": "Na3C6H5O7",
+  "nitrate": "NaNO3",
+  "ammonium": "NH4NO3",
+  "calciumNitrate": "CaN2O6",
+  "calciumSulfate": "CaSO4",
+  "carbonDioxide": "CO2",
+  "rainWater": "H2O"
+}

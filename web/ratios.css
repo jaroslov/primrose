@@ -115,3 +115,12 @@ section[lang]:not([lang=en]).generated:not(.reading-pair) small{padding-top:2.5c
 section[lang]:not([lang=en]).generated:not(.reading-pair) h1{font-size:3.65cqw;line-height:1.07}
 section[lang]:not([lang=en]).generated.long-title h1{font-size:3.1cqw}
 section[lang]:not([lang=en]).generated:not(.reading-pair) .direction{margin-top:.8cqw;line-height:1.23}
+
+/* Shared evidence stays above the tasks in the printed and handwritten sheet. */
+section.generated:has(table.evidence){display:flex;flex-direction:column}
+section.generated:has(table.evidence) ol{position:static;flex:1;margin:0 6cqw 5cqw;grid-template-rows:repeat(3,auto)}
+section.generated:has(table.evidence) .example{font:2.45cqw/1.24 Georgia,serif;white-space:normal}
+table.evidence{border-collapse:collapse;margin:1.6cqw 7cqw .4cqw;font:2.15cqw/1.2 system-ui;font-variant-numeric:tabular-nums}
+.evidence :is(th,td){padding:.7cqw 1.2cqw;text-align:left;border-bottom:.12cqw solid #9cadac}
+.evidence thead th{background:#e0ece6;color:#17493e;border-top:.24cqw solid #256453}
+.evidence tbody th{font-weight:550}

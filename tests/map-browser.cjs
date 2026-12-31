@@ -12,7 +12,7 @@ async function run(browser){
     if(req.resourceType()==='script') errors.push([page.url(),req.url(),req.failure()]);
   });
   page.on('response',res=>{
-    if(res.request().resourceType()==='script' && !res.ok()) errors.push([page.url(),res.url(),res.status()]);
+    if(res.request().resourceType()==='script' && res.status()!==304 && !res.ok()) errors.push([page.url(),res.url(),res.status()]);
   });
   const open = path=>page.goto(origin+'/'+path);
   await open('map.html');
@@ -22,6 +22,7 @@ async function run(browser){
   assert.equal(await page.locator('#branches > .subject').count(),4);
   assert.equal(await page.locator('#science #matter .room').count(),5);
   assert.equal(await page.locator('#social #texasrevolution .room').count(),4);
+  assert.equal(await page.locator('#science #chemistry .room').count(),9);
   assert.equal(await page.locator('#science #motion .room').count(),4);
   const calculus = await page.locator('#math [data-level="Calculus"].level .room').count();
   assert(calculus>0);
@@ -32,7 +33,7 @@ async function run(browser){
   assert.equal(await page.locator('.room:visible').count(),66);
   const english = await page.locator('#language .room').count();
   assert.equal(await page.locator('#language #diagrams .room').count(),2);
-  assert.equal(await page.locator('.room').count(),325+24+calculus+english+9+await page.locator('#social .room').count());
+  assert.equal(await page.locator('.room').count(),325+24+calculus+english+18+await page.locator('#social .room').count());
   await page.selectOption('#grade','Grade 8');
   assert.equal(await page.locator('.level:visible .module').count(),5);
   assert.equal(await page.locator('.room:visible').count(),50);

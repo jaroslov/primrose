@@ -1,0 +1,45 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rain">
+  <w:title>Acid rain and marble</w:title>
+  <w:example>Marble (CaCO₃) reacts separately with sulfuric acid (H₂SO₄) and nitric acid (HNO₃). Test each proposed product by its elements.</w:example>
+  <w:direction>Use the evidence above. Explain each answer.</w:direction>
+  <w:parent>Which observation supports your explanation?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Lesson 14" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=358">
+    <s:reference id="1" label="Teacher guide p. 358" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=358" />
+    <s:reference id="2" label="Teacher guide p. 359" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=359" />
+    <s:reference id="3" label="Key Q1, Q2, Q3 p. 371" url="https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf#page=371" />
+    <s:assessment id="1" key="371" />
+    <s:assessment id="2" key="371" />
+    <s:assessment id="3" key="371" />
+  </s:reading>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Proposed product</w:cell>
+      <w:cell id="2">Formula</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">Calcium nitrate</w:cell>
+      <w:cell id="2">CaN₂O₆</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">Calcium sulfate</w:cell>
+      <w:cell id="2">CaSO₄</w:cell>
+    </w:row>
+    <w:row id="4">
+      <w:cell id="1">Water</w:cell>
+      <w:cell id="2">H₂O</w:cell>
+    </w:row>
+    <w:row id="5">
+      <w:cell id="1">Carbon dioxide</w:cell>
+      <w:cell id="2">CO₂</w:cell>
+    </w:row>
+  </w:table>
+  <w:gate competency="chemistry" level="rain" after="products" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Calcium nitrate requires N. Neither reactant contains it.">Which product is impossible with sulfuric acid? Why?</w:item>
+      <w:item id="2" answer="Calcium sulfate requires S. Neither reactant contains it.">Which product is impossible with nitric acid? Why?</w:item>
+      <w:item id="3" answer="Water and carbon dioxide. H, O and C are available in both sets of reactants.">Which two products pass the element test in both reactions?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

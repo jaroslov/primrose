@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="chemistry" version="1" kind="equations" subject="Science" title="Chemical Reactions and Matter" level="Grade 7 · Chemistry" textbook="Core Knowledge Science">
+  <s:credit>CKSci 6–8 was originally developed and authored by OpenSciEd*, https://www.openscied.org, Copyright 2019. It is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The OpenSciEd 6–8 Science Curriculum is available at https://www.openscied.org/access-the-materials/ Additions marked “Core Knowledge Science Literacy” © 2022 Core Knowledge® Foundation (www.coreknowledge.org), CC BY-NC-SA 4.0. Primrose condensed and translated selected questions, tabulated reported results, and added practice and scoring notes. CC BY-NC-SA 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You explained changes in matter.</c:completion>
+    <c:teacher>Check each claim against the supplied evidence.</c:teacher>
+    <c:parent>Evidence for chemical change</c:parent>
+    <c:goal>Connect observations to a particle model.</c:goal>
+    <c:activity>Ask what changed and what stayed the same.</c:activity>
+    <c:hint>Compare the rows of the table.</c:hint>
+  </c:guidance>
+  <c:mastery required="bubbles vapor electricity water powder products rain marble rust" />
+</c:curriculum>

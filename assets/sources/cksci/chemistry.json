@@ -1,0 +1,564 @@
+{
+  "documents": {
+    "TG": {
+      "title": "Teacher guide",
+      "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_TG-1.pdf",
+      "sha256": "c381bc11c3fb2246895e8d2d609d49ff05cefdd5f7babab923ee1eb934a5f3ce",
+      "pages": 382
+    },
+    "SWP": {
+      "title": "Student work pages",
+      "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SWP-1.pdf",
+      "sha256": "5fa10bc9c73d9056cb78e18dafc640240d9acfe2a4482342f639f0b5aebc0fca",
+      "pages": 52
+    },
+    "SPG": {
+      "title": "Student procedure guide",
+      "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SPG.pdf",
+      "sha256": "045747b80080bd1445d90e0d68bf1274efda2842c1b6591c2ac9fe27697e41b4",
+      "pages": 68
+    },
+    "SR": {
+      "title": "Student reader",
+      "url": "https://www.coreknowledge.org/wp-content/uploads/2022/04/CKSci_G7U1_Chemical-Reactions-and-Matter_SR-1.pdf",
+      "sha256": "583f420de5a3a5ebb23fbcb3ee848af76aa2649a4167774a1dec51a86972784c",
+      "pages": 64
+    }
+  },
+  "title": "Chemical Reactions and Matter",
+  "level": "Grade 7 · Chemistry",
+  "direction": "Use the evidence above. Explain each answer.",
+  "parent": "Which observation supports your explanation?",
+  "rooms": [
+    {
+      "id": "bubbles",
+      "lesson": 2,
+      "refs": [
+        [
+          "SPG",
+          13,
+          "Where is the gas coming from?"
+        ],
+        [
+          "TG",
+          315,
+          "The mass went down after we opened the bottle."
+        ]
+      ],
+      "title": "Where did the gas come from?",
+      "context": "A bath bomb and water were sealed in a bottle before mixing. The same bottle was weighed at each stage.",
+      "table": [
+        [
+          "Stage",
+          "Observation",
+          "Total mass"
+        ],
+        [
+          "Mixed, still sealed",
+          "Bubbles formed",
+          "Unchanged"
+        ],
+        [
+          "Opened",
+          "A hiss",
+          "Decreased"
+        ]
+      ],
+      "items": [
+        [
+          "What evidence suggests that gas formed inside the bottle?",
+          "Identifies bubbles and relates them to gas in the liquid."
+        ],
+        [
+          "Did the bubbles add new matter to the sealed bottle? Explain.",
+          "No. The mass stayed constant. Matter in the gas came from the original contents."
+        ],
+        [
+          "Explain the change in mass when the bottle was opened.",
+          "Gas escaped, consistent with the hiss. Gas has mass, so the measured mass fell."
+        ]
+      ],
+      "keyPages": [
+        315,
+        315,
+        315
+      ]
+    },
+    {
+      "id": "vapor",
+      "lesson": 9,
+      "refs": [
+        [
+          "SWP",
+          29,
+          "The gas in the bubbles is made of water particles."
+        ],
+        [
+          "TG",
+          332,
+          "The liquid we collected had an average density"
+        ]
+      ],
+      "title": "What is in a bubble of steam?",
+      "context": "A class collected gas from boiling water and cooled it. Compare the resulting liquid with a water sample at the same temperature.",
+      "table": [
+        [
+          "Sample",
+          "Appearance",
+          "Mean density (g/mL)"
+        ],
+        [
+          "Water",
+          "Clear liquid",
+          "≈1.0"
+        ],
+        [
+          "Cooled sample",
+          "Clear liquid",
+          "≈1.0"
+        ]
+      ],
+      "items": [
+        [
+          "Which measurement supports the claim that the gas was water vapor?",
+          "Names density and compares both values near 1.0 g/mL."
+        ],
+        [
+          "Why is that comparison useful for identifying a substance?",
+          "Density is characteristic at the same conditions. A match supports, but does not prove, identity."
+        ],
+        [
+          "Explain what happened to the water particles as the gas cooled.",
+          "They condensed to liquid water. The particles remained water through the change of state."
+        ]
+      ],
+      "keyPages": [
+        332,
+        332,
+        332
+      ]
+    },
+    {
+      "id": "electricity",
+      "lesson": 10,
+      "refs": [
+        [
+          "SPG",
+          41,
+          "When energy from a battery was added to water"
+        ],
+        [
+          "TG",
+          340,
+          "stayed in gas form at room temperature"
+        ]
+      ],
+      "title": "Two ways to make bubbles",
+      "context": "Two classes supplied energy to water in different ways. These are their recorded observations.",
+      "table": [
+        [
+          "Energy source",
+          "After cooling",
+          "Effect on a flame"
+        ],
+        [
+          "Heat",
+          "Liquid formed",
+          "Went out"
+        ],
+        [
+          "Battery",
+          "Two gases remained",
+          "One brightened it, one popped"
+        ]
+      ],
+      "items": [
+        [
+          "How did the samples differ at room temperature?",
+          "The heated sample condensed. Both battery products remained gases."
+        ],
+        [
+          "How does the flame evidence help distinguish the products?",
+          "Contrasts extinction with brightening or popping. Different behavior supports different substances."
+        ],
+        [
+          "Did both methods produce the same particles? Explain your model.",
+          "No. Heating changed state while electrical energy allowed atoms to rearrange into new substances."
+        ]
+      ],
+      "keyPages": [
+        340,
+        340,
+        340
+      ]
+    },
+    {
+      "id": "water",
+      "lesson": 12,
+      "refs": [
+        [
+          "TG",
+          344,
+          "4.3 grams more water"
+        ],
+        [
+          "TG",
+          348,
+          "new water molecules could have been produced"
+        ]
+      ],
+      "title": "Extra water",
+      "context": "After baking soda and citric acid reacted in water, students recovered 4.3 g more water than they started with.",
+      "table": [
+        [
+          "Substance",
+          "Formula"
+        ],
+        [
+          "Water",
+          "{water}"
+        ],
+        [
+          "Baking soda",
+          "{soda}"
+        ],
+        [
+          "Citric acid",
+          "{acid}"
+        ]
+      ],
+      "items": [
+        [
+          "Draw one water molecule. Label each atom.",
+          "Shows one molecule with two H atoms and one O atom. Geometry is not assessed."
+        ],
+        [
+          "Which starting powders contain both kinds of atoms you drew?",
+          "Both baking soda and citric acid. Each formula includes H and O."
+        ],
+        [
+          "How could more water form without adding matter?",
+          "Atoms from reactants rearranged into additional water molecules. No atoms were created."
+        ]
+      ],
+      "keyPages": [
+        348,
+        348,
+        348
+      ]
+    },
+    {
+      "id": "powder",
+      "lesson": 12,
+      "refs": [
+        [
+          "TG",
+          345,
+          "Is the unknown powder left over"
+        ],
+        [
+          "TG",
+          349,
+          "The density of the unknown powder"
+        ]
+      ],
+      "title": "An unknown powder",
+      "context": "Baking soda and citric acid reacted in water. A white powder remained when the water evaporated. All three powders are white and dissolve readily in water.",
+      "table": [
+        [
+          "Sample",
+          "Density (g/cm³)",
+          "In rubbing alcohol"
+        ],
+        [
+          "Baking soda",
+          "{sodaDensity}",
+          "Slightly soluble"
+        ],
+        [
+          "Citric acid",
+          "{acidDensity}",
+          "Very soluble"
+        ],
+        [
+          "Unknown",
+          "{unknownDensity}",
+          "Insoluble"
+        ]
+      ],
+      "items": [
+        [
+          "Why can’t color or solubility in water identify the powder?",
+          "All three powders are white and readily water soluble. Neither observation distinguishes them."
+        ],
+        [
+          "Compare the unknown with each starting powder using one other property.",
+          "Compare 1.70 with 2.20 and 1.66 g/cm³, or insoluble with slightly and very soluble in alcohol."
+        ],
+        [
+          "Does the evidence support a new substance? Defend your claim.",
+          "Differences from both starting powders support a new product. Accept a qualified conclusion about purity or uncertainty."
+        ]
+      ],
+      "keyPages": [
+        349,
+        349,
+        349
+      ]
+    },
+    {
+      "id": "products",
+      "lesson": 12,
+      "refs": [
+        [
+          "TG",
+          346,
+          "Sodium citrate"
+        ],
+        [
+          "TG",
+          347,
+          "Citric acid"
+        ],
+        [
+          "TG",
+          350,
+          "there are no nitrogen atoms"
+        ]
+      ],
+      "title": "Which product is possible?",
+      "context": "The only starting substances are baking soda (NaHCO₃), citric acid (C₆H₈O₇) and water (H₂O). Compare these proposed products.",
+      "table": [
+        [
+          "Proposed product",
+          "Formula"
+        ],
+        [
+          "Sodium citrate",
+          "{citrate}"
+        ],
+        [
+          "Sodium nitrate",
+          "{nitrate}"
+        ],
+        [
+          "Ammonium nitrate",
+          "{ammonium}"
+        ]
+      ],
+      "items": [
+        [
+          "List the elements in the starting substances. Treat Na as one symbol.",
+          "Includes Na, H, C and O with no N. Na is sodium."
+        ],
+        [
+          "Which two products can you rule out? Identify the missing element.",
+          "Both nitrates require nitrogen, absent from the reactants."
+        ],
+        [
+          "Explain why the remaining product passes this test.",
+          "Sodium citrate uses only available elements. Atoms can rearrange. This test alone does not prove production."
+        ]
+      ],
+      "keyPages": [
+        350,
+        350,
+        350
+      ]
+    },
+    {
+      "id": "rain",
+      "lesson": 14,
+      "refs": [
+        [
+          "TG",
+          358,
+          "sulfuric acid"
+        ],
+        [
+          "TG",
+          359,
+          "nitric acid"
+        ],
+        [
+          "TG",
+          371,
+          "There are no sulfur atoms"
+        ]
+      ],
+      "title": "Acid rain and marble",
+      "context": "Marble (CaCO₃) reacts separately with sulfuric acid (H₂SO₄) and nitric acid (HNO₃). Test each proposed product by its elements.",
+      "table": [
+        [
+          "Proposed product",
+          "Formula"
+        ],
+        [
+          "Calcium nitrate",
+          "{calciumNitrate}"
+        ],
+        [
+          "Calcium sulfate",
+          "{calciumSulfate}"
+        ],
+        [
+          "Water",
+          "{rainWater}"
+        ],
+        [
+          "Carbon dioxide",
+          "{carbonDioxide}"
+        ]
+      ],
+      "items": [
+        [
+          "Which product is impossible with sulfuric acid? Why?",
+          "Calcium nitrate requires N. Neither reactant contains it."
+        ],
+        [
+          "Which product is impossible with nitric acid? Why?",
+          "Calcium sulfate requires S. Neither reactant contains it."
+        ],
+        [
+          "Which two products pass the element test in both reactions?",
+          "Water and carbon dioxide. H, O and C are available in both sets of reactants."
+        ]
+      ],
+      "keyPages": [
+        371,
+        371,
+        371
+      ]
+    },
+    {
+      "id": "marble",
+      "lesson": 14,
+      "refs": [
+        [
+          "TG",
+          360,
+          "Solubility in water"
+        ],
+        [
+          "TG",
+          371,
+          "Calcium carbonate is not soluble"
+        ],
+        [
+          "TG",
+          372,
+          "dissolve more slowly"
+        ]
+      ],
+      "title": "Why marble wears away",
+      "context": "The Taj Mahal is faced with marble. Acid rain can change calcium carbonate at its surface into either of the other solids below.",
+      "table": [
+        [
+          "White solid",
+          "Solubility in water"
+        ],
+        [
+          "Calcium carbonate",
+          "Insoluble"
+        ],
+        [
+          "Calcium nitrate",
+          "Very soluble"
+        ],
+        [
+          "Calcium sulfate",
+          "Slightly soluble"
+        ]
+      ],
+      "items": [
+        [
+          "Why would marble resist washing away in plain water?",
+          "Calcium carbonate has very low solubility, so little dissolves in plain water."
+        ],
+        [
+          "What happens when rain falls on a surface changed to calcium nitrate?",
+          "The very soluble nitrate dissolves readily and can wash away with rainwater."
+        ],
+        [
+          "Compare that with calcium sulfate over repeated rains.",
+          "Sulfate is slightly soluble. Repeated rain can remove some material, more slowly under comparable conditions."
+        ]
+      ],
+      "keyPages": [
+        371,
+        372,
+        372
+      ]
+    },
+    {
+      "id": "rust",
+      "lesson": 14,
+      "refs": [
+        [
+          "TG",
+          364,
+          "Was there a new substance"
+        ],
+        [
+          "TG",
+          365,
+          "Where did the matter"
+        ],
+        [
+          "TG",
+          374,
+          "reddish-brown powder"
+        ],
+        [
+          "TG",
+          375,
+          "Since the mass increased"
+        ]
+      ],
+      "title": "Iron in a sealed bottle",
+      "context": "Iron, water and air were sealed in a bottle. The contents were mixed and left for one day. The last weighing included the removed cap.",
+      "table": [
+        [
+          "Stage",
+          "Solid",
+          "Total mass"
+        ],
+        [
+          "Before mixing",
+          "Shiny gray metal",
+          "Initial value"
+        ],
+        [
+          "One day, sealed",
+          "Reddish-brown powder",
+          "Unchanged"
+        ],
+        [
+          "Opened",
+          "Reddish-brown powder",
+          "Increased"
+        ]
+      ],
+      "items": [
+        [
+          "What observations support the formation of a new substance?",
+          "Color and texture changed from shiny gray metal to reddish-brown powder, evidence of a different substance."
+        ],
+        [
+          "Where did the matter in the powder come from? Use the sealed mass result.",
+          "Atoms already inside, including iron and oxygen, rearranged. No net change in sealed mass."
+        ],
+        [
+          "What must have happened when the bottle was opened? Explain the increase.",
+          "More matter entered than left. Air entering is a plausible explanation since gases have mass."
+        ]
+      ],
+      "keyPages": [
+        374,
+        375,
+        375
+      ]
+    }
+  ],
+  "reviewedFieldsSha256": "417d0930e13a60d0d113315bdc1cee252e81e50569ca7410f37f3571f0c0f08e"
+}

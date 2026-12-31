@@ -153,3 +153,25 @@ scoring notes and practice choices. These adaptations are distributed under
 See the [book preface](https://openstax.org/books/physics/pages/preface)
 for attribution and the publisher’s AI reuse guidance. The source HTML,
 publisher illustrations and instructor materials are excluded.
+
+## Grade 7 chemistry
+
+[Chemical Reactions and Matter](https://www.coreknowledge.org/free-resource/cksci-unit-1-chemical-reactions-and-matter/)
+adapts selections from Grade 7 Unit 1, © 2022 Core Knowledge Foundation.
+
+CKSci 6–8 was originally developed and authored by OpenSciEd*,
+https://www.openscied.org, Copyright 2019. It is licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0). The OpenSciEd 6–8
+Science Curriculum is available at
+https://www.openscied.org/access-the-materials/
+
+Additions to the OpenSciEd 6–8 Science Curriculum are marked as “Core Knowledge
+Science Literacy”. This additional content is the work of the Core Knowledge®
+Foundation (www.coreknowledge.org) made available through licensing under a
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+Primrose selected, condensed and translated questions, converted observations
+to tables, and added practice and grading criteria. The adaptations use
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The original OpenSciEd material retains [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+No publisher illustrations or original PDFs are distributed with these rooms.
