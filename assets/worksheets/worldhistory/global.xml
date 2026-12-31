@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="global">
+  <w:title>Global change</w:title>
+  <w:example>The World Trade Organization sets rules for international commerce. China became a major manufacturer and exporter. Population trends also changed as birth rates, infant mortality and access to health care varied.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 11" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=229">
+    <s:reference id="1" label="Challenges and Change in the Modern World · Q1 · p. 229" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=229" />
+    <s:reference id="2" label="Guide and key · Q1, Q2, Q3 · p. 277" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=277" />
+    <s:reference id="3" label="Challenges and Change in the Modern World · Q2 · p. 230" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=230" />
+    <s:reference id="4" label="Challenges and Change in the Modern World · Q2 · p. 231" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=231" />
+    <s:reference id="5" label="Challenges and Change in the Modern World · Q3 · p. 233" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=233" />
+    <s:reference id="6" label="Challenges and Change in the Modern World · Q3 · p. 234" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=234" />
+    <s:assessment id="1" page="229" key="277" />
+    <s:assessment id="2" page="230" key="277" />
+    <s:assessment id="3" page="233" key="277" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="global" after="argentina" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Sets standards for global trade.">What does the trade organization do?</w:item>
+      <w:item id="2" answer="Became a major producer and exporter.">How did China’s economic role change?</w:item>
+      <w:item id="3" answer="Any two of birth rates, infant mortality and access to health care.">Name two influences on population size.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="mao">
+  <w:title>China after civil war</w:title>
+  <w:example>Mao’s Communists defeated Jiang’s Nationalists. Mao proclaimed the People’s Republic of China and the Nationalist government withdrew to Taiwan. Mao’s Great Leap Forward aimed to increase farm and factory output.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 7" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=150">
+    <s:reference id="1" label="East and Southeast Asia in the Second Half of the Twentieth Century · Q1 · p. 150" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=150" />
+    <s:reference id="2" label="East and Southeast Asia in the Second Half of the Twentieth Century · Q1, Q2 · p. 151" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=151" />
+    <s:reference id="3" label="Guide and key · Q1, Q2 · p. 243" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=243" />
+    <s:reference id="4" label="East and Southeast Asia in the Second Half of the Twentieth Century · Q3 · p. 152" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=152" />
+    <s:reference id="5" label="Guide and key · Q3 · p. 244" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=244" />
+    <s:assessment id="1" page="150" key="243" />
+    <s:assessment id="2" page="151" key="243" />
+    <s:assessment id="3" page="152" key="244" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="mao" after="munich" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Mao Communists, Jiang Nationalists.">Match the leaders to their sides.</w:item>
+      <w:item id="2" answer="Mao established the PRC, Nationalist government relocated to Taiwan.">What happened to each side after the war?</w:item>
+      <w:item id="3" answer="Raise agricultural and industrial production. Distinguish aim from achievement.">What was the economic goal?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

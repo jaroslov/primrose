@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="sumer">
+  <w:title>Mesopotamia</w:title>
+  <w:example>Floods left fertile silt but could sweep away crops and homes. Farmers built dikes and canals to manage water. In Sumer each city and its surrounding land formed a state led by a priest-king.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 1" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=15">
+    <s:reference id="1" label="Mesopotamia · Q1 · p. 15" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=15" />
+    <s:reference id="2" label="Mesopotamia · Q1, Q2 · p. 16" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=16" />
+    <s:reference id="3" label="Guide and key · Q1, Q2, Q3 · p. 35" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=35" />
+    <s:reference id="4" label="Mesopotamia · Q3 · p. 17" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=17" />
+    <s:reference id="5" label="Mesopotamia · Q3 · p. 18" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=18" />
+    <s:assessment id="1" page="15" key="35" />
+    <s:assessment id="2" page="16" key="35" />
+    <s:assessment id="3" page="17" key="35" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="sumer" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Fertile deposits but lost crops or homes.">How could one flood help and harm farmers?</w:item>
+      <w:item id="2" answer="Dikes and canals.">Name two ways to control the water.</w:item>
+      <w:item id="3" answer="A priest-king.">Who governed each city-state?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

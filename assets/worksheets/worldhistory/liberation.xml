@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="liberation">
+  <w:title>Independence in the Americas</w:title>
+  <w:example>French efforts to regain Saint-Domingue failed as Haitians fought for independence. Bolívar led revolts against Spanish rule. In Brazil a Portuguese prince declared independence from Portugal.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 4" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=77">
+    <s:reference id="1" label="Political and Industrial Revolutions · Q1 · p. 77" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=77" />
+    <s:reference id="2" label="Political and Industrial Revolutions · Q1 · p. 78" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=78" />
+    <s:reference id="3" label="Guide and key · Q1 · p. 212" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=212" />
+    <s:reference id="4" label="Political and Industrial Revolutions · Q2 · p. 79" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=79" />
+    <s:reference id="5" label="Political and Industrial Revolutions · Q2, Q3 · p. 80" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=80" />
+    <s:reference id="6" label="Guide and key · Q2, Q3 · p. 213" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=213" />
+    <s:assessment id="1" page="77" key="212" />
+    <s:assessment id="2" page="79" key="213" />
+    <s:assessment id="3" page="80" key="213" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="liberation" after="reason" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Independence for Haiti despite French attempts at reconquest.">What was the result in Saint-Domingue?</w:item>
+      <w:item id="2" answer="He led revolts against Spanish rule.">Why call Bolívar a liberator?</w:item>
+      <w:item id="3" answer="A prince of the colonial power led the break.">How did leadership differ in Brazil?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

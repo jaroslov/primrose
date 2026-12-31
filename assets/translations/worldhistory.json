@@ -1,0 +1,594 @@
+{
+  "World History": {
+    "es": "Historia mundial",
+    "vi": "Lịch sử thế giới"
+  },
+  "Grade 8 · World History": {
+    "es": "8.º grado · Historia mundial",
+    "vi": "Lớp 8 · Lịch sử thế giới"
+  },
+  "Read the adapted passage. Support each answer with a detail from it.": {
+    "es": "Lee el texto adaptado. Apoya cada respuesta con un detalle del texto.",
+    "vi": "Đọc đoạn văn đã biên soạn. Dùng chi tiết trong đoạn để giải thích từng câu trả lời."
+  },
+  "Which detail supports your answer?": {
+    "es": "¿Qué detalle apoya tu respuesta?",
+    "vi": "Chi tiết nào hỗ trợ câu trả lời của em?"
+  },
+  "Think back to the places and people in the passage.": {
+    "es": "Recuerda los lugares y las personas del texto.",
+    "vi": "Nhớ lại địa điểm và nhân vật trong bài."
+  },
+  "Mesopotamia": {
+    "es": "Mesopotamia",
+    "vi": "Lưỡng Hà"
+  },
+  "Floods left fertile silt but could sweep away crops and homes. Farmers built dikes and canals to manage water. In Sumer each city and its surrounding land formed a state led by a priest-king.": {
+    "es": "Las inundaciones dejaban limo fértil pero podían arrasar cultivos y viviendas. Los agricultores construyeron diques y canales para controlar el agua. En Sumer cada ciudad y sus tierras formaban un estado dirigido por un rey sacerdote.",
+    "vi": "Lũ để lại phù sa màu mỡ nhưng có thể cuốn trôi mùa màng và nhà cửa. Nông dân xây đê và kênh để điều tiết nước. Ở Sumer mỗi thành phố và vùng đất quanh nó lập thành một nước do vua kiêm tư tế cai trị."
+  },
+  "Which earlier reading contains “dikes and canals”?": {
+    "es": "¿Qué lectura anterior contiene «diques y canales»?",
+    "vi": "Bài đọc trước nào có cụm từ “đê và kênh”?"
+  },
+  "How could one flood help and harm farmers?": {
+    "es": "¿Cómo podía una inundación ayudar y perjudicar al agricultor?",
+    "vi": "Một trận lũ vừa lợi vừa hại nhà nông thế nào?"
+  },
+  "Name two ways to control the water.": {
+    "es": "Nombra dos formas de controlar el agua.",
+    "vi": "Nêu hai cách kiểm soát nước."
+  },
+  "Who governed each city-state?": {
+    "es": "¿Quién gobernaba cada ciudad estado?",
+    "vi": "Ai cai trị mỗi thành bang?"
+  },
+  "Farming along the Nile": {
+    "es": "Agricultura junto al Nilo",
+    "vi": "Canh tác ven sông Nin"
+  },
+  "Desert flanked the Nile valley. Its predictable floods made planning easier than in Mesopotamia. Lower Egypt had ample water. In Upper Egypt farmers dug canals and lifted water with a lever called a shadoof.": {
+    "es": "El desierto rodeaba el valle del Nilo. Sus crecidas previsibles facilitaban planificar más que en Mesopotamia. El Bajo Egipto tenía agua abundante. En el Alto Egipto se cavaban canales y se alzaba agua con una palanca llamada shaduf.",
+    "vi": "Sa mạc nằm hai bên thung lũng sông Nin. Lũ dễ dự đoán giúp lập kế hoạch dễ hơn ở Lưỡng Hà. Hạ Ai Cập có nhiều nước. Ở Thượng Ai Cập nông dân đào kênh và dùng đòn bẩy gọi là shadoof để nâng nước."
+  },
+  "Which earlier reading contains “predictable floods”?": {
+    "es": "¿Qué lectura anterior contiene «crecidas previsibles»?",
+    "vi": "Bài đọc trước nào có cụm từ “Lũ dễ dự đoán”?"
+  },
+  "What lay beyond the valley?": {
+    "es": "¿Qué había más allá del valle?",
+    "vi": "Ngoài thung lũng là gì?"
+  },
+  "Why could Nile farmers plan ahead?": {
+    "es": "¿Por qué podían planificar los agricultores del Nilo?",
+    "vi": "Vì sao nông dân ven sông Nin có thể lên kế hoạch trước?"
+  },
+  "Which region needed lifting devices? Why?": {
+    "es": "¿Qué región necesitaba elevar agua y por qué?",
+    "vi": "Vùng nào cần dụng cụ nâng nước? Vì sao?"
+  },
+  "The Israelites": {
+    "es": "Los israelitas",
+    "vi": "Người Israel cổ"
+  },
+  "Unlike neighbors who worshipped several gods, the Israelites worshipped one. The Tanakh, or Hebrew Bible, collects Jewish sacred writings. Its Ten Commandments address worship and duties toward others.": {
+    "es": "A diferencia de vecinos que adoraban a varios dioses, los israelitas adoraban a uno. El Tanaj o Biblia hebrea reúne escritos sagrados judíos. Sus Diez Mandamientos tratan del culto y los deberes hacia los demás.",
+    "vi": "Khác với các dân lân cận thờ nhiều thần, người Israel cổ thờ một thần. Tanakh, hay Kinh Thánh Hebrew, tập hợp các văn bản thiêng của Do Thái giáo. Mười Điều Răn đề cập đến việc thờ phụng và bổn phận với người khác."
+  },
+  "Which earlier reading contains “Hebrew Bible”?": {
+    "es": "¿Qué lectura anterior contiene «Biblia hebrea»?",
+    "vi": "Bài đọc trước nào có cụm từ “Kinh Thánh Hebrew”?"
+  },
+  "How did beliefs differ?": {
+    "es": "¿En qué diferían las creencias?",
+    "vi": "Niềm tin khác nhau thế nào?"
+  },
+  "What does the Tanakh collect?": {
+    "es": "¿Qué reúne el Tanaj?",
+    "vi": "Tanakh tập hợp những gì?"
+  },
+  "What two kinds of conduct do the laws address?": {
+    "es": "¿Qué dos tipos de conducta regulan las leyes?",
+    "vi": "Các điều răn đề cập hai loại hành vi nào?"
+  },
+  "Ancient Greece": {
+    "es": "Grecia antigua",
+    "vi": "Hy Lạp cổ đại"
+  },
+  "Mountains separated Greek settlements. Each polis, or independent city-state, developed a strong local identity. Sailors crossed the sea to explore and establish colonies.": {
+    "es": "Las montañas separaban los asentamientos griegos. Cada polis o ciudad estado independiente desarrolló una fuerte identidad local. Los marinos cruzaban el mar para explorar y fundar colonias.",
+    "vi": "Núi chia cách các khu dân cư Hy Lạp. Mỗi polis hay thành bang độc lập hình thành bản sắc riêng rõ rệt. Thủy thủ vượt biển để thám hiểm và lập thuộc địa."
+  },
+  "Which earlier reading contains “independent city-state”?": {
+    "es": "¿Qué lectura anterior contiene «ciudad estado independiente»?",
+    "vi": "Bài đọc trước nào có cụm từ “thành bang độc lập”?"
+  },
+  "How did mountains affect political life?": {
+    "es": "¿Cómo influyeron las montañas en la vida política?",
+    "vi": "Núi ảnh hưởng thế nào đến chính trị?"
+  },
+  "Name two uses of sea travel.": {
+    "es": "Nombra dos fines de la navegación.",
+    "vi": "Nêu hai mục đích đi biển."
+  },
+  "What was a polis?": {
+    "es": "¿Qué era una polis?",
+    "vi": "Polis là gì?"
+  },
+  "Indian dynasties": {
+    "es": "Dinastías de la India",
+    "vi": "Các triều đại Ấn Độ"
+  },
+  "Chandragupta founded the Maurya dynasty by conquest. Legend says the suffering caused by war changed Ashoka’s outlook. Later Gupta rulers supported Hindu temples while allowing Buddhist worship.": {
+    "es": "Chandragupta fundó la dinastía Maurya mediante conquistas. Según la leyenda el sufrimiento de la guerra cambió la visión de Ashoka. Más tarde los Gupta apoyaron templos hindúes y permitieron el culto budista.",
+    "vi": "Chandragupta lập triều Maurya bằng chinh phạt. Theo truyền thuyết, đau khổ do chiến tranh làm Ashoka đổi ý. Sau đó nhà Gupta bảo trợ đền Hindu và cho phép thờ Phật."
+  },
+  "Which earlier reading contains “Hindu temples”?": {
+    "es": "¿Qué lectura anterior contiene «templos hindúes»?",
+    "vi": "Bài đọc trước nào có cụm từ “đền Hindu”?"
+  },
+  "What did Chandragupta establish?": {
+    "es": "¿Qué fundó Chandragupta?",
+    "vi": "Chandragupta lập nên gì?"
+  },
+  "What explains Ashoka’s change in the legend?": {
+    "es": "Según la leyenda, ¿por qué cambió Ashoka?",
+    "vi": "Theo truyền thuyết, vì sao Ashoka thay đổi?"
+  },
+  "How did the Gupta show support and tolerance?": {
+    "es": "¿Cómo mostraron apoyo y tolerancia los Gupta?",
+    "vi": "Nhà Gupta thể hiện sự ủng hộ và khoan dung thế nào?"
+  },
+  "Early China": {
+    "es": "China antigua",
+    "vi": "Trung Hoa cổ đại"
+  },
+  "Shihuangdi enforced strict rules with severe punishments. Han emperors governed less harshly. The Silk Road linked China with India, Persia and lands farther west through many trade routes.": {
+    "es": "Shihuangdi imponía reglas estrictas con castigos severos. Los Han gobernaban con menos dureza. La Ruta de la Seda unía China con India, Persia y tierras occidentales mediante muchas rutas comerciales.",
+    "vi": "Tần Thủy Hoàng dùng hình phạt nặng để thi hành luật nghiêm. Nhà Hán cai trị nhẹ tay hơn. Con đường Tơ lụa nối Trung Hoa với Ấn Độ, Ba Tư và vùng xa hơn về phía tây qua nhiều tuyến buôn bán."
+  },
+  "Which earlier reading contains “Silk Road”?": {
+    "es": "¿Qué lectura anterior contiene «Ruta de la Seda»?",
+    "vi": "Bài đọc trước nào có cụm từ “Con đường Tơ lụa”?"
+  },
+  "Describe Shihuangdi’s rule.": {
+    "es": "Describe el gobierno de Shihuangdi.",
+    "vi": "Mô tả cách cai trị của Tần Thủy Hoàng."
+  },
+  "What changed under the Han?": {
+    "es": "¿Qué cambió con los Han?",
+    "vi": "Dưới thời Hán có gì thay đổi?"
+  },
+  "Why is the singular word “road” misleading?": {
+    "es": "¿Por qué engaña el singular «ruta»?",
+    "vi": "Vì sao gọi là một con đường dễ gây hiểu lầm?"
+  },
+  "Power in Rome": {
+    "es": "El poder en Roma",
+    "vi": "Quyền lực ở La Mã"
+  },
+  "A wealthy minority of patricians held power. Most Romans were plebeians with little political influence. Two consuls commanded armies and each could block the other’s decisions. Plebeian soldiers gained influence by refusing to serve.": {
+    "es": "Una minoría rica de patricios tenía el poder. La mayoría eran plebeyos con poca influencia política. Dos cónsules dirigían ejércitos y cada uno podía bloquear al otro. Los soldados plebeyos ganaron influencia al negarse a servir.",
+    "vi": "Thiểu số quý tộc giàu có nắm quyền. Đa số dân thường ít ảnh hưởng chính trị. Hai quan chấp chính chỉ huy quân đội và có thể phủ quyết nhau. Binh sĩ bình dân giành ảnh hưởng bằng cách từ chối phục vụ."
+  },
+  "Which earlier reading contains “Two consuls”?": {
+    "es": "¿Qué lectura anterior contiene «Dos cónsules»?",
+    "vi": "Bài đọc trước nào có cụm từ “Hai quan chấp chính”?"
+  },
+  "Did the majority hold power? Explain.": {
+    "es": "¿Tenía el poder la mayoría? Explica.",
+    "vi": "Đa số có nắm quyền không? Giải thích."
+  },
+  "How could one consul restrain the other?": {
+    "es": "¿Cómo podía un cónsul limitar al otro?",
+    "vi": "Một quan chấp chính kiềm chế người kia thế nào?"
+  },
+  "How did soldiers gain political leverage?": {
+    "es": "¿Cómo ganaron influencia política los soldados?",
+    "vi": "Binh sĩ giành ảnh hưởng chính trị thế nào?"
+  },
+  "Islamic scholarship": {
+    "es": "Saber islámico",
+    "vi": "Học thuật Hồi giáo"
+  },
+  "The Umayyads ruled from Damascus, the Abbasids from Baghdad. At Baghdad’s House of Wisdom, scholars gathered to translate books. Mathematicians developed algebra and helped spread Indian numerals westward.": {
+    "es": "Los omeyas gobernaban desde Damasco y los abasíes desde Bagdad. En la Casa de la Sabiduría de Bagdad los sabios traducían libros. Los matemáticos desarrollaron el álgebra y difundieron números indios hacia occidente.",
+    "vi": "Nhà Umayyad cai trị từ Damascus, nhà Abbasid từ Baghdad. Tại Ngôi nhà Trí tuệ ở Baghdad, học giả tụ họp dịch sách. Các nhà toán học phát triển đại số và phổ biến chữ số Ấn Độ về phía tây."
+  },
+  "Which earlier reading contains “House of Wisdom”?": {
+    "es": "¿Qué lectura anterior contiene «Casa de la Sabiduría»?",
+    "vi": "Bài đọc trước nào có cụm từ “Ngôi nhà Trí tuệ”?"
+  },
+  "Match each dynasty to its capital.": {
+    "es": "Relaciona cada dinastía con su capital.",
+    "vi": "Ghép mỗi triều đại với kinh đô."
+  },
+  "Why did scholars gather in Baghdad?": {
+    "es": "¿Para qué se reunían los sabios en Bagdad?",
+    "vi": "Vì sao học giả tụ họp ở Baghdad?"
+  },
+  "Name two contributions to mathematics.": {
+    "es": "Nombra dos aportes matemáticos.",
+    "vi": "Nêu hai đóng góp cho toán học."
+  },
+  "The Inca Empire": {
+    "es": "El Imperio inca",
+    "vi": "Đế quốc Inca"
+  },
+  "In the Andes the Inca linked cities with roads and bridges. A quipu stored information in colored cords with knots. Spanish forces under Pizarro captured and killed the ruler Atahualpa and conquered the empire.": {
+    "es": "En los Andes los incas unieron ciudades con caminos y puentes. El quipu guardaba información en cordones de colores con nudos. Las fuerzas españolas de Pizarro capturaron y mataron al gobernante Atahualpa y conquistaron el imperio.",
+    "vi": "Trên dãy Andes người Inca nối các thành phố bằng đường và cầu. Quipu lưu thông tin bằng nút thắt trên dây màu. Quân Tây Ban Nha dưới quyền Pizarro bắt và giết vua Atahualpa rồi chinh phục đế quốc."
+  },
+  "Which earlier reading contains “colored cords”?": {
+    "es": "¿Qué lectura anterior contiene «cordones de colores»?",
+    "vi": "Bài đọc trước nào có cụm từ “dây màu”?"
+  },
+  "How were distant cities connected?": {
+    "es": "¿Cómo se conectaban ciudades distantes?",
+    "vi": "Các thành phố xa nối với nhau thế nào?"
+  },
+  "What features of a quipu carried information?": {
+    "es": "¿Qué rasgos del quipu transmitían información?",
+    "vi": "Đặc điểm nào của quipu lưu thông tin?"
+  },
+  "What happened to the ruler and empire?": {
+    "es": "¿Qué pasó con el gobernante y el imperio?",
+    "vi": "Vua và đế quốc gặp kết cục gì?"
+  },
+  "Mongol and Ming rule": {
+    "es": "Gobierno mongol y Ming",
+    "vi": "Thời Mông Cổ và nhà Minh"
+  },
+  "Kublai Khan adopted Chinese dress and government to gain acceptance. Some people resisted Mongol rule by avoiding taxes. Later the Ming rebuilt sections of the Great Wall and built the Forbidden City.": {
+    "es": "Kublai Kan adoptó vestimenta y gobierno chinos para ganar aceptación. Algunos resistieron al gobierno mongol evitando impuestos. Después los Ming reconstruyeron partes de la Gran Muralla y levantaron la Ciudad Prohibida.",
+    "vi": "Hốt Tất Liệt theo lối ăn mặc và cai trị Trung Hoa để được công nhận. Một số người chống sự cai trị Mông Cổ bằng cách trốn thuế. Sau đó nhà Minh xây lại nhiều đoạn Vạn Lý Trường Thành và xây Tử Cấm Thành."
+  },
+  "Which earlier reading contains “avoiding taxes”?": {
+    "es": "¿Qué lectura anterior contiene «evitando impuestos»?",
+    "vi": "Bài đọc trước nào có cụm từ “trốn thuế”?"
+  },
+  "How did Kublai seek acceptance?": {
+    "es": "¿Cómo buscó aceptación Kublai?",
+    "vi": "Hốt Tất Liệt tìm sự công nhận thế nào?"
+  },
+  "Give an example of resistance.": {
+    "es": "Da un ejemplo de resistencia.",
+    "vi": "Nêu một ví dụ phản kháng."
+  },
+  "Identify two Ming building projects.": {
+    "es": "Identifica dos obras Ming.",
+    "vi": "Nêu hai công trình nhà Minh."
+  },
+  "Across Asia": {
+    "es": "Intercambios en Asia",
+    "vi": "Giao lưu ở châu Á"
+  },
+  "Goryeo Korea modeled its coins on Chinese money. Japan adapted Chinese writing and learned rice cultivation from Korea. Hinduism and Buddhism spread from India to Southeast Asia.": {
+    "es": "Corea bajo Goryeo basó sus monedas en las chinas. Japón adaptó la escritura china y aprendió de Corea a cultivar arroz. El hinduismo y el budismo llegaron de India al sudeste asiático.",
+    "vi": "Cao Ly phỏng theo Trung Hoa để đúc tiền xu. Nhật Bản tiếp thu chữ Hán và học trồng lúa từ Triều Tiên. Ấn Độ giáo và Phật giáo truyền từ Ấn Độ đến Đông Nam Á."
+  },
+  "Which earlier reading contains “coins”?": {
+    "es": "¿Qué lectura anterior contiene «monedas»?",
+    "vi": "Bài đọc trước nào có cụm từ “tiền xu”?"
+  },
+  "What did Goryeo borrow from China?": {
+    "es": "¿Qué tomó Goryeo de China?",
+    "vi": "Cao Ly học gì từ Trung Hoa?"
+  },
+  "Trace two influences on Japan.": {
+    "es": "Indica el origen de dos influencias en Japón.",
+    "vi": "Nêu nguồn gốc hai ảnh hưởng đến Nhật Bản."
+  },
+  "Which beliefs spread to Southeast Asia?": {
+    "es": "¿Qué creencias llegaron al sudeste asiático?",
+    "vi": "Tôn giáo nào truyền đến Đông Nam Á?"
+  },
+  "Medieval Europe": {
+    "es": "Europa medieval",
+    "vi": "Châu Âu thời trung cổ"
+  },
+  "Farmers cleared land and began rotating crops across three fields instead of two. Heavy plows broke soil and mills ground grain. Lords governed manors while craft guild leaders often ran towns.": {
+    "es": "Los campesinos despejaron tierras y rotaron cultivos en tres campos en vez de dos. Arados pesados rompían el suelo y molinos molían grano. Los señores regían feudos y los jefes gremiales solían dirigir ciudades.",
+    "vi": "Nông dân khai hoang và luân canh trên ba thửa ruộng thay vì hai. Cày nặng xới đất và cối xay nghiền hạt. Lãnh chúa cai quản lãnh địa còn người đứng đầu phường nghề thường quản lý thị trấn."
+  },
+  "Which earlier reading contains “three fields”?": {
+    "es": "¿Qué lectura anterior contiene «tres campos»?",
+    "vi": "Bài đọc trước nào có cụm từ “ba thửa ruộng”?"
+  },
+  "How did field use change?": {
+    "es": "¿Cómo cambió el uso de los campos?",
+    "vi": "Cách dùng ruộng thay đổi thế nào?"
+  },
+  "Match each technology to its job.": {
+    "es": "Relaciona cada tecnología con su función.",
+    "vi": "Ghép từng công cụ với công việc."
+  },
+  "Who governed each kind of settlement?": {
+    "es": "¿Quién gobernaba cada tipo de asentamiento?",
+    "vi": "Ai quản lý từng loại khu dân cư?"
+  },
+  "West African kingdoms": {
+    "es": "Reinos de África occidental",
+    "vi": "Các vương quốc Tây Phi"
+  },
+  "Ghana gained power by controlling gold and trade routes. Sundiata Keita founded Mali. Near the Sahara, Timbuktu connected Niger River trade with desert caravans.": {
+    "es": "Ghana ganó poder al controlar el oro y las rutas comerciales. Sundiata Keita fundó Mali. Cerca del Sahara, Tombuctú unía el comercio del río Níger con las caravanas del desierto.",
+    "vi": "Ghana lớn mạnh nhờ kiểm soát vàng và đường buôn bán. Sundiata Keita lập Mali. Gần Sahara, Timbuktu nối thương mại trên sông Niger với các đoàn buôn sa mạc."
+  },
+  "Which earlier reading contains “Niger River trade”?": {
+    "es": "¿Qué lectura anterior contiene «comercio del río Níger»?",
+    "vi": "Bài đọc trước nào có cụm từ “thương mại trên sông Niger”?"
+  },
+  "What gave Ghana power?": {
+    "es": "¿Qué daba poder a Ghana?",
+    "vi": "Điều gì đem lại sức mạnh cho Ghana?"
+  },
+  "Who founded Mali?": {
+    "es": "¿Quién fundó Mali?",
+    "vi": "Ai lập Mali?"
+  },
+  "Why was Timbuktu a trading center?": {
+    "es": "¿Por qué era Tombuctú un centro comercial?",
+    "vi": "Vì sao Timbuktu là trung tâm buôn bán?"
+  },
+  "Print and reform": {
+    "es": "Imprenta y reforma",
+    "vi": "In ấn và cải cách"
+  },
+  "Printing brought books to more readers. Disputes over worship divided western Christians. Martin Luther opposed selling indulgences and taught that faith alone brought salvation.": {
+    "es": "La imprenta acercó libros a más lectores. Las disputas sobre el culto dividieron a los cristianos occidentales. Martín Lutero se opuso a vender indulgencias y enseñó que solo la fe daba la salvación.",
+    "vi": "In ấn đưa sách đến nhiều độc giả hơn. Tranh cãi về thờ phụng chia rẽ Kitô hữu phương Tây. Martin Luther phản đối bán ân xá và dạy rằng chỉ đức tin đem lại sự cứu rỗi."
+  },
+  "Which earlier reading contains “selling indulgences”?": {
+    "es": "¿Qué lectura anterior contiene «vender indulgencias»?",
+    "vi": "Bài đọc trước nào có cụm từ “bán ân xá”?"
+  },
+  "How did printing change access to ideas?": {
+    "es": "¿Cómo cambió la imprenta el acceso a las ideas?",
+    "vi": "In ấn thay đổi việc tiếp cận tư tưởng thế nào?"
+  },
+  "What disagreement encouraged reform?": {
+    "es": "¿Qué desacuerdo impulsó la reforma?",
+    "vi": "Bất đồng nào thúc đẩy cải cách?"
+  },
+  "Give one objection and one teaching of Luther.": {
+    "es": "Da una objeción y una enseñanza de Lutero.",
+    "vi": "Nêu một phản đối và một giáo huấn của Luther."
+  },
+  "Ocean voyages": {
+    "es": "Viajes oceánicos",
+    "vi": "Hành trình vượt đại dương"
+  },
+  "Caravels and compasses aided long voyages. Columbus sought China by sailing west but reached the Caribbean. Survivors of Magellan’s expedition completed the first voyage around the globe.": {
+    "es": "Carabelas y brújulas facilitaron viajes largos. Colón buscó China navegando al oeste pero llegó al Caribe. Sobrevivientes de la expedición de Magallanes completaron la primera vuelta al mundo.",
+    "vi": "Tàu caravel và la bàn giúp đi biển xa. Columbus đi về phía tây tìm Trung Hoa nhưng tới vùng Caribe. Người sống sót trong đoàn thám hiểm Magellan hoàn thành chuyến đi vòng quanh thế giới đầu tiên."
+  },
+  "Which earlier reading contains “Magellan’s expedition”?": {
+    "es": "¿Qué lectura anterior contiene «expedición de Magallanes»?",
+    "vi": "Bài đọc trước nào có cụm từ “đoàn thám hiểm Magellan”?"
+  },
+  "Name two technologies that helped sailors.": {
+    "es": "Nombra dos tecnologías que ayudaron a los marinos.",
+    "vi": "Nêu hai công nghệ hỗ trợ thủy thủ."
+  },
+  "Compare Columbus’s goal with his landfall.": {
+    "es": "Compara el destino buscado por Colón con su llegada.",
+    "vi": "So sánh đích dự kiến và nơi Columbus đến."
+  },
+  "What did the surviving crew achieve?": {
+    "es": "¿Qué logró la tripulación sobreviviente?",
+    "vi": "Thủy thủ sống sót đạt thành tựu gì?"
+  },
+  "Methods of discovery": {
+    "es": "Métodos de descubrimiento",
+    "vi": "Phương pháp khám phá"
+  },
+  "Bacon reasoned from particular observations to general rules. Descartes emphasized deduction from principles and mathematical reasoning. Newton brought observation and mathematics together.": {
+    "es": "Bacon partía de observaciones particulares para formular reglas generales. Descartes destacaba la deducción a partir de principios y el razonamiento matemático. Newton combinó observación y matemáticas.",
+    "vi": "Bacon từ quan sát cụ thể suy ra quy luật chung. Descartes nhấn mạnh suy diễn từ nguyên lý và lập luận toán học. Newton kết hợp quan sát với toán học."
+  },
+  "Which earlier reading contains “particular observations”?": {
+    "es": "¿Qué lectura anterior contiene «observaciones particulares»?",
+    "vi": "Bài đọc trước nào có cụm từ “quan sát cụ thể”?"
+  },
+  "Which way does induction proceed?": {
+    "es": "¿En qué dirección procede la inducción?",
+    "vi": "Quy nạp đi theo hướng nào?"
+  },
+  "Contrast the two starting points.": {
+    "es": "Compara los dos puntos de partida.",
+    "vi": "So sánh hai điểm xuất phát."
+  },
+  "What did Newton combine?": {
+    "es": "¿Qué combinó Newton?",
+    "vi": "Newton kết hợp những gì?"
+  },
+  "Independence in the Americas": {
+    "es": "Independencia en América",
+    "vi": "Độc lập ở châu Mỹ"
+  },
+  "French efforts to regain Saint-Domingue failed as Haitians fought for independence. Bolívar led revolts against Spanish rule. In Brazil a Portuguese prince declared independence from Portugal.": {
+    "es": "Francia no logró recuperar Saint-Domingue porque los haitianos lucharon por su independencia. Bolívar dirigió rebeliones contra el dominio español. En Brasil un príncipe portugués declaró la independencia de Portugal.",
+    "vi": "Pháp không giành lại được Saint-Domingue vì người Haiti đấu tranh giành độc lập. Bolívar lãnh đạo nổi dậy chống ách cai trị Tây Ban Nha. Ở Brazil một hoàng tử Bồ Đào Nha tuyên bố độc lập khỏi Bồ Đào Nha."
+  },
+  "Which earlier reading contains “Spanish rule”?": {
+    "es": "¿Qué lectura anterior contiene «dominio español»?",
+    "vi": "Bài đọc trước nào có cụm từ “ách cai trị Tây Ban Nha”?"
+  },
+  "What was the result in Saint-Domingue?": {
+    "es": "¿Cuál fue el resultado en Saint-Domingue?",
+    "vi": "Kết quả ở Saint-Domingue là gì?"
+  },
+  "Why call Bolívar a liberator?": {
+    "es": "¿Por qué llamar libertador a Bolívar?",
+    "vi": "Vì sao gọi Bolívar là người giải phóng?"
+  },
+  "How did leadership differ in Brazil?": {
+    "es": "¿En qué se diferenció el liderazgo en Brasil?",
+    "vi": "Lãnh đạo ở Brazil khác thế nào?"
+  },
+  "The road to world war": {
+    "es": "Camino a la guerra mundial",
+    "vi": "Con đường đến thế chiến"
+  },
+  "Britain, France and Russia formed the Triple Entente. Germany, Austria-Hungary and Italy formed the Triple Alliance. The assassination of Archduke Franz Ferdinand triggered the crisis that led to war.": {
+    "es": "Gran Bretaña, Francia y Rusia formaron la Triple Entente. Alemania, Austria-Hungría e Italia formaron la Triple Alianza. El asesinato del archiduque Francisco Fernando desencadenó la crisis que llevó a la guerra.",
+    "vi": "Anh, Pháp và Nga lập phe Hiệp ước. Đức, Áo-Hung và Ý lập Liên minh Ba nước. Vụ ám sát Thái tử Franz Ferdinand gây khủng hoảng dẫn đến chiến tranh."
+  },
+  "Which earlier reading contains “Triple Alliance”?": {
+    "es": "¿Qué lectura anterior contiene «Triple Alianza»?",
+    "vi": "Bài đọc trước nào có cụm từ “Liên minh Ba nước”?"
+  },
+  "Who joined Britain in the Entente?": {
+    "es": "¿Quién se unió a Gran Bretaña en la Entente?",
+    "vi": "Ai cùng Anh lập phe Hiệp ước?"
+  },
+  "Name the three prewar allies in the other group.": {
+    "es": "Nombra a los tres aliados del otro grupo antes de la guerra.",
+    "vi": "Kể tên ba đồng minh trước chiến tranh ở nhóm kia."
+  },
+  "What event set off the crisis?": {
+    "es": "¿Qué hecho desató la crisis?",
+    "vi": "Sự kiện nào châm ngòi khủng hoảng?"
+  },
+  "Munich and Poland": {
+    "es": "Múnich y Polonia",
+    "vi": "Munich và Ba Lan"
+  },
+  "Some leaders considered the Versailles terms too harsh and hoped concessions would prevent war. At Munich, Britain, France and Italy accepted German control of the Sudetenland. Germany later invaded Poland.": {
+    "es": "Algunos dirigentes juzgaban duras las condiciones de Versalles y esperaban evitar la guerra con concesiones. En Múnich Gran Bretaña, Francia e Italia aceptaron el control alemán de los Sudetes. Alemania invadió luego Polonia.",
+    "vi": "Một số lãnh đạo cho rằng điều khoản Versailles quá nặng và hy vọng nhượng bộ sẽ tránh chiến tranh. Tại Munich, Anh, Pháp và Ý chấp nhận Đức kiểm soát vùng Sudeten. Sau đó Đức xâm lược Ba Lan."
+  },
+  "Which earlier reading contains “Sudetenland”?": {
+    "es": "¿Qué lectura anterior contiene «Sudetes»?",
+    "vi": "Bài đọc trước nào có cụm từ “vùng Sudeten”?"
+  },
+  "Why consider concessions?": {
+    "es": "¿Por qué considerar concesiones?",
+    "vi": "Vì sao cân nhắc nhượng bộ?"
+  },
+  "What territory was conceded?": {
+    "es": "¿Qué territorio se cedió?",
+    "vi": "Lãnh thổ nào bị nhượng?"
+  },
+  "What began the war in Europe?": {
+    "es": "¿Qué inició la guerra en Europa?",
+    "vi": "Điều gì mở đầu chiến tranh tại châu Âu?"
+  },
+  "China after civil war": {
+    "es": "China tras la guerra civil",
+    "vi": "Trung Quốc sau nội chiến"
+  },
+  "Mao’s Communists defeated Jiang’s Nationalists. Mao proclaimed the People’s Republic of China and the Nationalist government withdrew to Taiwan. Mao’s Great Leap Forward aimed to increase farm and factory output.": {
+    "es": "Los comunistas de Mao derrotaron a los nacionalistas de Jiang. Mao proclamó la República Popular China y el gobierno nacionalista se retiró a Taiwán. El Gran Salto Adelante de Mao buscaba aumentar la producción agrícola e industrial.",
+    "vi": "Phe Cộng sản của Mao đánh bại phe Quốc dân đảng của Tưởng. Mao tuyên bố thành lập nước Cộng hòa Nhân dân Trung Hoa và chính phủ Quốc dân đảng rút về Đài Loan. Đại Nhảy Vọt của Mao nhằm tăng sản lượng nông nghiệp và công nghiệp."
+  },
+  "Which earlier reading contains “Great Leap Forward”?": {
+    "es": "¿Qué lectura anterior contiene «Gran Salto Adelante»?",
+    "vi": "Bài đọc trước nào có cụm từ “Đại Nhảy Vọt”?"
+  },
+  "Match the leaders to their sides.": {
+    "es": "Relaciona a los dirigentes con sus bandos.",
+    "vi": "Ghép lãnh đạo với từng phe."
+  },
+  "What happened to each side after the war?": {
+    "es": "¿Qué pasó con cada bando tras la guerra?",
+    "vi": "Mỗi phe ra sao sau chiến tranh?"
+  },
+  "What was the economic goal?": {
+    "es": "¿Cuál era la meta económica?",
+    "vi": "Mục tiêu kinh tế là gì?"
+  },
+  "Divided Europe": {
+    "es": "Europa dividida",
+    "vi": "Châu Âu chia cắt"
+  },
+  "For security the Soviet Union installed communist governments in Eastern Europe. The iron curtain symbolized the East–West divide. When Soviet forces blockaded West Berlin, Western aircraft delivered food and supplies.": {
+    "es": "Por seguridad la Unión Soviética instaló gobiernos comunistas en Europa oriental. El telón de acero simbolizaba la división este-oeste. Cuando fuerzas soviéticas bloquearon Berlín Occidental, aviones occidentales llevaron alimentos y suministros.",
+    "vi": "Để bảo vệ an ninh, Liên Xô lập các chính phủ cộng sản ở Đông Âu. Bức màn sắt tượng trưng cho chia rẽ Đông Tây. Khi quân Liên Xô phong tỏa Tây Berlin, máy bay phương Tây chở thực phẩm và vật tư đến."
+  },
+  "Which earlier reading contains “West Berlin”?": {
+    "es": "¿Qué lectura anterior contiene «Berlín Occidental»?",
+    "vi": "Bài đọc trước nào có cụm từ “Tây Berlin”?"
+  },
+  "How did Moscow seek security?": {
+    "es": "¿Cómo buscó seguridad Moscú?",
+    "vi": "Moskva tìm an ninh bằng cách nào?"
+  },
+  "What did the curtain symbolize?": {
+    "es": "¿Qué simbolizaba el telón?",
+    "vi": "Bức màn tượng trưng cho gì?"
+  },
+  "Why supply the city by air?": {
+    "es": "¿Por qué abastecer la ciudad por aire?",
+    "vi": "Vì sao tiếp tế cho thành phố bằng đường không?"
+  },
+  "Paths to African independence": {
+    "es": "Caminos a la independencia africana",
+    "vi": "Con đường độc lập ở châu Phi"
+  },
+  "Algeria fought France for eight years. On the Gold Coast, Nkrumah’s party won elections before independence as Ghana. Ghana’s transition was relatively peaceful. In Congo, the later fall of Mobutu brought civil war.": {
+    "es": "Argelia luchó contra Francia ocho años. En la Costa de Oro, el partido de Nkrumah ganó elecciones antes de la independencia como Ghana. La transición fue relativamente pacífica. En el Congo la caída posterior de Mobutu trajo guerra civil.",
+    "vi": "Algeria chiến đấu chống Pháp tám năm. Tại Bờ Biển Vàng, đảng của Nkrumah thắng cử trước khi độc lập với tên Ghana. Chuyển giao khá hòa bình. Tại Congo, sự sụp đổ sau này của Mobutu dẫn đến nội chiến."
+  },
+  "Which earlier reading contains “Nkrumah’s party”?": {
+    "es": "¿Qué lectura anterior contiene «partido de Nkrumah»?",
+    "vi": "Bài đọc trước nào có cụm từ “đảng của Nkrumah”?"
+  },
+  "How did Algeria gain independence?": {
+    "es": "¿Cómo se independizó Argelia?",
+    "vi": "Algeria giành độc lập thế nào?"
+  },
+  "What political step preceded Ghana’s independence?": {
+    "es": "¿Qué paso político precedió a la independencia de Ghana?",
+    "vi": "Bước chính trị nào đi trước độc lập của Ghana?"
+  },
+  "Compare the two transfers of power in Ghana and Congo.": {
+    "es": "Compara los cambios de poder de Ghana y el Congo.",
+    "vi": "So sánh chuyển giao quyền lực ở Ghana và Congo."
+  },
+  "Voices in Argentina": {
+    "es": "Voces de Argentina",
+    "vi": "Tiếng nói ở Argentina"
+  },
+  "Eva Perón promoted women’s voting rights. Juan Perón expanded workers’ rights but limited free speech. Under a later military dictatorship, the Mothers of the Plaza de Mayo publicly demanded news of their missing children.": {
+    "es": "Eva Perón impulsó el voto femenino. Juan Perón amplió derechos laborales pero limitó la libertad de expresión. Bajo una dictadura militar posterior, las Madres de Plaza de Mayo exigieron públicamente noticias de sus hijos desaparecidos.",
+    "vi": "Eva Perón thúc đẩy quyền bầu cử của phụ nữ. Juan Perón mở rộng quyền lao động nhưng hạn chế tự do ngôn luận. Dưới chế độ độc tài quân sự sau này, Các bà mẹ Quảng trường Tháng Năm công khai đòi tin về con mất tích."
+  },
+  "Which earlier reading contains “Mothers of the Plaza de Mayo”?": {
+    "es": "¿Qué lectura anterior contiene «Madres de Plaza de Mayo»?",
+    "vi": "Bài đọc trước nào có cụm từ “Các bà mẹ Quảng trường Tháng Năm”?"
+  },
+  "What political change did Eva support?": {
+    "es": "¿Qué cambio político apoyó Eva?",
+    "vi": "Eva ủng hộ thay đổi chính trị nào?"
+  },
+  "How did rights change in opposite directions?": {
+    "es": "¿Cómo cambiaron los derechos en sentidos opuestos?",
+    "vi": "Các quyền thay đổi trái chiều thế nào?"
+  },
+  "What did the mothers demand?": {
+    "es": "¿Qué exigían las madres?",
+    "vi": "Các bà mẹ đòi gì?"
+  },
+  "Global change": {
+    "es": "Cambios mundiales",
+    "vi": "Thay đổi toàn cầu"
+  },
+  "The World Trade Organization sets rules for international commerce. China became a major manufacturer and exporter. Population trends also changed as birth rates, infant mortality and access to health care varied.": {
+    "es": "La Organización Mundial del Comercio establece reglas comerciales internacionales. China se convirtió en gran fabricante y exportador. Las tendencias demográficas también variaron con la natalidad, la mortalidad infantil y el acceso a atención médica.",
+    "vi": "Tổ chức Thương mại Thế giới đặt quy tắc thương mại quốc tế. Trung Quốc trở thành nước sản xuất và xuất khẩu lớn. Xu hướng dân số cũng thay đổi theo tỷ lệ sinh, tử vong trẻ sơ sinh và khả năng tiếp cận y tế."
+  },
+  "What does the trade organization do?": {
+    "es": "¿Qué hace la organización comercial?",
+    "vi": "Tổ chức thương mại làm gì?"
+  },
+  "How did China’s economic role change?": {
+    "es": "¿Cómo cambió el papel económico de China?",
+    "vi": "Vai trò kinh tế của Trung Quốc thay đổi thế nào?"
+  },
+  "Name two influences on population size.": {
+    "es": "Nombra dos factores que influyen en el tamaño de la población.",
+    "vi": "Nêu hai yếu tố ảnh hưởng quy mô dân số."
+  }
+}

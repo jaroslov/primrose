@@ -73,9 +73,10 @@ All three courses select exercises from their sources.
    items cannot be published. Several items may share a worksheet.
 3. Expand Core Knowledge Science across grades 6–8, starting with grade 7
    [Chemical Reactions and Matter](https://www.coreknowledge.org/free-resource/cksci-unit-1-chemical-reactions-and-matter/).
-4. Port [Core Knowledge World History](https://www.coreknowledge.org/free-resource/world-history/)
-   and Louisiana’s [Foundations of Freedom](https://doe.louisiana.gov/educators/instructional-support/foundations-of-freedom)
-   for civics, starting with document-based questions.
+4. [World History](world-history.md) covers all 24 chapters of both Grade 8
+   readers. [Civics](civics.md) covers all 49 document sets. Both select
+   three prompts per room. Further expansion can draw on unused questions
+   in the source chapters.
 5. Inventory New Visions high school [science](https://www.newvisions.org/curriculum/science)
    and [social studies](https://www.newvisions.org/curriculum/social-studies).
 6. Use OpenStax selectively for high school physics, chemistry and advanced

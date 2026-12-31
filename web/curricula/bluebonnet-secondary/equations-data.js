@@ -174325,6 +174325,4310 @@ const practiceBooks = {
     "level": "High school · Civics",
     "title": "Foundations of Freedom"
   },
+  "worldhistory": {
+    "entry": "sumer",
+    "guidance": {
+      "completion": "You explained historical changes using evidence.",
+      "teacher": "Score historical accuracy and supporting evidence separately.",
+      "parent": "Reading history",
+      "goal": "Connect an event to its setting.",
+      "activity": "What changed for the people involved?",
+      "hint": "Look for a place, a person and an action."
+    },
+    "required": [
+      "sumer",
+      "nile",
+      "israelites",
+      "polis",
+      "ashoka",
+      "han",
+      "rome",
+      "baghdad",
+      "inca",
+      "ming",
+      "exchange",
+      "manors",
+      "mali",
+      "print",
+      "voyages",
+      "reason",
+      "liberation",
+      "alliances",
+      "munich",
+      "mao",
+      "berlin",
+      "africa",
+      "argentina",
+      "global"
+    ],
+    "version": 1,
+    "credit": "This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2022 Core Knowledge Foundation. Primrose condensed and translated selected readings and questions and adapted scoring notes. CC BY-NC-SA 4.0.",
+    "rooms": {
+      "sumer": {
+        "title": "Mesopotamia",
+        "example": "Floods left fertile silt but could sweep away crops and homes. Farmers built dikes and canals to manage water. In Sumer each city and its surrounding land formed a state led by a priest-king.",
+        "pass": [
+          "nile"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 1",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=15",
+        "sources": [
+          {
+            "label": "Mesopotamia · Q1 · p. 15",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=15"
+          },
+          {
+            "label": "Mesopotamia · Q1, Q2 · p. 16",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=16"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 35",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=35"
+          },
+          {
+            "label": "Mesopotamia · Q3 · p. 17",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=17"
+          },
+          {
+            "label": "Mesopotamia · Q3 · p. 18",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=18"
+          }
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "How could one flood help and harm farmers?",
+              "Fertile deposits but lost crops or homes."
+            ],
+            [
+              "Name two ways to control the water.",
+              "Dikes and canals."
+            ],
+            [
+              "Who governed each city-state?",
+              "A priest-king."
+            ]
+          ]
+        ]
+      },
+      "nile": {
+        "title": "Farming along the Nile",
+        "example": "Desert flanked the Nile valley. Its predictable floods made planning easier than in Mesopotamia. Lower Egypt had ample water. In Upper Egypt farmers dug canals and lifted water with a lever called a shadoof.",
+        "pass": [
+          "israelites"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "sumer"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 2",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=33",
+        "sources": [
+          {
+            "label": "Ancient Egypt and Kush · Q1 · p. 33",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=33"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 45",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=45"
+          },
+          {
+            "label": "Ancient Egypt and Kush · Q2 · p. 34",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=34"
+          },
+          {
+            "label": "Ancient Egypt and Kush · Q2, Q3 · p. 35",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=35"
+          },
+          {
+            "label": "Guide and key · Q2, Q3 · p. 46",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=46"
+          },
+          {
+            "label": "Ancient Egypt and Kush · Q3 · p. 36",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=36"
+          }
+        ],
+        "requires": [
+          "sumer"
+        ],
+        "sheets": [
+          [
+            [
+              "What lay beyond the valley?",
+              "Desert on either side."
+            ],
+            [
+              "Why could Nile farmers plan ahead?",
+              "Flood timing was more predictable."
+            ],
+            [
+              "Which region needed lifting devices? Why?",
+              "Upper Egypt had less accessible water."
+            ]
+          ]
+        ]
+      },
+      "israelites": {
+        "title": "The Israelites",
+        "example": "Unlike neighbors who worshipped several gods, the Israelites worshipped one. The Tanakh, or Hebrew Bible, collects Jewish sacred writings. Its Ten Commandments address worship and duties toward others.",
+        "pass": [
+          "polis"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "nile"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 3",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=60",
+        "sources": [
+          {
+            "label": "The Israelites · Q1, Q2 · p. 60",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=60"
+          },
+          {
+            "label": "Guide and key · Q1, Q2 · p. 60",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=60"
+          },
+          {
+            "label": "The Israelites · Q3 · p. 64",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=64"
+          },
+          {
+            "label": "The Israelites · Q3 · p. 65",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=65"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 62",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=62"
+          }
+        ],
+        "requires": [
+          "nile"
+        ],
+        "sheets": [
+          [
+            [
+              "How did beliefs differ?",
+              "One God compared with many gods."
+            ],
+            [
+              "What does the Tanakh collect?",
+              "Jewish sacred writings."
+            ],
+            [
+              "What two kinds of conduct do the laws address?",
+              "Worship and treatment of others."
+            ]
+          ]
+        ]
+      },
+      "polis": {
+        "title": "Ancient Greece",
+        "example": "Mountains separated Greek settlements. Each polis, or independent city-state, developed a strong local identity. Sailors crossed the sea to explore and establish colonies.",
+        "pass": [
+          "ashoka"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "israelites"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 4",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=79",
+        "sources": [
+          {
+            "label": "Ancient Greece · Q1 · p. 79",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=79"
+          },
+          {
+            "label": "Ancient Greece · Q1, Q2 · p. 80",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=80"
+          },
+          {
+            "label": "Guide and key · Q1, Q2 · p. 73",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=73"
+          },
+          {
+            "label": "Ancient Greece · Q2 · p. 81",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=81"
+          },
+          {
+            "label": "Ancient Greece · Q3 · p. 86",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=86"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 76",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=76"
+          }
+        ],
+        "requires": [
+          "israelites"
+        ],
+        "sheets": [
+          [
+            [
+              "How did mountains affect political life?",
+              "Isolation promoted independent communities."
+            ],
+            [
+              "Name two uses of sea travel.",
+              "Exploration and founding colonies."
+            ],
+            [
+              "What was a polis?",
+              "A Greek city-state."
+            ]
+          ]
+        ]
+      },
+      "ashoka": {
+        "title": "Indian dynasties",
+        "example": "Chandragupta founded the Maurya dynasty by conquest. Legend says the suffering caused by war changed Ashoka’s outlook. Later Gupta rulers supported Hindu temples while allowing Buddhist worship.",
+        "pass": [
+          "han"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "polis"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 5",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=117",
+        "sources": [
+          {
+            "label": "Ancient India · Q1 · p. 117",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=117"
+          },
+          {
+            "label": "Ancient India · Q1 · p. 118",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=118"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 91",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=91"
+          },
+          {
+            "label": "Ancient India · Q2 · p. 119",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=119"
+          },
+          {
+            "label": "Ancient India · Q2 · p. 120",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=120"
+          },
+          {
+            "label": "Guide and key · Q2, Q3 · p. 92",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=92"
+          },
+          {
+            "label": "Ancient India · Q3 · p. 121",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=121"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “dikes and canals”?",
+              "answers": [
+                "Mesopotamia",
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mesopotamia"
+            },
+            {
+              "prompt": "Which earlier reading contains “predictable floods”?",
+              "answers": [
+                "Farming along the Nile",
+                "Mesopotamia",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Farming along the Nile"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Mesopotamia",
+                "Farming along the Nile",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Mesopotamia",
+                "Farming along the Nile",
+                "The Israelites"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “predictable floods”?",
+              "answers": [
+                "Farming along the Nile",
+                "Mesopotamia",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Farming along the Nile"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Mesopotamia",
+                "Farming along the Nile",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Mesopotamia",
+                "Farming along the Nile",
+                "The Israelites"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “dikes and canals”?",
+              "answers": [
+                "Mesopotamia",
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mesopotamia"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Mesopotamia",
+                "Farming along the Nile",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Mesopotamia",
+                "Farming along the Nile",
+                "The Israelites"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “dikes and canals”?",
+              "answers": [
+                "Mesopotamia",
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mesopotamia"
+            },
+            {
+              "prompt": "Which earlier reading contains “predictable floods”?",
+              "answers": [
+                "Farming along the Nile",
+                "Mesopotamia",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Farming along the Nile"
+            }
+          ]
+        ],
+        "requires": [
+          "polis"
+        ],
+        "sheets": [
+          [
+            [
+              "What did Chandragupta establish?",
+              "The Maurya dynasty."
+            ],
+            [
+              "What explains Ashoka’s change in the legend?",
+              "Distress at suffering caused by conquest."
+            ],
+            [
+              "How did the Gupta show support and tolerance?",
+              "Supported Hindu temples and permitted Buddhist worship."
+            ]
+          ]
+        ]
+      },
+      "han": {
+        "title": "Early China",
+        "example": "Shihuangdi enforced strict rules with severe punishments. Han emperors governed less harshly. The Silk Road linked China with India, Persia and lands farther west through many trade routes.",
+        "pass": [
+          "rome"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "ashoka"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 6",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=132",
+        "sources": [
+          {
+            "label": "Early China · Q1 · p. 132",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=132"
+          },
+          {
+            "label": "Early China · Q1 · p. 133",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=133"
+          },
+          {
+            "label": "Guide and key · Q1, Q2 · p. 99",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=99"
+          },
+          {
+            "label": "Early China · Q2, Q3 · p. 134",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=134"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 100",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=100"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “predictable floods”?",
+              "answers": [
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Farming along the Nile"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Farming along the Nile",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Farming along the Nile",
+                "The Israelites",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Farming along the Nile",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Farming along the Nile",
+                "The Israelites",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “predictable floods”?",
+              "answers": [
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Farming along the Nile"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Farming along the Nile",
+                "The Israelites",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “predictable floods”?",
+              "answers": [
+                "Farming along the Nile",
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Farming along the Nile"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Farming along the Nile",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            }
+          ]
+        ],
+        "requires": [
+          "ashoka"
+        ],
+        "sheets": [
+          [
+            [
+              "Describe Shihuangdi’s rule.",
+              "Harsh, as shown by penalties."
+            ],
+            [
+              "What changed under the Han?",
+              "Less severe rule."
+            ],
+            [
+              "Why is the singular word “road” misleading?",
+              "A network of trade routes linked multiple regions."
+            ]
+          ]
+        ]
+      },
+      "rome": {
+        "title": "Power in Rome",
+        "example": "A wealthy minority of patricians held power. Most Romans were plebeians with little political influence. Two consuls commanded armies and each could block the other’s decisions. Plebeian soldiers gained influence by refusing to serve.",
+        "pass": [
+          "baghdad"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "han"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 7",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=139",
+        "sources": [
+          {
+            "label": "Rome: From Republic to Empire · Q1, Q2, Q3 · p. 139",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=139"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 103",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=103"
+          },
+          {
+            "label": "Guide and key · Q2, Q3 · p. 104",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=104"
+          },
+          {
+            "label": "Rome: From Republic to Empire · Q3 · p. 140",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=140"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "The Israelites",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "The Israelites",
+                "Ancient Greece",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "The Israelites",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "The Israelites",
+                "Ancient Greece",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "The Israelites",
+                "Ancient Greece",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hebrew Bible”?",
+              "answers": [
+                "The Israelites",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Israelites"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "The Israelites",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            }
+          ]
+        ],
+        "requires": [
+          "han"
+        ],
+        "sheets": [
+          [
+            [
+              "Did the majority hold power? Explain.",
+              "No, the patrician minority held power."
+            ],
+            [
+              "How could one consul restrain the other?",
+              "Veto the other’s decisions."
+            ],
+            [
+              "How did soldiers gain political leverage?",
+              "Collectively withholding service."
+            ]
+          ]
+        ]
+      },
+      "baghdad": {
+        "title": "Islamic scholarship",
+        "example": "The Umayyads ruled from Damascus, the Abbasids from Baghdad. At Baghdad’s House of Wisdom, scholars gathered to translate books. Mathematicians developed algebra and helped spread Indian numerals westward.",
+        "pass": [
+          "inca"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "rome"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 8",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=165",
+        "sources": [
+          {
+            "label": "Islamic Civilization · Q1 · p. 165",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=165"
+          },
+          {
+            "label": "Islamic Civilization · Q1 · p. 166",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=166"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 115",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=115"
+          },
+          {
+            "label": "Islamic Civilization · Q2, Q3 · p. 167",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=167"
+          },
+          {
+            "label": "Guide and key · Q2, Q3 · p. 116",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=116"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Ancient Greece",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Ancient Greece",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “independent city-state”?",
+              "answers": [
+                "Ancient Greece",
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ancient Greece"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Ancient Greece",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            }
+          ]
+        ],
+        "requires": [
+          "rome"
+        ],
+        "sheets": [
+          [
+            [
+              "Match each dynasty to its capital.",
+              "Umayyads Damascus, Abbasids Baghdad."
+            ],
+            [
+              "Why did scholars gather in Baghdad?",
+              "To work together on translations."
+            ],
+            [
+              "Name two contributions to mathematics.",
+              "Advancing algebra and transmitting Indian numerals."
+            ]
+          ]
+        ]
+      },
+      "inca": {
+        "title": "The Inca Empire",
+        "example": "In the Andes the Inca linked cities with roads and bridges. A quipu stored information in colored cords with knots. Spanish forces under Pizarro captured and killed the ruler Atahualpa and conquered the empire.",
+        "pass": [
+          "ming"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "baghdad"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 9",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=185",
+        "sources": [
+          {
+            "label": "Maya, Aztec, and Inca Civilizations · Q1 · p. 185",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=185"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 126",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=126"
+          },
+          {
+            "label": "Maya, Aztec, and Inca Civilizations · Q2 · p. 186",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=186"
+          },
+          {
+            "label": "Maya, Aztec, and Inca Civilizations · Q2, Q3 · p. 187",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=187"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Indian dynasties",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Indian dynasties",
+                "Early China",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Indian dynasties",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Indian dynasties",
+                "Early China",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Indian dynasties",
+                "Early China",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “Hindu temples”?",
+              "answers": [
+                "Indian dynasties",
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Indian dynasties"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Indian dynasties",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            }
+          ]
+        ],
+        "requires": [
+          "baghdad"
+        ],
+        "sheets": [
+          [
+            [
+              "How were distant cities connected?",
+              "Roads and bridges."
+            ],
+            [
+              "What features of a quipu carried information?",
+              "Knots and cord colors."
+            ],
+            [
+              "What happened to the ruler and empire?",
+              "Atahualpa was captured and killed and the Spanish conquered the empire."
+            ]
+          ]
+        ]
+      },
+      "ming": {
+        "title": "Mongol and Ming rule",
+        "example": "Kublai Khan adopted Chinese dress and government to gain acceptance. Some people resisted Mongol rule by avoiding taxes. Later the Ming rebuilt sections of the Great Wall and built the Forbidden City.",
+        "pass": [
+          "exchange"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "inca"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 10",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=197",
+        "sources": [
+          {
+            "label": "Imperial China · Q1 · p. 197",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=197"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 132",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=132"
+          },
+          {
+            "label": "Imperial China · Q2 · p. 198",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=198"
+          },
+          {
+            "label": "Guide and key · Q2, Q3 · p. 133",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=133"
+          },
+          {
+            "label": "Imperial China · Q3 · p. 199",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=199"
+          },
+          {
+            "label": "Imperial China · Q3 · p. 200",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=200"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Early China",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Early China",
+                "Power in Rome",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Early China",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Early China",
+                "Power in Rome",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Early China",
+                "Power in Rome",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “Silk Road”?",
+              "answers": [
+                "Early China",
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Early China"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Early China",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            }
+          ]
+        ],
+        "requires": [
+          "inca"
+        ],
+        "sheets": [
+          [
+            [
+              "How did Kublai seek acceptance?",
+              "Adopted Chinese dress and administration."
+            ],
+            [
+              "Give an example of resistance.",
+              "Avoiding taxes."
+            ],
+            [
+              "Identify two Ming building projects.",
+              "Great Wall and Forbidden City."
+            ]
+          ]
+        ]
+      },
+      "exchange": {
+        "title": "Across Asia",
+        "example": "Goryeo Korea modeled its coins on Chinese money. Japan adapted Chinese writing and learned rice cultivation from Korea. Hinduism and Buddhism spread from India to Southeast Asia.",
+        "pass": [
+          "manors"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "ming"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 11",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=207",
+        "sources": [
+          {
+            "label": "Civilizations of Korea, Japan, and Southeast Asia · Q1 · p. 207",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=207"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 137",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=137"
+          },
+          {
+            "label": "Civilizations of Korea, Japan, and Southeast Asia · Q2 · p. 208",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=208"
+          },
+          {
+            "label": "Civilizations of Korea, Japan, and Southeast Asia · Q2 · p. 209",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=209"
+          },
+          {
+            "label": "Guide and key · Q2 · p. 138",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=138"
+          },
+          {
+            "label": "Civilizations of Korea, Japan, and Southeast Asia · Q3 · p. 218",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=218"
+          },
+          {
+            "label": "Civilizations of Korea, Japan, and Southeast Asia · Q3 · p. 219",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=219"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 140",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=140"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Power in Rome",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Power in Rome",
+                "Islamic scholarship",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Power in Rome",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Power in Rome",
+                "Islamic scholarship",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Power in Rome",
+                "Islamic scholarship",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “Two consuls”?",
+              "answers": [
+                "Power in Rome",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Power in Rome"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "Power in Rome",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            }
+          ]
+        ],
+        "requires": [
+          "ming"
+        ],
+        "sheets": [
+          [
+            [
+              "What did Goryeo borrow from China?",
+              "A model for coinage."
+            ],
+            [
+              "Trace two influences on Japan.",
+              "Writing from China and rice cultivation from Korea."
+            ],
+            [
+              "Which beliefs spread to Southeast Asia?",
+              "Hinduism and Buddhism."
+            ]
+          ]
+        ]
+      },
+      "manors": {
+        "title": "Medieval Europe",
+        "example": "Farmers cleared land and began rotating crops across three fields instead of two. Heavy plows broke soil and mills ground grain. Lords governed manors while craft guild leaders often ran towns.",
+        "pass": [
+          "mali"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "exchange"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 12",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=232",
+        "sources": [
+          {
+            "label": "Europe and Russia in the Middle Ages · Q1, Q2 · p. 232",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=232"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 148",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=148"
+          },
+          {
+            "label": "Europe and Russia in the Middle Ages · Q3 · p. 233",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=233"
+          },
+          {
+            "label": "Europe and Russia in the Middle Ages · Q3 · p. 234",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=234"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Islamic scholarship",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Islamic scholarship",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “House of Wisdom”?",
+              "answers": [
+                "Islamic scholarship",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Islamic scholarship"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Islamic scholarship",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            }
+          ]
+        ],
+        "requires": [
+          "exchange"
+        ],
+        "sheets": [
+          [
+            [
+              "How did field use change?",
+              "From two fields to three or more land cleared."
+            ],
+            [
+              "Match each technology to its job.",
+              "Plow breaks soil and mill grinds grain."
+            ],
+            [
+              "Who governed each kind of settlement?",
+              "Lords on manors and often guild leaders in towns."
+            ]
+          ]
+        ]
+      },
+      "mali": {
+        "title": "West African kingdoms",
+        "example": "Ghana gained power by controlling gold and trade routes. Sundiata Keita founded Mali. Near the Sahara, Timbuktu connected Niger River trade with desert caravans.",
+        "pass": [
+          "print"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "manors"
+        ],
+        "generated": true,
+        "lesson": "Volume 1 · Chapter 13",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=250",
+        "sources": [
+          {
+            "label": "West African Kingdoms · Q1 · p. 250",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=250"
+          },
+          {
+            "label": "West African Kingdoms · Q1 · p. 251",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=251"
+          },
+          {
+            "label": "Guide and key · Q1, Q2 · p. 156",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=156"
+          },
+          {
+            "label": "West African Kingdoms · Q2 · p. 252",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=252"
+          },
+          {
+            "label": "West African Kingdoms · Q2, Q3 · p. 253",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=253"
+          },
+          {
+            "label": "West African Kingdoms · Q3 · p. 254",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=254"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 157",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=157"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "The Inca Empire",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "The Inca Empire",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “colored cords”?",
+              "answers": [
+                "The Inca Empire",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The Inca Empire"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "The Inca Empire",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            }
+          ]
+        ],
+        "requires": [
+          "manors"
+        ],
+        "sheets": [
+          [
+            [
+              "What gave Ghana power?",
+              "Control of gold and trade routes."
+            ],
+            [
+              "Who founded Mali?",
+              "Sundiata Keita."
+            ],
+            [
+              "Why was Timbuktu a trading center?",
+              "It linked river traffic and desert routes."
+            ]
+          ]
+        ]
+      },
+      "print": {
+        "title": "Print and reform",
+        "example": "Printing brought books to more readers. Disputes over worship divided western Christians. Martin Luther opposed selling indulgences and taught that faith alone brought salvation.",
+        "pass": [
+          "voyages"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "mali"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 1",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=19",
+        "sources": [
+          {
+            "label": "The Renaissance and the Reformation · Q1 · p. 19",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=19"
+          },
+          {
+            "label": "The Renaissance and the Reformation · Q1, Q2 · p. 20",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=20"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 187",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=187"
+          },
+          {
+            "label": "The Renaissance and the Reformation · Q2, Q3 · p. 21",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=21"
+          },
+          {
+            "label": "The Renaissance and the Reformation · Q3 · p. 22",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=22"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Mongol and Ming rule",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Mongol and Ming rule",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “avoiding taxes”?",
+              "answers": [
+                "Mongol and Ming rule",
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Mongol and Ming rule"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Mongol and Ming rule",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            }
+          ]
+        ],
+        "requires": [
+          "mali"
+        ],
+        "sheets": [
+          [
+            [
+              "How did printing change access to ideas?",
+              "More readers could obtain books."
+            ],
+            [
+              "What disagreement encouraged reform?",
+              "Disputes over worship or church practices."
+            ],
+            [
+              "Give one objection and one teaching of Luther.",
+              "Opposed selling indulgences, taught salvation by faith alone."
+            ]
+          ]
+        ]
+      },
+      "voyages": {
+        "title": "Ocean voyages",
+        "example": "Caravels and compasses aided long voyages. Columbus sought China by sailing west but reached the Caribbean. Survivors of Magellan’s expedition completed the first voyage around the globe.",
+        "pass": [
+          "reason"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "print"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 2",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=32",
+        "sources": [
+          {
+            "label": "Exploration, Trade, and Settlement · Q1 · p. 32",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=32"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 192",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=192"
+          },
+          {
+            "label": "Exploration, Trade, and Settlement · Q2 · p. 35",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=35"
+          },
+          {
+            "label": "Exploration, Trade, and Settlement · Q2 · p. 36",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=36"
+          },
+          {
+            "label": "Guide and key · Q2 · p. 193",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=193"
+          },
+          {
+            "label": "Exploration, Trade, and Settlement · Q3 · p. 40",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=40"
+          },
+          {
+            "label": "Exploration, Trade, and Settlement · Q3 · p. 41",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=41"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 194",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=194"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "Across Asia",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Across Asia",
+                "Medieval Europe",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "Across Asia",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Across Asia",
+                "Medieval Europe",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Across Asia",
+                "Medieval Europe",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “coins”?",
+              "answers": [
+                "Across Asia",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Across Asia"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "Across Asia",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            }
+          ]
+        ],
+        "requires": [
+          "print"
+        ],
+        "sheets": [
+          [
+            [
+              "Name two technologies that helped sailors.",
+              "Caravels and compasses."
+            ],
+            [
+              "Compare Columbus’s goal with his landfall.",
+              "Sought China, reached Caribbean."
+            ],
+            [
+              "What did the surviving crew achieve?",
+              "First circumnavigation."
+            ]
+          ]
+        ]
+      },
+      "reason": {
+        "title": "Methods of discovery",
+        "example": "Bacon reasoned from particular observations to general rules. Descartes emphasized deduction from principles and mathematical reasoning. Newton brought observation and mathematics together.",
+        "pass": [
+          "liberation"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "voyages"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 3",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=52",
+        "sources": [
+          {
+            "label": "The Scientific Revolution and the Enlightenment · Q1 · p. 52",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=52"
+          },
+          {
+            "label": "The Scientific Revolution and the Enlightenment · Q1, Q2 · p. 53",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=53"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 202",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=202"
+          },
+          {
+            "label": "The Scientific Revolution and the Enlightenment · Q3 · p. 54",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=54"
+          },
+          {
+            "label": "The Scientific Revolution and the Enlightenment · Q3 · p. 55",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=55"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Medieval Europe",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Medieval Europe",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “three fields”?",
+              "answers": [
+                "Medieval Europe",
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Medieval Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Medieval Europe",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            }
+          ]
+        ],
+        "requires": [
+          "voyages"
+        ],
+        "sheets": [
+          [
+            [
+              "Which way does induction proceed?",
+              "From specific cases to general rules."
+            ],
+            [
+              "Contrast the two starting points.",
+              "Bacon began with observations, Descartes with principles."
+            ],
+            [
+              "What did Newton combine?",
+              "Empirical observations and mathematics."
+            ]
+          ]
+        ]
+      },
+      "liberation": {
+        "title": "Independence in the Americas",
+        "example": "French efforts to regain Saint-Domingue failed as Haitians fought for independence. Bolívar led revolts against Spanish rule. In Brazil a Portuguese prince declared independence from Portugal.",
+        "pass": [
+          "alliances"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "reason"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 4",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=77",
+        "sources": [
+          {
+            "label": "Political and Industrial Revolutions · Q1 · p. 77",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=77"
+          },
+          {
+            "label": "Political and Industrial Revolutions · Q1 · p. 78",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=78"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 212",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=212"
+          },
+          {
+            "label": "Political and Industrial Revolutions · Q2 · p. 79",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=79"
+          },
+          {
+            "label": "Political and Industrial Revolutions · Q2, Q3 · p. 80",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=80"
+          },
+          {
+            "label": "Guide and key · Q2, Q3 · p. 213",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=213"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "West African kingdoms",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "West African kingdoms",
+                "Print and reform",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "West African kingdoms",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "West African kingdoms",
+                "Print and reform",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "West African kingdoms",
+                "Print and reform",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Niger River trade”?",
+              "answers": [
+                "West African kingdoms",
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "West African kingdoms"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "West African kingdoms",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            }
+          ]
+        ],
+        "requires": [
+          "reason"
+        ],
+        "sheets": [
+          [
+            [
+              "What was the result in Saint-Domingue?",
+              "Independence for Haiti despite French attempts at reconquest."
+            ],
+            [
+              "Why call Bolívar a liberator?",
+              "He led revolts against Spanish rule."
+            ],
+            [
+              "How did leadership differ in Brazil?",
+              "A prince of the colonial power led the break."
+            ]
+          ]
+        ]
+      },
+      "alliances": {
+        "title": "The road to world war",
+        "example": "Britain, France and Russia formed the Triple Entente. Germany, Austria-Hungary and Italy formed the Triple Alliance. The assassination of Archduke Franz Ferdinand triggered the crisis that led to war.",
+        "pass": [
+          "munich"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "liberation"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 5",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=100",
+        "sources": [
+          {
+            "label": "A World at War · Q1, Q2 · p. 100",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=100"
+          },
+          {
+            "label": "A World at War · Q1, Q2 · p. 101",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=101"
+          },
+          {
+            "label": "Guide and key · Q1 · p. 221",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=221"
+          },
+          {
+            "label": "Guide and key · Q2 · p. 222",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=222"
+          },
+          {
+            "label": "A World at War · Q3 · p. 108",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=108"
+          },
+          {
+            "label": "A World at War · Q3 · p. 109",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=109"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 224",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=224"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Print and reform",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Print and reform",
+                "Ocean voyages",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Print and reform",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Print and reform",
+                "Ocean voyages",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Print and reform",
+                "Ocean voyages",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “selling indulgences”?",
+              "answers": [
+                "Print and reform",
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Print and reform"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Print and reform",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            }
+          ]
+        ],
+        "requires": [
+          "liberation"
+        ],
+        "sheets": [
+          [
+            [
+              "Who joined Britain in the Entente?",
+              "France and Russia."
+            ],
+            [
+              "Name the three prewar allies in the other group.",
+              "Germany, Austria-Hungary and Italy."
+            ],
+            [
+              "What event set off the crisis?",
+              "Assassination of Franz Ferdinand."
+            ]
+          ]
+        ]
+      },
+      "munich": {
+        "title": "Munich and Poland",
+        "example": "Some leaders considered the Versailles terms too harsh and hoped concessions would prevent war. At Munich, Britain, France and Italy accepted German control of the Sudetenland. Germany later invaded Poland.",
+        "pass": [
+          "mao"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "alliances"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 6",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=131",
+        "sources": [
+          {
+            "label": "World War II and the Postwar World · Q1 · p. 131",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=131"
+          },
+          {
+            "label": "World War II and the Postwar World · Q1, Q2, Q3 · p. 132",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=132"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 234",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=234"
+          },
+          {
+            "label": "World War II and the Postwar World · Q3 · p. 133",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=133"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Ocean voyages",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Ocean voyages",
+                "Methods of discovery",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Ocean voyages",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Ocean voyages",
+                "Methods of discovery",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Ocean voyages",
+                "Methods of discovery",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Magellan’s expedition”?",
+              "answers": [
+                "Ocean voyages",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Ocean voyages"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Ocean voyages",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            }
+          ]
+        ],
+        "requires": [
+          "alliances"
+        ],
+        "sheets": [
+          [
+            [
+              "Why consider concessions?",
+              "Hope of peace or perception of harsh prior terms."
+            ],
+            [
+              "What territory was conceded?",
+              "Sudetenland."
+            ],
+            [
+              "What began the war in Europe?",
+              "German invasion of Poland."
+            ]
+          ]
+        ]
+      },
+      "mao": {
+        "title": "China after civil war",
+        "example": "Mao’s Communists defeated Jiang’s Nationalists. Mao proclaimed the People’s Republic of China and the Nationalist government withdrew to Taiwan. Mao’s Great Leap Forward aimed to increase farm and factory output.",
+        "pass": [
+          "berlin"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "munich"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 7",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=150",
+        "sources": [
+          {
+            "label": "East and Southeast Asia in the Second Half of the Twentieth Century · Q1 · p. 150",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=150"
+          },
+          {
+            "label": "East and Southeast Asia in the Second Half of the Twentieth Century · Q1, Q2 · p. 151",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=151"
+          },
+          {
+            "label": "Guide and key · Q1, Q2 · p. 243",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=243"
+          },
+          {
+            "label": "East and Southeast Asia in the Second Half of the Twentieth Century · Q3 · p. 152",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=152"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 244",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=244"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Methods of discovery",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Methods of discovery",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “particular observations”?",
+              "answers": [
+                "Methods of discovery",
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Methods of discovery"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "Methods of discovery",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            }
+          ]
+        ],
+        "requires": [
+          "munich"
+        ],
+        "sheets": [
+          [
+            [
+              "Match the leaders to their sides.",
+              "Mao Communists, Jiang Nationalists."
+            ],
+            [
+              "What happened to each side after the war?",
+              "Mao established the PRC, Nationalist government relocated to Taiwan."
+            ],
+            [
+              "What was the economic goal?",
+              "Raise agricultural and industrial production. Distinguish aim from achievement."
+            ]
+          ]
+        ]
+      },
+      "berlin": {
+        "title": "Divided Europe",
+        "example": "For security the Soviet Union installed communist governments in Eastern Europe. The iron curtain symbolized the East–West divide. When Soviet forces blockaded West Berlin, Western aircraft delivered food and supplies.",
+        "pass": [
+          "africa"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "mao"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 8",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=166",
+        "sources": [
+          {
+            "label": "Europe in the Second Half of the Twentieth Century · Q1 · p. 166",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=166"
+          },
+          {
+            "label": "Europe in the Second Half of the Twentieth Century · Q1 · p. 167",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=167"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 251",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=251"
+          },
+          {
+            "label": "Europe in the Second Half of the Twentieth Century · Q2, Q3 · p. 168",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=168"
+          },
+          {
+            "label": "Europe in the Second Half of the Twentieth Century · Q3 · p. 169",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=169"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Independence in the Americas",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "Independence in the Americas",
+                "The road to world war",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Independence in the Americas",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "Independence in the Americas",
+                "The road to world war",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "Independence in the Americas",
+                "The road to world war",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Spanish rule”?",
+              "answers": [
+                "Independence in the Americas",
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Independence in the Americas"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Independence in the Americas",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            }
+          ]
+        ],
+        "requires": [
+          "mao"
+        ],
+        "sheets": [
+          [
+            [
+              "How did Moscow seek security?",
+              "Installing friendly communist governments to the west of the USSR."
+            ],
+            [
+              "What did the curtain symbolize?",
+              "Political divide between East and West."
+            ],
+            [
+              "Why supply the city by air?",
+              "To bypass the Soviet blockade of West Berlin."
+            ]
+          ]
+        ]
+      },
+      "africa": {
+        "title": "Paths to African independence",
+        "example": "Algeria fought France for eight years. On the Gold Coast, Nkrumah’s party won elections before independence as Ghana. Ghana’s transition was relatively peaceful. In Congo, the later fall of Mobutu brought civil war.",
+        "pass": [
+          "argentina"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "berlin"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 9",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=188",
+        "sources": [
+          {
+            "label": "Africa and the Middle East in the Second Half of the Twentieth Century · Q1 · p. 188",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=188"
+          },
+          {
+            "label": "Africa and the Middle East in the Second Half of the Twentieth Century · Q1, Q2 · p. 189",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=189"
+          },
+          {
+            "label": "Guide and key · Q1, Q2 · p. 258",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=258"
+          },
+          {
+            "label": "Africa and the Middle East in the Second Half of the Twentieth Century · Q2 · p. 190",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=190"
+          },
+          {
+            "label": "Africa and the Middle East in the Second Half of the Twentieth Century · Q3 · p. 192",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=192"
+          },
+          {
+            "label": "Africa and the Middle East in the Second Half of the Twentieth Century · Q3 · p. 193",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=193"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 259",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=259"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "The road to world war",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "The road to world war",
+                "Munich and Poland",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "The road to world war",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "The road to world war",
+                "Munich and Poland",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "The road to world war",
+                "Munich and Poland",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Triple Alliance”?",
+              "answers": [
+                "The road to world war",
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "The road to world war"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "The road to world war",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            }
+          ]
+        ],
+        "requires": [
+          "berlin"
+        ],
+        "sheets": [
+          [
+            [
+              "How did Algeria gain independence?",
+              "Eight years of war against France."
+            ],
+            [
+              "What political step preceded Ghana’s independence?",
+              "An election victory for Nkrumah’s party."
+            ],
+            [
+              "Compare the two transfers of power in Ghana and Congo.",
+              "Relatively peaceful Ghana versus civil war after Mobutu fell."
+            ]
+          ]
+        ]
+      },
+      "argentina": {
+        "title": "Voices in Argentina",
+        "example": "Eva Perón promoted women’s voting rights. Juan Perón expanded workers’ rights but limited free speech. Under a later military dictatorship, the Mothers of the Plaza de Mayo publicly demanded news of their missing children.",
+        "pass": [
+          "global"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "africa"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 10",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=214",
+        "sources": [
+          {
+            "label": "Latin America in the Second Half of the Twentieth Century · Q1, Q2 · p. 214",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=214"
+          },
+          {
+            "label": "Latin America in the Second Half of the Twentieth Century · Q1, Q2 · p. 215",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=215"
+          },
+          {
+            "label": "Guide and key · Q1, Q2 · p. 270",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=270"
+          },
+          {
+            "label": "Latin America in the Second Half of the Twentieth Century · Q3 · p. 220",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=220"
+          },
+          {
+            "label": "Latin America in the Second Half of the Twentieth Century · Q3 · p. 221",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=221"
+          },
+          {
+            "label": "Guide and key · Q3 · p. 272",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=272"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Munich and Poland",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "Munich and Poland",
+                "China after civil war",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Nkrumah’s party”?",
+              "answers": [
+                "Paths to African independence",
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Paths to African independence"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Munich and Poland",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "Munich and Poland",
+                "China after civil war",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Nkrumah’s party”?",
+              "answers": [
+                "Paths to African independence",
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Paths to African independence"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "Munich and Poland",
+                "China after civil war",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Nkrumah’s party”?",
+              "answers": [
+                "Paths to African independence",
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Paths to African independence"
+            },
+            {
+              "prompt": "Which earlier reading contains “Sudetenland”?",
+              "answers": [
+                "Munich and Poland",
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Munich and Poland"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Munich and Poland",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            }
+          ]
+        ],
+        "requires": [
+          "africa"
+        ],
+        "sheets": [
+          [
+            [
+              "What political change did Eva support?",
+              "Women gaining the vote."
+            ],
+            [
+              "How did rights change in opposite directions?",
+              "Workers gained protections while speech was restricted."
+            ],
+            [
+              "What did the mothers demand?",
+              "Answers about their disappeared children."
+            ]
+          ]
+        ]
+      },
+      "global": {
+        "title": "Global change",
+        "example": "The World Trade Organization sets rules for international commerce. China became a major manufacturer and exporter. Population trends also changed as birth rates, infant mortality and access to health care varied.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which detail supports your answer?",
+        "surface": "blank",
+        "direction": "Read the adapted passage. Support each answer with a detail from it.",
+        "rubric": "Score historical accuracy and supporting evidence separately. {answer}",
+        "prerequisites": [
+          "argentina"
+        ],
+        "generated": true,
+        "lesson": "Volume 2 · Chapter 11",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=229",
+        "sources": [
+          {
+            "label": "Challenges and Change in the Modern World · Q1 · p. 229",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=229"
+          },
+          {
+            "label": "Guide and key · Q1, Q2, Q3 · p. 277",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=277"
+          },
+          {
+            "label": "Challenges and Change in the Modern World · Q2 · p. 230",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=230"
+          },
+          {
+            "label": "Challenges and Change in the Modern World · Q2 · p. 231",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=231"
+          },
+          {
+            "label": "Challenges and Change in the Modern World · Q3 · p. 233",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=233"
+          },
+          {
+            "label": "Challenges and Change in the Modern World · Q3 · p. 234",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=234"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "China after civil war",
+                "Paths to African independence",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Nkrumah’s party”?",
+              "answers": [
+                "Paths to African independence",
+                "China after civil war",
+                "Divided Europe",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Paths to African independence"
+            },
+            {
+              "prompt": "Which earlier reading contains “Mothers of the Plaza de Mayo”?",
+              "answers": [
+                "Voices in Argentina",
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Voices in Argentina"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "China after civil war",
+                "Paths to African independence",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            },
+            {
+              "prompt": "Which earlier reading contains “Nkrumah’s party”?",
+              "answers": [
+                "Paths to African independence",
+                "China after civil war",
+                "Divided Europe",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Paths to African independence"
+            },
+            {
+              "prompt": "Which earlier reading contains “Mothers of the Plaza de Mayo”?",
+              "answers": [
+                "Voices in Argentina",
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Voices in Argentina"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier reading contains “Nkrumah’s party”?",
+              "answers": [
+                "Paths to African independence",
+                "China after civil war",
+                "Divided Europe",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Paths to African independence"
+            },
+            {
+              "prompt": "Which earlier reading contains “Mothers of the Plaza de Mayo”?",
+              "answers": [
+                "Voices in Argentina",
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Voices in Argentina"
+            },
+            {
+              "prompt": "Which earlier reading contains “Great Leap Forward”?",
+              "answers": [
+                "China after civil war",
+                "Divided Europe",
+                "Paths to African independence",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "China after civil war"
+            },
+            {
+              "prompt": "Which earlier reading contains “West Berlin”?",
+              "answers": [
+                "Divided Europe",
+                "China after civil war",
+                "Paths to African independence",
+                "Voices in Argentina"
+              ],
+              "hint": "Think back to the places and people in the passage.",
+              "work": "Divided Europe"
+            }
+          ]
+        ],
+        "requires": [
+          "argentina"
+        ],
+        "sheets": [
+          [
+            [
+              "What does the trade organization do?",
+              "Sets standards for global trade."
+            ],
+            [
+              "How did China’s economic role change?",
+              "Became a major producer and exporter."
+            ],
+            [
+              "Name two influences on population size.",
+              "Any two of birth rates, infant mortality and access to health care."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Core Knowledge World History",
+    "subject": "Social Studies",
+    "packet": {
+      "shortContext": true,
+      "index": "https://www.coreknowledge.org/free-resource/world-history/",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "World History · © 2022 Core Knowledge Foundation · Adapted · CC BY-NC-SA 4.0"
+    },
+    "id": "worldhistory",
+    "level": "Grade 8 · World History",
+    "title": "World History"
+  },
   "motion": {
     "entry": "displacement",
     "guidance": {

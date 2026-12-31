@@ -1,0 +1,27 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="mali">
+  <w:title>West African kingdoms</w:title>
+  <w:example>Ghana gained power by controlling gold and trade routes. Sundiata Keita founded Mali. Near the Sahara, Timbuktu connected Niger River trade with desert caravans.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 13" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=250">
+    <s:reference id="1" label="West African Kingdoms · Q1 · p. 250" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=250" />
+    <s:reference id="2" label="West African Kingdoms · Q1 · p. 251" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=251" />
+    <s:reference id="3" label="Guide and key · Q1, Q2 · p. 156" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=156" />
+    <s:reference id="4" label="West African Kingdoms · Q2 · p. 252" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=252" />
+    <s:reference id="5" label="West African Kingdoms · Q2, Q3 · p. 253" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=253" />
+    <s:reference id="6" label="West African Kingdoms · Q3 · p. 254" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=254" />
+    <s:reference id="7" label="Guide and key · Q3 · p. 157" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=157" />
+    <s:assessment id="1" page="250" key="156" />
+    <s:assessment id="2" page="252" key="156" />
+    <s:assessment id="3" page="253" key="157" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="mali" after="manors" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Control of gold and trade routes.">What gave Ghana power?</w:item>
+      <w:item id="2" answer="Sundiata Keita.">Who founded Mali?</w:item>
+      <w:item id="3" answer="It linked river traffic and desert routes.">Why was Timbuktu a trading center?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

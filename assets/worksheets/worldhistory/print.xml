@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="print">
+  <w:title>Print and reform</w:title>
+  <w:example>Printing brought books to more readers. Disputes over worship divided western Christians. Martin Luther opposed selling indulgences and taught that faith alone brought salvation.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 1" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=19">
+    <s:reference id="1" label="The Renaissance and the Reformation · Q1 · p. 19" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=19" />
+    <s:reference id="2" label="The Renaissance and the Reformation · Q1, Q2 · p. 20" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=20" />
+    <s:reference id="3" label="Guide and key · Q1, Q2, Q3 · p. 187" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=187" />
+    <s:reference id="4" label="The Renaissance and the Reformation · Q2, Q3 · p. 21" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=21" />
+    <s:reference id="5" label="The Renaissance and the Reformation · Q3 · p. 22" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=22" />
+    <s:assessment id="1" page="19" key="187" />
+    <s:assessment id="2" page="20" key="187" />
+    <s:assessment id="3" page="21" key="187" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="print" after="mali" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="More readers could obtain books.">How did printing change access to ideas?</w:item>
+      <w:item id="2" answer="Disputes over worship or church practices.">What disagreement encouraged reform?</w:item>
+      <w:item id="3" answer="Opposed selling indulgences, taught salvation by faith alone.">Give one objection and one teaching of Luther.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

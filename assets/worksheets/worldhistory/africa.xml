@@ -1,0 +1,27 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="africa">
+  <w:title>Paths to African independence</w:title>
+  <w:example>Algeria fought France for eight years. On the Gold Coast, Nkrumah’s party won elections before independence as Ghana. Ghana’s transition was relatively peaceful. In Congo, the later fall of Mobutu brought civil war.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 9" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=188">
+    <s:reference id="1" label="Africa and the Middle East in the Second Half of the Twentieth Century · Q1 · p. 188" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=188" />
+    <s:reference id="2" label="Africa and the Middle East in the Second Half of the Twentieth Century · Q1, Q2 · p. 189" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=189" />
+    <s:reference id="3" label="Guide and key · Q1, Q2 · p. 258" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=258" />
+    <s:reference id="4" label="Africa and the Middle East in the Second Half of the Twentieth Century · Q2 · p. 190" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=190" />
+    <s:reference id="5" label="Africa and the Middle East in the Second Half of the Twentieth Century · Q3 · p. 192" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=192" />
+    <s:reference id="6" label="Africa and the Middle East in the Second Half of the Twentieth Century · Q3 · p. 193" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=193" />
+    <s:reference id="7" label="Guide and key · Q3 · p. 259" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=259" />
+    <s:assessment id="1" page="188" key="258" />
+    <s:assessment id="2" page="189" key="258" />
+    <s:assessment id="3" page="192" key="259" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="africa" after="berlin" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Eight years of war against France.">How did Algeria gain independence?</w:item>
+      <w:item id="2" answer="An election victory for Nkrumah’s party.">What political step preceded Ghana’s independence?</w:item>
+      <w:item id="3" answer="Relatively peaceful Ghana versus civil war after Mobutu fell.">Compare the two transfers of power in Ghana and Congo.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

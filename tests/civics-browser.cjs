@@ -2,6 +2,9 @@ const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
 const printed=require('./printed-pages.cjs');
 const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
+const world=process.argv.includes('--world-history');
+const course=world?'worldhistory':'civics';
+const sample=world?'sumer':'articles';
 (async()=>{
   const browser=await chromium.launch();
   try{
@@ -9,15 +12,15 @@ const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
     page.setDefaultTimeout(15000);
-    await page.goto(origin+'/map.html#teacher/civics/articles');
-    const room=page.locator('#social #civics [data-key="articles"]');
+    await page.goto(origin+'/map.html#teacher/'+course+'/'+sample);
+    const room=page.locator(`#social #${course} [data-key="${sample}"]`);
     await room.locator('.info').waitFor();
-    for(const p of [26,27,28,29,32,33]) assert(await room.locator('a[href$="#page='+p+'"]').count());
-    const keys=await page.locator('#civics .room').evaluateAll(nodes=>nodes.map(n=>n.dataset.key));
-    assert.equal(keys.length,49);
+    for(const p of world?[15,16,17,18,35]:[26,27,28,29,32,33]) assert(await room.locator('a[href$="#page='+p+'"]').count());
+    const keys=await page.locator('#'+course+' .room').evaluateAll(nodes=>nodes.map(n=>n.dataset.key));
+    assert.equal(keys.length,world?24:49);
     for(const lang of ['en','es','vi']) for(const key of keys){
       const id=lang+'/'+key;
-      await page.goto(origin+'/civics.html?preview='+key+'&lang='+lang);
+      await page.goto(origin+'/'+course+'.html?preview='+key+'&lang='+lang);
       await page.waitForSelector('main .reading-pair .question-text');
       assert.equal(await page.evaluate(()=>current.room),key);
       assert.equal(await page.locator('main .question-text').count(),3);
@@ -47,7 +50,7 @@ const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
       await page.locator('.paper-tab').first().tap();
       assert.equal(await page.locator('.current-paper select').inputValue(),'ruled');
     }
-    await page.goto(origin+'/civics.html?lang=en');
+    await page.goto(origin+'/'+course+'.html?lang=en');
     const grader=await browser.newPage();
     for(const [i,key] of keys.entries()){
       await page.waitForFunction(k=>current?.room===k,key);
@@ -57,6 +60,6 @@ const origin=process.env.PRIMROSE_URL||'http://ha-mbp.local/primrose';
     }
     await page.waitForFunction(()=>current.room==='done');
     assert.deepEqual(errors,[]);
-    console.log('Civics citations, layouts, answer paper, PDF keys and transitions passed.');
+    console.log(course,'citations, layouts, answer paper, PDF keys and transitions passed.');
   }finally{await browser.close()}
 })();

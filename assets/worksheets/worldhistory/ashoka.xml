@@ -1,0 +1,27 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="ashoka">
+  <w:title>Indian dynasties</w:title>
+  <w:example>Chandragupta founded the Maurya dynasty by conquest. Legend says the suffering caused by war changed Ashoka’s outlook. Later Gupta rulers supported Hindu temples while allowing Buddhist worship.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 5" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=117">
+    <s:reference id="1" label="Ancient India · Q1 · p. 117" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=117" />
+    <s:reference id="2" label="Ancient India · Q1 · p. 118" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=118" />
+    <s:reference id="3" label="Guide and key · Q1 · p. 91" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=91" />
+    <s:reference id="4" label="Ancient India · Q2 · p. 119" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=119" />
+    <s:reference id="5" label="Ancient India · Q2 · p. 120" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=120" />
+    <s:reference id="6" label="Guide and key · Q2, Q3 · p. 92" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=92" />
+    <s:reference id="7" label="Ancient India · Q3 · p. 121" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=121" />
+    <s:assessment id="1" page="117" key="91" />
+    <s:assessment id="2" page="119" key="92" />
+    <s:assessment id="3" page="121" key="92" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="ashoka" after="polis" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="The Maurya dynasty.">What did Chandragupta establish?</w:item>
+      <w:item id="2" answer="Distress at suffering caused by conquest.">What explains Ashoka’s change in the legend?</w:item>
+      <w:item id="3" answer="Supported Hindu temples and permitted Buddhist worship.">How did the Gupta show support and tolerance?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

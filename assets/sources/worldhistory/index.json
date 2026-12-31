@@ -1,0 +1,1055 @@
+[
+  {
+    "volume": 1,
+    "chapter": 1,
+    "title": "Mesopotamia",
+    "reader": [
+      12,
+      31
+    ],
+    "guide": [
+      29,
+      41
+    ],
+    "questions": [
+      {
+        "pages": [
+          15,
+          16
+        ],
+        "anchor": "silt",
+        "guide": 35,
+        "question": "How did flooding both help and harm ancient Mesopotamians?",
+        "key": "Flooding helped the Mesopotamians by adding silt to"
+      },
+      {
+        "pages": [
+          16
+        ],
+        "anchor": "canals",
+        "guide": 35,
+        "question": "How did Mesopotamians control the flooding of the rivers?",
+        "key": "The Mesopotamians built dikes and canals to control"
+      },
+      {
+        "pages": [
+          17,
+          18
+        ],
+        "anchor": "city-state",
+        "guide": 35,
+        "question": "How was the civilization of Sumer organized?",
+        "key": "The civilization of Sumer was organized into city-states"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 2,
+    "title": "Ancient Egypt and Kush",
+    "reader": [
+      32,
+      57
+    ],
+    "guide": [
+      42,
+      55
+    ],
+    "questions": [
+      {
+        "pages": [
+          33
+        ],
+        "anchor": "desert",
+        "guide": 45,
+        "question": "What is the land like on either side of the Nile River valley?",
+        "key": "The land on either side of the Nile"
+      },
+      {
+        "pages": [
+          34,
+          35
+        ],
+        "anchor": "flood",
+        "guide": 46,
+        "question": "How was the Nile flooding different than the flooding in Mesopotamia? What effect did this have?",
+        "key": "The Nile flooded more predictably than the rivers"
+      },
+      {
+        "pages": [
+          35,
+          36
+        ],
+        "anchor": "shadoof",
+        "guide": 46,
+        "question": "How did agriculture differ in Lower Egypt and Upper Egypt?",
+        "key": "In Lower Egypt, water was readily available, but"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 3,
+    "title": "The Israelites",
+    "reader": [
+      58,
+      77
+    ],
+    "guide": [
+      56,
+      68
+    ],
+    "questions": [
+      {
+        "pages": [
+          60
+        ],
+        "anchor": "monothe",
+        "guide": 60,
+        "question": "How were the Israelites different from other peoples in the region?",
+        "key": "The Israelites were different because they were monotheistic"
+      },
+      {
+        "pages": [
+          60
+        ],
+        "anchor": "Tanakh",
+        "guide": 60,
+        "question": "What is the Tanakh?",
+        "key": "The Tanakh is the Hebrew Bible, a collection"
+      },
+      {
+        "pages": [
+          64,
+          65
+        ],
+        "anchor": "commandments",
+        "guide": 62,
+        "question": "What are the Ten Commandments?",
+        "key": "The Ten Commandments are a set of laws"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 4,
+    "title": "Ancient Greece",
+    "reader": [
+      78,
+      103
+    ],
+    "guide": [
+      69,
+      83
+    ],
+    "questions": [
+      {
+        "pages": [
+          79,
+          80
+        ],
+        "anchor": "mountains",
+        "guide": 73,
+        "question": "How did Greece’s mountainous terrain affect the development of its civilization?",
+        "key": "Greece’s mountainous terrain meant that Greek civilization developed"
+      },
+      {
+        "pages": [
+          80,
+          81
+        ],
+        "anchor": "sea",
+        "guide": 73,
+        "question": "What role did the sea play in the development of Greek civilization?",
+        "key": "The sea played an important role in ancient"
+      },
+      {
+        "pages": [
+          86
+        ],
+        "anchor": "polis",
+        "guide": 76,
+        "question": "What was a polis?",
+        "key": "A polis was a city-state of ancient Greece."
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 5,
+    "title": "Ancient India",
+    "reader": [
+      104,
+      121
+    ],
+    "guide": [
+      84,
+      93
+    ],
+    "questions": [
+      {
+        "pages": [
+          117,
+          118
+        ],
+        "anchor": "Chandragupta",
+        "guide": 91,
+        "question": "What did Chandragupta Maurya do?",
+        "key": "Chandragupta Maurya conquered the region after Alexander the"
+      },
+      {
+        "pages": [
+          119,
+          120
+        ],
+        "anchor": "Ashoka",
+        "guide": 92,
+        "question": "According to legend, why did Ashoka change?",
+        "key": "Legend says that Ashoka changed because he was"
+      },
+      {
+        "pages": [
+          121
+        ],
+        "anchor": "Gupta",
+        "guide": 92,
+        "question": "What were the Gupta dynasty’s religious policies?",
+        "key": "The Gupta dynasty supported the Hindu religion. They"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 6,
+    "title": "Early China",
+    "reader": [
+      122,
+      135
+    ],
+    "guide": [
+      94,
+      100
+    ],
+    "questions": [
+      {
+        "pages": [
+          132,
+          133
+        ],
+        "anchor": "Shihuangdi",
+        "guide": 99,
+        "question": "What kind of ruler was Shihuangdi?",
+        "key": "Shihuangdi was a harsh, strict, ruthless ruler."
+      },
+      {
+        "pages": [
+          134
+        ],
+        "anchor": "Han",
+        "guide": 99,
+        "question": "How was the Han approach to ruling different from Shihuangdi’s approach?",
+        "key": "The Han approach was less harsh than Shihuangdi’s"
+      },
+      {
+        "pages": [
+          134
+        ],
+        "anchor": "Silk Road",
+        "guide": 100,
+        "question": "What was the Silk Road?",
+        "key": "The Silk Road was a network of trade"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 7,
+    "title": "Rome: From Republic to Empire",
+    "reader": [
+      136,
+      155
+    ],
+    "guide": [
+      101,
+      110
+    ],
+    "questions": [
+      {
+        "pages": [
+          139
+        ],
+        "anchor": "patricians",
+        "guide": 103,
+        "question": "How were patricians and plebeians different?",
+        "key": "Patricians were a minority but had wealth, status,"
+      },
+      {
+        "pages": [
+          139
+        ],
+        "anchor": "consuls",
+        "guide": 104,
+        "question": "How did the Roman government work before the fifth century BCE?",
+        "key": "Before the fifth century BCE, the Roman government"
+      },
+      {
+        "pages": [
+          139,
+          140
+        ],
+        "anchor": "plebeians",
+        "guide": 104,
+        "question": "How did the plebeians gain political power?",
+        "key": "The plebeians gained political power through a strike"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 8,
+    "title": "Islamic Civilization",
+    "reader": [
+      156,
+      171
+    ],
+    "guide": [
+      111,
+      118
+    ],
+    "questions": [
+      {
+        "pages": [
+          165,
+          166
+        ],
+        "anchor": "Damascus",
+        "guide": 115,
+        "question": "What new capitals were established by the Umayyads and the Abbasids?",
+        "key": "The Umayyads established their capital at Damascus (Syria)."
+      },
+      {
+        "pages": [
+          167
+        ],
+        "anchor": "House of Wisdom",
+        "guide": 116,
+        "question": "What was the House of Wisdom?",
+        "key": "The House of Wisdom was a center in"
+      },
+      {
+        "pages": [
+          167
+        ],
+        "anchor": "algebra",
+        "guide": 116,
+        "question": "What were some of the mathematical advancements made by Muslim scholars?",
+        "key": "Muslim scholars introduced Indian numerals to the West"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 9,
+    "title": "Maya, Aztec, and Inca Civilizations",
+    "reader": [
+      172,
+      187
+    ],
+    "guide": [
+      119,
+      127
+    ],
+    "questions": [
+      {
+        "pages": [
+          185
+        ],
+        "anchor": "roads",
+        "guide": 126,
+        "question": "How did the Inca connect the cities and regions of their vast empire?",
+        "key": "They built a system of roads and bridges"
+      },
+      {
+        "pages": [
+          186,
+          187
+        ],
+        "anchor": "quipu",
+        "guide": 126,
+        "question": "What did the Inca use to store and communicate information?",
+        "key": "The Inca used a device called a quipu"
+      },
+      {
+        "pages": [
+          187
+        ],
+        "anchor": "Atahualpa",
+        "guide": 126,
+        "question": "What happened to the Inca Empire after Wayna Qhapaq died?",
+        "key": "After Wayna Qhapaq died, his son Atahualpa fought"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 10,
+    "title": "Imperial China",
+    "reader": [
+      188,
+      201
+    ],
+    "guide": [
+      128,
+      134
+    ],
+    "questions": [
+      {
+        "pages": [
+          197
+        ],
+        "anchor": "Kublai",
+        "guide": 132,
+        "question": "What did Kublai Khan do to ensure he was seen as a legitimate emperor?",
+        "key": "To make sure he was seen as a"
+      },
+      {
+        "pages": [
+          198
+        ],
+        "anchor": "taxes",
+        "guide": 133,
+        "question": "How did the Chinese resist Mongol rule?",
+        "key": "The Chinese resisted Mongol rule by pursuing distinctly"
+      },
+      {
+        "pages": [
+          199,
+          200
+        ],
+        "anchor": "Forbidden City",
+        "guide": 133,
+        "question": "What were two great building projects of the Ming dynasty?",
+        "key": "Two great building projects of the Ming dynasty"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 11,
+    "title": "Civilizations of Korea, Japan, and Southeast Asia",
+    "reader": [
+      202,
+      219
+    ],
+    "guide": [
+      135,
+      141
+    ],
+    "questions": [
+      {
+        "pages": [
+          207
+        ],
+        "anchor": "coins",
+        "guide": 137,
+        "question": "How did trade with China influence Goryeo Korea?",
+        "key": "Trade with China led to Goryeo Korea adopting"
+      },
+      {
+        "pages": [
+          208,
+          209
+        ],
+        "anchor": "rice",
+        "guide": 138,
+        "question": "How was ancient Japan influenced by Korea and China?",
+        "key": "Korea influenced ancient Japan by introducing rice. China"
+      },
+      {
+        "pages": [
+          218,
+          219
+        ],
+        "anchor": "Hinduism",
+        "guide": 140,
+        "question": "How did India influence Southeast Asia?",
+        "key": "India influenced Southeast Asia by introducing Hinduism and"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 12,
+    "title": "Europe and Russia in the Middle Ages",
+    "reader": [
+      220,
+      243
+    ],
+    "guide": [
+      142,
+      152
+    ],
+    "questions": [
+      {
+        "pages": [
+          232
+        ],
+        "anchor": "three-field",
+        "guide": 148,
+        "question": "How did agriculture change during the High Middle Ages?",
+        "key": "During the High Middle Ages, more land was"
+      },
+      {
+        "pages": [
+          232
+        ],
+        "anchor": "plow",
+        "guide": 148,
+        "question": "What were two technological advancements that occurred during the High Middle Ages?",
+        "key": "Two technological advancements of the High Middle Ages"
+      },
+      {
+        "pages": [
+          233,
+          234
+        ],
+        "anchor": "guild",
+        "guide": 148,
+        "question": "How were towns different from manor villages?",
+        "key": "Towns had almost no peasants, and manor villages"
+      }
+    ]
+  },
+  {
+    "volume": 1,
+    "chapter": 13,
+    "title": "West African Kingdoms",
+    "reader": [
+      244,
+      260
+    ],
+    "guide": [
+      153,
+      159
+    ],
+    "questions": [
+      {
+        "pages": [
+          250,
+          251
+        ],
+        "anchor": "Ghana",
+        "guide": 156,
+        "question": "What enabled Ghana to grow into a dominant power?",
+        "key": "Ghana grew into a dominant power because it"
+      },
+      {
+        "pages": [
+          252,
+          253
+        ],
+        "anchor": "Sundiata",
+        "guide": 156,
+        "question": "Who founded the kingdom of Mali?",
+        "key": "Sundiata Keita founded the kingdom of Mali."
+      },
+      {
+        "pages": [
+          253,
+          254
+        ],
+        "anchor": "Timbuktu",
+        "guide": 157,
+        "question": "How did Timbuktu’s location make it a center for trade?",
+        "key": "Timbuktu was located on the Niger River near"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 1,
+    "title": "The Renaissance and the Reformation",
+    "reader": [
+      6,
+      29
+    ],
+    "guide": [
+      181,
+      189
+    ],
+    "questions": [
+      {
+        "pages": [
+          19,
+          20
+        ],
+        "anchor": "printing",
+        "guide": 187,
+        "question": "What were the effects of the printing press?",
+        "key": "The printing press led to the creation of"
+      },
+      {
+        "pages": [
+          20,
+          21
+        ],
+        "anchor": "worship",
+        "guide": 187,
+        "question": "What factors led to the Reformation?",
+        "key": "Factors that led to the Reformation include disagreements"
+      },
+      {
+        "pages": [
+          21,
+          22
+        ],
+        "anchor": "indulgences",
+        "guide": 187,
+        "question": "On what points did Martin Luther disagree with the Church?",
+        "key": "Martin Luther disagreed with the sale of indulgences"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 2,
+    "title": "Exploration, Trade, and Settlement",
+    "reader": [
+      30,
+      47
+    ],
+    "guide": [
+      190,
+      198
+    ],
+    "questions": [
+      {
+        "pages": [
+          32
+        ],
+        "anchor": "compass",
+        "guide": 192,
+        "question": "What technologies helped to spur European exploration?",
+        "key": "European exploration was spurred by technologies such as"
+      },
+      {
+        "pages": [
+          35,
+          36
+        ],
+        "anchor": "Columbus",
+        "guide": 193,
+        "question": "Where was Columbus trying to go? Where did he actually end up?",
+        "key": "Columbus was trying to go to Cathay, or"
+      },
+      {
+        "pages": [
+          40,
+          41
+        ],
+        "anchor": "Magellan",
+        "guide": 194,
+        "question": "What was Magellan’s crew the first to do?",
+        "key": "Magellan’s crew was the first to circumnavigate, or"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 3,
+    "title": "The Scientific Revolution and the Enlightenment",
+    "reader": [
+      48,
+      61
+    ],
+    "guide": [
+      199,
+      206
+    ],
+    "questions": [
+      {
+        "pages": [
+          52,
+          53
+        ],
+        "anchor": "Bacon",
+        "guide": 202,
+        "question": "What was Bacon’s inductive method?",
+        "key": "According to Bacon’s inductive method, we should study"
+      },
+      {
+        "pages": [
+          53
+        ],
+        "anchor": "Descartes",
+        "guide": 202,
+        "question": "In what ways did Bacon and Descartes disagree?",
+        "key": "Bacon and Descartes disagreed on which system of"
+      },
+      {
+        "pages": [
+          54,
+          55
+        ],
+        "anchor": "Newton",
+        "guide": 202,
+        "question": "How did Newton combine the methods used by Bacon and Descartes?",
+        "key": "Newton combined Bacon’s empiricism and Descartes’s use of"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 4,
+    "title": "Political and Industrial Revolutions",
+    "reader": [
+      62,
+      87
+    ],
+    "guide": [
+      207,
+      216
+    ],
+    "questions": [
+      {
+        "pages": [
+          77,
+          78
+        ],
+        "anchor": "Haiti",
+        "guide": 212,
+        "question": "What happened in Saint-Domingue after Napoleon came to power in France?",
+        "key": "After Napoleon came to power in France, he"
+      },
+      {
+        "pages": [
+          79,
+          80
+        ],
+        "anchor": "Bolívar",
+        "guide": 213,
+        "question": "Why is Simón Bolívar remembered as “the Liberator”?",
+        "key": "Simón Bolívar is remembered as “the Liberator” because"
+      },
+      {
+        "pages": [
+          80
+        ],
+        "anchor": "Brazil",
+        "guide": 213,
+        "question": "How was Brazil’s path to independence different from the rest of South America’s?",
+        "key": "Brazil’s path to independence was different because it"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 5,
+    "title": "A World at War",
+    "reader": [
+      88,
+      119
+    ],
+    "guide": [
+      217,
+      228
+    ],
+    "questions": [
+      {
+        "pages": [
+          100,
+          101
+        ],
+        "anchor": "Entente",
+        "guide": 221,
+        "question": "What nations joined together in the Triple Entente?",
+        "key": "Britain, France, and Russia joined together in the"
+      },
+      {
+        "pages": [
+          100,
+          101
+        ],
+        "anchor": "Triple Alliance",
+        "guide": 222,
+        "question": "What nations were in the Triple Alliance?",
+        "key": "Germany, Austria-Hungary, and Italy were in the Triple"
+      },
+      {
+        "pages": [
+          108,
+          109
+        ],
+        "anchor": "Ferdinand",
+        "guide": 224,
+        "question": "What event sparked the outbreak of the war?",
+        "key": "The assassination of Archduke Ferdinand sparked the outbreak"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 6,
+    "title": "World War II and the Postwar World",
+    "reader": [
+      120,
+      147
+    ],
+    "guide": [
+      229,
+      240
+    ],
+    "questions": [
+      {
+        "pages": [
+          131,
+          132
+        ],
+        "anchor": "appeasement",
+        "guide": 234,
+        "question": "Why did nations choose appeasement as the way to deal with Hitler?",
+        "key": "Nations chose appeasement for different reasons. Some thought"
+      },
+      {
+        "pages": [
+          132
+        ],
+        "anchor": "Sudetenland",
+        "guide": 234,
+        "question": "What happened at the Munich peace conference?",
+        "key": "At the Munich peace conference, Italy, Great Britain,"
+      },
+      {
+        "pages": [
+          132,
+          133
+        ],
+        "anchor": "Poland",
+        "guide": 234,
+        "question": "What event started World War II in Europe?",
+        "key": "Germany’s invasion of Poland started World War II"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 7,
+    "title": "East and Southeast Asia in the Second Half of the Twentieth Century",
+    "reader": [
+      148,
+      163
+    ],
+    "guide": [
+      241,
+      248
+    ],
+    "questions": [
+      {
+        "pages": [
+          150,
+          151
+        ],
+        "anchor": "Nationalists",
+        "guide": 243,
+        "question": "What were the two sides in the Chinese Civil War?",
+        "key": "The two sides in the Chinese Civil War"
+      },
+      {
+        "pages": [
+          151
+        ],
+        "anchor": "Taiwan",
+        "guide": 243,
+        "question": "What was the outcome of the Chinese Civil War?",
+        "key": "The Chinese Civil War ended with Mao declaring"
+      },
+      {
+        "pages": [
+          152
+        ],
+        "anchor": "Great Leap",
+        "guide": 244,
+        "question": "What was the Great Leap Forward?",
+        "key": "The Great Leap Forward was Mao’s plan for"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 8,
+    "title": "Europe in the Second Half of the Twentieth Century",
+    "reader": [
+      164,
+      183
+    ],
+    "guide": [
+      249,
+      254
+    ],
+    "questions": [
+      {
+        "pages": [
+          166,
+          167
+        ],
+        "anchor": "Soviet",
+        "guide": 251,
+        "question": "What did the Soviet Union do to protect itself after World War II?",
+        "key": "To protect itself, the Soviet Union installed communist"
+      },
+      {
+        "pages": [
+          168
+        ],
+        "anchor": "iron curtain",
+        "guide": 251,
+        "question": "What was the iron curtain?",
+        "key": "The iron curtain was the symbolic divide between"
+      },
+      {
+        "pages": [
+          168,
+          169
+        ],
+        "anchor": "airlift",
+        "guide": 251,
+        "question": "What was the Berlin airlift?",
+        "key": "The Berlin airlift was a response to a"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 9,
+    "title": "Africa and the Middle East in the Second Half of the Twentieth Century",
+    "reader": [
+      184,
+      205
+    ],
+    "guide": [
+      255,
+      264
+    ],
+    "questions": [
+      {
+        "pages": [
+          188,
+          189
+        ],
+        "anchor": "Algeria",
+        "guide": 258,
+        "question": "How did Algeria win its independence?",
+        "key": "Algeria won its independence by fighting an eight-year"
+      },
+      {
+        "pages": [
+          189,
+          190
+        ],
+        "anchor": "Nkrumah",
+        "guide": 258,
+        "question": "How did the Gold Coast become the independent nation of Ghana?",
+        "key": "The Gold Coast became Ghana after Kwame Nkrumah"
+      },
+      {
+        "pages": [
+          192,
+          193
+        ],
+        "anchor": "Mobutu",
+        "guide": 259,
+        "question": "How did events in Ghana differ from events in the DRC?",
+        "key": "Ghana experienced a more peaceful transition of power"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 10,
+    "title": "Latin America in the Second Half of the Twentieth Century",
+    "reader": [
+      206,
+      225
+    ],
+    "guide": [
+      265,
+      274
+    ],
+    "questions": [
+      {
+        "pages": [
+          214,
+          215
+        ],
+        "anchor": "Eva",
+        "guide": 270,
+        "question": "How did Eva Perón become one of Latin America’s most powerful female leaders?",
+        "key": "Eva Perón used her skills as a radio"
+      },
+      {
+        "pages": [
+          214,
+          215
+        ],
+        "anchor": "Juan",
+        "guide": 270,
+        "question": "How did Juan Perón change Argentina’s constitution?",
+        "key": "Juan Perón changed the constitution so that it"
+      },
+      {
+        "pages": [
+          220,
+          221
+        ],
+        "anchor": "Mothers",
+        "guide": 272,
+        "question": "What did the Mothers of the Plaza de Mayo do?",
+        "key": "The Mothers of the Plaza de Mayo demonstrated"
+      }
+    ]
+  },
+  {
+    "volume": 2,
+    "chapter": 11,
+    "title": "Challenges and Change in the Modern World",
+    "reader": [
+      226,
+      243
+    ],
+    "guide": [
+      275,
+      281
+    ],
+    "questions": [
+      {
+        "pages": [
+          229
+        ],
+        "anchor": "World Trade",
+        "guide": 277,
+        "question": "What is the World Trade Organization (WTO)?",
+        "key": "The World Trade Organization is an international organization"
+      },
+      {
+        "pages": [
+          230,
+          231
+        ],
+        "anchor": "China",
+        "guide": 277,
+        "question": "How has China’s role changed in the world since the 1970s?",
+        "key": "Since the 1970s, China has become a leading"
+      },
+      {
+        "pages": [
+          233,
+          234
+        ],
+        "anchor": "population",
+        "guide": 277,
+        "question": "What factors contribute to population size?",
+        "key": "Population size is influenced by birth rate, infant"
+      }
+    ]
+  }
+]

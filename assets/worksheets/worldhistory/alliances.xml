@@ -1,0 +1,27 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="alliances">
+  <w:title>The road to world war</w:title>
+  <w:example>Britain, France and Russia formed the Triple Entente. Germany, Austria-Hungary and Italy formed the Triple Alliance. The assassination of Archduke Franz Ferdinand triggered the crisis that led to war.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 5" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=100">
+    <s:reference id="1" label="A World at War · Q1, Q2 · p. 100" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=100" />
+    <s:reference id="2" label="A World at War · Q1, Q2 · p. 101" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=101" />
+    <s:reference id="3" label="Guide and key · Q1 · p. 221" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=221" />
+    <s:reference id="4" label="Guide and key · Q2 · p. 222" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=222" />
+    <s:reference id="5" label="A World at War · Q3 · p. 108" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=108" />
+    <s:reference id="6" label="A World at War · Q3 · p. 109" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=109" />
+    <s:reference id="7" label="Guide and key · Q3 · p. 224" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=224" />
+    <s:assessment id="1" page="100" key="221" />
+    <s:assessment id="2" page="100" key="222" />
+    <s:assessment id="3" page="108" key="224" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="alliances" after="liberation" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="France and Russia.">Who joined Britain in the Entente?</w:item>
+      <w:item id="2" answer="Germany, Austria-Hungary and Italy.">Name the three prewar allies in the other group.</w:item>
+      <w:item id="3" answer="Assassination of Franz Ferdinand.">What event set off the crisis?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

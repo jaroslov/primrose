@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="manors">
+  <w:title>Medieval Europe</w:title>
+  <w:example>Farmers cleared land and began rotating crops across three fields instead of two. Heavy plows broke soil and mills ground grain. Lords governed manors while craft guild leaders often ran towns.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 12" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=232">
+    <s:reference id="1" label="Europe and Russia in the Middle Ages · Q1, Q2 · p. 232" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=232" />
+    <s:reference id="2" label="Guide and key · Q1, Q2, Q3 · p. 148" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=148" />
+    <s:reference id="3" label="Europe and Russia in the Middle Ages · Q3 · p. 233" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=233" />
+    <s:reference id="4" label="Europe and Russia in the Middle Ages · Q3 · p. 234" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=234" />
+    <s:assessment id="1" page="232" key="148" />
+    <s:assessment id="2" page="232" key="148" />
+    <s:assessment id="3" page="233" key="148" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="manors" after="exchange" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="From two fields to three or more land cleared.">How did field use change?</w:item>
+      <w:item id="2" answer="Plow breaks soil and mill grinds grain.">Match each technology to its job.</w:item>
+      <w:item id="3" answer="Lords on manors and often guild leaders in towns.">Who governed each kind of settlement?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="berlin">
+  <w:title>Divided Europe</w:title>
+  <w:example>For security the Soviet Union installed communist governments in Eastern Europe. The iron curtain symbolized the East–West divide. When Soviet forces blockaded West Berlin, Western aircraft delivered food and supplies.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 8" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=166">
+    <s:reference id="1" label="Europe in the Second Half of the Twentieth Century · Q1 · p. 166" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=166" />
+    <s:reference id="2" label="Europe in the Second Half of the Twentieth Century · Q1 · p. 167" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=167" />
+    <s:reference id="3" label="Guide and key · Q1, Q2, Q3 · p. 251" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=251" />
+    <s:reference id="4" label="Europe in the Second Half of the Twentieth Century · Q2, Q3 · p. 168" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=168" />
+    <s:reference id="5" label="Europe in the Second Half of the Twentieth Century · Q3 · p. 169" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=169" />
+    <s:assessment id="1" page="166" key="251" />
+    <s:assessment id="2" page="168" key="251" />
+    <s:assessment id="3" page="168" key="251" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="berlin" after="mao" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Installing friendly communist governments to the west of the USSR.">How did Moscow seek security?</w:item>
+      <w:item id="2" answer="Political divide between East and West.">What did the curtain symbolize?</w:item>
+      <w:item id="3" answer="To bypass the Soviet blockade of West Berlin.">Why supply the city by air?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

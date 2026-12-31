@@ -1,0 +1,28 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="exchange">
+  <w:title>Across Asia</w:title>
+  <w:example>Goryeo Korea modeled its coins on Chinese money. Japan adapted Chinese writing and learned rice cultivation from Korea. Hinduism and Buddhism spread from India to Southeast Asia.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 11" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=207">
+    <s:reference id="1" label="Civilizations of Korea, Japan, and Southeast Asia · Q1 · p. 207" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=207" />
+    <s:reference id="2" label="Guide and key · Q1 · p. 137" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=137" />
+    <s:reference id="3" label="Civilizations of Korea, Japan, and Southeast Asia · Q2 · p. 208" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=208" />
+    <s:reference id="4" label="Civilizations of Korea, Japan, and Southeast Asia · Q2 · p. 209" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=209" />
+    <s:reference id="5" label="Guide and key · Q2 · p. 138" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=138" />
+    <s:reference id="6" label="Civilizations of Korea, Japan, and Southeast Asia · Q3 · p. 218" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=218" />
+    <s:reference id="7" label="Civilizations of Korea, Japan, and Southeast Asia · Q3 · p. 219" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=219" />
+    <s:reference id="8" label="Guide and key · Q3 · p. 140" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=140" />
+    <s:assessment id="1" page="207" key="137" />
+    <s:assessment id="2" page="208" key="138" />
+    <s:assessment id="3" page="218" key="140" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="exchange" after="ming" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="A model for coinage.">What did Goryeo borrow from China?</w:item>
+      <w:item id="2" answer="Writing from China and rice cultivation from Korea.">Trace two influences on Japan.</w:item>
+      <w:item id="3" answer="Hinduism and Buddhism.">Which beliefs spread to Southeast Asia?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

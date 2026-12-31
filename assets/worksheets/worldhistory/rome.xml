@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="rome">
+  <w:title>Power in Rome</w:title>
+  <w:example>A wealthy minority of patricians held power. Most Romans were plebeians with little political influence. Two consuls commanded armies and each could block the other’s decisions. Plebeian soldiers gained influence by refusing to serve.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 7" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=139">
+    <s:reference id="1" label="Rome: From Republic to Empire · Q1, Q2, Q3 · p. 139" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=139" />
+    <s:reference id="2" label="Guide and key · Q1 · p. 103" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=103" />
+    <s:reference id="3" label="Guide and key · Q2, Q3 · p. 104" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=104" />
+    <s:reference id="4" label="Rome: From Republic to Empire · Q3 · p. 140" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=140" />
+    <s:assessment id="1" page="139" key="103" />
+    <s:assessment id="2" page="139" key="104" />
+    <s:assessment id="3" page="139" key="104" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="rome" after="han" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="No, the patrician minority held power.">Did the majority hold power? Explain.</w:item>
+      <w:item id="2" answer="Veto the other’s decisions.">How could one consul restrain the other?</w:item>
+      <w:item id="3" answer="Collectively withholding service.">How did soldiers gain political leverage?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

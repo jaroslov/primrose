@@ -1,0 +1,28 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="voyages">
+  <w:title>Ocean voyages</w:title>
+  <w:example>Caravels and compasses aided long voyages. Columbus sought China by sailing west but reached the Caribbean. Survivors of Magellan’s expedition completed the first voyage around the globe.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 2" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=32">
+    <s:reference id="1" label="Exploration, Trade, and Settlement · Q1 · p. 32" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=32" />
+    <s:reference id="2" label="Guide and key · Q1 · p. 192" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=192" />
+    <s:reference id="3" label="Exploration, Trade, and Settlement · Q2 · p. 35" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=35" />
+    <s:reference id="4" label="Exploration, Trade, and Settlement · Q2 · p. 36" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=36" />
+    <s:reference id="5" label="Guide and key · Q2 · p. 193" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=193" />
+    <s:reference id="6" label="Exploration, Trade, and Settlement · Q3 · p. 40" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=40" />
+    <s:reference id="7" label="Exploration, Trade, and Settlement · Q3 · p. 41" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=41" />
+    <s:reference id="8" label="Guide and key · Q3 · p. 194" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=194" />
+    <s:assessment id="1" page="32" key="192" />
+    <s:assessment id="2" page="35" key="193" />
+    <s:assessment id="3" page="40" key="194" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="voyages" after="print" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Caravels and compasses.">Name two technologies that helped sailors.</w:item>
+      <w:item id="2" answer="Sought China, reached Caribbean.">Compare Columbus’s goal with his landfall.</w:item>
+      <w:item id="3" answer="First circumnavigation.">What did the surviving crew achieve?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

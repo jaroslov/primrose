@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="ming">
+  <w:title>Mongol and Ming rule</w:title>
+  <w:example>Kublai Khan adopted Chinese dress and government to gain acceptance. Some people resisted Mongol rule by avoiding taxes. Later the Ming rebuilt sections of the Great Wall and built the Forbidden City.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 10" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=197">
+    <s:reference id="1" label="Imperial China · Q1 · p. 197" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=197" />
+    <s:reference id="2" label="Guide and key · Q1 · p. 132" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=132" />
+    <s:reference id="3" label="Imperial China · Q2 · p. 198" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=198" />
+    <s:reference id="4" label="Guide and key · Q2, Q3 · p. 133" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=133" />
+    <s:reference id="5" label="Imperial China · Q3 · p. 199" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=199" />
+    <s:reference id="6" label="Imperial China · Q3 · p. 200" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=200" />
+    <s:assessment id="1" page="197" key="132" />
+    <s:assessment id="2" page="198" key="133" />
+    <s:assessment id="3" page="199" key="133" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="ming" after="inca" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Adopted Chinese dress and administration.">How did Kublai seek acceptance?</w:item>
+      <w:item id="2" answer="Avoiding taxes.">Give an example of resistance.</w:item>
+      <w:item id="3" answer="Great Wall and Forbidden City.">Identify two Ming building projects.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

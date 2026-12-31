@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="han">
+  <w:title>Early China</w:title>
+  <w:example>Shihuangdi enforced strict rules with severe punishments. Han emperors governed less harshly. The Silk Road linked China with India, Persia and lands farther west through many trade routes.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=132">
+    <s:reference id="1" label="Early China · Q1 · p. 132" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=132" />
+    <s:reference id="2" label="Early China · Q1 · p. 133" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=133" />
+    <s:reference id="3" label="Guide and key · Q1, Q2 · p. 99" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=99" />
+    <s:reference id="4" label="Early China · Q2, Q3 · p. 134" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=134" />
+    <s:reference id="5" label="Guide and key · Q3 · p. 100" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=100" />
+    <s:assessment id="1" page="132" key="99" />
+    <s:assessment id="2" page="134" key="99" />
+    <s:assessment id="3" page="134" key="100" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="han" after="ashoka" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Harsh, as shown by penalties.">Describe Shihuangdi’s rule.</w:item>
+      <w:item id="2" answer="Less severe rule.">What changed under the Han?</w:item>
+      <w:item id="3" answer="A network of trade routes linked multiple regions.">Why is the singular word “road” misleading?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

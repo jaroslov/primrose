@@ -198,3 +198,20 @@ criteria and added source recognition practice. Adaptations use
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 See the cited workbook pages for individual source credits. The original
 maps, cartoons and PDF files are excluded.
+
+## Grade 8 World History
+
+Primrose adapts the two student readers and teacher guide for
+[Core Knowledge World History](https://www.coreknowledge.org/free-resource/world-history/).
+
+This work is based on an original work of the Core Knowledge® Foundation
+(www.coreknowledge.org) made available through licensing under a Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+This does not in any way imply that the Core Knowledge Foundation endorses
+this work.
+
+© 2022 Core Knowledge Foundation. Primrose condensed and translated
+selected readings and questions, adapted grading criteria and added
+source recognition practice. The adaptations use
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The original illustrations are excluded.

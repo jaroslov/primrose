@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="baghdad">
+  <w:title>Islamic scholarship</w:title>
+  <w:example>The Umayyads ruled from Damascus, the Abbasids from Baghdad. At Baghdad’s House of Wisdom, scholars gathered to translate books. Mathematicians developed algebra and helped spread Indian numerals westward.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 8" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=165">
+    <s:reference id="1" label="Islamic Civilization · Q1 · p. 165" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=165" />
+    <s:reference id="2" label="Islamic Civilization · Q1 · p. 166" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=166" />
+    <s:reference id="3" label="Guide and key · Q1 · p. 115" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=115" />
+    <s:reference id="4" label="Islamic Civilization · Q2, Q3 · p. 167" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=167" />
+    <s:reference id="5" label="Guide and key · Q2, Q3 · p. 116" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=116" />
+    <s:assessment id="1" page="165" key="115" />
+    <s:assessment id="2" page="167" key="116" />
+    <s:assessment id="3" page="167" key="116" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="baghdad" after="rome" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Umayyads Damascus, Abbasids Baghdad.">Match each dynasty to its capital.</w:item>
+      <w:item id="2" answer="To work together on translations.">Why did scholars gather in Baghdad?</w:item>
+      <w:item id="3" answer="Advancing algebra and transmitting Indian numerals.">Name two contributions to mathematics.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

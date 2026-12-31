@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="israelites">
+  <w:title>The Israelites</w:title>
+  <w:example>Unlike neighbors who worshipped several gods, the Israelites worshipped one. The Tanakh, or Hebrew Bible, collects Jewish sacred writings. Its Ten Commandments address worship and duties toward others.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 3" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=60">
+    <s:reference id="1" label="The Israelites · Q1, Q2 · p. 60" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=60" />
+    <s:reference id="2" label="Guide and key · Q1, Q2 · p. 60" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=60" />
+    <s:reference id="3" label="The Israelites · Q3 · p. 64" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=64" />
+    <s:reference id="4" label="The Israelites · Q3 · p. 65" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=65" />
+    <s:reference id="5" label="Guide and key · Q3 · p. 62" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=62" />
+    <s:assessment id="1" page="60" key="60" />
+    <s:assessment id="2" page="60" key="60" />
+    <s:assessment id="3" page="64" key="62" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="israelites" after="nile" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="One God compared with many gods.">How did beliefs differ?</w:item>
+      <w:item id="2" answer="Jewish sacred writings.">What does the Tanakh collect?</w:item>
+      <w:item id="3" answer="Worship and treatment of others.">What two kinds of conduct do the laws address?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

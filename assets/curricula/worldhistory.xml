@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="worldhistory" version="1" kind="equations" level="Grade 8 · World History" subject="Social Studies" title="World History" textbook="Core Knowledge World History">
+  <s:credit>This work is based on an original work of the Core Knowledge® Foundation (www.coreknowledge.org) made available through licensing under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. This does not in any way imply that the Core Knowledge Foundation endorses this work. © 2022 Core Knowledge Foundation. Primrose condensed and translated selected readings and questions and adapted scoring notes. CC BY-NC-SA 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You explained historical changes using evidence.</c:completion>
+    <c:teacher>Score historical accuracy and supporting evidence separately.</c:teacher>
+    <c:parent>Reading history</c:parent>
+    <c:goal>Connect an event to its setting.</c:goal>
+    <c:activity>What changed for the people involved?</c:activity>
+    <c:hint>Look for a place, a person and an action.</c:hint>
+  </c:guidance>
+  <c:mastery required="sumer nile israelites polis ashoka han rome baghdad inca ming exchange manors mali print voyages reason liberation alliances munich mao berlin africa argentina global" />
+</c:curriculum>

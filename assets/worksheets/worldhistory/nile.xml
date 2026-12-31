@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="nile">
+  <w:title>Farming along the Nile</w:title>
+  <w:example>Desert flanked the Nile valley. Its predictable floods made planning easier than in Mesopotamia. Lower Egypt had ample water. In Upper Egypt farmers dug canals and lifted water with a lever called a shadoof.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 2" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=33">
+    <s:reference id="1" label="Ancient Egypt and Kush · Q1 · p. 33" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=33" />
+    <s:reference id="2" label="Guide and key · Q1 · p. 45" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=45" />
+    <s:reference id="3" label="Ancient Egypt and Kush · Q2 · p. 34" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=34" />
+    <s:reference id="4" label="Ancient Egypt and Kush · Q2, Q3 · p. 35" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=35" />
+    <s:reference id="5" label="Guide and key · Q2, Q3 · p. 46" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=46" />
+    <s:reference id="6" label="Ancient Egypt and Kush · Q3 · p. 36" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=36" />
+    <s:assessment id="1" page="33" key="45" />
+    <s:assessment id="2" page="34" key="46" />
+    <s:assessment id="3" page="35" key="46" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="nile" after="sumer" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Desert on either side.">What lay beyond the valley?</w:item>
+      <w:item id="2" answer="Flood timing was more predictable.">Why could Nile farmers plan ahead?</w:item>
+      <w:item id="3" answer="Upper Egypt had less accessible water.">Which region needed lifting devices? Why?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

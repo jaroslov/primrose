@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="polis">
+  <w:title>Ancient Greece</w:title>
+  <w:example>Mountains separated Greek settlements. Each polis, or independent city-state, developed a strong local identity. Sailors crossed the sea to explore and establish colonies.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 4" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=79">
+    <s:reference id="1" label="Ancient Greece · Q1 · p. 79" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=79" />
+    <s:reference id="2" label="Ancient Greece · Q1, Q2 · p. 80" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=80" />
+    <s:reference id="3" label="Guide and key · Q1, Q2 · p. 73" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=73" />
+    <s:reference id="4" label="Ancient Greece · Q2 · p. 81" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=81" />
+    <s:reference id="5" label="Ancient Greece · Q3 · p. 86" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=86" />
+    <s:reference id="6" label="Guide and key · Q3 · p. 76" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=76" />
+    <s:assessment id="1" page="79" key="73" />
+    <s:assessment id="2" page="80" key="73" />
+    <s:assessment id="3" page="86" key="76" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="polis" after="israelites" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Isolation promoted independent communities.">How did mountains affect political life?</w:item>
+      <w:item id="2" answer="Exploration and founding colonies.">Name two uses of sea travel.</w:item>
+      <w:item id="3" answer="A Greek city-state.">What was a polis?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

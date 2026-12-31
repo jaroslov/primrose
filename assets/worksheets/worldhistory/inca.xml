@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="inca">
+  <w:title>The Inca Empire</w:title>
+  <w:example>In the Andes the Inca linked cities with roads and bridges. A quipu stored information in colored cords with knots. Spanish forces under Pizarro captured and killed the ruler Atahualpa and conquered the empire.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 1 · Chapter 9" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=185">
+    <s:reference id="1" label="Maya, Aztec, and Inca Civilizations · Q1 · p. 185" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=185" />
+    <s:reference id="2" label="Guide and key · Q1, Q2, Q3 · p. 126" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=126" />
+    <s:reference id="3" label="Maya, Aztec, and Inca Civilizations · Q2 · p. 186" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=186" />
+    <s:reference id="4" label="Maya, Aztec, and Inca Civilizations · Q2, Q3 · p. 187" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V1_Web.pdf#page=187" />
+    <s:assessment id="1" page="185" key="126" />
+    <s:assessment id="2" page="186" key="126" />
+    <s:assessment id="3" page="187" key="126" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="inca" after="baghdad" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Roads and bridges.">How were distant cities connected?</w:item>
+      <w:item id="2" answer="Knots and cord colors.">What features of a quipu carried information?</w:item>
+      <w:item id="3" answer="Atahualpa was captured and killed and the Spanish conquered the empire.">What happened to the ruler and empire?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

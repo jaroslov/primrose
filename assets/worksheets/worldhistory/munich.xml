@@ -1,0 +1,24 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="munich">
+  <w:title>Munich and Poland</w:title>
+  <w:example>Some leaders considered the Versailles terms too harsh and hoped concessions would prevent war. At Munich, Britain, France and Italy accepted German control of the Sudetenland. Germany later invaded Poland.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=131">
+    <s:reference id="1" label="World War II and the Postwar World · Q1 · p. 131" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=131" />
+    <s:reference id="2" label="World War II and the Postwar World · Q1, Q2, Q3 · p. 132" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=132" />
+    <s:reference id="3" label="Guide and key · Q1, Q2, Q3 · p. 234" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=234" />
+    <s:reference id="4" label="World War II and the Postwar World · Q3 · p. 133" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=133" />
+    <s:assessment id="1" page="131" key="234" />
+    <s:assessment id="2" page="132" key="234" />
+    <s:assessment id="3" page="132" key="234" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="munich" after="alliances" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Hope of peace or perception of harsh prior terms.">Why consider concessions?</w:item>
+      <w:item id="2" answer="Sudetenland.">What territory was conceded?</w:item>
+      <w:item id="3" answer="German invasion of Poland.">What began the war in Europe?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

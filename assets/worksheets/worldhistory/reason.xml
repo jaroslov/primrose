@@ -1,0 +1,25 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="reason">
+  <w:title>Methods of discovery</w:title>
+  <w:example>Bacon reasoned from particular observations to general rules. Descartes emphasized deduction from principles and mathematical reasoning. Newton brought observation and mathematics together.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 3" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=52">
+    <s:reference id="1" label="The Scientific Revolution and the Enlightenment · Q1 · p. 52" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=52" />
+    <s:reference id="2" label="The Scientific Revolution and the Enlightenment · Q1, Q2 · p. 53" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=53" />
+    <s:reference id="3" label="Guide and key · Q1, Q2, Q3 · p. 202" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=202" />
+    <s:reference id="4" label="The Scientific Revolution and the Enlightenment · Q3 · p. 54" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=54" />
+    <s:reference id="5" label="The Scientific Revolution and the Enlightenment · Q3 · p. 55" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=55" />
+    <s:assessment id="1" page="52" key="202" />
+    <s:assessment id="2" page="53" key="202" />
+    <s:assessment id="3" page="54" key="202" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="reason" after="voyages" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="From specific cases to general rules.">Which way does induction proceed?</w:item>
+      <w:item id="2" answer="Bacon began with observations, Descartes with principles.">Contrast the two starting points.</w:item>
+      <w:item id="3" answer="Empirical observations and mathematics.">What did Newton combine?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

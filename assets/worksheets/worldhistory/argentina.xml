@@ -1,0 +1,26 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="argentina">
+  <w:title>Voices in Argentina</w:title>
+  <w:example>Eva Perón promoted women’s voting rights. Juan Perón expanded workers’ rights but limited free speech. Under a later military dictatorship, the Mothers of the Plaza de Mayo publicly demanded news of their missing children.</w:example>
+  <w:direction>Read the adapted passage. Support each answer with a detail from it.</w:direction>
+  <w:parent>Which detail supports your answer?</w:parent>
+  <w:rubric>Score historical accuracy and supporting evidence separately. {answer}</w:rubric>
+  <s:reading lesson="Volume 2 · Chapter 10" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=214">
+    <s:reference id="1" label="Latin America in the Second Half of the Twentieth Century · Q1, Q2 · p. 214" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=214" />
+    <s:reference id="2" label="Latin America in the Second Half of the Twentieth Century · Q1, Q2 · p. 215" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=215" />
+    <s:reference id="3" label="Guide and key · Q1, Q2 · p. 270" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=270" />
+    <s:reference id="4" label="Latin America in the Second Half of the Twentieth Century · Q3 · p. 220" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=220" />
+    <s:reference id="5" label="Latin America in the Second Half of the Twentieth Century · Q3 · p. 221" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_SR_V2_Web.pdf#page=221" />
+    <s:reference id="6" label="Guide and key · Q3 · p. 272" url="https://www.coreknowledge.org/wp-content/uploads/2022/10/CKHG_World-History_TG_V1V2_Web.pdf#page=272" />
+    <s:assessment id="1" page="214" key="270" />
+    <s:assessment id="2" page="214" key="270" />
+    <s:assessment id="3" page="220" key="272" />
+  </s:reading>
+  <w:gate competency="worldhistory" level="argentina" after="africa" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Women gaining the vote.">What political change did Eva support?</w:item>
+      <w:item id="2" answer="Workers gained protections while speech was restricted.">How did rights change in opposite directions?</w:item>
+      <w:item id="3" answer="Answers about their disappeared children.">What did the mothers demand?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>
