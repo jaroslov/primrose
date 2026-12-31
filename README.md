@@ -121,9 +121,10 @@ identifying details out of submissions and bug reports.
 ## Publish a static edition
 
 Run `python3 scripts/pages.py --output .runtime/site` with an empty destination
-to generate a complete site, including source page images and Thompson readings
-that Git ignores. The first build may need uv and the network to render missing
-source pages. Serve that directory over HTTP or HTTPS with JavaScript MIME types.
+to generate a complete site, including Thompson readings. The publisher
+rebuilds Bluebonnet assignment links from the catalog and assignment index.
+It needs no student PDFs or page renders. Serve that directory over HTTP or
+HTTPS with JavaScript MIME types.
 Opening HTML directly from disk may prevent PDF.js modules from loading.
 
 For GitHub Pages, `python3 scripts/pages.py --deploy` builds and pushes only

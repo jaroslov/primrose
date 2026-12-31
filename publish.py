@@ -9,7 +9,7 @@ import subprocess
 
 from compiler import sentence, precalculus, writing, unt, bayou, history, earnest, matter, motion
 from graph import compile_graph, read_nodes
-from compiler.embedded import CACHE, filename, source_page
+from compiler.embedded import source_page
 from string import Template
 import xml.etree.ElementTree as ET
 
@@ -383,14 +383,15 @@ def placeholder(base, name, allowed=None):
         if not native:
             source, page_number = source_page(base, ref)
             items = series(work, W+'item', 'id', 1, 3)
-            room.update(page=page_number, image='source-pages/'+filename(source['sha256'],page_number),
+            room.update(page=page_number, sourcePDF=source['url']+'#page='+str(page_number),
+                        sha256=source['sha256'], pageCount=int(source['pages']),
                         sheets=[[[text(item), item.attrib['answer']] for item in items]])
         room['pass'] = route['pass']
         variants = node.find(W+'variants')
         if variants is not None:
             from compiler.cartesian import read_sets
             if not native:
-                room['legacy'] = dict(image=room.pop('image'), sheets=room['sheets'])
+                room['legacy'] = dict(sourcePDF=room.pop('sourcePDF'), sheets=room['sheets'])
             room.update(generated=True, sheets=read_sets(variants), direction=variants.attrib['direction'],
                         rubric='Check the reasoning and result. {answer}')
         rooms[key] = room
@@ -573,7 +574,7 @@ def room_map(books):
                                science='\n'.join(science))
 
 
-def edition(base, allowlist=None, images=None):
+def edition(base, allowlist=None):
     # Merge review validates the entire edition, including unpublished rooms.
     allowed = allowlist if allowlist is not None else {}
     source, ratio_book = ratios(base, allowed.get('ratios'))
@@ -594,9 +595,6 @@ def edition(base, allowlist=None, images=None):
             if tranche:
                 book['tranche'] = tranche
             books[name] = practice[name] = book
-            if images is not None and not book.get('placeholder'):
-                images.update(Path(room.get('legacy', room)['image']) for room in book['rooms'].values()
-                              if 'legacy' in room or 'image' in room)
             continue
         book = equations(base, selected, name)
         if tranche:
@@ -609,13 +607,11 @@ def edition(base, allowlist=None, images=None):
         room = books.get(course,{}).get('rooms',{}).get(key)
         require(room and room.get('url')==source_book['url'] and
                 room.get('opening',room['page'])==opening, f'Assignment source mismatch: {target}')
-        require(not ('legacy' in room or 'image' in room) or room['page'] in numbers, f'Assignment omits selected page: {target}')
-        room['assignment'] = [dict(page=n, image='source-pages/'+filename(source_book['sha256'],n))
-                              for n in numbers]
+        require(not ('legacy' in room or 'sourcePDF' in room) or room['page'] in numbers, f'Assignment omits selected page: {target}')
+        room.update(sha256=source_book['sha256'], pageCount=int(source_book['pages']))
+        room['assignment'] = [dict(page=n, url=f"{source_book['url']}#page={n}") for n in numbers]
         if exclusions:
             room['excludedPages'] = [dict(page=n,reason=reason) for n,reason in exclusions.items()]
-        if images is not None:
-            images.update(Path(item['image']) for item in room['assignment'])
     return source, books, practice, pages
 
 
@@ -710,7 +706,7 @@ def attach_drills(base, books):
                                      for seed in range(len(room['sheets']))]
                 continue
             route = targets if isinstance(targets, str) else targets.get(key, targets.get('default'))
-            if not route or room.get('image'):
+            if not route or room.get('sourcePDF'):
                 continue
             choices = route if isinstance(route, list) else [route]
             require(isinstance(route, str) or len(choices) == 3, f'{course}/{key}: invalid drill count')
@@ -720,8 +716,8 @@ def attach_drills(base, books):
             room['drill'] = route
 
 
-def artifacts(base, allowlist=None, images=None):
-    source, books, practice, pages = edition(base, allowlist, images)
+def artifacts(base, allowlist=None):
+    source, books, practice, pages = edition(base, allowlist)
     attach_drills(base, books)
     from compiler.algebra_drills import compile_links
     drills, _, _ = compile_links(base, books)
@@ -775,8 +771,7 @@ def artifacts(base, allowlist=None, images=None):
 
 
 def publish(base, web, check):
-    images = set()
-    outputs = artifacts(base, ROOM_ALLOWLIST, images)
+    outputs = artifacts(base, ROOM_ALLOWLIST)
     static = ROOT/'web'
     if web.resolve() != static.resolve():
         require(static.resolve() not in web.resolve().parents, 'Choose an output directory outside web/')
@@ -789,17 +784,6 @@ def publish(base, web, check):
                 outputs[relative] = path.read_bytes()
             elif relative not in generated and path.suffix in {'.html', '.css', '.js'}:
                 outputs[relative] = path.read_text()
-    if not check and any(not (CACHE/path.name).is_file() for path in images):
-        subprocess.run(['uv', 'run', '--script', ROOT/'compiler/embedded.py',
-                        '--edition', base, '--missing'], check=True)
-    for image in images:
-        cached = CACHE/image.name
-        dest = web/image
-        if check:
-            require(cached.is_file() and dest.is_file() and dest.read_bytes() == cached.read_bytes(), f'Stale asset: {dest}')
-        else:
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(cached.read_bytes())
     for relative, content in outputs.items():
         path = web/relative
         data = content if isinstance(content,bytes) else content.encode('utf-8')
@@ -808,6 +792,14 @@ def publish(base, web, check):
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
+    # In-place builds can contain obsolete renders from an earlier edition.
+    # Only remove the publisher's digest-and-page files, never the PDF cache.
+    obsolete = web/'source-pages'
+    if obsolete.is_dir() and not obsolete.is_symlink():
+        for path in obsolete.glob('*.png'):
+            if re.fullmatch(r'[0-9a-f]{64}-[1-9][0-9]*[.]png',path.name):
+                require(not check, f'Obsolete source render: {path}')
+                path.unlink()
 
 
 if __name__ == '__main__':

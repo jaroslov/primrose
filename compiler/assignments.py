@@ -74,7 +74,7 @@ def compare(rows, scans):
         for page in sorted(pages):
             row = index.get((bid, page), {})
             refs = [r for r in row.get('uses', []) if r['target']==room]
-            if any(r['audience']=='learner' and r['kind'] in ('native','embedded') for r in refs):
+            if any(r['audience']=='learner' and r['kind'] in ('native','assignment','embedded') for r in refs):
                 bucket = 'learner'
             elif row.get('status')=='excluded':
                 bucket = 'excluded'

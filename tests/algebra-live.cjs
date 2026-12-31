@@ -10,7 +10,7 @@ const url=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
  p.on('pageerror',e=>errors.push(e));
  const open=async course=>{
    await p.goto(url+'/'+course+'.html');
-   await p.waitForSelector('canvas');
+   await p.waitForSelector('canvas,main .source-picker');
  };
  async function grade(exit){
    const id=await p.evaluate(()=>current.id);
@@ -27,14 +27,29 @@ const url=process.env.PRIMROSE_URL || 'http://127.0.0.1:8123';
      return state;
    });
    await open(archived);
-   await p.waitForSelector('img.source');
+   const restore=async selector=>{
+     const picker=p.locator(selector+' .source-picker');
+     await picker.waitFor();
+     const url=await picker.locator('a').getAttribute('href');
+     const file='.runtime/bluebonnet/math/'+url.split('/files/')[1].split('/')[0]+'.pdf';
+     const pending=p.waitForEvent('filechooser');
+     await picker.locator('button').click();
+     await (await pending).setFiles(file);
+     await p.waitForSelector(selector+' img.source',{timeout:20000});
+     await p.waitForFunction(selector=>{
+       const c=document.querySelector(selector+' section canvas');
+       return c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(v=>v);
+     },selector);
+   };
+   await restore('main');
    assert.deepEqual(await p.evaluate(()=>current),previous);
    await grade('retry');
    await p.waitForSelector('section.generated');
    await p.goto(url+'/'+archived+'.html#teacher');
    await p.click('#report details summary');
-   await p.waitForSelector('#report details img.source');
+   await restore('#report details');
  }
+ if(process.env.LEGACY_ONLY){assert.deepEqual(errors,[]);console.log('Legacy ink and teacher replay passed');return}
  await p.goto(url+'/map.html');
  const courses=await p.evaluate(()=>Object.entries(practiceBooks).filter(([,b])=>['Calculus','Grammar','Geometry','Algebra 2','Algebra 1','Grade 8','Grade 7','Grade 6'].includes(b.level)).map(([id,b])=>[id,Object.keys(b.rooms),b.level]));
  let total=0;

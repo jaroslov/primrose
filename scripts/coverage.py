@@ -55,13 +55,13 @@ def report(base, tranche=None, course=None, scan=False):
             target = f'{name}/{key}'
             if not bid or room.get('sha256', books[bid]['sha256']) != books[bid]['sha256']:
                 raise ValueError(f'Unknown source edition for {target}')
-            kind = 'embedded' if room.get('image') else 'referenced' if room.get('placeholder') else 'native'
+            kind = 'assignment' if room.get('sourcePDF') else 'referenced' if room.get('placeholder') else 'native'
             anchor = (bid, room.get('opening', room['page']))
             if anchor in openings and kind!='referenced':
                 openings[anchor]['rooms'].append(target)
             record(bid, room['page'], kind, target, room['title'], 'learner')
             for item in room.get('assignment', []):
-                record(bid, item['page'], 'embedded', target, 'Bluebonnet assignment', 'learner')
+                record(bid, item['page'], 'assignment', target, 'Bluebonnet assignment', 'learner')
             for skip in room.get('excludedPages', []):
                 record(bid, skip['page'], 'excluded', target, skip['reason'], 'excluded')
             if room.get('reflection'):
@@ -88,7 +88,7 @@ def report(base, tranche=None, course=None, scan=False):
             kinds = {ref['kind'] for ref in refs}
             if 'excluded' in kinds and len(kinds)>1:
                 raise ValueError(f'Excluded page also used: {bid}/{page}')
-            status = next((k for k in ('native','embedded','referenced','excluded') if k in kinds),
+            status = next((k for k in ('native','assignment','referenced','excluded') if k in kinds),
                           'unaccounted')
             rows.append(dict(book=bid, page=page, status=status, uses=refs))
     ids = {row['book'] for row in rows}
@@ -106,11 +106,11 @@ def report(base, tranche=None, course=None, scan=False):
         scans = [s for s in inventory(base, selected, CACHE, tranche, include_native=True) if s['room'] in published]
         expected = {f'{name}/{key}' for name, book in workbooks.items()
                     for key,room in book['rooms'].items() if f'{name}/{key}' in published
-                    and ('assignment' in room or 'image' in room or 'legacy' in room)}
+                    and ('assignment' in room or 'sourcePDF' in room or 'legacy' in room)}
         if expected != {s['room'] for s in scans}:
             raise ValueError('Published assignments and scanned worksheet inventory disagree')
         if not scans:
-            raise ValueError('No embedded assignments to scan')
+            raise ValueError('No published assignments to scan')
         result['assignments'] = compare(rows, scans)
     return result
 

@@ -12,18 +12,20 @@ header h1{font:26px Georgia;margin:0 auto 0 0}
 section{margin-bottom:18px}
 section img{display:block;width:100%}
 #eraser{margin-left:auto}
+#pages a{display:inline-block;padding:8px 12px 8px 0}
 @media print{
   @page{margin:0;size:letter}
   body{max-width:none}
   section.embedded{width:100%;height:100vh;margin:0;break-inside:avoid}
   section+section{break-before:page}
   section img{height:100%;object-fit:contain}
-  footer{display:none}
+  footer,#pages,#tools{display:none}
 }
 </style>
 <header><h1>Bluebonnet assignment</h1><a class="map-link" href="map.html">Room map</a></header>
-<p role="status">Loading practice pages…</p>
-<div id="tools"><button id="eraser" aria-pressed="false">Eraser</button><button id="print" disabled>Print or save PDF</button></div>
+<p role="status">Finding assignment pages…</p>
+<div id="pages"></div>
+<div id="tools"><label>Choose student PDF<input id="student" type="file" accept="application/pdf"></label><button disabled id="eraser" aria-pressed="false">Eraser</button><button id="print" disabled>Print or save PDF</button></div>
 <main></main>
 <footer id="credits" hidden><a id="edition">Bluebonnet Learning · Student edition</a> · © 2024 Texas Education Agency,
 portions © 2021 Carnegie Learning, Inc. <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></footer>

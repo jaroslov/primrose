@@ -60,21 +60,47 @@ function fillSheet(section, page) {
   const {room} = page;
   const node = worksheetRooms[room];
   section.querySelector('img.source')?.remove();
-  const sourceImage=node.image || (!page.native && node.legacy?.image);
-  section.classList.toggle('embedded', Boolean(sourceImage));
+  section.previousElementSibling?.matches('.source-picker') && section.previousElementSibling.remove();
+  const sourceURL=node.sourcePDF || (!page.native && node.legacy?.sourcePDF);
+  section.classList.toggle('embedded',Boolean(sourceURL));
+  section.hidden=Boolean(sourceURL);
   section.classList.toggle('generated', Boolean(node.generated && page.native));
   section.classList.toggle("long-title", node.generated && titles[room].length > 50);
-  if (sourceImage) {
-    const image = document.createElement('img');
-    image.className='source';
-    image.alt=node.title+' · Bluebonnet student edition, PDF page '+node.page;
-    if (section.closest('main')) {
-      $('#print').disabled=true;
-      image.onload=()=>{if(image.isConnected) $('#print').disabled=false};
-      image.onerror=()=>{if(image.isConnected) notice.textContent='Page unavailable. Open the original student edition below.'};
-    }
-    image.src=sourceImage;
-    section.prepend(image);
+  if(sourceURL){
+    const live=section.closest('main');
+    if(live) $('#print').disabled=true;
+    const picker=document.createElement('div');
+    picker.className='source-picker';
+    section.before(picker);
+    const original=add(picker,'a','Download the student edition · PDF page '+node.page+' ↗');
+    original.href=sourceURL;
+    original.target='_blank';
+    original.rel='noopener';
+    const message=add(picker,'p','This saved worksheet uses an original Bluebonnet page. Select the PDF to see your ink on it.');
+    const button=add(picker,'button','Choose student PDF');
+    button.onclick=()=>{
+      const input=document.createElement('input');
+      input.type='file';
+      input.accept='application/pdf';
+      input.onchange=async()=>{
+        if(!input.files.length) return;
+        button.disabled=true;
+        message.textContent='Opening the original page locally…';
+        try{
+          const {renderPages}=await import('./source-pdf.js');
+          const [image]=await renderPages(input.files[0],node,[node.page]);
+          if(!picker.isConnected) return;
+          section.prepend(image);
+          section.hidden=false;
+          picker.remove();
+          if(live) $('#print').disabled=false;
+        }catch(error){
+          message.textContent='Could not open the student edition. '+error.message;
+          button.disabled=false;
+        }
+      };
+      input.click();
+    };
     decorate(section,page);
     return;
   }
@@ -205,7 +231,7 @@ function learner() {
   $('ul').replaceChildren();
   for (const [exit,gate] of Object.entries(routes(current))) {
     const rule = {pass:'Pass',repair:'Repair',either:'Pass or repair',any:'Any marks',invalid:'Invalid worksheet only'}[gate];
-    const label = exit==='defect' ? 'report a worksheet issue without scoring' : exit==='retry' ? (worksheetRooms[room].image ? 'try this page again' : 'fresh practice here') : exit==='finish' ? 'complete the unit' : titles[exit];
+    const label = exit==='defect' ? 'report a worksheet issue without scoring' : exit==='retry' ? (worksheetRooms[room].sourcePDF ? 'try this page again' : 'fresh practice here') : exit==='finish' ? 'complete the unit' : titles[exit];
     add($('ul'),'li',exit+' — '+rule+' · '+label);
   }
   updateCall();
@@ -260,8 +286,8 @@ function teacher(history) {
     details.addEventListener('toggle',()=>{
       if (!details.open || details.querySelector('section')) return;
       const original = $('main section').cloneNode(true);
-      fillSheet(original,entry);
       details.append(original,...questionSheets(entry));
+      fillSheet(original,entry);
       for(const [i,strokes] of (entry.paper || []).entries()){
         details.append(notebookPage(strokes,i,entry.paper.length,null,entry.paperStyles?.[i]));
       }
@@ -287,6 +313,7 @@ function teacher(history) {
 
 function render() {
   events?.abort();
+  $('main .source-picker')?.remove();
   $('#writing')?.remove();
   $('#writing-level')?.remove();
   urls.splice(0).forEach(url=>URL.revokeObjectURL(url));

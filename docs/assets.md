@@ -156,7 +156,7 @@ not establish that every subproblem or continuation has been converted.
 2. Run `python3 verify.py` and investigate any route failures using
    the [review protocol](protocols.md#review-and-release). Once verified,
    run `python3 publish.py` from the repository root. It uses only the
-   standard library for validation and calls uv for missing source page renders.
+   standard library for validation and publication.
 3. Run `python3 publish.py --check` to detect stale browser data. Preview
    the room and its PDF, then review and commit the XML and generated
    browser data together. Resolve any generated file conflicts by
@@ -319,12 +319,11 @@ Three `w:item` elements identify the question groups and the two
 grading criteria per group. Verify the source page visually before choosing
 these groups. The course XML supplies its attribution.
 
-Run `python3 publish.py` or `./scripts/update.py`. Missing page renders
-are built with uv. To rebuild explicitly, run `uv run compiler/embedded.py`.
-Pass `--offline` after the PDF is cached. The compiler checks the catalog
-digest and lesson boundary, then renders the selected page at 216 dpi.
-The PDF stays local. The publisher serves the selected page images.
-The ink layer, grading exchange and reports use the regular workbook.
+Run `python3 publish.py` or `./scripts/update.py`. Publication uses the
+catalog, worksheet references and assignment index to recover student
+edition URLs and PDF page numbers. It does not package page images.
+For optional local editorial review, `uv run compiler/embedded.py --offline`
+can render pages from cached PDFs outside the site.
 A placeholder without an exercise reference still prints the ungraded
 authoring request. To promote a room to native practice, keep the IDs,
 replace its placeholder work and course kind, and preserve its supporting
@@ -350,7 +349,7 @@ Run `./scripts/coverage.py` for the catalog inventory. Run
 `./scripts/coverage.py --tranche AlgI-m1t1 --strict` to check the reviewed
 Algebra 1 pilot and fail on gaps. JSON reports in `.runtime/coverage/` retain
 all uses of each physical PDF page. Each page counts once, with native
-worksheet provenance taking priority over embedded pages, then contextual
+worksheet provenance taking priority over assignment pages, then contextual
 links. An index entry or a lesson opening alone does not cover the lesson.
 The separate legacy ratios edition has no matching catalog identity.
 
@@ -373,9 +372,14 @@ detect stale variants. Run `./scripts/update.py` to publish the assets locally.
 Run `uv run scripts/assignments.py` to rebuild `assets/sources/assignments.xml`
 from cached Grade 6–8, Algebra 1, Geometry and Algebra 2 student editions. Use `--check` to compare.
 The compiler checks each page range and records reviewed heading-only pages at either end
-as exclusions. The Bluebonnet assignment link opens the complete practice
-pages. Learners can print or annotate them. The browser saves ink per source
-page separately from graded attempts.
+as exclusions. The Bluebonnet assignment view lists links to each original
+PDF page. A browser may download the whole book and ignore the page fragment,
+so the page numbers are visible. For handwriting, printing and recovering
+older ink, choose the original student PDF from the device. PDF.js reads it
+locally. The browser checks the page count and verifies the catalog digest
+when Web Crypto is available. Ink retains its original browser storage keys.
+The PDF must be selected again after a reload. Native worksheets and grade
+imports do not require a student PDF.
 
 ### Check both directions and assignment completeness
 
@@ -398,7 +402,7 @@ Room lookup includes shared workbook resources. Page lookup reports all
 uses of that physical PDF page. The audience “both” means teacher and
 parent. The JSON fields `lessons`, `targets` and `pages` index lesson openings,
 Primrose assets and physical pages respectively. A lesson counts once when
-at least one published native or embedded room points to its opening.
+at least one published native or source-based room points to its opening.
 A course report includes all catalog books for the course. A tranche
 report uses reviewed PDF boundaries.
 

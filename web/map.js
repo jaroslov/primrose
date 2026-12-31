@@ -97,7 +97,7 @@ function describe(el,id,key){
   }
   if(node.assignment) link(actions,'Bluebonnet assignment',
     'assignment.html?course='+id+'&room='+key+'&from='+role);
-  if(node.sheets?.length>1 && !node.image){
+  if(node.sheets?.length>1 && !node.sourcePDF){
     const select=add(actions,'select');
     select.setAttribute('aria-label','Worksheet variant for '+node.title);
     node.sheets.forEach((_,i)=>select.add(new Option(role==='teacher'?'Seed '+i:'Set '+(i+1),i)));
@@ -126,7 +126,7 @@ function describe(el,id,key){
   if(node.sheets){
     const names=node.prerequisites.map(k=>course.nodes[k].title);
     add(info,'p','Prerequisites · '+(names.join(', ') || 'Entry room'));
-    add(info,'small',node.image?'Source questions and criteria':'Questions and key');
+    add(info,'small',node.sourcePDF?'Source questions and criteria':'Questions and key');
     if(node.figures?.[seed]){
       const plot=add(info,'div','','source-plot');
       cartesian(plot,node.figures[seed]);

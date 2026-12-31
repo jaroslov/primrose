@@ -17,9 +17,9 @@ class SourceCoverageTests(unittest.TestCase):
 
     def test_overlapping_references_and_continuation(self):
         result = report(self.base, 'AlgI-m1t1')
-        self.assertEqual(result['counts'], {'native':4, 'referenced':222, 'embedded':6, 'excluded':2})
+        self.assertEqual(result['counts'], {'native':4, 'referenced':222, 'assignment':6, 'excluded':2})
         pages = {r['page']:r for r in result['pages'] if r['book']=='21754941'}
-        self.assertEqual({u['kind'] for u in pages[60]['uses']}, {'native','referenced','embedded'})
+        self.assertEqual({u['kind'] for u in pages[60]['uses']}, {'native','referenced','assignment'})
         self.assertEqual(pages[61]['uses'][0]['target'], 'functions/quantities')
         self.assertNotIn(124, pages)
         forward = list(lookup(result, room='functions/quantities'))
