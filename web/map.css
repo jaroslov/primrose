@@ -112,3 +112,5 @@ footer summary:after{display:none}
 }
 
 .source-plot{max-width:260px}
+#translated-courses{text-align:center;margin:1em auto;max-width:65ch;line-height:1.8}
+#translated-courses a{font-weight:600}

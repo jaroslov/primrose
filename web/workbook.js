@@ -326,7 +326,7 @@ function render() {
   $('main').hidden = true;
   report.replaceChildren();
   report.hidden = false;
-  notice.textContent = preview ? 'Practice preview' : 'One learner · Saved in this browser on this device';
+  notice.textContent = preview ? (window.worksheetLocale?.preview || 'Practice preview') : (window.worksheetLocale?.saved || 'One learner · Saved in this browser on this device');
   if (view==='#teacher') {
     const read = db.transaction('history').objectStore('history').getAll();
     read.onsuccess = ()=>{ if (location.hash==='#teacher') teacher(read.result); };

@@ -7,10 +7,10 @@ function roomPreview(course, keys) {
   const banner = document.createElement('aside');
   banner.className = 'preview';
   const back = document.createElement('a');
-  back.href = 'map.html#'+role+'/'+course+'/'+room;
+  back.href = 'map.html'+(window.worksheetLocale?'?lang='+window.worksheetLocale.lang:'')+'#'+role+'/'+course+'/'+room;
   if (params.has('seed')) back.href += '/'+encodeURIComponent(params.get('seed'));
-  back.textContent = '← Room map';
-  banner.append(back,'Preview · Changes last until you leave or reload.');
+  back.textContent = '← '+(window.worksheetLocale?.map || 'Room map');
+  banner.append(back,window.worksheetLocale?.warning || 'Preview · Changes last until you leave or reload.');
   document.body.prepend(banner);
   document.querySelector('header nav')?.remove();
   document.querySelector('header .map-link').hidden = true;

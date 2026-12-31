@@ -12,6 +12,11 @@
     <a href="#teacher">Teacher</a>
     <a href="#parent">Parent</a>
   </nav>
+  <select id="worksheet-language" aria-label="Worksheet language · Idioma · Ngôn ngữ">
+    <option value="en" lang="en">English</option>
+    <option value="es" lang="es">Español</option>
+    <option value="vi" lang="vi">Tiếng Việt</option>
+  </select>
   <button id="overview">Collapse all</button>
 </header>
 <main>
@@ -20,6 +25,7 @@
     <h1>Primrose</h1>
     <div id="count" aria-live="polite">531 rooms</div>
   </div>
+  <p id="translated-courses" hidden></p>
   <div id="branches">
   <details open class="subject" id="math">
     <summary>Math</summary>
@@ -2609,6 +2615,8 @@
 <script src="curricula/bluebonnet-secondary/equations-data.js"></script>
 <script src="preview.js"></script>
 <script src="cartesian.js"></script>
+<script src="translations.js"></script>
+<script src="locales.js"></script>
 <script src="map.js"></script>
 <script src="portfolio.js"></script>
 <script src="guide.js"></script>

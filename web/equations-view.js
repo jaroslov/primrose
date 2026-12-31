@@ -81,7 +81,7 @@ function decorate(section,{room,seed,native,level}) {
   if(section.closest('main')){
     document.getElementById('extra-practice')?.remove();
     if(compiled.textbook){
-      const reading=add($('#tools'),'a','Read · '+(node.reading?.title || node.lesson)+' ↗');
+      const reading=add($('#tools'),'a',(window.worksheetLocale?.read || 'Read')+' · '+(node.reading?.title || node.lesson)+' ↗');
       reading.id='extra-practice';
       reading.href=node.reading?.url || node.url;
       reading.target='_blank';
@@ -105,7 +105,7 @@ function decorate(section,{room,seed,native,level}) {
     }
     return;
   }
-  section.querySelector('small').textContent = (node.grade ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
+  section.querySelector('small').textContent = (node.grade && !window.worksheetLocale ? 'Grade '+node.grade : courseLevel).toUpperCase()+'  /  '+courseTitle.toUpperCase();
   if(node.writing && level) section.querySelector('small').textContent=courseTitle.toUpperCase()+'  /  '+level.toUpperCase();
   const figure=node.figures?.[seed];
   section.classList.toggle('plotted-example',Boolean(figure));

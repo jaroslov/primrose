@@ -73,17 +73,18 @@ function describe(el,id,key){
     link(body,'Open placeholder',course.url,'cta');
     return;
   }
+  const locale=window.worksheetLocale?.translations[id] && window.worksheetLocale;
   const seed=Number(el.dataset.seed || 0);
   if(role==='parent'){
     add(body,'small','Try together');
     add(body,'p',node.parent);
   }else{
-    add(body,'small',role==='teacher'?'Instruction':'How it works');
+    add(body,'small',locale?.example || (role==='teacher'?'Instruction':'How it works'));
     add(body,'p',node.example);
   }
   const actions=add(body,'div','','actions');
-  const preview=link(actions,role==='learner'?'Try worksheet':'Preview worksheet',
-    course.url+'?preview='+key+'&from='+role,'cta');
+  const preview=link(actions,role==='learner'?(locale?.try || 'Try worksheet'):(locale?.preview || 'Preview worksheet'),
+    course.url+'?preview='+key+'&from='+role+(locale?'&lang='+locale.lang:''),'cta');
   if(node.reading) link(actions,'Read · '+node.reading.title,node.reading.url,'reading');
   else if(books[id].textbook) link(actions,'Read '+node.lesson+' ↗',node.url,'reading');
   if(node.segments) link(actions,'Source outline','thompson.html#'+id+'/'+key);
@@ -175,8 +176,10 @@ async function refresh(){
     const keys=Array.from(branch.querySelectorAll('.room'),r=>r.dataset.key);
     branch.querySelector('.progress').textContent=failed?'Progress unavailable':
       keys.filter(k=>passed.includes(k)).length+' of '+keys.length+' demonstrated';
+    const locale=window.worksheetLocale?.translations[id] && window.worksheetLocale;
+    if(locale) branch.querySelector('.resume').href=course.url+'?lang='+locale.lang;
     branch.querySelector('.resume').textContent=failed?'Open course':done?'View completion':
-      name?'Resume · '+name:'Start · '+course.nodes[course.start].title;
+      name?(locale?.resume || 'Resume')+' · '+name:(locale?.start || 'Start')+' · '+course.nodes[course.start].title;
     for(const el of branch.querySelectorAll('.room')){
       const key=el.dataset.key;
       const active=key===activeRoom;

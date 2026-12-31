@@ -556,3 +556,25 @@ Keep returned PDFs privately. Browser data is a working copy that can be
 cleared. Clearing it removes drafts and progress, including the current
 submission ID needed to import a grade. A portfolio backup preserves
 browser state for transfer. Returned PDFs alone do not restore that state.
+
+## Worksheet translations
+
+English worksheet assets define the rooms, variants, figures, scoring and routes.
+A practice workbook can opt in to Spanish and Vietnamese through
+`assets/translations/<course>.json`. Language Arts is independent of this setting.
+
+Run `python3 scripts/translations.py matter > /tmp/matter.json` to prepare
+a review copy. Use a separate output path because the tool reads the current
+catalog. It keeps translations for exact English matches, drops unused entries
+and leaves new text blank. Review both languages, including units, wording,
+question order and agreement with the original grading criteria. Preserve the
+single `{expression}` slot for generated evaluation questions. Put the reviewed
+file in `assets/translations/` and run `python3 publish.py`. Missing translations
+for covered fields stop publication. Run `node tests/translations-browser.cjs`
+against the local site with PRIMROSE_URL set to the site root.
+
+Coverage includes course and room titles, levels, examples, passages, directions,
+parent prompts and questions. Inspect any additional diagrams, drill decks,
+readings and source PDFs separately. Those resources and the grading protocol
+retain their source language. The map selector saves a browser preference.
+A translated worksheet asks the grader to respond in the selected language.

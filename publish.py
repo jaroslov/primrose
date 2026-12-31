@@ -10,6 +10,7 @@ import subprocess
 from compiler import sentence, precalculus, writing, unt, bayou, history, earnest, matter, motion, language_arts
 from graph import compile_graph, read_nodes
 from compiler.embedded import source_page
+from compiler.translations import compile_translations
 from string import Template
 import xml.etree.ElementTree as ET
 
@@ -294,7 +295,8 @@ def equations(base, allowed=None, name='equations'):
     return book
 
 
-def practice_page(name, book):
+def practice_page(name, book, base):
+    translated = (base/'translations'/f'{name}.json').is_file()
     if book.get('textbook'):
         footer = f'  <a id="original">{escape(book["textbook"])}</a> · {escape(book["credit"])}\n'
         if book.get('packet'):
@@ -302,6 +304,7 @@ def practice_page(name, book):
     else:
         footer = (ROOT/'templates/bluebonnet-credit.html').read_text()
     return Template((ROOT/'templates/practice.html').read_text()).substitute(
+        languages='<script src="translations.js"></script>\n<script src="locales.js"></script>\n' if translated else '',
         course=name, title=escape(book['title']), level=escape(book['level']), footer=footer)
 
 
@@ -410,7 +413,7 @@ def placeholder(base, name, allowed=None):
                         require(anchor not in anchors, f'Duplicate lesson {anchor}')
                         anchors.add(anchor)
         require(anchors == expected, f'{tranche}: missing lesson openings {sorted(expected-anchors)}')
-    page = practice_page(name,course.attrib)
+    page = practice_page(name, course.attrib, base)
     if len(rooms) == 1 and course.find(C+'guidance') is None:
         notes = dict(completion='Source worksheet complete.', teacher=room['example'],
                      parent=title, goal=room['example'], activity=room['parent'],
@@ -637,7 +640,7 @@ def edition(base, allowlist=None):
         if tranche:
             book['tranche'] = tranche
         books[name] = practice[name] = book
-        pages[name+'.html'] = practice_page(name,book)
+        pages[name+'.html'] = practice_page(name, book, base)
     from compiler.source_index import assignment_runs
     for target,source_book,opening,numbers,exclusions in assignment_runs(base):
         course, key = target.split('/')
@@ -769,7 +772,9 @@ def artifacts(base, allowlist=None):
     if any('segments' in r for b in practice.values() for r in b['rooms'].values()):
         from compiler.thompson_reader import render as reader
         pages.update(reader(base,practice))
+    translations = compile_translations(base, practice)
     outputs = {
+        'translations.js': script('worksheetTranslations', translations),
         **pages,
         'map.html': room_map(books),
         'addition-rooms.js':script('additionBook',books['addition'])+'const rooms = additionBook.rooms;\n',

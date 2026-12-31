@@ -1,0 +1,42 @@
+{
+  "Integer operations": {
+    "es": "Operaciones con números enteros",
+    "vi": "Phép tính với số nguyên"
+  },
+  "Grade 6": {
+    "es": "6.º grado",
+    "vi": "Lớp 6"
+  },
+  "Show your reasoning. Give exact answers unless asked to estimate.": {
+    "es": "Explica tu razonamiento. Da respuestas exactas salvo que se pida una estimación.",
+    "vi": "Giải thích cách làm. Hãy cho kết quả chính xác trừ khi đề yêu cầu ước lượng."
+  },
+  "Predict the sign before computing.": {
+    "es": "Predice el signo antes de calcular.",
+    "vi": "Dự đoán dấu của kết quả trước khi tính."
+  },
+  "Using Models to Understand Integer Addition": {
+    "es": "Suma de enteros con modelos",
+    "vi": "Dùng mô hình để hiểu phép cộng số nguyên"
+  },
+  "Adding Integers, Part I": {
+    "es": "Suma de enteros, parte I",
+    "vi": "Cộng số nguyên, phần I"
+  },
+  "Adding Integers, Part II": {
+    "es": "Suma de enteros, parte II",
+    "vi": "Cộng số nguyên, phần II"
+  },
+  "Subtracting Integers": {
+    "es": "Resta de enteros",
+    "vi": "Trừ số nguyên"
+  },
+  "Multiplying and Dividing Integers": {
+    "es": "Multiplicación y división de enteros",
+    "vi": "Nhân và chia số nguyên"
+  },
+  "Evaluate {expression}": {
+    "es": "Calcula {expression}",
+    "vi": "Tính {expression}"
+  }
+}
