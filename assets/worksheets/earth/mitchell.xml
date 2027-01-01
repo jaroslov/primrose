@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="mitchell">
+  <w:title>Mount Mitchell in a model</w:title>
+  <w:example>Assume constant rates. Both values cover a thousand years. Uplift adds height and erosion removes it. Keep the sign of the net change.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Lesson 13" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=377">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 377" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=377" />
+    <s:reference id="2" label="Answer key Q1–Q3 · p. 379" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=379" />
+    <s:assessment id="1" page="377" key="379" />
+    <s:assessment id="2" page="377" key="379" />
+    <s:assessment id="3" page="377" key="379" />
+  </s:reading>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Process</w:cell>
+      <w:cell id="2">mm per 1000 years</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">Uplift</w:cell>
+      <w:cell id="2">1</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">Erosion</w:cell>
+      <w:cell id="2">5</w:cell>
+    </w:row>
+  </w:table>
+  <w:gate competency="earth" level="mitchell" after="everest" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Erosion is five times as fast as uplift.">Which process is faster? By what factor?</w:item>
+      <w:item id="2" answer="1 minus 5 equals −4 mm.">Find the signed change in 1000 years.</w:item>
+      <w:item id="3" answer="Ten intervals times −4 mm yields −40 mm, a decrease.">Predict the change in 10000 years. Show the time factor.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="drought">
+  <w:title>Heat and drought</w:title>
+  <w:example>Heating water increases the average kinetic energy of its molecules. More can escape as vapor. When evaporation drains soil moisture faster than rain replaces it, roots have less water available.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Reading collection 3" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=36">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 36" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=36" />
+    <s:reference id="2" label="Teacher discussion Q1–Q3 · p. 187" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=187" />
+    <s:assessment id="1" page="36" key="187" />
+    <s:assessment id="2" page="36" key="187" />
+    <s:assessment id="3" page="36" key="187" />
+  </s:reading>
+  <w:gate competency="earth" level="drought" after="solar" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Average molecular kinetic energy increases.">What changes at the molecular scale as water warms?</w:item>
+      <w:item id="2" answer="More molecules can escape into the air so evaporation can increase.">How does this affect evaporation?</w:item>
+      <w:item id="3" answer="Faster evaporation may exceed replenishment, leaving less soil moisture for roots.">How could a hotter season stress crops with unchanged rainfall?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

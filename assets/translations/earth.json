@@ -1,0 +1,398 @@
+{
+  "Weather and the changing Earth": {
+    "es": "El tiempo y la Tierra cambiante",
+    "vi": "Thời tiết và Trái Đất biến đổi"
+  },
+  "Grade 6 · Earth science": {
+    "es": "6.º grado · Ciencias de la Tierra",
+    "vi": "Lớp 6 · Khoa học Trái Đất"
+  },
+  "Use the evidence provided. Explain your reasoning and include units when needed.": {
+    "es": "Usa los datos. Explica tu razonamiento e incluye unidades cuando corresponda.",
+    "vi": "Dùng dữ kiện đã cho. Giải thích cách suy luận và ghi đơn vị khi cần."
+  },
+  "Which observation supports your answer?": {
+    "es": "¿Qué observación apoya tu respuesta?",
+    "vi": "Quan sát nào hỗ trợ câu trả lời của em?"
+  },
+  "Storm chances": {
+    "es": "Probabilidad de tormentas",
+    "vi": "Khả năng có bão"
+  },
+  "A map uses the past 30 years of observations for June 25. The table gives the historical chance of severe weather on that date. A forecast also uses current conditions.": {
+    "es": "Un mapa usa observaciones del 25 de junio de los últimos 30 años. La tabla indica la probabilidad histórica de tiempo severo ese día. Un pronóstico también usa condiciones actuales.",
+    "vi": "Bản đồ dùng quan sát ngày 25 tháng Sáu trong 30 năm qua. Bảng cho biết khả năng thời tiết nguy hiểm theo lịch sử vào ngày đó. Dự báo còn dùng điều kiện hiện tại."
+  },
+  "Which area had the higher risk? Cite both ranges.": {
+    "es": "¿Qué zona tenía mayor riesgo? Cita ambos intervalos.",
+    "vi": "Vùng nào có nguy cơ cao hơn? Nêu cả hai khoảng."
+  },
+  "Why is this map alone a poor forecast for tomorrow?": {
+    "es": "¿Por qué no basta el mapa para pronosticar mañana?",
+    "vi": "Vì sao chỉ bản đồ này không đủ dự báo ngày mai?"
+  },
+  "How could a camper use the map responsibly?": {
+    "es": "¿Cómo podría un campista usar el mapa con prudencia?",
+    "vi": "Người cắm trại nên dùng bản đồ thế nào?"
+  },
+  "Region": {
+    "es": "Región",
+    "vi": "Vùng"
+  },
+  "Chance (%)": {
+    "es": "Probabilidad (%)",
+    "vi": "Khả năng (%)"
+  },
+  "Nebraska–Kansas border": {
+    "es": "Frontera Nebraska–Kansas",
+    "vi": "Ranh giới Nebraska–Kansas"
+  },
+  "6–7": {
+    "es": "6–7",
+    "vi": "6–7"
+  },
+  "Southern Maine": {
+    "es": "Sur de Maine",
+    "vi": "Nam Maine"
+  },
+  "1–2": {
+    "es": "1–2",
+    "vi": "1–2"
+  },
+  "Solar energy": {
+    "es": "Energía solar",
+    "vi": "Năng lượng mặt trời"
+  },
+  "Irradiance measures incoming solar power per unit area. When the Sun is low, light crosses more atmosphere and strikes level ground at a slant. Tilting a panel toward the Sun makes the rays hit it more directly.": {
+    "es": "La irradiancia mide la potencia solar recibida por unidad de área. Con el Sol bajo la luz cruza más atmósfera y llega oblicua al suelo horizontal. Inclinar un panel hacia el Sol hace que los rayos incidan más directamente.",
+    "vi": "Bức xạ tới được đo bằng công suất mặt trời trên một đơn vị diện tích. Khi Mặt Trời thấp, ánh sáng đi qua nhiều khí quyển hơn và chiếu xiên xuống mặt đất. Nghiêng tấm pin về phía Mặt Trời giúp tia sáng chiếu trực diện hơn."
+  },
+  "What quantity would you compare at two sites?": {
+    "es": "¿Qué magnitud compararías en dos lugares?",
+    "vi": "Em so sánh đại lượng nào ở hai nơi?"
+  },
+  "How would you aim a panel when the Sun is low?": {
+    "es": "¿Cómo orientarías el panel con el Sol bajo?",
+    "vi": "Khi Mặt Trời thấp, em đặt tấm pin thế nào?"
+  },
+  "Why might tilting alone fail to recover all lost power?": {
+    "es": "¿Por qué inclinarlo no recuperaría toda la potencia perdida?",
+    "vi": "Vì sao nghiêng tấm pin vẫn có thể không bù đủ công suất?"
+  },
+  "Heat and drought": {
+    "es": "Calor y sequía",
+    "vi": "Nắng nóng và hạn hán"
+  },
+  "Heating water increases the average kinetic energy of its molecules. More can escape as vapor. When evaporation drains soil moisture faster than rain replaces it, roots have less water available.": {
+    "es": "Al calentar agua aumenta la energía cinética media de sus moléculas. Más moléculas pueden escapar como vapor. Si la evaporación agota la humedad del suelo más rápido de lo que la lluvia la repone, las raíces disponen de menos agua.",
+    "vi": "Đun nóng nước làm tăng động năng trung bình của các phân tử. Nhiều phân tử hơn có thể thoát thành hơi. Khi đất mất nước do bay hơi nhanh hơn lượng mưa bù lại, rễ cây có ít nước hơn."
+  },
+  "What changes at the molecular scale as water warms?": {
+    "es": "¿Qué cambia a escala molecular al calentarse el agua?",
+    "vi": "Khi nước ấm lên, điều gì thay đổi ở mức phân tử?"
+  },
+  "How does this affect evaporation?": {
+    "es": "¿Cómo afecta esto a la evaporación?",
+    "vi": "Điều đó ảnh hưởng sự bay hơi thế nào?"
+  },
+  "How could a hotter season stress crops with unchanged rainfall?": {
+    "es": "¿Cómo dañaría más calor los cultivos si llueve igual?",
+    "vi": "Vì sao mùa nóng hơn có thể hại cây dù lượng mưa không đổi?"
+  },
+  "Cloud droplets": {
+    "es": "Gotitas de nube",
+    "vi": "Giọt nước trong mây"
+  },
+  "Water molecules attract one another by cohesion. Adhesion attracts water to other materials. In cool, moist air, water vapor can condense on tiny salt or dust particles. Droplets can then grow and merge.": {
+    "es": "La cohesión atrae las moléculas de agua entre sí. La adhesión atrae el agua a otros materiales. En aire húmedo y frío el vapor puede condensarse en partículas de sal o polvo. Las gotas pueden crecer y unirse.",
+    "vi": "Lực liên kết hút các phân tử nước lại với nhau. Lực bám dính hút nước vào chất khác. Trong không khí ẩm lạnh, hơi nước có thể ngưng tụ trên hạt muối hoặc bụi. Giọt nước có thể lớn lên và nhập lại."
+  },
+  "Name two possible condensation nuclei.": {
+    "es": "Nombra dos posibles núcleos de condensación.",
+    "vi": "Nêu hai loại hạt nhân ngưng tụ."
+  },
+  "Which attraction helps water cling to salt? Explain.": {
+    "es": "¿Qué atracción ayuda al agua a pegarse a la sal? Explica.",
+    "vi": "Lực nào giúp nước bám vào muối? Giải thích."
+  },
+  "Why is a cloud more than a collection of dust?": {
+    "es": "¿Por qué una nube es más que polvo acumulado?",
+    "vi": "Vì sao mây không chỉ là đám bụi?"
+  },
+  "Growing hail": {
+    "es": "Formación del granizo",
+    "vi": "Mưa đá hình thành"
+  },
+  "A thunderstorm has warm moist air near the ground and much colder air high above it. An updraft carries droplets above the freezing level. Liquid droplets that hit ice there can freeze onto it. A larger stone needs stronger rising air to stay aloft.": {
+    "es": "En una tormenta hay aire cálido y húmedo abajo y mucho más frío arriba. Una corriente ascendente eleva gotas sobre el nivel de congelación. Las gotas que chocan con hielo pueden congelarse sobre él. Un granizo mayor necesita una corriente más fuerte para mantenerse en el aire.",
+    "vi": "Trong cơn dông, gần đất không khí ấm ẩm, trên cao lạnh hơn nhiều. Luồng khí đi lên đưa giọt nước vượt độ cao đóng băng. Giọt nước va vào băng có thể đông trên đó. Hạt đá lớn hơn cần luồng khí mạnh hơn để lơ lửng."
+  },
+  "What carries droplets to colder air?": {
+    "es": "¿Qué lleva las gotas al aire más frío?",
+    "vi": "Điều gì đưa giọt nước lên vùng lạnh hơn?"
+  },
+  "How can a hailstone gain mass?": {
+    "es": "¿Cómo gana masa el granizo?",
+    "vi": "Hạt mưa đá tăng khối lượng thế nào?"
+  },
+  "Predict what happens if the updraft weakens enough.": {
+    "es": "Predice qué pasa si la corriente se debilita lo suficiente.",
+    "vi": "Dự đoán khi luồng khí đi lên yếu đi đủ nhiều."
+  },
+  "Reading a weather advertisement": {
+    "es": "Análisis de un anuncio turístico",
+    "vi": "Đọc quảng cáo du lịch"
+  },
+  "A travel company promotes Florida with sunny beach scenes, warm water and a climate fact from the National Weather Service. Its advertisement omits local records of lightning, thunderstorms and hurricanes.": {
+    "es": "Una agencia promociona Florida con playas soleadas, aguas cálidas y un dato climático del Servicio Meteorológico Nacional. Omite los registros locales de rayos, tormentas y huracanes.",
+    "vi": "Một công ty quảng bá Florida bằng cảnh biển nắng, nước ấm và một dữ kiện khí hậu từ cơ quan khí tượng quốc gia. Quảng cáo bỏ qua số liệu địa phương về sét, dông và bão."
+  },
+  "What decision does the company want to influence?": {
+    "es": "¿Qué decisión quiere influir la agencia?",
+    "vi": "Công ty muốn tác động đến quyết định nào?"
+  },
+  "How can a reliable fact appear in a biased ad?": {
+    "es": "¿Cómo puede un anuncio sesgado incluir un dato fiable?",
+    "vi": "Vì sao quảng cáo thiên lệch vẫn có thể dùng dữ kiện đáng tin?"
+  },
+  "What additional evidence would help a family choose dates?": {
+    "es": "¿Qué otros datos ayudarían a elegir fechas?",
+    "vi": "Dữ liệu nào khác giúp gia đình chọn ngày?"
+  },
+  "Pacific winds": {
+    "es": "Vientos del Pacífico",
+    "vi": "Gió trên Thái Bình Dương"
+  },
+  "Tropical Pacific trade winds usually blow west. During El Niño they weaken or reverse and warm surface water builds up farther east. In the reader’s winter pattern, southern US states tend to be wetter and the Midwest drier.": {
+    "es": "Los alisios del Pacífico tropical suelen soplar al oeste. Con El Niño se debilitan o invierten y se acumula agua cálida superficial más al este. Según el patrón invernal del texto, el sur de EE. UU. suele ser más húmedo y el Medio Oeste más seco.",
+    "vi": "Gió tín phong trên Thái Bình Dương nhiệt đới thường thổi sang tây. Khi có El Niño gió yếu đi hoặc đổi chiều và nước mặt ấm tích tụ về phía đông hơn. Theo mô hình mùa đông trong sách, miền Nam Hoa Kỳ thường ẩm hơn còn miền Trung Tây khô hơn."
+  },
+  "How do the winds change during El Niño?": {
+    "es": "¿Cómo cambian los vientos durante El Niño?",
+    "vi": "Gió thay đổi thế nào trong El Niño?"
+  },
+  "Where does warm surface water accumulate?": {
+    "es": "¿Dónde se acumula el agua cálida superficial?",
+    "vi": "Nước mặt ấm tích tụ ở đâu?"
+  },
+  "Compare the two regions. Is every winter day predictable?": {
+    "es": "Compara ambas regiones. ¿Se puede predecir cada día de invierno?",
+    "vi": "So sánh hai vùng. Có dự đoán được từng ngày mùa đông không?"
+  },
+  "Earthquake signals": {
+    "es": "Señales sísmicas",
+    "vi": "Tín hiệu động đất"
+  },
+  "A seismometer records vibrations. From the same earthquake, faster P waves usually arrive before S waves. P waves can pass through solids and liquids. S waves travel through solids but cannot cross a liquid layer.": {
+    "es": "Un sismómetro registra vibraciones. En un mismo terremoto las ondas P más rápidas suelen llegar antes que las S. Las P atraviesan sólidos y líquidos. Las S viajan por sólidos pero no cruzan una capa líquida.",
+    "vi": "Máy đo địa chấn ghi rung động. Từ cùng trận động đất, sóng P nhanh hơn thường đến trước sóng S. Sóng P đi qua chất rắn và lỏng. Sóng S đi qua chất rắn nhưng không xuyên qua lớp lỏng."
+  },
+  "Which signal should arrive first? Why?": {
+    "es": "¿Qué señal debería llegar primero y por qué?",
+    "vi": "Tín hiệu nào đến trước? Vì sao?"
+  },
+  "Which wave can cross a liquid layer?": {
+    "es": "¿Qué onda atraviesa una capa líquida?",
+    "vi": "Sóng nào qua được lớp lỏng?"
+  },
+  "Why could a station record P but no direct S waves?": {
+    "es": "¿Por qué una estación podría registrar P pero no S directas?",
+    "vi": "Vì sao một trạm có thể ghi P nhưng không có S trực tiếp?"
+  },
+  "Stripes on the seafloor": {
+    "es": "Franjas del fondo marino",
+    "vi": "Các dải dưới đáy biển"
+  },
+  "Aircraft carried instruments that measured magnetic fields. Surveys revealed matching bands on either side of a seafloor ridge. New rock cools at the ridge, records the field direction and moves outward as more rock forms.": {
+    "es": "Aviones transportaron instrumentos para medir campos magnéticos. Se hallaron franjas simétricas a ambos lados de una dorsal oceánica. La roca nueva se enfría allí, registra la dirección del campo y se aleja al formarse más roca.",
+    "vi": "Máy bay mang thiết bị đo từ trường. Khảo sát cho thấy các dải đối xứng hai bên sống núi ngầm. Đá mới nguội ở sống núi, ghi hướng từ trường và dịch ra ngoài khi đá khác hình thành."
+  },
+  "What did a magnetometer measure?": {
+    "es": "¿Qué medía un magnetómetro?",
+    "vi": "Từ kế đo gì?"
+  },
+  "What pattern appeared across the ridge?": {
+    "es": "¿Qué patrón había a ambos lados de la dorsal?",
+    "vi": "Hai bên sống núi có hình mẫu nào?"
+  },
+  "Explain how spreading can make that pattern.": {
+    "es": "Explica cómo la expansión produce ese patrón.",
+    "vi": "Giải thích vì sao sự tách giãn tạo kiểu đó."
+  },
+  "Hawaiian islands": {
+    "es": "Islas de Hawái",
+    "vi": "Quần đảo Hawaii"
+  },
+  "At a hot spot magma rises through the crust. Kauai formed about 4 million years ago. Hawaii, farther southeast, is still growing. Model the hot spot as fixed and the Pacific Plate as moving across it.": {
+    "es": "En un punto caliente el magma asciende por la corteza. Kauai se formó hace unos 4 millones de años. Hawái, más al sureste, sigue creciendo. Supón que el punto está fijo y la placa del Pacífico se mueve sobre él.",
+    "vi": "Ở điểm nóng, magma xuyên lên qua vỏ đất. Kauai hình thành khoảng 4 triệu năm trước. Hawaii ở xa hơn về đông nam vẫn đang lớn lên. Coi điểm nóng đứng yên và mảng Thái Bình Dương trượt qua nó."
+  },
+  "What supplies material for a new island?": {
+    "es": "¿Qué aporta material para una isla nueva?",
+    "vi": "Vật chất tạo đảo mới từ đâu?"
+  },
+  "Which island has moved farther from the hot spot?": {
+    "es": "¿Qué isla se ha alejado más del punto caliente?",
+    "vi": "Đảo nào đã đi xa điểm nóng hơn?"
+  },
+  "Infer the direction of plate motion. Use both islands.": {
+    "es": "Deduce la dirección de la placa usando ambas islas.",
+    "vi": "Dựa vào hai đảo, suy ra hướng chuyển động của mảng."
+  },
+  "Relative ages of rocks": {
+    "es": "Edades relativas de las rocas",
+    "vi": "Tuổi tương đối của đá"
+  },
+  "Undisturbed sedimentary layers build up from bottom to top. A feature cutting through a layer must be younger than it. A cliff has sandstone beneath shale. A vein of cooled magma crosses both layers.": {
+    "es": "Las capas sedimentarias intactas se acumulan de abajo arriba. Lo que corta una capa debe ser más reciente. En un acantilado hay arenisca bajo lutita. Una veta de magma enfriado corta ambas capas.",
+    "vi": "Các lớp trầm tích nguyên vẹn tích tụ từ dưới lên. Vật cắt qua lớp đá phải trẻ hơn lớp đó. Vách đá có sa thạch dưới đá phiến sét. Một mạch magma đã nguội cắt qua cả hai."
+  },
+  "Which sedimentary layer is older? Why?": {
+    "es": "¿Qué capa sedimentaria es más antigua y por qué?",
+    "vi": "Lớp trầm tích nào cổ hơn? Vì sao?"
+  },
+  "Which feature formed last? Explain.": {
+    "es": "¿Qué se formó al final? Explica.",
+    "vi": "Phần nào hình thành sau cùng? Giải thích."
+  },
+  "Can you tell their ages in years? Explain.": {
+    "es": "¿Puedes saber sus edades en años? Explica.",
+    "vi": "Có xác định được số năm tuổi không? Giải thích."
+  },
+  "Reading the Grand Canyon": {
+    "es": "Lectura del Gran Cañón",
+    "vi": "Tìm hiểu Grand Canyon"
+  },
+  "A travel brochure describes the Grand Canyon. Tectonic forces raised a plateau. The Colorado River cut into it, exposing rock layers. The lowest exposed layers are older than those near the rim. The brochure sells tours.": {
+    "es": "Un folleto turístico describe el Gran Cañón. Fuerzas tectónicas elevaron una meseta. El río Colorado la excavó y expuso capas de roca. Las inferiores son más antiguas que las cercanas al borde. El folleto vende excursiones.",
+    "vi": "Tờ quảng cáo mô tả Grand Canyon. Lực kiến tạo nâng một cao nguyên lên. Sông Colorado khoét sâu, để lộ các lớp đá. Lớp dưới cổ hơn lớp gần miệng hẻm. Tờ quảng cáo bán chuyến tham quan."
+  },
+  "Distinguish uplift from erosion in this account.": {
+    "es": "Distingue elevación y erosión en el relato.",
+    "vi": "Phân biệt nâng lên và xói mòn trong đoạn này."
+  },
+  "How does the canyon illustrate superposition?": {
+    "es": "¿Cómo ilustra el cañón la superposición?",
+    "vi": "Hẻm núi minh họa nguyên lý chồng lớp thế nào?"
+  },
+  "Why check the brochure against a geological survey?": {
+    "es": "¿Por qué cotejar el folleto con un estudio geológico?",
+    "vi": "Vì sao nên đối chiếu quảng cáo với khảo sát địa chất?"
+  },
+  "Everest in a model": {
+    "es": "El Everest en un modelo",
+    "vi": "Mô hình đỉnh Everest"
+  },
+  "Use the workbook’s hypothetical constant rates. Uplift raises a summit and erosion lowers it. Net change equals uplift minus erosion. These rates are for calculation practice.": {
+    "es": "Usa las tasas constantes hipotéticas del libro. El levantamiento eleva la cima y la erosión la rebaja. El cambio neto es levantamiento menos erosión. Son tasas de práctica.",
+    "vi": "Dùng tốc độ không đổi giả định trong sách. Nâng kiến tạo làm đỉnh cao lên, xói mòn làm thấp đi. Thay đổi ròng bằng mức nâng trừ mức xói mòn. Đây là số liệu để luyện tính."
+  },
+  "Find the net change in one year with units.": {
+    "es": "Calcula el cambio neto en un año con unidades.",
+    "vi": "Tính thay đổi ròng trong một năm kèm đơn vị."
+  },
+  "Find the change over 1000 years in millimeters.": {
+    "es": "Calcula el cambio en 1000 años en milímetros.",
+    "vi": "Tính thay đổi sau 1000 năm theo milimét."
+  },
+  "Convert that change to meters. Show the conversion.": {
+    "es": "Convierte ese cambio a metros. Muestra el cálculo.",
+    "vi": "Đổi kết quả sang mét. Trình bày phép đổi."
+  },
+  "Process": {
+    "es": "Proceso",
+    "vi": "Quá trình"
+  },
+  "mm per year": {
+    "es": "mm por año",
+    "vi": "mm mỗi năm"
+  },
+  "Uplift": {
+    "es": "Levantamiento",
+    "vi": "Nâng kiến tạo"
+  },
+  "Erosion": {
+    "es": "Erosión",
+    "vi": "Xói mòn"
+  },
+  "Mount Mitchell in a model": {
+    "es": "Modelo del monte Mitchell",
+    "vi": "Mô hình núi Mitchell"
+  },
+  "Assume constant rates. Both values cover a thousand years. Uplift adds height and erosion removes it. Keep the sign of the net change.": {
+    "es": "Supón tasas constantes. Ambos valores abarcan mil años. El levantamiento añade altura y la erosión la quita. Conserva el signo del cambio neto.",
+    "vi": "Giả sử tốc độ không đổi. Cả hai giá trị tính cho một nghìn năm. Nâng kiến tạo làm tăng độ cao và xói mòn làm giảm. Giữ dấu của thay đổi ròng."
+  },
+  "Which process is faster? By what factor?": {
+    "es": "¿Qué proceso es más rápido? ¿Cuántas veces?",
+    "vi": "Quá trình nào nhanh hơn? Gấp mấy lần?"
+  },
+  "Find the signed change in 1000 years.": {
+    "es": "Calcula el cambio con signo en 1000 años.",
+    "vi": "Tính thay đổi có dấu sau 1000 năm."
+  },
+  "Predict the change in 10000 years. Show the time factor.": {
+    "es": "Predice el cambio en 10000 años. Indica el factor temporal.",
+    "vi": "Dự đoán thay đổi sau 10000 năm. Nêu hệ số thời gian."
+  },
+  "mm per 1000 years": {
+    "es": "mm por 1000 años",
+    "vi": "mm mỗi 1000 năm"
+  },
+  "Which earlier topic fits this clue? Past frequencies on a map": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Frecuencias históricas en un mapa",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Tần suất quá khứ trên bản đồ"
+  },
+  "Which earlier topic fits this clue? Tilting panels": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Inclinación de paneles",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Nghiêng tấm pin"
+  },
+  "Which earlier topic fits this clue? Roots losing access to water": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Raíces sin acceso al agua",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Rễ thiếu nước"
+  },
+  "Which earlier topic fits this clue? Salt as a condensation nucleus": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Sal como núcleo de condensación",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Muối làm hạt nhân ngưng tụ"
+  },
+  "Which earlier topic fits this clue? Ice held up by rising air": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Hielo sostenido por aire ascendente",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Băng lơ lửng nhờ khí đi lên"
+  },
+  "Which earlier topic fits this clue? Bias in a travel promotion": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Sesgo de una promoción turística",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Thiên lệch trong quảng cáo du lịch"
+  },
+  "Which earlier topic fits this clue? Weaker trade winds": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Alisios más débiles",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Gió tín phong yếu hơn"
+  },
+  "Which earlier topic fits this clue? Arrival of P and S waves": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Llegada de ondas P y S",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Thời điểm sóng P và S đến"
+  },
+  "Which earlier topic fits this clue? Magnetic bands": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Bandas magnéticas",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Các dải từ"
+  },
+  "Which earlier topic fits this clue? A moving plate above a hot spot": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Placa móvil sobre un punto caliente",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Mảng di chuyển trên điểm nóng"
+  },
+  "Which earlier topic fits this clue? A vein crossing shale": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Veta que atraviesa lutita",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Mạch xuyên qua đá phiến sét"
+  },
+  "Which earlier topic fits this clue? River erosion of a plateau": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Erosión fluvial de una meseta",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Sông xói mòn cao nguyên"
+  },
+  "Which earlier topic fits this clue? Net gain in height": {
+    "es": "¿Qué tema anterior corresponde a esta pista? Aumento neto de altura",
+    "vi": "Chủ đề trước nào phù hợp với gợi ý này? Độ cao tăng ròng"
+  },
+  "Recall the evidence in each reading.": {
+    "es": "Recuerda las pruebas de cada lectura.",
+    "vi": "Nhớ lại dữ kiện của từng bài."
+  }
+}

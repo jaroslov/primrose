@@ -1,0 +1,12 @@
+<c:curriculum xmlns:c="urn:primrose:curriculum:1" xmlns:s="urn:primrose:source:1" id="earth" version="1" kind="equations" subject="Science" title="Weather and the changing Earth" level="Grade 6 · Earth science" textbook="Core Knowledge Science">
+  <s:credit>CKSci 6–8 was originally developed and authored by OpenSciEd*, https://www.openscied.org, Copyright 2019. It is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The OpenSciEd 6–8 Science Curriculum is available at https://www.openscied.org/access-the-materials/ Additions marked “Core Knowledge Science Literacy” © 2022 Core Knowledge® Foundation (www.coreknowledge.org), CC BY-NC-SA 4.0. Primrose condensed and translated selected questions, tabulated reported results, and added practice and scoring notes. CC BY-NC-SA 4.0.</s:credit>
+  <c:guidance>
+    <c:completion>You explained changes on Earth.</c:completion>
+    <c:teacher>Check the evidence and units.</c:teacher>
+    <c:parent>Using evidence</c:parent>
+    <c:goal>Explain change using observations.</c:goal>
+    <c:activity>Which observation supports the claim?</c:activity>
+    <c:hint>Check the time interval.</c:hint>
+  </c:guidance>
+  <c:mastery required="risk solar drought droplets hail florida pacific waves ridge islands layers canyon everest mitchell" />
+</c:curriculum>

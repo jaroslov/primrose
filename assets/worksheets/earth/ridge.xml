@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="ridge">
+  <w:title>Stripes on the seafloor</w:title>
+  <w:example>Aircraft carried instruments that measured magnetic fields. Surveys revealed matching bands on either side of a seafloor ridge. New rock cools at the ridge, records the field direction and moves outward as more rock forms.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Reading collection 2" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=24">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 24" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=24" />
+    <s:reference id="2" label="Evidence Q1–Q3 · p. 25" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=25" />
+    <s:reference id="3" label="Teacher discussion Q1–Q3 · p. 161" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=161" />
+    <s:assessment id="1" page="24" key="161" />
+    <s:assessment id="2" page="24" key="161" />
+    <s:assessment id="3" page="24" key="161" />
+  </s:reading>
+  <w:gate competency="earth" level="ridge" after="waves" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Magnetic field.">What did a magnetometer measure?</w:item>
+      <w:item id="2" answer="Matching bands on opposite sides.">What pattern appeared across the ridge?</w:item>
+      <w:item id="3" answer="Rock forming at the same time records the same field and moves outward on both sides.">Explain how spreading can make that pattern.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

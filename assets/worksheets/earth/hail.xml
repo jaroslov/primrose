@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="hail">
+  <w:title>Growing hail</w:title>
+  <w:example>A thunderstorm has warm moist air near the ground and much colder air high above it. An updraft carries droplets above the freezing level. Liquid droplets that hit ice there can freeze onto it. A larger stone needs stronger rising air to stay aloft.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Reading collection 5" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=48">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 48" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=48" />
+    <s:reference id="2" label="Evidence Q1–Q3 · p. 56" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=56" />
+    <s:reference id="3" label="Teacher discussion Q1–Q3 · p. 281" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=281" />
+    <s:assessment id="1" page="48" key="281" />
+    <s:assessment id="2" page="48" key="281" />
+    <s:assessment id="3" page="48" key="281" />
+  </s:reading>
+  <w:gate competency="earth" level="hail" after="droplets" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Rising current or updraft.">What carries droplets to colder air?</w:item>
+      <w:item id="2" answer="Liquid droplets collide with it and freeze on it.">How can a hailstone gain mass?</w:item>
+      <w:item id="3" answer="The stone falls when the air can no longer support it.">Predict what happens if the updraft weakens enough.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

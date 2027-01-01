@@ -7,7 +7,7 @@ import re
 import warnings
 import subprocess
 
-from compiler import worldhistory, civics, chemistry, sentence, precalculus, writing, unt, bayou, history, earnest, matter, motion, language_arts
+from compiler import earth, worldhistory, civics, chemistry, sentence, precalculus, writing, unt, bayou, history, earnest, matter, motion, language_arts
 from graph import compile_graph, read_nodes
 from compiler.embedded import source_page
 from compiler.translations import compile_translations
@@ -42,7 +42,7 @@ ROOM_ALLOWLIST = {
     'calculus': None, 'integration': None, 'grammar': None, 'diagrams': None, 'punctuation': None,
     'strategy': None, 'setup': None, 'execute': None,
     **dict.fromkeys(history.COURSES),
-    unt.COURSE: None, bayou.COURSE: None, earnest.COURSE: None, matter.COURSE: None, chemistry.COURSE: None, civics.COURSE: None, worldhistory.COURSE: None, motion.COURSE: None,
+    unt.COURSE: None, bayou.COURSE: None, earnest.COURSE: None, matter.COURSE: None, chemistry.COURSE: None, civics.COURSE: None, worldhistory.COURSE: None, earth.COURSE: None, motion.COURSE: None,
     'addition': {'small', 'ten', 'bridge'},
     'ratios': {'start', 'scale', 'table', 'lines', 'graph', 'transfer', 'compare'},
     'equations': {'add', 'multiply', 'twostep', 'balance', 'classify'},
@@ -210,6 +210,8 @@ def equations(base, allowed=None, name='equations'):
     metadata = None
     if name == motion.COURSE:
         supplemental, metadata = motion.check(base)
+    elif name == earth.COURSE:
+        supplemental, metadata = earth.check(base)
     elif name == worldhistory.COURSE:
         supplemental, metadata = worldhistory.check(base)
     elif name == civics.COURSE:

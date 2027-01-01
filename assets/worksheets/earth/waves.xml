@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="waves">
+  <w:title>Earthquake signals</w:title>
+  <w:example>A seismometer records vibrations. From the same earthquake, faster P waves usually arrive before S waves. P waves can pass through solids and liquids. S waves travel through solids but cannot cross a liquid layer.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Reading collection 1" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=14">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 14" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=14" />
+    <s:reference id="2" label="Evidence Q1–Q3 · p. 15" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=15" />
+    <s:reference id="3" label="Teacher discussion Q1–Q3 · p. 94" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=94" />
+    <s:assessment id="1" page="14" key="94" />
+    <s:assessment id="2" page="14" key="94" />
+    <s:assessment id="3" page="14" key="94" />
+  </s:reading>
+  <w:gate competency="earth" level="waves" after="pacific" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="P waves because they travel faster.">Which signal should arrive first? Why?</w:item>
+      <w:item id="2" answer="P waves.">Which wave can cross a liquid layer?</w:item>
+      <w:item id="3" answer="A liquid layer along the path could block S waves. Accept other supported possibilities.">Why could a station record P but no direct S waves?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

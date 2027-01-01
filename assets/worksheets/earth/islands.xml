@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="islands">
+  <w:title>Hawaiian islands</w:title>
+  <w:example>At a hot spot magma rises through the crust. Kauai formed about 4 million years ago. Hawaii, farther southeast, is still growing. Model the hot spot as fixed and the Pacific Plate as moving across it.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Reading collection 3" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=35">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 35" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=35" />
+    <s:reference id="2" label="Teacher discussion Q1–Q3 · p. 235" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=235" />
+    <s:assessment id="1" page="35" key="235" />
+    <s:assessment id="2" page="35" key="235" />
+    <s:assessment id="3" page="35" key="235" />
+  </s:reading>
+  <w:gate competency="earth" level="islands" after="ridge" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Magma rising at a hot spot and cooling as rock.">What supplies material for a new island?</w:item>
+      <w:item id="2" answer="Kauai, the older island.">Which island has moved farther from the hot spot?</w:item>
+      <w:item id="3" answer="Toward the northwest, from the active island toward older Kauai.">Infer the direction of plate motion. Use both islands.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

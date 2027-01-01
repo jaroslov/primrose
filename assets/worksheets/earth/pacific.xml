@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="pacific">
+  <w:title>Pacific winds</w:title>
+  <w:example>Tropical Pacific trade winds usually blow west. During El Niño they weaken or reverse and warm surface water builds up farther east. In the reader’s winter pattern, southern US states tend to be wetter and the Midwest drier.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Reading collection 7" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=72">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 72" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=72" />
+    <s:reference id="2" label="Evidence Q1–Q3 · p. 74" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=74" />
+    <s:reference id="3" label="Teacher discussion Q1–Q3 · p. 393" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=393" />
+    <s:assessment id="1" page="72" key="393" />
+    <s:assessment id="2" page="72" key="393" />
+    <s:assessment id="3" page="72" key="393" />
+  </s:reading>
+  <w:gate competency="earth" level="pacific" after="florida" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Normally westward winds slow or reverse.">How do the winds change during El Niño?</w:item>
+      <w:item id="2" answer="Farther east in the tropical Pacific.">Where does warm surface water accumulate?</w:item>
+      <w:item id="3" answer="Wetter South and drier Midwest are tendencies, not daily guarantees.">Compare the two regions. Is every winter day predictable?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

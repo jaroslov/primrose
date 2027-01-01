@@ -1,0 +1,37 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="risk">
+  <w:title>Storm chances</w:title>
+  <w:example>A map uses the past 30 years of observations for June 25. The table gives the historical chance of severe weather on that date. A forecast also uses current conditions.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Reading collection 1" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=14">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 14" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=14" />
+    <s:reference id="2" label="Evidence Q1–Q3 · p. 15" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=15" />
+    <s:reference id="3" label="Teacher discussion Q1–Q3 · p. 90" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=90" />
+    <s:assessment id="1" page="14" key="90" />
+    <s:assessment id="2" page="14" key="90" />
+    <s:assessment id="3" page="14" key="90" />
+  </s:reading>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Region</w:cell>
+      <w:cell id="2">Chance (%)</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">Nebraska–Kansas border</w:cell>
+      <w:cell id="2">6–7</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">Southern Maine</w:cell>
+      <w:cell id="2">1–2</w:cell>
+    </w:row>
+  </w:table>
+  <w:gate competency="earth" level="risk" entry="yes" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Nebraska–Kansas border at 6–7% versus southern Maine at 1–2%.">Which area had the higher risk? Cite both ranges.</w:item>
+      <w:item id="2" answer="Historical frequencies do not include current conditions and apply to a particular date.">Why is this map alone a poor forecast for tomorrow?</w:item>
+      <w:item id="3" answer="Plan shelter or a backup and check the actual forecast. Accept equivalent reasoning.">How could a camper use the map responsibly?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

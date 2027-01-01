@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="florida">
+  <w:title>Reading a weather advertisement</w:title>
+  <w:example>A travel company promotes Florida with sunny beach scenes, warm water and a climate fact from the National Weather Service. Its advertisement omits local records of lightning, thunderstorms and hurricanes.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Reading collection 6" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=58">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 58" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=58" />
+    <s:reference id="2" label="Evidence Q1–Q3 · p. 59" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=59" />
+    <s:reference id="3" label="Teacher discussion Q1–Q3 · p. 341" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=341" />
+    <s:assessment id="1" page="58" key="341" />
+    <s:assessment id="2" page="58" key="341" />
+    <s:assessment id="3" page="58" key="341" />
+  </s:reading>
+  <w:gate competency="earth" level="florida" after="hail" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Book a trip to Florida.">What decision does the company want to influence?</w:item>
+      <w:item id="2" answer="Selective presentation can omit hazards even if a fact is accurate.">How can a reliable fact appear in a biased ad?</w:item>
+      <w:item id="3" answer="Seasonal hazard frequencies or forecasts relevant to the intended trip.">What additional evidence would help a family choose dates?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

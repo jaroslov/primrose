@@ -154,6 +154,13 @@ See the [book preface](https://openstax.org/books/physics/pages/preface)
 for attribution and the publisher’s AI reuse guidance. The source HTML,
 publisher illustrations and instructor materials are excluded.
 
+## Grade 6 Earth science
+
+Primrose adapts the Science Literacy readers and teacher guides for
+[Weather, Climate, and Water Cycling](https://www.coreknowledge.org/free-resource/cksci-unit-3-weather-climate-and-water-cycling/)
+and [Plate Tectonics and Rock Cycling](https://www.coreknowledge.org/free-resource/cksci-unit-4-plate-tectonics-and-rock-cycling/).
+The credits and licenses below apply to both Earth science and chemistry.
+
 ## Grade 7 chemistry
 
 [Chemical Reactions and Matter](https://www.coreknowledge.org/free-resource/cksci-unit-1-chemical-reactions-and-matter/)

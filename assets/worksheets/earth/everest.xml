@@ -1,0 +1,36 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="everest">
+  <w:title>Everest in a model</w:title>
+  <w:example>Use the workbook’s hypothetical constant rates. Uplift raises a summit and erosion lowers it. Net change equals uplift minus erosion. These rates are for calculation practice.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Lesson 13" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=376">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 376" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=376" />
+    <s:reference id="2" label="Answer key Q1–Q3 · p. 378" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=378" />
+    <s:assessment id="1" page="376" key="378" />
+    <s:assessment id="2" page="376" key="378" />
+    <s:assessment id="3" page="376" key="378" />
+  </s:reading>
+  <w:table>
+    <w:row id="1">
+      <w:cell id="1">Process</w:cell>
+      <w:cell id="2">mm per year</w:cell>
+    </w:row>
+    <w:row id="2">
+      <w:cell id="1">Uplift</w:cell>
+      <w:cell id="2">20</w:cell>
+    </w:row>
+    <w:row id="3">
+      <w:cell id="1">Erosion</w:cell>
+      <w:cell id="2">9.3</w:cell>
+    </w:row>
+  </w:table>
+  <w:gate competency="earth" level="everest" after="canyon" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="20 minus 9.3 gives a rise of 10.7 mm.">Find the net change in one year with units.</w:item>
+      <w:item id="2" answer="Increase of 10700 mm at constant rates.">Find the change over 1000 years in millimeters.</w:item>
+      <w:item id="3" answer="10700 mm divided by 1000 mm per meter gives 10.7 m. The source key misprints the meter conversion.">Convert that change to meters. Show the conversion.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

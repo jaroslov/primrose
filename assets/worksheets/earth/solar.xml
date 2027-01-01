@@ -1,0 +1,22 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="solar">
+  <w:title>Solar energy</w:title>
+  <w:example>Irradiance measures incoming solar power per unit area. When the Sun is low, light crosses more atmosphere and strikes level ground at a slant. Tilting a panel toward the Sun makes the rays hit it more directly.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 3 · Reading collection 2" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=20">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 20" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=20" />
+    <s:reference id="2" label="Teacher discussion Q1–Q3 · p. 140" url="https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=140" />
+    <s:assessment id="1" page="20" key="140" />
+    <s:assessment id="2" page="20" key="140" />
+    <s:assessment id="3" page="20" key="140" />
+  </s:reading>
+  <w:gate competency="earth" level="solar" after="risk" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Solar power per unit area under comparable conditions.">What quantity would you compare at two sites?</w:item>
+      <w:item id="2" answer="Tilt toward the Sun for more direct rays.">How would you aim a panel when the Sun is low?</w:item>
+      <w:item id="3" answer="Tilt cannot undo losses on the longer path through the atmosphere.">Why might tilting alone fail to recover all lost power?</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

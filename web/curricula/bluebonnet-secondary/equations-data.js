@@ -178629,6 +178629,2166 @@ const practiceBooks = {
     "level": "Grade 8 · World History",
     "title": "World History"
   },
+  "earth": {
+    "entry": "risk",
+    "guidance": {
+      "completion": "You explained changes on Earth.",
+      "teacher": "Check the evidence and units.",
+      "parent": "Using evidence",
+      "goal": "Explain change using observations.",
+      "activity": "Which observation supports the claim?",
+      "hint": "Check the time interval."
+    },
+    "required": [
+      "risk",
+      "solar",
+      "drought",
+      "droplets",
+      "hail",
+      "florida",
+      "pacific",
+      "waves",
+      "ridge",
+      "islands",
+      "layers",
+      "canyon",
+      "everest",
+      "mitchell"
+    ],
+    "version": 1,
+    "credit": "CKSci 6–8 was originally developed and authored by OpenSciEd*, https://www.openscied.org, Copyright 2019. It is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The OpenSciEd 6–8 Science Curriculum is available at https://www.openscied.org/access-the-materials/ Additions marked “Core Knowledge Science Literacy” © 2022 Core Knowledge® Foundation (www.coreknowledge.org), CC BY-NC-SA 4.0. Primrose condensed and translated selected questions, tabulated reported results, and added practice and scoring notes. CC BY-NC-SA 4.0.",
+    "rooms": {
+      "risk": {
+        "title": "Storm chances",
+        "example": "A map uses the past 30 years of observations for June 25. The table gives the historical chance of severe weather on that date. A forecast also uses current conditions.",
+        "pass": [
+          "solar"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [],
+        "generated": true,
+        "lesson": "Unit 3 · Reading collection 1",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=14",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 14",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=14"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 15",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=15"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 90",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=90"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Region",
+            "Chance (%)"
+          ],
+          [
+            "Nebraska–Kansas border",
+            "6–7"
+          ],
+          [
+            "Southern Maine",
+            "1–2"
+          ]
+        ],
+        "requires": [],
+        "sheets": [
+          [
+            [
+              "Which area had the higher risk? Cite both ranges.",
+              "Nebraska–Kansas border at 6–7% versus southern Maine at 1–2%."
+            ],
+            [
+              "Why is this map alone a poor forecast for tomorrow?",
+              "Historical frequencies do not include current conditions and apply to a particular date."
+            ],
+            [
+              "How could a camper use the map responsibly?",
+              "Plan shelter or a backup and check the actual forecast. Accept equivalent reasoning."
+            ]
+          ]
+        ]
+      },
+      "solar": {
+        "title": "Solar energy",
+        "example": "Irradiance measures incoming solar power per unit area. When the Sun is low, light crosses more atmosphere and strikes level ground at a slant. Tilting a panel toward the Sun makes the rays hit it more directly.",
+        "pass": [
+          "drought"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "risk"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Reading collection 2",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=20",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 20",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=20"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 140",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=140"
+          }
+        ],
+        "requires": [
+          "risk"
+        ],
+        "sheets": [
+          [
+            [
+              "What quantity would you compare at two sites?",
+              "Solar power per unit area under comparable conditions."
+            ],
+            [
+              "How would you aim a panel when the Sun is low?",
+              "Tilt toward the Sun for more direct rays."
+            ],
+            [
+              "Why might tilting alone fail to recover all lost power?",
+              "Tilt cannot undo losses on the longer path through the atmosphere."
+            ]
+          ]
+        ]
+      },
+      "drought": {
+        "title": "Heat and drought",
+        "example": "Heating water increases the average kinetic energy of its molecules. More can escape as vapor. When evaporation drains soil moisture faster than rain replaces it, roots have less water available.",
+        "pass": [
+          "droplets"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "solar"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Reading collection 3",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=36",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 36",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=36"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 187",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=187"
+          }
+        ],
+        "requires": [
+          "solar"
+        ],
+        "sheets": [
+          [
+            [
+              "What changes at the molecular scale as water warms?",
+              "Average molecular kinetic energy increases."
+            ],
+            [
+              "How does this affect evaporation?",
+              "More molecules can escape into the air so evaporation can increase."
+            ],
+            [
+              "How could a hotter season stress crops with unchanged rainfall?",
+              "Faster evaporation may exceed replenishment, leaving less soil moisture for roots."
+            ]
+          ]
+        ]
+      },
+      "droplets": {
+        "title": "Cloud droplets",
+        "example": "Water molecules attract one another by cohesion. Adhesion attracts water to other materials. In cool, moist air, water vapor can condense on tiny salt or dust particles. Droplets can then grow and merge.",
+        "pass": [
+          "hail"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "drought"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Reading collection 4",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=42",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 42",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=42"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 44",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=44"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 235",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=235"
+          }
+        ],
+        "requires": [
+          "drought"
+        ],
+        "sheets": [
+          [
+            [
+              "Name two possible condensation nuclei.",
+              "Dust and salt particles."
+            ],
+            [
+              "Which attraction helps water cling to salt? Explain.",
+              "Adhesion because the substances differ."
+            ],
+            [
+              "Why is a cloud more than a collection of dust?",
+              "Dust can seed condensation but water forms droplets held together by cohesion."
+            ]
+          ]
+        ]
+      },
+      "hail": {
+        "title": "Growing hail",
+        "example": "A thunderstorm has warm moist air near the ground and much colder air high above it. An updraft carries droplets above the freezing level. Liquid droplets that hit ice there can freeze onto it. A larger stone needs stronger rising air to stay aloft.",
+        "pass": [
+          "florida"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "droplets"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Reading collection 5",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=48",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 48",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=48"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 56",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=56"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 281",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=281"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Past frequencies on a map",
+              "answers": [
+                "Storm chances",
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Storm chances"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Tilting panels",
+              "answers": [
+                "Solar energy",
+                "Storm chances",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Solar energy"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Storm chances",
+                "Solar energy",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Storm chances",
+                "Solar energy",
+                "Heat and drought"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Tilting panels",
+              "answers": [
+                "Solar energy",
+                "Storm chances",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Solar energy"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Storm chances",
+                "Solar energy",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Storm chances",
+                "Solar energy",
+                "Heat and drought"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Past frequencies on a map",
+              "answers": [
+                "Storm chances",
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Storm chances"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Storm chances",
+                "Solar energy",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Storm chances",
+                "Solar energy",
+                "Heat and drought"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Past frequencies on a map",
+              "answers": [
+                "Storm chances",
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Storm chances"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Tilting panels",
+              "answers": [
+                "Solar energy",
+                "Storm chances",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Solar energy"
+            }
+          ]
+        ],
+        "requires": [
+          "droplets"
+        ],
+        "sheets": [
+          [
+            [
+              "What carries droplets to colder air?",
+              "Rising current or updraft."
+            ],
+            [
+              "How can a hailstone gain mass?",
+              "Liquid droplets collide with it and freeze on it."
+            ],
+            [
+              "Predict what happens if the updraft weakens enough.",
+              "The stone falls when the air can no longer support it."
+            ]
+          ]
+        ]
+      },
+      "florida": {
+        "title": "Reading a weather advertisement",
+        "example": "A travel company promotes Florida with sunny beach scenes, warm water and a climate fact from the National Weather Service. Its advertisement omits local records of lightning, thunderstorms and hurricanes.",
+        "pass": [
+          "pacific"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "hail"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Reading collection 6",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=58",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 58",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=58"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 59",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=59"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 341",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=341"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Tilting panels",
+              "answers": [
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Solar energy"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Solar energy",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Solar energy",
+                "Heat and drought",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Solar energy",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Solar energy",
+                "Heat and drought",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Tilting panels",
+              "answers": [
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Solar energy"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Solar energy",
+                "Heat and drought",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Tilting panels",
+              "answers": [
+                "Solar energy",
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Solar energy"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Solar energy",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            }
+          ]
+        ],
+        "requires": [
+          "hail"
+        ],
+        "sheets": [
+          [
+            [
+              "What decision does the company want to influence?",
+              "Book a trip to Florida."
+            ],
+            [
+              "How can a reliable fact appear in a biased ad?",
+              "Selective presentation can omit hazards even if a fact is accurate."
+            ],
+            [
+              "What additional evidence would help a family choose dates?",
+              "Seasonal hazard frequencies or forecasts relevant to the intended trip."
+            ]
+          ]
+        ]
+      },
+      "pacific": {
+        "title": "Pacific winds",
+        "example": "Tropical Pacific trade winds usually blow west. During El Niño they weaken or reverse and warm surface water builds up farther east. In the reader’s winter pattern, southern US states tend to be wetter and the Midwest drier.",
+        "pass": [
+          "waves"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "florida"
+        ],
+        "generated": true,
+        "lesson": "Unit 3 · Reading collection 7",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=72",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 72",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=72"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 74",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf#page=74"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 393",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_TG_Web1.pdf#page=393"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Heat and drought",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Heat and drought",
+                "Cloud droplets",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Heat and drought",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Heat and drought",
+                "Cloud droplets",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Heat and drought",
+                "Cloud droplets",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Roots losing access to water",
+              "answers": [
+                "Heat and drought",
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Heat and drought"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Heat and drought",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            }
+          ]
+        ],
+        "requires": [
+          "florida"
+        ],
+        "sheets": [
+          [
+            [
+              "How do the winds change during El Niño?",
+              "Normally westward winds slow or reverse."
+            ],
+            [
+              "Where does warm surface water accumulate?",
+              "Farther east in the tropical Pacific."
+            ],
+            [
+              "Compare the two regions. Is every winter day predictable?",
+              "Wetter South and drier Midwest are tendencies, not daily guarantees."
+            ]
+          ]
+        ]
+      },
+      "waves": {
+        "title": "Earthquake signals",
+        "example": "A seismometer records vibrations. From the same earthquake, faster P waves usually arrive before S waves. P waves can pass through solids and liquids. S waves travel through solids but cannot cross a liquid layer.",
+        "pass": [
+          "ridge"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "pacific"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Reading collection 1",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=14",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 14",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=14"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 15",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=15"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 94",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=94"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Cloud droplets",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Cloud droplets",
+                "Growing hail",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Cloud droplets",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Cloud droplets",
+                "Growing hail",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Cloud droplets",
+                "Growing hail",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Salt as a condensation nucleus",
+              "answers": [
+                "Cloud droplets",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Cloud droplets"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Cloud droplets",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            }
+          ]
+        ],
+        "requires": [
+          "pacific"
+        ],
+        "sheets": [
+          [
+            [
+              "Which signal should arrive first? Why?",
+              "P waves because they travel faster."
+            ],
+            [
+              "Which wave can cross a liquid layer?",
+              "P waves."
+            ],
+            [
+              "Why could a station record P but no direct S waves?",
+              "A liquid layer along the path could block S waves. Accept other supported possibilities."
+            ]
+          ]
+        ]
+      },
+      "ridge": {
+        "title": "Stripes on the seafloor",
+        "example": "Aircraft carried instruments that measured magnetic fields. Surveys revealed matching bands on either side of a seafloor ridge. New rock cools at the ridge, records the field direction and moves outward as more rock forms.",
+        "pass": [
+          "islands"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "waves"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Reading collection 2",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=24",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 24",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=24"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 25",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=25"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 161",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=161"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Growing hail",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Growing hail",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Ice held up by rising air",
+              "answers": [
+                "Growing hail",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Growing hail"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Growing hail",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            }
+          ]
+        ],
+        "requires": [
+          "waves"
+        ],
+        "sheets": [
+          [
+            [
+              "What did a magnetometer measure?",
+              "Magnetic field."
+            ],
+            [
+              "What pattern appeared across the ridge?",
+              "Matching bands on opposite sides."
+            ],
+            [
+              "Explain how spreading can make that pattern.",
+              "Rock forming at the same time records the same field and moves outward on both sides."
+            ]
+          ]
+        ]
+      },
+      "islands": {
+        "title": "Hawaiian islands",
+        "example": "At a hot spot magma rises through the crust. Kauai formed about 4 million years ago. Hawaii, farther southeast, is still growing. Model the hot spot as fixed and the Pacific Plate as moving across it.",
+        "pass": [
+          "layers"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "ridge"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Reading collection 3",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=35",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 35",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=35"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 235",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=235"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Reading a weather advertisement",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Reading a weather advertisement",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Bias in a travel promotion",
+              "answers": [
+                "Reading a weather advertisement",
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading a weather advertisement"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Reading a weather advertisement",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            }
+          ]
+        ],
+        "requires": [
+          "ridge"
+        ],
+        "sheets": [
+          [
+            [
+              "What supplies material for a new island?",
+              "Magma rising at a hot spot and cooling as rock."
+            ],
+            [
+              "Which island has moved farther from the hot spot?",
+              "Kauai, the older island."
+            ],
+            [
+              "Infer the direction of plate motion. Use both islands.",
+              "Toward the northwest, from the active island toward older Kauai."
+            ]
+          ]
+        ]
+      },
+      "layers": {
+        "title": "Relative ages of rocks",
+        "example": "Undisturbed sedimentary layers build up from bottom to top. A feature cutting through a layer must be younger than it. A cliff has sandstone beneath shale. A vein of cooled magma crosses both layers.",
+        "pass": [
+          "canyon"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "islands"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Reading collection 3",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=36",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 36",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=36"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 37",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=37"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 235",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=235"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Pacific winds",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Pacific winds",
+                "Earthquake signals",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Pacific winds",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Pacific winds",
+                "Earthquake signals",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Pacific winds",
+                "Earthquake signals",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Weaker trade winds",
+              "answers": [
+                "Pacific winds",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Pacific winds"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Pacific winds",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            }
+          ]
+        ],
+        "requires": [
+          "islands"
+        ],
+        "sheets": [
+          [
+            [
+              "Which sedimentary layer is older? Why?",
+              "Lower sandstone by superposition."
+            ],
+            [
+              "Which feature formed last? Explain.",
+              "The vein cuts both existing layers."
+            ],
+            [
+              "Can you tell their ages in years? Explain.",
+              "No, the relationships give sequence without numerical dates."
+            ]
+          ]
+        ]
+      },
+      "canyon": {
+        "title": "Reading the Grand Canyon",
+        "example": "A travel brochure describes the Grand Canyon. Tectonic forces raised a plateau. The Colorado River cut into it, exposing rock layers. The lowest exposed layers are older than those near the rim. The brochure sells tours.",
+        "pass": [
+          "everest"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "layers"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Reading collection 4",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=42",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 42",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=42"
+          },
+          {
+            "label": "Evidence Q1–Q3 · p. 43",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=43"
+          },
+          {
+            "label": "Teacher discussion Q1–Q3 · p. 287",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=287"
+          }
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Earthquake signals",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Earthquake signals",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Arrival of P and S waves",
+              "answers": [
+                "Earthquake signals",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Earthquake signals"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Earthquake signals",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            }
+          ]
+        ],
+        "requires": [
+          "layers"
+        ],
+        "sheets": [
+          [
+            [
+              "Distinguish uplift from erosion in this account.",
+              "Tectonic forces raised the plateau, river erosion cut through it."
+            ],
+            [
+              "How does the canyon illustrate superposition?",
+              "Older layers below younger ones."
+            ],
+            [
+              "Why check the brochure against a geological survey?",
+              "Commercial incentives may affect selection or accuracy. Independent data can verify claims."
+            ]
+          ]
+        ]
+      },
+      "everest": {
+        "title": "Everest in a model",
+        "example": "Use the workbook’s hypothetical constant rates. Uplift raises a summit and erosion lowers it. Net change equals uplift minus erosion. These rates are for calculation practice.",
+        "pass": [
+          "mitchell"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "canyon"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Lesson 13",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=376",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 376",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=376"
+          },
+          {
+            "label": "Answer key Q1–Q3 · p. 378",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=378"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Process",
+            "mm per year"
+          ],
+          [
+            "Uplift",
+            "20"
+          ],
+          [
+            "Erosion",
+            "9.3"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Stripes on the seafloor",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? River erosion of a plateau",
+              "answers": [
+                "Reading the Grand Canyon",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading the Grand Canyon"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Stripes on the seafloor",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? River erosion of a plateau",
+              "answers": [
+                "Reading the Grand Canyon",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading the Grand Canyon"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? River erosion of a plateau",
+              "answers": [
+                "Reading the Grand Canyon",
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading the Grand Canyon"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Magnetic bands",
+              "answers": [
+                "Stripes on the seafloor",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Stripes on the seafloor"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Stripes on the seafloor",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            }
+          ]
+        ],
+        "requires": [
+          "canyon"
+        ],
+        "sheets": [
+          [
+            [
+              "Find the net change in one year with units.",
+              "20 minus 9.3 gives a rise of 10.7 mm."
+            ],
+            [
+              "Find the change over 1000 years in millimeters.",
+              "Increase of 10700 mm at constant rates."
+            ],
+            [
+              "Convert that change to meters. Show the conversion.",
+              "10700 mm divided by 1000 mm per meter gives 10.7 m. The source key misprints the meter conversion."
+            ]
+          ]
+        ]
+      },
+      "mitchell": {
+        "title": "Mount Mitchell in a model",
+        "example": "Assume constant rates. Both values cover a thousand years. Uplift adds height and erosion removes it. Keep the sign of the net change.",
+        "pass": [
+          "finish"
+        ],
+        "parent": "Which observation supports your answer?",
+        "surface": "blank",
+        "direction": "Use the evidence provided. Explain your reasoning and include units when needed.",
+        "rubric": "Accept equivalent reasoning. {answer}",
+        "prerequisites": [
+          "everest"
+        ],
+        "generated": true,
+        "lesson": "Unit 4 · Lesson 13",
+        "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=377",
+        "sources": [
+          {
+            "label": "Evidence Q1–Q3 · p. 377",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=377"
+          },
+          {
+            "label": "Answer key Q1–Q3 · p. 379",
+            "url": "https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=379"
+          }
+        ],
+        "evidenceTable": [
+          [
+            "Process",
+            "mm per 1000 years"
+          ],
+          [
+            "Uplift",
+            "1"
+          ],
+          [
+            "Erosion",
+            "5"
+          ]
+        ],
+        "practice": [
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Hawaiian islands",
+                "Reading the Grand Canyon",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? River erosion of a plateau",
+              "answers": [
+                "Reading the Grand Canyon",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading the Grand Canyon"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Net gain in height",
+              "answers": [
+                "Everest in a model",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Everest in a model"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Hawaiian islands",
+                "Reading the Grand Canyon",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? River erosion of a plateau",
+              "answers": [
+                "Reading the Grand Canyon",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading the Grand Canyon"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Net gain in height",
+              "answers": [
+                "Everest in a model",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Everest in a model"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            }
+          ],
+          [
+            {
+              "prompt": "Which earlier topic fits this clue? River erosion of a plateau",
+              "answers": [
+                "Reading the Grand Canyon",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Reading the Grand Canyon"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? Net gain in height",
+              "answers": [
+                "Everest in a model",
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Everest in a model"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A moving plate above a hot spot",
+              "answers": [
+                "Hawaiian islands",
+                "Relative ages of rocks",
+                "Reading the Grand Canyon",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Hawaiian islands"
+            },
+            {
+              "prompt": "Which earlier topic fits this clue? A vein crossing shale",
+              "answers": [
+                "Relative ages of rocks",
+                "Hawaiian islands",
+                "Reading the Grand Canyon",
+                "Everest in a model"
+              ],
+              "hint": "Recall the evidence in each reading.",
+              "work": "Relative ages of rocks"
+            }
+          ]
+        ],
+        "requires": [
+          "everest"
+        ],
+        "sheets": [
+          [
+            [
+              "Which process is faster? By what factor?",
+              "Erosion is five times as fast as uplift."
+            ],
+            [
+              "Find the signed change in 1000 years.",
+              "1 minus 5 equals −4 mm."
+            ],
+            [
+              "Predict the change in 10000 years. Show the time factor.",
+              "Ten intervals times −4 mm yields −40 mm, a decrease."
+            ]
+          ]
+        ]
+      }
+    },
+    "textbook": "Core Knowledge Science",
+    "subject": "Science",
+    "packet": {
+      "index": "https://www.coreknowledge.org/wp-content/uploads/2022/05/CKSci_G6U3_SR_Web.pdf",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "shortContext": true,
+      "attribution": "CKSci 6.3–6.4 · OpenSciEd & Core Knowledge Foundation · Adapted · CC BY-NC-SA 4.0"
+    },
+    "id": "earth",
+    "level": "Grade 6 · Earth science",
+    "title": "Weather and the changing Earth"
+  },
   "motion": {
     "entry": "displacement",
     "guidance": {

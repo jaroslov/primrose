@@ -1,0 +1,23 @@
+<w:worksheet xmlns:s="urn:primrose:source:1" xmlns:w="urn:primrose:worksheet:1" id="layers">
+  <w:title>Relative ages of rocks</w:title>
+  <w:example>Undisturbed sedimentary layers build up from bottom to top. A feature cutting through a layer must be younger than it. A cliff has sandstone beneath shale. A vein of cooled magma crosses both layers.</w:example>
+  <w:direction>Use the evidence provided. Explain your reasoning and include units when needed.</w:direction>
+  <w:parent>Which observation supports your answer?</w:parent>
+  <w:rubric>Accept equivalent reasoning. {answer}</w:rubric>
+  <s:reading lesson="Unit 4 · Reading collection 3" license="https://creativecommons.org/licenses/by-nc-sa/4.0/" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=36">
+    <s:reference id="1" label="Evidence Q1–Q3 · p. 36" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=36" />
+    <s:reference id="2" label="Evidence Q1–Q3 · p. 37" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_SR_Web.pdf#page=37" />
+    <s:reference id="3" label="Teacher discussion Q1–Q3 · p. 235" url="https://www.coreknowledge.org/wp-content/uploads/2022/09/CKSci_G6U4_Plate-Tectonics-and-Rock-Cycling_TG_Web.pdf#page=235" />
+    <s:assessment id="1" page="36" key="235" />
+    <s:assessment id="2" page="36" key="235" />
+    <s:assessment id="3" page="36" key="235" />
+  </s:reading>
+  <w:gate competency="earth" level="layers" after="islands" />
+  <w:work kind="equations" surface="blank">
+    <w:variant seed="0">
+      <w:item id="1" answer="Lower sandstone by superposition.">Which sedimentary layer is older? Why?</w:item>
+      <w:item id="2" answer="The vein cuts both existing layers.">Which feature formed last? Explain.</w:item>
+      <w:item id="3" answer="No, the relationships give sequence without numerical dates.">Can you tell their ages in years? Explain.</w:item>
+    </w:variant>
+  </w:work>
+</w:worksheet>

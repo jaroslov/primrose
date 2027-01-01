@@ -58,6 +58,7 @@ from redistributable content. This plan changes no software licenses.
 
 ## Science and history expansion order
 
+[Grade 6 Earth science](earth.md) adds 14 rooms across weather and geology.
 The first [history recovery](history.md) added 59 questions. The first
 [Grade 7 chemistry selection](chemistry.md) adds nine rooms with printed
 evidence tables. The [high school civics selection](civics.md) covers all 49
@@ -67,8 +68,8 @@ All three courses select exercises from their sources.
 1. Extend the compiler to support multiple selections and sets of questions
    sharing passages, maps, diagrams or data tables. Link each question to
    its evidence and the source author's key, acceptable evidence or rubric.
-2. Revisit the 430 deferred Bayou Bridges items in grades 6–8. The initial
-   audit flagged 302 for source or context review, 80 for multiple selections,
+2. Revisit the 371 remaining deferred Bayou Bridges items in grades 6–8. The latest
+   audit flagged 279 for source or context review, 44 for multiple selections,
    43 for written responses and 5 for other issues. Record why any remaining
    items cannot be published. Several items may share a worksheet.
 3. Expand Core Knowledge Science across grades 6–8, starting with grade 7

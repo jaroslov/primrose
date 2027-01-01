@@ -1,0 +1,232 @@
+{
+  "risk": [
+    [
+      "3SR",
+      14,
+      "30 previous June 25s. The reader can see that there is a 6\u20137%"
+    ],
+    [
+      "3SR",
+      15,
+      "southern Maine. Severe weather is defined as tornadoes,"
+    ],
+    [
+      "3TG",
+      90,
+      "historical probability of severe weather maps might look for other"
+    ]
+  ],
+  "solar": [
+    [
+      "3SR",
+      20,
+      "installation of solar panels. In areas where the sun never gets"
+    ],
+    [
+      "3TG",
+      140,
+      "tilt them to collect the most energy. After looking at all the"
+    ]
+  ],
+  "drought": [
+    [
+      "3SR",
+      36,
+      "plants dry out. When plants dry out, they cannot release water"
+    ],
+    [
+      "3TG",
+      187,
+      "kinetic energy to explain \u201cmore warmth often means more"
+    ]
+  ],
+  "droplets": [
+    [
+      "3SR",
+      42,
+      "droplets. Then, those droplets need to stick together to make"
+    ],
+    [
+      "3SR",
+      44,
+      "dust. The dust soaks up water vapor, then releases it as rain or"
+    ],
+    [
+      "3TG",
+      235,
+      "condensation nuclei around which water droplets form? In nature, it"
+    ]
+  ],
+  "hail": [
+    [
+      "3SR",
+      48,
+      "updraft lifts them higher where the air is colder. Here the"
+    ],
+    [
+      "3SR",
+      56,
+      "convection, which is the cyclical movement of a fluid driven by"
+    ],
+    [
+      "3TG",
+      281,
+      "updrafts lift rain to where the air is colder and the water"
+    ]
+  ],
+  "florida": [
+    [
+      "3SR",
+      58,
+      "sandy beaches is the vacation you\u2019ve always been dreaming about."
+    ],
+    [
+      "3SR",
+      59,
+      "travel writer who has a vested interest in people taking vacations"
+    ],
+    [
+      "3TG",
+      341,
+      "exhibiting bias? Advertisements are by nature biased, in that they"
+    ]
+  ],
+  "pacific": [
+    [
+      "3SR",
+      72,
+      "trade winds that usually blow from east to west across the tropical"
+    ],
+    [
+      "3SR",
+      74,
+      "La Ni\u00f1a is the opposite of El Ni\u00f1o. The trade winds are stronger"
+    ],
+    [
+      "3TG",
+      393,
+      "trade winds that usually blow from east to west across the tropical"
+    ]
+  ],
+  "waves": [
+    [
+      "4SR",
+      14,
+      "Seeing the Unseen Collection 1 The Gorgeous Globe 1 Vivid Vacation"
+    ],
+    [
+      "4SR",
+      15,
+      "seismometer is an instrument used to detect waves from an"
+    ],
+    [
+      "4TG",
+      94,
+      "P-waves and S-waves. How does the fourth selection help you build"
+    ]
+  ],
+  "ridge": [
+    [
+      "4SR",
+      24,
+      "magnetometers had been used to measure the strength of Earth\u2019s"
+    ],
+    [
+      "4SR",
+      25,
+      "bands in which the magnetism within them was oriented in opposite"
+    ],
+    [
+      "4TG",
+      161,
+      "magnetometer that was portable important to understanding the"
+    ]
+  ],
+  "islands": [
+    [
+      "4SR",
+      35,
+      "Kauai was formed from volcanic eruptions 4 million years ago. The"
+    ],
+    [
+      "4TG",
+      235,
+      "hot spot? a place where magma breaks through the crust Based on"
+    ]
+  ],
+  "layers": [
+    [
+      "4SR",
+      36,
+      "superposition, which states that if the rock layers have not been"
+    ],
+    [
+      "4SR",
+      37,
+      "cross-cutting relationships states that, if a layer cuts through"
+    ],
+    [
+      "4TG",
+      235,
+      "rock layers. What was one idea that was hard to understand in this"
+    ]
+  ],
+  "canyon": [
+    [
+      "4SR",
+      42,
+      "Visit the Natural Wonders! 4 Is Yellowstone About to Explode? 5"
+    ],
+    [
+      "4SR",
+      43,
+      "Colorado River, which cuts into the rock that was once a plateau."
+    ],
+    [
+      "4TG",
+      287,
+      "Grand Canyon and Guanabara Bay How credible is the science"
+    ]
+  ],
+  "everest": [
+    [
+      "4TG",
+      376,
+      "9.3 mm/year and uplift rates stay at 20 mm/year, how much will the"
+    ],
+    [
+      "4TG",
+      378,
+      "10,700 mm taller over 1,000 years. Students may go further with"
+    ]
+  ],
+  "mitchell": [
+    [
+      "4TG",
+      377,
+      "Mt. Mitchell If erosion rates stay at 5 mm/1,000 years and uplift"
+    ],
+    [
+      "4TG",
+      379,
+      "40 mm since the amount of erosion is more than the amount of"
+    ]
+  ],
+  "tables": {
+    "risk": [
+      "Chance (%)",
+      "6\u20137",
+      "1\u20132"
+    ],
+    "everest": [
+      "mm per year",
+      "20",
+      "9.3"
+    ],
+    "mitchell": [
+      "mm per 1000 years",
+      "1",
+      "5"
+    ]
+  }
+}
